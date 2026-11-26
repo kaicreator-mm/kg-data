@@ -35,7 +35,7 @@
     {
       "@id": "https://example.org/automotive-books-kg/book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1",
       "@type": "auto:KnowledgeGraph",
-      "canonicalJson": "{\"book_id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1\",\"coverage_summary\":{\"assets_processed\":2,\"assets_total\":2,\"pages_blocked\":99,\"pages_processed\":10,\"pages_total\":109,\"sections_closed\":1,\"sections_total\":1},\"generation_receipt\":{\"chapters\":[\"c04\"],\"extractor_model\":\"glm-flash-free\",\"generated_utc\":\"2026-11-19T20:54:28+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"0f7f3349c3a6dcb10eb33f022b1b4050d061f25128f69996b7ab0f7b74f1e339\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":1,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":42,\"id\":\"c04\",\"label\":\"第四章 发动机冷却系统的构造与维修（含 p36 第三章尾边界登记）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":36}],\"source\":{\"drive_file_id\":\"1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1\",\"edition\":null,\"isbn\":null,\"pdf_page_count\":109,\"publication_year\":2007,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"0f7f3349c3a6dcb10eb33f022b1b4050d061f25128f69996b7ab0f7b74f1e339\",\"title\":\"汽车发动机构造与维修\"}}",
+      "canonicalJson": "{\"book_id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1\",\"coverage_summary\":{\"assets_processed\":2,\"assets_total\":2,\"pages_blocked\":99,\"pages_processed\":10,\"pages_total\":109,\"sections_closed\":1,\"sections_total\":1},\"generation_receipt\":{\"chapters\":[\"c04\"],\"extractors\":[\"glm-flash-free\"],\"generated_utc\":\"2026-11-26T20:50:02+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"0f7f3349c3a6dcb10eb33f022b1b4050d061f25128f69996b7ab0f7b74f1e339\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":1,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":42,\"id\":\"c04\",\"label\":\"第四章 发动机冷却系统的构造与维修（含 p36 第三章尾边界登记）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":36}],\"source\":{\"drive_file_id\":\"1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1\",\"edition\":null,\"isbn\":null,\"pdf_page_count\":109,\"publication_year\":2007,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"0f7f3349c3a6dcb10eb33f022b1b4050d061f25128f69996b7ab0f7b74f1e339\",\"title\":\"汽车发动机构造与维修\"}}",
       "ontologyVersion": "automotive-books-kg-ontology-1.0",
       "reviewStatus": "GENERATED_REVIEW_PENDING",
       "schemaVersion": "1.0.0"
@@ -45,7 +45,7 @@
       "@type": "auto:Entity",
       "aliases": [],
       "applicability": "汽车发动机；本章章题用『冷却系统』，教学目标用『水冷却系』，指同一对象",
-      "canonicalJson": "{\"applicability\":\"汽车发动机；本章章题用『冷却系统』，教学目标用『水冷却系』，指同一对象\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k01\",\"kind\":\"system\",\"label\":\"冷却系统（发动机冷却系统/水冷却系）\",\"source_note\":\"p37 章题与知识网络顶层节点\"}",
+      "canonicalJson": "{\"applicability\":\"汽车发动机；本章章题用『冷却系统』，教学目标用『水冷却系』，指同一对象\",\"attributes_json\":\"{\\\"source_note\\\": \\\"p37 章题与知识网络顶层节点\\\"}\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k01\",\"kind\":\"system\",\"label\":\"冷却系统（发动机冷却系统/水冷却系）\"}",
       "domain": "",
       "kind": "system",
       "label": "冷却系统（发动机冷却系统/水冷却系）"
@@ -55,7 +55,7 @@
       "@type": "auto:Entity",
       "aliases": [],
       "applicability": "水冷却系冷却装置",
-      "canonicalJson": "{\"applicability\":\"水冷却系冷却装置\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k02\",\"kind\":\"component\",\"label\":\"水泵\",\"source_note\":\"p37 知识网络\"}",
+      "canonicalJson": "{\"applicability\":\"水冷却系冷却装置\",\"attributes_json\":\"{\\\"source_note\\\": \\\"p37 知识网络\\\"}\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k02\",\"kind\":\"component\",\"label\":\"水泵\"}",
       "domain": "",
       "kind": "component",
       "label": "水泵"
@@ -65,7 +65,7 @@
       "@type": "auto:Entity",
       "aliases": [],
       "applicability": "水冷却系冷却装置",
-      "canonicalJson": "{\"applicability\":\"水冷却系冷却装置\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k03\",\"kind\":\"component\",\"label\":\"散热器\",\"source_note\":\"p37 知识网络\"}",
+      "canonicalJson": "{\"applicability\":\"水冷却系冷却装置\",\"attributes_json\":\"{\\\"source_note\\\": \\\"p37 知识网络\\\"}\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k03\",\"kind\":\"component\",\"label\":\"散热器\"}",
       "domain": "",
       "kind": "component",
       "label": "散热器"
@@ -75,7 +75,7 @@
       "@type": "auto:Entity",
       "aliases": [],
       "applicability": "水冷却系；知识网络中同时列于冷却装置与冷却强度调节装置",
-      "canonicalJson": "{\"applicability\":\"水冷却系；知识网络中同时列于冷却装置与冷却强度调节装置\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k04\",\"kind\":\"component\",\"label\":\"风扇\",\"source_note\":\"p37 知识网络\"}",
+      "canonicalJson": "{\"applicability\":\"水冷却系；知识网络中同时列于冷却装置与冷却强度调节装置\",\"attributes_json\":\"{\\\"source_note\\\": \\\"p37 知识网络\\\"}\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k04\",\"kind\":\"component\",\"label\":\"风扇\"}",
       "domain": "",
       "kind": "component",
       "label": "风扇"
@@ -85,7 +85,7 @@
       "@type": "auto:Entity",
       "aliases": [],
       "applicability": "水冷却系冷却强度调节装置",
-      "canonicalJson": "{\"applicability\":\"水冷却系冷却强度调节装置\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k05\",\"kind\":\"component\",\"label\":\"节温器\",\"source_note\":\"p37 知识网络、p38 正文\"}",
+      "canonicalJson": "{\"applicability\":\"水冷却系冷却强度调节装置\",\"attributes_json\":\"{\\\"source_note\\\": \\\"p37 知识网络、p38 正文\\\"}\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k05\",\"kind\":\"component\",\"label\":\"节温器\"}",
       "domain": "",
       "kind": "component",
       "label": "节温器"
@@ -95,7 +95,7 @@
       "@type": "auto:Entity",
       "aliases": [],
       "applicability": "水冷却系冷却强度调节装置",
-      "canonicalJson": "{\"applicability\":\"水冷却系冷却强度调节装置\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k06\",\"kind\":\"component\",\"label\":\"百叶窗\",\"source_note\":\"p37 知识网络、p38 方法②\"}",
+      "canonicalJson": "{\"applicability\":\"水冷却系冷却强度调节装置\",\"attributes_json\":\"{\\\"source_note\\\": \\\"p37 知识网络、p38 方法②\\\"}\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k06\",\"kind\":\"component\",\"label\":\"百叶窗\"}",
       "domain": "",
       "kind": "component",
       "label": "百叶窗"
@@ -105,7 +105,7 @@
       "@type": "auto:Entity",
       "aliases": [],
       "applicability": "水冷却系冷却强度调节装置（知识网络『离合器』条目，语境为风扇离合器）",
-      "canonicalJson": "{\"applicability\":\"水冷却系冷却强度调节装置（知识网络『离合器』条目，语境为风扇离合器）\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k07\",\"kind\":\"component\",\"label\":\"离合器（风扇离合器）\",\"source_note\":\"p37 知识网络\"}",
+      "canonicalJson": "{\"applicability\":\"水冷却系冷却强度调节装置（知识网络『离合器』条目，语境为风扇离合器）\",\"attributes_json\":\"{\\\"source_note\\\": \\\"p37 知识网络\\\"}\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k07\",\"kind\":\"component\",\"label\":\"离合器（风扇离合器）\"}",
       "domain": "",
       "kind": "component",
       "label": "离合器（风扇离合器）"
@@ -115,7 +115,7 @@
       "@type": "auto:Entity",
       "aliases": [],
       "applicability": "水冷却系水温显示装置",
-      "canonicalJson": "{\"applicability\":\"水冷却系水温显示装置\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k08\",\"kind\":\"component\",\"label\":\"水温表\",\"source_note\":\"p37 知识网络\"}",
+      "canonicalJson": "{\"applicability\":\"水冷却系水温显示装置\",\"attributes_json\":\"{\\\"source_note\\\": \\\"p37 知识网络\\\"}\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k08\",\"kind\":\"component\",\"label\":\"水温表\"}",
       "domain": "",
       "kind": "component",
       "label": "水温表"
@@ -125,7 +125,7 @@
       "@type": "auto:Entity",
       "aliases": [],
       "applicability": "水冷却系水温显示装置",
-      "canonicalJson": "{\"applicability\":\"水冷却系水温显示装置\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k09\",\"kind\":\"component\",\"label\":\"水温感应塞\",\"source_note\":\"p37 知识网络\"}",
+      "canonicalJson": "{\"applicability\":\"水冷却系水温显示装置\",\"attributes_json\":\"{\\\"source_note\\\": \\\"p37 知识网络\\\"}\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k09\",\"kind\":\"component\",\"label\":\"水温感应塞\"}",
       "domain": "",
       "kind": "component",
       "label": "水温感应塞"
@@ -135,7 +135,7 @@
       "@type": "auto:Entity",
       "aliases": [],
       "applicability": "发动机水冷却水道（循环回路端点）",
-      "canonicalJson": "{\"applicability\":\"发动机水冷却水道（循环回路端点）\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k10\",\"kind\":\"component\",\"label\":\"气缸体水套\",\"source_note\":\"p38 大循环/小循环正文\"}",
+      "canonicalJson": "{\"applicability\":\"发动机水冷却水道（循环回路端点）\",\"attributes_json\":\"{\\\"source_note\\\": \\\"p38 大循环/小循环正文\\\"}\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k10\",\"kind\":\"component\",\"label\":\"气缸体水套\"}",
       "domain": "",
       "kind": "component",
       "label": "气缸体水套"
@@ -145,7 +145,7 @@
       "@type": "auto:Entity",
       "aliases": [],
       "applicability": "发动机水冷却水道（循环回路端点）",
-      "canonicalJson": "{\"applicability\":\"发动机水冷却水道（循环回路端点）\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k11\",\"kind\":\"component\",\"label\":\"气缸盖水套\",\"source_note\":\"p38 小循环正文\"}",
+      "canonicalJson": "{\"applicability\":\"发动机水冷却水道（循环回路端点）\",\"attributes_json\":\"{\\\"source_note\\\": \\\"p38 小循环正文\\\"}\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k11\",\"kind\":\"component\",\"label\":\"气缸盖水套\"}",
       "domain": "",
       "kind": "component",
       "label": "气缸盖水套"
@@ -155,7 +155,7 @@
       "@type": "auto:Entity",
       "aliases": [],
       "applicability": "小循环回路",
-      "canonicalJson": "{\"applicability\":\"小循环回路\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k12\",\"kind\":\"component\",\"label\":\"旁通管\",\"source_note\":\"p38 小循环正文\"}",
+      "canonicalJson": "{\"applicability\":\"小循环回路\",\"attributes_json\":\"{\\\"source_note\\\": \\\"p38 小循环正文\\\"}\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k12\",\"kind\":\"component\",\"label\":\"旁通管\"}",
       "domain": "",
       "kind": "component",
       "label": "旁通管"
@@ -165,7 +165,7 @@
       "@type": "auto:Entity",
       "aliases": [],
       "applicability": "水冷却系循环路线之一",
-      "canonicalJson": "{\"applicability\":\"水冷却系循环路线之一\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k13\",\"kind\":\"process\",\"label\":\"大循环\",\"source_note\":\"p37 知识网络、p38 正文与比较表\"}",
+      "canonicalJson": "{\"applicability\":\"水冷却系循环路线之一\",\"attributes_json\":\"{\\\"source_note\\\": \\\"p37 知识网络、p38 正文与比较表\\\"}\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k13\",\"kind\":\"process\",\"label\":\"大循环\"}",
       "domain": "",
       "kind": "process",
       "label": "大循环"
@@ -175,7 +175,7 @@
       "@type": "auto:Entity",
       "aliases": [],
       "applicability": "水冷却系循环路线之一",
-      "canonicalJson": "{\"applicability\":\"水冷却系循环路线之一\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k14\",\"kind\":\"process\",\"label\":\"小循环\",\"source_note\":\"p37 知识网络、p38 正文与比较表\"}",
+      "canonicalJson": "{\"applicability\":\"水冷却系循环路线之一\",\"attributes_json\":\"{\\\"source_note\\\": \\\"p37 知识网络、p38 正文与比较表\\\"}\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k14\",\"kind\":\"process\",\"label\":\"小循环\"}",
       "domain": "",
       "kind": "process",
       "label": "小循环"
@@ -185,7 +185,7 @@
       "@type": "auto:Entity",
       "aliases": [],
       "applicability": "水冷却系循环路线之一",
-      "canonicalJson": "{\"applicability\":\"水冷却系循环路线之一\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k15\",\"kind\":\"process\",\"label\":\"混合循环\",\"source_note\":\"p37 知识网络、p38 正文与比较表\"}",
+      "canonicalJson": "{\"applicability\":\"水冷却系循环路线之一\",\"attributes_json\":\"{\\\"source_note\\\": \\\"p37 知识网络、p38 正文与比较表\\\"}\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k15\",\"kind\":\"process\",\"label\":\"混合循环\"}",
       "domain": "",
       "kind": "process",
       "label": "混合循环"
@@ -195,7 +195,7 @@
       "@type": "auto:Entity",
       "aliases": [],
       "applicability": "水冷却系组成子系统",
-      "canonicalJson": "{\"applicability\":\"水冷却系组成子系统\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k16\",\"kind\":\"subsystem\",\"label\":\"冷却强度调节装置\",\"source_note\":\"p37 知识网络\"}",
+      "canonicalJson": "{\"applicability\":\"水冷却系组成子系统\",\"attributes_json\":\"{\\\"source_note\\\": \\\"p37 知识网络\\\"}\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k16\",\"kind\":\"subsystem\",\"label\":\"冷却强度调节装置\"}",
       "domain": "",
       "kind": "subsystem",
       "label": "冷却强度调节装置"
@@ -205,7 +205,7 @@
       "@type": "auto:Entity",
       "aliases": [],
       "applicability": "水冷却系组成子系统",
-      "canonicalJson": "{\"applicability\":\"水冷却系组成子系统\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k17\",\"kind\":\"subsystem\",\"label\":\"水温显示装置\",\"source_note\":\"p37 知识网络\"}",
+      "canonicalJson": "{\"applicability\":\"水冷却系组成子系统\",\"attributes_json\":\"{\\\"source_note\\\": \\\"p37 知识网络\\\"}\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k17\",\"kind\":\"subsystem\",\"label\":\"水温显示装置\"}",
       "domain": "",
       "kind": "subsystem",
       "label": "水温显示装置"
@@ -215,7 +215,7 @@
       "@type": "auto:Entity",
       "aliases": [],
       "applicability": "水冷却系组成子系统",
-      "canonicalJson": "{\"applicability\":\"水冷却系组成子系统\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k18\",\"kind\":\"subsystem\",\"label\":\"冷却装置\",\"source_note\":\"p37 知识网络\"}",
+      "canonicalJson": "{\"applicability\":\"水冷却系组成子系统\",\"attributes_json\":\"{\\\"source_note\\\": \\\"p37 知识网络\\\"}\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k18\",\"kind\":\"subsystem\",\"label\":\"冷却装置\"}",
       "domain": "",
       "kind": "subsystem",
       "label": "冷却装置"
@@ -225,7 +225,7 @@
       "@type": "auto:Entity",
       "aliases": [],
       "applicability": "水冷却系主要零部件（教学目标列为重点掌握对象）",
-      "canonicalJson": "{\"applicability\":\"水冷却系主要零部件（教学目标列为重点掌握对象）\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k19\",\"kind\":\"component\",\"label\":\"膨胀水箱\",\"source_note\":\"p37 教学目标第 3 条\"}",
+      "canonicalJson": "{\"applicability\":\"水冷却系主要零部件（教学目标列为重点掌握对象）\",\"attributes_json\":\"{\\\"source_note\\\": \\\"p37 教学目标第 3 条\\\"}\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k19\",\"kind\":\"component\",\"label\":\"膨胀水箱\"}",
       "domain": "",
       "kind": "component",
       "label": "膨胀水箱"
@@ -235,7 +235,7 @@
       "@type": "auto:Entity",
       "aliases": [],
       "applicability": "冷却强度调节手段之一（改变通过散热器的空气流量）",
-      "canonicalJson": "{\"applicability\":\"冷却强度调节手段之一（改变通过散热器的空气流量）\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k20\",\"kind\":\"component\",\"label\":\"温控风扇离合器\",\"source_note\":\"p38 方法②\"}",
+      "canonicalJson": "{\"applicability\":\"冷却强度调节手段之一（改变通过散热器的空气流量）\",\"attributes_json\":\"{\\\"source_note\\\": \\\"p38 方法②\\\"}\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k20\",\"kind\":\"component\",\"label\":\"温控风扇离合器\"}",
       "domain": "",
       "kind": "component",
       "label": "温控风扇离合器"
@@ -245,7 +245,7 @@
       "@type": "auto:Entity",
       "aliases": [],
       "applicability": "冷却强度调节手段之一（改变通过散热器的空气流量）",
-      "canonicalJson": "{\"applicability\":\"冷却强度调节手段之一（改变通过散热器的空气流量）\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k21\",\"kind\":\"component\",\"label\":\"温控电风扇\",\"source_note\":\"p38 方法②\"}",
+      "canonicalJson": "{\"applicability\":\"冷却强度调节手段之一（改变通过散热器的空气流量）\",\"attributes_json\":\"{\\\"source_note\\\": \\\"p38 方法②\\\"}\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k21\",\"kind\":\"component\",\"label\":\"温控电风扇\"}",
       "domain": "",
       "kind": "component",
       "label": "温控电风扇"
@@ -255,7 +255,7 @@
       "@type": "auto:Entity",
       "aliases": [],
       "applicability": "散热器加液口盖（含压力阀组）",
-      "canonicalJson": "{\"applicability\":\"散热器加液口盖（含压力阀组）\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k22\",\"kind\":\"component\",\"label\":\"散热器盖\",\"source_note\":\"p38 强化训练填空题 2 题干\"}",
+      "canonicalJson": "{\"applicability\":\"散热器加液口盖（含压力阀组）\",\"attributes_json\":\"{\\\"source_note\\\": \\\"p38 强化训练填空题 2 题干\\\"}\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k22\",\"kind\":\"component\",\"label\":\"散热器盖\"}",
       "domain": "",
       "kind": "component",
       "label": "散热器盖"
@@ -265,7 +265,7 @@
       "@type": "auto:Entity",
       "aliases": [],
       "applicability": "散热器盖上的压力阀",
-      "canonicalJson": "{\"applicability\":\"散热器盖上的压力阀\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k23\",\"kind\":\"component\",\"label\":\"蒸气阀\",\"source_note\":\"p38 强化训练填空题 2 题干\"}",
+      "canonicalJson": "{\"applicability\":\"散热器盖上的压力阀\",\"attributes_json\":\"{\\\"source_note\\\": \\\"p38 强化训练填空题 2 题干\\\"}\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k23\",\"kind\":\"component\",\"label\":\"蒸气阀\"}",
       "domain": "",
       "kind": "component",
       "label": "蒸气阀"
@@ -275,7 +275,7 @@
       "@type": "auto:Entity",
       "aliases": [],
       "applicability": "本书研究对象；冷却系统的宿主",
-      "canonicalJson": "{\"applicability\":\"本书研究对象；冷却系统的宿主\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k24\",\"kind\":\"system\",\"label\":\"发动机\",\"source_note\":\"p37 章题『发动机冷却系统的构造与维修』\"}",
+      "canonicalJson": "{\"applicability\":\"本书研究对象；冷却系统的宿主\",\"attributes_json\":\"{\\\"source_note\\\": \\\"p37 章题『发动机冷却系统的构造与维修』\\\"}\",\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k24\",\"kind\":\"system\",\"label\":\"发动机\"}",
       "domain": "",
       "kind": "system",
       "label": "发动机"
@@ -655,7 +655,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"『有利的温度』为原书表述，本书本页未给出具体温度数值\",\"适用对象: 水冷发动机\"],\"counterexamples\":[],\"evidence_ids\":[\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p37:e4\"],\"id\":\"claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0017\",\"object_value\":\"冷却强度必须随发动机使用条件（转速、负荷、环境气温）经常改变而随之改变，才能保证发动机在有利的温度下工作\",\"predicate\":\"purpose\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"冷却强度调节的目的：发动机使用条件（转速、负荷、环境气温）经常改变，冷却强度必须随之改变，才能保证发动机在有利的温度下工作。\",\"subject_id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k16\",\"unknowns\":[\"具体最有利温度数值未在本页范围出现\"],\"value\":\"冷却强度必须随发动机使用条件（转速、负荷、环境气温）经常改变而随之改变，才能保证发动机在有利的温度下工作\"}",
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"『有利的温度』为原书表述，本书本页未给出具体温度数值\",\"适用对象: 水冷发动机\"],\"counterexamples\":[],\"evidence_ids\":[\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p37:e4\"],\"id\":\"claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0017\",\"predicate\":\"purpose\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"冷却强度调节的目的：发动机使用条件（转速、负荷、环境气温）经常改变，冷却强度必须随之改变，才能保证发动机在有利的温度下工作。\",\"subject_id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k16\",\"unknowns\":[\"具体最有利温度数值未在本页范围出现\"],\"value\":\"冷却强度必须随发动机使用条件（转速、负荷、环境气温）经常改变而随之改变，才能保证发动机在有利的温度下工作\"}",
       "conditions": [
         "『有利的温度』为原书表述，本书本页未给出具体温度数值",
         "适用对象: 水冷发动机"
@@ -681,7 +681,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 装有节温器的水冷发动机\"],\"counterexamples\":[],\"evidence_ids\":[\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p37:e4\"],\"id\":\"claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0018\",\"object_value\":\"根据冷却液的温度变化自动改变冷却水循环路线和流量，实现冷却强度自动调节\",\"predicate\":\"performs_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"冷却强度调节方法①：利用节温器根据冷却液的温度变化自动改变冷却水循环路线和流量，实现冷却强度自动调节。\",\"subject_id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k05\",\"unknowns\":[],\"value\":\"根据冷却液的温度变化自动改变冷却水循环路线和流量，实现冷却强度自动调节\"}",
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 装有节温器的水冷发动机\"],\"counterexamples\":[],\"evidence_ids\":[\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p37:e4\"],\"id\":\"claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0018\",\"predicate\":\"performs_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"冷却强度调节方法①：借助节温器，让它随冷却液温度的变化自行改变冷却水的循环路线与流量，冷却强度因此得到自动调节。\",\"subject_id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k05\",\"unknowns\":[],\"value\":\"冷却液的温度一有变化，冷却水的循环路线与流量便随之自行改变，冷却强度从而得到自动调节\"}",
       "conditions": [
         "适用对象: 装有节温器的水冷发动机"
       ],
@@ -693,18 +693,18 @@
       "predicate": "performs_function",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "冷却强度调节方法①：利用节温器根据冷却液的温度变化自动改变冷却水循环路线和流量，实现冷却强度自动调节。",
+      "statement": "冷却强度调节方法①：借助节温器，让它随冷却液温度的变化自行改变冷却水的循环路线与流量，冷却强度因此得到自动调节。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k05",
       "unknowns": [],
-      "value": "根据冷却液的温度变化自动改变冷却水循环路线和流量，实现冷却强度自动调节"
+      "value": "冷却液的温度一有变化，冷却水的循环路线与流量便随之自行改变，冷却强度从而得到自动调节"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0019",
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 装用百叶窗/风扇离合器/温控电风扇的车辆\"],\"counterexamples\":[],\"evidence_ids\":[\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p38:e1\"],\"id\":\"claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0019\",\"object_value\":\"利用百叶窗、温控风扇离合器、温控电风扇等改变通过散热器的空气流量来调节冷却强度\",\"predicate\":\"mechanism\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"冷却强度调节方法②：利用百叶窗、温控风扇离合器、温控电风扇等改变通过散热器的空气流量来调节（冷却强度）。\",\"subject_id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k16\",\"unknowns\":[],\"value\":\"利用百叶窗、温控风扇离合器、温控电风扇等改变通过散热器的空气流量来调节冷却强度\"}",
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 装用百叶窗/风扇离合器/温控电风扇的车辆\"],\"counterexamples\":[],\"evidence_ids\":[\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p38:e1\"],\"id\":\"claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0019\",\"predicate\":\"mechanism\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"冷却强度调节方法②：靠百叶窗、温控风扇离合器以及温控电风扇等装置，改变流过散热器的空气量，从而调节冷却强度。\",\"subject_id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k16\",\"unknowns\":[],\"value\":\"靠百叶窗、温控风扇离合器以及温控电风扇等装置，改变流过散热器的空气量，从而调节冷却强度\"}",
       "conditions": [
         "适用对象: 装用百叶窗/风扇离合器/温控电风扇的车辆"
       ],
@@ -716,18 +716,18 @@
       "predicate": "mechanism",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "冷却强度调节方法②：利用百叶窗、温控风扇离合器、温控电风扇等改变通过散热器的空气流量来调节（冷却强度）。",
+      "statement": "冷却强度调节方法②：靠百叶窗、温控风扇离合器以及温控电风扇等装置，改变流过散热器的空气量，从而调节冷却强度。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k16",
       "unknowns": [],
-      "value": "利用百叶窗、温控风扇离合器、温控电风扇等改变通过散热器的空气流量来调节冷却强度"
+      "value": "靠百叶窗、温控风扇离合器以及温控电风扇等装置，改变流过散热器的空气量，从而调节冷却强度"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0020",
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 装有节温器的水冷发动机\"],\"counterexamples\":[],\"evidence_ids\":[\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p38:e2\"],\"id\":\"claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0020\",\"object_value\":\"根据冷却系水温度变化控制冷却水的循环路线（大循环、小循环、混合循环）及流量，保证发动机在最适宜温度下工作\",\"predicate\":\"performs_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"节温器是冷却强度调节装置之一，主要作用是根据冷却系水温度变化控制冷却水的循环路线（大循环、小循环、混合循环）及流量，保证发动机在最适宜温度下工作。\",\"subject_id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k05\",\"unknowns\":[],\"value\":\"根据冷却系水温度变化控制冷却水的循环路线（大循环、小循环、混合循环）及流量，保证发动机在最适宜温度下工作\"}",
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 装有节温器的水冷发动机\"],\"counterexamples\":[],\"evidence_ids\":[\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p38:e2\"],\"id\":\"claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0020\",\"predicate\":\"performs_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"节温器属于冷却强度调节装置，它主要依照冷却系水温的高低来改变冷却水走哪条循环路线（大、小、混合三种循环）以及流量多少，使发动机能在最合适的温度下运转。\",\"subject_id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k05\",\"unknowns\":[],\"value\":\"依照冷却系水温的高低来改变冷却水走哪条循环路线（大、小、混合三种循环）以及流量多少，使发动机能在最合适的温度下运转\"}",
       "conditions": [
         "适用对象: 装有节温器的水冷发动机"
       ],
@@ -739,18 +739,18 @@
       "predicate": "performs_function",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "节温器是冷却强度调节装置之一，主要作用是根据冷却系水温度变化控制冷却水的循环路线（大循环、小循环、混合循环）及流量，保证发动机在最适宜温度下工作。",
+      "statement": "节温器属于冷却强度调节装置，它主要依照冷却系水温的高低来改变冷却水走哪条循环路线（大、小、混合三种循环）以及流量多少，使发动机能在最合适的温度下运转。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k05",
       "unknowns": [],
-      "value": "根据冷却系水温度变化控制冷却水的循环路线（大循环、小循环、混合循环）及流量，保证发动机在最适宜温度下工作"
+      "value": "依照冷却系水温的高低来改变冷却水走哪条循环路线（大、小、混合三种循环）以及流量多少，使发动机能在最合适的温度下运转"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0021",
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"触发条件：发动机水温高于 80℃（原书数值，带条件）\",\"适用对象: 本书所述水冷却系统\"],\"counterexamples\":[],\"evidence_ids\":[\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p38:e3\"],\"id\":\"claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0021\",\"object_value\":\"发动机水温高于 80℃ 时节温器主阀门打开、副阀门关闭；冷却水全部由主阀座处进入散热器散热，水温迅速下降后再由水泵送入气缸体水套；这种循环方式叫大循环\",\"predicate\":\"definition\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"大循环：当发动机水温高于 80℃ 时，节温器主阀门打开、副阀门关闭，冷却水全部由主阀座处进入散热器散热，水温迅速下降，然后再由水泵送入气缸体水套。\",\"subject_id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k13\",\"unknowns\":[],\"value\":\"发动机水温高于 80℃ 时节温器主阀门打开、副阀门关闭；冷却水全部由主阀座处进入散热器散热，水温迅速下降后再由水泵送入气缸体水套；这种循环方式叫大循环\"}",
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"触发条件：发动机水温高于 80℃（原书数值，带条件）\",\"适用对象: 本书所述水冷却系统\"],\"counterexamples\":[],\"evidence_ids\":[\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p38:e3\"],\"id\":\"claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0021\",\"predicate\":\"definition\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"大循环：当发动机水温高于 80℃ 时，节温器主阀门打开、副阀门关闭，冷却水全部由主阀座处进入散热器散热，水温迅速下降，然后再由水泵送入气缸体水套。\",\"subject_id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k13\",\"unknowns\":[],\"value\":\"发动机水温高于 80℃ 时节温器主阀门打开、副阀门关闭；冷却水全部由主阀座处进入散热器散热，水温迅速下降后再由水泵送入气缸体水套；这种循环方式叫大循环\"}",
       "conditions": [
         "触发条件：发动机水温高于 80℃（原书数值，带条件）",
         "适用对象: 本书所述水冷却系统"
@@ -774,7 +774,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"触发条件：发动机水温低于 70℃（原书数值，带条件）\",\"适用对象: 本书所述水冷却系统\"],\"counterexamples\":[],\"evidence_ids\":[\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p38:e4\"],\"id\":\"claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0022\",\"object_value\":\"发动机水温低于 70℃ 时节温器主阀门关闭、副阀门打开；气缸盖到散热器冷却水道被切断；冷却水由气缸盖水套流出，经节温器副阀座、旁通管进入水泵，并经水泵进入气缸体水套；冷却水不经散热器散热，使发动机温度迅速提高；这种循环方式叫小循环\",\"predicate\":\"definition\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"小循环：当发动机水温低于 70℃ 时，节温器主阀门关闭、副阀门打开，气缸盖到散热器冷却水道被切断；冷却水由气缸盖水套流出，经节温器副阀座、旁通管进入水泵，并经水泵进入气缸体水套；因不经散热器散热，发动机温度迅速提高。\",\"subject_id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k14\",\"unknowns\":[],\"value\":\"发动机水温低于 70℃ 时节温器主阀门关闭、副阀门打开；气缸盖到散热器冷却水道被切断；冷却水由气缸盖水套流出，经节温器副阀座、旁通管进入水泵，并经水泵进入气缸体水套；冷却水不经散热器散热，使发动机温度迅速提高；这种循环方式叫小循环\"}",
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"触发条件：发动机水温低于 70℃（原书数值，带条件）\",\"适用对象: 本书所述水冷却系统\"],\"counterexamples\":[],\"evidence_ids\":[\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p38:e4\"],\"id\":\"claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0022\",\"predicate\":\"definition\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"小循环：当发动机水温低于 70℃ 时，节温器主阀门关闭、副阀门打开，气缸盖到散热器冷却水道被切断；冷却水由气缸盖水套流出，经节温器副阀座、旁通管进入水泵，并经水泵进入气缸体水套；因不经散热器散热，发动机温度迅速提高。\",\"subject_id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k14\",\"unknowns\":[],\"value\":\"发动机水温低于 70℃ 时节温器主阀门关闭、副阀门打开；气缸盖到散热器冷却水道被切断；冷却水由气缸盖水套流出，经节温器副阀座、旁通管进入水泵，并经水泵进入气缸体水套；冷却水不经散热器散热，使发动机温度迅速提高；这种循环方式叫小循环\"}",
       "conditions": [
         "触发条件：发动机水温低于 70℃（原书数值，带条件）",
         "适用对象: 本书所述水冷却系统"
@@ -798,7 +798,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"触发条件：水温在 70-80℃ 之间（原书数值区间，带条件）\",\"适用对象: 本书所述水冷却系统\"],\"counterexamples\":[],\"evidence_ids\":[\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p38:e5\"],\"id\":\"claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0023\",\"object_value\":\"水温在 70-80℃ 之间时节温器主、副阀门都处于部分开启状态；此时大、小循环都存在，只有部分冷却水流经散热器进行散热\",\"predicate\":\"definition\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"混合循环：当水温在 70-80℃ 之间时，节温器主、副阀门都处于部分开启状态，此时大、小循环都存在，只有部分冷却水流经散热器进行散热。\",\"subject_id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k15\",\"unknowns\":[],\"value\":\"水温在 70-80℃ 之间时节温器主、副阀门都处于部分开启状态；此时大、小循环都存在，只有部分冷却水流经散热器进行散热\"}",
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"触发条件：水温在 70-80℃ 之间（原书数值区间，带条件）\",\"适用对象: 本书所述水冷却系统\"],\"counterexamples\":[],\"evidence_ids\":[\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p38:e5\"],\"id\":\"claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0023\",\"predicate\":\"definition\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"混合循环出现在 70-80℃ 的水温区间：这时节温器的主阀门和副阀门均处于部分开启的状态，大循环与小循环同时进行，但仅有部分冷却水去散热器散热。\",\"subject_id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k15\",\"unknowns\":[],\"value\":\"水温处于 70-80℃ 区间时，节温器的主、副阀门均部分开启；大循环与小循环同时存在，但仅有部分冷却水去散热器散热\"}",
       "conditions": [
         "触发条件：水温在 70-80℃ 之间（原书数值区间，带条件）",
         "适用对象: 本书所述水冷却系统"
@@ -811,18 +811,18 @@
       "predicate": "definition",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "混合循环：当水温在 70-80℃ 之间时，节温器主、副阀门都处于部分开启状态，此时大、小循环都存在，只有部分冷却水流经散热器进行散热。",
+      "statement": "混合循环出现在 70-80℃ 的水温区间：这时节温器的主阀门和副阀门均处于部分开启的状态，大循环与小循环同时进行，但仅有部分冷却水去散热器散热。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k15",
       "unknowns": [],
-      "value": "水温在 70-80℃ 之间时节温器主、副阀门都处于部分开启状态；此时大、小循环都存在，只有部分冷却水流经散热器进行散热"
+      "value": "水温处于 70-80℃ 区间时，节温器的主、副阀门均部分开启；大循环与小循环同时存在，但仅有部分冷却水去散热器散热"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0024",
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"控制温度 >80℃（表内原书数值，带条件）\",\"适用对象: 本书所述水冷却系统\"],\"counterexamples\":[],\"evidence_ids\":[\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p38:e6\"],\"id\":\"claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0024\",\"object_value\":\"控制部件=节温器；控制温度>80℃；节温器工作状态=主阀门打开、副阀门关闭；冷却水循环路线=全部流经散热器\",\"predicate\":\"controlled_state\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"大、小、混合循环比较表·大循环行：控制部件为节温器，控制温度 >80℃，节温器主阀门打开副阀门关闭，冷却水全部流经散热器。\",\"subject_id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k13\",\"unknowns\":[],\"value\":\"控制部件=节温器；控制温度>80℃；节温器工作状态=主阀门打开、副阀门关闭；冷却水循环路线=全部流经散热器\"}",
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"控制温度 >80℃（表内原书数值，带条件）\",\"适用对象: 本书所述水冷却系统\"],\"counterexamples\":[],\"evidence_ids\":[\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p38:e6\"],\"id\":\"claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0024\",\"predicate\":\"controlled_state\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"大、小、混合循环比较表·大循环行：控制部件为节温器，控制温度 >80℃，节温器主阀门打开副阀门关闭，冷却水全部流经散热器。\",\"subject_id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k13\",\"unknowns\":[],\"value\":\"控制部件=节温器；控制温度>80℃；节温器工作状态=主阀门打开、副阀门关闭；冷却水循环路线=全部流经散热器\"}",
       "conditions": [
         "控制温度 >80℃（表内原书数值，带条件）",
         "适用对象: 本书所述水冷却系统"
@@ -846,7 +846,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"控制温度 <70℃（表内原书数值，带条件）\",\"适用对象: 本书所述水冷却系统\"],\"counterexamples\":[],\"evidence_ids\":[\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p38:e6\"],\"id\":\"claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0025\",\"object_value\":\"控制部件=节温器；控制温度<70℃；节温器工作状态=主阀门关闭、副阀门打开；冷却水循环路线=不经散热器\",\"predicate\":\"controlled_state\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"大、小、混合循环比较表·小循环行：控制部件为节温器，控制温度 <70℃，节温器主阀门关闭副阀门打开，冷却水不经散热器。\",\"subject_id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k14\",\"unknowns\":[],\"value\":\"控制部件=节温器；控制温度<70℃；节温器工作状态=主阀门关闭、副阀门打开；冷却水循环路线=不经散热器\"}",
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"控制温度 <70℃（表内原书数值，带条件）\",\"适用对象: 本书所述水冷却系统\"],\"counterexamples\":[],\"evidence_ids\":[\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p38:e6\"],\"id\":\"claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0025\",\"predicate\":\"controlled_state\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"大、小、混合循环比较表·小循环行：控制部件为节温器，控制温度 <70℃，节温器主阀门关闭副阀门打开，冷却水不经散热器。\",\"subject_id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k14\",\"unknowns\":[],\"value\":\"控制部件=节温器；控制温度<70℃；节温器工作状态=主阀门关闭、副阀门打开；冷却水循环路线=不经散热器\"}",
       "conditions": [
         "控制温度 <70℃（表内原书数值，带条件）",
         "适用对象: 本书所述水冷却系统"
@@ -870,7 +870,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"控制温度 70-80℃（表内原书数值区间，带条件）\",\"适用对象: 本书所述水冷却系统\"],\"counterexamples\":[],\"evidence_ids\":[\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p38:e6\"],\"id\":\"claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0026\",\"object_value\":\"控制部件=节温器；控制温度 70-80℃；节温器工作状态=主、副阀门都处于部分开启；冷却水循环路线=部分冷却水经散热器\",\"predicate\":\"controlled_state\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"大、小、混合循环比较表·混合循环行：控制部件为节温器，控制温度 70-80℃，节温器主、副阀门都处于部分开启，部分冷却水经散热器。\",\"subject_id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k15\",\"unknowns\":[],\"value\":\"控制部件=节温器；控制温度 70-80℃；节温器工作状态=主、副阀门都处于部分开启；冷却水循环路线=部分冷却水经散热器\"}",
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"控制温度 70-80℃（表内原书数值区间，带条件）\",\"适用对象: 本书所述水冷却系统\"],\"counterexamples\":[],\"evidence_ids\":[\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p38:e6\"],\"id\":\"claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0026\",\"predicate\":\"controlled_state\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"大、小、混合循环比较表·混合循环行：控制部件为节温器，控制温度 70-80℃，节温器主、副阀门都处于部分开启，部分冷却水经散热器。\",\"subject_id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k15\",\"unknowns\":[],\"value\":\"控制部件=节温器；控制温度 70-80℃；节温器工作状态=主、副阀门都处于部分开启；冷却水循环路线=部分冷却水经散热器\"}",
       "conditions": [
         "控制温度 70-80℃（表内原书数值区间，带条件）",
         "适用对象: 本书所述水冷却系统"
@@ -894,7 +894,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"数值 0.126 MPa 为蒸气阀开启压力的下限判据，低于该值时更换散热器盖\",\"该语句出现于强化训练填空题第 2 题题干（印刷页 33），非正文段落；题干中『蒸气阀应在压力___MPa 时打开』的额定开启压力数值留空，本页范围未给出\",\"适用对象: 书中语境为散热器盖蒸气阀开启压力检验判据\"],\"counterexamples\":[],\"evidence_ids\":[\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p38:e8\"],\"id\":\"claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0027\",\"object_value\":\"开启压力低于 0.126 MPa 时应更换散热器盖\",\"predicate\":\"replacement_criterion\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"散热器盖蒸气阀开启压力低于 0.126 MPa 时，应更换散热器盖（散热器盖上设有蒸气阀，蒸气阀在规定压力时打开）。\",\"subject_id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k23\",\"unknowns\":[\"蒸气阀额定开启压力数值（题干留空未给）\",\"0.126 MPa 判据是否普适于所有车型未在书页说明\"],\"value\":\"开启压力低于 0.126 MPa 时应更换散热器盖\"}",
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"数值 0.126 MPa 为蒸气阀开启压力的下限判据，低于该值时更换散热器盖\",\"该语句出现于强化训练填空题第 2 题题干（印刷页 33），非正文段落；题干中『蒸气阀应在压力___MPa 时打开』的额定开启压力数值留空，本页范围未给出\",\"适用对象: 书中语境为散热器盖蒸气阀开启压力检验判据\"],\"counterexamples\":[],\"evidence_ids\":[\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p38:e8\"],\"id\":\"claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0027\",\"predicate\":\"replacement_criterion\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"散热器盖蒸气阀开启压力低于 0.126 MPa 时，应更换散热器盖（散热器盖上设有蒸气阀，蒸气阀在规定压力时打开）。\",\"subject_id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k23\",\"unknowns\":[\"蒸气阀额定开启压力数值（题干留空未给）\",\"0.126 MPa 判据是否普适于所有车型未在书页说明\"],\"value\":\"开启压力低于 0.126 MPa 时应更换散热器盖\"}",
       "conditions": [
         "数值 0.126 MPa 为蒸气阀开启压力的下限判据，低于该值时更换散热器盖",
         "该语句出现于强化训练填空题第 2 题题干（印刷页 33），非正文段落；题干中『蒸气阀应在压力___MPa 时打开』的额定开启压力数值留空，本页范围未给出",
@@ -922,7 +922,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"『主要零部件』身份来自教学目标第 3 条表述（教学体例语境）\",\"适用对象: 本书所述水冷却系统\"],\"counterexamples\":[],\"evidence_ids\":[\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p37:e2\"],\"id\":\"claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0028\",\"object_id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k19\",\"predicate\":\"has_component\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"水冷却系主要零部件包括膨胀水箱；教学目标要求重点掌握水泵、散热器、膨胀水箱、节温器等构造及工作原理。\",\"subject_id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k01\",\"unknowns\":[\"膨胀水箱的构造与功用正文未在本页范围出现（教学目标仅列为重点掌握对象）\"]}",
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"『主要零部件』身份来自教学目标第 3 条表述（教学体例语境）\",\"适用对象: 本书所述水冷却系统\"],\"counterexamples\":[],\"evidence_ids\":[\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p37:e2\"],\"id\":\"claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0028\",\"object_id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k19\",\"predicate\":\"has_component\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"膨胀水箱属于水冷却系的主要零部件之一；教学目标中列为重点掌握的是水泵、散热器、节温器以及膨胀水箱等部件的构造和工作原理。\",\"subject_id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k01\",\"unknowns\":[\"膨胀水箱的构造与功用正文未在本页范围出现（教学目标仅列为重点掌握对象）\"]}",
       "conditions": [
         "『主要零部件』身份来自教学目标第 3 条表述（教学体例语境）",
         "适用对象: 本书所述水冷却系统"
@@ -936,7 +936,7 @@
       "predicate": "has_component",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "水冷却系主要零部件包括膨胀水箱；教学目标要求重点掌握水泵、散热器、膨胀水箱、节温器等构造及工作原理。",
+      "statement": "膨胀水箱属于水冷却系的主要零部件之一；教学目标中列为重点掌握的是水泵、散热器、节温器以及膨胀水箱等部件的构造和工作原理。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k01",
       "unknowns": [
@@ -978,11 +978,11 @@
       "@type": "auto:Evidence",
       "assetId": null,
       "bookRef": "https://example.org/automotive-books-kg/book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1",
-      "canonicalJson": "{\"asset_id\":null,\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p37:e2\",\"locator\":\"『教学目标』1-3 条\",\"observation_summary\":\"教学目标要求掌握水冷却系组成、三种循环路线，并重点掌握水泵、散热器、膨胀水箱、节温器等构造及工作原理，为教学体例元信息。\",\"pdf_page_index\":37,\"printed_page_label\":\"32\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c04\",\"source_book_id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "canonicalJson": "{\"asset_id\":null,\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p37:e2\",\"locator\":\"『教学目标』1-3 条\",\"observation_summary\":\"该页教学目标（属教材体例信息）：要求掌握水冷却系的组成和三种循环路线，并把水泵、散热器、节温器以及膨胀水箱等部件的构造与工作原理列为重点。\",\"pdf_page_index\":37,\"printed_page_label\":\"32\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c04\",\"source_book_id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
       "externalURL": null,
       "externalVersion": null,
       "locator": "『教学目标』1-3 条",
-      "observationSummary": "教学目标要求掌握水冷却系组成、三种循环路线，并重点掌握水泵、散热器、膨胀水箱、节温器等构造及工作原理，为教学体例元信息。",
+      "observationSummary": "该页教学目标（属教材体例信息）：要求掌握水冷却系的组成和三种循环路线，并把水泵、散热器、节温器以及膨胀水箱等部件的构造与工作原理列为重点。",
       "pdfPageIndex": 37,
       "printedPageLabel": "32",
       "sectionId": "c04",
@@ -1023,11 +1023,11 @@
       "@type": "auto:Evidence",
       "assetId": null,
       "bookRef": "https://example.org/automotive-books-kg/book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1",
-      "canonicalJson": "{\"asset_id\":null,\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p38:e1\",\"locator\":\"页首续『要点点击』1.(2)②\",\"observation_summary\":\"冷却强度调节方法②为利用百叶窗、温控风扇离合器、温控电风扇等改变通过散热器的空气流量。\",\"pdf_page_index\":38,\"printed_page_label\":\"33\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c04\",\"source_book_id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "canonicalJson": "{\"asset_id\":null,\"id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p38:e1\",\"locator\":\"页首续『要点点击』1.(2)②\",\"observation_summary\":\"教材给出的第二种冷却强度调节办法：用百叶窗、温控风扇离合器以及温控电风扇等来改变流经散热器的空气量。\",\"pdf_page_index\":38,\"printed_page_label\":\"33\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c04\",\"source_book_id\":\"book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
       "externalURL": null,
       "externalVersion": null,
       "locator": "页首续『要点点击』1.(2)②",
-      "observationSummary": "冷却强度调节方法②为利用百叶窗、温控风扇离合器、温控电风扇等改变通过散热器的空气流量。",
+      "observationSummary": "教材给出的第二种冷却强度调节办法：用百叶窗、温控风扇离合器以及温控电风扇等来改变流经散热器的空气量。",
       "pdfPageIndex": 38,
       "printedPageLabel": "33",
       "sectionId": "c04",

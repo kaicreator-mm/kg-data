@@ -123,3 +123,4 @@
 - Remaining pages are PENDING (not silently skipped); completion requires full-page accounting per SKILL section 5.
 - 扫描件无文字层：全部内容来自视觉识读，模糊字段已列 unreadable_fields
 - 前言页 pdf2 未读取（PENDING）
+- RIGHTS GATE NOT_RUN: this book must not be published until the gate passes (None fields with >= 25 identical characters; corpus: no text corpus (scanned book without markdown layer)).

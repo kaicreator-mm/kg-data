@@ -16,3 +16,4 @@
 - Remaining pages are PENDING (not silently skipped); completion requires full-page accounting per SKILL section 5.
 - 跨页连接与过小字号端子按任务约定保留 PARTIAL_UNCONFIRMED，不做诊断结论
 - 元件位置图 OCR 识别受限部分列入 unreadable_regions
+- RIGHTS GATE PASS: no published text field shares >= 25 identical characters with the book text (66 fields checked against markdown (OCR, approximate)).

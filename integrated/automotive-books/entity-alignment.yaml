@@ -1,5 +1,5 @@
 policy: equal normalized label+kind across books -> SAME_AS_CANDIDATE only; no auto same_as_verified; vehicle/transmission-variant merging forbidden without review
-candidates_total: 29
+candidates_total: 33
 candidates:
 - label_normalized: 传统点火系统
   kind: system
@@ -36,6 +36,13 @@ candidates:
   - book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k01
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
+- label_normalized: 发电机
+  kind: component
+  candidate_entity_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k31
+  - book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k16
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
 - label_normalized: 喷油器
   kind: component
   candidate_entity_ids:
@@ -64,6 +71,13 @@ candidates:
   candidate_entity_ids:
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k05
   - book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ent:k22
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
+- label_normalized: 散热器
+  kind: component
+  candidate_entity_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k61
+  - book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k03
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: 曲轴
@@ -98,7 +112,15 @@ candidates:
   kind: component
   candidate_entity_ids:
   - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k60
+  - book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k02
   - book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k19
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
+- label_normalized: 水温感应塞
+  kind: component
+  candidate_entity_ids:
+  - book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k09
+  - book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k11
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: 汽车电气设备
@@ -165,6 +187,13 @@ candidates:
   - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k04
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
+- label_normalized: 节温器
+  kind: component
+  candidate_entity_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k62
+  - book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k05
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
 - label_normalized: 蓄电池
   kind: component
   candidate_entity_ids:
@@ -172,6 +201,7 @@ candidates:
   - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k05
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k19
   - book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k39
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k32
   - book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ent:k11
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity

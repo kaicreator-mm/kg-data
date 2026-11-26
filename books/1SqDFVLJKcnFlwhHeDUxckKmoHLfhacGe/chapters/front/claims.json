@@ -1,345 +1,7 @@
 {
  "book_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe",
  "chapter_id": "front",
- "source_hash": "80239a3b",
- "claims": [
-  {
-   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0001",
-   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k01",
-   "object_id": null,
-   "value": "驾驶人的责任和收获（繁体原文：駕駛人的責任和收穫）",
-   "statement": "第3页页首章题为『驾驶人的责任和收获』，是本章乃至开篇部分的总标题。",
-   "source_kind": "BOOK_BODY_DIRECT",
-   "evidence_ids": [
-    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e2"
-   ],
-   "qualification_status": "EXTRACTED_UNCHECKED"
-  },
-  {
-   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0002",
-   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k01",
-   "object_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k02",
-   "value": null,
-   "statement": "章首关系图把一组『正确××』驾驶操作盒（可确读者：正确起步、正确行驶；其余为检查、保养类小盒）画成从驾驶人照片引出的途径，表示履行驾驶人责任要靠这些正确操作。",
-   "source_kind": "BOOK_FIGURE_DIRECT",
-   "evidence_ids": [
-    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e1"
-   ],
-   "qualification_status": "EXTRACTED_UNCHECKED",
-   "conditions": "1980s 驾驶经验书经验表述"
-  },
-  {
-   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0003",
-   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k02",
-   "object_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k03",
-   "value": null,
-   "statement": "关系图中正确操作左路汇入『预防半路抛锚』，即坚持正确操作可预防车辆半路抛锚。",
-   "source_kind": "BOOK_FIGURE_DIRECT",
-   "evidence_ids": [
-    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e1"
-   ],
-   "qualification_status": "EXTRACTED_UNCHECKED",
-   "conditions": "1980s 驾驶经验书经验表述"
-  },
-  {
-   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0004",
-   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k02",
-   "object_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k04",
-   "value": null,
-   "statement": "关系图中正确操作右路汇入『延长车辆寿命』，即坚持正确操作可延长车辆使用寿命。",
-   "source_kind": "BOOK_FIGURE_DIRECT",
-   "evidence_ids": [
-    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e1"
-   ],
-   "qualification_status": "EXTRACTED_UNCHECKED",
-   "conditions": "1980s 驾驶经验书经验表述"
-  },
-  {
-   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0005",
-   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k03",
-   "object_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k05",
-   "value": null,
-   "statement": "关系图中『预防半路抛锚』向下汇入『车辆保持效率增进／保养成本减低』。",
-   "source_kind": "BOOK_FIGURE_DIRECT",
-   "evidence_ids": [
-    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e1"
-   ],
-   "qualification_status": "EXTRACTED_UNCHECKED",
-   "conditions": "1980s 驾驶经验书经验表述"
-  },
-  {
-   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0006",
-   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k04",
-   "object_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k05",
-   "value": null,
-   "statement": "关系图中『延长车辆寿命』向下汇入『车辆保持效率增进／保养成本减低』。",
-   "source_kind": "BOOK_FIGURE_DIRECT",
-   "evidence_ids": [
-    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e1"
-   ],
-   "qualification_status": "EXTRACTED_UNCHECKED",
-   "conditions": "1980s 驾驶经验书经验表述"
-  },
-  {
-   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0007",
-   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k05",
-   "object_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k06",
-   "value": null,
-   "statement": "关系图底部把『车辆保持效率增进／保养成本减低』进一步归结为『利于国家』。",
-   "source_kind": "BOOK_FIGURE_DIRECT",
-   "evidence_ids": [
-    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e1"
-   ],
-   "qualification_status": "EXTRACTED_UNCHECKED",
-   "conditions": "1980s 驾驶经验书经验表述"
-  },
-  {
-   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0008",
-   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k05",
-   "object_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k07",
-   "value": null,
-   "statement": "关系图底部把『车辆保持效率增进／保养成本减低』进一步归结为『利于自身』。",
-   "source_kind": "BOOK_FIGURE_DIRECT",
-   "evidence_ids": [
-    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e1"
-   ],
-   "qualification_status": "EXTRACTED_UNCHECKED",
-   "conditions": "1980s 驾驶经验书经验表述"
-  },
-  {
-   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0009",
-   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k05",
-   "object_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k08",
-   "value": null,
-   "statement": "关系图底部把『车辆保持效率增进／保养成本减低』进一步归结为『利于公司』。",
-   "source_kind": "BOOK_FIGURE_DIRECT",
-   "evidence_ids": [
-    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e1"
-   ],
-   "qualification_status": "EXTRACTED_UNCHECKED",
-   "conditions": "1980s 驾驶经验书经验表述"
-  },
-  {
-   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0010",
-   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
-   "object_id": null,
-   "value": "駕駛十病（驾驶十病）",
-   "statement": "第4页章题为『駕駛十病』，导语号召读者给自身驾驶表现打分自测。",
-   "source_kind": "BOOK_BODY_DIRECT",
-   "evidence_ids": [
-    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e1"
-   ],
-   "qualification_status": "EXTRACTED_UNCHECKED"
-  },
-  {
-   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0011",
-   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
-   "object_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k10",
-   "value": "计分 20",
-   "statement": "十病第一项为『不守交通規則』（不守交通规则），计分栏标 20，是十项中分值最高者。",
-   "source_kind": "BOOK_TABLE_DIRECT",
-   "evidence_ids": [
-    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2"
-   ],
-   "qualification_status": "EXTRACTED_UNCHECKED",
-   "conditions": "1980s 驾驶经验书经验表述",
-   "unknowns": [
-    "HISTORICAL_SCOPE: 该计分为本书作者自拟自测标准，非现行交通法规或当代记分制度"
-   ]
-  },
-  {
-   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0012",
-   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
-   "object_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k11",
-   "value": "计分 15",
-   "statement": "十病第二项为『駕駛技能不夠』（驾驶技能不够），计分栏标 15。",
-   "source_kind": "BOOK_TABLE_DIRECT",
-   "evidence_ids": [
-    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2"
-   ],
-   "qualification_status": "EXTRACTED_UNCHECKED",
-   "conditions": "1980s 驾驶经验书经验表述",
-   "unknowns": [
-    "HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规"
-   ]
-  },
-  {
-   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0013",
-   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
-   "object_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k12",
-   "value": "计分 15",
-   "statement": "十病第三项为『駕駛速度過快』（驾驶速度过快），计分栏标 15。",
-   "source_kind": "BOOK_TABLE_DIRECT",
-   "evidence_ids": [
-    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2"
-   ],
-   "qualification_status": "EXTRACTED_UNCHECKED",
-   "conditions": "1980s 驾驶经验书经验表述",
-   "unknowns": [
-    "HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规"
-   ]
-  },
-  {
-   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0014",
-   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
-   "object_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k13",
-   "value": "计分 15",
-   "statement": "十病第四项为『全神不能貫注』（驾驶时全神不能贯注），计分栏标 15。",
-   "source_kind": "BOOK_TABLE_DIRECT",
-   "evidence_ids": [
-    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2"
-   ],
-   "qualification_status": "EXTRACTED_UNCHECKED",
-   "conditions": "1980s 驾驶经验书经验表述",
-   "unknowns": [
-    "HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规"
-   ]
-  },
-  {
-   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0015",
-   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
-   "object_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k14",
-   "value": "计分 10",
-   "statement": "十病第五项为『不知保養車輛』（不知保养车辆），计分栏标 10。",
-   "source_kind": "BOOK_TABLE_DIRECT",
-   "evidence_ids": [
-    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2"
-   ],
-   "qualification_status": "EXTRACTED_UNCHECKED",
-   "conditions": "1980s 驾驶经验书经验表述",
-   "unknowns": [
-    "HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规"
-   ]
-  },
-  {
-   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0016",
-   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
-   "object_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k15",
-   "value": "计分 5",
-   "statement": "十病第六项为『錯用手勢號誌』（错用手势号志），计分栏标 5。",
-   "source_kind": "BOOK_TABLE_DIRECT",
-   "evidence_ids": [
-    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2"
-   ],
-   "qualification_status": "EXTRACTED_UNCHECKED",
-   "conditions": "1980s 驾驶经验书经验表述",
-   "unknowns": [
-    "HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规"
-   ]
-  },
-  {
-   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0017",
-   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
-   "object_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k16",
-   "value": "计分 5",
-   "statement": "十病第七项为『不解預防駕駛』（不懂预防性驾驶），计分栏标 5。",
-   "source_kind": "BOOK_TABLE_DIRECT",
-   "evidence_ids": [
-    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2"
-   ],
-   "qualification_status": "EXTRACTED_UNCHECKED",
-   "conditions": "1980s 驾驶经验书经验表述",
-   "unknowns": [
-    "HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规"
-   ]
-  },
-  {
-   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0018",
-   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
-   "object_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k17",
-   "value": "计分 5",
-   "statement": "十病第八项为『駕駛禮貌欠缺』（驾驶礼貌欠缺），计分栏标 5。",
-   "source_kind": "BOOK_TABLE_DIRECT",
-   "evidence_ids": [
-    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2"
-   ],
-   "qualification_status": "EXTRACTED_UNCHECKED",
-   "conditions": "1980s 驾驶经验书经验表述",
-   "unknowns": [
-    "HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规"
-   ]
-  },
-  {
-   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0019",
-   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
-   "object_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k18",
-   "value": "计分 5",
-   "statement": "十病第九项为『頭燈使用惡劣』（头灯使用恶劣），计分栏标 5。",
-   "source_kind": "BOOK_TABLE_DIRECT",
-   "evidence_ids": [
-    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2"
-   ],
-   "qualification_status": "EXTRACTED_UNCHECKED",
-   "conditions": "1980s 驾驶经验书经验表述",
-   "unknowns": [
-    "HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规"
-   ]
-  },
-  {
-   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0020",
-   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
-   "object_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k19",
-   "value": "计分 5",
-   "statement": "十病第十项为『習於濫按喇叭』（习于滥按喇叭），计分栏标 5。",
-   "source_kind": "BOOK_TABLE_DIRECT",
-   "evidence_ids": [
-    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2"
-   ],
-   "qualification_status": "EXTRACTED_UNCHECKED",
-   "conditions": "1980s 驾驶经验书经验表述",
-   "unknowns": [
-    "HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规"
-   ]
-  },
-  {
-   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0021",
-   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
-   "object_id": null,
-   "value": "满分 100；应扣总分与应得分数由读者自填（应得分数 = 100 − 应扣总分）",
-   "statement": "十病表为满分 100 分的自测记分：表尾列『滿分……100』『應扣總分……（ ）』『應得分數……（ ）』，扣分栏全部留给读者按自身情况填写。",
-   "source_kind": "BOOK_TABLE_DIRECT",
-   "evidence_ids": [
-    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2"
-   ],
-   "qualification_status": "EXTRACTED_UNCHECKED",
-   "conditions": "1980s 驾驶经验书经验表述",
-   "unknowns": [
-    "HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规"
-   ]
-  },
-  {
-   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0022",
-   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
-   "object_id": null,
-   "value": "甲等——90以上；乙等——75以上；丙等——65以上；不列等——65以下",
-   "statement": "表下附註给出自测得分的等次划分：甲等 90 以上、乙等 75 以上、丙等 65 以上、65 以下不列等。",
-   "source_kind": "BOOK_TABLE_DIRECT",
-   "evidence_ids": [
-    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e3"
-   ],
-   "qualification_status": "EXTRACTED_UNCHECKED",
-   "conditions": "1980s 驾驶经验书经验表述",
-   "unknowns": [
-    "HISTORICAL_SCOPE: 该等次划分为作者自拟，非现行法规或当代考核标准"
-   ]
-  },
-  {
-   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0023",
-   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k10",
-   "object_id": null,
-   "value": "细目1：不遵交通標誌扣 10 分",
-   "statement": "十病逐项细目自第4页末起列出，第一病『不守交通規則』之下第一条为『不遵交通標誌扣10分』（不遵交通标志扣10分），细目续于后页。",
-   "source_kind": "BOOK_BODY_DIRECT",
-   "evidence_ids": [
-    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e3"
-   ],
-   "qualification_status": "EXTRACTED_UNCHECKED",
-   "conditions": "1980s 驾驶经验书经验表述",
-   "unknowns": [
-    "HISTORICAL_SCOPE: 扣分细目为作者自拟，非现行法规"
-   ]
-  }
- ],
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
  "entities": [
   {
    "id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k01",
@@ -437,137 +99,556 @@
    "kind": "fault"
   }
  ],
+ "claims": [
+  {
+   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0001",
+   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k01",
+   "object_id": null,
+   "value": "驾驶人的责任和收获（繁体原文：駕駛人的責任和收穫）",
+   "statement": "第3页页首章题为『驾驶人的责任和收获』，是本章乃至开篇部分的总标题。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "predicate": "describes"
+  },
+  {
+   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0002",
+   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k01",
+   "object_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k02",
+   "value": null,
+   "statement": "章首关系图把一组『正确××』驾驶操作盒（可确读者：正确起步、正确行驶；其余为检查、保养类小盒）画成从驾驶人照片引出的途径，表示履行驾驶人责任要靠这些正确操作。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "conditions": "1980s 驾驶经验书经验表述",
+   "predicate": "describes"
+  },
+  {
+   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0003",
+   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k02",
+   "object_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k03",
+   "value": null,
+   "statement": "关系图中正确操作左路汇入『预防半路抛锚』，即坚持正确操作可预防车辆半路抛锚。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "conditions": "1980s 驾驶经验书经验表述",
+   "predicate": "describes"
+  },
+  {
+   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0004",
+   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k02",
+   "object_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k04",
+   "value": null,
+   "statement": "关系图中正确操作右路汇入『延长车辆寿命』，即坚持正确操作可延长车辆使用寿命。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "conditions": "1980s 驾驶经验书经验表述",
+   "predicate": "describes"
+  },
+  {
+   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0005",
+   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k03",
+   "object_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k05",
+   "value": null,
+   "statement": "关系图中『预防半路抛锚』向下汇入『车辆保持效率增进／保养成本减低』。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "conditions": "1980s 驾驶经验书经验表述",
+   "predicate": "describes"
+  },
+  {
+   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0006",
+   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k04",
+   "object_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k05",
+   "value": null,
+   "statement": "关系图中『延长车辆寿命』向下汇入『车辆保持效率增进／保养成本减低』。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "conditions": "1980s 驾驶经验书经验表述",
+   "predicate": "describes"
+  },
+  {
+   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0007",
+   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k05",
+   "object_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k06",
+   "value": null,
+   "statement": "关系图底部把『车辆保持效率增进／保养成本减低』进一步归结为『利于国家』。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "conditions": "1980s 驾驶经验书经验表述",
+   "predicate": "describes"
+  },
+  {
+   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0008",
+   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k05",
+   "object_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k07",
+   "value": null,
+   "statement": "关系图底部把『车辆保持效率增进／保养成本减低』进一步归结为『利于自身』。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "conditions": "1980s 驾驶经验书经验表述",
+   "predicate": "describes"
+  },
+  {
+   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0009",
+   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k05",
+   "object_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k08",
+   "value": null,
+   "statement": "关系图底部把『车辆保持效率增进／保养成本减低』进一步归结为『利于公司』。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "conditions": "1980s 驾驶经验书经验表述",
+   "predicate": "describes"
+  },
+  {
+   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0010",
+   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
+   "object_id": null,
+   "value": "駕駛十病（驾驶十病）",
+   "statement": "第4页章题为『駕駛十病』，导语号召读者给自身驾驶表现打分自测。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "predicate": "describes"
+  },
+  {
+   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0011",
+   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
+   "object_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k10",
+   "value": "计分 20",
+   "statement": "十病第一项为『不守交通規則』（不守交通规则），计分栏标 20，是十项中分值最高者。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "conditions": "1980s 驾驶经验书经验表述",
+   "unknowns": [
+    "HISTORICAL_SCOPE: 该计分为本书作者自拟自测标准，非现行交通法规或当代记分制度"
+   ],
+   "predicate": "describes"
+  },
+  {
+   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0012",
+   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
+   "object_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k11",
+   "value": "计分 15",
+   "statement": "十病第二项为『駕駛技能不夠』（驾驶技能不够），计分栏标 15。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "conditions": "1980s 驾驶经验书经验表述",
+   "unknowns": [
+    "HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规"
+   ],
+   "predicate": "describes"
+  },
+  {
+   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0013",
+   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
+   "object_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k12",
+   "value": "计分 15",
+   "statement": "十病第三项为『駕駛速度過快』（驾驶速度过快），计分栏标 15。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "conditions": "1980s 驾驶经验书经验表述",
+   "unknowns": [
+    "HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规"
+   ],
+   "predicate": "describes"
+  },
+  {
+   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0014",
+   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
+   "object_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k13",
+   "value": "计分 15",
+   "statement": "十病第四项为『全神不能貫注』（驾驶时全神不能贯注），计分栏标 15。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "conditions": "1980s 驾驶经验书经验表述",
+   "unknowns": [
+    "HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规"
+   ],
+   "predicate": "describes"
+  },
+  {
+   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0015",
+   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
+   "object_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k14",
+   "value": "计分 10",
+   "statement": "十病第五项为『不知保養車輛』（不知保养车辆），计分栏标 10。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "conditions": "1980s 驾驶经验书经验表述",
+   "unknowns": [
+    "HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规"
+   ],
+   "predicate": "describes"
+  },
+  {
+   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0016",
+   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
+   "object_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k15",
+   "value": "计分 5",
+   "statement": "十病第六项为『錯用手勢號誌』（错用手势号志），计分栏标 5。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "conditions": "1980s 驾驶经验书经验表述",
+   "unknowns": [
+    "HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规"
+   ],
+   "predicate": "describes"
+  },
+  {
+   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0017",
+   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
+   "object_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k16",
+   "value": "计分 5",
+   "statement": "十病第七项为『不解預防駕駛』（不懂预防性驾驶），计分栏标 5。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "conditions": "1980s 驾驶经验书经验表述",
+   "unknowns": [
+    "HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规"
+   ],
+   "predicate": "describes"
+  },
+  {
+   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0018",
+   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
+   "object_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k17",
+   "value": "计分 5",
+   "statement": "十病第八项为『駕駛禮貌欠缺』（驾驶礼貌欠缺），计分栏标 5。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "conditions": "1980s 驾驶经验书经验表述",
+   "unknowns": [
+    "HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规"
+   ],
+   "predicate": "describes"
+  },
+  {
+   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0019",
+   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
+   "object_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k18",
+   "value": "计分 5",
+   "statement": "十病第九项为『頭燈使用惡劣』（头灯使用恶劣），计分栏标 5。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "conditions": "1980s 驾驶经验书经验表述",
+   "unknowns": [
+    "HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规"
+   ],
+   "predicate": "describes"
+  },
+  {
+   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0020",
+   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
+   "object_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k19",
+   "value": "计分 5",
+   "statement": "十病第十项为『習於濫按喇叭』（习于滥按喇叭），计分栏标 5。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "conditions": "1980s 驾驶经验书经验表述",
+   "unknowns": [
+    "HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规"
+   ],
+   "predicate": "describes"
+  },
+  {
+   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0021",
+   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
+   "object_id": null,
+   "value": "满分 100；应扣总分与应得分数由读者自填（应得分数 = 100 − 应扣总分）",
+   "statement": "十病表为满分 100 分的自测记分：表尾列『滿分……100』『應扣總分……（ ）』『應得分數……（ ）』，扣分栏全部留给读者按自身情况填写。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "conditions": "1980s 驾驶经验书经验表述",
+   "unknowns": [
+    "HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规"
+   ],
+   "predicate": "describes"
+  },
+  {
+   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0022",
+   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
+   "object_id": null,
+   "value": "甲等——90以上；乙等——75以上；丙等——65以上；不列等——65以下",
+   "statement": "表下附註给出自测得分的等次划分：甲等 90 以上、乙等 75 以上、丙等 65 以上、65 以下不列等。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "conditions": "1980s 驾驶经验书经验表述",
+   "unknowns": [
+    "HISTORICAL_SCOPE: 该等次划分为作者自拟，非现行法规或当代考核标准"
+   ],
+   "predicate": "describes"
+  },
+  {
+   "id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0023",
+   "subject_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k10",
+   "object_id": null,
+   "value": "细目1：不遵交通標誌扣 10 分",
+   "statement": "十病逐项细目自第4页末起列出，第一病『不守交通規則』之下第一条为『不遵交通標誌扣10分』（不遵交通标志扣10分），细目续于后页。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "conditions": "1980s 驾驶经验书经验表述",
+   "unknowns": [
+    "HISTORICAL_SCOPE: 扣分细目为作者自拟，非现行法规"
+   ],
+   "predicate": "describes"
+  }
+ ],
  "edges": [
   {
    "id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0001",
    "from_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k01",
    "to_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k02",
    "claim_id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0002",
-   "relation": "履行途径"
+   "predicate": "describes"
   },
   {
    "id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0002",
    "from_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k02",
    "to_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k03",
    "claim_id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0003",
-   "relation": "导向"
+   "predicate": "describes"
   },
   {
    "id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0003",
    "from_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k02",
    "to_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k04",
    "claim_id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0004",
-   "relation": "导向"
+   "predicate": "describes"
   },
   {
    "id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0004",
    "from_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k03",
    "to_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k05",
    "claim_id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0005",
-   "relation": "带来"
+   "predicate": "describes"
   },
   {
    "id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0005",
    "from_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k04",
    "to_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k05",
    "claim_id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0006",
-   "relation": "带来"
+   "predicate": "describes"
   },
   {
    "id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0006",
    "from_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k05",
    "to_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k06",
    "claim_id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0007",
-   "relation": "归于"
+   "predicate": "describes"
   },
   {
    "id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0007",
    "from_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k05",
    "to_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k07",
    "claim_id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0008",
-   "relation": "归于"
+   "predicate": "describes"
   },
   {
    "id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0008",
    "from_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k05",
    "to_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k08",
    "claim_id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0009",
-   "relation": "归于"
+   "predicate": "describes"
   },
   {
    "id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0009",
    "from_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
    "to_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k10",
    "claim_id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0011",
-   "relation": "列为病害并计分"
+   "predicate": "describes"
   },
   {
    "id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0010",
    "from_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
    "to_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k11",
    "claim_id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0012",
-   "relation": "列为病害并计分"
+   "predicate": "describes"
   },
   {
    "id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0011",
    "from_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
    "to_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k12",
    "claim_id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0013",
-   "relation": "列为病害并计分"
+   "predicate": "describes"
   },
   {
    "id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0012",
    "from_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
    "to_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k13",
    "claim_id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0014",
-   "relation": "列为病害并计分"
+   "predicate": "describes"
   },
   {
    "id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0013",
    "from_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
    "to_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k14",
    "claim_id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0015",
-   "relation": "列为病害并计分"
+   "predicate": "describes"
   },
   {
    "id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0014",
    "from_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
    "to_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k15",
    "claim_id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0016",
-   "relation": "列为病害并计分"
+   "predicate": "describes"
   },
   {
    "id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0015",
    "from_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
    "to_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k16",
    "claim_id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0017",
-   "relation": "列为病害并计分"
+   "predicate": "describes"
   },
   {
    "id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0016",
    "from_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
    "to_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k17",
    "claim_id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0018",
-   "relation": "列为病害并计分"
+   "predicate": "describes"
   },
   {
    "id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0017",
    "from_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
    "to_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k18",
    "claim_id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0019",
-   "relation": "列为病害并计分"
+   "predicate": "describes"
   },
   {
    "id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0018",
    "from_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
    "to_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k19",
    "claim_id": "claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0020",
-   "relation": "列为病害并计分"
+   "predicate": "describes"
   }
  ],
- "unknowns": [
-  "p3 关系图六个小盒文字未能确读（近似『正確事項』『正確檢查』『正確保養』等），只按可确读的『正确起步』『正确行驶』及左右结果盒建模，未把小盒猜测内容写成 claim",
-  "HISTORICAL_SCOPE: p4『駕駛十病』计分表（含各项计分、满分100、甲乙丙等等次、扣分细目）均为 1980 年代本书作者自拟的自测标准，不是交通法规，不能作为当代驾驶记分依据",
-  "p4 导语行首字印迹残损，按上下文读作『打打你自己的駕駛分數看』，未完全确读"
- ]
+ "evidence": [
+  {
+   "id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e1",
+   "source_book_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe",
+   "pdf_page_index": 3,
+   "printed_page_label": "1",
+   "section_id": "front",
+   "asset_id": "front-F3-1",
+   "locator": "章题下方整页关系图（顶端方向盘照片放射连线至操作盒、结果盒、受益盒）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "章首图用一幅放射状连线图表达驾驶操作因果链：正确操作分左右两路带来预防半路抛锚与延长车辆寿命，进而归结为车辆效率增进和保养成本减低，最后落到利国家、利自身、利公司。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e2",
+   "source_book_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe",
+   "pdf_page_index": 3,
+   "printed_page_label": "1",
+   "section_id": "front",
+   "asset_id": null,
+   "locator": "页面上部居中手写体大字章题",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "页面顶部一行大字为本章章题，含义是驾驶人应尽的责任与随之而来的收获。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e1",
+   "source_book_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe",
+   "pdf_page_index": 4,
+   "printed_page_label": "2",
+   "section_id": "front",
+   "asset_id": "front-F4-1",
+   "locator": "页面上部章题『駕駛十病』及表前导语一行（导语首字印迹残损）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页开篇点题列出十种常见驾驶毛病，并以给自身驾驶打分的口吻引入随后的自测表。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2",
+   "source_book_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe",
+   "pdf_page_index": 4,
+   "printed_page_label": "2",
+   "section_id": "front",
+   "asset_id": "front-F4-1",
+   "locator": "十病计分表主体：『計分/扣分』两栏共十行条目及表尾滿分、應扣總分、應得分數三行",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "observation_summary": "自测表把十项驾驶毛病按轻重标出不同的最高计分，分值越重扣分越多，表尾留出总分与得分的填写位，构成一份满分一百的自我检查卷。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e3",
+   "source_book_id": "book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe",
+   "pdf_page_index": 4,
+   "printed_page_label": "2",
+   "section_id": "front",
+   "asset_id": "front-F4-1",
+   "locator": "表下『附註：』等次四行；附註后细目首条『(1)不守交通規則 1.不遵交通標誌扣10分』",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "表下附注按得分高低划出甲乙丙等与不列等四档，并开始逐病列出具体的扣分细目，首条针对不遵守交通标志的行为。",
+   "reader_model": "glm-flash-free"
+  }
+ ],
+ "open_questions": []
 }

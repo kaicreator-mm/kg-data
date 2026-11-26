@@ -517,3 +517,4 @@
 - Remaining pages are PENDING (not silently skipped); completion requires full-page accounting per SKILL section 5.
 - 课题一 液力耦合器（pdf 54-59）本批未抽取
 - 模块其余部分 PENDING
+- RIGHTS GATE PASS: no published text field shares >= 25 identical characters with the book text (293 fields checked against pdf text-layer dump).

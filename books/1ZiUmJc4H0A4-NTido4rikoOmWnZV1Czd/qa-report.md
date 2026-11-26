@@ -17,3 +17,4 @@
 - Q4(不可调角度转向柱拆卸)起于 pdf23 未抽取
 - pdf15 章首扉页无页码
 - 其余章节 PENDING
+- RIGHTS GATE PASS: no published text field shares >= 25 identical characters with the book text (168 fields checked against markdown (OCR, approximate)).

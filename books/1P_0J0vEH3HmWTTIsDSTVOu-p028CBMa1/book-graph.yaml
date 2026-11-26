@@ -16,122 +16,122 @@ entities:
   label: 冷却系统（发动机冷却系统/水冷却系）
   kind: system
   applicability: 汽车发动机；本章章题用『冷却系统』，教学目标用『水冷却系』，指同一对象
-  source_note: p37 章题与知识网络顶层节点
+  attributes_json: '{"source_note": "p37 章题与知识网络顶层节点"}'
 - id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k02
   label: 水泵
   kind: component
   applicability: 水冷却系冷却装置
-  source_note: p37 知识网络
+  attributes_json: '{"source_note": "p37 知识网络"}'
 - id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k03
   label: 散热器
   kind: component
   applicability: 水冷却系冷却装置
-  source_note: p37 知识网络
+  attributes_json: '{"source_note": "p37 知识网络"}'
 - id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k04
   label: 风扇
   kind: component
   applicability: 水冷却系；知识网络中同时列于冷却装置与冷却强度调节装置
-  source_note: p37 知识网络
+  attributes_json: '{"source_note": "p37 知识网络"}'
 - id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k05
   label: 节温器
   kind: component
   applicability: 水冷却系冷却强度调节装置
-  source_note: p37 知识网络、p38 正文
+  attributes_json: '{"source_note": "p37 知识网络、p38 正文"}'
 - id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k06
   label: 百叶窗
   kind: component
   applicability: 水冷却系冷却强度调节装置
-  source_note: p37 知识网络、p38 方法②
+  attributes_json: '{"source_note": "p37 知识网络、p38 方法②"}'
 - id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k07
   label: 离合器（风扇离合器）
   kind: component
   applicability: 水冷却系冷却强度调节装置（知识网络『离合器』条目，语境为风扇离合器）
-  source_note: p37 知识网络
+  attributes_json: '{"source_note": "p37 知识网络"}'
 - id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k08
   label: 水温表
   kind: component
   applicability: 水冷却系水温显示装置
-  source_note: p37 知识网络
+  attributes_json: '{"source_note": "p37 知识网络"}'
 - id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k09
   label: 水温感应塞
   kind: component
   applicability: 水冷却系水温显示装置
-  source_note: p37 知识网络
+  attributes_json: '{"source_note": "p37 知识网络"}'
 - id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k10
   label: 气缸体水套
   kind: component
   applicability: 发动机水冷却水道（循环回路端点）
-  source_note: p38 大循环/小循环正文
+  attributes_json: '{"source_note": "p38 大循环/小循环正文"}'
 - id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k11
   label: 气缸盖水套
   kind: component
   applicability: 发动机水冷却水道（循环回路端点）
-  source_note: p38 小循环正文
+  attributes_json: '{"source_note": "p38 小循环正文"}'
 - id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k12
   label: 旁通管
   kind: component
   applicability: 小循环回路
-  source_note: p38 小循环正文
+  attributes_json: '{"source_note": "p38 小循环正文"}'
 - id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k13
   label: 大循环
   kind: process
   applicability: 水冷却系循环路线之一
-  source_note: p37 知识网络、p38 正文与比较表
+  attributes_json: '{"source_note": "p37 知识网络、p38 正文与比较表"}'
 - id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k14
   label: 小循环
   kind: process
   applicability: 水冷却系循环路线之一
-  source_note: p37 知识网络、p38 正文与比较表
+  attributes_json: '{"source_note": "p37 知识网络、p38 正文与比较表"}'
 - id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k15
   label: 混合循环
   kind: process
   applicability: 水冷却系循环路线之一
-  source_note: p37 知识网络、p38 正文与比较表
+  attributes_json: '{"source_note": "p37 知识网络、p38 正文与比较表"}'
 - id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k16
   label: 冷却强度调节装置
   kind: subsystem
   applicability: 水冷却系组成子系统
-  source_note: p37 知识网络
+  attributes_json: '{"source_note": "p37 知识网络"}'
 - id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k17
   label: 水温显示装置
   kind: subsystem
   applicability: 水冷却系组成子系统
-  source_note: p37 知识网络
+  attributes_json: '{"source_note": "p37 知识网络"}'
 - id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k18
   label: 冷却装置
   kind: subsystem
   applicability: 水冷却系组成子系统
-  source_note: p37 知识网络
+  attributes_json: '{"source_note": "p37 知识网络"}'
 - id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k19
   label: 膨胀水箱
   kind: component
   applicability: 水冷却系主要零部件（教学目标列为重点掌握对象）
-  source_note: p37 教学目标第 3 条
+  attributes_json: '{"source_note": "p37 教学目标第 3 条"}'
 - id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k20
   label: 温控风扇离合器
   kind: component
   applicability: 冷却强度调节手段之一（改变通过散热器的空气流量）
-  source_note: p38 方法②
+  attributes_json: '{"source_note": "p38 方法②"}'
 - id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k21
   label: 温控电风扇
   kind: component
   applicability: 冷却强度调节手段之一（改变通过散热器的空气流量）
-  source_note: p38 方法②
+  attributes_json: '{"source_note": "p38 方法②"}'
 - id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k22
   label: 散热器盖
   kind: component
   applicability: 散热器加液口盖（含压力阀组）
-  source_note: p38 强化训练填空题 2 题干
+  attributes_json: '{"source_note": "p38 强化训练填空题 2 题干"}'
 - id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k23
   label: 蒸气阀
   kind: component
   applicability: 散热器盖上的压力阀
-  source_note: p38 强化训练填空题 2 题干
+  attributes_json: '{"source_note": "p38 强化训练填空题 2 题干"}'
 - id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k24
   label: 发动机
   kind: system
   applicability: 本书研究对象；冷却系统的宿主
-  source_note: p37 章题『发动机冷却系统的构造与维修』
+  attributes_json: '{"source_note": "p37 章题『发动机冷却系统的构造与维修』"}'
 claims:
 - id: claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0001
   subject_id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k01
@@ -361,7 +361,6 @@ claims:
 - id: claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0017
   subject_id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k16
   predicate: purpose
-  object_value: 冷却强度必须随发动机使用条件（转速、负荷、环境气温）经常改变而随之改变，才能保证发动机在有利的温度下工作
   statement: 冷却强度调节的目的：发动机使用条件（转速、负荷、环境气温）经常改变，冷却强度必须随之改变，才能保证发动机在有利的温度下工作。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
@@ -378,8 +377,7 @@ claims:
 - id: claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0018
   subject_id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k05
   predicate: performs_function
-  object_value: 根据冷却液的温度变化自动改变冷却水循环路线和流量，实现冷却强度自动调节
-  statement: 冷却强度调节方法①：利用节温器根据冷却液的温度变化自动改变冷却水循环路线和流量，实现冷却强度自动调节。
+  statement: 冷却强度调节方法①：借助节温器，让它随冷却液温度的变化自行改变冷却水的循环路线与流量，冷却强度因此得到自动调节。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
   - book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p37:e4
@@ -389,12 +387,11 @@ claims:
   - '适用对象: 装有节温器的水冷发动机'
   counterexamples: []
   unknowns: []
-  value: 根据冷却液的温度变化自动改变冷却水循环路线和流量，实现冷却强度自动调节
+  value: 冷却液的温度一有变化，冷却水的循环路线与流量便随之自行改变，冷却强度从而得到自动调节
 - id: claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0019
   subject_id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k16
   predicate: mechanism
-  object_value: 利用百叶窗、温控风扇离合器、温控电风扇等改变通过散热器的空气流量来调节冷却强度
-  statement: 冷却强度调节方法②：利用百叶窗、温控风扇离合器、温控电风扇等改变通过散热器的空气流量来调节（冷却强度）。
+  statement: 冷却强度调节方法②：靠百叶窗、温控风扇离合器以及温控电风扇等装置，改变流过散热器的空气量，从而调节冷却强度。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
   - book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p38:e1
@@ -404,12 +401,11 @@ claims:
   - '适用对象: 装用百叶窗/风扇离合器/温控电风扇的车辆'
   counterexamples: []
   unknowns: []
-  value: 利用百叶窗、温控风扇离合器、温控电风扇等改变通过散热器的空气流量来调节冷却强度
+  value: 靠百叶窗、温控风扇离合器以及温控电风扇等装置，改变流过散热器的空气量，从而调节冷却强度
 - id: claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0020
   subject_id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k05
   predicate: performs_function
-  object_value: 根据冷却系水温度变化控制冷却水的循环路线（大循环、小循环、混合循环）及流量，保证发动机在最适宜温度下工作
-  statement: 节温器是冷却强度调节装置之一，主要作用是根据冷却系水温度变化控制冷却水的循环路线（大循环、小循环、混合循环）及流量，保证发动机在最适宜温度下工作。
+  statement: 节温器属于冷却强度调节装置，它主要依照冷却系水温的高低来改变冷却水走哪条循环路线（大、小、混合三种循环）以及流量多少，使发动机能在最合适的温度下运转。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
   - book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p38:e2
@@ -419,11 +415,10 @@ claims:
   - '适用对象: 装有节温器的水冷发动机'
   counterexamples: []
   unknowns: []
-  value: 根据冷却系水温度变化控制冷却水的循环路线（大循环、小循环、混合循环）及流量，保证发动机在最适宜温度下工作
+  value: 依照冷却系水温的高低来改变冷却水走哪条循环路线（大、小、混合三种循环）以及流量多少，使发动机能在最合适的温度下运转
 - id: claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0021
   subject_id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k13
   predicate: definition
-  object_value: 发动机水温高于 80℃ 时节温器主阀门打开、副阀门关闭；冷却水全部由主阀座处进入散热器散热，水温迅速下降后再由水泵送入气缸体水套；这种循环方式叫大循环
   statement: 大循环：当发动机水温高于 80℃ 时，节温器主阀门打开、副阀门关闭，冷却水全部由主阀座处进入散热器散热，水温迅速下降，然后再由水泵送入气缸体水套。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
@@ -439,7 +434,6 @@ claims:
 - id: claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0022
   subject_id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k14
   predicate: definition
-  object_value: 发动机水温低于 70℃ 时节温器主阀门关闭、副阀门打开；气缸盖到散热器冷却水道被切断；冷却水由气缸盖水套流出，经节温器副阀座、旁通管进入水泵，并经水泵进入气缸体水套；冷却水不经散热器散热，使发动机温度迅速提高；这种循环方式叫小循环
   statement: 小循环：当发动机水温低于 70℃ 时，节温器主阀门关闭、副阀门打开，气缸盖到散热器冷却水道被切断；冷却水由气缸盖水套流出，经节温器副阀座、旁通管进入水泵，并经水泵进入气缸体水套；因不经散热器散热，发动机温度迅速提高。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
@@ -455,8 +449,7 @@ claims:
 - id: claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0023
   subject_id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k15
   predicate: definition
-  object_value: 水温在 70-80℃ 之间时节温器主、副阀门都处于部分开启状态；此时大、小循环都存在，只有部分冷却水流经散热器进行散热
-  statement: 混合循环：当水温在 70-80℃ 之间时，节温器主、副阀门都处于部分开启状态，此时大、小循环都存在，只有部分冷却水流经散热器进行散热。
+  statement: 混合循环出现在 70-80℃ 的水温区间：这时节温器的主阀门和副阀门均处于部分开启的状态，大循环与小循环同时进行，但仅有部分冷却水去散热器散热。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
   - book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p38:e5
@@ -467,11 +460,10 @@ claims:
   - '适用对象: 本书所述水冷却系统'
   counterexamples: []
   unknowns: []
-  value: 水温在 70-80℃ 之间时节温器主、副阀门都处于部分开启状态；此时大、小循环都存在，只有部分冷却水流经散热器进行散热
+  value: 水温处于 70-80℃ 区间时，节温器的主、副阀门均部分开启；大循环与小循环同时存在，但仅有部分冷却水去散热器散热
 - id: claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0024
   subject_id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k13
   predicate: controlled_state
-  object_value: 控制部件=节温器；控制温度>80℃；节温器工作状态=主阀门打开、副阀门关闭；冷却水循环路线=全部流经散热器
   statement: 大、小、混合循环比较表·大循环行：控制部件为节温器，控制温度 >80℃，节温器主阀门打开副阀门关闭，冷却水全部流经散热器。
   source_kind: BOOK_TABLE_DIRECT
   evidence_ids:
@@ -487,7 +479,6 @@ claims:
 - id: claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0025
   subject_id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k14
   predicate: controlled_state
-  object_value: 控制部件=节温器；控制温度<70℃；节温器工作状态=主阀门关闭、副阀门打开；冷却水循环路线=不经散热器
   statement: 大、小、混合循环比较表·小循环行：控制部件为节温器，控制温度 <70℃，节温器主阀门关闭副阀门打开，冷却水不经散热器。
   source_kind: BOOK_TABLE_DIRECT
   evidence_ids:
@@ -503,7 +494,6 @@ claims:
 - id: claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0026
   subject_id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k15
   predicate: controlled_state
-  object_value: 控制部件=节温器；控制温度 70-80℃；节温器工作状态=主、副阀门都处于部分开启；冷却水循环路线=部分冷却水经散热器
   statement: 大、小、混合循环比较表·混合循环行：控制部件为节温器，控制温度 70-80℃，节温器主、副阀门都处于部分开启，部分冷却水经散热器。
   source_kind: BOOK_TABLE_DIRECT
   evidence_ids:
@@ -519,7 +509,6 @@ claims:
 - id: claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0027
   subject_id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k23
   predicate: replacement_criterion
-  object_value: 开启压力低于 0.126 MPa 时应更换散热器盖
   statement: 散热器盖蒸气阀开启压力低于 0.126 MPa 时，应更换散热器盖（散热器盖上设有蒸气阀，蒸气阀在规定压力时打开）。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
@@ -539,7 +528,7 @@ claims:
   subject_id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k01
   predicate: has_component
   object_id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k19
-  statement: 水冷却系主要零部件包括膨胀水箱；教学目标要求重点掌握水泵、散热器、膨胀水箱、节温器等构造及工作原理。
+  statement: 膨胀水箱属于水冷却系的主要零部件之一；教学目标中列为重点掌握的是水泵、散热器、节温器以及膨胀水箱等部件的构造和工作原理。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
   - book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p37:e2
@@ -666,7 +655,7 @@ evidence:
   asset_id: null
   locator: 『教学目标』1-3 条
   source_kind: BOOK_BODY_DIRECT
-  observation_summary: 教学目标要求掌握水冷却系组成、三种循环路线，并重点掌握水泵、散热器、膨胀水箱、节温器等构造及工作原理，为教学体例元信息。
+  observation_summary: 该页教学目标（属教材体例信息）：要求掌握水冷却系的组成和三种循环路线，并把水泵、散热器、节温器以及膨胀水箱等部件的构造与工作原理列为重点。
   reader_model: glm-flash-free
 - id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p37:e3
   source_book_id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1
@@ -696,7 +685,7 @@ evidence:
   asset_id: null
   locator: 页首续『要点点击』1.(2)②
   source_kind: BOOK_BODY_DIRECT
-  observation_summary: 冷却强度调节方法②为利用百叶窗、温控风扇离合器、温控电风扇等改变通过散热器的空气流量。
+  observation_summary: 教材给出的第二种冷却强度调节办法：用百叶窗、温控风扇离合器以及温控电风扇等来改变流经散热器的空气量。
   reader_model: glm-flash-free
 - id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p38:e2
   source_book_id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1
@@ -866,8 +855,9 @@ review_status: GENERATED_REVIEW_PENDING
 page_ledger_ref: page-ledger.yaml
 generation_receipt:
   writer: zcode-main-session:book-integrator
-  extractor_model: glm-flash-free
-  generated_utc: '2026-11-19T20:54:28+00:00'
+  extractors:
+  - glm-flash-free
+  generated_utc: '2026-11-26T20:50:02+00:00'
   source_pdf_sha256: 0f7f3349c3a6dcb10eb33f022b1b4050d061f25128f69996b7ab0f7b74f1e339
   chapters:
   - c04

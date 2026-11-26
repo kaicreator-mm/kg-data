@@ -17,3 +17,4 @@
 - 表2-1 (p44) 未抽取
 - 页脚印有 ·28·~·33·（printed=pdf−10），MD 锚点未捕获页码
 - 其余章节 PENDING
+- RIGHTS GATE PASS: no published text field shares >= 25 identical characters with the book text (157 fields checked against markdown (OCR, approximate)).

@@ -12,236 +12,352 @@
 
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0001: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0001: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0001: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0002: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0002: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0002: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0003: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0003: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0003: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0004: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0004: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0004: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0005: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0005: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0005: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0006: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0006: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0006: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0007: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0007: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0007: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0008: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0008: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0008: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0009: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0009: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0009: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0010: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0010: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0010: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0011: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0011: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0011: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0012: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0012: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0012: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0013: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0013: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0013: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0014: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0014: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0014: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0015: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0015: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0015: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0016: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0016: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0016: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0017: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0017: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0017: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0018: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0018: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0018: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0019: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0019: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0019: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0020: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0020: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0020: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0021: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0021: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0021: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0022: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0022: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0022: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0023: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0023: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0023: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0024: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0024: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0024: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0025: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0025: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0025: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0026: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0026: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0026: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0027: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0027: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0027: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0028: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0028: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0028: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0029: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0029: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0029: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0030: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0030: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0030: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0031: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0031: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0031: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0032: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0032: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0032: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0033: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0033: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0033: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0034: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0034: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0034: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0035: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0035: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0035: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0036: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0036: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0036: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0037: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0037: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0037: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0038: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0038: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0038: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0039: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0039: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0039: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0040: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0040: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0040: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0041: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0041: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0041: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0042: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0042: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0042: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0043: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0043: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0043: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0044: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0044: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0044: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0045: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0045: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0045: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0046: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0046: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0046: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0047: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0047: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0047: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0048: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0048: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0048: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0049: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0049: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0049: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0050: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0050: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0050: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0051: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0051: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0051: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0052: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0052: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0052: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0053: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0053: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0053: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0054: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0054: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0054: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0055: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0055: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0055: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0056: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0056: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0056: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0057: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0057: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0057: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0058: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0058: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0058: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0059: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0059: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0059: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0060: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0060: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0060: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0061: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0061: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0061: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0062: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0062: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0062: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0063: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0063: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0063: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0064: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0064: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0064: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0065: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0065: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0065: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0066: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0066: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0066: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0067: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0067: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0067: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0068: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0068: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0068: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0069: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0069: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0069: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0070: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0070: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0070: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0071: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0071: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0071: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0072: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0072: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0072: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0073: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0073: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0073: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0074: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0074: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0074: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0075: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0075: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0075: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0076: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0076: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0076: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0077: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0077: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0077: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0078: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0078: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0078: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0079: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0079: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0079: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0080: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0080: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0080: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0081: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0081: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0081: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0082: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0082: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0082: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0083: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0083: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0083: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0084: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0084: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0084: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0085: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0085: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0085: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0086: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0086: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0086: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0087: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0087: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0087: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0088: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0088: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0088: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0089: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0089: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0089: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0090: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0090: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0090: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0091: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0091: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0091: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0092: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0092: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0092: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0093: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0093: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0093: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0094: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0094: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0094: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0095: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0095: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0095: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0096: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0096: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0096: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0097: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0097: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0097: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0098: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0098: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0098: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0099: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0099: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0099: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0100: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0100: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0100: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0101: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0101: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0101: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0102: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0102: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0102: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0103: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0103: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0103: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0104: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0104: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0104: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0105: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0105: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0105: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0106: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0106: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0106: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0107: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0107: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0107: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0108: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0108: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0108: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0109: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0109: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0109: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0110: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0110: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0110: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0111: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0111: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0111: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0112: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0112: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0112: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0113: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0113: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0113: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0114: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0114: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0114: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0115: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0115: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0115: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0116: string applicability moved to conditions (not a vehicle tuple)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0116: statement missing -> backfilled from value
+- claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0116: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0006: source_kind MODEL_INFERENCE -> BOOK_FIGURE_DIRECT (follows cited evidence)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0021: source_kind MODEL_INFERENCE -> BOOK_FIGURE_DIRECT (follows cited evidence)
 - claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0027: source_kind MODEL_INFERENCE -> BOOK_FIGURE_DIRECT (follows cited evidence)
@@ -373,3 +489,4 @@
 - 第八章 printed 89 (pdf95) 未在窗内
 - 其余章节 PENDING
 - 剖视图标注 0 unreadable
+- RIGHTS GATE NOT_RUN: this book must not be published until the gate passes (None fields with >= 25 identical characters; corpus: no text corpus (scanned book without markdown layer)).

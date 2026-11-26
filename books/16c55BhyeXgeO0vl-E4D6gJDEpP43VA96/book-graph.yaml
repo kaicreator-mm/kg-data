@@ -311,7 +311,7 @@ claims:
   object_id: null
   predicate: has_property
   value: 端面齿数多少与车型、ABS电子控制器（ECU）的需要和安装位置有关
-  statement: 齿圈端面齿数的多少与车型、防抱死制动系统电子控制器（ECU）的需要和安装位置有关。
+  statement: 齿圈端面有多少个齿，取决于车型、安装位置，以及防抱死制动系统电子控制器（ECU）的需要。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
   - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p38:e4
@@ -321,7 +321,7 @@ claims:
   object_id: null
   predicate: is_installed_on
   value: 随车轮或传动装置一同转动的旋转部件：车轮轮毂、驱动轴、差速器、变速器等
-  statement: 齿圈通常安装在随车轮或传动装置一同转动的部件上，如车轮轮毂、驱动轴或差速器、变速器等旋转部件。
+  statement: 齿圈一般装在会跟着车轮或传动装置一起转动的零件上，例如车轮轮毂、驱动轴，也可以是差速器、变速器这类旋转件。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
   - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p39:e1
@@ -360,8 +360,8 @@ claims:
   subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k02
   object_id: null
   predicate: is_installed_on
-  value: 靠近齿圈而又不随齿圈转动的固定部件：转向节、制动底板、驱动轴套管或差速器、变速器壳体等
-  statement: 传感头对应安装在靠近齿圈而又不随齿圈转动的固定部件上，如转向节、制动底板、驱动轴套管或差速器、变速器壳体等。
+  value: 固定的、离齿圈很近但不随其转动的部件，例如转向节、制动底板、驱动轴套管，或差速器、变速器壳体等
+  statement: 传感头装在离齿圈很近、自身却不随齿圈转动的固定件上，例如转向节、制动底板、驱动轴套管，或差速器、变速器壳体等。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
   - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p39:e1
@@ -421,7 +421,7 @@ claims:
   object_id: null
   predicate: has_property
   value: 结构简单，耐高温、抗冲击振动、工作可靠
-  statement: 这种（电磁感应式）车轮速度传感器结构简单，且有耐高温、抗冲击振动、工作可靠的特点。
+  statement: 电磁感应式车轮速度传感器的结构并不复杂，同时具备耐高温、抗冲击振动以及工作可靠这几方面的特点。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
   - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p40:e1
@@ -431,7 +431,7 @@ claims:
   object_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k35
   predicate: requires
   value: 约1mm（安装传感头时，传感头磁极端部与齿圈的齿顶端面之间）
-  statement: 安装传感头时，传感头磁极端部与齿圈的齿顶端面之间应留约1mm的空气间隙。
+  statement: 安装传感头时，磁极端部与齿圈齿顶端面之间需要留出大约1mm的空气间隙。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
   - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p40:e1
@@ -461,7 +461,7 @@ claims:
   object_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k06
   predicate: moves_relative_to
   value: 齿圈随车轮旋转，即与传感头磁极作相对运动
-  statement: 传感器齿圈随车轮旋转的同时，即与传感头磁极作相对运动。
+  statement: 传感器齿圈跟着车轮转动时，它相对于传感头磁极也在运动。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
   - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p41:e1
@@ -471,7 +471,7 @@ claims:
   object_id: null
   predicate: has_state
   value: 磁极端部与齿圈齿隙相对时：空气隙最大（磁阻最大），磁力线只有少量通过齿圈构成回路，电磁线圈周围磁场较弱（图2-6a）
-  statement: 当传感头的磁极端部与齿圈的齿隙相对时，磁极端部距齿圈之间的空气隙最大（磁阻最大），传感头磁极所产生的磁力线只有少量通过齿圈构成回路，电磁线圈周围的磁场较弱。
+  statement: 磁极端部对着齿圈的齿隙时，磁极端部与齿圈之间的空气隙达到最大，磁阻也最大；传感头磁极产生的磁力线只有很少一部分经齿圈构成回路，电磁线圈周围的磁场较弱。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
   - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p41:e1
@@ -481,7 +481,7 @@ claims:
   object_id: null
   predicate: has_state
   value: 磁极端部与齿圈齿顶相对时：空隙最小（磁阻最小），磁力线通过齿圈数量增多，电磁线圈周围磁场较强（图2-6b）
-  statement: 当传感头的磁极端部与齿圈的齿顶相对时，两者之间空隙最小（磁阻最小），传感头磁极产生的磁力线通过齿圈的数量增多，电磁线圈周围的磁场较强。
+  statement: 传感头磁极端部正对齿圈齿顶时，二者间的空隙最小，磁阻也最小；此时穿过齿圈的磁力线数量增多（磁力线由传感头磁极产生），电磁线圈周围的磁场较强。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
   - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p41:e1
@@ -491,7 +491,7 @@ claims:
   object_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k14
   predicate: generates
   value: 交变电压信号（线圈周围磁场以强—弱—强—弱……周期性变化所感生，即车轮速度信号）
-  statement: 齿圈随车轮不停地旋转，使传感头电磁线圈周围的磁场以强—弱—强—弱……周期性地变化，电磁线圈就感生交变电压信号，即车轮速度信号。
+  statement: 车轮带动齿圈不停转动，传感头电磁线圈周围的磁场便周期性地强弱交替；电磁线圈因感应而产生交变电压，这就是车轮速度信号。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
   - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p41:e1
@@ -511,7 +511,7 @@ claims:
   object_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k36
   predicate: proportional_to
   value: 频率与车轮速度成正比；某一车型ABS齿圈齿数固定不变，故输出交变电压的频率只与相应车轮的速度成正比
-  statement: 交变电压的频率与车轮速度成正比；由于某一车型ABS的齿圈齿数固定不变，车轮速度传感器输出的交变电压的频率只与相应车轮的速度成正比。
+  statement: 车轮速度越快，交变电压的频率越高，二者成正比；对某一车型而言，ABS齿圈的齿数是固定的，所以传感器输出交变电压的频率仅取决于相应车轮的速度，并与之成正比。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
   - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p41:e1
@@ -571,7 +571,7 @@ claims:
   object_id: null
   predicate: has_property
   value: 由线圈引出两根线，将速度变化产生的交变电压信号送至ABS电子控制器（ECU）
-  statement: 车轮速度传感器由线圈引出两根线，将其速度变化产生的交变电压信号送至ABS的电子控制器（ECU）。
+  statement: 车轮速度传感器的线圈接出两根导线，把因速度变化而产生的交变电压信号传送给ABS电子控制器（ECU）。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
   - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p42:e3
@@ -581,7 +581,7 @@ claims:
   object_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k34
   predicate: uses
   value: 引出线采用屏蔽线，防止外部电磁波对速度信号的干扰
-  statement: 为防止外部电磁波对速度信号的干扰，传感器的引出线采用屏蔽线，以保证将反映车轮速度变化的交变电压（频率与振幅）信号准确地送到ABS电子控制器（ECU）。
+  statement: 传感器的引出线做成屏蔽线，用来抵挡外界电磁波对速度信号的干扰，使反映车轮速度变化的交变电压（其频率和振幅随车速而变）能被准确送往ABS电子控制器（ECU）。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
   - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p42:e3
@@ -601,7 +601,7 @@ claims:
   object_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k12
   predicate: actuates
   value: 接受电子控制器（ECU）的指令，通过（控制）电磁阀的动作实现制动压力的自动调节（减压、保压、增压）
-  statement: 制动压力调节器的功用是接受电子控制器（ECU）的指令，通过（控制）电磁阀的动作来实现制动压力的自动调节（减压、保压、增压）。
+  statement: 制动压力调节器接收电子控制器（ECU）发来的指令，并借助电磁阀的动作，自动完成制动压力的减压、保压和增压调节。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
   - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p42:e4
@@ -650,8 +650,8 @@ claims:
   subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k15
   object_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k20
   predicate: connects_via
-  value: 压力调节器自成一单独部件，通过制动管路与制动总泵及真空助力器相连接
-  statement: 分离（组合）式压力调节器的结构特点：压力调节器自成一单独部件，通过制动管路与制动总泵及真空助力器相连接。
+  value: 调节器本身是一个独立部件，靠制动管路同制动总泵、真空助力器相连
+  statement: 分离（组合）式压力调节器在结构上的特点是：调节器本身是一个独立部件，靠制动管路同制动总泵、真空助力器相连。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
   - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p42:e5
@@ -724,7 +724,7 @@ claims:
   object_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k21
   predicate: has_part
   value: null
-  statement: 整体式压力调节器由双腔制动总泵、液压助力器、储液室、电磁阀体和制动供能装置等部分组成，双腔制动总泵为其一。
+  statement: 整体式压力调节器包含液压助力器、双腔制动总泵、储液室、电磁阀体以及制动供能装置等几个部分，本条指其中的双腔制动总泵。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
   - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p43:e3
@@ -734,7 +734,7 @@ claims:
   object_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k22
   predicate: has_part
   value: null
-  statement: 整体式压力调节器由双腔制动总泵、液压助力器、储液室、电磁阀体和制动供能装置等部分组成，液压助力器为其一。
+  statement: 整体式压力调节器包含双腔制动总泵、储液室、液压助力器、电磁阀体以及制动供能装置等几个部分，本条指其中的液压助力器。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
   - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p43:e3
@@ -744,7 +744,7 @@ claims:
   object_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k26
   predicate: has_part
   value: null
-  statement: 整体式压力调节器由双腔制动总泵、液压助力器、储液室、电磁阀体和制动供能装置等部分组成，储液室为其一。
+  statement: 整体式压力调节器包含液压助力器、储液室、双腔制动总泵、电磁阀体以及制动供能装置等几个部分，本条指其中的储液室。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
   - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p43:e3
@@ -754,7 +754,7 @@ claims:
   object_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k27
   predicate: has_part
   value: null
-  statement: 整体式压力调节器由双腔制动总泵、液压助力器、储液室、电磁阀体和制动供能装置等部分组成，电磁阀体为其一。
+  statement: 整体式压力调节器包含双腔制动总泵、液压助力器、电磁阀体、储液室以及制动供能装置等几个部分，本条指其中的电磁阀体。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
   - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p43:e3
@@ -764,7 +764,7 @@ claims:
   object_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k28
   predicate: has_part
   value: null
-  statement: 整体式压力调节器由双腔制动总泵、液压助力器、储液室、电磁阀体和制动供能装置等部分组成，制动供能装置为其一。
+  statement: 整体式压力调节器包含制动供能装置、双腔制动总泵、液压助力器、储液室以及电磁阀体等几个部分，本条指其中的制动供能装置。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
   - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p43:e3
@@ -823,8 +823,8 @@ claims:
   subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k21
   object_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k38
   predicate: supplies
-  value: 双腔制动总泵的两腔分别向左右两前轮制动分泵提供制动液
-  statement: 双腔制动总泵的两腔分别向左右两前轮制动分泵提供制动液。
+  value: 双腔制动总泵的两个腔各自为一个前轮（左前轮、右前轮）的制动分泵供给制动液
+  statement: 双腔制动总泵的两个腔各自为一个前轮（左前轮、右前轮）的制动分泵供给制动液。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
   - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p43:e3
@@ -833,8 +833,8 @@ claims:
   subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k22
   object_id: null
   predicate: has_function
-  value: 一是向两后轮制动分泵供给制动液；二是对双腔制动总泵进行制动助力
-  statement: 液压助力器的功用：一是向两后轮制动分泵供给制动液；二是对双腔制动总泵进行制动助力。
+  value: 其一为两个后轮的制动分泵提供制动液；其二为双腔制动总泵提供制动助力
+  statement: 液压助力器有两个功用：其一为两个后轮的制动分泵提供制动液；其二为双腔制动总泵提供制动助力。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
   - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p43:e3
@@ -864,7 +864,7 @@ claims:
   object_id: null
   predicate: has_property
   value: 制动可靠性明显提高；与双管路制动系统相比，各有一条制动管路损坏失效后，最大制动力的保持三管路系统比双管路系统高（具体数值见表2-1，在页44起范围）
-  statement: （总泵+助力器的组合）构成了三管路制动系统，使其制动可靠性明显提高；三管路制动系统与双管路制动系统相比，在各有一条制动管路损坏失效后，其最大制动力的保持，三管路系统要比双管路系统高。
+  statement: 总泵与助力器组合在一起即构成三管路制动系统，制动的可靠性因此显著提升；若三管路系统与双管路系统同样坏掉一条制动管路，三管路系统所能保住的最大制动力大于双管路系统。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
   - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p43:e3
@@ -1324,8 +1324,9 @@ review_status: GENERATED_REVIEW_PENDING
 page_ledger_ref: page-ledger.yaml
 generation_receipt:
   writer: zcode-main-session:book-integrator
-  extractor_model: glm-flash-free
-  generated_utc: '2026-11-20T00:26:17+00:00'
+  extractors:
+  - glm-flash-free
+  generated_utc: '2026-11-26T20:50:20+00:00'
   source_pdf_sha256: ed17c5309131660bdaa2d8423004fcd003259bd7fb417c6e050a9e675da9cc24
   chapters:
   - c02s1s2a

@@ -9,19 +9,19 @@ This is an original summary, not a reproduction of source text; scope and eviden
 - **defined_as**: VTEC的中文全称为可变气门正时和升程电子控制系统，书中称其为本田的专有技术。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p5:e1.  
   Applicability: `{"engine":null,"make":"Honda","model":"本田车系"}`  
-- **adjusts_valvetrain_by_parameters**: VTEC能随发动机转速、负荷、冷却液温度等运行参数的变化，适当调整配气正时和气门升程，使发动机在高速、低速下均能达到最高效率。  
+- **adjusts_valvetrain_by_parameters**: 发动机的转速、负荷、冷却液温度等运行参数发生变化时，VTEC会对配气正时与气门升程作相应调整，让发动机不论在高速区还是低速区都能获得最高效率。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p5:e1.  
   Applicability: `{"engine":null,"make":"Honda","model":"本田车系"}`  
-- **has_structure**: VTEC系统的进气凸轮轴上分别有三个凸轮面，分别顶置摇臂轴上的三个摇臂。  
+- **has_structure**: 在VTEC系统里，进气凸轮轴设有三个凸轮面，每一个各自对应并顶动摇臂轴上的一个摇臂（共三个）。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p5:e1.  
   Applicability: `{"engine":null,"make":"Honda","model":"本田车系"}`  
-- **forms_operating_mode**: 发动机处于低转速或低负荷时三个摇臂之间无任何连接，进气主摇臂和进气辅摇臂分别顶动两个进气门，使两者具有不同的正时及升程，形成低速工作模式。  
+- **forms_operating_mode**: 当发动机转速或负荷较低时，三个摇臂彼此并不相连，主摇臂与辅摇臂各自驱动一个进气门，两门的开启时刻和升程因此不相同，这就是低速模式。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p5:e1.  
   Applicability: `{"engine":null,"make":"Honda","model":"本田车系"}`  
 - **idle_behavior_in_low_speed_mode**: 低速工作模式下，中间的高速摇臂不顶动气门，只在摇臂轴上做无效的运动（该句自p0005行末跨页续至p0006行首）。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p5:e1, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p6:e1.  
   Applicability: `{"engine":null,"make":"Honda","model":"本田车系"}`  
-- **receives_and_processes_sensor_parameters**: 转速不断提高时，发动机各传感器将监测到的负荷、转速、车速以及冷却液温度等参数送到ECM/PCM，由ECM/PCM分析处理。  
+- **receives_and_processes_sensor_parameters**: 随着转速持续升高，负荷、转速、车速、冷却液温度等被发动机各传感器测得的参数被送入ECM/PCM，由它进行分析和处理。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p6:e1.  
   Applicability: `{"engine":null,"make":"Honda","model":"本田车系"}`  
 - **triggers_high_speed_switch**: 当需要变换为高速工作模式时，ECM/PCM发出一个信号打开摇臂轴控制电磁阀（VTEC电磁阀），使压力机油进入摇臂轴内顶动VTEC切换活塞。  
@@ -30,7 +30,7 @@ This is an original summary, not a reproduction of source text; scope and eviden
 - **connects_rockers_into_high_speed_mode**: VTEC切换活塞被压力机油顶动后，使三只摇臂连接成一体，两只气门都按高速模式工作。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p6:e1.  
   Applicability: `{"engine":null,"make":"Honda","model":"本田车系"}`  
-- **triggers_return_to_low_speed**: 当发动机转速降低到气门正时需要再次变换时，ECM/PCM再次发出信号打开VTEC电磁阀，使压力机油泄出，气门再次回到低速工作模式。  
+- **triggers_return_to_low_speed**: 发动机转速下降到需要再次改变气门正时时，ECM/PCM会重新发出信号让VTEC电磁阀打开；压力机油随之泄掉，气门便重新按低速模式工作。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p6:e1.  
   Applicability: `{"engine":null,"make":"Honda","model":"本田车系"}`  
 - **depicted_low_speed_layout**: 图1-1以结构剖视与油路示意展示了低速工作模式的构成：两个低升程凸轮、三个进气摇臂、VTEC切换活塞与回位弹簧，压力机油来自机油泵并经摇臂轴控制电磁阀（阀芯）控制。  
@@ -72,7 +72,7 @@ This is an original summary, not a reproduction of source text; scope and eviden
 - **composed_of**: 电子节气门控制系统由节气门电动机、节气门位置（TP）传感器A/B、加速踏板位置（APP）传感器A/B、电子节气门控制系统（ETCS）控制继电器及ECM/PCM组成（图1-4）。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p7:e2.  
   Applicability: `{"engine":null,"make":"Honda","model":"本田车系"}`  
-- **regulates_intake_air**: 电子节气门控制系统主要运用节气门位置传感器感知节气门的开度，并通过车辆内部的加速踏板位置（APP）传感器A/B信号协同操作，来调节吸入气缸中的空气量。  
+- **regulates_intake_air**: 电子节气门控制系统主要靠节气门位置传感器检测节气门开了多大，同时结合车内加速踏板位置（APP）传感器A/B传来的信号配合工作，从而控制进入气缸的空气量。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p7:e2.  
   Applicability: `{"engine":null,"make":"Honda","model":"本田车系"}`  
 - **depicted_wiring_layout**: 图1-4示出ETCS电路连接关系：APP传感器A/B与TP传感器A/B分别经电源/信号/接地线接入ECM/PCM，节气门电动机由ETCSM+与ETCSM-两线驱动，系统还有IG1(ETCS)电源、PGM/ETCS接地，并接收来自发动机其他传感器与来自巡航控制继电器的信号。  
@@ -105,7 +105,7 @@ This is an original summary, not a reproduction of source text; scope and eviden
 - **composed_of**: 燃油蒸发排放控制系统采用电控EVAP系统，主要由EVAP双通阀、EVAP活性炭罐、EVAP活性炭罐净化阀、EVAP管以及ECM/PCM组成（图1-7）。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p8:e4.  
   Applicability: `{"engine":null,"make":"Honda","model":"本田车系"}`  
-- **function_store_and_purge**: EVAP系统的作用在于尽量减少排入大气的燃油蒸气；燃油蒸气被临时存储在EVAP活性炭罐内，直到从活性炭罐净化后输送至发动机进行燃烧。  
+- **function_store_and_purge**: EVAP系统的用途是尽可能降低排到大气中的燃油蒸气量：燃油蒸气先暂时被EVAP活性炭罐吸附储存，之后再经净化送去发动机烧掉。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p8:e4.  
   Applicability: `{"engine":null,"make":"Honda","model":"本田车系"}`  
 - **composed_of_hose_routing**: 曲轴箱强制通风系统（PCV）主要由PCV软管、PCV阀组成；一般一条PCV软管接通空气滤清器至气门室盖，另一条接通PCV阀至进气歧管（图1-8）。  
@@ -114,7 +114,7 @@ This is an original summary, not a reproduction of source text; scope and eviden
 - **structure_and_location**: PCV阀由柱塞式阀门和弹簧构成，位于进气歧管的一侧。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p10:e2.  
   Applicability: `{"engine":null,"make":"Honda","model":"本田车系"}`  
-- **vacuum_determines_blowby_flow**: 进气歧管的真空度决定了PCV阀的开闭及开启的程度，而PCV阀的开闭及开启程度又决定了窜气混合气被重新吸入进气歧管参加燃烧的数量。  
+- **vacuum_determines_blowby_flow**: PCV阀是否打开、开多大，取决于进气歧管的真空度；而重新被吸入进气歧管参与燃烧的窜气混合气有多少，又由PCV阀的开闭状态和开启程度决定。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p10:e2.  
   Applicability: `{"engine":null,"make":"Honda","model":"本田车系"}`  
 - **depicted_flow_legend**: 图1-8以图例标注两种流向：黑色箭头表示窜缸水蒸气，白色箭头表示新鲜空气，并标出两条PCV软管与PCV阀（局部放大）的位置。  
@@ -126,7 +126,7 @@ This is an original summary, not a reproduction of source text; scope and eviden
 - **adjusts_generator_voltage**: ECM/PCM根据蓄电池传感器的数据向发电机下达充电指令，通过此数据连接线可控制发电机电压在12.5~14.5V之间进行调整，增减以0.1V为单位。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p10:e2.  
   Applicability: `{"engine":null,"make":"Honda","model":"本田车系"}`  
-- **battery_benefit**: EMS系统可减少由于不规范的行驶模式引发的蓄电池问题，同时蓄电池维持一定的充电量也可提升蓄电池的寿命。  
+- **battery_benefit**: 行驶方式不规范带来的蓄电池故障可以靠EMS系统减轻；另一方面，让蓄电池始终保持一定的电量，也有助于延长其使用寿命。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p10:e2.  
   Applicability: `{"engine":null,"make":"Honda","model":"本田车系"}`  
 - **tracks_charge_state_periodically**: EMS采用的蓄电池传感器可定期追踪调查蓄电池的整体充电状态（EMS主要功能之一）。  
@@ -138,43 +138,43 @@ This is an original summary, not a reproduction of source text; scope and eviden
 - **raises_dtc_on_fault**: EMS在发生不良故障时会出现故障码并显示其故障内容（EMS主要功能之三）。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p10:e2.  
   Applicability: `{"engine":null,"make":"Honda","model":"本田车系"}`  
-- **defined_as**: 主动噪声控制（ANC）系统也称有源噪声控制、有源消声、有源降噪，是一种利用附加声源在指定区域内人为地、有目的地产生抵消声信号来控制原始声信号的降噪方法。  
+- **defined_as**: 主动噪声控制（ANC）系统又有有源噪声控制、有源消声、有源降噪等叫法；其原理是借助附加的声源，在特定区域里有目的地制造出起抵消作用的声信号，以此抑制原来的声音。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p11:e1.  
   Applicability: `{"engine":null,"make":"Honda","model":"本田车系"}`  
-- **composed_of**: ANC系统包括ANC-ECU、误差信号传感器、初级声源传感器、扬声器四大部分，通过扬声器发送小声音来消除发动机噪声（图1-10）。  
+- **composed_of**: ANC系统由ANC-ECU、误差信号传感器、初级声源传感器和扬声器四个部分构成；扬声器发出很小的声音，用来抵消发动机的噪声（图1-10）。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p11:e1.  
   Applicability: `{"engine":null,"make":"Honda","model":"本田车系"}`  
 - **composed_of_and_control_chain**: 主动控制发动机支座（ACM）系统由前、后主动控制支座和ACM-ECU控制单元组成（图1-11）；工作时两个支座都由ACM-ECU控制单元进行控制，ACM-ECU从ECM/PCM接收信号。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p11:e3.  
   Applicability: `{"engine":null,"make":"Honda","model":"本田车系"}`  
-- **structure**: 主动控制支座是一个充液式发动机支座，由一个上密封液体室和一个下线性电磁阀驱动室组成（图1-12），主要部件包括线性电磁阀、柱塞总成、支座橡胶以及振动板等。  
+- **structure**: 主动控制支座属于充液式发动机支座，上部为密封的液体室，下部为由线性电磁阀驱动的室（图1-12）；线性电磁阀、柱塞总成、支座橡胶和振动板等是其主要部件。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p11:e3.  
   Applicability: `{"engine":null,"make":"Honda","model":"本田车系"}`  
-- **counter_phase_vibration_mechanism**: 主动控制支座工作时由ACM-ECU控制，驱动电磁阀能使向密封液体加压和减压的柱塞移动；通过向与发动机振动相反的相位执行该程序，以减少传送到车身的发动机振动。  
+- **counter_phase_vibration_mechanism**: 主动控制支座在工作时受ACM-ECU控制：电磁阀被驱动后，柱塞随之移动，对密封液体交替加压与减压；这一动作的相位与发动机振动相反，因而传到车身的发动机振动得以减弱。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p11:e3.  
   Applicability: `{"engine":null,"make":"Honda","model":"本田车系"}`  
-- **principle_outside_first**: 诊断原则（1）先外后里：发动机出现故障时，先对电子控制系统以外的可能故障部位予以检查。  
+- **principle_outside_first**: 诊断原则（1）为先外后里：发动机发生故障后，应先排查电子控制系统以外那些可能出问题的部位。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p12:e1.  
   Applicability: `{"engine":null,"make":"Honda","model":"本田车系"}`  
 - **principle_simple_first**: 诊断原则（2）先简后繁：直观检查最为简单，可先用看、摸、听等就车检查项目进行检查——看线路是否松脱断裂、油路是否漏油、进气管路有无破损漏气；摸可疑线路连接处有无不正常高温以判断接触不良；听有无漏气声、发动机异响及喷油器有无规律的咔嗒声。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p12:e1.  
   Applicability: `{"engine":null,"make":"Honda","model":"本田车系"}`  
-- **principle_familiar_first**: 诊断原则（3）先熟后生：由于结构和使用环境等原因，某一故障现象可能以某些总成部件的故障最为常见，应先检查这些常见故障部位，若未找出故障，再检查其他不常见的可能故障部位。  
+- **principle_familiar_first**: 诊断原则（3）为先熟后生：受结构、使用环境等因素影响，一种故障现象往往在某几个总成或部件上最常出现，所以应先查这些常见部位；找不到故障时，再去查其他较少出现的可能部位。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p12:e1.  
   Applicability: `{"engine":null,"make":"Honda","model":"本田车系"}`  
-- **principle_code_first**: 诊断原则（4）代码优先：电子控制系统一般都有故障自诊断功能，应先读取故障码并检查、排除故障码所指的故障部位；待故障码所指故障消除后，如果故障现象还未消除，再检查可能存在故障的其他部位。  
+- **principle_code_first**: 诊断原则（4）为代码优先：电控系统通常带有故障自诊断功能，因此应先读故障码，并对故障码指向的部位进行检查和排除；该部位的故障排除之后若故障现象依然存在，再检查其他可能有故障的部位。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p12:e1.  
   Applicability: `{"engine":null,"make":"Honda","model":"本田车系"}`  
-- **principle_think_before_act**: 诊断原则（5）先思后行：对发动机的故障现象先进行故障分析，在了解了可能的故障原因的基础上再进行故障检查。  
+- **principle_think_before_act**: 诊断原则（5）是先思后行：面对发动机的故障表现，应当先分析故障、弄清可能的原因有哪些，然后再动手检查。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p12:e1.  
   Applicability: `{"engine":null,"make":"Honda","model":"本田车系"}`  
-- **principle_prepare_before_use**: 诊断原则（6）先备后用：检修该型车辆时应准备有关检修数据资料和相关检测工具；也可利用无故障车辆对其系统有关参数进行测量，作为检查同类车辆的检测比较参数。  
+- **principle_prepare_before_use**: 诊断原则（6）为先备后用：检修这一车型之前，要备好相关的检修数据资料和检测工具；还可以找一辆没有故障的同类车，测出其系统相关参数，作为检查同类车辆时的对比依据。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p12:e1.  
   Applicability: `{"engine":null,"make":"Honda","model":"本田车系"}`  
-- **method_visual_diagnosis**: 诊断方法（1）直观诊断：通过人的感觉器官对汽车故障现象进行看、听、嗅等，了解和掌握故障现象的特点，进行分析判断，初步确定出故障范围及部位。  
+- **method_visual_diagnosis**: 诊断方法（1）为直观诊断，即靠人的感官去观察、倾听和嗅闻故障表现，在掌握其特点后进行分析判断，对故障所在的范围和部位作出初步估计。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p12:e2.  
   Applicability: `{"engine":null,"make":"Honda","model":"本田车系"}`  
-- **method_self_diagnosis_system**: 诊断方法（2）利用自诊断系统诊断：随车诊断是利用汽车电控故障自诊断功能对电控发动机故障进行诊断的方法，即调取发动机电控系统故障码，然后根据故障码表的故障提示快速找出故障所在。  
+- **method_self_diagnosis_system**: 诊断方法（2）是借助自诊断系统：随车诊断依靠汽车电控装置的故障自诊断功能来查找电控发动机的故障，做法是先读出发动机电控系统的故障码，再依照故障码表给出的提示迅速定位故障。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p12:e2.  
   Applicability: `{"engine":null,"make":"Honda","model":"本田车系"}`  
 - **method_simple_instruments**: 诊断方法（3）利用简单仪表诊断：如利用万用表对电控发动机故障进行诊断。  
@@ -186,7 +186,7 @@ This is an original summary, not a reproduction of source text; scope and eviden
 - **method_symptom_simulation**: 诊断方法（5）故障征兆模拟试验方法：主要有振动法、加热法、水淋法和电器全接通法四种。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p12:e2.  
   Applicability: `{"engine":null,"make":"Honda","model":"本田车系"}`  
-- **method_part_swapping**: 诊断方法（6）部件互换法：将怀疑有故障的电子部件用正常的电子部件替代，以判断故障原因的一种方法。  
+- **method_part_swapping**: 诊断方法（6）叫部件互换法：拿一个正常的电子部件去替换被怀疑有问题的电子部件，据此判断故障出自哪里。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p12:e2.  
   Applicability: `{"engine":null,"make":"Honda","model":"本田车系"}`  
 - **depicted_as_flowchart**: 书中给出汽车故障诊断基本流程（图1-13），该流程以本田HDS诊断仪连接、读取与清除DTC为主线展开。  

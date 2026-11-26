@@ -70,3 +70,4 @@
 ## Residual risks / unfinished
 - Remaining pages are PENDING (not silently skipped); completion requires full-page accounting per SKILL section 5.
 - 目录页未读取（PENDING）；表1-1 常见故障诊断表起始于 pdf14，范围外仅登记边界
+- RIGHTS GATE PASS: no published text field shares >= 25 identical characters with the book text (196 fields checked against pdf text-layer dump).

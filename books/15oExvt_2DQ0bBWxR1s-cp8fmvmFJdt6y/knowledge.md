@@ -80,11 +80,11 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p17:e2.  
 - **performs_function**: Q7 电控释文段给出电子控制系统功用：按工况定最佳控制方案并执行，含故障自诊断。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p19:e2.  
-- **has_component**: 正文称电子控制系统都由传感器、电子控制器（ECU）和执行器3部分组成，本条对应传感器部分。  
+- **has_component**: 书中说明电控系统由3大环节构成——传感器、电子控制器（ECU）以及执行器；本条指其中的传感器环节。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p19:e2.  
-- **has_component**: 正文称电子控制系统都由传感器、电子控制器（ECU）和执行器3部分组成，本条对应电子控制器（ECU）部分。  
+- **has_component**: 书中说明电控系统由3大环节构成——传感器、电子控制器（ECU）以及执行器；本条指其中的电子控制器（ECU）环节。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p19:e2.  
-- **has_component**: 正文称电子控制系统都由传感器、电子控制器（ECU）和执行器3部分组成，本条对应执行器部分。  
+- **has_component**: 书中说明电控系统由3大环节构成——传感器、电子控制器（ECU）以及执行器；本条指其中的执行器环节。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p19:e2.  
 - **realizes_mechanism**: 正文说明电子控制系统的体系结构（单片机为中心的微型计算机控制系统）与核心部件（ECU）。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p19:e2.  

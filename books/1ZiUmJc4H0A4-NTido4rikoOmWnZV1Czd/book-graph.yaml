@@ -113,7 +113,7 @@ claims:
   predicate: relates_to
   object_id: null
   value: 行驶安全、延长轮胎寿命、降低燃油油耗
-  statement: 书中指出转向系统关系到汽车行驶的安全、延长轮胎寿命和降低燃油油耗。
+  statement: 书中指出，转向系统不仅关乎行车安全，还影响到轮胎能否延长使用寿命以及燃油消耗能否降低。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
   - book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p15:e1
@@ -219,7 +219,7 @@ claims:
   subject_id: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k01
   predicate: requires_safety_constraint
   object_id: null
-  value: 拆卸有气囊的转向盘之前，应先拆下蓄电池负极电缆，等1min后才能进行诊断和维修工作
+  value: 拆带气囊的转向盘以前，要先断开蓄电池负极电缆，并等满1min，之后才可以开始诊断与维修
   statement: 书中安全前提：拆卸有气囊的转向盘前应先拆下蓄电池负极电缆并等1min，之后才能进行诊断和维修工作。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
@@ -235,7 +235,7 @@ claims:
   predicate: has_backup_power
   object_id: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k13
   value: null
-  statement: 书中解释许多气囊系统另有独立的后备供电电源，确保碰撞中汽车电源（蓄电池等）断开后，后备电源仍会提供能量使气囊打开。
+  statement: 书中解释：不少气囊系统还另配一套独立的后备供电电源；这样即使碰撞时汽车电源（蓄电池等）已断开，后备电源依旧能提供能量让气囊打开。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
   - book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p17:e2
@@ -285,7 +285,7 @@ claims:
   predicate: follow_oem_manual
   object_id: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k26
   value: null
-  statement: 书中要求气囊指示灯工作状况随车辆型号和生产年代不同而不同，需要仔细查看生产厂家维修手册中关于气囊指示灯工作的部分。
+  statement: 书中提醒：车辆型号、生产年代不同，气囊指示灯的工作状况也不同，所以要仔细查阅生产厂家维修手册里讲气囊指示灯工作的那部分内容。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
   - book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p17:e3
@@ -296,7 +296,7 @@ claims:
   predicate: may_indicate
   object_id: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k12
   value: null
-  statement: 书中指出当气囊指示灯不按生产厂家规定状况工作时，气囊系统可能有故障，会造成汽车发生碰撞时气囊可能不打开（原书保留"可能"措辞）。
+  statement: 书中说明：若气囊指示灯的工作状况不符合生产厂家的规定，气囊系统就可能存在故障，其后果是汽车发生碰撞时气囊有可能不打开（原书两处用的都是「可能」，照实保留）
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
   - book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p17:e3
@@ -310,7 +310,7 @@ claims:
   predicate: follow_oem_manual
   object_id: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k26
   value: null
-  statement: 书中说明转向盘以及气囊的拆卸步骤随车型的不同而不同，应按生产厂在维修手册中提供的步骤进行。
+  statement: 书中说明：车型不同，转向盘和气囊的拆卸步骤也不一样，应当按照生产厂维修手册给出的步骤操作。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
   - book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p17:e4
@@ -372,7 +372,7 @@ claims:
   subject_id: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k01
   predicate: removal_step
   object_id: null
-  value: 典型气囊模块和转向盘拆卸步骤④：从转向盘上拉出气囊控制单元（气囊控制单元也称为转向盘垫），再拆下模块的电气接头（见图1-7）
+  value: 典型气囊模块和转向盘拆卸步骤④：把气囊控制单元从转向盘上拉出来（这种控制单元又叫转向盘垫），随后把模块的电气接头拆开（见图1-7）
   statement: 书中步骤④为从转向盘上拉出气囊控制单元（也称转向盘垫），再拆下模块的电气接头。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
@@ -490,7 +490,7 @@ claims:
   subject_id: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k01
   predicate: removal_step
   object_id: null
-  value: 典型气囊模块和转向盘拆卸步骤⑨：拆下固定时钟发条形状电气接头的紧固螺钉，取下接头（见图1-10）
+  value: 典型气囊模块和转向盘拆卸步骤⑨：把紧固时钟发条形状电气接头的螺钉卸下，再将该接头取下（见图1-10）
   statement: 书中步骤⑨为拆下固定时钟发条形状电气接头的紧固螺钉并取下接头。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
@@ -514,8 +514,8 @@ claims:
   subject_id: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k01
   predicate: requires_safety_constraint
   object_id: null
-  value: 在诊断和修理任何与气囊系统相关的零件前，应先拆下蓄电池的负极，一定要等1min后再工作，否则气囊会意外地打开
-  statement: 拆卸注意事项①重申：诊断和修理任何与气囊系统相关零件前应先拆下蓄电池负极，一定要等1min后再工作，否则气囊会意外地打开。
+  value: 对气囊系统的任何相关零件做诊断或修理之前，必须先把蓄电池负极拆下，并等待1min之后才可作业，否则气囊会意外打开
+  statement: 拆卸注意事项①再次强调：在诊断、修理任何气囊系统相关零件以前，都要先断开蓄电池负极，并且必须等满1min才能动手，不然气囊会意外打开。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
   - book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p20:e1
@@ -528,7 +528,7 @@ claims:
   predicate: follow_oem_manual
   object_id: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k26
   value: null
-  statement: 拆卸注意事项②说明气囊维修的注意事项随着车辆的不同而不同，应按生产厂家维修手册中规定的气囊维修步骤进行。
+  statement: 拆卸注意事项②指出：不同车辆的气囊维修注意事项并不相同，必须依照生产厂家维修手册里规定的步骤来维修气囊。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
   - book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p20:e1
@@ -540,8 +540,8 @@ claims:
   subject_id: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k01
   predicate: prohibited_tool
   object_id: null
-  value: 不要用诸如12V的检测灯或带自备电源的检测灯来诊断气囊系统；应使用生产厂家推荐的工具
-  statement: 拆卸注意事项③规定诊断维修气囊车辆的气囊系统或电子系统时应用生产厂家推荐的工具，不要用诸如12V的检测灯或带自备电源的检测灯来诊断气囊系统，工具使用不当会造成气囊的意外打开。
+  value: 诊断气囊系统时不能使用12V检测灯或自带电源的检测灯之类的工具；应当改用生产厂家所推荐的工具
+  statement: 拆卸注意事项③规定：对气囊车辆的气囊系统或电子系统做诊断维修时，要使用生产厂家推荐的工具；像12V检测灯、自带电源的检测灯这类工具不得用来诊断气囊系统，因为工具用错会导致气囊意外打开。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
   - book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p20:e1
@@ -553,7 +553,7 @@ claims:
   subject_id: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k01
   predicate: precaution_step
   object_id: null
-  value: 在拆卸蓄电池负极电缆线之前，注意记住调整收音机的各个操作步骤，并在蓄电池负极电缆重新接上后，重新调整收音机和时钟
+  value: 拆蓄电池负极电缆之前，先把收音机的各项调节操作记下来；负极电缆重新装回之后，再把收音机和时钟重新调好
   statement: 拆卸注意事项④要求拆蓄电池负极电缆前记住收音机各操作步骤，重新接上后重新调整收音机和时钟。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
@@ -577,7 +577,7 @@ claims:
   subject_id: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k01
   predicate: prohibited_action
   object_id: null
-  value: 不要用手锤敲打转向轴顶部来拆卸转向盘，这样会损坏转向轴
+  value: 拆卸转向盘时不可用手锤敲击转向轴的顶部，否则转向轴会被损坏
   statement: 拆卸注意事项⑥禁止用手锤敲打转向轴顶部来拆卸转向盘，指出这样会损坏转向轴。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
@@ -589,7 +589,7 @@ claims:
   subject_id: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k02
   predicate: installation_step
   object_id: null
-  value: 带安全气囊转向盘安装步骤①：确保前轮笔直向前方向，用手卷紧（逆时针方向）时钟发条形状的电气接头
+  value: 带安全气囊转向盘安装步骤①：确认两前轮朝正前方，再用手把时钟发条形状的电气接头卷紧（卷紧方向为逆时针）
   statement: Q2安装步骤①为确保前轮笔直向前方向，用手按逆时针方向卷紧时钟发条形状的电气接头。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
@@ -602,7 +602,7 @@ claims:
   subject_id: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k02
   predicate: installation_step
   object_id: null
-  value: 带安全气囊转向盘安装步骤②：将时钟发条形状电气接头顺时针松开3圈，并将其中部表面的红色记号（见图1-11）与电缆圆周上的槽对准（此即时钟发条形状接头的对中方式）
+  value: 带安全气囊转向盘安装步骤②：把时钟发条形状的电气接头朝顺时针方向松3圈，然后让接头中部表面上的红色记号（见图1-11）对准电缆圆周上的槽，这一步就是该接头的对中
   statement: Q2安装步骤②为将时钟发条形状电气接头顺时针松开3圈，并把接头中部表面的红色记号与电缆圆周上的槽对准，此为接头的对中方式。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
@@ -688,7 +688,7 @@ claims:
   subject_id: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k02
   predicate: installation_step
   object_id: null
-  value: 带安全气囊转向盘安装步骤⑦：将气囊控制单元放在转向盘顶部，连接气囊模块接头，安装并拧紧固定气囊的自攻螺钉
+  value: 带安全气囊转向盘安装步骤⑦：把气囊控制单元置于转向盘顶部，接好气囊模块接头，再装上固定气囊用的自攻螺钉并拧紧
   statement: Q2安装步骤⑦为将气囊控制单元放在转向盘顶部、连接气囊模块接头、安装并拧紧固定气囊的自攻螺钉（⑦跨printed 6~7两页连读）。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
@@ -726,7 +726,7 @@ claims:
   subject_id: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k03
   predicate: requires_attention
   object_id: null
-  value: 除将时钟发条形状的电气连接件做好对中外，还要注意转向盘的位置和与转向盘相关的各个开关的正确安装
+  value: 除了要把时钟发条形状的电气连接件对中之外，还应留意转向盘的安装位置，以及与转向盘有关的各开关要装得正确
   statement: Q3导语指出安装带气囊转向盘时，除做好时钟发条形状电气连接件的对中外，还要注意转向盘位置和相关各开关的正确安装。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
@@ -784,7 +784,7 @@ claims:
   subject_id: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k22
   predicate: has_component
   object_id: null
-  value: 转向灯开关、报警开关、前照灯变光开关以及刮水器开关（或统称组合开关），由一个控制手柄操纵，安装位置在转向盘下方（见图1-13）
+  value: 转向灯开关、报警开关、前照灯变光开关和刮水器开关合称组合开关，它们都由同一个控制手柄来操作，装在转向盘的下方（见图1-13）
   statement: 书中说明转向灯开关、报警开关、前照灯变光开关及刮水器开关（或统称组合开关）由一个控制手柄操纵，安装在转向盘下方。
   source_kind: BOOK_BODY_DIRECT
   evidence_ids:
@@ -795,7 +795,7 @@ claims:
   subject_id: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k22
   predicate: shown_in
   object_id: null
-  value: 图1-13 转向、报警、变光及刮水器开关（组合开关）；图例9项：点火开关触点、变光开关、推杆、钥匙筒、刮水器开关、点火开关钥匙、手柄、转向灯开关、报警灯开关
+  value: 图1-13 所示为组合开关，即转向、报警、变光及刮水器这几个开关；图例共9项，分别是：点火开关触点，变光开关，推杆，钥匙筒，刮水器开关，点火开关钥匙，手柄，转向灯开关，报警灯开关
   statement: 图1-13示出组合开关总成，图例按9个编号标注组成部件。
   source_kind: BOOK_FIGURE_DIRECT
   evidence_ids:
@@ -831,7 +831,7 @@ claims:
   subject_id: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k25
   predicate: shown_in
   object_id: null
-  value: 图1-14 带有联锁板的转向柱上部（横向排印）；图例：1、5、7、19、22、25、28、30、34、35.螺钉；2.转向灯开关总成；3.轴承；4.轴承座；6.点火开关拉杆；8.拐柄；9、26.手柄；10.弹簧；11.弹簧安装位置；12.锁壳；13.手柄总成；14、20.壳体；15.锁板弹簧；16.转向轴；17.锁板；18.套管总成；21.指针；23.锁壳；24.锁壳盖；27.点火开关联动杆；29.变速器手柄出口；31.弹簧；32.柱塞；33.钥匙灯
+  value: 图1-14 为带有联锁板的转向柱上部（该页横向排印）。图例对照如下：螺钉对应多处编号，分别是1号、5号、7号、19号、22号、25号、28号、30号、34号以及35号；转向灯开关总成为2号，轴承为3号，轴承座为4号，点火开关拉杆为6号，拐柄为8号，手柄是9和26号，弹簧为10号，弹簧安装位置为11号，锁壳为12号，手柄总成为13号，壳体是14和20号，锁板弹簧为15号，转向轴为16号，锁板为17号，套管总成为18号，指针为21号，锁壳为23号，锁壳盖为24号，点火开关联动杆为27号，变速器手柄出口为29号，弹簧为31号，柱塞为32号，钥匙灯为33号。
   statement: 图1-14为带有联锁板的转向柱上部的整页分解图（横向排印，经旋转核读），图例列出各编号零件名称。
   source_kind: BOOK_FIGURE_DIRECT
   evidence_ids:
@@ -1214,7 +1214,7 @@ evidence:
   printed_page_label: '7'
   section_id: c01q0104
   asset_id: c01q0104-F21-2
-  locator: 左下图1-13 转向、报警、变光及刮水器开关（组合开关）及图例、图注
+  locator: 左下方的组合开关图（图1-13）及其图例与图注
   source_kind: BOOK_FIGURE_DIRECT
   observation_summary: 图1-13以9个编号图例分解示出组合开关总成的组成部件。
   reader_model: glm-flash-free
@@ -1246,8 +1246,9 @@ review_status: GENERATED_REVIEW_PENDING
 page_ledger_ref: page-ledger.yaml
 generation_receipt:
   writer: zcode-main-session:book-integrator
-  extractor_model: glm-flash-free
-  generated_utc: '2026-11-19T23:28:33+00:00'
+  extractors:
+  - glm-flash-free
+  generated_utc: '2026-11-26T20:50:16+00:00'
   source_pdf_sha256: d0f59e9ae85e3492170d5f2fa7b8f5b053bcbb9393a6d29b346fd1ee62072612
   chapters:
   - c01q0104

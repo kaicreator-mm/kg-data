@@ -17,3 +17,4 @@
 - 第三节检测方法正文续至 pdf42 起未抽取
 - 图3-12 内部小字阀代号未逐一核验（PARTIAL）
 - 其余章节 PENDING
+- RIGHTS GATE PASS: no published text field shares >= 25 identical characters with the book text (188 fields checked against pdf text-layer dump).

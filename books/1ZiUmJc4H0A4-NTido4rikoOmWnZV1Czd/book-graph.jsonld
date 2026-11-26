@@ -35,7 +35,7 @@
     {
       "@id": "https://example.org/automotive-books-kg/book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd",
       "@type": "auto:KnowledgeGraph",
-      "canonicalJson": "{\"book_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd\",\"coverage_summary\":{\"assets_processed\":14,\"assets_total\":14,\"pages_blocked\":413,\"pages_processed\":12,\"pages_total\":425,\"sections_closed\":1,\"sections_total\":1},\"generation_receipt\":{\"chapters\":[\"c01q0104\"],\"extractor_model\":\"glm-flash-free\",\"generated_utc\":\"2026-11-19T23:28:33+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"d0f59e9ae85e3492170d5f2fa7b8f5b053bcbb9393a6d29b346fd1ee62072612\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":1,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":22,\"id\":\"c01q0104\",\"label\":\"第1章 Q1-Q3 带安全气囊转向盘拆装与注意事项（Q4 越界待下批）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":15}],\"source\":{\"drive_file_id\":\"1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd\",\"edition\":null,\"isbn\":null,\"pdf_page_count\":425,\"publication_year\":2006,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"d0f59e9ae85e3492170d5f2fa7b8f5b053bcbb9393a6d29b346fd1ee62072612\",\"title\":\"汽车转向悬架制动系统使用与维修问答（齐志鹏、洪湘主编，金盾出版社 2006）\"}}",
+      "canonicalJson": "{\"book_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd\",\"coverage_summary\":{\"assets_processed\":14,\"assets_total\":14,\"pages_blocked\":413,\"pages_processed\":12,\"pages_total\":425,\"sections_closed\":1,\"sections_total\":1},\"generation_receipt\":{\"chapters\":[\"c01q0104\"],\"extractors\":[\"glm-flash-free\"],\"generated_utc\":\"2026-11-26T20:50:16+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"d0f59e9ae85e3492170d5f2fa7b8f5b053bcbb9393a6d29b346fd1ee62072612\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":1,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":22,\"id\":\"c01q0104\",\"label\":\"第1章 Q1-Q3 带安全气囊转向盘拆装与注意事项（Q4 越界待下批）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":15}],\"source\":{\"drive_file_id\":\"1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd\",\"edition\":null,\"isbn\":null,\"pdf_page_count\":425,\"publication_year\":2006,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"d0f59e9ae85e3492170d5f2fa7b8f5b053bcbb9393a6d29b346fd1ee62072612\",\"title\":\"汽车转向悬架制动系统使用与维修问答（齐志鹏、洪湘主编，金盾出版社 2006）\"}}",
       "ontologyVersion": "automotive-books-kg-ontology-1.0",
       "reviewStatus": "GENERATED_REVIEW_PENDING",
       "schemaVersion": "1.0.0"
@@ -346,7 +346,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"conditions\":[],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p15:e1\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0002\",\"object_id\":null,\"predicate\":\"relates_to\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"书中指出转向系统关系到汽车行驶的安全、延长轮胎寿命和降低燃油油耗。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k04\",\"value\":\"行驶安全、延长轮胎寿命、降低燃油油耗\"}",
+      "canonicalJson": "{\"conditions\":[],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p15:e1\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0002\",\"object_id\":null,\"predicate\":\"relates_to\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"书中指出，转向系统不仅关乎行车安全，还影响到轮胎能否延长使用寿命以及燃油消耗能否降低。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k04\",\"value\":\"行驶安全、延长轮胎寿命、降低燃油油耗\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -356,7 +356,7 @@
       "predicate": "relates_to",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "书中指出转向系统关系到汽车行驶的安全、延长轮胎寿命和降低燃油油耗。",
+      "statement": "书中指出，转向系统不仅关乎行车安全，还影响到轮胎能否延长使用寿命以及燃油消耗能否降低。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k04",
       "unknowns": [],
@@ -551,7 +551,7 @@
         "vehicle_scope": "书中以\"许多气囊系统\"表述，非单一车型"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"vehicle_scope\":\"书中以\\\"许多气囊系统\\\"表述，非单一车型\"},\"conditions\":[\"SRS安全前提为书中原述\",\"等待时间1min为书中原值\"],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p17:e2\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0011\",\"object_id\":null,\"predicate\":\"requires_safety_constraint\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"书中安全前提：拆卸有气囊的转向盘前应先拆下蓄电池负极电缆并等1min，之后才能进行诊断和维修工作。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k01\",\"value\":\"拆卸有气囊的转向盘之前，应先拆下蓄电池负极电缆，等1min后才能进行诊断和维修工作\"}",
+      "canonicalJson": "{\"applicability\":{\"vehicle_scope\":\"书中以\\\"许多气囊系统\\\"表述，非单一车型\"},\"conditions\":[\"SRS安全前提为书中原述\",\"等待时间1min为书中原值\"],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p17:e2\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0011\",\"object_id\":null,\"predicate\":\"requires_safety_constraint\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"书中安全前提：拆卸有气囊的转向盘前应先拆下蓄电池负极电缆并等1min，之后才能进行诊断和维修工作。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k01\",\"value\":\"拆带气囊的转向盘以前，要先断开蓄电池负极电缆，并等满1min，之后才可以开始诊断与维修\"}",
       "conditions": [
         "SRS安全前提为书中原述",
         "等待时间1min为书中原值"
@@ -568,14 +568,14 @@
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k01",
       "unknowns": [],
-      "value": "拆卸有气囊的转向盘之前，应先拆下蓄电池负极电缆，等1min后才能进行诊断和维修工作"
+      "value": "拆带气囊的转向盘以前，要先断开蓄电池负极电缆，并等满1min，之后才可以开始诊断与维修"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0012",
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"conditions\":[\"书中以\\\"许多气囊系统\\\"限定，非全部车型\"],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p17:e2\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0012\",\"object_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k13\",\"predicate\":\"has_backup_power\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"书中解释许多气囊系统另有独立的后备供电电源，确保碰撞中汽车电源（蓄电池等）断开后，后备电源仍会提供能量使气囊打开。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k12\",\"value\":null}",
+      "canonicalJson": "{\"conditions\":[\"书中以\\\"许多气囊系统\\\"限定，非全部车型\"],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p17:e2\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0012\",\"object_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k13\",\"predicate\":\"has_backup_power\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"书中解释：不少气囊系统还另配一套独立的后备供电电源；这样即使碰撞时汽车电源（蓄电池等）已断开，后备电源依旧能提供能量让气囊打开。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k12\",\"value\":null}",
       "conditions": [
         "书中以\"许多气囊系统\"限定，非全部车型"
       ],
@@ -588,7 +588,7 @@
       "predicate": "has_backup_power",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "书中解释许多气囊系统另有独立的后备供电电源，确保碰撞中汽车电源（蓄电池等）断开后，后备电源仍会提供能量使气囊打开。",
+      "statement": "书中解释：不少气囊系统还另配一套独立的后备供电电源；这样即使碰撞时汽车电源（蓄电池等）已断开，后备电源依旧能提供能量让气囊打开。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k12",
       "unknowns": []
@@ -668,7 +668,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"conditions\":[],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p17:e3\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0016\",\"object_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k26\",\"predicate\":\"follow_oem_manual\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"书中要求气囊指示灯工作状况随车辆型号和生产年代不同而不同，需要仔细查看生产厂家维修手册中关于气囊指示灯工作的部分。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k14\",\"value\":null}",
+      "canonicalJson": "{\"conditions\":[],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p17:e3\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0016\",\"object_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k26\",\"predicate\":\"follow_oem_manual\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"书中提醒：车辆型号、生产年代不同，气囊指示灯的工作状况也不同，所以要仔细查阅生产厂家维修手册里讲气囊指示灯工作的那部分内容。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k14\",\"value\":null}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -679,7 +679,7 @@
       "predicate": "follow_oem_manual",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "书中要求气囊指示灯工作状况随车辆型号和生产年代不同而不同，需要仔细查看生产厂家维修手册中关于气囊指示灯工作的部分。",
+      "statement": "书中提醒：车辆型号、生产年代不同，气囊指示灯的工作状况也不同，所以要仔细查阅生产厂家维修手册里讲气囊指示灯工作的那部分内容。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k14",
       "unknowns": []
@@ -689,7 +689,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"conditions\":[\"书中为\\\"可能有故障/可能不打开\\\"的或然表述，未升格为确定因果\"],\"counterexamples\":[\"书中未给出具体故障件，指示灯异常不直接定位单一故障\"],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p17:e3\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0017\",\"object_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k12\",\"predicate\":\"may_indicate\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"书中指出当气囊指示灯不按生产厂家规定状况工作时，气囊系统可能有故障，会造成汽车发生碰撞时气囊可能不打开（原书保留\\\"可能\\\"措辞）。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k14\",\"value\":null}",
+      "canonicalJson": "{\"conditions\":[\"书中为\\\"可能有故障/可能不打开\\\"的或然表述，未升格为确定因果\"],\"counterexamples\":[\"书中未给出具体故障件，指示灯异常不直接定位单一故障\"],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p17:e3\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0017\",\"object_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k12\",\"predicate\":\"may_indicate\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"书中说明：若气囊指示灯的工作状况不符合生产厂家的规定，气囊系统就可能存在故障，其后果是汽车发生碰撞时气囊有可能不打开（原书两处用的都是「可能」，照实保留）\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k14\",\"value\":null}",
       "conditions": [
         "书中为\"可能有故障/可能不打开\"的或然表述，未升格为确定因果"
       ],
@@ -704,7 +704,7 @@
       "predicate": "may_indicate",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "书中指出当气囊指示灯不按生产厂家规定状况工作时，气囊系统可能有故障，会造成汽车发生碰撞时气囊可能不打开（原书保留\"可能\"措辞）。",
+      "statement": "书中说明：若气囊指示灯的工作状况不符合生产厂家的规定，气囊系统就可能存在故障，其后果是汽车发生碰撞时气囊有可能不打开（原书两处用的都是「可能」，照实保留）",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k14",
       "unknowns": []
@@ -716,7 +716,7 @@
         "vehicle_scope": "步骤随车型不同（书中明示）"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"vehicle_scope\":\"步骤随车型不同（书中明示）\"},\"conditions\":[],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p17:e4\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0018\",\"object_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k26\",\"predicate\":\"follow_oem_manual\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"书中说明转向盘以及气囊的拆卸步骤随车型的不同而不同，应按生产厂在维修手册中提供的步骤进行。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k01\",\"value\":null}",
+      "canonicalJson": "{\"applicability\":{\"vehicle_scope\":\"步骤随车型不同（书中明示）\"},\"conditions\":[],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p17:e4\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0018\",\"object_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k26\",\"predicate\":\"follow_oem_manual\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"书中说明：车型不同，转向盘和气囊的拆卸步骤也不一样，应当按照生产厂维修手册给出的步骤操作。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k01\",\"value\":null}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -727,7 +727,7 @@
       "predicate": "follow_oem_manual",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "书中说明转向盘以及气囊的拆卸步骤随车型的不同而不同，应按生产厂在维修手册中提供的步骤进行。",
+      "statement": "书中说明：车型不同，转向盘和气囊的拆卸步骤也不一样，应当按照生产厂维修手册给出的步骤操作。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k01",
       "unknowns": []
@@ -831,7 +831,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"conditions\":[\"书中维修手册式操作步骤（车型相关）\"],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p18:e1\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0023\",\"object_id\":null,\"predicate\":\"removal_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"书中步骤④为从转向盘上拉出气囊控制单元（也称转向盘垫），再拆下模块的电气接头。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k01\",\"value\":\"典型气囊模块和转向盘拆卸步骤④：从转向盘上拉出气囊控制单元（气囊控制单元也称为转向盘垫），再拆下模块的电气接头（见图1-7）\"}",
+      "canonicalJson": "{\"conditions\":[\"书中维修手册式操作步骤（车型相关）\"],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p18:e1\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0023\",\"object_id\":null,\"predicate\":\"removal_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"书中步骤④为从转向盘上拉出气囊控制单元（也称转向盘垫），再拆下模块的电气接头。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k01\",\"value\":\"典型气囊模块和转向盘拆卸步骤④：把气囊控制单元从转向盘上拉出来（这种控制单元又叫转向盘垫），随后把模块的电气接头拆开（见图1-7）\"}",
       "conditions": [
         "书中维修手册式操作步骤（车型相关）"
       ],
@@ -847,7 +847,7 @@
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k01",
       "unknowns": [],
-      "value": "典型气囊模块和转向盘拆卸步骤④：从转向盘上拉出气囊控制单元（气囊控制单元也称为转向盘垫），再拆下模块的电气接头（见图1-7）"
+      "value": "典型气囊模块和转向盘拆卸步骤④：把气囊控制单元从转向盘上拉出来（这种控制单元又叫转向盘垫），随后把模块的电气接头拆开（见图1-7）"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0024",
@@ -1057,7 +1057,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"conditions\":[\"书中维修手册式操作步骤（车型相关）\"],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p19:e3\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0033\",\"object_id\":null,\"predicate\":\"removal_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"书中步骤⑨为拆下固定时钟发条形状电气接头的紧固螺钉并取下接头。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k01\",\"value\":\"典型气囊模块和转向盘拆卸步骤⑨：拆下固定时钟发条形状电气接头的紧固螺钉，取下接头（见图1-10）\"}",
+      "canonicalJson": "{\"conditions\":[\"书中维修手册式操作步骤（车型相关）\"],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p19:e3\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0033\",\"object_id\":null,\"predicate\":\"removal_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"书中步骤⑨为拆下固定时钟发条形状电气接头的紧固螺钉并取下接头。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k01\",\"value\":\"典型气囊模块和转向盘拆卸步骤⑨：把紧固时钟发条形状电气接头的螺钉卸下，再将该接头取下（见图1-10）\"}",
       "conditions": [
         "书中维修手册式操作步骤（车型相关）"
       ],
@@ -1073,7 +1073,7 @@
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k01",
       "unknowns": [],
-      "value": "典型气囊模块和转向盘拆卸步骤⑨：拆下固定时钟发条形状电气接头的紧固螺钉，取下接头（见图1-10）"
+      "value": "典型气囊模块和转向盘拆卸步骤⑨：把紧固时钟发条形状电气接头的螺钉卸下，再将该接头取下（见图1-10）"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0034",
@@ -1103,7 +1103,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"conditions\":[\"SRS安全前提为书中原述\",\"等待时间1min为书中原值\"],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p20:e1\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0035\",\"object_id\":null,\"predicate\":\"requires_safety_constraint\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"拆卸注意事项①重申：诊断和修理任何与气囊系统相关零件前应先拆下蓄电池负极，一定要等1min后再工作，否则气囊会意外地打开。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k01\",\"value\":\"在诊断和修理任何与气囊系统相关的零件前，应先拆下蓄电池的负极，一定要等1min后再工作，否则气囊会意外地打开\"}",
+      "canonicalJson": "{\"conditions\":[\"SRS安全前提为书中原述\",\"等待时间1min为书中原值\"],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p20:e1\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0035\",\"object_id\":null,\"predicate\":\"requires_safety_constraint\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"拆卸注意事项①再次强调：在诊断、修理任何气囊系统相关零件以前，都要先断开蓄电池负极，并且必须等满1min才能动手，不然气囊会意外打开。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k01\",\"value\":\"对气囊系统的任何相关零件做诊断或修理之前，必须先把蓄电池负极拆下，并等待1min之后才可作业，否则气囊会意外打开\"}",
       "conditions": [
         "SRS安全前提为书中原述",
         "等待时间1min为书中原值"
@@ -1116,11 +1116,11 @@
       "predicate": "requires_safety_constraint",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "拆卸注意事项①重申：诊断和修理任何与气囊系统相关零件前应先拆下蓄电池负极，一定要等1min后再工作，否则气囊会意外地打开。",
+      "statement": "拆卸注意事项①再次强调：在诊断、修理任何气囊系统相关零件以前，都要先断开蓄电池负极，并且必须等满1min才能动手，不然气囊会意外打开。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k01",
       "unknowns": [],
-      "value": "在诊断和修理任何与气囊系统相关的零件前，应先拆下蓄电池的负极，一定要等1min后再工作，否则气囊会意外地打开"
+      "value": "对气囊系统的任何相关零件做诊断或修理之前，必须先把蓄电池负极拆下，并等待1min之后才可作业，否则气囊会意外打开"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0036",
@@ -1129,7 +1129,7 @@
         "vehicle_scope": "注意事项随车辆不同（书中明示）"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"vehicle_scope\":\"注意事项随车辆不同（书中明示）\"},\"conditions\":[],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p20:e1\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0036\",\"object_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k26\",\"predicate\":\"follow_oem_manual\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"拆卸注意事项②说明气囊维修的注意事项随着车辆的不同而不同，应按生产厂家维修手册中规定的气囊维修步骤进行。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k01\",\"value\":null}",
+      "canonicalJson": "{\"applicability\":{\"vehicle_scope\":\"注意事项随车辆不同（书中明示）\"},\"conditions\":[],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p20:e1\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0036\",\"object_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k26\",\"predicate\":\"follow_oem_manual\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"拆卸注意事项②指出：不同车辆的气囊维修注意事项并不相同，必须依照生产厂家维修手册里规定的步骤来维修气囊。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k01\",\"value\":null}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -1140,7 +1140,7 @@
       "predicate": "follow_oem_manual",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "拆卸注意事项②说明气囊维修的注意事项随着车辆的不同而不同，应按生产厂家维修手册中规定的气囊维修步骤进行。",
+      "statement": "拆卸注意事项②指出：不同车辆的气囊维修注意事项并不相同，必须依照生产厂家维修手册里规定的步骤来维修气囊。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k01",
       "unknowns": []
@@ -1150,7 +1150,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"conditions\":[\"SRS禁止工具清单为书中原述\",\"12V为书中原值\"],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p20:e1\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0037\",\"object_id\":null,\"predicate\":\"prohibited_tool\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"拆卸注意事项③规定诊断维修气囊车辆的气囊系统或电子系统时应用生产厂家推荐的工具，不要用诸如12V的检测灯或带自备电源的检测灯来诊断气囊系统，工具使用不当会造成气囊的意外打开。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k01\",\"value\":\"不要用诸如12V的检测灯或带自备电源的检测灯来诊断气囊系统；应使用生产厂家推荐的工具\"}",
+      "canonicalJson": "{\"conditions\":[\"SRS禁止工具清单为书中原述\",\"12V为书中原值\"],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p20:e1\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0037\",\"object_id\":null,\"predicate\":\"prohibited_tool\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"拆卸注意事项③规定：对气囊车辆的气囊系统或电子系统做诊断维修时，要使用生产厂家推荐的工具；像12V检测灯、自带电源的检测灯这类工具不得用来诊断气囊系统，因为工具用错会导致气囊意外打开。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k01\",\"value\":\"诊断气囊系统时不能使用12V检测灯或自带电源的检测灯之类的工具；应当改用生产厂家所推荐的工具\"}",
       "conditions": [
         "SRS禁止工具清单为书中原述",
         "12V为书中原值"
@@ -1163,18 +1163,18 @@
       "predicate": "prohibited_tool",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "拆卸注意事项③规定诊断维修气囊车辆的气囊系统或电子系统时应用生产厂家推荐的工具，不要用诸如12V的检测灯或带自备电源的检测灯来诊断气囊系统，工具使用不当会造成气囊的意外打开。",
+      "statement": "拆卸注意事项③规定：对气囊车辆的气囊系统或电子系统做诊断维修时，要使用生产厂家推荐的工具；像12V检测灯、自带电源的检测灯这类工具不得用来诊断气囊系统，因为工具用错会导致气囊意外打开。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k01",
       "unknowns": [],
-      "value": "不要用诸如12V的检测灯或带自备电源的检测灯来诊断气囊系统；应使用生产厂家推荐的工具"
+      "value": "诊断气囊系统时不能使用12V检测灯或自带电源的检测灯之类的工具；应当改用生产厂家所推荐的工具"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0038",
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"conditions\":[\"书中维修手册式操作步骤（车型相关）\"],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p20:e1\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0038\",\"object_id\":null,\"predicate\":\"precaution_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"拆卸注意事项④要求拆蓄电池负极电缆前记住收音机各操作步骤，重新接上后重新调整收音机和时钟。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k01\",\"value\":\"在拆卸蓄电池负极电缆线之前，注意记住调整收音机的各个操作步骤，并在蓄电池负极电缆重新接上后，重新调整收音机和时钟\"}",
+      "canonicalJson": "{\"conditions\":[\"书中维修手册式操作步骤（车型相关）\"],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p20:e1\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0038\",\"object_id\":null,\"predicate\":\"precaution_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"拆卸注意事项④要求拆蓄电池负极电缆前记住收音机各操作步骤，重新接上后重新调整收音机和时钟。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k01\",\"value\":\"拆蓄电池负极电缆之前，先把收音机的各项调节操作记下来；负极电缆重新装回之后，再把收音机和时钟重新调好\"}",
       "conditions": [
         "书中维修手册式操作步骤（车型相关）"
       ],
@@ -1190,7 +1190,7 @@
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k01",
       "unknowns": [],
-      "value": "在拆卸蓄电池负极电缆线之前，注意记住调整收音机的各个操作步骤，并在蓄电池负极电缆重新接上后，重新调整收音机和时钟"
+      "value": "拆蓄电池负极电缆之前，先把收音机的各项调节操作记下来；负极电缆重新装回之后，再把收音机和时钟重新调好"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0039",
@@ -1220,7 +1220,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"conditions\":[\"操作禁忌，为书中原述\"],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p20:e1\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0040\",\"object_id\":null,\"predicate\":\"prohibited_action\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"拆卸注意事项⑥禁止用手锤敲打转向轴顶部来拆卸转向盘，指出这样会损坏转向轴。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k01\",\"value\":\"不要用手锤敲打转向轴顶部来拆卸转向盘，这样会损坏转向轴\"}",
+      "canonicalJson": "{\"conditions\":[\"操作禁忌，为书中原述\"],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p20:e1\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0040\",\"object_id\":null,\"predicate\":\"prohibited_action\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"拆卸注意事项⑥禁止用手锤敲打转向轴顶部来拆卸转向盘，指出这样会损坏转向轴。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k01\",\"value\":\"拆卸转向盘时不可用手锤敲击转向轴的顶部，否则转向轴会被损坏\"}",
       "conditions": [
         "操作禁忌，为书中原述"
       ],
@@ -1236,14 +1236,14 @@
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k01",
       "unknowns": [],
-      "value": "不要用手锤敲打转向轴顶部来拆卸转向盘，这样会损坏转向轴"
+      "value": "拆卸转向盘时不可用手锤敲击转向轴的顶部，否则转向轴会被损坏"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0041",
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"conditions\":[\"书中维修手册式操作步骤（车型相关）\",\"卷紧方向逆时针为书中原述\"],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p20:e2\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0041\",\"object_id\":null,\"predicate\":\"installation_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"Q2安装步骤①为确保前轮笔直向前方向，用手按逆时针方向卷紧时钟发条形状的电气接头。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k02\",\"value\":\"带安全气囊转向盘安装步骤①：确保前轮笔直向前方向，用手卷紧（逆时针方向）时钟发条形状的电气接头\"}",
+      "canonicalJson": "{\"conditions\":[\"书中维修手册式操作步骤（车型相关）\",\"卷紧方向逆时针为书中原述\"],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p20:e2\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0041\",\"object_id\":null,\"predicate\":\"installation_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"Q2安装步骤①为确保前轮笔直向前方向，用手按逆时针方向卷紧时钟发条形状的电气接头。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k02\",\"value\":\"带安全气囊转向盘安装步骤①：确认两前轮朝正前方，再用手把时钟发条形状的电气接头卷紧（卷紧方向为逆时针）\"}",
       "conditions": [
         "书中维修手册式操作步骤（车型相关）",
         "卷紧方向逆时针为书中原述"
@@ -1260,14 +1260,14 @@
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k02",
       "unknowns": [],
-      "value": "带安全气囊转向盘安装步骤①：确保前轮笔直向前方向，用手卷紧（逆时针方向）时钟发条形状的电气接头"
+      "value": "带安全气囊转向盘安装步骤①：确认两前轮朝正前方，再用手把时钟发条形状的电气接头卷紧（卷紧方向为逆时针）"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0042",
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"conditions\":[\"书中维修手册式操作步骤（车型相关）\",\"顺时针松开3圈为书中原值\"],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p20:e2\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0042\",\"object_id\":null,\"predicate\":\"installation_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"Q2安装步骤②为将时钟发条形状电气接头顺时针松开3圈，并把接头中部表面的红色记号与电缆圆周上的槽对准，此为接头的对中方式。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k02\",\"value\":\"带安全气囊转向盘安装步骤②：将时钟发条形状电气接头顺时针松开3圈，并将其中部表面的红色记号（见图1-11）与电缆圆周上的槽对准（此即时钟发条形状接头的对中方式）\"}",
+      "canonicalJson": "{\"conditions\":[\"书中维修手册式操作步骤（车型相关）\",\"顺时针松开3圈为书中原值\"],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p20:e2\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0042\",\"object_id\":null,\"predicate\":\"installation_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"Q2安装步骤②为将时钟发条形状电气接头顺时针松开3圈，并把接头中部表面的红色记号与电缆圆周上的槽对准，此为接头的对中方式。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k02\",\"value\":\"带安全气囊转向盘安装步骤②：把时钟发条形状的电气接头朝顺时针方向松3圈，然后让接头中部表面上的红色记号（见图1-11）对准电缆圆周上的槽，这一步就是该接头的对中\"}",
       "conditions": [
         "书中维修手册式操作步骤（车型相关）",
         "顺时针松开3圈为书中原值"
@@ -1284,7 +1284,7 @@
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k02",
       "unknowns": [],
-      "value": "带安全气囊转向盘安装步骤②：将时钟发条形状电气接头顺时针松开3圈，并将其中部表面的红色记号（见图1-11）与电缆圆周上的槽对准（此即时钟发条形状接头的对中方式）"
+      "value": "带安全气囊转向盘安装步骤②：把时钟发条形状的电气接头朝顺时针方向松3圈，然后让接头中部表面上的红色记号（见图1-11）对准电缆圆周上的槽，这一步就是该接头的对中"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0043",
@@ -1429,7 +1429,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"conditions\":[\"书中维修手册式操作步骤（车型相关）\",\"⑦句跨页续行（printed 6 末行接 printed 7 首行）\"],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p20:e2\",\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p21:e1\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0049\",\"object_id\":null,\"predicate\":\"installation_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"Q2安装步骤⑦为将气囊控制单元放在转向盘顶部、连接气囊模块接头、安装并拧紧固定气囊的自攻螺钉（⑦跨printed 6~7两页连读）。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k02\",\"value\":\"带安全气囊转向盘安装步骤⑦：将气囊控制单元放在转向盘顶部，连接气囊模块接头，安装并拧紧固定气囊的自攻螺钉\"}",
+      "canonicalJson": "{\"conditions\":[\"书中维修手册式操作步骤（车型相关）\",\"⑦句跨页续行（printed 6 末行接 printed 7 首行）\"],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p20:e2\",\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p21:e1\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0049\",\"object_id\":null,\"predicate\":\"installation_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"Q2安装步骤⑦为将气囊控制单元放在转向盘顶部、连接气囊模块接头、安装并拧紧固定气囊的自攻螺钉（⑦跨printed 6~7两页连读）。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k02\",\"value\":\"带安全气囊转向盘安装步骤⑦：把气囊控制单元置于转向盘顶部，接好气囊模块接头，再装上固定气囊用的自攻螺钉并拧紧\"}",
       "conditions": [
         "书中维修手册式操作步骤（车型相关）",
         "⑦句跨页续行（printed 6 末行接 printed 7 首行）"
@@ -1447,7 +1447,7 @@
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k02",
       "unknowns": [],
-      "value": "带安全气囊转向盘安装步骤⑦：将气囊控制单元放在转向盘顶部，连接气囊模块接头，安装并拧紧固定气囊的自攻螺钉"
+      "value": "带安全气囊转向盘安装步骤⑦：把气囊控制单元置于转向盘顶部，接好气囊模块接头，再装上固定气囊用的自攻螺钉并拧紧"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0050",
@@ -1500,7 +1500,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"conditions\":[],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p21:e2\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0052\",\"object_id\":null,\"predicate\":\"requires_attention\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"Q3导语指出安装带气囊转向盘时，除做好时钟发条形状电气连接件的对中外，还要注意转向盘位置和相关各开关的正确安装。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k03\",\"value\":\"除将时钟发条形状的电气连接件做好对中外，还要注意转向盘的位置和与转向盘相关的各个开关的正确安装\"}",
+      "canonicalJson": "{\"conditions\":[],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p21:e2\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0052\",\"object_id\":null,\"predicate\":\"requires_attention\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"Q3导语指出安装带气囊转向盘时，除做好时钟发条形状电气连接件的对中外，还要注意转向盘位置和相关各开关的正确安装。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k03\",\"value\":\"除了要把时钟发条形状的电气连接件对中之外，还应留意转向盘的安装位置，以及与转向盘有关的各开关要装得正确\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -1514,7 +1514,7 @@
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k03",
       "unknowns": [],
-      "value": "除将时钟发条形状的电气连接件做好对中外，还要注意转向盘的位置和与转向盘相关的各个开关的正确安装"
+      "value": "除了要把时钟发条形状的电气连接件对中之外，还应留意转向盘的安装位置，以及与转向盘有关的各开关要装得正确"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0053",
@@ -1613,7 +1613,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"conditions\":[],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p21:e2\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0057\",\"object_id\":null,\"predicate\":\"has_component\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"书中说明转向灯开关、报警开关、前照灯变光开关及刮水器开关（或统称组合开关）由一个控制手柄操纵，安装在转向盘下方。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k22\",\"value\":\"转向灯开关、报警开关、前照灯变光开关以及刮水器开关（或统称组合开关），由一个控制手柄操纵，安装位置在转向盘下方（见图1-13）\"}",
+      "canonicalJson": "{\"conditions\":[],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p21:e2\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0057\",\"object_id\":null,\"predicate\":\"has_component\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"书中说明转向灯开关、报警开关、前照灯变光开关及刮水器开关（或统称组合开关）由一个控制手柄操纵，安装在转向盘下方。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k22\",\"value\":\"转向灯开关、报警开关、前照灯变光开关和刮水器开关合称组合开关，它们都由同一个控制手柄来操作，装在转向盘的下方（见图1-13）\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -1627,14 +1627,14 @@
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k22",
       "unknowns": [],
-      "value": "转向灯开关、报警开关、前照灯变光开关以及刮水器开关（或统称组合开关），由一个控制手柄操纵，安装位置在转向盘下方（见图1-13）"
+      "value": "转向灯开关、报警开关、前照灯变光开关和刮水器开关合称组合开关，它们都由同一个控制手柄来操作，装在转向盘的下方（见图1-13）"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0058",
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"conditions\":[\"部件清单来自图1-13图例编号\"],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p21:e4\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0058\",\"object_id\":null,\"predicate\":\"shown_in\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图1-13示出组合开关总成，图例按9个编号标注组成部件。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k22\",\"value\":\"图1-13 转向、报警、变光及刮水器开关（组合开关）；图例9项：点火开关触点、变光开关、推杆、钥匙筒、刮水器开关、点火开关钥匙、手柄、转向灯开关、报警灯开关\"}",
+      "canonicalJson": "{\"conditions\":[\"部件清单来自图1-13图例编号\"],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p21:e4\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0058\",\"object_id\":null,\"predicate\":\"shown_in\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图1-13示出组合开关总成，图例按9个编号标注组成部件。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k22\",\"value\":\"图1-13 所示为组合开关，即转向、报警、变光及刮水器这几个开关；图例共9项，分别是：点火开关触点，变光开关，推杆，钥匙筒，刮水器开关，点火开关钥匙，手柄，转向灯开关，报警灯开关\"}",
       "conditions": [
         "部件清单来自图1-13图例编号"
       ],
@@ -1650,7 +1650,7 @@
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k22",
       "unknowns": [],
-      "value": "图1-13 转向、报警、变光及刮水器开关（组合开关）；图例9项：点火开关触点、变光开关、推杆、钥匙筒、刮水器开关、点火开关钥匙、手柄、转向灯开关、报警灯开关"
+      "value": "图1-13 所示为组合开关，即转向、报警、变光及刮水器这几个开关；图例共9项，分别是：点火开关触点，变光开关，推杆，钥匙筒，刮水器开关，点火开关钥匙，手柄，转向灯开关，报警灯开关"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0059",
@@ -1703,7 +1703,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"conditions\":[\"图与图例按横向排印（旋转90°）核读\",\"部件清单来自图1-14图例编号，仅表示图中示出\"],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p22:e1\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0061\",\"object_id\":null,\"predicate\":\"shown_in\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图1-14为带有联锁板的转向柱上部的整页分解图（横向排印，经旋转核读），图例列出各编号零件名称。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k25\",\"value\":\"图1-14 带有联锁板的转向柱上部（横向排印）；图例：1、5、7、19、22、25、28、30、34、35.螺钉；2.转向灯开关总成；3.轴承；4.轴承座；6.点火开关拉杆；8.拐柄；9、26.手柄；10.弹簧；11.弹簧安装位置；12.锁壳；13.手柄总成；14、20.壳体；15.锁板弹簧；16.转向轴；17.锁板；18.套管总成；21.指针；23.锁壳；24.锁壳盖；27.点火开关联动杆；29.变速器手柄出口；31.弹簧；32.柱塞；33.钥匙灯\"}",
+      "canonicalJson": "{\"conditions\":[\"图与图例按横向排印（旋转90°）核读\",\"部件清单来自图1-14图例编号，仅表示图中示出\"],\"evidence_ids\":[\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p22:e1\"],\"id\":\"claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0061\",\"object_id\":null,\"predicate\":\"shown_in\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图1-14为带有联锁板的转向柱上部的整页分解图（横向排印，经旋转核读），图例列出各编号零件名称。\",\"subject_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k25\",\"value\":\"图1-14 为带有联锁板的转向柱上部（该页横向排印）。图例对照如下：螺钉对应多处编号，分别是1号、5号、7号、19号、22号、25号、28号、30号、34号以及35号；转向灯开关总成为2号，轴承为3号，轴承座为4号，点火开关拉杆为6号，拐柄为8号，手柄是9和26号，弹簧为10号，弹簧安装位置为11号，锁壳为12号，手柄总成为13号，壳体是14和20号，锁板弹簧为15号，转向轴为16号，锁板为17号，套管总成为18号，指针为21号，锁壳为23号，锁壳盖为24号，点火开关联动杆为27号，变速器手柄出口为29号，弹簧为31号，柱塞为32号，钥匙灯为33号。\"}",
       "conditions": [
         "图与图例按横向排印（旋转90°）核读",
         "部件清单来自图1-14图例编号，仅表示图中示出"
@@ -1720,7 +1720,7 @@
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k25",
       "unknowns": [],
-      "value": "图1-14 带有联锁板的转向柱上部（横向排印）；图例：1、5、7、19、22、25、28、30、34、35.螺钉；2.转向灯开关总成；3.轴承；4.轴承座；6.点火开关拉杆；8.拐柄；9、26.手柄；10.弹簧；11.弹簧安装位置；12.锁壳；13.手柄总成；14、20.壳体；15.锁板弹簧；16.转向轴；17.锁板；18.套管总成；21.指针；23.锁壳；24.锁壳盖；27.点火开关联动杆；29.变速器手柄出口；31.弹簧；32.柱塞；33.钥匙灯"
+      "value": "图1-14 为带有联锁板的转向柱上部（该页横向排印）。图例对照如下：螺钉对应多处编号，分别是1号、5号、7号、19号、22号、25号、28号、30号、34号以及35号；转向灯开关总成为2号，轴承为3号，轴承座为4号，点火开关拉杆为6号，拐柄为8号，手柄是9和26号，弹簧为10号，弹簧安装位置为11号，锁壳为12号，手柄总成为13号，壳体是14和20号，锁板弹簧为15号，转向轴为16号，锁板为17号，套管总成为18号，指针为21号，锁壳为23号，锁壳盖为24号，点火开关联动杆为27号，变速器手柄出口为29号，弹簧为31号，柱塞为32号，钥匙灯为33号。"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q0104:0062",
@@ -2168,10 +2168,10 @@
       "@type": "auto:Evidence",
       "assetId": "c01q0104-F21-2",
       "bookRef": "https://example.org/automotive-books-kg/book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd",
-      "canonicalJson": "{\"asset_id\":\"c01q0104-F21-2\",\"id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p21:e4\",\"locator\":\"左下图1-13 转向、报警、变光及刮水器开关（组合开关）及图例、图注\",\"observation_summary\":\"图1-13以9个编号图例分解示出组合开关总成的组成部件。\",\"pdf_page_index\":21,\"printed_page_label\":\"7\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c01q0104\",\"source_book_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "canonicalJson": "{\"asset_id\":\"c01q0104-F21-2\",\"id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p21:e4\",\"locator\":\"左下方的组合开关图（图1-13）及其图例与图注\",\"observation_summary\":\"图1-13以9个编号图例分解示出组合开关总成的组成部件。\",\"pdf_page_index\":21,\"printed_page_label\":\"7\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c01q0104\",\"source_book_id\":\"book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
       "externalURL": null,
       "externalVersion": null,
-      "locator": "左下图1-13 转向、报警、变光及刮水器开关（组合开关）及图例、图注",
+      "locator": "左下方的组合开关图（图1-13）及其图例与图注",
       "observationSummary": "图1-13以9个编号图例分解示出组合开关总成的组成部件。",
       "pdfPageIndex": 21,
       "printedPageLabel": "7",

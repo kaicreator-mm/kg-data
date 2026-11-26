@@ -35,7 +35,7 @@
     {
       "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_",
       "@type": "auto:KnowledgeGraph",
-      "canonicalJson": "{\"book_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_\",\"coverage_summary\":{\"assets_processed\":13,\"assets_total\":13,\"pages_blocked\":289,\"pages_processed\":10,\"pages_total\":299,\"sections_closed\":1,\"sections_total\":1},\"generation_receipt\":{\"chapters\":[\"c01\"],\"extractor_model\":\"glm-flash-free\",\"generated_utc\":\"2026-11-19T20:50:23+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"9d5b28c5743157c7c0876668a27eb77df77919a9d6bc7720ae64f27b0c5de3fa\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":1,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":13,\"id\":\"c01\",\"label\":\"第一章 新款本田车系概述与发动机故障诊断基础（printed 1-9）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":4}],\"source\":{\"drive_file_id\":\"1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_\",\"edition\":\"第2版\",\"isbn\":null,\"pdf_page_count\":299,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"9d5b28c5743157c7c0876668a27eb77df77919a9d6bc7720ae64f27b0c5de3fa\",\"title\":\"新款本田车系维修案例精选（第2版）\"}}",
+      "canonicalJson": "{\"book_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_\",\"coverage_summary\":{\"assets_processed\":13,\"assets_total\":13,\"pages_blocked\":289,\"pages_processed\":10,\"pages_total\":299,\"sections_closed\":1,\"sections_total\":1},\"generation_receipt\":{\"chapters\":[\"c01\"],\"extractors\":[\"glm-flash-free\"],\"generated_utc\":\"2026-11-26T20:50:03+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"9d5b28c5743157c7c0876668a27eb77df77919a9d6bc7720ae64f27b0c5de3fa\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":1,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":13,\"id\":\"c01\",\"label\":\"第一章 新款本田车系概述与发动机故障诊断基础（printed 1-9）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":4}],\"source\":{\"drive_file_id\":\"1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_\",\"edition\":\"第2版\",\"isbn\":null,\"pdf_page_count\":299,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"9d5b28c5743157c7c0876668a27eb77df77919a9d6bc7720ae64f27b0c5de3fa\",\"title\":\"新款本田车系维修案例精选（第2版）\"}}",
       "ontologyVersion": "automotive-books-kg-ontology-1.0",
       "reviewStatus": "GENERATED_REVIEW_PENDING",
       "schemaVersion": "1.0.0"
@@ -690,7 +690,7 @@
         "model": "本田车系"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p5:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0002\",\"object_id\":null,\"predicate\":\"adjusts_valvetrain_by_parameters\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"VTEC能随发动机转速、负荷、冷却液温度等运行参数的变化，适当调整配气正时和气门升程，使发动机在高速、低速下均能达到最高效率。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k02\",\"unknowns\":[],\"value\":\"配气正时与气门升程\"}",
+      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p5:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0002\",\"object_id\":null,\"predicate\":\"adjusts_valvetrain_by_parameters\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"发动机的转速、负荷、冷却液温度等运行参数发生变化时，VTEC会对配气正时与气门升程作相应调整，让发动机不论在高速区还是低速区都能获得最高效率。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k02\",\"unknowns\":[],\"value\":\"配气正时与气门升程\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -700,7 +700,7 @@
       "predicate": "adjusts_valvetrain_by_parameters",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "VTEC能随发动机转速、负荷、冷却液温度等运行参数的变化，适当调整配气正时和气门升程，使发动机在高速、低速下均能达到最高效率。",
+      "statement": "发动机的转速、负荷、冷却液温度等运行参数发生变化时，VTEC会对配气正时与气门升程作相应调整，让发动机不论在高速区还是低速区都能获得最高效率。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k02",
       "unknowns": [],
@@ -715,7 +715,7 @@
         "model": "本田车系"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p5:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0003\",\"object_id\":null,\"predicate\":\"has_structure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"VTEC系统的进气凸轮轴上分别有三个凸轮面，分别顶置摇臂轴上的三个摇臂。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k02\",\"unknowns\":[],\"value\":\"进气凸轮轴三个凸轮面对应顶置摇臂轴上的三个摇臂（主/辅/中间）\"}",
+      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p5:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0003\",\"object_id\":null,\"predicate\":\"has_structure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"在VTEC系统里，进气凸轮轴设有三个凸轮面，每一个各自对应并顶动摇臂轴上的一个摇臂（共三个）。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k02\",\"unknowns\":[],\"value\":\"进气凸轮轴三个凸轮面对应顶置摇臂轴上的三个摇臂（主/辅/中间）\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -725,7 +725,7 @@
       "predicate": "has_structure",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "VTEC系统的进气凸轮轴上分别有三个凸轮面，分别顶置摇臂轴上的三个摇臂。",
+      "statement": "在VTEC系统里，进气凸轮轴设有三个凸轮面，每一个各自对应并顶动摇臂轴上的一个摇臂（共三个）。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k02",
       "unknowns": [],
@@ -740,7 +740,7 @@
         "model": "本田车系"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[\"触发条件：发动机低转速或低负荷\"],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p5:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0004\",\"object_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k03\",\"predicate\":\"forms_operating_mode\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"发动机处于低转速或低负荷时三个摇臂之间无任何连接，进气主摇臂和进气辅摇臂分别顶动两个进气门，使两者具有不同的正时及升程，形成低速工作模式。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k02\",\"unknowns\":[],\"value\":\"低速工作模式（图1-1）\"}",
+      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[\"触发条件：发动机低转速或低负荷\"],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p5:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0004\",\"object_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k03\",\"predicate\":\"forms_operating_mode\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"当发动机转速或负荷较低时，三个摇臂彼此并不相连，主摇臂与辅摇臂各自驱动一个进气门，两门的开启时刻和升程因此不相同，这就是低速模式。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k02\",\"unknowns\":[],\"value\":\"低速工作模式（图1-1）\"}",
       "conditions": [
         "触发条件：发动机低转速或低负荷"
       ],
@@ -753,7 +753,7 @@
       "predicate": "forms_operating_mode",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "发动机处于低转速或低负荷时三个摇臂之间无任何连接，进气主摇臂和进气辅摇臂分别顶动两个进气门，使两者具有不同的正时及升程，形成低速工作模式。",
+      "statement": "当发动机转速或负荷较低时，三个摇臂彼此并不相连，主摇臂与辅摇臂各自驱动一个进气门，两门的开启时刻和升程因此不相同，这就是低速模式。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k02",
       "unknowns": [],
@@ -796,7 +796,7 @@
         "model": "本田车系"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p6:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0006\",\"object_id\":null,\"predicate\":\"receives_and_processes_sensor_parameters\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"转速不断提高时，发动机各传感器将监测到的负荷、转速、车速以及冷却液温度等参数送到ECM/PCM，由ECM/PCM分析处理。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k11\",\"unknowns\":[],\"value\":\"负荷、转速、车速、冷却液温度等运行参数\"}",
+      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p6:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0006\",\"object_id\":null,\"predicate\":\"receives_and_processes_sensor_parameters\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"随着转速持续升高，负荷、转速、车速、冷却液温度等被发动机各传感器测得的参数被送入ECM/PCM，由它进行分析和处理。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k11\",\"unknowns\":[],\"value\":\"负荷、转速、车速、冷却液温度等运行参数\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -806,7 +806,7 @@
       "predicate": "receives_and_processes_sensor_parameters",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "转速不断提高时，发动机各传感器将监测到的负荷、转速、车速以及冷却液温度等参数送到ECM/PCM，由ECM/PCM分析处理。",
+      "statement": "随着转速持续升高，负荷、转速、车速、冷却液温度等被发动机各传感器测得的参数被送入ECM/PCM，由它进行分析和处理。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k11",
       "unknowns": [],
@@ -875,7 +875,7 @@
         "model": "本田车系"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[\"触发条件：转速降低到气门正时需要再次变换\"],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p6:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0009\",\"object_id\":null,\"predicate\":\"triggers_return_to_low_speed\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"当发动机转速降低到气门正时需要再次变换时，ECM/PCM再次发出信号打开VTEC电磁阀，使压力机油泄出，气门再次回到低速工作模式。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k11\",\"unknowns\":[],\"value\":\"再次打开VTEC电磁阀使压力机油泄出，气门回到低速工作模式\"}",
+      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[\"触发条件：转速降低到气门正时需要再次变换\"],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p6:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0009\",\"object_id\":null,\"predicate\":\"triggers_return_to_low_speed\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"发动机转速下降到需要再次改变气门正时时，ECM/PCM会重新发出信号让VTEC电磁阀打开；压力机油随之泄掉，气门便重新按低速模式工作。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k11\",\"unknowns\":[],\"value\":\"再次打开VTEC电磁阀使压力机油泄出，气门回到低速工作模式\"}",
       "conditions": [
         "触发条件：转速降低到气门正时需要再次变换"
       ],
@@ -887,7 +887,7 @@
       "predicate": "triggers_return_to_low_speed",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "当发动机转速降低到气门正时需要再次变换时，ECM/PCM再次发出信号打开VTEC电磁阀，使压力机油泄出，气门再次回到低速工作模式。",
+      "statement": "发动机转速下降到需要再次改变气门正时时，ECM/PCM会重新发出信号让VTEC电磁阀打开；压力机油随之泄掉，气门便重新按低速模式工作。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k11",
       "unknowns": [],
@@ -1241,7 +1241,7 @@
         "model": "本田车系"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p7:e2\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0023\",\"object_id\":null,\"predicate\":\"regulates_intake_air\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"电子节气门控制系统主要运用节气门位置传感器感知节气门的开度，并通过车辆内部的加速踏板位置（APP）传感器A/B信号协同操作，来调节吸入气缸中的空气量。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k16\",\"unknowns\":[],\"value\":\"TP传感器感知节气门开度，与APP传感器A/B信号协同操作，调节吸入气缸中的空气量\"}",
+      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p7:e2\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0023\",\"object_id\":null,\"predicate\":\"regulates_intake_air\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"电子节气门控制系统主要靠节气门位置传感器检测节气门开了多大，同时结合车内加速踏板位置（APP）传感器A/B传来的信号配合工作，从而控制进入气缸的空气量。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k16\",\"unknowns\":[],\"value\":\"TP传感器感知节气门开度，与APP传感器A/B信号协同操作，调节吸入气缸中的空气量\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -1251,7 +1251,7 @@
       "predicate": "regulates_intake_air",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "电子节气门控制系统主要运用节气门位置传感器感知节气门的开度，并通过车辆内部的加速踏板位置（APP）传感器A/B信号协同操作，来调节吸入气缸中的空气量。",
+      "statement": "电子节气门控制系统主要靠节气门位置传感器检测节气门开了多大，同时结合车内加速踏板位置（APP）传感器A/B传来的信号配合工作，从而控制进入气缸的空气量。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k16",
       "unknowns": [],
@@ -1521,7 +1521,7 @@
         "model": "本田车系"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p8:e4\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0034\",\"object_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k26\",\"predicate\":\"function_store_and_purge\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"EVAP系统的作用在于尽量减少排入大气的燃油蒸气；燃油蒸气被临时存储在EVAP活性炭罐内，直到从活性炭罐净化后输送至发动机进行燃烧。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k25\",\"unknowns\":[],\"value\":\"尽量减少排入大气的燃油蒸气；蒸气临时存储于活性炭罐，净化后输送至发动机燃烧\"}",
+      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p8:e4\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0034\",\"object_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k26\",\"predicate\":\"function_store_and_purge\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"EVAP系统的用途是尽可能降低排到大气中的燃油蒸气量：燃油蒸气先暂时被EVAP活性炭罐吸附储存，之后再经净化送去发动机烧掉。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k25\",\"unknowns\":[],\"value\":\"尽量减少排入大气的燃油蒸气；蒸气临时存储于活性炭罐，净化后输送至发动机燃烧\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -1532,7 +1532,7 @@
       "predicate": "function_store_and_purge",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "EVAP系统的作用在于尽量减少排入大气的燃油蒸气；燃油蒸气被临时存储在EVAP活性炭罐内，直到从活性炭罐净化后输送至发动机进行燃烧。",
+      "statement": "EVAP系统的用途是尽可能降低排到大气中的燃油蒸气量：燃油蒸气先暂时被EVAP活性炭罐吸附储存，之后再经净化送去发动机烧掉。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k25",
       "unknowns": [],
@@ -1597,7 +1597,7 @@
         "model": "本田车系"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p10:e2\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0037\",\"object_id\":null,\"predicate\":\"vacuum_determines_blowby_flow\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"进气歧管的真空度决定了PCV阀的开闭及开启的程度，而PCV阀的开闭及开启程度又决定了窜气混合气被重新吸入进气歧管参加燃烧的数量。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k28\",\"unknowns\":[],\"value\":\"进气歧管真空度决定PCV阀开闭及开启程度，进而决定窜气混合气重新吸入进气歧管参加燃烧的数量\"}",
+      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p10:e2\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0037\",\"object_id\":null,\"predicate\":\"vacuum_determines_blowby_flow\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"PCV阀是否打开、开多大，取决于进气歧管的真空度；而重新被吸入进气歧管参与燃烧的窜气混合气有多少，又由PCV阀的开闭状态和开启程度决定。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k28\",\"unknowns\":[],\"value\":\"进气歧管真空度决定PCV阀开闭及开启程度，进而决定窜气混合气重新吸入进气歧管参加燃烧的数量\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -1607,7 +1607,7 @@
       "predicate": "vacuum_determines_blowby_flow",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "进气歧管的真空度决定了PCV阀的开闭及开启的程度，而PCV阀的开闭及开启程度又决定了窜气混合气被重新吸入进气歧管参加燃烧的数量。",
+      "statement": "PCV阀是否打开、开多大，取决于进气歧管的真空度；而重新被吸入进气歧管参与燃烧的窜气混合气有多少，又由PCV阀的开闭状态和开启程度决定。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k28",
       "unknowns": [],
@@ -1701,7 +1701,7 @@
         "model": "本田车系"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p10:e2\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0041\",\"object_id\":null,\"predicate\":\"battery_benefit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"EMS系统可减少由于不规范的行驶模式引发的蓄电池问题，同时蓄电池维持一定的充电量也可提升蓄电池的寿命。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k29\",\"unknowns\":[],\"value\":\"减少不规范行驶模式引发的蓄电池问题；蓄电池维持一定充电量可提升寿命\"}",
+      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p10:e2\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0041\",\"object_id\":null,\"predicate\":\"battery_benefit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"行驶方式不规范带来的蓄电池故障可以靠EMS系统减轻；另一方面，让蓄电池始终保持一定的电量，也有助于延长其使用寿命。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k29\",\"unknowns\":[],\"value\":\"减少不规范行驶模式引发的蓄电池问题；蓄电池维持一定充电量可提升寿命\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -1711,7 +1711,7 @@
       "predicate": "battery_benefit",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "EMS系统可减少由于不规范的行驶模式引发的蓄电池问题，同时蓄电池维持一定的充电量也可提升蓄电池的寿命。",
+      "statement": "行驶方式不规范带来的蓄电池故障可以靠EMS系统减轻；另一方面，让蓄电池始终保持一定的电量，也有助于延长其使用寿命。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k29",
       "unknowns": [],
@@ -1803,7 +1803,7 @@
         "model": "本田车系"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p11:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0045\",\"object_id\":null,\"predicate\":\"defined_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"主动噪声控制（ANC）系统也称有源噪声控制、有源消声、有源降噪，是一种利用附加声源在指定区域内人为地、有目的地产生抵消声信号来控制原始声信号的降噪方法。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k33\",\"unknowns\":[],\"value\":\"有源降噪方法：利用附加声源在指定区域内人为地、有目的地产生抵消声信号控制原始声信号\"}",
+      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p11:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0045\",\"object_id\":null,\"predicate\":\"defined_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"主动噪声控制（ANC）系统又有有源噪声控制、有源消声、有源降噪等叫法；其原理是借助附加的声源，在特定区域里有目的地制造出起抵消作用的声信号，以此抑制原来的声音。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k33\",\"unknowns\":[],\"value\":\"有源降噪方法：借助附加声源，在特定区域里有目的地发出起抵消作用的声信号，用以抑制原始声信号\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -1813,11 +1813,11 @@
       "predicate": "defined_as",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "主动噪声控制（ANC）系统也称有源噪声控制、有源消声、有源降噪，是一种利用附加声源在指定区域内人为地、有目的地产生抵消声信号来控制原始声信号的降噪方法。",
+      "statement": "主动噪声控制（ANC）系统又有有源噪声控制、有源消声、有源降噪等叫法；其原理是借助附加的声源，在特定区域里有目的地制造出起抵消作用的声信号，以此抑制原来的声音。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k33",
       "unknowns": [],
-      "value": "有源降噪方法：利用附加声源在指定区域内人为地、有目的地产生抵消声信号控制原始声信号"
+      "value": "有源降噪方法：借助附加声源，在特定区域里有目的地发出起抵消作用的声信号，用以抑制原始声信号"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0046",
@@ -1828,7 +1828,7 @@
         "model": "本田车系"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p11:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0046\",\"object_id\":null,\"predicate\":\"composed_of\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"ANC系统包括ANC-ECU、误差信号传感器、初级声源传感器、扬声器四大部分，通过扬声器发送小声音来消除发动机噪声（图1-10）。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k33\",\"unknowns\":[],\"value\":\"ANC-ECU+误差信号传感器+初级声源传感器+扬声器（四大部分）\"}",
+      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p11:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0046\",\"object_id\":null,\"predicate\":\"composed_of\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"ANC系统由ANC-ECU、误差信号传感器、初级声源传感器和扬声器四个部分构成；扬声器发出很小的声音，用来抵消发动机的噪声（图1-10）。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k33\",\"unknowns\":[],\"value\":\"ANC-ECU+误差信号传感器+初级声源传感器+扬声器（四大部分）\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -1838,7 +1838,7 @@
       "predicate": "composed_of",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "ANC系统包括ANC-ECU、误差信号传感器、初级声源传感器、扬声器四大部分，通过扬声器发送小声音来消除发动机噪声（图1-10）。",
+      "statement": "ANC系统由ANC-ECU、误差信号传感器、初级声源传感器和扬声器四个部分构成；扬声器发出很小的声音，用来抵消发动机的噪声（图1-10）。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k33",
       "unknowns": [],
@@ -1878,7 +1878,7 @@
         "model": "本田车系"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p11:e3\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0048\",\"object_id\":null,\"predicate\":\"structure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"主动控制支座是一个充液式发动机支座，由一个上密封液体室和一个下线性电磁阀驱动室组成（图1-12），主要部件包括线性电磁阀、柱塞总成、支座橡胶以及振动板等。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k37\",\"unknowns\":[],\"value\":\"充液式支座：上密封液体室+下线性电磁阀驱动室；部件含线性电磁阀、柱塞总成、支座橡胶、振动板等\"}",
+      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p11:e3\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0048\",\"object_id\":null,\"predicate\":\"structure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"主动控制支座属于充液式发动机支座，上部为密封的液体室，下部为由线性电磁阀驱动的室（图1-12）；线性电磁阀、柱塞总成、支座橡胶和振动板等是其主要部件。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k37\",\"unknowns\":[],\"value\":\"充液式支座：上密封液体室+下线性电磁阀驱动室；部件含线性电磁阀、柱塞总成、支座橡胶、振动板等\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -1888,7 +1888,7 @@
       "predicate": "structure",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "主动控制支座是一个充液式发动机支座，由一个上密封液体室和一个下线性电磁阀驱动室组成（图1-12），主要部件包括线性电磁阀、柱塞总成、支座橡胶以及振动板等。",
+      "statement": "主动控制支座属于充液式发动机支座，上部为密封的液体室，下部为由线性电磁阀驱动的室（图1-12）；线性电磁阀、柱塞总成、支座橡胶和振动板等是其主要部件。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k37",
       "unknowns": [],
@@ -1903,7 +1903,7 @@
         "model": "本田车系"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p11:e3\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0049\",\"object_id\":null,\"predicate\":\"counter_phase_vibration_mechanism\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"主动控制支座工作时由ACM-ECU控制，驱动电磁阀能使向密封液体加压和减压的柱塞移动；通过向与发动机振动相反的相位执行该程序，以减少传送到车身的发动机振动。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k35\",\"unknowns\":[],\"value\":\"ACM-ECU控制电磁阀使加压/减压柱塞移动，以与发动机振动相反相位执行，减少传至车身的振动\"}",
+      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p11:e3\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0049\",\"object_id\":null,\"predicate\":\"counter_phase_vibration_mechanism\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"主动控制支座在工作时受ACM-ECU控制：电磁阀被驱动后，柱塞随之移动，对密封液体交替加压与减压；这一动作的相位与发动机振动相反，因而传到车身的发动机振动得以减弱。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k35\",\"unknowns\":[],\"value\":\"ACM-ECU控制电磁阀使加压/减压柱塞移动，以与发动机振动相反相位执行，减少传至车身的振动\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -1913,7 +1913,7 @@
       "predicate": "counter_phase_vibration_mechanism",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "主动控制支座工作时由ACM-ECU控制，驱动电磁阀能使向密封液体加压和减压的柱塞移动；通过向与发动机振动相反的相位执行该程序，以减少传送到车身的发动机振动。",
+      "statement": "主动控制支座在工作时受ACM-ECU控制：电磁阀被驱动后，柱塞随之移动，对密封液体交替加压与减压；这一动作的相位与发动机振动相反，因而传到车身的发动机振动得以减弱。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k35",
       "unknowns": [],
@@ -1928,7 +1928,7 @@
         "model": "本田车系"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p12:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0050\",\"object_id\":null,\"predicate\":\"principle_outside_first\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"诊断原则（1）先外后里：发动机出现故障时，先对电子控制系统以外的可能故障部位予以检查。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k38\",\"unknowns\":[],\"value\":\"先外后里：先检查电子控制系统以外的可能故障部位\"}",
+      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p12:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0050\",\"object_id\":null,\"predicate\":\"principle_outside_first\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"诊断原则（1）为先外后里：发动机发生故障后，应先排查电子控制系统以外那些可能出问题的部位。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k38\",\"unknowns\":[],\"value\":\"先外后里：先检查电子控制系统以外的可能故障部位\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -1938,7 +1938,7 @@
       "predicate": "principle_outside_first",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "诊断原则（1）先外后里：发动机出现故障时，先对电子控制系统以外的可能故障部位予以检查。",
+      "statement": "诊断原则（1）为先外后里：发动机发生故障后，应先排查电子控制系统以外那些可能出问题的部位。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k38",
       "unknowns": [],
@@ -1978,7 +1978,7 @@
         "model": "本田车系"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p12:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0052\",\"object_id\":null,\"predicate\":\"principle_familiar_first\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"诊断原则（3）先熟后生：由于结构和使用环境等原因，某一故障现象可能以某些总成部件的故障最为常见，应先检查这些常见故障部位，若未找出故障，再检查其他不常见的可能故障部位。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k38\",\"unknowns\":[],\"value\":\"先熟后生：先检查最常见的故障部位，未找出再查不常见部位\"}",
+      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p12:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0052\",\"object_id\":null,\"predicate\":\"principle_familiar_first\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"诊断原则（3）为先熟后生：受结构、使用环境等因素影响，一种故障现象往往在某几个总成或部件上最常出现，所以应先查这些常见部位；找不到故障时，再去查其他较少出现的可能部位。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k38\",\"unknowns\":[],\"value\":\"先熟后生：先检查最常见的故障部位，未找出再查不常见部位\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -1988,7 +1988,7 @@
       "predicate": "principle_familiar_first",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "诊断原则（3）先熟后生：由于结构和使用环境等原因，某一故障现象可能以某些总成部件的故障最为常见，应先检查这些常见故障部位，若未找出故障，再检查其他不常见的可能故障部位。",
+      "statement": "诊断原则（3）为先熟后生：受结构、使用环境等因素影响，一种故障现象往往在某几个总成或部件上最常出现，所以应先查这些常见部位；找不到故障时，再去查其他较少出现的可能部位。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k38",
       "unknowns": [],
@@ -2003,7 +2003,7 @@
         "model": "本田车系"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[\"适用前提：电控系统具有故障自诊断功能\"],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p12:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0053\",\"object_id\":null,\"predicate\":\"principle_code_first\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"诊断原则（4）代码优先：电子控制系统一般都有故障自诊断功能，应先读取故障码并检查、排除故障码所指的故障部位；待故障码所指故障消除后，如果故障现象还未消除，再检查可能存在故障的其他部位。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k38\",\"unknowns\":[],\"value\":\"代码优先：先读故障码并排除码指部位；码指故障消除后现象未消除再查其他可能部位\"}",
+      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[\"适用前提：电控系统具有故障自诊断功能\"],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p12:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0053\",\"object_id\":null,\"predicate\":\"principle_code_first\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"诊断原则（4）为代码优先：电控系统通常带有故障自诊断功能，因此应先读故障码，并对故障码指向的部位进行检查和排除；该部位的故障排除之后若故障现象依然存在，再检查其他可能有故障的部位。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k38\",\"unknowns\":[],\"value\":\"代码优先：先读故障码并排除码指部位；码指故障消除后现象未消除再查其他可能部位\"}",
       "conditions": [
         "适用前提：电控系统具有故障自诊断功能"
       ],
@@ -2015,7 +2015,7 @@
       "predicate": "principle_code_first",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "诊断原则（4）代码优先：电子控制系统一般都有故障自诊断功能，应先读取故障码并检查、排除故障码所指的故障部位；待故障码所指故障消除后，如果故障现象还未消除，再检查可能存在故障的其他部位。",
+      "statement": "诊断原则（4）为代码优先：电控系统通常带有故障自诊断功能，因此应先读故障码，并对故障码指向的部位进行检查和排除；该部位的故障排除之后若故障现象依然存在，再检查其他可能有故障的部位。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k38",
       "unknowns": [],
@@ -2030,7 +2030,7 @@
         "model": "本田车系"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p12:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0054\",\"object_id\":null,\"predicate\":\"principle_think_before_act\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"诊断原则（5）先思后行：对发动机的故障现象先进行故障分析，在了解了可能的故障原因的基础上再进行故障检查。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k38\",\"unknowns\":[],\"value\":\"先思后行：先故障分析、了解可能原因，再进行故障检查\"}",
+      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p12:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0054\",\"object_id\":null,\"predicate\":\"principle_think_before_act\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"诊断原则（5）是先思后行：面对发动机的故障表现，应当先分析故障、弄清可能的原因有哪些，然后再动手检查。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k38\",\"unknowns\":[],\"value\":\"先思后行：先故障分析、了解可能原因，再进行故障检查\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -2040,7 +2040,7 @@
       "predicate": "principle_think_before_act",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "诊断原则（5）先思后行：对发动机的故障现象先进行故障分析，在了解了可能的故障原因的基础上再进行故障检查。",
+      "statement": "诊断原则（5）是先思后行：面对发动机的故障表现，应当先分析故障、弄清可能的原因有哪些，然后再动手检查。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k38",
       "unknowns": [],
@@ -2055,7 +2055,7 @@
         "model": "本田车系"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p12:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0055\",\"object_id\":null,\"predicate\":\"principle_prepare_before_use\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"诊断原则（6）先备后用：检修该型车辆时应准备有关检修数据资料和相关检测工具；也可利用无故障车辆对其系统有关参数进行测量，作为检查同类车辆的检测比较参数。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k38\",\"unknowns\":[],\"value\":\"先备后用：检修前备好检修数据资料与检测工具；可用无故障车辆测量系统参数作为同类车检查比较参数\"}",
+      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p12:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0055\",\"object_id\":null,\"predicate\":\"principle_prepare_before_use\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"诊断原则（6）为先备后用：检修这一车型之前，要备好相关的检修数据资料和检测工具；还可以找一辆没有故障的同类车，测出其系统相关参数，作为检查同类车辆时的对比依据。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k38\",\"unknowns\":[],\"value\":\"先备后用：检修前备好检修数据资料与检测工具；可用无故障车辆测量系统参数作为同类车检查比较参数\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -2065,7 +2065,7 @@
       "predicate": "principle_prepare_before_use",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "诊断原则（6）先备后用：检修该型车辆时应准备有关检修数据资料和相关检测工具；也可利用无故障车辆对其系统有关参数进行测量，作为检查同类车辆的检测比较参数。",
+      "statement": "诊断原则（6）为先备后用：检修这一车型之前，要备好相关的检修数据资料和检测工具；还可以找一辆没有故障的同类车，测出其系统相关参数，作为检查同类车辆时的对比依据。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k38",
       "unknowns": [],
@@ -2080,7 +2080,7 @@
         "model": "本田车系"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p12:e2\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0056\",\"object_id\":null,\"predicate\":\"method_visual_diagnosis\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"诊断方法（1）直观诊断：通过人的感觉器官对汽车故障现象进行看、听、嗅等，了解和掌握故障现象的特点，进行分析判断，初步确定出故障范围及部位。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k39\",\"unknowns\":[],\"value\":\"直观诊断：看/听/嗅等感觉器官了解故障现象特点，分析判断，初步确定故障范围及部位\"}",
+      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p12:e2\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0056\",\"object_id\":null,\"predicate\":\"method_visual_diagnosis\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"诊断方法（1）为直观诊断，即靠人的感官去观察、倾听和嗅闻故障表现，在掌握其特点后进行分析判断，对故障所在的范围和部位作出初步估计。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k39\",\"unknowns\":[],\"value\":\"直观诊断：看/听/嗅等感觉器官了解故障现象特点，分析判断，初步确定故障范围及部位\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -2090,7 +2090,7 @@
       "predicate": "method_visual_diagnosis",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "诊断方法（1）直观诊断：通过人的感觉器官对汽车故障现象进行看、听、嗅等，了解和掌握故障现象的特点，进行分析判断，初步确定出故障范围及部位。",
+      "statement": "诊断方法（1）为直观诊断，即靠人的感官去观察、倾听和嗅闻故障表现，在掌握其特点后进行分析判断，对故障所在的范围和部位作出初步估计。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k39",
       "unknowns": [],
@@ -2105,7 +2105,7 @@
         "model": "本田车系"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p12:e2\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0057\",\"object_id\":null,\"predicate\":\"method_self_diagnosis_system\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"诊断方法（2）利用自诊断系统诊断：随车诊断是利用汽车电控故障自诊断功能对电控发动机故障进行诊断的方法，即调取发动机电控系统故障码，然后根据故障码表的故障提示快速找出故障所在。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k39\",\"unknowns\":[],\"value\":\"利用自诊断系统诊断：调取故障码，按故障码表提示快速找出故障\"}",
+      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p12:e2\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0057\",\"object_id\":null,\"predicate\":\"method_self_diagnosis_system\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"诊断方法（2）是借助自诊断系统：随车诊断依靠汽车电控装置的故障自诊断功能来查找电控发动机的故障，做法是先读出发动机电控系统的故障码，再依照故障码表给出的提示迅速定位故障。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k39\",\"unknowns\":[],\"value\":\"利用自诊断系统诊断：调取故障码，按故障码表提示快速找出故障\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -2115,7 +2115,7 @@
       "predicate": "method_self_diagnosis_system",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "诊断方法（2）利用自诊断系统诊断：随车诊断是利用汽车电控故障自诊断功能对电控发动机故障进行诊断的方法，即调取发动机电控系统故障码，然后根据故障码表的故障提示快速找出故障所在。",
+      "statement": "诊断方法（2）是借助自诊断系统：随车诊断依靠汽车电控装置的故障自诊断功能来查找电控发动机的故障，做法是先读出发动机电控系统的故障码，再依照故障码表给出的提示迅速定位故障。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k39",
       "unknowns": [],
@@ -2205,7 +2205,7 @@
         "model": "本田车系"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p12:e2\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0061\",\"object_id\":null,\"predicate\":\"method_part_swapping\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"诊断方法（6）部件互换法：将怀疑有故障的电子部件用正常的电子部件替代，以判断故障原因的一种方法。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k39\",\"unknowns\":[],\"value\":\"部件互换法：用正常电子部件替代怀疑有故障的部件以判断故障原因\"}",
+      "canonicalJson": "{\"applicability\":{\"engine\":null,\"make\":\"Honda\",\"model\":\"本田车系\"},\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p12:e2\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0061\",\"object_id\":null,\"predicate\":\"method_part_swapping\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"诊断方法（6）叫部件互换法：拿一个正常的电子部件去替换被怀疑有问题的电子部件，据此判断故障出自哪里。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k39\",\"unknowns\":[],\"value\":\"部件互换法：用正常电子部件替代怀疑有故障的部件以判断故障原因\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -2215,7 +2215,7 @@
       "predicate": "method_part_swapping",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "诊断方法（6）部件互换法：将怀疑有故障的电子部件用正常的电子部件替代，以判断故障原因的一种方法。",
+      "statement": "诊断方法（6）叫部件互换法：拿一个正常的电子部件去替换被怀疑有问题的电子部件，据此判断故障出自哪里。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k39",
       "unknowns": [],

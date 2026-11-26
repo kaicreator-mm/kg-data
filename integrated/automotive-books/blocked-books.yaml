@@ -1,0 +1,10 @@
+policy: a blocked book is a real terminal-or-resumable state with a stated reason; it is never counted as processed
+books:
+  1uJBSBjmAt8WsJFeeWgvIvB3TEMieNfnQ:
+    kg_status: BLOCKED_EMPTY_SCAN
+    title_from_filename: 汽车销售从新手到高手_李志远著
+    reason: 'The PDF file in Drive contains only the contents: 4 of 283 pages (pdf 0, 1, 2, 4) carry any ink; the other 279 pages rendered with 0.0 dark-pixel ratio (measured on every page at 36 dpi) and
+      yielded no text in local OCR. No book body exists in this file, so there is nothing to extract.'
+    assessed: '2026-11-27'
+    markdown_layer: md-books/1uJBSBjmAt8WsJFeeWgvIvB3TEMieNfnQ.md (kept; contains only the contents pages)
+    resume_condition: replace the Drive file with a complete scan, then clear this override

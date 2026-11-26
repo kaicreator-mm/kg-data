@@ -1,4 +1,4 @@
-# QA report — book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC (revision 1)
+# QA report — book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC (revision 2)
 
 - Scope: c07, c06s2; whole-book status BOOK_IN_PROGRESS (partial, not complete).
 - Pages: 22/300 processed (blocked/pending 278 honestly PENDING in ledger).
@@ -395,3 +395,4 @@
 - Remaining pages are PENDING (not silently skipped); completion requires full-page accounting per SKILL section 5.
 - 图7-7（p143）个别引线落点 NEEDS_HIGH_RES：不做装配级断言
 - TOC beyond c06s2/c07 未抽取，章节其余页 PENDING
+- RIGHTS GATE PASS: no published text field shares >= 25 identical characters with the book text (719 fields checked against pdf text-layer dump).

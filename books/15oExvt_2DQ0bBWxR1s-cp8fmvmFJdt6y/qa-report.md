@@ -26,3 +26,4 @@
 - Remaining pages are PENDING (not silently skipped); completion requires full-page accounting per SKILL section 5.
 - Q10 边界页 p22 尾部标题登记未抽取
 - 书未指明适用车型：claims applicability=null
+- RIGHTS GATE PASS: no published text field shares >= 25 identical characters with the book text (145 fields checked against pdf text-layer dump).

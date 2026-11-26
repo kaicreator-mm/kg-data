@@ -8,7 +8,7 @@ This is an original summary, not a reproduction of source text; scope and eviden
 
 - **has_function**: 第1章导语指出转向系统的功能是使汽车改变行驶方向，并引导参见图1-1、图1-2和图1-3。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p15:e1.  
-- **relates_to**: 书中指出转向系统关系到汽车行驶的安全、延长轮胎寿命和降低燃油油耗。  
+- **relates_to**: 书中指出，转向系统不仅关乎行车安全，还影响到轮胎能否延长使用寿命以及燃油消耗能否降低。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p15:e1.  
 - **has_component**: 图1-1无动力转向系统示意图的图例按13个编号列出机械转向系统组成部件。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p15:e2.  
@@ -29,7 +29,7 @@ This is an original summary, not a reproduction of source text; scope and eviden
 - **requires_safety_constraint**: 书中安全前提：拆卸有气囊的转向盘前应先拆下蓄电池负极电缆并等1min，之后才能进行诊断和维修工作。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p17:e2.  
   Applicability: `{"vehicle_scope":"书中以\"许多气囊系统\"表述，非单一车型"}`  
-- **has_backup_power**: 书中解释许多气囊系统另有独立的后备供电电源，确保碰撞中汽车电源（蓄电池等）断开后，后备电源仍会提供能量使气囊打开。  
+- **has_backup_power**: 书中解释：不少气囊系统还另配一套独立的后备供电电源；这样即使碰撞时汽车电源（蓄电池等）已断开，后备电源依旧能提供能量让气囊打开。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p17:e2.  
 - **backup_power_discharge_timing**: 书中给出放电时序：蓄电池负极断开1min后后备电源才断电，此后只要保持蓄电池断开就没有能源可使气囊打开。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p17:e2.  
@@ -38,12 +38,12 @@ This is an original summary, not a reproduction of source text; scope and eviden
 - **behavior_pattern**: 书中描述一些车辆气囊指示灯的亮灭模式：点火开关打开后亮几秒钟，起动发动机时不亮，发动机起动后闪7~9次。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p17:e3.  
   Applicability: `{"vehicle_scope":"指示灯工作状况随车辆型号和生产年代不同而不同（书中明示）"}`  
-- **follow_oem_manual**: 书中要求气囊指示灯工作状况随车辆型号和生产年代不同而不同，需要仔细查看生产厂家维修手册中关于气囊指示灯工作的部分。  
+- **follow_oem_manual**: 书中提醒：车辆型号、生产年代不同，气囊指示灯的工作状况也不同，所以要仔细查阅生产厂家维修手册里讲气囊指示灯工作的那部分内容。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p17:e3.  
-- **may_indicate**: 书中指出当气囊指示灯不按生产厂家规定状况工作时，气囊系统可能有故障，会造成汽车发生碰撞时气囊可能不打开（原书保留"可能"措辞）。  
+- **may_indicate**: 书中说明：若气囊指示灯的工作状况不符合生产厂家的规定，气囊系统就可能存在故障，其后果是汽车发生碰撞时气囊有可能不打开（原书两处用的都是「可能」，照实保留）  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p17:e3.  
   Counterexamples: 书中未给出具体故障件，指示灯异常不直接定位单一故障
-- **follow_oem_manual**: 书中说明转向盘以及气囊的拆卸步骤随车型的不同而不同，应按生产厂在维修手册中提供的步骤进行。  
+- **follow_oem_manual**: 书中说明：车型不同，转向盘和气囊的拆卸步骤也不一样，应当按照生产厂维修手册给出的步骤操作。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p17:e4.  
   Applicability: `{"vehicle_scope":"步骤随车型不同（书中明示）"}`  
 - **removal_step**: 书中(1)典型气囊模块和转向盘拆卸的步骤①为将点火开关转至锁止位置并使前轮笔直向前。  
@@ -78,12 +78,12 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p19:e3.  
 - **fastened_by**: 图1-10拆卸时钟发条形状接头的分解图示出接头由紧固螺钉固定，图中同时示出变光和转向信号灯开关、开关壳体、刮水器和洗涤器开关、电线盖、球固定板、球、弹簧、灯光控制开关等周边部件。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p19:e4.  
-- **requires_safety_constraint**: 拆卸注意事项①重申：诊断和修理任何与气囊系统相关零件前应先拆下蓄电池负极，一定要等1min后再工作，否则气囊会意外地打开。  
+- **requires_safety_constraint**: 拆卸注意事项①再次强调：在诊断、修理任何气囊系统相关零件以前，都要先断开蓄电池负极，并且必须等满1min才能动手，不然气囊会意外打开。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p20:e1.  
-- **follow_oem_manual**: 拆卸注意事项②说明气囊维修的注意事项随着车辆的不同而不同，应按生产厂家维修手册中规定的气囊维修步骤进行。  
+- **follow_oem_manual**: 拆卸注意事项②指出：不同车辆的气囊维修注意事项并不相同，必须依照生产厂家维修手册里规定的步骤来维修气囊。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p20:e1.  
   Applicability: `{"vehicle_scope":"注意事项随车辆不同（书中明示）"}`  
-- **prohibited_tool**: 拆卸注意事项③规定诊断维修气囊车辆的气囊系统或电子系统时应用生产厂家推荐的工具，不要用诸如12V的检测灯或带自备电源的检测灯来诊断气囊系统，工具使用不当会造成气囊的意外打开。  
+- **prohibited_tool**: 拆卸注意事项③规定：对气囊车辆的气囊系统或电子系统做诊断维修时，要使用生产厂家推荐的工具；像12V检测灯、自带电源的检测灯这类工具不得用来诊断气囊系统，因为工具用错会导致气囊意外打开。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p20:e1.  
 - **precaution_step**: 拆卸注意事项④要求拆蓄电池负极电缆前记住收音机各操作步骤，重新接上后重新调整收音机和时钟。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p20:e1.  

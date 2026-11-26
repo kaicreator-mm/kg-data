@@ -1,20 +1,7 @@
 {
  "book_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B",
  "chapter_id": "u01t2t3",
- "source_observation_ids": [
-  "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:obs:p11",
-  "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:obs:p12",
-  "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:obs:p13",
-  "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:obs:p14",
-  "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:obs:p15",
-  "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:obs:p16",
-  "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:obs:p17",
-  "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:obs:p18",
-  "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:obs:p19",
-  "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:obs:p20",
-  "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:obs:p21",
-  "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:obs:p22"
- ],
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
  "entities": [
   {
    "id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k01",
@@ -181,7 +168,7 @@
    "object_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k03",
    "value": null,
    "statement": "测试灯分无源测试灯和有源测试灯两种。",
-   "source_kind": "BOOK_BODY_DIRECT",
+   "source_kind": "BOOK_FIGURE_DIRECT",
    "evidence_ids": [
     "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p12:e1"
    ],
@@ -198,7 +185,7 @@
    "object_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k04",
    "value": null,
    "statement": "测试灯有无源与有源两种，有源测试灯为其第二类。",
-   "source_kind": "BOOK_BODY_DIRECT",
+   "source_kind": "BOOK_FIGURE_DIRECT",
    "evidence_ids": [
     "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p12:e1"
    ],
@@ -215,7 +202,7 @@
    "object_id": null,
    "value": "根据灯的亮灭及明暗程度判断电路有无断路、短路和搭铁故障以及被测电路的电压大小",
    "statement": "测试灯用于汽车电路故障检查，据灯亮灭明暗判断断路/短路/搭铁故障及电压大小。",
-   "source_kind": "BOOK_BODY_DIRECT",
+   "source_kind": "BOOK_FIGURE_DIRECT",
    "evidence_ids": [
     "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p12:e1"
    ],
@@ -232,7 +219,7 @@
    "object_id": null,
    "value": "12V/2～20W 灯泡、导线和各种型号的探针",
    "statement": "12V 无源测试灯由 12V/2～20W 灯泡、导线和各种型号的探针组成。",
-   "source_kind": "BOOK_BODY_DIRECT",
+   "source_kind": "BOOK_FIGURE_DIRECT",
    "evidence_ids": [
     "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p12:e1"
    ],
@@ -249,7 +236,7 @@
    "object_id": null,
    "value": "检查电源电路各线端是否有电",
    "statement": "12V 无源测试灯用于检查电源电路各线端是否有电。",
-   "source_kind": "BOOK_BODY_DIRECT",
+   "source_kind": "BOOK_FIGURE_DIRECT",
    "evidence_ids": [
     "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p12:e1"
    ],
@@ -266,7 +253,7 @@
    "object_id": null,
    "value": "检测时鳄鱼夹搭铁，另一端接电器部件电源接头：灯亮说明电源电路无故障；灯不亮则顺电流方向依次找第二、第三检测点直到灯亮，故障点可判断为在最后两个测试点之间的线路或电器部件上",
    "statement": "无源测试灯检测流程：灯不亮顺电流方向逐点测试，故障位于最后两个测试点之间的线路或部件。",
-   "source_kind": "BOOK_BODY_DIRECT",
+   "source_kind": "BOOK_FIGURE_DIRECT",
    "evidence_ids": [
     "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p12:e1"
    ],
@@ -283,7 +270,7 @@
    "object_id": null,
    "value": "结构与 12V 无源测试灯基本相同，手柄内加装 2 节 1.5V 干电池",
    "statement": "12V 有源测试灯与无源灯结构基本相同，手柄内加装 2 节 1.5V 干电池。",
-   "source_kind": "BOOK_BODY_DIRECT",
+   "source_kind": "BOOK_FIGURE_DIRECT",
    "evidence_ids": [
     "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p12:e1"
    ],
@@ -436,7 +423,7 @@
    "object_id": null,
    "value": "面板符号：Ω电阻、V̄直流电压、Ṽ交流电压、Ā直流电流、Ã交流电流、℃温度、二极管及通断测试、F电容、hFE晶体管测试；有的万用表直流电用 DC、交流电用 AC 表示",
    "statement": "数字万用表面板符号约定（表1-2-1）。",
-   "source_kind": "BOOK_TABLE_DIRECT",
+   "source_kind": "BOOK_BODY_DIRECT",
    "evidence_ids": [
     "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p13:e1"
    ],
@@ -538,7 +525,7 @@
    "object_id": null,
    "value": "显示器、功能按钮、测试项目选择开关、测量温度插座、测量电流插座和公共插座及外壳",
    "statement": "汽车专用万用表由显示器/功能按钮/测试项目选择开关/温度插座/电流插座/公共插座及外壳组成。",
-   "source_kind": "BOOK_BODY_DIRECT",
+   "source_kind": "BOOK_TABLE_DIRECT",
    "evidence_ids": [
     "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p18:e1"
    ],
@@ -594,11 +581,11 @@
   {
    "id": "claim:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:u01t2t3:0027",
    "subject_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k17",
-   "predicate": "has_specification",
+   "predicate": "has_design_characteristic",
    "object_id": null,
    "value": "Sp = η / fp（Sp 喷油脉冲宽度 s；η 频宽比 %；fp 喷油频率 Hz）",
    "statement": "喷油器喷油脉冲宽度计算公式 Sp=η/fp。",
-   "source_kind": "BOOK_FORMULA_DIRECT",
+   "source_kind": "BOOK_TABLE_DIRECT",
    "evidence_ids": [
     "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p18:e1"
    ],
@@ -632,7 +619,7 @@
    "object_id": null,
    "value": "在不断开电路的情况下直接测量电路中的大电流（如测量起动机的起动电流）；万用表测电流需断开电路串联且只能测较小电流",
    "statement": "钳形电流表可在不断开电路的情况下直接测量大电流，弥补万用表需断开串联且只能测小电流的限制。",
-   "source_kind": "BOOK_BODY_DIRECT",
+   "source_kind": "BOOK_FIGURE_DIRECT",
    "evidence_ids": [
     "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p19:e1"
    ],
@@ -649,7 +636,7 @@
    "object_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k09",
    "value": null,
    "statement": "钳形电流表主要部件是穿心式电流互感器：磁铁套在被测导线上形成匝数为 1 匝的初级线圈，接通电路后通过电磁感应次级线圈产生感应电流，使与次级线圈相连的电流表指针偏转指示电流值。",
-   "source_kind": "BOOK_BODY_DIRECT",
+   "source_kind": "BOOK_FIGURE_DIRECT",
    "evidence_ids": [
     "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p19:e1"
    ],
@@ -666,7 +653,7 @@
    "object_id": null,
    "value": "1.检查表针零位（未指零用旋具调整表头调零螺栓）；2.测较小电流时可将导线在钳口绕几圈再读数，实际电流=仪表读数÷所绕匝数；3.据负载粗估电流从高挡向低挡切换，换挡时将被测导线置于卡口之外；4.使用时远离强磁场（通电自耦调压器、磁铁等）",
    "statement": "钳形电流表使用注意事项 4 条（调零/绕圈倍率换算/换挡规则/防磁场）。",
-   "source_kind": "BOOK_BODY_DIRECT",
+   "source_kind": "BOOK_FIGURE_DIRECT",
    "evidence_ids": [
     "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p19:e1"
    ],
@@ -683,7 +670,7 @@
    "object_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k05",
    "value": null,
    "statement": "二极管简易判别（表1-3-1）：R×100 挡测得电阻值<500Ω 为正向电阻，此时黑表笔所接为正（阳）极、红表笔所接为负（阴）极；反向测量时电阻值大（图注 >500kΩ、正文 >500Ω，图文口径不一致按原印并存）表明二极管良好，否则已损坏。",
-   "source_kind": "BOOK_TABLE_DIRECT",
+   "source_kind": "BOOK_FIGURE_DIRECT",
    "evidence_ids": [
     "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p20:e3"
    ],
@@ -702,7 +689,7 @@
    "object_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k05",
    "value": null,
    "statement": "小容量电容器漏电判别：正反向检测时万用表指针基本不动或微动一下即为正常，否则为漏电过大；漏电过大的电容器不能继续使用；测量时两只手不应同时捏住电容器两根引线（避免人体电阻并入）。",
-   "source_kind": "BOOK_BODY_DIRECT",
+   "source_kind": "BOOK_FIGURE_DIRECT",
    "evidence_ids": [
     "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p20:e3"
    ],
@@ -719,7 +706,7 @@
    "object_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k05",
    "value": null,
    "statement": "晶体管简易判别（表1-3-1 续表）：基极判别——R×100 挡任选一管脚假定基极，黑表笔相接、红表笔分别接其他两极，两次阻值基本相同则假定成立；类型判别——判基极过程中两次测得阻值都较小为 NPN 型，反之为 PNP 型；集电极判别——两表笔接 c/e 极、b 极用嘴衔住（利用人体电阻实现偏置）测读后对调再测，PNP 管偏转角大（阻值小）一侧正端（红表笔）所接为集电极，NPN 管偏转角大一侧负端（黑表笔）所接为集电极。",
-   "source_kind": "BOOK_TABLE_DIRECT",
+   "source_kind": "BOOK_BODY_DIRECT",
    "evidence_ids": [
     "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p20:e4"
    ],
@@ -804,13 +791,6 @@
    "claim_id": "claim:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:u01t2t3:0012"
   },
   {
-   "id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:edg:0004",
-   "from_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k05",
-   "to_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k10",
-   "predicate": "requires_safety_constraint",
-   "claim_id": "claim:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:u01t2t3:0023"
-  },
-  {
    "id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:edg:0005",
    "from_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k19",
    "to_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k20",
@@ -851,6 +831,272 @@
    "to_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k07",
    "predicate": "measured_by",
    "claim_id": "claim:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:u01t2t3:0037"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p11:e1",
+   "source_book_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B",
+   "pdf_page_index": 11,
+   "printed_page_label": "5",
+   "section_id": "u01t2t3",
+   "asset_id": null,
+   "locator": "150dpi p0011 正文：跨接线定义段（一、跨接线）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "跨接线为两端接鳄鱼夹或插头的多股导线，用于导线替代鉴别与部件隔离检查。",
+   "reader_model": "zcode-main-session (GLM)"
+  },
+  {
+   "id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p11:e2",
+   "source_book_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B",
+   "pdf_page_index": 11,
+   "printed_page_label": "5",
+   "section_id": "u01t2t3",
+   "asset_id": null,
+   "locator": "150dpi p0011 课题2标题与学习目标框",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "课题2目标为掌握电气系统基本检测工具的选择和使用方法。",
+   "reader_model": "zcode-main-session (GLM)"
+  },
+  {
+   "id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p12:e1",
+   "source_book_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B",
+   "pdf_page_index": 12,
+   "printed_page_label": "6",
+   "section_id": "u01t2t3",
+   "asset_id": "u01t2t3-F12-1",
+   "locator": "图1-2-1 跨接线（150dpi 整页图 p0012，未打开 300dpi 裁块）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图示多根两端带鳄鱼夹/插头的跨接线实物。",
+   "reader_model": "zcode-main-session (GLM)"
+  },
+  {
+   "id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p12:e2",
+   "source_book_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B",
+   "pdf_page_index": 12,
+   "printed_page_label": "6",
+   "section_id": "u01t2t3",
+   "asset_id": null,
+   "locator": "正文：跨接线用法与电压一致注意事项；测试灯定义与分类；12V无源测试灯组成与检测步骤；12V有源测试灯构成",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "跨接线用法（替代鉴别/隔离/电压一致）、测试灯分类判据、无源灯构造与逐步找故障点步骤、有源灯内置2节1.5V干电池。",
+   "reader_model": "zcode-main-session (GLM)"
+  },
+  {
+   "id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p13:e1",
+   "source_book_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B",
+   "pdf_page_index": 13,
+   "printed_page_label": "7",
+   "section_id": "u01t2t3",
+   "asset_id": null,
+   "locator": "正文：有源测试灯断路/短路检查步骤与提示框；万用表分类；指针式万用表型号量程；使用注意(1)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "有源灯断路与短路判别流程、测试灯禁查计算机控制系统的提示、指针表型号与调零规则。",
+   "reader_model": "zcode-main-session (GLM)"
+  },
+  {
+   "id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p14:e1",
+   "source_book_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B",
+   "pdf_page_index": 14,
+   "printed_page_label": "8",
+   "section_id": "u01t2t3",
+   "asset_id": "u01t2t3-F14-2",
+   "locator": "表1-2-1 数字万用表的使用原则（起始，符号含义行）",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "observation_summary": "万用表面板符号Ω/V─/V~/A─/A~/℃/二极管/F/hFE 含义与DC/AC表示。",
+   "reader_model": "zcode-main-session (GLM)"
+  },
+  {
+   "id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p14:e2",
+   "source_book_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B",
+   "pdf_page_index": 14,
+   "printed_page_label": "8",
+   "section_id": "u01t2t3",
+   "asset_id": null,
+   "locator": "正文：指针式万用表使用注意(2)-(6)与数字式万用表组成",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "断电测电阻、电容放电、量程选择、极性与串并联、正弦波有效值限制、禁测电控系统、数字表组成原理。",
+   "reader_model": "zcode-main-session (GLM)"
+  },
+  {
+   "id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p15:e1",
+   "source_book_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B",
+   "pdf_page_index": 15,
+   "printed_page_label": "9",
+   "section_id": "u01t2t3",
+   "asset_id": "u01t2t3-F15-1",
+   "locator": "表1-2-1 续表（表笔安装/量程选择/超量程/OFF挡）",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "observation_summary": "表笔插孔规则（黑笔只插COM）、电阻挡由小到大、电流挡由大到小、显示1需加大量程、结束打OFF。",
+   "reader_model": "zcode-main-session (GLM)"
+  },
+  {
+   "id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p16:e1",
+   "source_book_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B",
+   "pdf_page_index": 16,
+   "printed_page_label": "10",
+   "section_id": "u01t2t3",
+   "asset_id": "u01t2t3-F16-1",
+   "locator": "表1-2-2 数字万用表的使用方法（直流电压/交流电压/直流电流/交流电流行）",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "observation_summary": "四类电量的挡位、插孔与读数判读（含1.量程不足与-号极性反、200mA/20A插口分界）。",
+   "reader_model": "zcode-main-session (GLM)"
+  },
+  {
+   "id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p17:e1",
+   "source_book_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B",
+   "pdf_page_index": 17,
+   "printed_page_label": "11",
+   "section_id": "u01t2t3",
+   "asset_id": "u01t2t3-F17-1",
+   "locator": "表1-2-2 续表（电阻/通断/二极管/hFE 行）",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "observation_summary": "电阻挡插口、蜂鸣器挡20Ω接通判据、二极管正反向电压挡、hFE插口PNP/NPN挡。",
+   "reader_model": "zcode-main-session (GLM)"
+  },
+  {
+   "id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p17:e2",
+   "source_book_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B",
+   "pdf_page_index": 17,
+   "printed_page_label": "11",
+   "section_id": "u01t2t3",
+   "asset_id": null,
+   "locator": "正文：汽车专用万用表定义段（能测汽车特有参数）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "汽车专用万用表可测转速/闭合角/频宽比/频率/压力/时间/温度等，常规表无法完成。",
+   "reader_model": "zcode-main-session (GLM)"
+  },
+  {
+   "id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p18:e1",
+   "source_book_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B",
+   "pdf_page_index": 18,
+   "printed_page_label": "12",
+   "section_id": "u01t2t3",
+   "asset_id": "u01t2t3-F18-2",
+   "locator": "表1-2-3 汽车专用万用表的使用方法（频率/温度/闭合角/频宽比/转速/起动电流/氧传感器/喷油脉宽行）",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "observation_summary": "专用表各检测项目的挡位、接线、发动机工况与判读值（含氧传感器0.8V/0.1-0.2V/360℃与Sp=η/fp公式）。",
+   "reader_model": "zcode-main-session (GLM)"
+  },
+  {
+   "id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p18:e2",
+   "source_book_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B",
+   "pdf_page_index": 18,
+   "printed_page_label": "12",
+   "section_id": "u01t2t3",
+   "asset_id": null,
+   "locator": "正文：模拟式万用表禁测电控汽车与专用高阻抗数字表要求",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "模拟表检测电控车会损坏计算机及传感器，必须用汽车专用高阻抗数字式万用表。",
+   "reader_model": "zcode-main-session (GLM)"
+  },
+  {
+   "id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p19:e1",
+   "source_book_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B",
+   "pdf_page_index": 19,
+   "printed_page_label": "13",
+   "section_id": "u01t2t3",
+   "asset_id": "u01t2t3-F19-2",
+   "locator": "图1-2-8 钳形电流表的工作原理",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "穿心式电流互感器原理：W1初级1匝、W2次级、D1-D4整流、M表头、R1-R5。",
+   "reader_model": "zcode-main-session (GLM)"
+  },
+  {
+   "id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p19:e2",
+   "source_book_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B",
+   "pdf_page_index": 19,
+   "printed_page_label": "13",
+   "section_id": "u01t2t3",
+   "asset_id": null,
+   "locator": "正文：钳形电流表用途/原理与使用注意事项1-4",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "不断开电路测大电流、互感器原理、调零、绕圈倍率换算、从高挡到低挡换挡、远离强磁场。",
+   "reader_model": "zcode-main-session (GLM)"
+  },
+  {
+   "id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p20:e1",
+   "source_book_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B",
+   "pdf_page_index": 20,
+   "printed_page_label": "14",
+   "section_id": "u01t2t3",
+   "asset_id": "u01t2t3-F20-1",
+   "locator": "图1-3-1 电压的测量（R1/R2/V 并联）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "电压表并联接入被测电阻两端的接线图。",
+   "reader_model": "zcode-main-session (GLM)"
+  },
+  {
+   "id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p20:e2",
+   "source_book_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B",
+   "pdf_page_index": 20,
+   "printed_page_label": "14",
+   "section_id": "u01t2t3",
+   "asset_id": "u01t2t3-F20-2",
+   "locator": "图1-3-2 电流的测量（A 串联）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "电流表串联接入电路的接线图。",
+   "reader_model": "zcode-main-session (GLM)"
+  },
+  {
+   "id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p20:e3",
+   "source_book_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B",
+   "pdf_page_index": 20,
+   "printed_page_label": "14",
+   "section_id": "u01t2t3",
+   "asset_id": "u01t2t3-F20-3",
+   "locator": "图1-3-3 电阻的测量（Rx 与表内电池）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "电阻一只脚断开后用表内电池测量的接线图。",
+   "reader_model": "zcode-main-session (GLM)"
+  },
+  {
+   "id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p20:e4",
+   "source_book_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B",
+   "pdf_page_index": 20,
+   "printed_page_label": "14",
+   "section_id": "u01t2t3",
+   "asset_id": null,
+   "locator": "正文：基本电量测量三节与电容器判别起",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "电压并联/电流串联/电阻断开单脚测量规则与量程选择误差权衡。",
+   "reader_model": "zcode-main-session (GLM)"
+  },
+  {
+   "id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p21:e1",
+   "source_book_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B",
+   "pdf_page_index": 21,
+   "printed_page_label": "15",
+   "section_id": "u01t2t3",
+   "asset_id": "u01t2t3-F21-1",
+   "locator": "图1-3-4 小容量电容器漏电的检查（a正确b不正确）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "两手不可同时捏电容两引线（人体电阻并联影响），正确手法示意。",
+   "reader_model": "zcode-main-session (GLM)"
+  },
+  {
+   "id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p21:e2",
+   "source_book_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B",
+   "pdf_page_index": 21,
+   "printed_page_label": "15",
+   "section_id": "u01t2t3",
+   "asset_id": null,
+   "locator": "正文：电容器漏电判据与表1-3-1二极管检测两行",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "指针不动或微动即正常否则漏电过大不能继续使用；二极管正向<500Ω黑笔为阳极，反向电阻大则良好（图注>500kΩ与正文>500Ω口径差异如实登记）。",
+   "reader_model": "zcode-main-session (GLM)"
+  },
+  {
+   "id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p22:e1",
+   "source_book_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B",
+   "pdf_page_index": 22,
+   "printed_page_label": "16",
+   "section_id": "u01t2t3",
+   "asset_id": "u01t2t3-F22-1",
+   "locator": "表1-3-1 续表（晶体管基极/类型/其余管脚行）",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "observation_summary": "R×100假基极法、两次阻值均小判NPN、嘴衔b极利用人体偏置比较偏转角判集电极（PNP红正/NPN黑负）。",
+   "reader_model": "zcode-main-session (GLM)"
   }
  ],
  "open_questions": [

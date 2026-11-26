@@ -184,3 +184,4 @@
 - 实训1.1 总装步骤 (14)5) 分电器安装续至 pdf68+ 未抽取
 - p58 为 1.9.6 尾页（边界登记未抽取）
 - 其余章节 PENDING
+- RIGHTS GATE NOT_RUN: this book must not be published until the gate passes (None fields with >= 25 identical characters; corpus: no text corpus (scanned book without markdown layer)).

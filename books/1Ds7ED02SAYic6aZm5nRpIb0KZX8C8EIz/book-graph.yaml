@@ -3357,8 +3357,9 @@ review_status: GENERATED_REVIEW_PENDING
 page_ledger_ref: page-ledger.yaml
 generation_receipt:
   writer: zcode-main-session:book-integrator
-  extractor_model: glm-flash-free
-  generated_utc: '2026-11-19T22:37:22+00:00'
+  extractors:
+  - glm-flash-free
+  generated_utc: '2026-11-26T20:56:45+00:00'
   source_pdf_sha256: 2e2de021fe58262d6dbbd528c9ff1dda4b51aa99a5472545111c73933e51bcf0
   chapters:
   - c01s1s2

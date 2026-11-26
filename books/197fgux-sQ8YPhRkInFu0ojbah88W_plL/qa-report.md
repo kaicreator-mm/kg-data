@@ -18,3 +18,4 @@
 - 二冲程扫气过程续至 pdf15+ 未抽取
 - 原书排印矛盾（式中 S 标注）已按 MODEL_INFERENCE 登记判读
 - 其余章节 PENDING
+- RIGHTS GATE NOT_RUN: this book must not be published until the gate passes (None fields with >= 25 identical characters; corpus: no text corpus (scanned book without markdown layer)).

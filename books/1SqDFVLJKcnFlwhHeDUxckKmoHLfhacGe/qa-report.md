@@ -58,3 +58,4 @@
 - 子智能体因配额中断，仅 2/8 页完成
 - 1980s 法规/计分内容标 HISTORICAL_SCOPE
 - 其余页 PENDING
+- RIGHTS GATE NOT_RUN: this book must not be published until the gate passes (None fields with >= 25 identical characters; corpus: markdown OCR layer flagged unreliable: POOR: 1980s typeset book, traditional/variant glyphs, RapidOCR garble rate high;).
