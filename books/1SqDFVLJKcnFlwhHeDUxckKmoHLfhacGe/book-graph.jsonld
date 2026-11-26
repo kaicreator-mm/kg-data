@@ -1,0 +1,1008 @@
+{
+  "@context": {
+    "@vocab": "https://example.org/automotive-books-kg/",
+    "auto": "https://example.org/automotive-books-kg/",
+    "bookRef": {
+      "@id": "auto:bookRef",
+      "@type": "@id"
+    },
+    "claim": {
+      "@id": "auto:claim",
+      "@type": "@id"
+    },
+    "evidenceRef": {
+      "@id": "auto:evidenceRef",
+      "@type": "@id"
+    },
+    "from": {
+      "@id": "auto:from",
+      "@type": "@id"
+    },
+    "object": {
+      "@id": "auto:object",
+      "@type": "@id"
+    },
+    "subject": {
+      "@id": "auto:subject",
+      "@type": "@id"
+    },
+    "to": {
+      "@id": "auto:to",
+      "@type": "@id"
+    }
+  },
+  "@graph": [
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe",
+      "@type": "auto:KnowledgeGraph",
+      "canonicalJson": "{\"book_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe\",\"coverage_summary\":{\"assets_processed\":0,\"assets_total\":2,\"pages_blocked\":66,\"pages_processed\":2,\"pages_total\":68,\"sections_closed\":1,\"sections_total\":1},\"generation_receipt\":{\"chapters\":[\"front\"],\"extractor_model\":\"glm-flash-free\",\"generated_utc\":\"2026-11-26T19:57:37+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"80239a3bd31f59e39a4562a2764d8b84f553ce17af92afce7e8144466efad740\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":1,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":4,\"id\":\"front\",\"label\":\"卷首：驾驶人的责任与收获/驾驶十病（部分产出，p3-4；抽取中因配额中断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":3}],\"source\":{\"drive_file_id\":\"1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe\",\"edition\":null,\"isbn\":null,\"pdf_page_count\":68,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"80239a3bd31f59e39a4562a2764d8b84f553ce17af92afce7e8144466efad740\",\"title\":\"汽车驾驶的宝贵经验（戚殿萱编撰，1980s 旧字形排印）\"}}",
+      "ontologyVersion": "automotive-books-kg-ontology-1.0",
+      "reviewStatus": "GENERATED_REVIEW_PENDING",
+      "schemaVersion": "1.0.0"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k01",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": null,
+      "canonicalJson": "{\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k01\",\"kind\":\"concept\",\"label\":\"驾驶人的责任和收获\"}",
+      "domain": "",
+      "kind": "concept",
+      "label": "驾驶人的责任和收获"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k02",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": null,
+      "canonicalJson": "{\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k02\",\"kind\":\"practice\",\"label\":\"正确驾驶操作（正确检查、正确起步、正确行驶、正确保养等）\"}",
+      "domain": "",
+      "kind": "practice",
+      "label": "正确驾驶操作（正确检查、正确起步、正确行驶、正确保养等）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k03",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": null,
+      "canonicalJson": "{\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k03\",\"kind\":\"outcome\",\"label\":\"预防半路抛锚\"}",
+      "domain": "",
+      "kind": "outcome",
+      "label": "预防半路抛锚"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k04",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": null,
+      "canonicalJson": "{\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k04\",\"kind\":\"outcome\",\"label\":\"延长车辆寿命\"}",
+      "domain": "",
+      "kind": "outcome",
+      "label": "延长车辆寿命"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k05",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": null,
+      "canonicalJson": "{\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k05\",\"kind\":\"benefit\",\"label\":\"车辆保持效率增进、保养成本减低\"}",
+      "domain": "",
+      "kind": "benefit",
+      "label": "车辆保持效率增进、保养成本减低"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k06",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": null,
+      "canonicalJson": "{\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k06\",\"kind\":\"benefit\",\"label\":\"利于国家\"}",
+      "domain": "",
+      "kind": "benefit",
+      "label": "利于国家"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k07",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": null,
+      "canonicalJson": "{\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k07\",\"kind\":\"benefit\",\"label\":\"利于自身\"}",
+      "domain": "",
+      "kind": "benefit",
+      "label": "利于自身"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k08",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": null,
+      "canonicalJson": "{\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k08\",\"kind\":\"benefit\",\"label\":\"利于公司\"}",
+      "domain": "",
+      "kind": "benefit",
+      "label": "利于公司"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": null,
+      "canonicalJson": "{\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09\",\"kind\":\"checklist\",\"label\":\"驾驶十病（驾驶十病自测清单）\"}",
+      "domain": "",
+      "kind": "checklist",
+      "label": "驾驶十病（驾驶十病自测清单）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k10",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": null,
+      "canonicalJson": "{\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k10\",\"kind\":\"fault\",\"label\":\"不守交通规则\"}",
+      "domain": "",
+      "kind": "fault",
+      "label": "不守交通规则"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k11",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": null,
+      "canonicalJson": "{\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k11\",\"kind\":\"fault\",\"label\":\"驾驶技能不够\"}",
+      "domain": "",
+      "kind": "fault",
+      "label": "驾驶技能不够"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k12",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": null,
+      "canonicalJson": "{\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k12\",\"kind\":\"fault\",\"label\":\"驾驶速度过快\"}",
+      "domain": "",
+      "kind": "fault",
+      "label": "驾驶速度过快"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k13",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": null,
+      "canonicalJson": "{\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k13\",\"kind\":\"fault\",\"label\":\"全神不能贯注\"}",
+      "domain": "",
+      "kind": "fault",
+      "label": "全神不能贯注"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k14",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": null,
+      "canonicalJson": "{\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k14\",\"kind\":\"fault\",\"label\":\"不知保养车辆\"}",
+      "domain": "",
+      "kind": "fault",
+      "label": "不知保养车辆"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k15",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": null,
+      "canonicalJson": "{\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k15\",\"kind\":\"fault\",\"label\":\"错用手势号志\"}",
+      "domain": "",
+      "kind": "fault",
+      "label": "错用手势号志"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k16",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": null,
+      "canonicalJson": "{\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k16\",\"kind\":\"fault\",\"label\":\"不解预防驾驶\"}",
+      "domain": "",
+      "kind": "fault",
+      "label": "不解预防驾驶"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k17",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": null,
+      "canonicalJson": "{\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k17\",\"kind\":\"fault\",\"label\":\"驾驶礼貌欠缺\"}",
+      "domain": "",
+      "kind": "fault",
+      "label": "驾驶礼貌欠缺"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k18",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": null,
+      "canonicalJson": "{\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k18\",\"kind\":\"fault\",\"label\":\"头灯使用恶劣\"}",
+      "domain": "",
+      "kind": "fault",
+      "label": "头灯使用恶劣"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k19",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": null,
+      "canonicalJson": "{\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k19\",\"kind\":\"fault\",\"label\":\"习于滥按喇叭\"}",
+      "domain": "",
+      "kind": "fault",
+      "label": "习于滥按喇叭"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0001",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"evidence_ids\":[\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e2\"],\"id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0001\",\"object_id\":null,\"predicate\":\"describes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第3页页首章题为『驾驶人的责任和收获』，是本章乃至开篇部分的总标题。\",\"subject_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k01\",\"value\":\"驾驶人的责任和收获（繁体原文：駕駛人的責任和收穫）\"}",
+      "conditions": [],
+      "counterexamples": [],
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e2"
+      ],
+      "measurement": null,
+      "predicate": "describes",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第3页页首章题为『驾驶人的责任和收获』，是本章乃至开篇部分的总标题。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k01",
+      "unknowns": [],
+      "value": "驾驶人的责任和收获（繁体原文：駕駛人的責任和收穫）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0002",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"conditions\":\"1980s 驾驶经验书经验表述\",\"evidence_ids\":[\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e1\"],\"id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0002\",\"object_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k02\",\"predicate\":\"describes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"章首关系图把一组『正确××』驾驶操作盒（可确读者：正确起步、正确行驶；其余为检查、保养类小盒）画成从驾驶人照片引出的途径，表示履行驾驶人责任要靠这些正确操作。\",\"subject_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k01\",\"value\":null}",
+      "conditions": "1980s 驾驶经验书经验表述",
+      "counterexamples": [],
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k02",
+      "predicate": "describes",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "章首关系图把一组『正确××』驾驶操作盒（可确读者：正确起步、正确行驶；其余为检查、保养类小盒）画成从驾驶人照片引出的途径，表示履行驾驶人责任要靠这些正确操作。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k01",
+      "unknowns": []
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0003",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"conditions\":\"1980s 驾驶经验书经验表述\",\"evidence_ids\":[\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e1\"],\"id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0003\",\"object_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k03\",\"predicate\":\"describes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"关系图中正确操作左路汇入『预防半路抛锚』，即坚持正确操作可预防车辆半路抛锚。\",\"subject_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k02\",\"value\":null}",
+      "conditions": "1980s 驾驶经验书经验表述",
+      "counterexamples": [],
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k03",
+      "predicate": "describes",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "关系图中正确操作左路汇入『预防半路抛锚』，即坚持正确操作可预防车辆半路抛锚。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k02",
+      "unknowns": []
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0004",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"conditions\":\"1980s 驾驶经验书经验表述\",\"evidence_ids\":[\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e1\"],\"id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0004\",\"object_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k04\",\"predicate\":\"describes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"关系图中正确操作右路汇入『延长车辆寿命』，即坚持正确操作可延长车辆使用寿命。\",\"subject_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k02\",\"value\":null}",
+      "conditions": "1980s 驾驶经验书经验表述",
+      "counterexamples": [],
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k04",
+      "predicate": "describes",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "关系图中正确操作右路汇入『延长车辆寿命』，即坚持正确操作可延长车辆使用寿命。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k02",
+      "unknowns": []
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0005",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"conditions\":\"1980s 驾驶经验书经验表述\",\"evidence_ids\":[\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e1\"],\"id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0005\",\"object_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k05\",\"predicate\":\"describes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"关系图中『预防半路抛锚』向下汇入『车辆保持效率增进／保养成本减低』。\",\"subject_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k03\",\"value\":null}",
+      "conditions": "1980s 驾驶经验书经验表述",
+      "counterexamples": [],
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k05",
+      "predicate": "describes",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "关系图中『预防半路抛锚』向下汇入『车辆保持效率增进／保养成本减低』。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k03",
+      "unknowns": []
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0006",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"conditions\":\"1980s 驾驶经验书经验表述\",\"evidence_ids\":[\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e1\"],\"id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0006\",\"object_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k05\",\"predicate\":\"describes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"关系图中『延长车辆寿命』向下汇入『车辆保持效率增进／保养成本减低』。\",\"subject_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k04\",\"value\":null}",
+      "conditions": "1980s 驾驶经验书经验表述",
+      "counterexamples": [],
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k05",
+      "predicate": "describes",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "关系图中『延长车辆寿命』向下汇入『车辆保持效率增进／保养成本减低』。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k04",
+      "unknowns": []
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0007",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"conditions\":\"1980s 驾驶经验书经验表述\",\"evidence_ids\":[\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e1\"],\"id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0007\",\"object_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k06\",\"predicate\":\"describes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"关系图底部把『车辆保持效率增进／保养成本减低』进一步归结为『利于国家』。\",\"subject_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k05\",\"value\":null}",
+      "conditions": "1980s 驾驶经验书经验表述",
+      "counterexamples": [],
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k06",
+      "predicate": "describes",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "关系图底部把『车辆保持效率增进／保养成本减低』进一步归结为『利于国家』。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k05",
+      "unknowns": []
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0008",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"conditions\":\"1980s 驾驶经验书经验表述\",\"evidence_ids\":[\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e1\"],\"id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0008\",\"object_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k07\",\"predicate\":\"describes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"关系图底部把『车辆保持效率增进／保养成本减低』进一步归结为『利于自身』。\",\"subject_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k05\",\"value\":null}",
+      "conditions": "1980s 驾驶经验书经验表述",
+      "counterexamples": [],
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k07",
+      "predicate": "describes",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "关系图底部把『车辆保持效率增进／保养成本减低』进一步归结为『利于自身』。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k05",
+      "unknowns": []
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0009",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"conditions\":\"1980s 驾驶经验书经验表述\",\"evidence_ids\":[\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e1\"],\"id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0009\",\"object_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k08\",\"predicate\":\"describes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"关系图底部把『车辆保持效率增进／保养成本减低』进一步归结为『利于公司』。\",\"subject_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k05\",\"value\":null}",
+      "conditions": "1980s 驾驶经验书经验表述",
+      "counterexamples": [],
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k08",
+      "predicate": "describes",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "关系图底部把『车辆保持效率增进／保养成本减低』进一步归结为『利于公司』。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k05",
+      "unknowns": []
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0010",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"evidence_ids\":[\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e1\"],\"id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0010\",\"object_id\":null,\"predicate\":\"describes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第4页章题为『駕駛十病』，导语号召读者给自身驾驶表现打分自测。\",\"subject_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09\",\"value\":\"駕駛十病（驾驶十病）\"}",
+      "conditions": [],
+      "counterexamples": [],
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e1"
+      ],
+      "measurement": null,
+      "predicate": "describes",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第4页章题为『駕駛十病』，导语号召读者给自身驾驶表现打分自测。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
+      "unknowns": [],
+      "value": "駕駛十病（驾驶十病）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0011",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"conditions\":\"1980s 驾驶经验书经验表述\",\"evidence_ids\":[\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2\"],\"id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0011\",\"object_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k10\",\"predicate\":\"describes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"十病第一项为『不守交通規則』（不守交通规则），计分栏标 20，是十项中分值最高者。\",\"subject_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09\",\"unknowns\":[\"HISTORICAL_SCOPE: 该计分为本书作者自拟自测标准，非现行交通法规或当代记分制度\"],\"value\":\"计分 20\"}",
+      "conditions": "1980s 驾驶经验书经验表述",
+      "counterexamples": [],
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k10",
+      "predicate": "describes",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "十病第一项为『不守交通規則』（不守交通规则），计分栏标 20，是十项中分值最高者。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
+      "unknowns": [
+        "HISTORICAL_SCOPE: 该计分为本书作者自拟自测标准，非现行交通法规或当代记分制度"
+      ],
+      "value": "计分 20"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0012",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"conditions\":\"1980s 驾驶经验书经验表述\",\"evidence_ids\":[\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2\"],\"id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0012\",\"object_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k11\",\"predicate\":\"describes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"十病第二项为『駕駛技能不夠』（驾驶技能不够），计分栏标 15。\",\"subject_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09\",\"unknowns\":[\"HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规\"],\"value\":\"计分 15\"}",
+      "conditions": "1980s 驾驶经验书经验表述",
+      "counterexamples": [],
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k11",
+      "predicate": "describes",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "十病第二项为『駕駛技能不夠』（驾驶技能不够），计分栏标 15。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
+      "unknowns": [
+        "HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规"
+      ],
+      "value": "计分 15"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0013",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"conditions\":\"1980s 驾驶经验书经验表述\",\"evidence_ids\":[\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2\"],\"id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0013\",\"object_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k12\",\"predicate\":\"describes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"十病第三项为『駕駛速度過快』（驾驶速度过快），计分栏标 15。\",\"subject_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09\",\"unknowns\":[\"HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规\"],\"value\":\"计分 15\"}",
+      "conditions": "1980s 驾驶经验书经验表述",
+      "counterexamples": [],
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k12",
+      "predicate": "describes",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "十病第三项为『駕駛速度過快』（驾驶速度过快），计分栏标 15。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
+      "unknowns": [
+        "HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规"
+      ],
+      "value": "计分 15"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0014",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"conditions\":\"1980s 驾驶经验书经验表述\",\"evidence_ids\":[\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2\"],\"id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0014\",\"object_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k13\",\"predicate\":\"describes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"十病第四项为『全神不能貫注』（驾驶时全神不能贯注），计分栏标 15。\",\"subject_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09\",\"unknowns\":[\"HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规\"],\"value\":\"计分 15\"}",
+      "conditions": "1980s 驾驶经验书经验表述",
+      "counterexamples": [],
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k13",
+      "predicate": "describes",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "十病第四项为『全神不能貫注』（驾驶时全神不能贯注），计分栏标 15。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
+      "unknowns": [
+        "HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规"
+      ],
+      "value": "计分 15"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0015",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"conditions\":\"1980s 驾驶经验书经验表述\",\"evidence_ids\":[\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2\"],\"id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0015\",\"object_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k14\",\"predicate\":\"describes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"十病第五项为『不知保養車輛』（不知保养车辆），计分栏标 10。\",\"subject_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09\",\"unknowns\":[\"HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规\"],\"value\":\"计分 10\"}",
+      "conditions": "1980s 驾驶经验书经验表述",
+      "counterexamples": [],
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k14",
+      "predicate": "describes",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "十病第五项为『不知保養車輛』（不知保养车辆），计分栏标 10。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
+      "unknowns": [
+        "HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规"
+      ],
+      "value": "计分 10"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0016",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"conditions\":\"1980s 驾驶经验书经验表述\",\"evidence_ids\":[\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2\"],\"id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0016\",\"object_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k15\",\"predicate\":\"describes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"十病第六项为『錯用手勢號誌』（错用手势号志），计分栏标 5。\",\"subject_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09\",\"unknowns\":[\"HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规\"],\"value\":\"计分 5\"}",
+      "conditions": "1980s 驾驶经验书经验表述",
+      "counterexamples": [],
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k15",
+      "predicate": "describes",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "十病第六项为『錯用手勢號誌』（错用手势号志），计分栏标 5。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
+      "unknowns": [
+        "HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规"
+      ],
+      "value": "计分 5"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0017",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"conditions\":\"1980s 驾驶经验书经验表述\",\"evidence_ids\":[\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2\"],\"id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0017\",\"object_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k16\",\"predicate\":\"describes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"十病第七项为『不解預防駕駛』（不懂预防性驾驶），计分栏标 5。\",\"subject_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09\",\"unknowns\":[\"HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规\"],\"value\":\"计分 5\"}",
+      "conditions": "1980s 驾驶经验书经验表述",
+      "counterexamples": [],
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k16",
+      "predicate": "describes",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "十病第七项为『不解預防駕駛』（不懂预防性驾驶），计分栏标 5。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
+      "unknowns": [
+        "HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规"
+      ],
+      "value": "计分 5"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0018",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"conditions\":\"1980s 驾驶经验书经验表述\",\"evidence_ids\":[\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2\"],\"id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0018\",\"object_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k17\",\"predicate\":\"describes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"十病第八项为『駕駛禮貌欠缺』（驾驶礼貌欠缺），计分栏标 5。\",\"subject_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09\",\"unknowns\":[\"HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规\"],\"value\":\"计分 5\"}",
+      "conditions": "1980s 驾驶经验书经验表述",
+      "counterexamples": [],
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k17",
+      "predicate": "describes",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "十病第八项为『駕駛禮貌欠缺』（驾驶礼貌欠缺），计分栏标 5。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
+      "unknowns": [
+        "HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规"
+      ],
+      "value": "计分 5"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0019",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"conditions\":\"1980s 驾驶经验书经验表述\",\"evidence_ids\":[\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2\"],\"id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0019\",\"object_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k18\",\"predicate\":\"describes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"十病第九项为『頭燈使用惡劣』（头灯使用恶劣），计分栏标 5。\",\"subject_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09\",\"unknowns\":[\"HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规\"],\"value\":\"计分 5\"}",
+      "conditions": "1980s 驾驶经验书经验表述",
+      "counterexamples": [],
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k18",
+      "predicate": "describes",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "十病第九项为『頭燈使用惡劣』（头灯使用恶劣），计分栏标 5。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
+      "unknowns": [
+        "HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规"
+      ],
+      "value": "计分 5"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0020",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"conditions\":\"1980s 驾驶经验书经验表述\",\"evidence_ids\":[\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2\"],\"id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0020\",\"object_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k19\",\"predicate\":\"describes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"十病第十项为『習於濫按喇叭』（习于滥按喇叭），计分栏标 5。\",\"subject_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09\",\"unknowns\":[\"HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规\"],\"value\":\"计分 5\"}",
+      "conditions": "1980s 驾驶经验书经验表述",
+      "counterexamples": [],
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k19",
+      "predicate": "describes",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "十病第十项为『習於濫按喇叭』（习于滥按喇叭），计分栏标 5。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
+      "unknowns": [
+        "HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规"
+      ],
+      "value": "计分 5"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0021",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"conditions\":\"1980s 驾驶经验书经验表述\",\"evidence_ids\":[\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2\"],\"id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0021\",\"object_id\":null,\"predicate\":\"describes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"十病表为满分 100 分的自测记分：表尾列『滿分……100』『應扣總分……（ ）』『應得分數……（ ）』，扣分栏全部留给读者按自身情况填写。\",\"subject_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09\",\"unknowns\":[\"HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规\"],\"value\":\"满分 100；应扣总分与应得分数由读者自填（应得分数 = 100 − 应扣总分）\"}",
+      "conditions": "1980s 驾驶经验书经验表述",
+      "counterexamples": [],
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2"
+      ],
+      "measurement": null,
+      "predicate": "describes",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "十病表为满分 100 分的自测记分：表尾列『滿分……100』『應扣總分……（ ）』『應得分數……（ ）』，扣分栏全部留给读者按自身情况填写。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
+      "unknowns": [
+        "HISTORICAL_SCOPE: 作者自拟自测计分，非现行法规"
+      ],
+      "value": "满分 100；应扣总分与应得分数由读者自填（应得分数 = 100 − 应扣总分）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0022",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"conditions\":\"1980s 驾驶经验书经验表述\",\"evidence_ids\":[\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e3\"],\"id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0022\",\"object_id\":null,\"predicate\":\"describes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"表下附註给出自测得分的等次划分：甲等 90 以上、乙等 75 以上、丙等 65 以上、65 以下不列等。\",\"subject_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09\",\"unknowns\":[\"HISTORICAL_SCOPE: 该等次划分为作者自拟，非现行法规或当代考核标准\"],\"value\":\"甲等——90以上；乙等——75以上；丙等——65以上；不列等——65以下\"}",
+      "conditions": "1980s 驾驶经验书经验表述",
+      "counterexamples": [],
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e3"
+      ],
+      "measurement": null,
+      "predicate": "describes",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "表下附註给出自测得分的等次划分：甲等 90 以上、乙等 75 以上、丙等 65 以上、65 以下不列等。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
+      "unknowns": [
+        "HISTORICAL_SCOPE: 该等次划分为作者自拟，非现行法规或当代考核标准"
+      ],
+      "value": "甲等——90以上；乙等——75以上；丙等——65以上；不列等——65以下"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0023",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"conditions\":\"1980s 驾驶经验书经验表述\",\"evidence_ids\":[\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e3\"],\"id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0023\",\"object_id\":null,\"predicate\":\"describes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"十病逐项细目自第4页末起列出，第一病『不守交通規則』之下第一条为『不遵交通標誌扣10分』（不遵交通标志扣10分），细目续于后页。\",\"subject_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k10\",\"unknowns\":[\"HISTORICAL_SCOPE: 扣分细目为作者自拟，非现行法规\"],\"value\":\"细目1：不遵交通標誌扣 10 分\"}",
+      "conditions": "1980s 驾驶经验书经验表述",
+      "counterexamples": [],
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e3"
+      ],
+      "measurement": null,
+      "predicate": "describes",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "十病逐项细目自第4页末起列出，第一病『不守交通規則』之下第一条为『不遵交通標誌扣10分』（不遵交通标志扣10分），细目续于后页。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k10",
+      "unknowns": [
+        "HISTORICAL_SCOPE: 扣分细目为作者自拟，非现行法规"
+      ],
+      "value": "细目1：不遵交通標誌扣 10 分"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e1",
+      "@type": "auto:Evidence",
+      "assetId": "front-F3-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe",
+      "canonicalJson": "{\"asset_id\":\"front-F3-1\",\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e1\",\"locator\":\"章题下方整页关系图（顶端方向盘照片放射连线至操作盒、结果盒、受益盒）\",\"observation_summary\":\"章首图用一幅放射状连线图表达驾驶操作因果链：正确操作分左右两路带来预防半路抛锚与延长车辆寿命，进而归结为车辆效率增进和保养成本减低，最后落到利国家、利自身、利公司。\",\"pdf_page_index\":3,\"printed_page_label\":\"1\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"front\",\"source_book_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "章题下方整页关系图（顶端方向盘照片放射连线至操作盒、结果盒、受益盒）",
+      "observationSummary": "章首图用一幅放射状连线图表达驾驶操作因果链：正确操作分左右两路带来预防半路抛锚与延长车辆寿命，进而归结为车辆效率增进和保养成本减低，最后落到利国家、利自身、利公司。",
+      "pdfPageIndex": 3,
+      "printedPageLabel": "1",
+      "sectionId": "front",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e2",
+      "@type": "auto:Evidence",
+      "assetId": null,
+      "bookRef": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe",
+      "canonicalJson": "{\"asset_id\":null,\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p3:e2\",\"locator\":\"页面上部居中手写体大字章题\",\"observation_summary\":\"页面顶部一行大字为本章章题，含义是驾驶人应尽的责任与随之而来的收获。\",\"pdf_page_index\":3,\"printed_page_label\":\"1\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"front\",\"source_book_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "页面上部居中手写体大字章题",
+      "observationSummary": "页面顶部一行大字为本章章题，含义是驾驶人应尽的责任与随之而来的收获。",
+      "pdfPageIndex": 3,
+      "printedPageLabel": "1",
+      "sectionId": "front",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e1",
+      "@type": "auto:Evidence",
+      "assetId": "front-F4-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe",
+      "canonicalJson": "{\"asset_id\":\"front-F4-1\",\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e1\",\"locator\":\"页面上部章题『駕駛十病』及表前导语一行（导语首字印迹残损）\",\"observation_summary\":\"本页开篇点题列出十种常见驾驶毛病，并以给自身驾驶打分的口吻引入随后的自测表。\",\"pdf_page_index\":4,\"printed_page_label\":\"2\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"front\",\"source_book_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "页面上部章题『駕駛十病』及表前导语一行（导语首字印迹残损）",
+      "observationSummary": "本页开篇点题列出十种常见驾驶毛病，并以给自身驾驶打分的口吻引入随后的自测表。",
+      "pdfPageIndex": 4,
+      "printedPageLabel": "2",
+      "sectionId": "front",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2",
+      "@type": "auto:Evidence",
+      "assetId": "front-F4-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe",
+      "canonicalJson": "{\"asset_id\":\"front-F4-1\",\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e2\",\"locator\":\"十病计分表主体：『計分/扣分』两栏共十行条目及表尾滿分、應扣總分、應得分數三行\",\"observation_summary\":\"自测表把十项驾驶毛病按轻重标出不同的最高计分，分值越重扣分越多，表尾留出总分与得分的填写位，构成一份满分一百的自我检查卷。\",\"pdf_page_index\":4,\"printed_page_label\":\"2\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"front\",\"source_book_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe\",\"source_kind\":\"BOOK_TABLE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "十病计分表主体：『計分/扣分』两栏共十行条目及表尾滿分、應扣總分、應得分數三行",
+      "observationSummary": "自测表把十项驾驶毛病按轻重标出不同的最高计分，分值越重扣分越多，表尾留出总分与得分的填写位，构成一份满分一百的自我检查卷。",
+      "pdfPageIndex": 4,
+      "printedPageLabel": "2",
+      "sectionId": "front",
+      "sourceKind": "BOOK_TABLE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e3",
+      "@type": "auto:Evidence",
+      "assetId": "front-F4-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe",
+      "canonicalJson": "{\"asset_id\":\"front-F4-1\",\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e3\",\"locator\":\"表下『附註：』等次四行；附註后细目首条『(1)不守交通規則 1.不遵交通標誌扣10分』\",\"observation_summary\":\"表下附注按得分高低划出甲乙丙等与不列等四档，并开始逐病列出具体的扣分细目，首条针对不遵守交通标志的行为。\",\"pdf_page_index\":4,\"printed_page_label\":\"2\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"front\",\"source_book_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "表下『附註：』等次四行；附註后细目首条『(1)不守交通規則 1.不遵交通標誌扣10分』",
+      "observationSummary": "表下附注按得分高低划出甲乙丙等与不列等四档，并开始逐病列出具体的扣分细目，首条针对不遵守交通标志的行为。",
+      "pdfPageIndex": 4,
+      "printedPageLabel": "2",
+      "sectionId": "front",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0001",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0002\",\"from_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k01\",\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0001\",\"predicate\":\"describes\",\"to_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k02\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0002",
+      "from": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k01",
+      "predicate": "describes",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k02"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0002",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0003\",\"from_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k02\",\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0002\",\"predicate\":\"describes\",\"to_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k03\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0003",
+      "from": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k02",
+      "predicate": "describes",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k03"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0003",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0004\",\"from_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k02\",\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0003\",\"predicate\":\"describes\",\"to_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k04\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0004",
+      "from": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k02",
+      "predicate": "describes",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k04"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0004",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0005\",\"from_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k03\",\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0004\",\"predicate\":\"describes\",\"to_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k05\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0005",
+      "from": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k03",
+      "predicate": "describes",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k05"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0005",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0006\",\"from_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k04\",\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0005\",\"predicate\":\"describes\",\"to_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k05\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0006",
+      "from": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k04",
+      "predicate": "describes",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k05"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0006",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0007\",\"from_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k05\",\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0006\",\"predicate\":\"describes\",\"to_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k06\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0007",
+      "from": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k05",
+      "predicate": "describes",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k06"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0007",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0008\",\"from_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k05\",\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0007\",\"predicate\":\"describes\",\"to_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k07\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0008",
+      "from": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k05",
+      "predicate": "describes",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k07"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0008",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0009\",\"from_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k05\",\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0008\",\"predicate\":\"describes\",\"to_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k08\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0009",
+      "from": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k05",
+      "predicate": "describes",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k08"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0009",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0011\",\"from_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09\",\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0009\",\"predicate\":\"describes\",\"to_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k10\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0011",
+      "from": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
+      "predicate": "describes",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k10"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0010",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0012\",\"from_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09\",\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0010\",\"predicate\":\"describes\",\"to_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k11\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0012",
+      "from": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
+      "predicate": "describes",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k11"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0011",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0013\",\"from_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09\",\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0011\",\"predicate\":\"describes\",\"to_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k12\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0013",
+      "from": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
+      "predicate": "describes",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k12"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0012",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0014\",\"from_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09\",\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0012\",\"predicate\":\"describes\",\"to_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k13\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0014",
+      "from": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
+      "predicate": "describes",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k13"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0013",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0015\",\"from_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09\",\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0013\",\"predicate\":\"describes\",\"to_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k14\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0015",
+      "from": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
+      "predicate": "describes",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k14"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0014",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0016\",\"from_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09\",\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0014\",\"predicate\":\"describes\",\"to_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k15\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0016",
+      "from": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
+      "predicate": "describes",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k15"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0015",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0017\",\"from_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09\",\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0015\",\"predicate\":\"describes\",\"to_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k16\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0017",
+      "from": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
+      "predicate": "describes",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k16"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0016",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0018\",\"from_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09\",\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0016\",\"predicate\":\"describes\",\"to_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k17\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0018",
+      "from": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
+      "predicate": "describes",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k17"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0017",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0019\",\"from_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09\",\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0017\",\"predicate\":\"describes\",\"to_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k18\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0019",
+      "from": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
+      "predicate": "describes",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k18"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0018",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0020\",\"from_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09\",\"id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0018\",\"predicate\":\"describes\",\"to_id\":\"book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k19\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0020",
+      "from": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09",
+      "predicate": "describes",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k19"
+    }
+  ]
+}
