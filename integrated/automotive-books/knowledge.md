@@ -9810,6 +9810,320 @@ This is an original summary, not a reproduction of source text; scope and eviden
 - **assembly_prep**: (14)步骤5-①)：分电器安装前先定一缸压缩上止点——卸下一缸火花塞，用手指堵住火花塞孔转动曲轴，当从火花塞孔有气体冲出后继续转动曲轴，同时从飞轮壳检视口观察，使飞轮上的标记与飞轮壳上的刻线重合（本步骤在本批次末页未完，续 pdf68+）。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p0067:e06.  
   Applicability: `{"make":"一汽解放","model":"CA6102 汽油机","note":"实训教材示范对象"}`  
+- **has_step**: 分电器及传动轴安装的第2步：先把机油涂在传动轴齿轮上再进行装配。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e1.  
+- **has_step**: 第3步：传动轴齿轮属螺旋齿轮，装入前先把传动轴按反时针方向转过约60度再进入啮合；装好后传动轴端部的偏心槽应处于水平方位，槽的中心线要落在传动中心线上方，也就是槽的小面朝上、大面朝下，达不到就拔出重装直到合格。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e1.  
+- **has_step**: 第4步：装上安装螺栓。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e1.  
+- **has_step**: 第5步：用扳手把锁紧螺母拧紧，注意不能拧得过紧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e1.  
+- **has_step**: 第6步：把分电器座连同垫片装上，并拧紧其两个固定螺栓。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e1.  
+- **has_step**: 第7步为分电器正时安装：在曲轴保持原对号位置不动的前提下，旋转分电器联轴节到联轴节大面朝下小面朝上的姿态，把分电器插进座孔，调到触点恰好张开时固定分电器，此时分火头须指向分电器盖上一缸高压线对应的插孔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e1.  
+- **has_step**: 第8步：装火花塞与高压线，各缸高压线按点火次序分别接到对应气缸的火花塞上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e1.  
+- **has_value**: 书中给出的六缸发动机高压线接线次序为1-5-3-6-2-4，火花塞高压线依此次序连接到各缸。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e1.  
+- **has_step**: 化油器、空气滤清器和汽油泵安装的第1步：把密封垫与隔热垫先放到化油器固定螺栓的位置上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e2.  
+- **has_step**: 第2步：装上化油器并把螺母拧紧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e2.  
+- **has_step**: 第3步：接通分电器与化油器之间的真空感电管。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e2.  
+- **has_step**: 第4步：装空气滤清器及其支架，并接好相通的管路，包括空气滤清器接通风装置滤清器进气口的管子，以及通风阀、进气歧管接通风装置滤清器出口的连接管。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e2.  
+- **has_step**: 汽油泵安装第1步：先转动曲轴，让驱动汽油泵的偏心轮最高点转到背离汽油泵安装口的一侧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e3.  
+- **has_step**: 第2步：把汽油泵连同密封垫一起装到螺柱上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e3.  
+- **has_step**: 第3步：套上平垫圈与弹簧垫圈后拧紧螺母。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e3.  
+- **has_step**: 第4步：接上汽油泵通往化油器的油管。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e3.  
+- **has_step**: 发电机和起动机安装第1步：装上发电机，并把风扇皮带的张紧程度调整到位，以挠度达到规定数值为准。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e4.  
+- **has_step**: 第2步：把起动机固定到飞轮壳上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e4.  
+- **has_value**: 装上发电机后调整风扇带张紧度时，皮带的挠度规定值为12.5毫米。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e4.  
+- **has_step**: 其他零件安装第1步：装机体放水阀及其手柄。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e5.  
+- **has_step**: 第2步：装水温感应塞、缸盖进水管，以及节温器与水泵之间的连接管。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e5.  
+- **has_step**: 第3步：装机油压力感应塞和油压过低报警感应塞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e5.  
+- **has_step**: 第4步：装气缸体侧面水套室的垫子和盖板。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e5.  
+- **has_step**: 离合器总成安装第1步：先在曲轴后端轴承内抹入适量润滑脂（黄油）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e6.  
+- **has_step**: 第2步：把离合器从动盘总成装向飞轮处，要求从动盘毂的长端一侧朝前。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e1.  
+- **has_step**: 第3步：让离合器压盘总成与原先做好的安装记号对正。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e1.  
+- **has_step**: 第4步：用专用工具（或变速箱第一轴）同时插入从动盘毂花键和曲轴后轴承孔，把从动盘定在中心，确保之后变速器总成装配时第一轴前端能顺利进入。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e1.  
+- **has_step**: 第5步：把固定离合器总成的八个螺栓按均匀交叉的方式拧紧，力矩控制在规定区间内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e1.  
+- **has_limit**: 固定离合器总成的八个螺栓，其规定的扭紧力矩范围为45至63牛·米。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e1.  
+- **has_step**: 第6步：把用于定中心的专用工具或变速器第一轴抽出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e1.  
+- **has_step**: 492Q汽油机解体第1步：把发动机固定到台架上并用木方垫稳，先清洗外表面，同时观察各总成与零件在发动机上的连接方式，据此挑选合适的拆卸工具并确定拆卸顺序。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e2.  
+- **has_step**: 第2步之一：拆下化油器的真空管、油管，然后拆下化油器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e2.  
+- **has_step**: 第2步之二：拆下机油滤清器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e2.  
+- **has_step**: 第2步之三：拆下发电机。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e2.  
+- **has_step**: 第2步之四：拆下起动机。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e2.  
+- **has_step**: 第2步之五：先拆分电器真空管接头和高压线，再拆下分电器连同传动装置总成以及火花塞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e2.  
+- **has_step**: 第2步之六：先拆汽油泵出油管接头，随后拆下汽油泵。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e2.  
+- **has_step**: 第2步之七：拆下风扇及风扇皮带。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e2.  
+- **has_step**: 第2步之八：拆下水泵总成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e2.  
+- **has_step**: 第2步之九：拆下进气歧管和排气歧管，并取下两者的歧管垫。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e2.  
+- **has_step**: 解体第3步：拆下气门室罩盖，再拆气门摇臂总成，然后抽出推杆。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e2.  
+- **has_step**: 解体第4步：按规定的顺序分2到3次逐步拧松并拆下气缸盖螺母，拆法是从两端朝中间、对角均匀进行，随后抬下气缸盖；观察气缸垫的安装方向后把气缸垫取下。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e2.  
+- **has_step**: 解体第5步：摇转曲轴让第一、四缸活塞到达上止点，查看曲轴皮带轮轮缘上的小孔与正时齿轮盖上的指针是否对准，若未对准应在皮带轮上补做记号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e2.  
+- **has_step**: 解体第6步：拆下离合器壳体总成，查看离合器总成上有无方向或位置标记以及配重块等特殊零件，缺少记号就补打；随后按均匀、对角方式分2到3次拧下压盘与飞轮之间的固定螺栓，取下离合器总成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e2.  
+- **has_step**: 解体第7步：查看飞轮有无方向标记，没有的话应在曲轴后端凸缘与飞轮的对应位置同时打好标记，然后拆下飞轮并拆下曲轴后油封。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e2, book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e1.  
+- **has_part**: 图1.53（BJ492Q发动机总图）中编号1引线所指部件为化油器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e2.  
+- **has_part**: 图1.53中编号2标注的是机油加油口。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e2.  
+- **has_part**: 图1.53中编号3标注的是气门室罩盖。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e2.  
+- **has_part**: 图1.53中编号4标注的是风扇皮带轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e2.  
+- **has_part**: 图1.53中编号5标注的是风扇。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e2.  
+- **has_part**: 图1.53中编号6标注的是起动爪。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e2.  
+- **has_part**: 图1.53中编号7标注的是曲轴皮带轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e2.  
+- **has_part**: 图1.53中编号8标注的是风扇皮带。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e2.  
+- **has_part**: 图1.53中编号9标注的是发电机。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e2.  
+- **has_part**: 图1.53中编号10标注的是发动机支架。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e2.  
+- **has_part**: 图1.53中编号11标注的是机油滤清器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e2.  
+- **has_part**: 图1.53中编号12标注的是油底壳。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e2.  
+- **has_part**: 图1.53中编号13标注的是飞轮室罩盖。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e2.  
+- **has_part**: 图1.53中编号14标注的是发动机机体。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e2.  
+- **has_part**: 图1.53中编号15标注的是曲轴箱通气管。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e2.  
+- **has_step**: 解体第8步：拆下曲轴皮带轮，拆下起动爪和各种垫圈，再用拉出器把曲轴皮带轮轮毂及防尘圈拆下。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e3.  
+- **has_step**: 解体第9步：把发动机侧置并在下面垫木方，依次拆下油底壳、机油泵及油管、正时齿轮室盖和前油封挡油盘；查看曲轴齿轮与凸轮轴齿轮上有无正时记号，没有就要对应补打。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e3.  
+- **has_step**: 解体第10步：拆下发动机侧面的前、后检视口盖并取出气门挺杆，检查凸轮轴轴向间隙并做记录；随后拆下凸轮轴止推凸缘的紧固螺栓，取出凸轮轴总成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e3.  
+- **has_step**: 解体第11步（拆卸活塞连杆组）第1小步：转动曲轴让第一、四缸活塞处于上止点位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e3.  
+- **has_step**: 第11步第2小步：把第二、三缸气缸口的积炭以及活塞环磨痕处的毛刺清除掉。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e1.  
+- **has_step**: 第11步第3小步：拆下二、三缸连杆螺母的锁定开口销和螺母，取下连杆瓦盖，记清方向并按顺序分别摆放。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e1.  
+- **has_step**: 第11步第4小步：把曲轴转到二、三缸活塞上止点，用木棒顶住连杆大端结合面逐一推出这两缸的活塞连杆总成，随后把瓦盖装回；查看连杆大端配对记号是否一致、活塞连杆安装方向是否正确、有无缸号标记，缺缸号时可在配对记号对面补打所在缸号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e1.  
+- **has_step**: 第11步第5小步：按同样方法拆下一、四缸的活塞连杆组。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e1.  
+- **has_step**: 解体第12步（拆卸曲轴）第1小步：先检查曲轴轴向间隙并做好记录。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e1.  
+- **has_step**: 第12步第2小步：查看各主轴承盖上是否带有位置标记，没有的话应补打相应记号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e1.  
+- **has_step**: 第12步第3小步：拆掉主轴承盖螺母的锁定开口销，按从两端向中间的要求与顺序分次拆下第五、一、四、二、三道主轴承盖螺母，取下主轴承盖并记准安装方向，然后抬出曲轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e1.  
+- **has_step**: 第12步第4小步：取下飞轮固定螺栓，把曲轴竖立放置在安全位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e1.  
+- **has_step**: 解体第13步（拆卸气缸套）：先给气缸套打上对应的位置记号，检查并记录气缸套高出机体上平面的数值，再用拉出器逐一拆下气缸套，最后取下阻水圈。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e1.  
+- **has_step**: 清洗作业的方法：零、部件及各部油道主要用汽油清洗，油道内部还须用压缩空气把脏物吹出来。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e2.  
+- **has_part**: 书中列明的机体零件部分由气缸体、曲轴箱、气缸套、气缸盖和气缸垫五项构成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e2.  
+- **has_part**: 曲柄连杆机构中的活塞组包含活塞、活塞环与活塞销。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e2.  
+- **has_part**: 曲柄连杆机构中的连杆组由连杆、连杆衬套和连杆瓦构成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e2.  
+- **has_part**: 曲柄连杆机构中的曲轴飞轮组由曲轴、主轴瓦与飞轮构成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e2.  
+- **has_part**: 配气机构中的气门组包含气门、气门座、气门导管、气门弹簧和锁瓣。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e2.  
+- **has_part**: 配气机构中的气门传动组包含挺杆、推杆、摇臂、摇臂轴、摇臂座和弹簧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e2.  
+- **has_part**: 配气机构中的气门驱动组由凸轮轴和齿轮构成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e2.  
+- **has_part**: 供给系的构成清单为：油箱与油管，汽油滤清器，油面指示装置及表，汽油泵，空气滤清器，化油器，进气歧管，排气歧管与排气管，以及消声器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e2.  
+- **has_part**: 冷却系的组成部件有：百叶窗，散热器，风圈，风扇，风扇皮带及张紧装置，水泵，节温器，分水管，以及冷却水套。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e2.  
+- **has_part**: 润滑系包含：集滤器，机油泵，滤清器，机体油道，曲轴油道，油压调节阀，油压传感器，以及油压表。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e2.  
+- **has_part**: 起动系按书中所列由电启动机、蓄电池和起动机开关三部分构成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e2.  
+- **has_part**: 点火系按书中所列由电源部分（内含蓄电池、发电机、调节器）和点火开关、点火线圈、分电器、火花塞、高压阻尼线构成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p72:e1.  
+- **has_definition**: 书中对发动机总装的界定：把各个零部件、已装配完成的组合件和小总成按相应技术要求安装成一台完整的发动机；并指出装配质量直接关系到整机性能，不容忽视。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p72:e2.  
+- **has_requirement**: 装配顺序原则：先拆的零件后装、后拆的先装，先内后外，从零件、部件逐步到各总成再到整机；已先装上的零部件和小总成不得妨碍后续工序进行。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p72:e2.  
+- **has_requirement**: 所有待装的零部件和小总成必须先通过质量检验，合格后方可装配。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p72:e2.  
+- **has_requirement**: 全部待装零件都要认真清洗到位，油道尤其要彻底清洗并用压缩空气吹干净。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p72:e2.  
+- **has_requirement**: 装配过程中零件的方向与位置必须正确、记号要对正，配合精度应满足技术要求。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p72:e2.  
+- **has_requirement**: 各连接件应按规定要求锁牢，并达到应有的预紧程度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p72:e2.  
+- **has_requirement**: 凡与内外相通的结合面都要加装密封衬垫，密封处须严密，做到不漏油、不漏水、不漏气。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p72:e2.  
+- **has_requirement**: 两条注意事项：清洗内部零件时不可用棉纱擦拭，以免棉纱粘在零件表面堵塞滤网或油道；一切相对运动的配合表面在安装时都要抹上清洁的润滑油。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p72:e2.  
+- **has_step**: 总装第(1)组（安装气缸套及阻水圈）第1步：清除水套内的水垢，并把气缸套台肩下平面与机体承孔上平面上的水垢及杂物清理干净。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p72:e3.  
+- **has_step**: 第(1)组第2步为试装气缸套：先不装阻水圈，把气缸套放进机体安装孔，以能转动但晃动量不大为正常；凸出量不符时可在台肩下加薄铜皮调整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p72:e3.  
+- **has_step**: 第(1)组第3步为安装阻水圈：先确认阻水圈是合格品，要求粗细均匀、无裂纹、表面光滑；再把阻水圈平整地装到气缸套下部台肩处，禁止扭卷和损伤。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p72:e3.  
+- **has_step**: 第(1)组第4步为正式安装气缸套：按试装位置把各缸套压进安装孔，随后查看阻水圈有无被挤出或切坏，有问题就更换阻水圈重装；再用大平垫、活塞销和缸盖螺母把各气缸套压紧；最后检查缸套是否变形，锥椭度超过限值时应卸下缸套，查明原因并排除后再装。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p72:e3.  
+- **has_step**: 第(1)组第5步：对各气缸套的凸出高度以及相互间高度差进行复查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p72:e3.  
+- **has_limit**: 试装气缸套时，缸套凸出机体上平面的高度应保持在0.07至0.14毫米之间；凸出量不足时可在气缸套台肩下方加薄铜皮调整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p72:e3.  
+- **has_limit**: 四个气缸套中，任意两个缸套的凸出高度差不得超过0.03毫米。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p72:e3.  
+- **has_limit**: 气缸套压紧后检查变形情况，若锥椭度超过0.03毫米，必须卸下气缸套，查明原因消除故障后重新安装。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p72:e3.  
+- **has_limit**: 曲轴轴颈与主轴瓦之间的标准配合间隙规定为0.03至0.06毫米。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e1.  
+- **has_requirement**: 安装曲轴前的准备要求：气缸体和曲轴的油道、油孔先经汽油清洗再用压缩空气吹净；瓦背和座孔保持清洁；轴瓦按原位置对号入座并带有一定张力；轴瓦定位唇须与定位槽贴合。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e1.  
+- **has_step**: 总装第(2)组（安装曲轴与主轴瓦）第1步：机体倒置在工作台上，主油道堵头螺塞涂抹密封胶或漆后拧紧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e1.  
+- **has_step**: 第(2)组第2步：把主轴瓦上瓦片对号放进轴承座，擦净后涂上机油。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e1.  
+- **has_step**: 第(2)组第3步：装上曲轴后端的飞轮固定螺栓，并使螺栓头平面贴住接盘；再把曲轴油堵拧紧并锁定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e1.  
+- **has_step**: 第(2)组第4步：给曲轴主轴颈和止推片抹机油，把曲轴放进轴瓦内；注意第一道轴颈上的两片止推片要分开摆放，并对准定位方向。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e1.  
+- **has_step**: 第(2)组第5步：主轴瓦下瓦片对号装进各轴承盖并涂机油，再把轴承盖按原来位置和方向扣到各轴颈上，轴承盖与座孔的定位槽须在同一侧；第五道轴承盖接合面处要加装耐油橡胶密封垫；随后由中间向两端分次拧紧紧固螺母并达到规定扭矩。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e1.  
+- **has_step**: 第(2)组第6步：用木棒沿水平方向敲击曲轴两端，再用手扳动曲轴，应转动灵活；若感觉费力或局部有卡阻，要查明原因并排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e1.  
+- **has_step**: 第(2)组第7步：检查曲轴轴向间隙是否达标；做法是把百分表沿水平方向顶住曲轴一端，前后撬动曲轴，百分表两次读数之差就是轴向间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e1.  
+- **has_step**: 第(2)组第8步：用开口销把各轴承盖螺母锁紧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e1.  
+- **has_limit**: 紧固主轴承盖的螺母规定扭矩为122.5至133.3牛·米。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e1.  
+- **has_limit**: 曲轴轴向间隙应符合0.075至0.175毫米的要求，用百分表顶住曲轴一端、前后撬动曲轴读取差值来测量。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e1.  
+- **has_step**: 总装第(3)组（安装凸轮轴及齿轮）第1步：检查凸轮轴轴向间隙是否在规定范围内；测量办法是用塞尺量取凸轮轴止推凸缘后端面到第一道轴颈前端面之间的距离。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e2.  
+- **has_step**: 第(3)组第2步：把凸轮轴各轴颈和衬套洗净并涂机油，将凸轮轴插入轴套并对准正时齿轮上的标记，然后拧紧止推凸缘螺栓。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e2.  
+- **has_step**: 第(3)组第3步：转动曲轴，检查正时齿轮的啮合状态和齿侧间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e2.  
+- **has_limit**: 凸轮轴轴向间隙的规定范围为0.08至0.20毫米，用塞尺测量止推凸缘后端面与第一道轴颈前端面之间的距离取得。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e2.  
+- **has_limit**: 正时齿轮的齿侧间隙规定为0.025至0.076毫米，通过转动曲轴检查啮合情况来确认。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e2.  
+- **has_step**: 总装第(4)组（安装活塞连杆组）第1步：把气缸体侧置并用木方垫稳。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e3.  
+- **has_step**: 第(4)组第2步（检查偏缸）第1小步：把已装好气缸套和曲轴的机体侧置到工作平台上，下方用木方垫牢。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e3.  
+- **has_step**: 偏缸检查第2小步：把不带活塞环的活塞连杆组逐个配装对应连杆瓦的上瓦片，按原定气缸记号送入气缸并保证方向正确，使连杆大端连同上瓦片扣合到连杆轴颈上，连杆配对记号或瓦片定位槽保持在同一侧，随后按规定扭矩分次拧紧连杆螺母。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e3.  
+- **has_step**: 偏缸检查第3小步：转动曲轴，对每个气缸分别在上止点、下止点和气缸中部三个位置，检查活塞头部前后两个方向与气缸壁的间隙，各处差值不应大于0.1毫米，超出即存在偏缸现象，须进行校正。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e3.  
+- **has_limit**: 偏缸检查时，活塞头部与气缸壁间隙在前后方向上的差值不允许大于0.1毫米。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e3.  
+- **has_step**: 偏缸检查第4小步：把各活塞连杆组重新拆下，为正式装配做准备。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p74:e1.  
+- **has_step**: 正式安装活塞连杆组第1小步是装活塞环：用活塞环装卸钳先把油环放进环槽，再让第二道气环内切角朝上装入，最后把镀铬平环装进第一道环槽；装好后用手转动活塞环应感觉不到卡阻。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p74:e1.  
+- **has_step**: 第2小步：把待装的活塞、气缸套、轴和瓦擦洗干净并涂抹机油，再把对应缸的连杆轴颈摇到下止点位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p74:e1.  
+- **has_step**: 第3小步：按正确的方向和位置，把连杆大端全部及活塞的三分之二送入对应气缸。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p74:e1.  
+- **has_step**: 第4小步是布置活塞环开口：两道气环的开口相互错开180度，且开口要避开活塞销方向和主侧压力方向；油环开口再与气环开口相互错开90度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p74:e1.  
+- **has_step**: 第5小步：用活塞环卡箍把活塞环夹紧（也可使用锥形气缸套），再用木棒或手锤木柄把活塞推入气缸。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p74:e1.  
+- **has_step**: 第6小步：双手拉动连杆大端让瓦片贴靠到连杆轴颈上，再按规定方向装上连杆瓦下瓦片和连杆瓦盖。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p74:e1.  
+- **has_step**: 第7小步：按规定扭矩分次拧紧连杆螺母，然后转动曲轴一到两圈，应无卡阻现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p74:e1.  
+- **has_step**: 第8小步：用同样的方法装复其余各缸的活塞连杆组。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p74:e1.  
+- **has_step**: 第9小步：再转动曲轴数圈，确认确实没有任何问题后，用开口销把各连杆螺母锁紧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p74:e1.  
+- **has_limit**: 安装活塞连杆组时连杆螺母的规定拧紧扭矩为66.6至73.5牛·米。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p74:e1.  
+- **has_step**: 总装第(5)组（安装机油泵、正时齿轮室盖和油底壳）第1步：发动机倒置在工作台上，把清洗好的机油泵灌满机油，连同集滤器、油管和衬垫一起装回原来的位置，拧紧螺栓和螺母。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p74:e2.  
+- **has_step**: 第(5)组第2步：把洗净的正时齿轮导油管用螺栓固定在两个齿轮之间，不得与齿轮发生碰擦；依次装上曲轴前油封挡油盘、正时齿轮盖衬垫以及带曲轴前油封的正时齿轮盖（螺母暂不拧紧）；再在曲轴前端装油封挡尘圈及罩、皮带轮轮毂，加衬垫、垫圈、弹簧垫圈后拧紧起动爪；最后把正时齿轮盖摆正，均匀对称地拧紧其紧固螺母。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p74:e2.  
+- **has_step**: 第(5)组第2步续：转动曲轴让一、四缸活塞处于上止点，装上曲轴皮带轮，使皮带轮上的上止点记号与正时齿轮室盖上的标记对准，然后拧紧皮带轮紧固螺栓。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p74:e2.  
+- **has_step**: 第(5)组第3步：把机体下平面和油底壳擦拭干净，垫上耐油橡胶衬垫，油底壳按正确方向装上，螺母均匀对称地分次拧紧，最后拧紧放油螺塞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p74:e2.  
+- **has_step**: 总装第(6)组（安装飞轮、离合器及壳体）第1步是装曲轴后油封：把石棉绳材质的后油封装进油封座槽，两端应略微高出座端面；两片油封座上下分别装到机体和第五道主轴承盖后端面上，均匀分次拧紧螺栓，然后转动曲轴数圈。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p74:e3.  
+- **has_step**: 第(6)组第2步是安装飞轮：先检查或更换曲轴后端的离合器前轴承并把轴承灌满润滑脂，然后把飞轮按正确方向装到曲轴后端，均匀对称地按规定扭矩拧紧，并用开口销锁紧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p74:e3, book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e1.  
+- **has_limit**: 飞轮装到曲轴后端时，固定螺栓的规定拧紧扭矩为74.5至81.3牛·米。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e1.  
+- **has_step**: 第(6)组第3步是安装离合器：把装好的压盘总成、摩擦片总成和飞轮工作面用干燥无油的布擦净；摩擦片总成贴到飞轮工作面上并放上压盘总成；以变速箱第一轴作导杆穿入摩擦片花键套，使花键轴前端的光轴同时插入曲轴后端的离合器前轴承内；均匀对称分次拧紧螺栓，拧紧过程中要同时上下左右敲打轴的后端，让摩擦片始终处于中间位置；离合器总成固定到飞轮上后抽出变速箱第一轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e2.  
+- **has_step**: 第(6)组第4步是安装离合器壳体：把壳体上的定位孔对准机体上的定位销钉装上壳体，再装左右加固板，均匀对称拧紧螺栓。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e2.  
+- **has_step**: 总装第(7)组（安装气缸盖）第1步：把发动机翻转为立直状态并用木方垫稳，检查并拧紧机体上的缸盖固定丝孔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e3.  
+- **has_step**: 第(7)组第2步：把机体上平面、缸盖下平面以及气缸垫的两面都擦拭干净，并给气缸套再涂抹少量机油。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e3.  
+- **has_step**: 第(7)组第3步是安放气缸垫：让气缸垫缸口卷边朝向气缸套凸沿一侧铺到机体面上，然后检查水道孔、油道孔、推杆孔等各孔是否对正，必要时加以调整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e3.  
+- **has_step**: 第(7)组第4步是装气缸盖：气缸盖按正确方向对准各丝孔装到机体上，按原位放好油管固定支架并放上平垫圈，按顺序分次均匀地按规定扭矩拧紧缸盖螺母，螺母去掉六角的一面要朝下。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e3.  
+- **has_limit**: 气缸盖螺母的规定拧紧扭矩为71.5至76.2牛·米。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e3.  
+- **has_step**: 总装第(8)组（安装气门室罩盖）第1步是装气门挺杆：把挺杆和座孔擦净涂机油，从机体侧面的前、后检视口把挺杆装进挺杆座孔，一直装到触及凸轮轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e4.  
+- **has_step**: 第(8)组第2步是装气门推杆：推杆擦净后球面端朝下，从气缸盖的推杆孔插进挺杆孔内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e4.  
+- **has_step**: 第(8)组第3步是装摇臂总成：摇臂总成洗净，安放摇臂座衬垫（衬垫带油孔时要与缸盖来油孔对正）；摇臂总成按正确方向装到气缸盖上；先把调整螺钉的紧固螺母拧松，把调整螺钉朝放松方向多转几圈，让螺钉下球面落进推杆凹坑；然后均匀分次拧紧摇臂座紧固螺母，并给各运动表面涂机油。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e4.  
+- **has_step**: 第(8)组第4步：按书中规定的数据调整气门间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e4.  
+- **has_value**: 气门间隙的调整规定值为排气门0.28毫米、进气门0.23毫米。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e4.  
+- **has_step**: 第(8)组第5步是装气门室罩盖：先铺罩盖衬垫，再安上罩盖，螺钉均匀对称地分次拧紧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e4.  
+- **has_step**: 第(8)组第6步是装检视口盖：把前、后检视口盖（带曲轴箱通气孔的装在后部）连同衬垫装到机体上，拧紧螺母，并装上曲轴箱通气管。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e4.  
+- **has_step**: 总装第(9)组（安装分电器）第1步是找一缸压缩冲程上止点：用手指堵住一缸火花塞安装孔摇转曲轴，感到有压力或有气体外冲时，边转曲轴边观察曲轴皮带轮上的上止点记号，该记号与正时齿轮室盖上的指针对正的位置即为一缸压缩冲程上止点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e5.  
 - **performs_function**: 教材给出驻车制动器的功用之一：汽车停驶后防止汽车滑溜。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e1.  
 - **performs_function**: 教材给出驻车制动器的功用之一：便于在坡道上起步。  

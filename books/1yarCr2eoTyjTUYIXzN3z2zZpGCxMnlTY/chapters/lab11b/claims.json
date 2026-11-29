@@ -1,0 +1,4827 @@
+{
+ "book_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY",
+ "chapter_id": "lab11b",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0201",
+   "label": "分电器及传动轴的安装步骤",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0202",
+   "label": "化油器、空气滤清器和汽油泵的安装步骤",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0203",
+   "label": "汽油泵的安装步骤",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0204",
+   "label": "发电机和起动机的安装步骤",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0205",
+   "label": "发动机其他零件的安装步骤",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0206",
+   "label": "离合器总成的安装步骤",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0207",
+   "label": "发电机风扇皮带挠度",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0208",
+   "label": "点火高压线接线顺序",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0209",
+   "label": "离合器总成固定螺栓拧紧力矩",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0210",
+   "label": "发动机的解体流程（实训1.2.1）",
+   "kind": "Method",
+   "applicability": "492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0211",
+   "label": "492Q型汽油机",
+   "kind": "Component",
+   "applicability": "492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0212",
+   "label": "化油器",
+   "kind": "Component",
+   "applicability": "BJ492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0213",
+   "label": "机油加油口",
+   "kind": "Component",
+   "applicability": "BJ492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0214",
+   "label": "气门室罩盖",
+   "kind": "Component",
+   "applicability": "BJ492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0215",
+   "label": "风扇皮带轮",
+   "kind": "Component",
+   "applicability": "BJ492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0216",
+   "label": "风扇",
+   "kind": "Component",
+   "applicability": "BJ492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0217",
+   "label": "起动爪",
+   "kind": "Component",
+   "applicability": "BJ492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0218",
+   "label": "曲轴皮带轮",
+   "kind": "Component",
+   "applicability": "BJ492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0219",
+   "label": "风扇皮带",
+   "kind": "Component",
+   "applicability": "BJ492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0220",
+   "label": "发电机",
+   "kind": "Component",
+   "applicability": "BJ492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0221",
+   "label": "发动机支架",
+   "kind": "Component",
+   "applicability": "BJ492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0222",
+   "label": "机油滤清器",
+   "kind": "Component",
+   "applicability": "BJ492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0223",
+   "label": "油底壳",
+   "kind": "Component",
+   "applicability": "BJ492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0224",
+   "label": "飞轮室罩盖",
+   "kind": "Component",
+   "applicability": "BJ492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0225",
+   "label": "发动机机体",
+   "kind": "Component",
+   "applicability": "BJ492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0226",
+   "label": "曲轴箱通气管",
+   "kind": "Component",
+   "applicability": "BJ492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0227",
+   "label": "零部件与润滑油道的清洗（实训1.2.2）",
+   "kind": "Method",
+   "applicability": "492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0228",
+   "label": "机体零件",
+   "kind": "System",
+   "applicability": "492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0229",
+   "label": "曲柄连杆机构",
+   "kind": "System",
+   "applicability": "492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0230",
+   "label": "配气机构",
+   "kind": "System",
+   "applicability": "492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0231",
+   "label": "供给系",
+   "kind": "System",
+   "applicability": "492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0232",
+   "label": "冷却系",
+   "kind": "System",
+   "applicability": "492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0233",
+   "label": "润滑系",
+   "kind": "System",
+   "applicability": "492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0234",
+   "label": "起动系",
+   "kind": "System",
+   "applicability": "492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0235",
+   "label": "点火系",
+   "kind": "System",
+   "applicability": "492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0236",
+   "label": "发动机总装原则及注意事项（实训1.2.4）",
+   "kind": "Method",
+   "applicability": "492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "label": "发动机总装（实训1.2.5）",
+   "kind": "Method",
+   "applicability": "492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0238",
+   "label": "气缸套凸出机体上平面高度",
+   "kind": "Parameter",
+   "applicability": "492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0239",
+   "label": "气缸套间凸出高度差",
+   "kind": "Parameter",
+   "applicability": "492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0240",
+   "label": "气缸套变形限度（锥椭度）",
+   "kind": "Parameter",
+   "applicability": "492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0241",
+   "label": "曲轴与主轴瓦标准配合间隙",
+   "kind": "Parameter",
+   "applicability": "492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0242",
+   "label": "主轴承盖螺母拧紧力矩",
+   "kind": "Parameter",
+   "applicability": "492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0243",
+   "label": "曲轴轴向间隙",
+   "kind": "Parameter",
+   "applicability": "492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0244",
+   "label": "凸轮轴轴向间隙",
+   "kind": "Parameter",
+   "applicability": "492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0245",
+   "label": "正时齿轮齿侧间隙",
+   "kind": "Parameter",
+   "applicability": "492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0246",
+   "label": "偏缸检查间隙差限度",
+   "kind": "Parameter",
+   "applicability": "492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0247",
+   "label": "连杆螺母拧紧力矩",
+   "kind": "Parameter",
+   "applicability": "492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0248",
+   "label": "飞轮固定螺栓拧紧力矩",
+   "kind": "Parameter",
+   "applicability": "492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k49",
+   "label": "气缸盖螺母拧紧力矩",
+   "kind": "Parameter",
+   "applicability": "492Q型汽油机"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k50",
+   "label": "气门间隙",
+   "kind": "Parameter",
+   "applicability": "492Q型汽油机"
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0001",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0201",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "分电器及传动轴安装的第2步：先把机油涂在传动轴齿轮上再进行装配。",
+   "statement": "分电器及传动轴安装的第2步：先把机油涂在传动轴齿轮上再进行装配。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0002",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0201",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第3步：传动轴齿轮属螺旋齿轮，装入前先把传动轴按反时针方向转过约60度再进入啮合；装好后传动轴端部的偏心槽应处于水平方位，槽的中心线要落在传动中心线上方，也就是槽的小面朝上、大面朝下，达不到就拔出重装直到合格。",
+   "statement": "第3步：传动轴齿轮属螺旋齿轮，装入前先把传动轴按反时针方向转过约60度再进入啮合；装好后传动轴端部的偏心槽应处于水平方位，槽的中心线要落在传动中心线上方，也就是槽的小面朝上、大面朝下，达不到就拔出重装直到合格。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "传",
+    "动",
+    "轴",
+    "齿",
+    "轮",
+    "为",
+    "螺",
+    "旋",
+    "齿",
+    "轮",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0003",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0201",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第4步：装上安装螺栓。",
+   "statement": "第4步：装上安装螺栓。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0004",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0201",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第5步：用扳手把锁紧螺母拧紧，注意不能拧得过紧。",
+   "statement": "第5步：用扳手把锁紧螺母拧紧，注意不能拧得过紧。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "锁",
+    "紧",
+    "程",
+    "度",
+    "不",
+    "可",
+    "过",
+    "度",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0005",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0201",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第6步：把分电器座连同垫片装上，并拧紧其两个固定螺栓。",
+   "statement": "第6步：把分电器座连同垫片装上，并拧紧其两个固定螺栓。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0006",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0201",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第7步为分电器正时安装：在曲轴保持原对号位置不动的前提下，旋转分电器联轴节到联轴节大面朝下小面朝上的姿态，把分电器插进座孔，调到触点恰好张开时固定分电器，此时分火头须指向分电器盖上一缸高压线对应的插孔。",
+   "statement": "第7步为分电器正时安装：在曲轴保持原对号位置不动的前提下，旋转分电器联轴节到联轴节大面朝下小面朝上的姿态，把分电器插进座孔，调到触点恰好张开时固定分电器，此时分火头须指向分电器盖上一缸高压线对应的插孔。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "曲",
+    "轴",
+    "位",
+    "置",
+    "保",
+    "持",
+    "在",
+    "前",
+    "述",
+    "对",
+    "记",
+    "号",
+    "状",
+    "态",
+    "不",
+    "变",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0007",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0201",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第8步：装火花塞与高压线，各缸高压线按点火次序分别接到对应气缸的火花塞上。",
+   "statement": "第8步：装火花塞与高压线，各缸高压线按点火次序分别接到对应气缸的火花塞上。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "高",
+    "压",
+    "线",
+    "按",
+    "1",
+    "-",
+    "5",
+    "-",
+    "3",
+    "-",
+    "6",
+    "-",
+    "2",
+    "-",
+    "4",
+    "的",
+    "次",
+    "序",
+    "分",
+    "配",
+    "到",
+    "六",
+    "个",
+    "缸",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0008",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0208",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "1-5-3-6-2-4",
+   "statement": "书中给出的六缸发动机高压线接线次序为1-5-3-6-2-4，火花塞高压线依此次序连接到各缸。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "页面未写明该顺序对应的发动机型号"
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0009",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0202",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "化油器、空气滤清器和汽油泵安装的第1步：把密封垫与隔热垫先放到化油器固定螺栓的位置上。",
+   "statement": "化油器、空气滤清器和汽油泵安装的第1步：把密封垫与隔热垫先放到化油器固定螺栓的位置上。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0010",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0202",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第2步：装上化油器并把螺母拧紧。",
+   "statement": "第2步：装上化油器并把螺母拧紧。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0011",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0202",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第3步：接通分电器与化油器之间的真空感电管。",
+   "statement": "第3步：接通分电器与化油器之间的真空感电管。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "原件称真空感电管，即分电器真空点火提前装置的连接管路"
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0012",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0202",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第4步：装空气滤清器及其支架，并接好相通的管路，包括空气滤清器接通风装置滤清器进气口的管子，以及通风阀、进气歧管接通风装置滤清器出口的连接管。",
+   "statement": "第4步：装空气滤清器及其支架，并接好相通的管路，包括空气滤清器接通风装置滤清器进气口的管子，以及通风阀、进气歧管接通风装置滤清器出口的连接管。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0013",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0203",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "汽油泵安装第1步：先转动曲轴，让驱动汽油泵的偏心轮最高点转到背离汽油泵安装口的一侧。",
+   "statement": "汽油泵安装第1步：先转动曲轴，让驱动汽油泵的偏心轮最高点转到背离汽油泵安装口的一侧。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0014",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0203",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第2步：把汽油泵连同密封垫一起装到螺柱上。",
+   "statement": "第2步：把汽油泵连同密封垫一起装到螺柱上。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0015",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0203",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第3步：套上平垫圈与弹簧垫圈后拧紧螺母。",
+   "statement": "第3步：套上平垫圈与弹簧垫圈后拧紧螺母。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0016",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0203",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第4步：接上汽油泵通往化油器的油管。",
+   "statement": "第4步：接上汽油泵通往化油器的油管。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0017",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0204",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "发电机和起动机安装第1步：装上发电机，并把风扇皮带的张紧程度调整到位，以挠度达到规定数值为准。",
+   "statement": "发电机和起动机安装第1步：装上发电机，并把风扇皮带的张紧程度调整到位，以挠度达到规定数值为准。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "风",
+    "扇",
+    "带",
+    "挠",
+    "度",
+    "按",
+    "1",
+    "2",
+    ".",
+    "5",
+    "m",
+    "m",
+    "调",
+    "整",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0018",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0204",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第2步：把起动机固定到飞轮壳上。",
+   "statement": "第2步：把起动机固定到飞轮壳上。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0019",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0207",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "12.5mm",
+   "statement": "装上发电机后调整风扇带张紧度时，皮带的挠度规定值为12.5毫米。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "装",
+    "发",
+    "电",
+    "机",
+    "调",
+    "整",
+    "风",
+    "扇",
+    "带",
+    "张",
+    "紧",
+    "度",
+    "时",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0020",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0205",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "其他零件安装第1步：装机体放水阀及其手柄。",
+   "statement": "其他零件安装第1步：装机体放水阀及其手柄。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0021",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0205",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第2步：装水温感应塞、缸盖进水管，以及节温器与水泵之间的连接管。",
+   "statement": "第2步：装水温感应塞、缸盖进水管，以及节温器与水泵之间的连接管。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0022",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0205",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第3步：装机油压力感应塞和油压过低报警感应塞。",
+   "statement": "第3步：装机油压力感应塞和油压过低报警感应塞。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0023",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0205",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第4步：装气缸体侧面水套室的垫子和盖板。",
+   "statement": "第4步：装气缸体侧面水套室的垫子和盖板。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0024",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0206",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "离合器总成安装第1步：先在曲轴后端轴承内抹入适量润滑脂（黄油）。",
+   "statement": "离合器总成安装第1步：先在曲轴后端轴承内抹入适量润滑脂（黄油）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0025",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0206",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第2步：把离合器从动盘总成装向飞轮处，要求从动盘毂的长端一侧朝前。",
+   "statement": "第2步：把离合器从动盘总成装向飞轮处，要求从动盘毂的长端一侧朝前。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "从",
+    "动",
+    "盘",
+    "毂",
+    "长",
+    "端",
+    "朝",
+    "前",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0026",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0206",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第3步：让离合器压盘总成与原先做好的安装记号对正。",
+   "statement": "第3步：让离合器压盘总成与原先做好的安装记号对正。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0027",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0206",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第4步：用专用工具（或变速箱第一轴）同时插入从动盘毂花键和曲轴后轴承孔，把从动盘定在中心，确保之后变速器总成装配时第一轴前端能顺利进入。",
+   "statement": "第4步：用专用工具（或变速箱第一轴）同时插入从动盘毂花键和曲轴后轴承孔，把从动盘定在中心，确保之后变速器总成装配时第一轴前端能顺利进入。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0028",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0206",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第5步：把固定离合器总成的八个螺栓按均匀交叉的方式拧紧，力矩控制在规定区间内。",
+   "statement": "第5步：把固定离合器总成的八个螺栓按均匀交叉的方式拧紧，力矩控制在规定区间内。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "八",
+    "个",
+    "螺",
+    "栓",
+    "均",
+    "匀",
+    "交",
+    "叉",
+    "拧",
+    "紧",
+    "；",
+    "扭",
+    "紧",
+    "力",
+    "矩",
+    "4",
+    "5",
+    "~",
+    "6",
+    "3",
+    "N",
+    "·",
+    "m",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0029",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0209",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "45~63N·m",
+   "statement": "固定离合器总成的八个螺栓，其规定的扭紧力矩范围为45至63牛·米。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "均",
+    "匀",
+    "交",
+    "叉",
+    "拧",
+    "紧",
+    "固",
+    "定",
+    "离",
+    "合",
+    "器",
+    "总",
+    "成",
+    "的",
+    "螺",
+    "栓",
+    "时",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0030",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0206",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第6步：把用于定中心的专用工具或变速器第一轴抽出。",
+   "statement": "第6步：把用于定中心的专用工具或变速器第一轴抽出。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0031",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0210",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "492Q汽油机解体第1步：把发动机固定到台架上并用木方垫稳，先清洗外表面，同时观察各总成与零件在发动机上的连接方式，据此挑选合适的拆卸工具并确定拆卸顺序。",
+   "statement": "492Q汽油机解体第1步：把发动机固定到台架上并用木方垫稳，先清洗外表面，同时观察各总成与零件在发动机上的连接方式，据此挑选合适的拆卸工具并确定拆卸顺序。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0032",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0210",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第2步之一：拆下化油器的真空管、油管，然后拆下化油器。",
+   "statement": "第2步之一：拆下化油器的真空管、油管，然后拆下化油器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0033",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0210",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第2步之二：拆下机油滤清器。",
+   "statement": "第2步之二：拆下机油滤清器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0034",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0210",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第2步之三：拆下发电机。",
+   "statement": "第2步之三：拆下发电机。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0035",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0210",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第2步之四：拆下起动机。",
+   "statement": "第2步之四：拆下起动机。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0036",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0210",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第2步之五：先拆分电器真空管接头和高压线，再拆下分电器连同传动装置总成以及火花塞。",
+   "statement": "第2步之五：先拆分电器真空管接头和高压线，再拆下分电器连同传动装置总成以及火花塞。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0037",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0210",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第2步之六：先拆汽油泵出油管接头，随后拆下汽油泵。",
+   "statement": "第2步之六：先拆汽油泵出油管接头，随后拆下汽油泵。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0038",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0210",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第2步之七：拆下风扇及风扇皮带。",
+   "statement": "第2步之七：拆下风扇及风扇皮带。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0039",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0210",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第2步之八：拆下水泵总成。",
+   "statement": "第2步之八：拆下水泵总成。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0040",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0210",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第2步之九：拆下进气歧管和排气歧管，并取下两者的歧管垫。",
+   "statement": "第2步之九：拆下进气歧管和排气歧管，并取下两者的歧管垫。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0041",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0210",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "解体第3步：拆下气门室罩盖，再拆气门摇臂总成，然后抽出推杆。",
+   "statement": "解体第3步：拆下气门室罩盖，再拆气门摇臂总成，然后抽出推杆。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0042",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0210",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "解体第4步：按规定的顺序分2到3次逐步拧松并拆下气缸盖螺母，拆法是从两端朝中间、对角均匀进行，随后抬下气缸盖；观察气缸垫的安装方向后把气缸垫取下。",
+   "statement": "解体第4步：按规定的顺序分2到3次逐步拧松并拆下气缸盖螺母，拆法是从两端朝中间、对角均匀进行，随后抬下气缸盖；观察气缸垫的安装方向后把气缸垫取下。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "螺",
+    "母",
+    "从",
+    "两",
+    "端",
+    "向",
+    "中",
+    "间",
+    "、",
+    "对",
+    "角",
+    "均",
+    "匀",
+    "拆",
+    "卸",
+    "，",
+    "分",
+    "2",
+    "~",
+    "3",
+    "次",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0043",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0210",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "解体第5步：摇转曲轴让第一、四缸活塞到达上止点，查看曲轴皮带轮轮缘上的小孔与正时齿轮盖上的指针是否对准，若未对准应在皮带轮上补做记号。",
+   "statement": "解体第5步：摇转曲轴让第一、四缸活塞到达上止点，查看曲轴皮带轮轮缘上的小孔与正时齿轮盖上的指针是否对准，若未对准应在皮带轮上补做记号。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "一",
+    "、",
+    "四",
+    "缸",
+    "活",
+    "塞",
+    "处",
+    "于",
+    "上",
+    "止",
+    "点",
+    "位",
+    "置",
+    "时",
+    "检",
+    "查",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0044",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0210",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "解体第6步：拆下离合器壳体总成，查看离合器总成上有无方向或位置标记以及配重块等特殊零件，缺少记号就补打；随后按均匀、对角方式分2到3次拧下压盘与飞轮之间的固定螺栓，取下离合器总成。",
+   "statement": "解体第6步：拆下离合器壳体总成，查看离合器总成上有无方向或位置标记以及配重块等特殊零件，缺少记号就补打；随后按均匀、对角方式分2到3次拧下压盘与飞轮之间的固定螺栓，取下离合器总成。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "压",
+    "盘",
+    "与",
+    "飞",
+    "轮",
+    "固",
+    "定",
+    "螺",
+    "栓",
+    "均",
+    "匀",
+    "对",
+    "角",
+    "分",
+    "2",
+    "~",
+    "3",
+    "次",
+    "拧",
+    "下",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0045",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0210",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "解体第7步：查看飞轮有无方向标记，没有的话应在曲轴后端凸缘与飞轮的对应位置同时打好标记，然后拆下飞轮并拆下曲轴后油封。",
+   "statement": "解体第7步：查看飞轮有无方向标记，没有的话应在曲轴后端凸缘与飞轮的对应位置同时打好标记，然后拆下飞轮并拆下曲轴后油封。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e2",
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": "该步骤的后半句（拆飞轮、拆曲轴后油封）印在第58页"
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0046",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0211",
+   "predicate": "has_part",
+   "object_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0212",
+   "value": null,
+   "statement": "图1.53（BJ492Q发动机总图）中编号1引线所指部件为化油器。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: BJ492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0047",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0211",
+   "predicate": "has_part",
+   "object_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0213",
+   "value": null,
+   "statement": "图1.53中编号2标注的是机油加油口。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: BJ492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0048",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0211",
+   "predicate": "has_part",
+   "object_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0214",
+   "value": null,
+   "statement": "图1.53中编号3标注的是气门室罩盖。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: BJ492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0049",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0211",
+   "predicate": "has_part",
+   "object_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0215",
+   "value": null,
+   "statement": "图1.53中编号4标注的是风扇皮带轮。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: BJ492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0050",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0211",
+   "predicate": "has_part",
+   "object_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0216",
+   "value": null,
+   "statement": "图1.53中编号5标注的是风扇。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: BJ492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0051",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0211",
+   "predicate": "has_part",
+   "object_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0217",
+   "value": null,
+   "statement": "图1.53中编号6标注的是起动爪。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: BJ492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0052",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0211",
+   "predicate": "has_part",
+   "object_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0218",
+   "value": null,
+   "statement": "图1.53中编号7标注的是曲轴皮带轮。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: BJ492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0053",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0211",
+   "predicate": "has_part",
+   "object_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0219",
+   "value": null,
+   "statement": "图1.53中编号8标注的是风扇皮带。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: BJ492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0054",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0211",
+   "predicate": "has_part",
+   "object_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0220",
+   "value": null,
+   "statement": "图1.53中编号9标注的是发电机。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: BJ492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0055",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0211",
+   "predicate": "has_part",
+   "object_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0221",
+   "value": null,
+   "statement": "图1.53中编号10标注的是发动机支架。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: BJ492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0056",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0211",
+   "predicate": "has_part",
+   "object_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0222",
+   "value": null,
+   "statement": "图1.53中编号11标注的是机油滤清器。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: BJ492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0057",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0211",
+   "predicate": "has_part",
+   "object_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0223",
+   "value": null,
+   "statement": "图1.53中编号12标注的是油底壳。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: BJ492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0058",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0211",
+   "predicate": "has_part",
+   "object_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0224",
+   "value": null,
+   "statement": "图1.53中编号13标注的是飞轮室罩盖。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: BJ492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0059",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0211",
+   "predicate": "has_part",
+   "object_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0225",
+   "value": null,
+   "statement": "图1.53中编号14标注的是发动机机体。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: BJ492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0060",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0211",
+   "predicate": "has_part",
+   "object_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0226",
+   "value": null,
+   "statement": "图1.53中编号15标注的是曲轴箱通气管。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: BJ492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0061",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0210",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "解体第8步：拆下曲轴皮带轮，拆下起动爪和各种垫圈，再用拉出器把曲轴皮带轮轮毂及防尘圈拆下。",
+   "statement": "解体第8步：拆下曲轴皮带轮，拆下起动爪和各种垫圈，再用拉出器把曲轴皮带轮轮毂及防尘圈拆下。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "拆",
+    "皮",
+    "带",
+    "轮",
+    "轮",
+    "毂",
+    "需",
+    "用",
+    "拉",
+    "出",
+    "器",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0062",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0210",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "解体第9步：把发动机侧置并在下面垫木方，依次拆下油底壳、机油泵及油管、正时齿轮室盖和前油封挡油盘；查看曲轴齿轮与凸轮轴齿轮上有无正时记号，没有就要对应补打。",
+   "statement": "解体第9步：把发动机侧置并在下面垫木方，依次拆下油底壳、机油泵及油管、正时齿轮室盖和前油封挡油盘；查看曲轴齿轮与凸轮轴齿轮上有无正时记号，没有就要对应补打。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "发",
+    "动",
+    "机",
+    "侧",
+    "置",
+    "、",
+    "下",
+    "方",
+    "垫",
+    "木",
+    "方",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0063",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0210",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "解体第10步：拆下发动机侧面的前、后检视口盖并取出气门挺杆，检查凸轮轴轴向间隙并做记录；随后拆下凸轮轴止推凸缘的紧固螺栓，取出凸轮轴总成。",
+   "statement": "解体第10步：拆下发动机侧面的前、后检视口盖并取出气门挺杆，检查凸轮轴轴向间隙并做记录；随后拆下凸轮轴止推凸缘的紧固螺栓，取出凸轮轴总成。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0064",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0210",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "解体第11步（拆卸活塞连杆组）第1小步：转动曲轴让第一、四缸活塞处于上止点位置。",
+   "statement": "解体第11步（拆卸活塞连杆组）第1小步：转动曲轴让第一、四缸活塞处于上止点位置。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0065",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0210",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第11步第2小步：把第二、三缸气缸口的积炭以及活塞环磨痕处的毛刺清除掉。",
+   "statement": "第11步第2小步：把第二、三缸气缸口的积炭以及活塞环磨痕处的毛刺清除掉。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0066",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0210",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第11步第3小步：拆下二、三缸连杆螺母的锁定开口销和螺母，取下连杆瓦盖，记清方向并按顺序分别摆放。",
+   "statement": "第11步第3小步：拆下二、三缸连杆螺母的锁定开口销和螺母，取下连杆瓦盖，记清方向并按顺序分别摆放。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0067",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0210",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第11步第4小步：把曲轴转到二、三缸活塞上止点，用木棒顶住连杆大端结合面逐一推出这两缸的活塞连杆总成，随后把瓦盖装回；查看连杆大端配对记号是否一致、活塞连杆安装方向是否正确、有无缸号标记，缺缸号时可在配对记号对面补打所在缸号。",
+   "statement": "第11步第4小步：把曲轴转到二、三缸活塞上止点，用木棒顶住连杆大端结合面逐一推出这两缸的活塞连杆总成，随后把瓦盖装回；查看连杆大端配对记号是否一致、活塞连杆安装方向是否正确、有无缸号标记，缺缸号时可在配对记号对面补打所在缸号。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "二",
+    "、",
+    "三",
+    "缸",
+    "活",
+    "塞",
+    "处",
+    "于",
+    "上",
+    "止",
+    "点",
+    "时",
+    "用",
+    "木",
+    "棒",
+    "顶",
+    "出",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0068",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0210",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第11步第5小步：按同样方法拆下一、四缸的活塞连杆组。",
+   "statement": "第11步第5小步：按同样方法拆下一、四缸的活塞连杆组。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0069",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0210",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "解体第12步（拆卸曲轴）第1小步：先检查曲轴轴向间隙并做好记录。",
+   "statement": "解体第12步（拆卸曲轴）第1小步：先检查曲轴轴向间隙并做好记录。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0070",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0210",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第12步第2小步：查看各主轴承盖上是否带有位置标记，没有的话应补打相应记号。",
+   "statement": "第12步第2小步：查看各主轴承盖上是否带有位置标记，没有的话应补打相应记号。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0071",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0210",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第12步第3小步：拆掉主轴承盖螺母的锁定开口销，按从两端向中间的要求与顺序分次拆下第五、一、四、二、三道主轴承盖螺母，取下主轴承盖并记准安装方向，然后抬出曲轴。",
+   "statement": "第12步第3小步：拆掉主轴承盖螺母的锁定开口销，按从两端向中间的要求与顺序分次拆下第五、一、四、二、三道主轴承盖螺母，取下主轴承盖并记准安装方向，然后抬出曲轴。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "螺",
+    "母",
+    "按",
+    "从",
+    "两",
+    "端",
+    "向",
+    "中",
+    "间",
+    "的",
+    "顺",
+    "序",
+    "分",
+    "次",
+    "拆",
+    "卸",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0072",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0210",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第12步第4小步：取下飞轮固定螺栓，把曲轴竖立放置在安全位置。",
+   "statement": "第12步第4小步：取下飞轮固定螺栓，把曲轴竖立放置在安全位置。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0073",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0210",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "解体第13步（拆卸气缸套）：先给气缸套打上对应的位置记号，检查并记录气缸套高出机体上平面的数值，再用拉出器逐一拆下气缸套，最后取下阻水圈。",
+   "statement": "解体第13步（拆卸气缸套）：先给气缸套打上对应的位置记号，检查并记录气缸套高出机体上平面的数值，再用拉出器逐一拆下气缸套，最后取下阻水圈。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "拆",
+    "缸",
+    "套",
+    "需",
+    "用",
+    "拉",
+    "出",
+    "器",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0074",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0227",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "清洗作业的方法：零、部件及各部油道主要用汽油清洗，油道内部还须用压缩空气把脏物吹出来。",
+   "statement": "清洗作业的方法：零、部件及各部油道主要用汽油清洗，油道内部还须用压缩空气把脏物吹出来。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0075",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0228",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "气缸体；曲轴箱；气缸套；气缸盖；气缸垫",
+   "statement": "书中列明的机体零件部分由气缸体、曲轴箱、气缸套、气缸盖和气缸垫五项构成。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0076",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0229",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "活塞组",
+   "statement": "曲柄连杆机构中的活塞组包含活塞、活塞环与活塞销。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0077",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0229",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "连杆组",
+   "statement": "曲柄连杆机构中的连杆组由连杆、连杆衬套和连杆瓦构成。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0078",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0229",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "曲轴飞轮组",
+   "statement": "曲柄连杆机构中的曲轴飞轮组由曲轴、主轴瓦与飞轮构成。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0079",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0230",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "气门组",
+   "statement": "配气机构中的气门组包含气门、气门座、气门导管、气门弹簧和锁瓣。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0080",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0230",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "气门传动组",
+   "statement": "配气机构中的气门传动组包含挺杆、推杆、摇臂、摇臂轴、摇臂座和弹簧。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0081",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0230",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "气门驱动组",
+   "statement": "配气机构中的气门驱动组由凸轮轴和齿轮构成。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0082",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0231",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "油箱；油管；汽油滤清器；油面指示装置及表；汽油泵；空气滤清器；化油器；进气歧管；排气歧管及排气管；消声器",
+   "statement": "供给系的构成清单为：油箱与油管，汽油滤清器，油面指示装置及表，汽油泵，空气滤清器，化油器，进气歧管，排气歧管与排气管，以及消声器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0083",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0232",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "百叶窗；散热器；风圈；风扇；风扇皮带及张紧装置；水泵；节温器；分水管；冷却水套",
+   "statement": "冷却系的组成部件有：百叶窗，散热器，风圈，风扇，风扇皮带及张紧装置，水泵，节温器，分水管，以及冷却水套。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0084",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0233",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "集滤器；机油泵；滤清器；机体油道；曲轴油道；油压调节阀；油压传感器；油压表",
+   "statement": "润滑系包含：集滤器，机油泵，滤清器，机体油道，曲轴油道，油压调节阀，油压传感器，以及油压表。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0085",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0234",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "电启动机；蓄电池；起动机开关",
+   "statement": "起动系按书中所列由电启动机、蓄电池和起动机开关三部分构成。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0086",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0235",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "电源（蓄电池；发电机；调节器）；点火开关；点火线圈；分电器；火花塞；高压阻尼线",
+   "statement": "点火系按书中所列由电源部分（内含蓄电池、发电机、调节器）和点火开关、点火线圈、分电器、火花塞、高压阻尼线构成。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p72:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0087",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "书中对发动机总装的界定：把各个零部件、已装配完成的组合件和小总成按相应技术要求安装成一台完整的发动机；并指出装配质量直接关系到整机性能，不容忽视。",
+   "statement": "书中对发动机总装的界定：把各个零部件、已装配完成的组合件和小总成按相应技术要求安装成一台完整的发动机；并指出装配质量直接关系到整机性能，不容忽视。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p72:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0088",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0236",
+   "predicate": "has_requirement",
+   "object_id": null,
+   "value": "装配顺序原则：先拆的零件后装、后拆的先装，先内后外，从零件、部件逐步到各总成再到整机；已先装上的零部件和小总成不得妨碍后续工序进行。",
+   "statement": "装配顺序原则：先拆的零件后装、后拆的先装，先内后外，从零件、部件逐步到各总成再到整机；已先装上的零部件和小总成不得妨碍后续工序进行。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p72:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0089",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0236",
+   "predicate": "has_requirement",
+   "object_id": null,
+   "value": "所有待装的零部件和小总成必须先通过质量检验，合格后方可装配。",
+   "statement": "所有待装的零部件和小总成必须先通过质量检验，合格后方可装配。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p72:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0090",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0236",
+   "predicate": "has_requirement",
+   "object_id": null,
+   "value": "全部待装零件都要认真清洗到位，油道尤其要彻底清洗并用压缩空气吹干净。",
+   "statement": "全部待装零件都要认真清洗到位，油道尤其要彻底清洗并用压缩空气吹干净。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p72:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0091",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0236",
+   "predicate": "has_requirement",
+   "object_id": null,
+   "value": "装配过程中零件的方向与位置必须正确、记号要对正，配合精度应满足技术要求。",
+   "statement": "装配过程中零件的方向与位置必须正确、记号要对正，配合精度应满足技术要求。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p72:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0092",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0236",
+   "predicate": "has_requirement",
+   "object_id": null,
+   "value": "各连接件应按规定要求锁牢，并达到应有的预紧程度。",
+   "statement": "各连接件应按规定要求锁牢，并达到应有的预紧程度。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p72:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0093",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0236",
+   "predicate": "has_requirement",
+   "object_id": null,
+   "value": "凡与内外相通的结合面都要加装密封衬垫，密封处须严密，做到不漏油、不漏水、不漏气。",
+   "statement": "凡与内外相通的结合面都要加装密封衬垫，密封处须严密，做到不漏油、不漏水、不漏气。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p72:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0094",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0236",
+   "predicate": "has_requirement",
+   "object_id": null,
+   "value": "两条注意事项：清洗内部零件时不可用棉纱擦拭，以免棉纱粘在零件表面堵塞滤网或油道；一切相对运动的配合表面在安装时都要抹上清洁的润滑油。",
+   "statement": "两条注意事项：清洗内部零件时不可用棉纱擦拭，以免棉纱粘在零件表面堵塞滤网或油道；一切相对运动的配合表面在安装时都要抹上清洁的润滑油。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p72:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0095",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "总装第(1)组（安装气缸套及阻水圈）第1步：清除水套内的水垢，并把气缸套台肩下平面与机体承孔上平面上的水垢及杂物清理干净。",
+   "statement": "总装第(1)组（安装气缸套及阻水圈）第1步：清除水套内的水垢，并把气缸套台肩下平面与机体承孔上平面上的水垢及杂物清理干净。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p72:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": "OCR文本漏掉此步，内容以页面图像为准"
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0096",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第(1)组第2步为试装气缸套：先不装阻水圈，把气缸套放进机体安装孔，以能转动但晃动量不大为正常；凸出量不符时可在台肩下加薄铜皮调整。",
+   "statement": "第(1)组第2步为试装气缸套：先不装阻水圈，把气缸套放进机体安装孔，以能转动但晃动量不大为正常；凸出量不符时可在台肩下加薄铜皮调整。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p72:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "不",
+    "装",
+    "阻",
+    "水",
+    "圈",
+    "试",
+    "装",
+    "；",
+    "凸",
+    "出",
+    "高",
+    "度",
+    "应",
+    "0",
+    ".",
+    "0",
+    "7",
+    "~",
+    "0",
+    ".",
+    "1",
+    "4",
+    "m",
+    "m",
+    "，",
+    "测",
+    "量",
+    "一",
+    "般",
+    "用",
+    "深",
+    "度",
+    "卡",
+    "尺",
+    "或",
+    "平",
+    "尺",
+    "加",
+    "塞",
+    "尺",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0097",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第(1)组第3步为安装阻水圈：先确认阻水圈是合格品，要求粗细均匀、无裂纹、表面光滑；再把阻水圈平整地装到气缸套下部台肩处，禁止扭卷和损伤。",
+   "statement": "第(1)组第3步为安装阻水圈：先确认阻水圈是合格品，要求粗细均匀、无裂纹、表面光滑；再把阻水圈平整地装到气缸套下部台肩处，禁止扭卷和损伤。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p72:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "阻",
+    "水",
+    "圈",
+    "须",
+    "粗",
+    "细",
+    "均",
+    "匀",
+    "无",
+    "裂",
+    "纹",
+    "且",
+    "表",
+    "面",
+    "光",
+    "滑",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0098",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第(1)组第4步为正式安装气缸套：按试装位置把各缸套压进安装孔，随后查看阻水圈有无被挤出或切坏，有问题就更换阻水圈重装；再用大平垫、活塞销和缸盖螺母把各气缸套压紧；最后检查缸套是否变形，锥椭度超过限值时应卸下缸套，查明原因并排除后再装。",
+   "statement": "第(1)组第4步为正式安装气缸套：按试装位置把各缸套压进安装孔，随后查看阻水圈有无被挤出或切坏，有问题就更换阻水圈重装；再用大平垫、活塞销和缸盖螺母把各气缸套压紧；最后检查缸套是否变形，锥椭度超过限值时应卸下缸套，查明原因并排除后再装。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p72:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "压",
+    "紧",
+    "用",
+    "大",
+    "平",
+    "垫",
+    "及",
+    "活",
+    "塞",
+    "销",
+    "和",
+    "缸",
+    "盖",
+    "螺",
+    "母",
+    "；",
+    "锥",
+    "椭",
+    "度",
+    "限",
+    "值",
+    "0",
+    ".",
+    "0",
+    "3",
+    "m",
+    "m",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0099",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第(1)组第5步：对各气缸套的凸出高度以及相互间高度差进行复查。",
+   "statement": "第(1)组第5步：对各气缸套的凸出高度以及相互间高度差进行复查。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p72:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0100",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0238",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "0.07~0.14mm",
+   "statement": "试装气缸套时，缸套凸出机体上平面的高度应保持在0.07至0.14毫米之间；凸出量不足时可在气缸套台肩下方加薄铜皮调整。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p72:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "不",
+    "装",
+    "阻",
+    "水",
+    "圈",
+    "试",
+    "装",
+    "时",
+    "测",
+    "量",
+    "；",
+    "一",
+    "般",
+    "用",
+    "深",
+    "度",
+    "卡",
+    "尺",
+    "或",
+    "平",
+    "尺",
+    "加",
+    "塞",
+    "尺",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0101",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0239",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "0.03mm",
+   "statement": "四个气缸套中，任意两个缸套的凸出高度差不得超过0.03毫米。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p72:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "四",
+    "缸",
+    "机",
+    "任",
+    "意",
+    "两",
+    "缸",
+    "套",
+    "之",
+    "间",
+    "比",
+    "较",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0102",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0240",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "0.03mm",
+   "statement": "气缸套压紧后检查变形情况，若锥椭度超过0.03毫米，必须卸下气缸套，查明原因消除故障后重新安装。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p72:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "气",
+    "缸",
+    "套",
+    "压",
+    "紧",
+    "后",
+    "检",
+    "查",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0103",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0241",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "0.03~0.06mm",
+   "statement": "曲轴轴颈与主轴瓦之间的标准配合间隙规定为0.03至0.06毫米。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "轴",
+    "瓦",
+    "按",
+    "原",
+    "位",
+    "置",
+    "对",
+    "号",
+    "入",
+    "座",
+    "并",
+    "有",
+    "一",
+    "定",
+    "张",
+    "力",
+    "、",
+    "定",
+    "位",
+    "唇",
+    "与",
+    "定",
+    "位",
+    "槽",
+    "相",
+    "贴",
+    "合",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0104",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_requirement",
+   "object_id": null,
+   "value": "安装曲轴前的准备要求：气缸体和曲轴的油道、油孔先经汽油清洗再用压缩空气吹净；瓦背和座孔保持清洁；轴瓦按原位置对号入座并带有一定张力；轴瓦定位唇须与定位槽贴合。",
+   "statement": "安装曲轴前的准备要求：气缸体和曲轴的油道、油孔先经汽油清洗再用压缩空气吹净；瓦背和座孔保持清洁；轴瓦按原位置对号入座并带有一定张力；轴瓦定位唇须与定位槽贴合。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0105",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "总装第(2)组（安装曲轴与主轴瓦）第1步：机体倒置在工作台上，主油道堵头螺塞涂抹密封胶或漆后拧紧。",
+   "statement": "总装第(2)组（安装曲轴与主轴瓦）第1步：机体倒置在工作台上，主油道堵头螺塞涂抹密封胶或漆后拧紧。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "发",
+    "动",
+    "机",
+    "机",
+    "体",
+    "倒",
+    "置",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0106",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第(2)组第2步：把主轴瓦上瓦片对号放进轴承座，擦净后涂上机油。",
+   "statement": "第(2)组第2步：把主轴瓦上瓦片对号放进轴承座，擦净后涂上机油。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0107",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第(2)组第3步：装上曲轴后端的飞轮固定螺栓，并使螺栓头平面贴住接盘；再把曲轴油堵拧紧并锁定。",
+   "statement": "第(2)组第3步：装上曲轴后端的飞轮固定螺栓，并使螺栓头平面贴住接盘；再把曲轴油堵拧紧并锁定。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "螺",
+    "栓",
+    "头",
+    "平",
+    "面",
+    "须",
+    "贴",
+    "在",
+    "接",
+    "盘",
+    "上",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0108",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第(2)组第4步：给曲轴主轴颈和止推片抹机油，把曲轴放进轴瓦内；注意第一道轴颈上的两片止推片要分开摆放，并对准定位方向。",
+   "statement": "第(2)组第4步：给曲轴主轴颈和止推片抹机油，把曲轴放进轴瓦内；注意第一道轴颈上的两片止推片要分开摆放，并对准定位方向。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "第",
+    "一",
+    "道",
+    "轴",
+    "颈",
+    "两",
+    "片",
+    "止",
+    "推",
+    "片",
+    "分",
+    "开",
+    "放",
+    "置",
+    "并",
+    "对",
+    "准",
+    "定",
+    "位",
+    "方",
+    "向",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0109",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第(2)组第5步：主轴瓦下瓦片对号装进各轴承盖并涂机油，再把轴承盖按原来位置和方向扣到各轴颈上，轴承盖与座孔的定位槽须在同一侧；第五道轴承盖接合面处要加装耐油橡胶密封垫；随后由中间向两端分次拧紧紧固螺母并达到规定扭矩。",
+   "statement": "第(2)组第5步：主轴瓦下瓦片对号装进各轴承盖并涂机油，再把轴承盖按原来位置和方向扣到各轴颈上，轴承盖与座孔的定位槽须在同一侧；第五道轴承盖接合面处要加装耐油橡胶密封垫；随后由中间向两端分次拧紧紧固螺母并达到规定扭矩。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "由",
+    "中",
+    "间",
+    "向",
+    "两",
+    "端",
+    "分",
+    "次",
+    "拧",
+    "紧",
+    "；",
+    "扭",
+    "矩",
+    "1",
+    "2",
+    "2",
+    ".",
+    "5",
+    "~",
+    "1",
+    "3",
+    "3",
+    ".",
+    "3",
+    "N",
+    "·",
+    "m",
+    "；",
+    "第",
+    "五",
+    "道",
+    "盖",
+    "加",
+    "耐",
+    "油",
+    "橡",
+    "胶",
+    "密",
+    "封",
+    "垫",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0110",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第(2)组第6步：用木棒沿水平方向敲击曲轴两端，再用手扳动曲轴，应转动灵活；若感觉费力或局部有卡阻，要查明原因并排除。",
+   "statement": "第(2)组第6步：用木棒沿水平方向敲击曲轴两端，再用手扳动曲轴，应转动灵活；若感觉费力或局部有卡阻，要查明原因并排除。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0111",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第(2)组第7步：检查曲轴轴向间隙是否达标；做法是把百分表沿水平方向顶住曲轴一端，前后撬动曲轴，百分表两次读数之差就是轴向间隙。",
+   "statement": "第(2)组第7步：检查曲轴轴向间隙是否达标；做法是把百分表沿水平方向顶住曲轴一端，前后撬动曲轴，百分表两次读数之差就是轴向间隙。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "轴",
+    "向",
+    "间",
+    "隙",
+    "要",
+    "求",
+    "0",
+    ".",
+    "0",
+    "7",
+    "5",
+    "~",
+    "0",
+    ".",
+    "1",
+    "7",
+    "5",
+    "m",
+    "m",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0112",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第(2)组第8步：用开口销把各轴承盖螺母锁紧。",
+   "statement": "第(2)组第8步：用开口销把各轴承盖螺母锁紧。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0113",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0242",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "122.5~133.3N·m",
+   "statement": "紧固主轴承盖的螺母规定扭矩为122.5至133.3牛·米。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "由",
+    "中",
+    "间",
+    "向",
+    "两",
+    "端",
+    "分",
+    "次",
+    "拧",
+    "紧",
+    "时",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0114",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0243",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "0.075~0.175mm",
+   "statement": "曲轴轴向间隙应符合0.075至0.175毫米的要求，用百分表顶住曲轴一端、前后撬动曲轴读取差值来测量。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "主",
+    "轴",
+    "承",
+    "盖",
+    "拧",
+    "紧",
+    "后",
+    "检",
+    "查",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0115",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "总装第(3)组（安装凸轮轴及齿轮）第1步：检查凸轮轴轴向间隙是否在规定范围内；测量办法是用塞尺量取凸轮轴止推凸缘后端面到第一道轴颈前端面之间的距离。",
+   "statement": "总装第(3)组（安装凸轮轴及齿轮）第1步：检查凸轮轴轴向间隙是否在规定范围内；测量办法是用塞尺量取凸轮轴止推凸缘后端面到第一道轴颈前端面之间的距离。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "轴",
+    "向",
+    "间",
+    "隙",
+    "要",
+    "求",
+    "0",
+    ".",
+    "0",
+    "8",
+    "~",
+    "0",
+    ".",
+    "2",
+    "0",
+    "m",
+    "m",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0116",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第(3)组第2步：把凸轮轴各轴颈和衬套洗净并涂机油，将凸轮轴插入轴套并对准正时齿轮上的标记，然后拧紧止推凸缘螺栓。",
+   "statement": "第(3)组第2步：把凸轮轴各轴颈和衬套洗净并涂机油，将凸轮轴插入轴套并对准正时齿轮上的标记，然后拧紧止推凸缘螺栓。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "须",
+    "对",
+    "准",
+    "正",
+    "时",
+    "齿",
+    "轮",
+    "标",
+    "记",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0117",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第(3)组第3步：转动曲轴，检查正时齿轮的啮合状态和齿侧间隙。",
+   "statement": "第(3)组第3步：转动曲轴，检查正时齿轮的啮合状态和齿侧间隙。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "齿",
+    "侧",
+    "间",
+    "隙",
+    "应",
+    "0",
+    ".",
+    "0",
+    "2",
+    "5",
+    "~",
+    "0",
+    ".",
+    "0",
+    "7",
+    "6",
+    "m",
+    "m",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0118",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0244",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "0.08~0.20mm",
+   "statement": "凸轮轴轴向间隙的规定范围为0.08至0.20毫米，用塞尺测量止推凸缘后端面与第一道轴颈前端面之间的距离取得。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "安",
+    "装",
+    "凸",
+    "轮",
+    "轴",
+    "前",
+    "检",
+    "查",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0119",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0245",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "0.025~0.076mm",
+   "statement": "正时齿轮的齿侧间隙规定为0.025至0.076毫米，通过转动曲轴检查啮合情况来确认。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "凸",
+    "轮",
+    "轴",
+    "装",
+    "好",
+    "后",
+    "转",
+    "动",
+    "曲",
+    "轴",
+    "检",
+    "查",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0120",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "总装第(4)组（安装活塞连杆组）第1步：把气缸体侧置并用木方垫稳。",
+   "statement": "总装第(4)组（安装活塞连杆组）第1步：把气缸体侧置并用木方垫稳。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0121",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第(4)组第2步（检查偏缸）第1小步：把已装好气缸套和曲轴的机体侧置到工作平台上，下方用木方垫牢。",
+   "statement": "第(4)组第2步（检查偏缸）第1小步：把已装好气缸套和曲轴的机体侧置到工作平台上，下方用木方垫牢。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0122",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "偏缸检查第2小步：把不带活塞环的活塞连杆组逐个配装对应连杆瓦的上瓦片，按原定气缸记号送入气缸并保证方向正确，使连杆大端连同上瓦片扣合到连杆轴颈上，连杆配对记号或瓦片定位槽保持在同一侧，随后按规定扭矩分次拧紧连杆螺母。",
+   "statement": "偏缸检查第2小步：把不带活塞环的活塞连杆组逐个配装对应连杆瓦的上瓦片，按原定气缸记号送入气缸并保证方向正确，使连杆大端连同上瓦片扣合到连杆轴颈上，连杆配对记号或瓦片定位槽保持在同一侧，随后按规定扭矩分次拧紧连杆螺母。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "活",
+    "塞",
+    "不",
+    "带",
+    "环",
+    "；",
+    "配",
+    "对",
+    "记",
+    "号",
+    "或",
+    "定",
+    "位",
+    "槽",
+    "同",
+    "侧",
+    "；",
+    "按",
+    "规",
+    "定",
+    "扭",
+    "矩",
+    "分",
+    "次",
+    "拧",
+    "紧",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0123",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "偏缸检查第3小步：转动曲轴，对每个气缸分别在上止点、下止点和气缸中部三个位置，检查活塞头部前后两个方向与气缸壁的间隙，各处差值不应大于0.1毫米，超出即存在偏缸现象，须进行校正。",
+   "statement": "偏缸检查第3小步：转动曲轴，对每个气缸分别在上止点、下止点和气缸中部三个位置，检查活塞头部前后两个方向与气缸壁的间隙，各处差值不应大于0.1毫米，超出即存在偏缸现象，须进行校正。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "在",
+    "上",
+    "、",
+    "下",
+    "止",
+    "点",
+    "和",
+    "气",
+    "缸",
+    "中",
+    "部",
+    "三",
+    "个",
+    "位",
+    "置",
+    "测",
+    "量",
+    "活",
+    "塞",
+    "头",
+    "部",
+    "前",
+    "后",
+    "两",
+    "方",
+    "向",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0124",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0246",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "0.1mm",
+   "statement": "偏缸检查时，活塞头部与气缸壁间隙在前后方向上的差值不允许大于0.1毫米。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "活",
+    "塞",
+    "处",
+    "于",
+    "上",
+    "止",
+    "点",
+    "、",
+    "下",
+    "止",
+    "点",
+    "及",
+    "气",
+    "缸",
+    "中",
+    "部",
+    "时",
+    "测",
+    "量",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0125",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "偏缸检查第4小步：把各活塞连杆组重新拆下，为正式装配做准备。",
+   "statement": "偏缸检查第4小步：把各活塞连杆组重新拆下，为正式装配做准备。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p74:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0126",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "正式安装活塞连杆组第1小步是装活塞环：用活塞环装卸钳先把油环放进环槽，再让第二道气环内切角朝上装入，最后把镀铬平环装进第一道环槽；装好后用手转动活塞环应感觉不到卡阻。",
+   "statement": "正式安装活塞连杆组第1小步是装活塞环：用活塞环装卸钳先把油环放进环槽，再让第二道气环内切角朝上装入，最后把镀铬平环装进第一道环槽；装好后用手转动活塞环应感觉不到卡阻。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p74:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "活",
+    "塞",
+    "环",
+    "已",
+    "预",
+    "先",
+    "与",
+    "气",
+    "缸",
+    "和",
+    "环",
+    "槽",
+    "配",
+    "合",
+    "好",
+    "；",
+    "第",
+    "二",
+    "道",
+    "气",
+    "环",
+    "内",
+    "切",
+    "角",
+    "向",
+    "上",
+    "；",
+    "第",
+    "一",
+    "道",
+    "槽",
+    "装",
+    "镀",
+    "铬",
+    "平",
+    "环",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0127",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第2小步：把待装的活塞、气缸套、轴和瓦擦洗干净并涂抹机油，再把对应缸的连杆轴颈摇到下止点位置。",
+   "statement": "第2小步：把待装的活塞、气缸套、轴和瓦擦洗干净并涂抹机油，再把对应缸的连杆轴颈摇到下止点位置。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p74:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0128",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第3小步：按正确的方向和位置，把连杆大端全部及活塞的三分之二送入对应气缸。",
+   "statement": "第3小步：按正确的方向和位置，把连杆大端全部及活塞的三分之二送入对应气缸。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p74:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0129",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第4小步是布置活塞环开口：两道气环的开口相互错开180度，且开口要避开活塞销方向和主侧压力方向；油环开口再与气环开口相互错开90度。",
+   "statement": "第4小步是布置活塞环开口：两道气环的开口相互错开180度，且开口要避开活塞销方向和主侧压力方向；油环开口再与气环开口相互错开90度。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p74:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "气",
+    "环",
+    "开",
+    "口",
+    "间",
+    "错",
+    "开",
+    "1",
+    "8",
+    "0",
+    "度",
+    "并",
+    "避",
+    "开",
+    "活",
+    "塞",
+    "销",
+    "与",
+    "主",
+    "侧",
+    "压",
+    "力",
+    "方",
+    "向",
+    "；",
+    "油",
+    "环",
+    "与",
+    "气",
+    "环",
+    "开",
+    "口",
+    "错",
+    "开",
+    "9",
+    "0",
+    "度",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0130",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第5小步：用活塞环卡箍把活塞环夹紧（也可使用锥形气缸套），再用木棒或手锤木柄把活塞推入气缸。",
+   "statement": "第5小步：用活塞环卡箍把活塞环夹紧（也可使用锥形气缸套），再用木棒或手锤木柄把活塞推入气缸。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p74:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "可",
+    "用",
+    "活",
+    "塞",
+    "环",
+    "卡",
+    "箍",
+    "或",
+    "锥",
+    "形",
+    "气",
+    "缸",
+    "套",
+    "压",
+    "紧",
+    "活",
+    "塞",
+    "环",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0131",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第6小步：双手拉动连杆大端让瓦片贴靠到连杆轴颈上，再按规定方向装上连杆瓦下瓦片和连杆瓦盖。",
+   "statement": "第6小步：双手拉动连杆大端让瓦片贴靠到连杆轴颈上，再按规定方向装上连杆瓦下瓦片和连杆瓦盖。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p74:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0132",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第7小步：按规定扭矩分次拧紧连杆螺母，然后转动曲轴一到两圈，应无卡阻现象。",
+   "statement": "第7小步：按规定扭矩分次拧紧连杆螺母，然后转动曲轴一到两圈，应无卡阻现象。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p74:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "扭",
+    "矩",
+    "6",
+    "6",
+    ".",
+    "6",
+    "~",
+    "7",
+    "3",
+    ".",
+    "5",
+    "N",
+    "·",
+    "m",
+    "；",
+    "分",
+    "次",
+    "拧",
+    "紧",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0133",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第8小步：用同样的方法装复其余各缸的活塞连杆组。",
+   "statement": "第8小步：用同样的方法装复其余各缸的活塞连杆组。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p74:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0134",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第9小步：再转动曲轴数圈，确认确实没有任何问题后，用开口销把各连杆螺母锁紧。",
+   "statement": "第9小步：再转动曲轴数圈，确认确实没有任何问题后，用开口销把各连杆螺母锁紧。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p74:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "先",
+    "转",
+    "数",
+    "圈",
+    "确",
+    "认",
+    "无",
+    "异",
+    "常",
+    "再",
+    "锁",
+    "紧",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0135",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0247",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "66.6~73.5N·m",
+   "statement": "安装活塞连杆组时连杆螺母的规定拧紧扭矩为66.6至73.5牛·米。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p74:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "分",
+    "次",
+    "拧",
+    "紧",
+    "连",
+    "杆",
+    "螺",
+    "母",
+    "时",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0136",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "总装第(5)组（安装机油泵、正时齿轮室盖和油底壳）第1步：发动机倒置在工作台上，把清洗好的机油泵灌满机油，连同集滤器、油管和衬垫一起装回原来的位置，拧紧螺栓和螺母。",
+   "statement": "总装第(5)组（安装机油泵、正时齿轮室盖和油底壳）第1步：发动机倒置在工作台上，把清洗好的机油泵灌满机油，连同集滤器、油管和衬垫一起装回原来的位置，拧紧螺栓和螺母。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p74:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "发",
+    "动",
+    "机",
+    "倒",
+    "置",
+    "；",
+    "机",
+    "油",
+    "泵",
+    "先",
+    "注",
+    "满",
+    "机",
+    "油",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0137",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第(5)组第2步：把洗净的正时齿轮导油管用螺栓固定在两个齿轮之间，不得与齿轮发生碰擦；依次装上曲轴前油封挡油盘、正时齿轮盖衬垫以及带曲轴前油封的正时齿轮盖（螺母暂不拧紧）；再在曲轴前端装油封挡尘圈及罩、皮带轮轮毂，加衬垫、垫圈、弹簧垫圈后拧紧起动爪；最后把正时齿轮盖摆正，均匀对称地拧紧其紧固螺母。",
+   "statement": "第(5)组第2步：把洗净的正时齿轮导油管用螺栓固定在两个齿轮之间，不得与齿轮发生碰擦；依次装上曲轴前油封挡油盘、正时齿轮盖衬垫以及带曲轴前油封的正时齿轮盖（螺母暂不拧紧）；再在曲轴前端装油封挡尘圈及罩、皮带轮轮毂，加衬垫、垫圈、弹簧垫圈后拧紧起动爪；最后把正时齿轮盖摆正，均匀对称地拧紧其紧固螺母。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p74:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "导",
+    "油",
+    "管",
+    "不",
+    "得",
+    "与",
+    "齿",
+    "轮",
+    "相",
+    "碰",
+    "；",
+    "正",
+    "时",
+    "齿",
+    "轮",
+    "盖",
+    "螺",
+    "母",
+    "先",
+    "不",
+    "拧",
+    "紧",
+    "，",
+    "摆",
+    "正",
+    "后",
+    "再",
+    "均",
+    "匀",
+    "对",
+    "称",
+    "拧",
+    "紧",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0138",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第(5)组第2步续：转动曲轴让一、四缸活塞处于上止点，装上曲轴皮带轮，使皮带轮上的上止点记号与正时齿轮室盖上的标记对准，然后拧紧皮带轮紧固螺栓。",
+   "statement": "第(5)组第2步续：转动曲轴让一、四缸活塞处于上止点，装上曲轴皮带轮，使皮带轮上的上止点记号与正时齿轮室盖上的标记对准，然后拧紧皮带轮紧固螺栓。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p74:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "一",
+    "、",
+    "四",
+    "缸",
+    "活",
+    "塞",
+    "处",
+    "于",
+    "上",
+    "止",
+    "点",
+    "；",
+    "皮",
+    "带",
+    "轮",
+    "记",
+    "号",
+    "与",
+    "齿",
+    "轮",
+    "室",
+    "盖",
+    "标",
+    "记",
+    "对",
+    "准",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0139",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第(5)组第3步：把机体下平面和油底壳擦拭干净，垫上耐油橡胶衬垫，油底壳按正确方向装上，螺母均匀对称地分次拧紧，最后拧紧放油螺塞。",
+   "statement": "第(5)组第3步：把机体下平面和油底壳擦拭干净，垫上耐油橡胶衬垫，油底壳按正确方向装上，螺母均匀对称地分次拧紧，最后拧紧放油螺塞。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p74:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "衬",
+    "垫",
+    "为",
+    "耐",
+    "油",
+    "橡",
+    "胶",
+    "材",
+    "质",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0140",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "总装第(6)组（安装飞轮、离合器及壳体）第1步是装曲轴后油封：把石棉绳材质的后油封装进油封座槽，两端应略微高出座端面；两片油封座上下分别装到机体和第五道主轴承盖后端面上，均匀分次拧紧螺栓，然后转动曲轴数圈。",
+   "statement": "总装第(6)组（安装飞轮、离合器及壳体）第1步是装曲轴后油封：把石棉绳材质的后油封装进油封座槽，两端应略微高出座端面；两片油封座上下分别装到机体和第五道主轴承盖后端面上，均匀分次拧紧螺栓，然后转动曲轴数圈。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p74:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "油",
+    "封",
+    "为",
+    "石",
+    "棉",
+    "绳",
+    "式",
+    "；",
+    "装",
+    "入",
+    "后",
+    "两",
+    "端",
+    "高",
+    "出",
+    "座",
+    "端",
+    "面",
+    "少",
+    "许",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0141",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第(6)组第2步是安装飞轮：先检查或更换曲轴后端的离合器前轴承并把轴承灌满润滑脂，然后把飞轮按正确方向装到曲轴后端，均匀对称地按规定扭矩拧紧，并用开口销锁紧。",
+   "statement": "第(6)组第2步是安装飞轮：先检查或更换曲轴后端的离合器前轴承并把轴承灌满润滑脂，然后把飞轮按正确方向装到曲轴后端，均匀对称地按规定扭矩拧紧，并用开口销锁紧。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p74:e3",
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "扭",
+    "矩",
+    "7",
+    "4",
+    ".",
+    "5",
+    "~",
+    "8",
+    "1",
+    ".",
+    "3",
+    "N",
+    "·",
+    "m",
+    "；",
+    "均",
+    "匀",
+    "对",
+    "称",
+    "拧",
+    "紧",
+    "；",
+    "开",
+    "口",
+    "销",
+    "锁",
+    "紧",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": "该步骤跨第62、63两页，扭矩数值印在第63页"
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0142",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0248",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "74.5~81.3N·m",
+   "statement": "飞轮装到曲轴后端时，固定螺栓的规定拧紧扭矩为74.5至81.3牛·米。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "均",
+    "匀",
+    "对",
+    "称",
+    "拧",
+    "紧",
+    "飞",
+    "轮",
+    "固",
+    "定",
+    "螺",
+    "栓",
+    "时",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0143",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第(6)组第3步是安装离合器：把装好的压盘总成、摩擦片总成和飞轮工作面用干燥无油的布擦净；摩擦片总成贴到飞轮工作面上并放上压盘总成；以变速箱第一轴作导杆穿入摩擦片花键套，使花键轴前端的光轴同时插入曲轴后端的离合器前轴承内；均匀对称分次拧紧螺栓，拧紧过程中要同时上下左右敲打轴的后端，让摩擦片始终处于中间位置；离合器总成固定到飞轮上后抽出变速箱第一轴。",
+   "statement": "第(6)组第3步是安装离合器：把装好的压盘总成、摩擦片总成和飞轮工作面用干燥无油的布擦净；摩擦片总成贴到飞轮工作面上并放上压盘总成；以变速箱第一轴作导杆穿入摩擦片花键套，使花键轴前端的光轴同时插入曲轴后端的离合器前轴承内；均匀对称分次拧紧螺栓，拧紧过程中要同时上下左右敲打轴的后端，让摩擦片始终处于中间位置；离合器总成固定到飞轮上后抽出变速箱第一轴。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "擦",
+    "拭",
+    "须",
+    "用",
+    "干",
+    "燥",
+    "无",
+    "油",
+    "污",
+    "的",
+    "布",
+    "；",
+    "拧",
+    "紧",
+    "时",
+    "敲",
+    "打",
+    "轴",
+    "后",
+    "端",
+    "保",
+    "持",
+    "摩",
+    "擦",
+    "片",
+    "居",
+    "中",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0144",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第(6)组第4步是安装离合器壳体：把壳体上的定位孔对准机体上的定位销钉装上壳体，再装左右加固板，均匀对称拧紧螺栓。",
+   "statement": "第(6)组第4步是安装离合器壳体：把壳体上的定位孔对准机体上的定位销钉装上壳体，再装左右加固板，均匀对称拧紧螺栓。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0145",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "总装第(7)组（安装气缸盖）第1步：把发动机翻转为立直状态并用木方垫稳，检查并拧紧机体上的缸盖固定丝孔。",
+   "statement": "总装第(7)组（安装气缸盖）第1步：把发动机翻转为立直状态并用木方垫稳，检查并拧紧机体上的缸盖固定丝孔。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "发",
+    "动",
+    "机",
+    "翻",
+    "转",
+    "成",
+    "立",
+    "置",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0146",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第(7)组第2步：把机体上平面、缸盖下平面以及气缸垫的两面都擦拭干净，并给气缸套再涂抹少量机油。",
+   "statement": "第(7)组第2步：把机体上平面、缸盖下平面以及气缸垫的两面都擦拭干净，并给气缸套再涂抹少量机油。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": "OCR文本漏掉此步，内容以页面图像为准"
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0147",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第(7)组第3步是安放气缸垫：让气缸垫缸口卷边朝向气缸套凸沿一侧铺到机体面上，然后检查水道孔、油道孔、推杆孔等各孔是否对正，必要时加以调整。",
+   "statement": "第(7)组第3步是安放气缸垫：让气缸垫缸口卷边朝向气缸套凸沿一侧铺到机体面上，然后检查水道孔、油道孔、推杆孔等各孔是否对正，必要时加以调整。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "缸",
+    "口",
+    "卷",
+    "边",
+    "朝",
+    "向",
+    "气",
+    "缸",
+    "套",
+    "凸",
+    "沿",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0148",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第(7)组第4步是装气缸盖：气缸盖按正确方向对准各丝孔装到机体上，按原位放好油管固定支架并放上平垫圈，按顺序分次均匀地按规定扭矩拧紧缸盖螺母，螺母去掉六角的一面要朝下。",
+   "statement": "第(7)组第4步是装气缸盖：气缸盖按正确方向对准各丝孔装到机体上，按原位放好油管固定支架并放上平垫圈，按顺序分次均匀地按规定扭矩拧紧缸盖螺母，螺母去掉六角的一面要朝下。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "扭",
+    "矩",
+    "7",
+    "1",
+    ".",
+    "5",
+    "~",
+    "7",
+    "6",
+    ".",
+    "2",
+    "N",
+    "·",
+    "m",
+    "；",
+    "螺",
+    "母",
+    "去",
+    "掉",
+    "六",
+    "角",
+    "的",
+    "一",
+    "面",
+    "朝",
+    "下",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0149",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k49",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "71.5~76.2N·m",
+   "statement": "气缸盖螺母的规定拧紧扭矩为71.5至76.2牛·米。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "按",
+    "顺",
+    "序",
+    "分",
+    "次",
+    "均",
+    "匀",
+    "拧",
+    "紧",
+    "时",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0150",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "总装第(8)组（安装气门室罩盖）第1步是装气门挺杆：把挺杆和座孔擦净涂机油，从机体侧面的前、后检视口把挺杆装进挺杆座孔，一直装到触及凸轮轴。",
+   "statement": "总装第(8)组（安装气门室罩盖）第1步是装气门挺杆：把挺杆和座孔擦净涂机油，从机体侧面的前、后检视口把挺杆装进挺杆座孔，一直装到触及凸轮轴。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0151",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第(8)组第2步是装气门推杆：推杆擦净后球面端朝下，从气缸盖的推杆孔插进挺杆孔内。",
+   "statement": "第(8)组第2步是装气门推杆：推杆擦净后球面端朝下，从气缸盖的推杆孔插进挺杆孔内。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "球",
+    "面",
+    "向",
+    "下",
+    "插",
+    "入",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0152",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第(8)组第3步是装摇臂总成：摇臂总成洗净，安放摇臂座衬垫（衬垫带油孔时要与缸盖来油孔对正）；摇臂总成按正确方向装到气缸盖上；先把调整螺钉的紧固螺母拧松，把调整螺钉朝放松方向多转几圈，让螺钉下球面落进推杆凹坑；然后均匀分次拧紧摇臂座紧固螺母，并给各运动表面涂机油。",
+   "statement": "第(8)组第3步是装摇臂总成：摇臂总成洗净，安放摇臂座衬垫（衬垫带油孔时要与缸盖来油孔对正）；摇臂总成按正确方向装到气缸盖上；先把调整螺钉的紧固螺母拧松，把调整螺钉朝放松方向多转几圈，让螺钉下球面落进推杆凹坑；然后均匀分次拧紧摇臂座紧固螺母，并给各运动表面涂机油。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "衬",
+    "垫",
+    "油",
+    "孔",
+    "对",
+    "正",
+    "缸",
+    "盖",
+    "来",
+    "油",
+    "孔",
+    "；",
+    "调",
+    "整",
+    "螺",
+    "钉",
+    "先",
+    "回",
+    "松",
+    "几",
+    "圈",
+    "使",
+    "球",
+    "面",
+    "入",
+    "推",
+    "杆",
+    "凹",
+    "坑",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0153",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第(8)组第4步：按书中规定的数据调整气门间隙。",
+   "statement": "第(8)组第4步：按书中规定的数据调整气门间隙。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "排",
+    "气",
+    "门",
+    "0",
+    ".",
+    "2",
+    "8",
+    "m",
+    "m",
+    "；",
+    "进",
+    "气",
+    "门",
+    "0",
+    ".",
+    "2",
+    "3",
+    "m",
+    "m",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0154",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k50",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "排气门0.28mm；进气门0.23mm",
+   "statement": "气门间隙的调整规定值为排气门0.28毫米、进气门0.23毫米。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "摇",
+    "臂",
+    "总",
+    "成",
+    "装",
+    "复",
+    "后",
+    "调",
+    "整",
+    "气",
+    "门",
+    "间",
+    "隙",
+    "时",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0155",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第(8)组第5步是装气门室罩盖：先铺罩盖衬垫，再安上罩盖，螺钉均匀对称地分次拧紧。",
+   "statement": "第(8)组第5步是装气门室罩盖：先铺罩盖衬垫，再安上罩盖，螺钉均匀对称地分次拧紧。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0156",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第(8)组第6步是装检视口盖：把前、后检视口盖（带曲轴箱通气孔的装在后部）连同衬垫装到机体上，拧紧螺母，并装上曲轴箱通气管。",
+   "statement": "第(8)组第6步是装检视口盖：把前、后检视口盖（带曲轴箱通气孔的装在后部）连同衬垫装到机体上，拧紧螺母，并装上曲轴箱通气管。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "有",
+    "曲",
+    "轴",
+    "箱",
+    "通",
+    "气",
+    "孔",
+    "的",
+    "检",
+    "视",
+    "口",
+    "盖",
+    "装",
+    "在",
+    "后",
+    "部",
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0157",
+   "subject_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0237",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "总装第(9)组（安装分电器）第1步是找一缸压缩冲程上止点：用手指堵住一缸火花塞安装孔摇转曲轴，感到有压力或有气体外冲时，边转曲轴边观察曲轴皮带轮上的上止点记号，该记号与正时齿轮室盖上的指针对正的位置即为一缸压缩冲程上止点。",
+   "statement": "总装第(9)组（安装分电器）第1步是找一缸压缩冲程上止点：用手指堵住一缸火花塞安装孔摇转曲轴，感到有压力或有气体外冲时，边转曲轴边观察曲轴皮带轮上的上止点记号，该记号与正时齿轮室盖上的指针对正的位置即为一缸压缩冲程上止点。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 492Q型汽油机"
+   ],
+   "counterexamples": "",
+   "unknowns": "本页到此截止，安装分电器的后续步骤印在第64页，超出本章页范围未抽取"
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0086",
+   "from_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0211",
+   "to_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0212",
+   "predicate": "has_part",
+   "claim_id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0046"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0087",
+   "from_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0211",
+   "to_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0213",
+   "predicate": "has_part",
+   "claim_id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0047"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0088",
+   "from_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0211",
+   "to_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0214",
+   "predicate": "has_part",
+   "claim_id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0048"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0089",
+   "from_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0211",
+   "to_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0215",
+   "predicate": "has_part",
+   "claim_id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0049"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0090",
+   "from_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0211",
+   "to_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0216",
+   "predicate": "has_part",
+   "claim_id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0050"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0091",
+   "from_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0211",
+   "to_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0217",
+   "predicate": "has_part",
+   "claim_id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0051"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0092",
+   "from_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0211",
+   "to_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0218",
+   "predicate": "has_part",
+   "claim_id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0052"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0093",
+   "from_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0211",
+   "to_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0219",
+   "predicate": "has_part",
+   "claim_id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0053"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0094",
+   "from_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0211",
+   "to_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0220",
+   "predicate": "has_part",
+   "claim_id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0054"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0095",
+   "from_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0211",
+   "to_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0221",
+   "predicate": "has_part",
+   "claim_id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0055"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0096",
+   "from_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0211",
+   "to_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0222",
+   "predicate": "has_part",
+   "claim_id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0056"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0097",
+   "from_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0211",
+   "to_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0223",
+   "predicate": "has_part",
+   "claim_id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0057"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0098",
+   "from_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0211",
+   "to_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0224",
+   "predicate": "has_part",
+   "claim_id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0058"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0099",
+   "from_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0211",
+   "to_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0225",
+   "predicate": "has_part",
+   "claim_id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0059"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:edg:0100",
+   "from_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0211",
+   "to_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k0226",
+   "predicate": "has_part",
+   "claim_id": "claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11b:0060"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e1",
+   "source_book_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY",
+   "pdf_page_index": 68,
+   "printed_page_label": "56",
+   "section_id": "lab11b",
+   "asset_id": "",
+   "locator": "MD page:68 + page image p0068_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持分电器及传动轴安装第2至第8子步骤的 claim，含螺旋齿轮反转约60度装入、偏心槽方位判据、正时安装要点与1-5-3-6-2-4接线次序",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e2",
+   "source_book_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY",
+   "pdf_page_index": 68,
+   "printed_page_label": "56",
+   "section_id": "lab11b",
+   "asset_id": "",
+   "locator": "MD page:68 + page image p0068_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持化油器、空气滤清器和汽油泵安装四个子步骤的 claim，含密封垫隔热垫先置、接真空管与通风管路的内容",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e3",
+   "source_book_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY",
+   "pdf_page_index": 68,
+   "printed_page_label": "56",
+   "section_id": "lab11b",
+   "asset_id": "",
+   "locator": "MD page:68 + page image p0068_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持汽油泵安装四个子步骤的 claim，含偏心轮最高点转离安装口的前提与垫圈螺母拧紧要求",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e4",
+   "source_book_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY",
+   "pdf_page_index": 68,
+   "printed_page_label": "56",
+   "section_id": "lab11b",
+   "asset_id": "",
+   "locator": "MD page:68 + page image p0068_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持发电机与起动机安装两个子步骤及风扇带挠度12.5mm数值的 claim",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e5",
+   "source_book_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY",
+   "pdf_page_index": 68,
+   "printed_page_label": "56",
+   "section_id": "lab11b",
+   "asset_id": "",
+   "locator": "MD page:68 + page image p0068_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持其他零件安装四个子步骤的 claim，涉及放水阀、水温与油压感应塞、水套室垫盖等",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p68:e6",
+   "source_book_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY",
+   "pdf_page_index": 68,
+   "printed_page_label": "56",
+   "section_id": "lab11b",
+   "asset_id": "",
+   "locator": "MD page:68 + page image p0068_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持离合器总成安装首步（曲轴后端轴承抹黄油）的 claim",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e1",
+   "source_book_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY",
+   "pdf_page_index": 69,
+   "printed_page_label": "57",
+   "section_id": "lab11b",
+   "asset_id": "",
+   "locator": "MD page:69 + page image p0069_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持离合器总成安装第2至第6子步骤的 claim，含从动盘毂长端朝前、专用工具定中心与45至63牛米拧紧力矩",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p69:e2",
+   "source_book_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY",
+   "pdf_page_index": 69,
+   "printed_page_label": "57",
+   "section_id": "lab11b",
+   "asset_id": "",
+   "locator": "MD page:69 + page image p0069_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持492Q汽油机解体步骤1至7的 claim，含附件拆卸九项、缸盖螺母分次对角拆卸与正时记号核查要点",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e1",
+   "source_book_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY",
+   "pdf_page_index": 70,
+   "printed_page_label": "58",
+   "section_id": "lab11b",
+   "asset_id": "",
+   "locator": "MD page:70 + page image p0070_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持解体第7步收尾内容的 claim，即补打飞轮方向标记后拆下飞轮并拆曲轴后油封",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e2",
+   "source_book_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY",
+   "pdf_page_index": 70,
+   "printed_page_label": "58",
+   "section_id": "lab11b",
+   "asset_id": "lab11b-70-1",
+   "locator": "MD page:70 图1.53 + page image p0070_150dpi + crop p0070_crop0_300dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "支持图1.53中15个编号与部件名对应关系的 claim，编号引线位置与图注在300dpi裁块上均读清",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p70:e3",
+   "source_book_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY",
+   "pdf_page_index": 70,
+   "printed_page_label": "58",
+   "section_id": "lab11b",
+   "asset_id": "",
+   "locator": "MD page:70 + page image p0070_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持解体步骤8至11之1的 claim，含拉出器拆轮毂、侧置拆油底壳核对正时记号、取挺杆记录凸轮轴轴向间隙等",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e1",
+   "source_book_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY",
+   "pdf_page_index": 71,
+   "printed_page_label": "59",
+   "section_id": "lab11b",
+   "asset_id": "",
+   "locator": "MD page:71 + page image p0071_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持活塞连杆组拆卸与曲轴拆卸、气缸套拆卸各子步骤的 claim，含木棒顶出缸套记号及主轴承盖螺母按五一道等顺序分次拆的内容",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p71:e2",
+   "source_book_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY",
+   "pdf_page_index": 71,
+   "printed_page_label": "59",
+   "section_id": "lab11b",
+   "asset_id": "",
+   "locator": "MD page:71 + page image p0071_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持清洗方法 claim 与实训1.2.3中机体零件、曲柄连杆、配气、供给、冷却、润滑、起动各系组成清单的 claim",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p72:e1",
+   "source_book_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY",
+   "pdf_page_index": 72,
+   "printed_page_label": "60",
+   "section_id": "lab11b",
+   "asset_id": "",
+   "locator": "MD page:72 + page image p0072_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持点火系组成清单的 claim，电源一项内含蓄电池、发电机、调节器",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p72:e2",
+   "source_book_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY",
+   "pdf_page_index": 72,
+   "printed_page_label": "60",
+   "section_id": "lab11b",
+   "asset_id": "",
+   "locator": "MD page:72 + page image p0072_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持发动机总装定义与总装原则六条、棉纱禁忌及配合面涂油注意事项的 claim",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p72:e3",
+   "source_book_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY",
+   "pdf_page_index": 72,
+   "printed_page_label": "60",
+   "section_id": "lab11b",
+   "asset_id": "",
+   "locator": "MD page:72 + page image p0072_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持安装气缸套及阻水圈五步及凸出高度0.07至0.14mm、高度差0.03mm、锥椭度0.03mm三项数值的 claim",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e1",
+   "source_book_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY",
+   "pdf_page_index": 73,
+   "printed_page_label": "61",
+   "section_id": "lab11b",
+   "asset_id": "",
+   "locator": "MD page:73 + page image p0073_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持安装曲轴与主轴瓦的准备要求、八个步骤及配合间隙0.03至0.06mm、螺母扭矩122.5至133.3牛米、轴向间隙0.075至0.175mm数值的 claim",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e2",
+   "source_book_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY",
+   "pdf_page_index": 73,
+   "printed_page_label": "61",
+   "section_id": "lab11b",
+   "asset_id": "",
+   "locator": "MD page:73 + page image p0073_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持安装凸轮轴及齿轮三步及轴向间隙0.08至0.20mm、齿侧间隙0.025至0.076mm数值的 claim",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p73:e3",
+   "source_book_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY",
+   "pdf_page_index": 73,
+   "printed_page_label": "61",
+   "section_id": "lab11b",
+   "asset_id": "",
+   "locator": "MD page:73 + page image p0073_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持安装活塞连杆组准备与偏缸检查三小步及间隙差0.1mm限值的 claim",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p74:e1",
+   "source_book_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY",
+   "pdf_page_index": 74,
+   "printed_page_label": "62",
+   "section_id": "lab11b",
+   "asset_id": "",
+   "locator": "MD page:74 + page image p0074_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持正式安装活塞连杆组九小步、偏缸后拆下重装及连杆螺母66.6至73.5牛米扭矩的 claim，含活塞环装配次序与开口错开角度",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p74:e2",
+   "source_book_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY",
+   "pdf_page_index": 74,
+   "printed_page_label": "62",
+   "section_id": "lab11b",
+   "asset_id": "",
+   "locator": "MD page:74 + page image p0074_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持安装机油泵、正时齿轮室盖和油底壳各步骤的 claim，含导油管不碰齿轮、齿轮盖先摆正后拧紧、皮带轮记号对准等要点",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p74:e3",
+   "source_book_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY",
+   "pdf_page_index": 74,
+   "printed_page_label": "62",
+   "section_id": "lab11b",
+   "asset_id": "",
+   "locator": "MD page:74 + page image p0074_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持安装曲轴后油封与安装飞轮起始部分（离合器前轴承检查注脂）的 claim",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e1",
+   "source_book_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY",
+   "pdf_page_index": 75,
+   "printed_page_label": "63",
+   "section_id": "lab11b",
+   "asset_id": "",
+   "locator": "MD page:75 + page image p0075_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持安装飞轮收尾及飞轮固定螺栓74.5至81.3牛米扭矩、开口销锁紧的 claim",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e2",
+   "source_book_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY",
+   "pdf_page_index": 75,
+   "printed_page_label": "63",
+   "section_id": "lab11b",
+   "asset_id": "",
+   "locator": "MD page:75 + page image p0075_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持安装离合器（第一轴导杆、光轴插入前轴承、敲击轴端保持摩擦片居中）与离合器壳体两步的 claim",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e3",
+   "source_book_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY",
+   "pdf_page_index": 75,
+   "printed_page_label": "63",
+   "section_id": "lab11b",
+   "asset_id": "",
+   "locator": "MD page:75 + page image p0075_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持安装气缸盖四步及缸垫卷边朝向、螺母去六角面朝下、71.5至76.2牛米扭矩的 claim",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e4",
+   "source_book_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY",
+   "pdf_page_index": 75,
+   "printed_page_label": "63",
+   "section_id": "lab11b",
+   "asset_id": "",
+   "locator": "MD page:75 + page image p0075_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持安装气门室罩盖六步及气门间隙排气门0.28mm进气门0.23mm数值的 claim",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p75:e5",
+   "source_book_id": "book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY",
+   "pdf_page_index": 75,
+   "printed_page_label": "63",
+   "section_id": "lab11b",
+   "asset_id": "",
+   "locator": "MD page:75 + page image p0075_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持安装分电器第1步找一缸压缩上止点手感的 claim，该步骤在页尾截止",
+   "reader_model": "glm-flash-free"
+  }
+ ],
+ "open_questions": []
+}
