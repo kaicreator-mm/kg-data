@@ -35,7 +35,7 @@
     {
       "@id": "https://example.org/automotive-books-kg/book:197fgux-sQ8YPhRkInFu0ojbah88W_plL",
       "@type": "auto:KnowledgeGraph",
-      "canonicalJson": "{\"book_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL\",\"coverage_summary\":{\"assets_processed\":8,\"assets_total\":9,\"pages_blocked\":322,\"pages_processed\":7,\"pages_total\":329,\"sections_closed\":1,\"sections_total\":1},\"generation_receipt\":{\"chapters\":[\"u01s1\"],\"extractors\":[\"glm-flash-free\"],\"generated_utc\":\"2026-11-26T20:56:50+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"28c3d68ff9834dd8ca1aaaa08fae18f9f92db1af02fe28f47d4cb6e0c99e3a5e\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":1,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":14,\"id\":\"u01s1\",\"label\":\"单元一 第1节 发动机作用和基本工作原理\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":9}],\"source\":{\"drive_file_id\":\"197fgux-sQ8YPhRkInFu0ojbah88W_plL\",\"edition\":null,\"isbn\":null,\"pdf_page_count\":329,\"publication_year\":2005,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"28c3d68ff9834dd8ca1aaaa08fae18f9f92db1af02fe28f47d4cb6e0c99e3a5e\",\"title\":\"汽车发动机构造与维修（汤定国主编）\"}}",
+      "canonicalJson": "{\"book_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL\",\"coverage_summary\":{\"assets_processed\":8,\"assets_total\":9,\"pages_blocked\":322,\"pages_processed\":7,\"pages_total\":329,\"sections_closed\":1,\"sections_total\":1},\"generation_receipt\":{\"chapters\":[\"u01s1\"],\"extractors\":[\"glm-flash-free\"],\"generated_utc\":\"2026-11-29T20:31:37+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"28c3d68ff9834dd8ca1aaaa08fae18f9f92db1af02fe28f47d4cb6e0c99e3a5e\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":1,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":14,\"id\":\"u01s1\",\"label\":\"单元一 第1节 发动机作用和基本工作原理\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":9}],\"source\":{\"drive_file_id\":\"197fgux-sQ8YPhRkInFu0ojbah88W_plL\",\"edition\":null,\"isbn\":null,\"pdf_page_count\":329,\"publication_year\":2005,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"28c3d68ff9834dd8ca1aaaa08fae18f9f92db1af02fe28f47d4cb6e0c99e3a5e\",\"title\":\"汽车发动机构造与维修（汤定国主编）\"}}",
       "ontologyVersion": "automotive-books-kg-ontology-1.0",
       "reviewStatus": "GENERATED_REVIEW_PENDING",
       "schemaVersion": "1.0.0"
@@ -1006,7 +1006,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"evidence_ids\":[\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p9:e2\"],\"id\":\"claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01s1:0002\",\"object_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k83\",\"predicate\":\"defined_by_standard\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"教材同时依据 GB/T 15089—2001《机动车辆及挂车分类》对车辆分类。\",\"subject_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k81\"}",
+      "canonicalJson": "{\"evidence_ids\":[\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p9:e2\"],\"id\":\"claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01s1:0002\",\"object_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k83\",\"predicate\":\"defined_by_standard\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"教材对车辆分类时，同时以《机动车辆及挂车分类》（GB/T 15089—2001）为依据。\",\"subject_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k81\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -1017,7 +1017,7 @@
       "predicate": "defined_by_standard",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "教材同时依据 GB/T 15089—2001《机动车辆及挂车分类》对车辆分类。",
+      "statement": "教材对车辆分类时，同时以《机动车辆及挂车分类》（GB/T 15089—2001）为依据。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k81",
       "unknowns": []
@@ -1258,7 +1258,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"evidence_ids\":[\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p9:e2\"],\"id\":\"claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01s1:0014\",\"predicate\":\"classifies_vehicles_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"「相关链接」框说明 GB/T 3730.1—1988《汽车和挂车的术语及定义》将汽车分为七类（编号1～7），列出以便与 2001 版对照比较。\",\"subject_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k84\",\"value\":\"货车1、越野汽车2、自卸汽车3、牵引车4、专用汽车5、客车6、轿车7\"}",
+      "canonicalJson": "{\"evidence_ids\":[\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p9:e2\"],\"id\":\"claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01s1:0014\",\"predicate\":\"classifies_vehicles_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"「相关链接」框说明：《汽车和挂车的术语及定义》（GB/T 3730.1—1988）把汽车划分成七类（编号1～7），此处把它们列出，以便同 2001 版进行对照比较。\",\"subject_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k84\",\"value\":\"货车对应 1，越野汽车对应 2，自卸汽车对应 3，牵引车对应 4，专用汽车对应 5，客车对应 6，轿车对应 7\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -1268,18 +1268,18 @@
       "predicate": "classifies_vehicles_as",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "「相关链接」框说明 GB/T 3730.1—1988《汽车和挂车的术语及定义》将汽车分为七类（编号1～7），列出以便与 2001 版对照比较。",
+      "statement": "「相关链接」框说明：《汽车和挂车的术语及定义》（GB/T 3730.1—1988）把汽车划分成七类（编号1～7），此处把它们列出，以便同 2001 版进行对照比较。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k84",
       "unknowns": [],
-      "value": "货车1、越野汽车2、自卸汽车3、牵引车4、专用汽车5、客车6、轿车7"
+      "value": "货车对应 1，越野汽车对应 2，自卸汽车对应 3，牵引车对应 4，专用汽车对应 5，客车对应 6，轿车对应 7"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01s1:0015",
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"conditions\":[\"该段位于单元一正文之前的绪论页（printed p3 页首）\"],\"evidence_ids\":[\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p9:e2\"],\"id\":\"claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01s1:0015\",\"predicate\":\"composed_of\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"绪论页首续文说明汽车电气设备由上述系统与装置组成，并列出现代汽车中归入电气设备范围的设备。\",\"subject_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k71\",\"value\":\"电源系、发动机起动系、点火系、照明、仪表警告装置、信号装置等；空调系统、音响系统、防盗系统、电动门窗、电动座椅均属汽车电气设备，各种电子控制系统也可属电气设备范围\"}",
+      "canonicalJson": "{\"conditions\":[\"该段位于单元一正文之前的绪论页（printed p3 页首）\"],\"evidence_ids\":[\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p9:e2\"],\"id\":\"claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01s1:0015\",\"predicate\":\"composed_of\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"绪论页首续文说明汽车电气设备由上述系统与装置组成，并列出现代汽车中归入电气设备范围的设备。\",\"subject_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k71\",\"value\":\"电源系和发动机起动系，以及点火系、照明、仪表警告装置和信号装置等；空调系统与音响系统，以及防盗系统、电动门窗和电动座椅，均属于汽车电气设备；各种电子控制系统同样可以归入电气设备的范围\"}",
       "conditions": [
         "该段位于单元一正文之前的绪论页（printed p3 页首）"
       ],
@@ -1295,7 +1295,7 @@
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k71",
       "unknowns": [],
-      "value": "电源系、发动机起动系、点火系、照明、仪表警告装置、信号装置等；空调系统、音响系统、防盗系统、电动门窗、电动座椅均属汽车电气设备，各种电子控制系统也可属电气设备范围"
+      "value": "电源系和发动机起动系，以及点火系、照明、仪表警告装置和信号装置等；空调系统与音响系统，以及防盗系统、电动门窗和电动座椅，均属于汽车电气设备；各种电子控制系统同样可以归入电气设备的范围"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01s1:0016",
@@ -2189,7 +2189,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"conditions\":[\"单位：毫米(mm)\",\"符号 R\"],\"evidence_ids\":[\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p11:e4\"],\"id\":\"claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01s1:0058\",\"predicate\":\"defined_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"1.1.4 给出曲柄半径定义。\",\"subject_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k11\",\"value\":\"与连杆大端相连接的曲柄销的中心线到曲轴回转中心线的距离\"}",
+      "canonicalJson": "{\"conditions\":[\"单位：毫米(mm)\",\"符号 R\"],\"evidence_ids\":[\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p11:e4\"],\"id\":\"claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01s1:0058\",\"predicate\":\"defined_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"1.1.4 给出曲柄半径定义。\",\"subject_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k11\",\"value\":\"连杆大端所连接的曲柄销，其中心线至曲轴回转中心线的距离\"}",
       "conditions": [
         "单位：毫米(mm)",
         "符号 R"
@@ -2206,7 +2206,7 @@
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k11",
       "unknowns": [],
-      "value": "与连杆大端相连接的曲柄销的中心线到曲轴回转中心线的距离"
+      "value": "连杆大端所连接的曲柄销，其中心线至曲轴回转中心线的距离"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01s1:0059",
@@ -2695,7 +2695,7 @@
         "engine": "四冲程汽油机"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"engine\":\"四冲程汽油机\"},\"evidence_ids\":[\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p12:e9\"],\"id\":\"claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01s1:0080\",\"object_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k57\",\"predicate\":\"intakes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"活塞下移过程中气缸内容积逐渐增大形成一定真空度，经过滤清的空气与化油器供给的汽油混合成可燃混合气，通过进气门被吸入气缸；至活塞到达下止点时进气门关闭、停止进气。\",\"subject_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k52\"}",
+      "canonicalJson": "{\"applicability\":{\"engine\":\"四冲程汽油机\"},\"evidence_ids\":[\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p12:e9\"],\"id\":\"claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01s1:0080\",\"object_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k57\",\"predicate\":\"intakes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"在活塞向下移动的过程中，气缸内的容积逐渐增大，从而形成一定的真空度；经过滤清的空气同化油器供给的汽油混合，形成可燃混合气，经进气门被吸进气缸；等到活塞抵达下止点，进气门关闭，进气停止。\",\"subject_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k52\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -2706,7 +2706,7 @@
       "predicate": "intakes",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "活塞下移过程中气缸内容积逐渐增大形成一定真空度，经过滤清的空气与化油器供给的汽油混合成可燃混合气，通过进气门被吸入气缸；至活塞到达下止点时进气门关闭、停止进气。",
+      "statement": "在活塞向下移动的过程中，气缸内的容积逐渐增大，从而形成一定的真空度；经过滤清的空气同化油器供给的汽油混合，形成可燃混合气，经进气门被吸进气缸；等到活塞抵达下止点，进气门关闭，进气停止。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k52",
       "unknowns": []
@@ -3061,7 +3061,7 @@
         "engine": "四冲程汽油机"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"engine\":\"四冲程汽油机\"},\"evidence_ids\":[\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p13:e4\"],\"id\":\"claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01s1:0096\",\"object_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k28\",\"predicate\":\"drives_piston\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"燃烧使气体温度、压力迅速升高而膨胀，推动活塞从上止点向下止点运动，通过连杆使曲轴旋转作功，至活塞到达下止点时作功结束。\",\"subject_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k54\"}",
+      "canonicalJson": "{\"applicability\":{\"engine\":\"四冲程汽油机\"},\"evidence_ids\":[\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p13:e4\"],\"id\":\"claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01s1:0096\",\"object_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k28\",\"predicate\":\"drives_piston\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"由于燃烧，气体的温度和压力迅速升高，气体随之膨胀，推动活塞由上止点朝下止点移动，并经由连杆带动曲轴旋转而作功；等到活塞抵达下止点，作功即告结束。\",\"subject_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k54\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -3072,7 +3072,7 @@
       "predicate": "drives_piston",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "燃烧使气体温度、压力迅速升高而膨胀，推动活塞从上止点向下止点运动，通过连杆使曲轴旋转作功，至活塞到达下止点时作功结束。",
+      "statement": "由于燃烧，气体的温度和压力迅速升高，气体随之膨胀，推动活塞由上止点朝下止点移动，并经由连杆带动曲轴旋转而作功；等到活塞抵达下止点，作功即告结束。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k54",
       "unknowns": []
@@ -3319,7 +3319,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"evidence_ids\":[\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p13:e7\"],\"id\":\"claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01s1:0107\",\"object_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k52\",\"predicate\":\"has_process_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"四冲程柴油机每个工作循环也是由进气、压缩、作功和排气四个行程完成，本条对应进气行程（见图1-5）。\",\"subject_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k05\"}",
+      "canonicalJson": "{\"evidence_ids\":[\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p13:e7\"],\"id\":\"claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01s1:0107\",\"object_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k52\",\"predicate\":\"has_process_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"对于四冲程柴油机而言，每个工作循环同样要靠进气、压缩、作功以及排气这四个行程来完成；本条所说的是进气行程（见图1-5）。\",\"subject_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k05\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -3330,7 +3330,7 @@
       "predicate": "has_process_step",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "四冲程柴油机每个工作循环也是由进气、压缩、作功和排气四个行程完成，本条对应进气行程（见图1-5）。",
+      "statement": "对于四冲程柴油机而言，每个工作循环同样要靠进气、压缩、作功以及排气这四个行程来完成；本条所说的是进气行程（见图1-5）。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k05",
       "unknowns": []
@@ -3620,7 +3620,7 @@
         "engine": "四冲程柴油机"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"engine\":\"四冲程柴油机\"},\"evidence_ids\":[\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p14:e2\"],\"id\":\"claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01s1:0120\",\"object_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k33\",\"predicate\":\"supplies_fuel_through\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"柴油机压缩行程末，喷油泵将高压柴油经喷油器呈雾状喷入气缸内的高温高压空气中，被迅速汽化并与空气形成混合气。\",\"subject_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k34\"}",
+      "canonicalJson": "{\"applicability\":{\"engine\":\"四冲程柴油机\"},\"evidence_ids\":[\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p14:e2\"],\"id\":\"claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01s1:0120\",\"object_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k33\",\"predicate\":\"supplies_fuel_through\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"在柴油机压缩行程的末尾，喷油泵把高压柴油通过喷油器以雾状喷入气缸内的高温高压空气当中，柴油被迅速汽化，同空气混合而形成混合气。\",\"subject_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k34\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -3631,7 +3631,7 @@
       "predicate": "supplies_fuel_through",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "柴油机压缩行程末，喷油泵将高压柴油经喷油器呈雾状喷入气缸内的高温高压空气中，被迅速汽化并与空气形成混合气。",
+      "statement": "在柴油机压缩行程的末尾，喷油泵把高压柴油通过喷油器以雾状喷入气缸内的高温高压空气当中，柴油被迅速汽化，同空气混合而形成混合气。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k34",
       "unknowns": []
@@ -3984,7 +3984,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"evidence_ids\":[\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p14:e5\"],\"id\":\"claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01s1:0136\",\"predicate\":\"requires_external_cranking_for_first_cycle\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"书中说明四冲程发动机起动第一个循环需外力转动曲轴。\",\"subject_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k03\",\"value\":\"发动机起动时的第一个循环，必须有外力将曲轴转动，以完成进气和压缩行程\"}",
+      "canonicalJson": "{\"evidence_ids\":[\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p14:e5\"],\"id\":\"claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01s1:0136\",\"predicate\":\"requires_external_cranking_for_first_cycle\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"书中说明四冲程发动机起动第一个循环需外力转动曲轴。\",\"subject_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k03\",\"value\":\"发动机在起动时的第一个循环，必须依靠外力来转动曲轴，以便让进气行程和压缩行程得以完成\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -3998,14 +3998,14 @@
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k03",
       "unknowns": [],
-      "value": "发动机起动时的第一个循环，必须有外力将曲轴转动，以完成进气和压缩行程"
+      "value": "发动机在起动时的第一个循环，必须依靠外力来转动曲轴，以便让进气行程和压缩行程得以完成"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01s1:0137",
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"evidence_ids\":[\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p14:e5\"],\"id\":\"claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01s1:0137\",\"object_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k41\",\"predicate\":\"stores_energy_in\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"当作功行程开始后，作功能量便通过曲轴储存在飞轮内，以维持以后的行程和循环得以继续进行。\",\"subject_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k54\"}",
+      "canonicalJson": "{\"evidence_ids\":[\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p14:e5\"],\"id\":\"claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01s1:0137\",\"object_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k41\",\"predicate\":\"stores_energy_in\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"作功行程开始以后，作功所产生的能量经由曲轴被储存到飞轮当中，用来维持后续的行程和循环得以继续进行。\",\"subject_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k54\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -4016,7 +4016,7 @@
       "predicate": "stores_energy_in",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "当作功行程开始后，作功能量便通过曲轴储存在飞轮内，以维持以后的行程和循环得以继续进行。",
+      "statement": "作功行程开始以后，作功所产生的能量经由曲轴被储存到飞轮当中，用来维持后续的行程和循环得以继续进行。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k54",
       "unknowns": []
@@ -4026,7 +4026,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"evidence_ids\":[\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p14:e6\"],\"id\":\"claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01s1:0138\",\"predicate\":\"completes_cycle_in\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"二冲程发动机工作循环也包括进气、压缩、作功和排气四个过程，但在活塞往复二个行程内完成。\",\"subject_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k06\",\"value\":\"活塞往复二个行程\"}",
+      "canonicalJson": "{\"evidence_ids\":[\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p14:e6\"],\"id\":\"claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01s1:0138\",\"predicate\":\"completes_cycle_in\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"二冲程发动机的工作循环里同样包含进气、压缩、作功以及排气这四个过程，不过它们是在活塞往复的二个行程之内完成的。\",\"subject_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k06\",\"value\":\"活塞往复二个行程\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -4036,7 +4036,7 @@
       "predicate": "completes_cycle_in",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "二冲程发动机工作循环也包括进气、压缩、作功和排气四个过程，但在活塞往复二个行程内完成。",
+      "statement": "二冲程发动机的工作循环里同样包含进气、压缩、作功以及排气这四个过程，不过它们是在活塞往复的二个行程之内完成的。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k06",
       "unknowns": [],
@@ -4336,7 +4336,7 @@
         "engine": "二冲程汽油机"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"engine\":\"二冲程汽油机\"},\"evidence_ids\":[\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p14:e7\"],\"id\":\"claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01s1:0152\",\"object_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k31\",\"predicate\":\"initiated_by\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"二冲程第二行程：活塞接近上止点时，火花塞产生电火花，点燃被压缩混合气。\",\"subject_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k93\"}",
+      "canonicalJson": "{\"applicability\":{\"engine\":\"二冲程汽油机\"},\"evidence_ids\":[\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p14:e7\"],\"id\":\"claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01s1:0152\",\"object_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k31\",\"predicate\":\"initiated_by\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"二冲程的第二行程：当活塞快要到达上止点的时候，火花塞产生电火花，把被压缩的混合气点燃。\",\"subject_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k93\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -4347,7 +4347,7 @@
       "predicate": "initiated_by",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "二冲程第二行程：活塞接近上止点时，火花塞产生电火花，点燃被压缩混合气。",
+      "statement": "二冲程的第二行程：当活塞快要到达上止点的时候，火花塞产生电火花，把被压缩的混合气点燃。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k93",
       "unknowns": []
@@ -4359,7 +4359,7 @@
         "engine": "二冲程汽油机"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"engine\":\"二冲程汽油机\"},\"evidence_ids\":[\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p14:e7\"],\"id\":\"claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01s1:0153\",\"object_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k28\",\"predicate\":\"drives_piston\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"燃烧形成的高温、高压气体推动活塞下行作功（图1-6c）。\",\"subject_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k93\"}",
+      "canonicalJson": "{\"applicability\":{\"engine\":\"二冲程汽油机\"},\"evidence_ids\":[\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p14:e7\"],\"id\":\"claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01s1:0153\",\"object_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k28\",\"predicate\":\"drives_piston\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"由燃烧产生的高温高压气体推动活塞向下运动而作功（图1-6c）。\",\"subject_id\":\"book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k93\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -4370,7 +4370,7 @@
       "predicate": "drives_piston",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "燃烧形成的高温、高压气体推动活塞下行作功（图1-6c）。",
+      "statement": "由燃烧产生的高温高压气体推动活塞向下运动而作功（图1-6c）。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k93",
       "unknowns": []

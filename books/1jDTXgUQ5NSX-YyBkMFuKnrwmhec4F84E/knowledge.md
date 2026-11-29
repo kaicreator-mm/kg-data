@@ -34,11 +34,11 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p8:e5.  
 - **uses_discriminator_test**: 要区分故障是电子控制系统引起的还是机械系统和液压控制系统引起的，可以通过自动变速器的手动换挡试验来鉴别。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p8:e5, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p12:e4.  
-- **differentiated_from**: 机械系统和液压控制系统故障的区别要通过机械试验来进行，书中列举的机械试验包括液压试验、失速试验、时间滞后试验、变矩器试验、道路试验等。  
+- **differentiated_from**: 要区分机械系统故障和液压控制系统故障，就得依靠机械试验；书中列出的机械试验有液压试验和失速试验，以及时间滞后试验、变矩器试验和道路试验等。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p9:e1.  
 - **final_step**: 诊断流程收尾：按故障所属系统选用不同诊断方法确定具体部位。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p9:e1.  
-- **documented_by**: 自动变速器故障的检修步骤可按图1-1所示的步骤进行。  
+- **documented_by**: 检修自动变速器故障时，可按照图1-1 所给出的步骤来进行。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p9:e1.  
 - **defines_step**: 图1-1 流程第(1)步为基础检查。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p8:e6.  
@@ -68,7 +68,7 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p9:e2.  
 - **has_step**: 维修前准备工作第三项是查对常见故障（诊断）表。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p9:e2.  
-- **requires_user_interview_and_simulation**: 诊断前要请用户详细认真填写自动变速器故障分析表（表1-1）并详细询问故障情况，在此基础上摸索重现故障征兆、通过模拟来确认；因用户可能分辨不清征兆与正常现象、有的征兆不时时出现且描述可能不完整，只有通过维修人员模拟试验才能最后确认是否有故障。  
+- **requires_user_interview_and_simulation**: 在诊断之前，应请用户认真而详细地填写自动变速器故障分析表（表1-1），并向其详细询问故障情况，然后在此基础上摸索让故障征兆重现，借助模拟加以确认；由于用户可能分不清征兆与正常现象，有的征兆并不时时出现，且描述可能不完整，所以只有经由维修人员的模拟试验，才能最终确认是否有故障。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p9:e3.  
 - **covers**: 表1-1 用于结构化登记用户与车辆信息、故障发生规律、12 类故障现象勾选、故障指示灯状态与两次故障码检查结果。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p9:e4.  

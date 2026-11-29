@@ -8,7 +8,7 @@ This is an original summary, not a reproduction of source text; scope and eviden
 
 - **defined_by_standard**: 教材依据 GB/T 3730.1—2001《汽车和挂车车辆类型的术语和定义》对车辆进行分类。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p9:e2.  
-- **defined_by_standard**: 教材同时依据 GB/T 15089—2001《机动车辆及挂车分类》对车辆分类。  
+- **defined_by_standard**: 教材对车辆分类时，同时以《机动车辆及挂车分类》（GB/T 15089—2001）为依据。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p9:e2.  
 - **subdivides_into**: 按上述两国标，车辆分为汽车、挂车和汽车列车，本条对应其中「汽车」类。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p9:e2.  
@@ -32,7 +32,7 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p9:e1.  
 - **subdivides_into**: 图0-2 中「货车」分支列出上述六个小类。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p9:e1.  
-- **classifies_vehicles_as**: 「相关链接」框说明 GB/T 3730.1—1988《汽车和挂车的术语及定义》将汽车分为七类（编号1～7），列出以便与 2001 版对照比较。  
+- **classifies_vehicles_as**: 「相关链接」框说明：《汽车和挂车的术语及定义》（GB/T 3730.1—1988）把汽车划分成七类（编号1～7），此处把它们列出，以便同 2001 版进行对照比较。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p9:e2.  
 - **composed_of**: 绪论页首续文说明汽车电气设备由上述系统与装置组成，并列出现代汽车中归入电气设备范围的设备。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p9:e2.  
@@ -167,7 +167,7 @@ This is an original summary, not a reproduction of source text; scope and eviden
 - **keeps_valve_closed**: 进气行程中排气门关闭。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p12:e9.  
   Applicability: `{"engine":"四冲程汽油机"}`  
-- **intakes**: 活塞下移过程中气缸内容积逐渐增大形成一定真空度，经过滤清的空气与化油器供给的汽油混合成可燃混合气，通过进气门被吸入气缸；至活塞到达下止点时进气门关闭、停止进气。  
+- **intakes**: 在活塞向下移动的过程中，气缸内的容积逐渐增大，从而形成一定的真空度；经过滤清的空气同化油器供给的汽油混合，形成可燃混合气，经进气门被吸进气缸；等到活塞抵达下止点，进气门关闭，进气停止。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p12:e9.  
   Applicability: `{"engine":"四冲程汽油机"}`  
 - **end_pressure**: 汽油机进气终了时气缸内气体压力低于大气压力，为 0.075～0.09 MPa。  
@@ -209,7 +209,7 @@ This is an original summary, not a reproduction of source text; scope and eviden
 - **initiated_by**: 作功行程开始于压缩行程末火花塞产生电火花点燃混合气并迅速燃烧。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p13:e4.  
   Applicability: `{"engine":"四冲程汽油机"}`  
-- **drives_piston**: 燃烧使气体温度、压力迅速升高而膨胀，推动活塞从上止点向下止点运动，通过连杆使曲轴旋转作功，至活塞到达下止点时作功结束。  
+- **drives_piston**: 由于燃烧，气体的温度和压力迅速升高，气体随之膨胀，推动活塞由上止点朝下止点移动，并经由连杆带动曲轴旋转而作功；等到活塞抵达下止点，作功即告结束。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p13:e4.  
   Applicability: `{"engine":"四冲程汽油机"}`  
 - **uses_ignition**: 四冲程汽油机以火花塞电火花点燃混合气着火（点燃式）。  
@@ -240,7 +240,7 @@ This is an original summary, not a reproduction of source text; scope and eviden
 - **end_temperature**: 汽油机排气终了时气体温度为 900～1200 K。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p13:e6.  
   Applicability: `{"engine":"四冲程汽油机"}`  
-- **has_process_step**: 四冲程柴油机每个工作循环也是由进气、压缩、作功和排气四个行程完成，本条对应进气行程（见图1-5）。  
+- **has_process_step**: 对于四冲程柴油机而言，每个工作循环同样要靠进气、压缩、作功以及排气这四个行程来完成；本条所说的是进气行程（见图1-5）。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p13:e7.  
 - **has_process_step**: 四冲程柴油机工作循环四行程之一：压缩行程。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p13:e7.  
@@ -272,7 +272,7 @@ This is an original summary, not a reproduction of source text; scope and eviden
 - **value_range**: 柴油机压缩终了的温度可达 800～1000 K。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p14:e1.  
   Applicability: `{"engine":"四冲程柴油机"}`  
-- **supplies_fuel_through**: 柴油机压缩行程末，喷油泵将高压柴油经喷油器呈雾状喷入气缸内的高温高压空气中，被迅速汽化并与空气形成混合气。  
+- **supplies_fuel_through**: 在柴油机压缩行程的末尾，喷油泵把高压柴油通过喷油器以雾状喷入气缸内的高温高压空气当中，柴油被迅速汽化，同空气混合而形成混合气。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p14:e2.  
   Applicability: `{"engine":"四冲程柴油机"}`  
 - **uses_ignition**: 柴油机着火方式为自行着火（压燃）：此时气缸内温度远高于柴油的自燃温度，柴油混合气立即自行着火燃烧，且此后一段时间内边喷油边燃烧。  
@@ -313,9 +313,9 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p14:e5.  
 - **requires_external_cranking_for_first_cycle**: 书中说明四冲程发动机起动第一个循环需外力转动曲轴。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p14:e5.  
-- **stores_energy_in**: 当作功行程开始后，作功能量便通过曲轴储存在飞轮内，以维持以后的行程和循环得以继续进行。  
+- **stores_energy_in**: 作功行程开始以后，作功所产生的能量经由曲轴被储存到飞轮当中，用来维持后续的行程和循环得以继续进行。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p14:e5.  
-- **completes_cycle_in**: 二冲程发动机工作循环也包括进气、压缩、作功和排气四个过程，但在活塞往复二个行程内完成。  
+- **completes_cycle_in**: 二冲程发动机的工作循环里同样包含进气、压缩、作功以及排气这四个过程，不过它们是在活塞往复的二个行程之内完成的。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p14:e6.  
 - **has_process_step**: 二冲程汽油机工作循环四过程之一：进气。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p14:e6.  
@@ -350,10 +350,10 @@ This is an original summary, not a reproduction of source text; scope and eviden
 - **draws_mixture_into**: 新鲜的混合气被吸入曲轴箱，至此第一行程结束。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p14:e6.  
   Applicability: `{"engine":"二冲程汽油机"}`  
-- **initiated_by**: 二冲程第二行程：活塞接近上止点时，火花塞产生电火花，点燃被压缩混合气。  
+- **initiated_by**: 二冲程的第二行程：当活塞快要到达上止点的时候，火花塞产生电火花，把被压缩的混合气点燃。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p14:e7.  
   Applicability: `{"engine":"二冲程汽油机"}`  
-- **drives_piston**: 燃烧形成的高温、高压气体推动活塞下行作功（图1-6c）。  
+- **drives_piston**: 由燃烧产生的高温高压气体推动活塞向下运动而作功（图1-6c）。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p14:e7.  
   Applicability: `{"engine":"二冲程汽油机"}`  
 - **closes_port**: 活塞下行到关闭进气孔后，曲轴箱内的混合气被预压。  

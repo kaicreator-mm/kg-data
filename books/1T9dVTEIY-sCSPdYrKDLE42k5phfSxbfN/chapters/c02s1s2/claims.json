@@ -1,0 +1,5397 @@
+{
+ "book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+ "chapter_id": "c02s1s2",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k01",
+   "label": "驻车制动器",
+   "kind": "system",
+   "applicability": null
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k02",
+   "label": "中央制动器",
+   "kind": "assembly",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"小节“二、中央制动器”所指的驻车制动器类型\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k03",
+   "label": "车轮制动器",
+   "kind": "assembly",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"按安装位置分类的驻车制动器类型之一（书称“车轮制动器”）；书称其“与车轮制动器共用一个制动器总成”，共用总成的另一方书内未另起名称，未建实体\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k04",
+   "label": "传动轴",
+   "kind": "component",
+   "applicability": null
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k05",
+   "label": "鼓式驻车制动器",
+   "kind": "assembly",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"正文“鼓式、盘式、带式和弹簧式驻车制动器”之一；下一句正文主语作“鼓式制动器”\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k06",
+   "label": "盘式驻车制动器",
+   "kind": "assembly",
+   "applicability": null
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k07",
+   "label": "带式驻车制动器",
+   "kind": "assembly",
+   "applicability": null
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k08",
+   "label": "弹簧式驻车制动器",
+   "kind": "assembly",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"按结构特点分类的类型之一；书内未说明其与“强力弹簧驻车制动器”是否对应\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k09",
+   "label": "自增力式中央制动器",
+   "kind": "assembly",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.1所示，含机械式传动机构\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k10",
+   "label": "机械式传动机构",
+   "kind": "mechanism",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.1所示自增力式中央制动器的传动机构（图题作“机械传动机构”）\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k11",
+   "label": "手柄弹簧",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.1 编号1\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k12",
+   "label": "操纵杆",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.1 编号2\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k13",
+   "label": "齿板",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.1 编号3\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k14",
+   "label": "棘爪",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.1 编号4；pdf 第21页解除制动一段亦出现“棘爪”\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k15",
+   "label": "传动杆",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.1 编号5；图2.3 编号6\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k16",
+   "label": "摇臂",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.1 编号6；图2.3 编号7\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k17",
+   "label": "调整螺母",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.1 编号7；图2.3 编号12\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k18",
+   "label": "凸轮拉臂",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.1 编号8\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k19",
+   "label": "凸轮",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.1 编号9\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k20",
+   "label": "调整杆",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.1 编号10\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k21",
+   "label": "弹簧（图2.1 编号11）",
+   "kind": "component",
+   "applicability": null
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k22",
+   "label": "调整螺栓",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.1 编号12\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k23",
+   "label": "调整螺套",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.1 编号13\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k24",
+   "label": "蹄鼓式中央制动器",
+   "kind": "assembly",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.2 图题；该图图内下方标注为“一汽奥迪100轿车后轮制动”\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k25",
+   "label": "平头销",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.2 图内标注；图2.6 编号5、23\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k26",
+   "label": "驻车制动推杆",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.2 图内标注；图2.6 编号11、31\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k27",
+   "label": "驻车制动杠杆",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.2 图内标注；图2.6 编号12、24\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k28",
+   "label": "解除制动的操作步骤（图2.2 条目下所述）",
+   "kind": "procedure",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"位于图2.2 图题之后、分类条目(2)之前，主语未明示\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k29",
+   "label": "凸轮张开鼓式中央制动器",
+   "kind": "assembly",
+   "applicability": null
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k30",
+   "label": "东风EQ1090E型汽车凸轮张开鼓式中央制动器",
+   "kind": "assembly",
+   "applicability": "东风EQ1090E型汽车",
+   "attributes_json": "{\"note\": \"图2.3\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k31",
+   "label": "按钮",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.3 编号1\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k32",
+   "label": "拉杆弹簧",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.3 编号2\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k33",
+   "label": "制动杆",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.3 编号3；pdf 第22页正文称“驻车制动杆3”\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k34",
+   "label": "齿扇",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.3 编号4\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k35",
+   "label": "锁止棘爪",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.3 编号5\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k36",
+   "label": "偏心支撑销孔",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.3 编号8\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k37",
+   "label": "制动蹄",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.3 编号9\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k38",
+   "label": "滚轮",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.3 编号10\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k39",
+   "label": "制动凸轮轴",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.3 图注作“凸轮轴”，编号11\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k40",
+   "label": "拉杆",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.3 编号13\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k41",
+   "label": "摆臂",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.3 编号14\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k42",
+   "label": "压紧弹簧",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.3 编号15\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k43",
+   "label": "制动底板",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"pdf 第21-22页正文；图2.6 编号6、16\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k44",
+   "label": "制动鼓",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"pdf 第21-22页正文\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k45",
+   "label": "偏心支撑销",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"pdf 第22页正文\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k46",
+   "label": "制动器间隙调整（东风EQ1090E型汽车凸轮张开鼓式中央制动器）",
+   "kind": "procedure",
+   "applicability": "东风EQ1090E型汽车",
+   "attributes_json": "{\"note\": \"pdf 第22页调整段\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k47",
+   "label": "强力弹簧驻车制动器",
+   "kind": "system",
+   "applicability": null
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k48",
+   "label": "组合式制动气室",
+   "kind": "assembly",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"pdf 第22页正文\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "label": "强力弹簧驻车制动器的制动气室总成",
+   "kind": "assembly",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.4（驻车制动时）；图2.5 为其工作原理\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k50",
+   "label": "驻车制动气室",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.4 编号25\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k51",
+   "label": "后制动气室",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.4 编号22\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k52",
+   "label": "推杆",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.4 编号11、18（两根推杆）：11 自驻车制动活塞穿过隔板中心伸入后制动气室，18 为后制动气室的推杆、外端接连接叉\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k53",
+   "label": "驻车制动活塞",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.4 编号6\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k54",
+   "label": "后制动气室活塞回位弹簧",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.4 编号14；正文亦称“后制动气室回位弹簧14”\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k55",
+   "label": "螺塞",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.4 编号4\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k56",
+   "label": "导管",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.4 编号19\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k57",
+   "label": "传力螺杆",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.4 编号3\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k58",
+   "label": "滤网",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.4 编号2\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k59",
+   "label": "行车制动控制阀",
+   "kind": "component",
+   "applicability": null
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k60",
+   "label": "驻车制动操纵阀",
+   "kind": "component",
+   "applicability": null
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k61",
+   "label": "腰鼓形制动弹簧",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.4 编号5；pdf 第23页正文称“腰鼓形弹簧”\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k62",
+   "label": "A口",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.5 图例：A—孔\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k63",
+   "label": "后制动活塞",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.4 编号21\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k64",
+   "label": "防尘罩",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.4 编号1\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k65",
+   "label": "油浸毡圈",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.4 编号7\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k66",
+   "label": "橡胶密封圈（图2.4 编号8）",
+   "kind": "component",
+   "applicability": null
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k67",
+   "label": "隔板",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.4 编号9\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k68",
+   "label": "密封圈（图2.4 编号10、23）",
+   "kind": "component",
+   "applicability": null
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k69",
+   "label": "橡胶密封圈（图2.4 编号12）",
+   "kind": "component",
+   "applicability": null
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k70",
+   "label": "毡圈",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.4 编号13\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k71",
+   "label": "安装螺栓",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.4 编号15\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k72",
+   "label": "导管油封",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.4 编号16\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k73",
+   "label": "连接叉",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.4 编号17\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k74",
+   "label": "推杆座",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.4 编号20\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k75",
+   "label": "内外密封圈总成",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.4 编号24\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k76",
+   "label": "B口",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.5 图例：B—孔；正文亦称“通气孔B”\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k77",
+   "label": "C口",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.5 图例：C—孔\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k78",
+   "label": "带驻车制动机构的鼓式制动器",
+   "kind": "assembly",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"分类条目(4)\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "label": "上海桑塔纳轿车的后轮制动器",
+   "kind": "assembly",
+   "applicability": "上海桑塔纳轿车",
+   "attributes_json": "{\"note\": \"正文作“上海桑塔纳轿车”，图2.6 图题作“桑塔纳轿车”\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k80",
+   "label": "前制动蹄",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.6 编号1、37\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k81",
+   "label": "制动轮缸",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.6 编号2、21\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k82",
+   "label": "外弹簧",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.6 编号3、30\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k83",
+   "label": "内弹簧",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.6 编号4、29\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k84",
+   "label": "密封堵塞",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.6 编号7\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k85",
+   "label": "铆钉",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.6 编号8\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k86",
+   "label": "制动蹄腹板",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.6 编号9\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k87",
+   "label": "调节齿板",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.6 编号10\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k88",
+   "label": "回位弹簧",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.6 编号13、32\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k89",
+   "label": "支撑板",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.6 编号14、22\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k90",
+   "label": "拉力弹簧",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.6 编号15\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k91",
+   "label": "稳定销",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.6 编号17、19\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k92",
+   "label": "内六角螺钉",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.6 编号18\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k93",
+   "label": "排气螺钉及防尘冒",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.6 编号20；图注原文作“防尘冒”，按印刷保留\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k94",
+   "label": "弹性垫片",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.6 编号25\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k95",
+   "label": "后制动蹄",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.6 编号26\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k96",
+   "label": "稳定弹簧",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.6 编号27、35\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k97",
+   "label": "稳定弹簧座",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.6 编号28、36\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k98",
+   "label": "楔形调节块",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.6 编号33\"}"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k99",
+   "label": "楔形调节块拉力弹簧",
+   "kind": "component",
+   "applicability": null,
+   "attributes_json": "{\"note\": \"图2.6 编号34\"}"
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0001",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k01",
+   "predicate": "performs_function",
+   "object_id": null,
+   "value": "汽车停驶后防止汽车滑溜",
+   "statement": "教材给出驻车制动器的功用之一：汽车停驶后防止汽车滑溜。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "汽车停驶后"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0002",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k01",
+   "predicate": "performs_function",
+   "object_id": null,
+   "value": "便于在坡道上起步",
+   "statement": "教材给出驻车制动器的功用之一：便于在坡道上起步。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0003",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k01",
+   "predicate": "performs_function",
+   "object_id": null,
+   "value": "行车制动器失效后临时使用",
+   "statement": "教材给出驻车制动器的功用之一：行车制动器失效后临时使用驻车制动器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "行车制动器失效后"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0004",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k01",
+   "predicate": "performs_function",
+   "object_id": null,
+   "value": "配合行车制动器进行紧急制动",
+   "statement": "教材给出驻车制动器的功用之一：行车制动器失效后配合行车制动器进行紧急制动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "行车制动器失效后"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0005",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k01",
+   "predicate": "has_variant",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k02",
+   "value": null,
+   "statement": "驻车制动器按安装位置可分为两种，中央制动器是其中之一。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "按安装位置分类"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0006",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k01",
+   "predicate": "has_variant",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k03",
+   "value": null,
+   "statement": "驻车制动器按安装位置可分为两种，车轮制动器是其中之一。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "按安装位置分类"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0007",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k02",
+   "predicate": "installed_at",
+   "object_id": null,
+   "value": "变速器或分动器的后面",
+   "statement": "按安装位置分类时，中央制动器安装在变速器或分动器的后面。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0008",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k02",
+   "predicate": "acts_on",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k04",
+   "value": "制动力矩作用在传动轴上",
+   "statement": "中央制动器的制动力矩作用在传动轴上。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0009",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k03",
+   "predicate": "shares_brake_assembly_with",
+   "object_id": null,
+   "value": "车轮制动器",
+   "statement": "按安装位置分类时，作为驻车制动器类型之一的车轮制动器与车轮制动器共用同一个制动器总成。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "共用总成的另一方书内未另起名称，按正文原词记为字面值，未建实体",
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0010",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k03",
+   "predicate": "has_independent_actuation_from",
+   "object_id": null,
+   "value": "车轮制动器",
+   "statement": "作为驻车制动器类型之一的车轮制动器与共用车轮制动器之间，传动机构相互独立。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "传动机构相互独立的另一方书内未另起名称，按正文原词记为字面值，未建实体",
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0011",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k01",
+   "predicate": "has_variant",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k05",
+   "value": null,
+   "statement": "驻车制动器按制动器结构特点分为四类，鼓式驻车制动器是其中之一。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "按制动器结构特点分类"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0012",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k01",
+   "predicate": "has_variant",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k06",
+   "value": null,
+   "statement": "驻车制动器按制动器结构特点分为四类，盘式驻车制动器是其中之一。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "按制动器结构特点分类"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0013",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k01",
+   "predicate": "has_variant",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k07",
+   "value": null,
+   "statement": "驻车制动器按制动器结构特点分为四类，带式驻车制动器是其中之一。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "按制动器结构特点分类"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0014",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k01",
+   "predicate": "has_variant",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k08",
+   "value": null,
+   "statement": "驻车制动器按制动器结构特点分为四类，弹簧式驻车制动器是其中之一。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "按制动器结构特点分类"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0015",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k05",
+   "predicate": "can_adopt",
+   "object_id": null,
+   "value": "高制动效能的自动增力式制动器",
+   "statement": "教材指出鼓式（驻车）制动器可采用制动效能高的自动增力式制动器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "正文该句主语作“鼓式制动器”，按上下文（承接驻车制动器按结构特点的分类）理解为鼓式驻车制动器",
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0016",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k05",
+   "predicate": "has_property",
+   "object_id": null,
+   "value": "外廓尺寸小",
+   "statement": "教材列出鼓式（驻车）制动器得到广泛应用的原因之一：外廓尺寸小。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "正文该句主语作“鼓式制动器”，按上下文（承接驻车制动器按结构特点的分类）理解为鼓式驻车制动器",
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0017",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k05",
+   "predicate": "has_property",
+   "object_id": null,
+   "value": "易于调整",
+   "statement": "教材列出鼓式（驻车）制动器得到广泛应用的原因之一：易于调整。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "正文该句主语作“鼓式制动器”，按上下文（承接驻车制动器按结构特点的分类）理解为鼓式驻车制动器",
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0018",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k05",
+   "predicate": "has_property",
+   "object_id": null,
+   "value": "防泥沙性能好",
+   "statement": "教材列出鼓式（驻车）制动器得到广泛应用的原因之一：防泥沙性能好。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "正文该句主语作“鼓式制动器”，按上下文（承接驻车制动器按结构特点的分类）理解为鼓式驻车制动器",
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0019",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k05",
+   "predicate": "has_property",
+   "object_id": null,
+   "value": "停车后没有制动热负荷",
+   "statement": "教材列出鼓式（驻车）制动器得到广泛应用的原因之一：停车后没有制动热负荷。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "正文该句主语作“鼓式制动器”，按上下文（承接驻车制动器按结构特点的分类）理解为鼓式驻车制动器",
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0020",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k05",
+   "predicate": "application_status",
+   "object_id": null,
+   "value": "得到广泛应用",
+   "statement": "基于教材所列各项原因，鼓式（驻车）制动器得到广泛应用。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "书中所列原因：可采用高制动效能的自动增力式制动器、外廓尺寸小、易于调整、防泥沙性能好、停车后没有制动热负荷"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "正文该句主语作“鼓式制动器”，按上下文（承接驻车制动器按结构特点的分类）理解为鼓式驻车制动器",
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0021",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k09",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k10",
+   "value": "图2.1",
+   "statement": "图2.1示出一自增力式中央制动器及其机械式传动机构，即自增力式中央制动器配有机械式传动机构。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0022",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k09",
+   "predicate": "is_a",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k02",
+   "value": null,
+   "statement": "自增力式中央制动器属于中央制动器。",
+   "source_kind": "MODEL_INFERENCE",
+   "evidence_ids": [],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书内未明文写出该从属关系，依据其名称及所在小节“二、中央制动器”推断；“2）分类”未列此类，未经独立审核"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0023",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k09",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k11",
+   "value": "图2.1 编号1",
+   "statement": "图2.1（自增力式中央制动器及其机械传动机构）中，编号1的零件是手柄弹簧。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0024",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k09",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k12",
+   "value": "图2.1 编号2",
+   "statement": "图2.1（自增力式中央制动器及其机械传动机构）中，编号2的零件是操纵杆。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0025",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k09",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k13",
+   "value": "图2.1 编号3",
+   "statement": "图2.1（自增力式中央制动器及其机械传动机构）中，编号3的零件是齿板。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0026",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k09",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k14",
+   "value": "图2.1 编号4",
+   "statement": "图2.1（自增力式中央制动器及其机械传动机构）中，编号4的零件是棘爪。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0027",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k09",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k15",
+   "value": "图2.1 编号5",
+   "statement": "图2.1（自增力式中央制动器及其机械传动机构）中，编号5的零件是传动杆。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0028",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k09",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k16",
+   "value": "图2.1 编号6",
+   "statement": "图2.1（自增力式中央制动器及其机械传动机构）中，编号6的零件是摇臂。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0029",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k09",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k17",
+   "value": "图2.1 编号7",
+   "statement": "图2.1（自增力式中央制动器及其机械传动机构）中，编号7的零件是调整螺母。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0030",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k09",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k18",
+   "value": "图2.1 编号8",
+   "statement": "图2.1（自增力式中央制动器及其机械传动机构）中，编号8的零件是凸轮拉臂。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0031",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k09",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k19",
+   "value": "图2.1 编号9",
+   "statement": "图2.1（自增力式中央制动器及其机械传动机构）中，编号9的零件是凸轮。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0032",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k09",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k20",
+   "value": "图2.1 编号10",
+   "statement": "图2.1（自增力式中央制动器及其机械传动机构）中，编号10的零件是调整杆。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0033",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k09",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k21",
+   "value": "图2.1 编号11",
+   "statement": "图2.1（自增力式中央制动器及其机械传动机构）中，编号11的零件是弹簧。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0034",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k09",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k22",
+   "value": "图2.1 编号12",
+   "statement": "图2.1（自增力式中央制动器及其机械传动机构）中，编号12的零件是调整螺栓。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0035",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k09",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k23",
+   "value": "图2.1 编号13",
+   "statement": "图2.1（自增力式中央制动器及其机械传动机构）中，编号13的零件是调整螺套。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0036",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k13",
+   "predicate": "located_at",
+   "object_id": null,
+   "value": "操纵杆下端",
+   "statement": "图2.1中，齿板画在操纵杆的下端。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0037",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k14",
+   "predicate": "located_at",
+   "object_id": null,
+   "value": "操纵杆下端（齿板处）",
+   "statement": "图2.1中，棘爪画在操纵杆下端的齿板处。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0038",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k18",
+   "predicate": "located_at",
+   "object_id": null,
+   "value": "制动器顶部",
+   "statement": "图2.1中，凸轮拉臂位于制动器的顶部。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0039",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k19",
+   "predicate": "located_at",
+   "object_id": null,
+   "value": "制动器顶部（凸轮拉臂处）",
+   "statement": "图2.1中，凸轮位于制动器顶部凸轮拉臂处。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0040",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k02",
+   "predicate": "performs_function",
+   "object_id": null,
+   "value": "停车后防止溜坡",
+   "statement": "中央制动器的功用之一：停车后防止溜坡。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "“1）功用”紧接图2.1自增力式中央制动器之后、位于“二、中央制动器”标题下，主语按小节标题理解为中央制动器",
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0041",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k02",
+   "predicate": "performs_function",
+   "object_id": null,
+   "value": "坡道起步",
+   "statement": "中央制动器的功用之一：坡道起步。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "“1）功用”紧接图2.1自增力式中央制动器之后、位于“二、中央制动器”标题下，主语按小节标题理解为中央制动器",
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0042",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k02",
+   "predicate": "performs_function",
+   "object_id": null,
+   "value": "紧急制动",
+   "statement": "中央制动器的功用之一：紧急制动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "“1）功用”紧接图2.1自增力式中央制动器之后、位于“二、中央制动器”标题下，主语按小节标题理解为中央制动器",
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0043",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k02",
+   "predicate": "has_variant",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k24",
+   "value": "如图2.2所示",
+   "statement": "中央制动器分类中的第一类是蹄鼓式中央制动器，如图2.2所示。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "分类条目列于“二、中央制动器”标题下的“2）分类”",
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0044",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k24",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k25",
+   "value": "图2.2 图内标注",
+   "statement": "图2.2所示的蹄鼓式中央制动器照片上标有平头销。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 一汽奥迪100轿车"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "图题作“蹄鼓式中央制动器”，图内下方标注为“一汽奥迪100轿车后轮制动”，二者所指是否一致书内未说明"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0045",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k24",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k26",
+   "value": "图2.2 图内标注",
+   "statement": "图2.2所示的蹄鼓式中央制动器照片上标有驻车制动推杆。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 一汽奥迪100轿车"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "图题作“蹄鼓式中央制动器”，图内下方标注为“一汽奥迪100轿车后轮制动”，二者所指是否一致书内未说明"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0046",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k24",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k27",
+   "value": "图2.2 图内标注",
+   "statement": "图2.2所示的蹄鼓式中央制动器照片上标有驻车制动杠杆。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 一汽奥迪100轿车"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "图题作“蹄鼓式中央制动器”，图内下方标注为“一汽奥迪100轿车后轮制动”，二者所指是否一致书内未说明"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0047",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k28",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "顺时针转动制动手柄一定角度，使棘齿条与棘爪脱开啮合",
+   "statement": "解除制动的操作步骤之一：把制动手柄顺时针转过一个角度，让棘齿条与棘爪不再啮合。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材示例作业步骤（车型相关）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0048",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k28",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "棘爪仅压在棘齿拉杆光滑的圆柱面上",
+   "statement": "解除制动的操作步骤之一：转动手柄后，棘爪只是压在棘齿拉杆光滑的圆柱面上。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材示例作业步骤（车型相关）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0049",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k28",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "把制动手柄推回不制动位置",
+   "statement": "解除制动的操作步骤之一：随后把制动手柄推回到不制动的位置。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材示例作业步骤（车型相关）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0050",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k28",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "转回一定角度，为下次制动做准备",
+   "statement": "解除制动的操作步骤之一：最后再转回一定的角度，以便下次制动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材示例作业步骤（车型相关）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0051",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k24",
+   "predicate": "has_release_operation",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k28",
+   "value": null,
+   "statement": "pdf 第21页图2.2图题之后的一段解除制动操作说明，按其在版面中的位置归入蹄鼓式中央制动器条目。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "该段主语未明示；所述棘齿条、棘爪、棘齿拉杆未在图2.2中标注，所属具体结构书内未说明",
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0052",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k02",
+   "predicate": "has_variant",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k29",
+   "value": null,
+   "statement": "中央制动器分类中的第二类是凸轮张开鼓式中央制动器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "分类条目列于“二、中央制动器”标题下的“2）分类”",
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0053",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k30",
+   "predicate": "is_example_of",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k29",
+   "value": "图2.3",
+   "statement": "图2.3所示的东风EQ1090E型汽车凸轮张开鼓式中央制动器是凸轮张开鼓式中央制动器的一个实例。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0054",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k30",
+   "predicate": "structure_similar_to",
+   "object_id": null,
+   "value": "凸轮张开的车轮制动器（基本相同）",
+   "statement": "东风EQ1090E型汽车凸轮张开鼓式中央制动器在结构上与凸轮张开的车轮制动器差别不大（教材称“基本相同”）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0055",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k30",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k31",
+   "value": "图2.3 编号1",
+   "statement": "图2.3（东风EQ1090E型汽车凸轮张开鼓式中央制动器）中，编号1的零件是按钮。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0056",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k30",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k32",
+   "value": "图2.3 编号2",
+   "statement": "图2.3（东风EQ1090E型汽车凸轮张开鼓式中央制动器）中，编号2的零件是拉杆弹簧。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0057",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k30",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k33",
+   "value": "图2.3 编号3",
+   "statement": "图2.3（东风EQ1090E型汽车凸轮张开鼓式中央制动器）中，编号3的零件是制动杆。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0058",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k30",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k34",
+   "value": "图2.3 编号4",
+   "statement": "图2.3（东风EQ1090E型汽车凸轮张开鼓式中央制动器）中，编号4的零件是齿扇。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0059",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k30",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k35",
+   "value": "图2.3 编号5",
+   "statement": "图2.3（东风EQ1090E型汽车凸轮张开鼓式中央制动器）中，编号5的零件是锁止棘爪。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0060",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k30",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k15",
+   "value": "图2.3 编号6",
+   "statement": "图2.3（东风EQ1090E型汽车凸轮张开鼓式中央制动器）中，编号6的零件是传动杆。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0061",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k30",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k16",
+   "value": "图2.3 编号7",
+   "statement": "图2.3（东风EQ1090E型汽车凸轮张开鼓式中央制动器）中，编号7的零件是摇臂。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0062",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k30",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k36",
+   "value": "图2.3 编号8",
+   "statement": "图2.3（东风EQ1090E型汽车凸轮张开鼓式中央制动器）中，编号8的零件是偏心支撑销孔。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0063",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k30",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k37",
+   "value": "图2.3 编号9",
+   "statement": "图2.3（东风EQ1090E型汽车凸轮张开鼓式中央制动器）中，编号9的零件是制动蹄。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0064",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k30",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k38",
+   "value": "图2.3 编号10",
+   "statement": "图2.3（东风EQ1090E型汽车凸轮张开鼓式中央制动器）中，编号10的零件是滚轮。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0065",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k30",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k39",
+   "value": "图2.3 编号11",
+   "statement": "图2.3（东风EQ1090E型汽车凸轮张开鼓式中央制动器）中，编号11的零件是制动凸轮轴。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0066",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k30",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k17",
+   "value": "图2.3 编号12",
+   "statement": "图2.3（东风EQ1090E型汽车凸轮张开鼓式中央制动器）中，编号12的零件是调整螺母。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0067",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k30",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k40",
+   "value": "图2.3 编号13",
+   "statement": "图2.3（东风EQ1090E型汽车凸轮张开鼓式中央制动器）中，编号13的零件是拉杆。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0068",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k30",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k41",
+   "value": "图2.3 编号14",
+   "statement": "图2.3（东风EQ1090E型汽车凸轮张开鼓式中央制动器）中，编号14的零件是摆臂。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0069",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k30",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k42",
+   "value": "图2.3 编号15",
+   "statement": "图2.3（东风EQ1090E型汽车凸轮张开鼓式中央制动器）中，编号15的零件是压紧弹簧。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "编号15的引线落在凸轮轴外端花键毂处，其左侧同轴线画有端视的螺旋弹簧，引线所指的确切元件未能确认"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0070",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k32",
+   "predicate": "located_at",
+   "object_id": null,
+   "value": "制动杆上部的杆体内",
+   "statement": "图2.3中，拉杆弹簧画在制动杆上部的杆体内。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0071",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k34",
+   "predicate": "located_at",
+   "object_id": null,
+   "value": "制动杆下端",
+   "statement": "图2.3中，齿扇画在制动杆的下端。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0072",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k35",
+   "predicate": "located_at",
+   "object_id": null,
+   "value": "制动杆下端（齿扇处）",
+   "statement": "图2.3中，锁止棘爪画在制动杆下端的齿扇处。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0073",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k36",
+   "predicate": "located_at",
+   "object_id": null,
+   "value": "制动蹄下端",
+   "statement": "图2.3中，偏心支撑销孔位于制动蹄的下端。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0074",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k43",
+   "predicate": "fixed_to",
+   "object_id": null,
+   "value": "变速器第二轴轴承盖（通过底板支座用螺栓固定）",
+   "statement": "东风EQ1090E型汽车凸轮张开鼓式中央制动器的制动底板经底板支座用螺栓固定到变速器第二轴轴承盖上。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "该段所述零件编号与图2.3图注一致，主语按上下文为图2.3所示东风EQ1090E型汽车凸轮张开鼓式中央制动器"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0075",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k44",
+   "predicate": "fixed_to",
+   "object_id": null,
+   "value": "变速器第二轴后端的凸缘盘（通过螺栓紧固在一起）",
+   "statement": "该制动器的制动鼓用螺栓紧固在变速器第二轴后端的凸缘盘上。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e6",
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "该段所述零件编号与图2.3图注一致，主语按上下文为图2.3所示东风EQ1090E型汽车凸轮张开鼓式中央制动器"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0076",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k37",
+   "predicate": "lower_end_loosely_fitted_on",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k45",
+   "value": "松套在偏心支撑销上",
+   "statement": "该制动器两个制动蹄的下端松套在偏心支撑销上。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "该段所述零件编号与图2.3图注一致，主语按上下文为图2.3所示东风EQ1090E型汽车凸轮张开鼓式中央制动器"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0077",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k45",
+   "predicate": "fixed_to",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k43",
+   "value": "固定于制动底板",
+   "statement": "偏心支撑销装在制动底板上。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "该段所述零件编号与图2.3图注一致，主语按上下文为图2.3所示东风EQ1090E型汽车凸轮张开鼓式中央制动器"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0078",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k37",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k38",
+   "value": "制动蹄上端",
+   "statement": "该制动器的制动蹄上端装有滚轮。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "该段所述零件编号与图2.3图注一致，主语按上下文为图2.3所示东风EQ1090E型汽车凸轮张开鼓式中央制动器"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0079",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k39",
+   "predicate": "supported_by",
+   "object_id": null,
+   "value": "支座",
+   "statement": "该制动器的制动凸轮轴由支座承托。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "该段所述零件编号与图2.3图注一致，主语按上下文为图2.3所示东风EQ1090E型汽车凸轮张开鼓式中央制动器"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0080",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k39",
+   "predicate": "supported_on",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k43",
+   "value": "制动底板上部",
+   "statement": "制动凸轮轴由支座承托在制动底板的上部。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "该段所述零件编号与图2.3图注一致，主语按上下文为图2.3所示东风EQ1090E型汽车凸轮张开鼓式中央制动器"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0081",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k39",
+   "predicate": "connected_to",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k41",
+   "value": "外端以细花键接摆臂的一端",
+   "statement": "制动凸轮轴的外端以细花键同摆臂的一端相连。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "该段所述零件编号与图2.3图注一致，主语按上下文为图2.3所示东风EQ1090E型汽车凸轮张开鼓式中央制动器"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0082",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k41",
+   "predicate": "connected_to",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k40",
+   "value": "摆臂的另一端",
+   "statement": "摆臂的另一端接到拉杆上。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "该段所述零件编号与图2.3图注一致，主语按上下文为图2.3所示东风EQ1090E型汽车凸轮张开鼓式中央制动器"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0083",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k40",
+   "predicate": "passes_through",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k42",
+   "value": null,
+   "statement": "拉杆从压紧弹簧中穿过。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "该段所述零件编号与图2.3图注一致，主语按上下文为图2.3所示东风EQ1090E型汽车凸轮张开鼓式中央制动器",
+    "图2.3中编号15的引线落在凸轮轴外端花键毂处，拉杆上未画出弹簧，弹簧所处位置图文未能对应"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0084",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k46",
+   "predicate": "requires_precondition",
+   "object_id": null,
+   "value": "将驻车制动杆3置于不制动位置",
+   "statement": "调整该制动器间隙前，须先将驻车制动杆3（图注称制动杆）置于不制动位置。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材示例作业步骤（车型相关）",
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "书未给出间隙与自由行程的具体数值"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0085",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k17",
+   "predicate": "located_on",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k40",
+   "value": "拉杆13上的调整螺母12",
+   "statement": "调整螺母12装在拉杆13上。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0086",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k17",
+   "predicate": "adjusts",
+   "object_id": null,
+   "value": "旋进时制动器间隙和自由行程减小（凸轮的原始位置随之改变）",
+   "statement": "把拉杆13上的调整螺母12旋进，凸轮的原始位置随之改变，制动器间隙和自由行程随之减小。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材示例作业步骤（车型相关）",
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "书未给出间隙与自由行程的具体数值",
+    "书未给出调整螺母的力矩"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0087",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k17",
+   "predicate": "adjusts",
+   "object_id": null,
+   "value": "反之则增大",
+   "statement": "反方向操作（与旋进相反）时，制动器间隙和自由行程增大。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材示例作业步骤（车型相关）",
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "书未给出间隙与自由行程的具体数值",
+    "书未给出调整螺母的力矩"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0088",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k46",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "拆下摆臂14并错开一个或数个花键齿，装回后再用调整螺母12调整",
+   "statement": "如果这样仍调不到需要的间隙，就要拆下摆臂14，把花键齿错开一个或数个，装回后再用调整螺母12调整。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材示例作业步骤（车型相关）",
+    "旋调整螺母后仍不能调整到需要的间隙",
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "书未给出“需要的间隙”的具体数值"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0089",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k46",
+   "predicate": "requires_safety_constraint",
+   "object_id": null,
+   "value": "不得松动驻车制动蹄偏心支撑销的锁紧螺母，也不得改变支撑销的位置",
+   "statement": "用调整螺母进行调整时，驻车制动蹄偏心支撑销的锁紧螺母不得松动，支撑销的位置也不得改动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材示例作业步骤（车型相关）",
+    "利用调整螺母进行调整时",
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0090",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k46",
+   "predicate": "violation_risk",
+   "object_id": null,
+   "value": "摩擦片与制动鼓之间良好的贴合状态可能被破坏",
+   "statement": "一旦松动了偏心支撑销的锁紧螺母并移动了支撑销，摩擦片与制动鼓之间原本良好的贴合状态就有可能被破坏。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材示例作业步骤（车型相关）",
+    "松动了偏心支撑销的锁紧螺母并改变了支撑销的位置",
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0091",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k46",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "改变偏心支撑销的位置",
+   "statement": "只有在需要进行全面调整时，才允许改动偏心支撑销的位置。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材示例作业步骤（车型相关）",
+    "当需要进行全面调整时",
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "书内未界定“全面调整”的具体做法"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0092",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k30",
+   "predicate": "has_adjustment_procedure",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k46",
+   "value": null,
+   "statement": "pdf 第22页的制动器间隙调整步骤针对图2.3所示东风EQ1090E型汽车凸轮张开鼓式中央制动器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风EQ1090E型汽车"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "该段所述零件编号与图2.3图注一致，主语按上下文为图2.3所示东风EQ1090E型汽车凸轮张开鼓式中央制动器"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0093",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k02",
+   "predicate": "has_variant",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k47",
+   "value": null,
+   "statement": "中央制动器分类中的第三类是强力弹簧驻车制动器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "该条目未冠以“中央制动器”，按标题层级列于“二、中央制动器”下的“2）分类”之中，是否属于中央制动器书内未明示",
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0094",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k47",
+   "predicate": "uses_actuation",
+   "object_id": null,
+   "value": "气压操纵",
+   "statement": "强力弹簧驻车制动器以压缩空气作为操纵手段（气压操纵）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0095",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k48",
+   "predicate": "composed_of",
+   "object_id": null,
+   "value": "制动气室和后轮行车制动气室",
+   "statement": "组合式制动气室是把制动气室和后轮行车制动气室合在一起构成的。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "“制动气室”与后文“驻车制动气室25”是否同名异称，书内未说明",
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0096",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k47",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k48",
+   "value": null,
+   "statement": "强力弹簧驻车制动器构成一个组合式制动气室。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0097",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k47",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "value": "图2.4（驻车制动时）；工作原理见图2.5",
+   "statement": "图2.4画出的是强力弹簧驻车制动器在驻车制动状态下的制动气室总成，其工作原理由图2.5表示。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0098",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k50",
+   "predicate": "separated_from",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k51",
+   "value": "由隔板9隔开",
+   "statement": "隔板9把驻车制动气室25与后制动气室22分隔开来。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0099",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k52",
+   "predicate": "connected_to",
+   "object_id": null,
+   "value": "推杆18的外端经连接叉17接制动臂",
+   "statement": "制动器的制动臂接到推杆18的外端，二者之间用连接叉17相连。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0100",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k53",
+   "predicate": "position",
+   "object_id": null,
+   "value": "保持在驻车制动气室的右部",
+   "statement": "在图2.4所示的驻车制动状态下，驻车制动活塞6停在驻车制动气室的右部。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "图2.4所示为驻车制动时"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "原句无主语（书文如此），由何件将活塞保持在右部书内未说明",
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0101",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k54",
+   "predicate": "state",
+   "object_id": null,
+   "value": "被压缩",
+   "statement": "驻车制动状态下，后制动气室活塞回位弹簧14处于被压缩状态。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "图2.4所示为驻车制动时"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0102",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k47",
+   "predicate": "braking_effect",
+   "object_id": null,
+   "value": "制动器产生制动作用",
+   "statement": "驻车制动状态下，制动器起制动作用。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "图2.4所示为驻车制动时"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0103",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k55",
+   "predicate": "threaded_connection_with",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k56",
+   "value": "用螺纹连接在一起",
+   "statement": "螺塞4与驻车制动活塞6的导管之间用螺纹连在一起。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0104",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k56",
+   "predicate": "is_guide_tube_of",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k53",
+   "value": "驻车制动活塞6的导管",
+   "statement": "导管从属于驻车制动活塞6（正文称其为活塞的导管）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0105",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k57",
+   "predicate": "used_for",
+   "object_id": null,
+   "value": "拧出后推杆11和18回到左端位置，制动放松",
+   "statement": "把传力螺杆3拧出，推杆11和18就会回到左端位置，制动随之放松。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材示例作业步骤（车型相关）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "书未给出拧出量或力矩",
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0106",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k58",
+   "predicate": "communicates_air_to",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k53",
+   "value": "空气经滤网2与活塞的左腔相通",
+   "statement": "空气经滤网2通到驻车制动活塞6的左腔。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0107",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k58",
+   "predicate": "ensures",
+   "object_id": null,
+   "value": "使油浸毡圈7和橡胶密封圈8能正常工作",
+   "statement": "空气经滤网通到驻车制动活塞左腔，为的是让油浸毡圈7和橡胶密封圈8能正常工作。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "“以保证”的主语是空气经滤网与活塞左腔相通这一通气关系，本条以滤网为主体登记",
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0108",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k51",
+   "predicate": "controlled_by",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k59",
+   "value": null,
+   "statement": "后制动气室22受行车制动控制阀控制。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0109",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k50",
+   "predicate": "controlled_by",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k60",
+   "value": null,
+   "statement": "驻车制动气室25受驻车制动操纵阀控制。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0110",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k61",
+   "predicate": "state",
+   "object_id": null,
+   "value": "被压缩",
+   "statement": "不制动时，腰鼓形制动弹簧5被压缩空气压住，处于压缩状态。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "不制动时",
+    "压缩空气经A口充入驻车制动气室"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0111",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k62",
+   "predicate": "admits_air_to",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k50",
+   "value": "不制动时充入压缩空气",
+   "statement": "不制动时，压缩空气从A口进入驻车制动气室。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "不制动时"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0112",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k53",
+   "predicate": "position",
+   "object_id": null,
+   "value": "被推到左端不制动位置",
+   "statement": "不制动时，驻车制动活塞6被推到左端，处于不制动位置。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "不制动时"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "正文称不制动状态“如图2.4所示”，而图2.4图题标注“驻车制动时”、图2.5图题为“不制动时”，书内指图不一致",
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0113",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k63",
+   "predicate": "position",
+   "object_id": null,
+   "value": "靠后制动气室回位弹簧14的作用处于不制动位置",
+   "statement": "不制动时，后制动活塞21靠后制动气室回位弹簧14的作用停在不制动位置。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "不制动时"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "正文称不制动状态“如图2.4所示”，而图2.4图题标注“驻车制动时”、图2.5图题为“不制动时”，书内指图不一致",
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0114",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k64",
+   "value": "图2.4 编号1",
+   "statement": "图2.4（强力弹簧驻车制动器的制动气室总成）中，编号1的零件是防尘罩。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0115",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k58",
+   "value": "图2.4 编号2",
+   "statement": "图2.4（强力弹簧驻车制动器的制动气室总成）中，编号2的零件是滤网。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0116",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k57",
+   "value": "图2.4 编号3",
+   "statement": "图2.4（强力弹簧驻车制动器的制动气室总成）中，编号3的零件是传力螺杆。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0117",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k55",
+   "value": "图2.4 编号4",
+   "statement": "图2.4（强力弹簧驻车制动器的制动气室总成）中，编号4的零件是螺塞。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0118",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k61",
+   "value": "图2.4 编号5",
+   "statement": "图2.4（强力弹簧驻车制动器的制动气室总成）中，编号5的零件是腰鼓形制动弹簧。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0119",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k53",
+   "value": "图2.4 编号6",
+   "statement": "图2.4（强力弹簧驻车制动器的制动气室总成）中，编号6的零件是驻车制动活塞。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0120",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k65",
+   "value": "图2.4 编号7",
+   "statement": "图2.4（强力弹簧驻车制动器的制动气室总成）中，编号7的零件是油浸毡圈。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0121",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k66",
+   "value": "图2.4 编号8",
+   "statement": "图2.4（强力弹簧驻车制动器的制动气室总成）中，编号8的零件是橡胶密封圈。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0122",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k67",
+   "value": "图2.4 编号9",
+   "statement": "图2.4（强力弹簧驻车制动器的制动气室总成）中，编号9的零件是隔板。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0123",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k68",
+   "value": "图2.4 编号10、23",
+   "statement": "图2.4（强力弹簧驻车制动器的制动气室总成）中，编号10、23的零件是密封圈。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0124",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k52",
+   "value": "图2.4 编号11、18",
+   "statement": "图2.4（强力弹簧驻车制动器的制动气室总成）中，编号11、18的零件是推杆。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0125",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k69",
+   "value": "图2.4 编号12",
+   "statement": "图2.4（强力弹簧驻车制动器的制动气室总成）中，编号12的零件是橡胶密封圈。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0126",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k70",
+   "value": "图2.4 编号13",
+   "statement": "图2.4（强力弹簧驻车制动器的制动气室总成）中，编号13的零件是毡圈。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0127",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k54",
+   "value": "图2.4 编号14",
+   "statement": "图2.4（强力弹簧驻车制动器的制动气室总成）中，编号14的零件是后制动气室活塞回位弹簧。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0128",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k71",
+   "value": "图2.4 编号15",
+   "statement": "图2.4（强力弹簧驻车制动器的制动气室总成）中，编号15的零件是安装螺栓。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0129",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k72",
+   "value": "图2.4 编号16",
+   "statement": "图2.4（强力弹簧驻车制动器的制动气室总成）中，编号16的零件是导管油封。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0130",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k73",
+   "value": "图2.4 编号17",
+   "statement": "图2.4（强力弹簧驻车制动器的制动气室总成）中，编号17的零件是连接叉。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0131",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k56",
+   "value": "图2.4 编号19",
+   "statement": "图2.4（强力弹簧驻车制动器的制动气室总成）中，编号19的零件是导管。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0132",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k74",
+   "value": "图2.4 编号20",
+   "statement": "图2.4（强力弹簧驻车制动器的制动气室总成）中，编号20的零件是推杆座。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0133",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k63",
+   "value": "图2.4 编号21",
+   "statement": "图2.4（强力弹簧驻车制动器的制动气室总成）中，编号21的零件是后制动活塞。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0134",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k51",
+   "value": "图2.4 编号22",
+   "statement": "图2.4（强力弹簧驻车制动器的制动气室总成）中，编号22的零件是后制动气室。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0135",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k75",
+   "value": "图2.4 编号24",
+   "statement": "图2.4（强力弹簧驻车制动器的制动气室总成）中，编号24的零件是内外密封圈总成。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0136",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k50",
+   "value": "图2.4 编号25",
+   "statement": "图2.4（强力弹簧驻车制动器的制动气室总成）中，编号25的零件是驻车制动气室。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0137",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k50",
+   "predicate": "located_at",
+   "object_id": null,
+   "value": "隔板9的左侧",
+   "statement": "图2.4中，驻车制动气室25位于隔板9的左侧。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0138",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k51",
+   "predicate": "located_at",
+   "object_id": null,
+   "value": "隔板9的右侧",
+   "statement": "图2.4中，后制动气室22位于隔板9的右侧，推杆18与连接叉17伸向总成的右端。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0139",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k61",
+   "predicate": "located_at",
+   "object_id": null,
+   "value": "驻车制动活塞6与隔板9之间",
+   "statement": "图2.4中，腰鼓形制动弹簧5位于驻车制动气室内，介于驻车制动活塞6与隔板9之间。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0140",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k73",
+   "predicate": "located_at",
+   "object_id": null,
+   "value": "推杆（编号18）的外端",
+   "statement": "图2.4中，连接叉17位于推杆18的外端。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0141",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k62",
+   "predicate": "connects_to",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k60",
+   "value": null,
+   "statement": "按图2.5的图例，A孔通驻车制动操纵阀。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "仅据图注（图2.5图例文字），未逐线核对；图中左侧阀体未标注名称",
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0142",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k76",
+   "predicate": "connects_to",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k59",
+   "value": null,
+   "statement": "按图2.5的图例，B孔通行车制动控制阀。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "仅据图注（图2.5图例文字），未逐线核对；图中左侧阀体未标注名称",
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0143",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k77",
+   "predicate": "connects_to",
+   "object_id": null,
+   "value": "储气筒",
+   "statement": "按图2.5的图例，C孔通储气筒。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "仅据图注（图2.5图例文字），未逐线核对；图中左侧阀体未标注名称",
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0144",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k62",
+   "predicate": "located_at",
+   "object_id": null,
+   "value": "隔板左侧气室的上方",
+   "statement": "图2.5中，A口画在中间隔板左侧气室的上方，并带有指向该气室的向下箭头。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0145",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k76",
+   "predicate": "located_at",
+   "object_id": null,
+   "value": "隔板右侧气室的上方",
+   "statement": "图2.5中，B口画在中间隔板右侧气室的上方。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0146",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k77",
+   "predicate": "located_at",
+   "object_id": null,
+   "value": "左侧阀体的进口处",
+   "statement": "图2.5中，C口画在左侧阀体的进口处。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0147",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "predicate": "linked_to",
+   "object_id": null,
+   "value": "推杆外端—杠杆—鼓式制动器",
+   "statement": "图2.5中，气室推杆的外端经销轴与一根杠杆相连，杠杆下端接向下方的鼓式制动器。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "图中实线/虚线箭头的含义及上方管路中两条短竖线组成的符号，书内未说明，未登记",
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0148",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k51",
+   "predicate": "is_charged_via",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k76",
+   "value": "经行车制动控制阀自通气孔B充入",
+   "statement": "行车制动时，压缩空气经行车制动控制阀从通气孔B进入后制动气室。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "进行行车制动时",
+    "驾驶员踏下行车制动踏板"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0149",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k53",
+   "predicate": "position",
+   "object_id": null,
+   "value": "处于左端的不制动位置",
+   "statement": "行车制动时，驻车制动活塞仍处于左端的不制动位置。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "进行行车制动时"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0150",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k61",
+   "predicate": "state",
+   "object_id": null,
+   "value": "始终处于伸张状态",
+   "statement": "如果汽车因为气源或气路出现故障而无法向驻车制动气室充气，腰鼓形弹簧就会一直处于伸张状态。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "汽车因气源或气路故障而不能对驻车制动气室充气"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0151",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k53",
+   "predicate": "position",
+   "object_id": null,
+   "value": "处于最右端",
+   "statement": "在气源或气路故障不能充气的情况下，驻车制动活塞6处于最右端。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "汽车因气源或气路故障而不能对驻车制动气室充气"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0152",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k52",
+   "predicate": "position",
+   "object_id": null,
+   "value": "处于最右端（编号11）",
+   "statement": "在气源或气路故障不能充气的情况下，推杆11处于最右端。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "汽车因气源或气路故障而不能对驻车制动气室充气"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0153",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k47",
+   "predicate": "fail_safe_effect",
+   "object_id": null,
+   "value": "保持汽车制动",
+   "statement": "在气源或气路故障不能充气的情况下，汽车一直保持制动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "汽车因气源或气路故障而不能对驻车制动气室充气"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0154",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k47",
+   "predicate": "also_called",
+   "object_id": null,
+   "value": "安全制动或自动紧急制动装置",
+   "statement": "由于上述特性，强力弹簧驻车制动器的这种结构又被叫作安全制动或自动紧急制动装置。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "“这种结构”指代强力弹簧驻车制动器的上述结构",
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0155",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k02",
+   "predicate": "has_variant",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k78",
+   "value": null,
+   "statement": "中央制动器分类中的第四类是带驻车制动机构的鼓式制动器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "该条目未冠以“中央制动器”，按标题层级列于“二、中央制动器”下的“2）分类”之中，是否属于中央制动器书内未明示",
+    "书未指明适用车型"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0156",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "predicate": "is_example_of",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k78",
+   "value": "如图2.6所示",
+   "statement": "教材以图2.6展示上海桑塔纳轿车后轮制动器的结构，并把它放在带驻车制动机构的鼓式制动器条目下。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 上海桑塔纳轿车"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "从属关系依据小节标题“(4)带驻车制动机构的鼓式制动器”与其下首句得出",
+    "正文作“上海桑塔纳轿车”，图2.6图题作“桑塔纳轿车”"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0157",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k80",
+   "value": "图2.6 编号1、37",
+   "statement": "图2.6（桑塔纳轿车的后轮制动器结构）中，编号1、37的零件是前制动蹄。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 上海桑塔纳轿车"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0158",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k81",
+   "value": "图2.6 编号2、21",
+   "statement": "图2.6（桑塔纳轿车的后轮制动器结构）中，编号2、21的零件是制动轮缸。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 上海桑塔纳轿车"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0159",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k82",
+   "value": "图2.6 编号3、30",
+   "statement": "图2.6（桑塔纳轿车的后轮制动器结构）中，编号3、30的零件是外弹簧。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 上海桑塔纳轿车"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "编号3的引线落在装合底板总成内，放大后未能分辨落点；仅编号30的引线经放大核对"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0160",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k83",
+   "value": "图2.6 编号4、29",
+   "statement": "图2.6（桑塔纳轿车的后轮制动器结构）中，编号4、29的零件是内弹簧。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 上海桑塔纳轿车"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "编号4的引线落在装合底板总成内，放大后未能分辨落点；仅编号29的引线经放大核对"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0161",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k25",
+   "value": "图2.6 编号5、23",
+   "statement": "图2.6（桑塔纳轿车的后轮制动器结构）中，编号5、23的零件是平头销。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 上海桑塔纳轿车"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "编号5的引线落在装合底板总成内，放大后未能分辨落点；仅编号23的引线经放大核对"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0162",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k43",
+   "value": "图2.6 编号6、16",
+   "statement": "图2.6（桑塔纳轿车的后轮制动器结构）中，编号6、16的零件是制动底板。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 上海桑塔纳轿车"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0163",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k84",
+   "value": "图2.6 编号7",
+   "statement": "图2.6（桑塔纳轿车的后轮制动器结构）中，编号7的零件是密封堵塞。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 上海桑塔纳轿车"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "仅据图注，未逐线核对"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0164",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k85",
+   "value": "图2.6 编号8",
+   "statement": "图2.6（桑塔纳轿车的后轮制动器结构）中，编号8的零件是铆钉。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 上海桑塔纳轿车"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "仅据图注，未逐线核对"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0165",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k86",
+   "value": "图2.6 编号9",
+   "statement": "图2.6（桑塔纳轿车的后轮制动器结构）中，编号9的零件是制动蹄腹板。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 上海桑塔纳轿车"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "仅据图注，未逐线核对"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0166",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k87",
+   "value": "图2.6 编号10",
+   "statement": "图2.6（桑塔纳轿车的后轮制动器结构）中，编号10的零件是调节齿板。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 上海桑塔纳轿车"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "仅据图注，未逐线核对"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0167",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k26",
+   "value": "图2.6 编号11、31",
+   "statement": "图2.6（桑塔纳轿车的后轮制动器结构）中，编号11、31的零件是驻车制动推杆。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 上海桑塔纳轿车"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "编号11的引线落在装合底板总成内，放大后未能分辨落点；仅编号31的引线经放大核对"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0168",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k27",
+   "value": "图2.6 编号12、24",
+   "statement": "图2.6（桑塔纳轿车的后轮制动器结构）中，编号12、24的零件是驻车制动杠杆。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 上海桑塔纳轿车"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "编号12的引线落在装合底板总成内，放大后未能分辨落点；仅编号24的引线经放大核对"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0169",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k88",
+   "value": "图2.6 编号13、32",
+   "statement": "图2.6（桑塔纳轿车的后轮制动器结构）中，编号13、32的零件是回位弹簧。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 上海桑塔纳轿车"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "编号13的引线落在装合底板总成内，放大后未能分辨落点；仅编号32的引线经放大核对"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0170",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k89",
+   "value": "图2.6 编号14、22",
+   "statement": "图2.6（桑塔纳轿车的后轮制动器结构）中，编号14、22的零件是支撑板。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 上海桑塔纳轿车"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "编号14的引线落在装合底板总成内，放大后未能分辨落点；仅编号22的引线经放大核对"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0171",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k90",
+   "value": "图2.6 编号15",
+   "statement": "图2.6（桑塔纳轿车的后轮制动器结构）中，编号15的零件是拉力弹簧。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 上海桑塔纳轿车"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "仅据图注，未逐线核对"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0172",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k91",
+   "value": "图2.6 编号17、19",
+   "statement": "图2.6（桑塔纳轿车的后轮制动器结构）中，编号17、19的零件是稳定销。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 上海桑塔纳轿车"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0173",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k92",
+   "value": "图2.6 编号18",
+   "statement": "图2.6（桑塔纳轿车的后轮制动器结构）中，编号18的零件是内六角螺钉。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 上海桑塔纳轿车"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0174",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k93",
+   "value": "图2.6 编号20",
+   "statement": "图2.6（桑塔纳轿车的后轮制动器结构）中，编号20的零件是排气螺钉及防尘冒。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 上海桑塔纳轿车"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "图注原文作“防尘冒”（疑为“防尘罩”），按印刷保留"
+   ]
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0175",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k94",
+   "value": "图2.6 编号25",
+   "statement": "图2.6（桑塔纳轿车的后轮制动器结构）中，编号25的零件是弹性垫片。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 上海桑塔纳轿车"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0176",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k95",
+   "value": "图2.6 编号26",
+   "statement": "图2.6（桑塔纳轿车的后轮制动器结构）中，编号26的零件是后制动蹄。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 上海桑塔纳轿车"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0177",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k96",
+   "value": "图2.6 编号27、35",
+   "statement": "图2.6（桑塔纳轿车的后轮制动器结构）中，编号27、35的零件是稳定弹簧。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 上海桑塔纳轿车"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0178",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k97",
+   "value": "图2.6 编号28、36",
+   "statement": "图2.6（桑塔纳轿车的后轮制动器结构）中，编号28、36的零件是稳定弹簧座。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 上海桑塔纳轿车"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0179",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k98",
+   "value": "图2.6 编号33",
+   "statement": "图2.6（桑塔纳轿车的后轮制动器结构）中，编号33的零件是楔形调节块。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 上海桑塔纳轿车"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0180",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "predicate": "has_component",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k99",
+   "value": "图2.6 编号34",
+   "statement": "图2.6（桑塔纳轿车的后轮制动器结构）中，编号34的零件是楔形调节块拉力弹簧。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 上海桑塔纳轿车"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0181",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k93",
+   "predicate": "located_at",
+   "object_id": null,
+   "value": "制动轮缸21上",
+   "statement": "图2.6中，排气螺钉及防尘冒20画在制动轮缸21上。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 上海桑塔纳轿车"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0182",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k25",
+   "predicate": "located_at",
+   "object_id": null,
+   "value": "驻车制动杠杆24的上端处",
+   "statement": "图2.6中，平头销23画在驻车制动杠杆24的上端处。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 上海桑塔纳轿车"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0001",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k01",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k02",
+   "predicate": "has_variant",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0005"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0002",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k01",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k03",
+   "predicate": "has_variant",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0006"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0003",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k02",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k04",
+   "predicate": "acts_on",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0008"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0004",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k01",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k05",
+   "predicate": "has_variant",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0011"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0005",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k01",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k06",
+   "predicate": "has_variant",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0012"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0006",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k01",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k07",
+   "predicate": "has_variant",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0013"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0007",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k01",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k08",
+   "predicate": "has_variant",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0014"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0008",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k09",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k10",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0021"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0009",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k09",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k11",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0023"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0010",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k09",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k12",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0024"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0011",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k09",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k13",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0025"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0012",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k09",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k14",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0026"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0013",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k09",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k15",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0027"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0014",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k09",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k16",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0028"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0015",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k09",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k17",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0029"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0016",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k09",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k18",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0030"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0017",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k09",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k19",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0031"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0018",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k09",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k20",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0032"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0019",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k09",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k21",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0033"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0020",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k09",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k22",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0034"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0021",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k09",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k23",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0035"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0022",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k02",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k24",
+   "predicate": "has_variant",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0043"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0023",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k24",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k25",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0044"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0024",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k24",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k26",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0045"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0025",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k24",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k27",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0046"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0026",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k24",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k28",
+   "predicate": "has_release_operation",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0051"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0027",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k02",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k29",
+   "predicate": "has_variant",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0052"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0028",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k30",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k29",
+   "predicate": "is_example_of",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0053"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0029",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k30",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k31",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0055"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0030",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k30",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k32",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0056"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0031",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k30",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k33",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0057"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0032",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k30",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k34",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0058"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0033",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k30",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k35",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0059"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0034",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k30",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k15",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0060"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0035",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k30",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k16",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0061"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0036",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k30",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k36",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0062"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0037",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k30",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k37",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0063"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0038",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k30",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k38",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0064"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0039",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k30",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k39",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0065"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0040",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k30",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k17",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0066"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0041",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k30",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k40",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0067"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0042",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k30",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k41",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0068"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0043",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k30",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k42",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0069"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0044",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k37",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k45",
+   "predicate": "lower_end_loosely_fitted_on",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0076"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0045",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k45",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k43",
+   "predicate": "fixed_to",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0077"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0046",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k37",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k38",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0078"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0047",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k39",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k43",
+   "predicate": "supported_on",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0080"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0048",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k39",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k41",
+   "predicate": "connected_to",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0081"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0049",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k41",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k40",
+   "predicate": "connected_to",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0082"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0050",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k40",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k42",
+   "predicate": "passes_through",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0083"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0051",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k17",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k40",
+   "predicate": "located_on",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0085"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0052",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k30",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k46",
+   "predicate": "has_adjustment_procedure",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0092"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0053",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k02",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k47",
+   "predicate": "has_variant",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0093"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0054",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k47",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k48",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0096"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0055",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k47",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0097"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0056",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k50",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k51",
+   "predicate": "separated_from",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0098"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0057",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k55",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k56",
+   "predicate": "threaded_connection_with",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0103"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0058",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k56",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k53",
+   "predicate": "is_guide_tube_of",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0104"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0059",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k58",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k53",
+   "predicate": "communicates_air_to",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0106"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0060",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k51",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k59",
+   "predicate": "controlled_by",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0108"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0061",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k50",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k60",
+   "predicate": "controlled_by",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0109"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0062",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k62",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k50",
+   "predicate": "admits_air_to",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0111"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0063",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k64",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0114"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0064",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k58",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0115"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0065",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k57",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0116"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0066",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k55",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0117"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0067",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k61",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0118"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0068",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k53",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0119"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0069",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k65",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0120"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0070",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k66",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0121"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0071",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k67",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0122"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0072",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k68",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0123"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0073",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k52",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0124"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0074",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k69",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0125"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0075",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k70",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0126"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0076",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k54",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0127"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0077",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k71",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0128"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0078",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k72",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0129"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0079",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k73",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0130"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0080",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k56",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0131"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0081",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k74",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0132"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0082",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k63",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0133"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0083",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k51",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0134"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0084",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k75",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0135"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0085",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k49",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k50",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0136"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0086",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k62",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k60",
+   "predicate": "connects_to",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0141"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0087",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k76",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k59",
+   "predicate": "connects_to",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0142"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0088",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k51",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k76",
+   "predicate": "is_charged_via",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0148"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0089",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k02",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k78",
+   "predicate": "has_variant",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0155"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0090",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k78",
+   "predicate": "is_example_of",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0156"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0091",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k80",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0157"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0092",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k81",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0158"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0093",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k82",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0159"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0094",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k83",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0160"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0095",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k25",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0161"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0096",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k43",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0162"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0097",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k84",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0163"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0098",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k85",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0164"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0099",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k86",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0165"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0100",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k87",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0166"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0101",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k26",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0167"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0102",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k27",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0168"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0103",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k88",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0169"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0104",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k89",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0170"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0105",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k90",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0171"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0106",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k91",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0172"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0107",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k92",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0173"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0108",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k93",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0174"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0109",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k94",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0175"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0110",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k95",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0176"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0111",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k96",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0177"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0112",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k97",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0178"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0113",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k98",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0179"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0114",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k79",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k99",
+   "predicate": "has_component",
+   "claim_id": "claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0180"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e1",
+   "source_book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+   "pdf_page_index": 20,
+   "printed_page_label": null,
+   "section_id": "c02s1s2",
+   "asset_id": null,
+   "locator": "MD page:20 + page image p0020_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "概述部分先列出驻车制动的三项用途，再分别按安装位置和按结构特点给出驻车制动器的分类，并说明中央式的安装位置与作用对象、车轮式与车轮制动器共用总成而传动机构各自独立。",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e2",
+   "source_book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+   "pdf_page_index": 20,
+   "printed_page_label": null,
+   "section_id": "c02s1s2",
+   "asset_id": null,
+   "locator": "MD page:20 + page image p0020_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "说明鼓式（驻车）制动器被广泛采用的五条理由：可采用高效能的自动增力结构、外形紧凑、调整方便、抗泥沙、停车后无热负荷。",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e3",
+   "source_book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+   "pdf_page_index": 20,
+   "printed_page_label": null,
+   "section_id": "c02s1s2",
+   "asset_id": null,
+   "locator": "MD page:20 + page image p0020_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "以一幅图引出自增力式中央制动器及其机械传动机构，随后进入“功用”小标题并列出第一项（停车后防溜坡）。",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e4",
+   "source_book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+   "pdf_page_index": 20,
+   "printed_page_label": null,
+   "section_id": "c02s1s2",
+   "asset_id": "c02s1s2-F20-1",
+   "locator": "page image p0020_150dpi 图区 + pilot-crops-300dpi/p0020_crop0_300dpi.png（PDF 点 bbox [172.8, 451.2, 339.4, 600.7]），300dpi 原生分辨率局部放大核对",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图2.1为带编号的分解图：手柄式操纵杆及其下端的齿板、棘爪，经传动杆、摇臂、调整螺母连到制动器顶部的凸轮拉臂与凸轮，另有调整杆组件的局部放大；图下列出编号1至13的零件名称，各引线落点经放大核对。",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e1",
+   "source_book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+   "pdf_page_index": 21,
+   "printed_page_label": "017",
+   "section_id": "c02s1s2",
+   "asset_id": null,
+   "locator": "MD page:21 + page image p0021_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "功用小标题的后两项：坡道起步与紧急制动。",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e2",
+   "source_book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+   "pdf_page_index": 21,
+   "printed_page_label": "017",
+   "section_id": "c02s1s2",
+   "asset_id": null,
+   "locator": "MD page:21 + page image p0021_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "分类小标题下的第一类为蹄鼓式中央制动器并指向图2.2，其后一段描述解除制动的手法：先转动手柄使棘齿与棘爪脱开，再把手柄推回并转回一定角度。",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e3",
+   "source_book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+   "pdf_page_index": 21,
+   "printed_page_label": "017",
+   "section_id": "c02s1s2",
+   "asset_id": null,
+   "locator": "MD page:21 + page image p0021_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "分类第二类为凸轮张开鼓式中央制动器，以东风EQ1090E型汽车为例（图2.3），并指出其结构与凸轮张开式车轮制动器基本一致。",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e4",
+   "source_book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+   "pdf_page_index": 21,
+   "printed_page_label": "017",
+   "section_id": "c02s1s2",
+   "asset_id": "c02s1s2-F21-1",
+   "locator": "page image p0021_150dpi 图区 + pilot-crops-300dpi/p0021_crop0_300dpi.png（PDF 点 bbox [147.4, 125.5, 349.2, 276.0]），300dpi 原生分辨率局部放大核对",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图2.2为一张从制动蹄一侧拍摄的鼓式制动器照片，图中用文字框标出平头销、驻车制动推杆和驻车制动杠杆三处，照片下方另有一行车型标注（一汽奥迪100轿车后轮制动）。",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e5",
+   "source_book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+   "pdf_page_index": 21,
+   "printed_page_label": "017",
+   "section_id": "c02s1s2",
+   "asset_id": "c02s1s2-F21-2",
+   "locator": "page image p0021_150dpi 图区 + pilot-crops-300dpi/p0021_crop0_300dpi.png（PDF 点 bbox [105.4, 413.5, 391.4, 600.5]），300dpi 原生分辨率局部放大核对",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图2.3为带编号的结构简图：手柄式制动杆（顶部按钮、杆内弹簧、杆下端齿扇与锁止棘爪）经传动杆和摇臂连到拉杆、摆臂与凸轮轴，右侧为带滚轮的制动蹄与偏心支撑销孔；编号1至15的引线落点经放大核对，其中编号15所指元件存疑。",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p21:e6",
+   "source_book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+   "pdf_page_index": 21,
+   "printed_page_label": "017",
+   "section_id": "c02s1s2",
+   "asset_id": null,
+   "locator": "MD page:21 + page image p0021_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "页末一句交代该中央制动器制动底板的固定对象，以及制动鼓经螺栓与变速器第二轴凸缘盘相连（句子跨到下一页）。",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e1",
+   "source_book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+   "pdf_page_index": 22,
+   "printed_page_label": "018",
+   "section_id": "c02s1s2",
+   "asset_id": null,
+   "locator": "MD page:22 + page image p0022_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "承接上页，说明制动鼓与变速器第二轴凸缘盘的连接、两制动蹄下端在偏心支撑销上的松套安装与上端滚轮，以及凸轮轴的支承方式和它与摆臂、拉杆、压紧弹簧的连接关系。",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e2",
+   "source_book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+   "pdf_page_index": 22,
+   "printed_page_label": "018",
+   "section_id": "c02s1s2",
+   "asset_id": null,
+   "locator": "MD page:22 + page image p0022_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "一段间隙调整作业说明：先把制动杆放到不制动位置，用拉杆上的调整螺母改变凸轮原始位置来减小或增大间隙与自由行程，不够时拆下摆臂错开花键齿再调，并强调不得松动支撑销锁紧螺母，只有全面调整时才允许移动支撑销。",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e3",
+   "source_book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+   "pdf_page_index": 22,
+   "printed_page_label": "018",
+   "section_id": "c02s1s2",
+   "asset_id": null,
+   "locator": "MD page:22 + page image p0022_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "分类第三类为强力弹簧驻车制动器：靠压缩空气操纵，其气室与后轮行车制动气室合成一体；图2.4给出驻车制动状态下的气室总成，工作原理见图2.5。",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e4",
+   "source_book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+   "pdf_page_index": 22,
+   "printed_page_label": "018",
+   "section_id": "c02s1s2",
+   "asset_id": null,
+   "locator": "MD page:22 + page image p0022_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "说明气室总成的结构关系：两气室被隔板分开，推杆外端经连接叉接制动臂，驻车制动时活塞位置与回位弹簧受压状态，螺塞与导管的螺纹连接及拧出传力螺杆可放松制动，经滤网通气以保护密封件，以及两气室分别受哪个阀控制。",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e5",
+   "source_book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+   "pdf_page_index": 22,
+   "printed_page_label": "018",
+   "section_id": "c02s1s2",
+   "asset_id": null,
+   "locator": "MD page:22 + page image p0022_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "说明不制动状态：A口进入的压缩空气把腰鼓形弹簧压紧，驻车制动活塞与后制动活塞均回到不制动位置。",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p22:e6",
+   "source_book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+   "pdf_page_index": 22,
+   "printed_page_label": "018",
+   "section_id": "c02s1s2",
+   "asset_id": "c02s1s2-F22-1",
+   "locator": "page image p0022_150dpi 图区 + pilot-crops-300dpi/p0022_crop0_300dpi.png（PDF 点 bbox [69.8, 421.9, 434.6, 611.3]），300dpi 原生分辨率局部放大核对",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图2.4为组合气室的横向剖视图：左腔内是粗大的腰鼓形弹簧与驻车制动活塞，中间为隔板，右腔内有后制动活塞与回位弹簧，空心推杆伸到右端与连接叉相连，顶部有A、B两个接口；编号1至25的引线落点（含隔板两侧的小密封件）经放大核对。",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e1",
+   "source_book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+   "pdf_page_index": 23,
+   "printed_page_label": "019",
+   "section_id": "c02s1s2",
+   "asset_id": "c02s1s2-F23-1",
+   "locator": "page image p0023_150dpi 图区 + pilot-crops-300dpi/p0023_crop0_300dpi.png（PDF 点 bbox [96.5, 60.0, 398.2, 211.2]），300dpi 原生分辨率局部放大核对",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图2.5为原理简图：左侧一个阀，左端接口标C，经上方管路接到一个被隔板分成两腔的气室，隔板两侧顶部各标A、B；气室推杆从右端伸出经销轴连到一根杠杆，杠杆下接鼓式制动器简图。",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e2",
+   "source_book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+   "pdf_page_index": 23,
+   "printed_page_label": "019",
+   "section_id": "c02s1s2",
+   "asset_id": null,
+   "locator": "MD page:23 + page image p0023_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "图2.5下方的图例说明三个接口的去向：A通驻车制动操纵阀，B通行车制动控制阀，C通储气筒。",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e3",
+   "source_book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+   "pdf_page_index": 23,
+   "printed_page_label": "019",
+   "section_id": "c02s1s2",
+   "asset_id": null,
+   "locator": "MD page:23 + page image p0023_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "两段工作原理：行车制动时压缩空气经行车制动控制阀由B口进入后制动气室而驻车活塞仍在左端；若气源或气路故障无法向驻车气室充气，弹簧保持伸张、活塞与推杆停在最右端使汽车保持制动，因此该结构又被称作安全制动或自动紧急制动装置。",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e4",
+   "source_book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+   "pdf_page_index": 23,
+   "printed_page_label": "019",
+   "section_id": "c02s1s2",
+   "asset_id": null,
+   "locator": "MD page:23 + page image p0023_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "分类第四类为带驻车制动机构的鼓式制动器，以上海桑塔纳轿车的后轮制动器为例并指向图2.6。",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e5",
+   "source_book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+   "pdf_page_index": 23,
+   "printed_page_label": "019",
+   "section_id": "c02s1s2",
+   "asset_id": "c02s1s2-F23-2",
+   "locator": "page image p0023_150dpi 图区 + pilot-crops-300dpi/p0023_crop0_300dpi.png（PDF 点 bbox [62.9, 374.2, 434.4, 598.3]），300dpi 原生分辨率局部放大核对",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图2.6为带编号的爆炸照片图，展示桑塔纳后轮鼓式制动器的各零件：制动蹄、制动轮缸、各类弹簧、驻车制动推杆与杠杆、平头销、稳定销与稳定弹簧、楔形调节块等；独立摆放零件的引线落点经放大核对，装合底板总成内的部分引线无法分辨。",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e6",
+   "source_book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+   "pdf_page_index": 23,
+   "printed_page_label": "019",
+   "section_id": "c02s1s2",
+   "asset_id": null,
+   "locator": "MD page:23 + page image p0023_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "图2.6下方列出编号1至37的零件名称；其中密封堵塞、铆钉、制动蹄腹板、调节齿板、拉力弹簧五项仅在图注中读到，未能逐线核对。",
+   "reader_model": "glm-flash-user"
+  }
+ ],
+ "open_questions": [
+  "本节续于第 24 页：“(4) 带驻车制动机构的鼓式制动器”在 pdf 第 23 页只有标题、引出句与图2.6，其后正文在 pdf 第 24 页，本批未抽取。",
+  "图2.2 图题为“蹄鼓式中央制动器”，图内下方标注为“一汽奥迪100轿车后轮制动”，二者所指是否一致书内未说明；涉及该图的 claim 按图题挂接，applicability 取图内标注的车型。",
+  "分类条目“(3) 强力弹簧驻车制动器”“(4) 带驻车制动机构的鼓式制动器”未冠以“中央制动器”，按标题层级列于“二、中央制动器”下的“2）分类”之中，是否属于中央制动器书内未明示。",
+  "正文称不制动状态“如图2.4所示”，而图2.4图题标注“驻车制动时”、图2.5图题为“不制动时”，书内指图不一致，未作改正。",
+  "图2.3 中编号15（压紧弹簧）的引线落在凸轮轴外端花键毂处，其左侧同轴线画有端视的螺旋弹簧；pdf 第22页正文称摆臂另一端与穿过压紧弹簧15的拉杆13相连，而拉杆上未画出弹簧，弹簧所处位置图文未能对应。",
+  "pdf 第21页“解除制动时…”一段紧接图2.2图题、位于分类条目(2)之前，主语未明示；所述棘齿条、棘爪、棘齿拉杆未在图2.2中标注，其所属具体结构待后续页面或人工确认。",
+  "“1）功用”紧接图2.1自增力式中央制动器之后，主语按小节标题理解为中央制动器；“2）分类”未列自增力式中央制动器，它与蹄鼓式中央制动器、与“鼓式驻车制动器”的关系书内未说明。",
+  "图2.6 左下装合底板总成内的编号3、4、5、7—15 的引线在 300dpi 放大后仍无法分辨落点；其中仅在图注读到的密封堵塞、铆钉、制动蹄腹板、调节齿板、拉力弹簧五项按正文文字证据登记，待更高分辨率或人工核对。",
+  "图2.5 中实线/虚线箭头的含义及上方管路中两条短竖线组成的符号，书内未说明，未登记。",
+  "图2.6 图注“排气螺钉及防尘冒”的“冒”字按印刷保留，疑为“罩”之误。",
+  "本批所有调整、放松操作均未给出间隙、行程或力矩数值，仅按“教材示例作业步骤（车型相关）”登记，不得当作通用规范或 OEM 规范使用。",
+  "pdf 第 20 页（本章首页）未见印刷页码，printed_page_label 记为 null；MD 页锚点的 printed 数值（12/11/23）与页面图像（无/017/018）不符，已按图像登记。",
+  "pdf 第22页“将驻车制动活塞6保持在驻车制动气室的右部…”一句无主语（书文如此），由何件保持未说明；图2.4所示制动气室总成与正文“组合式制动气室”是否同一，书内未明示，未合并实体。",
+  "按结构特点分类中的“弹簧式驻车制动器”与分类条目“(3) 强力弹簧驻车制动器”是否对应，书内未说明，未合并实体。"
+ ]
+}

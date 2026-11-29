@@ -1,43 +1,38 @@
-merge_round: 22
-merged_at_utc: '2026-11-26T21:02:01+00:00'
+merged_at_utc: '2026-11-29T20:32:49+00:00'
 writer: zcode-main-session:global-integrator (single-writer queue)
 inputs:
 - book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
-  graph_revision: 2
+  graph_revision: 3
   review_status: GENERATED_REVIEW_PENDING
   book_status:
     pages_total: 300
-    pages_processed: 22
-    pages_blocked: 278
-    assets_total: 28
-    assets_processed: 26
-    sections_total: 2
-    sections_closed: 2
-  claims: 257
-  entities: 116
-  edges: 60
-  evidence: 134
-  rights_gate: PASS
-  rights_flagged: 0
-  graph_sha256: a2a69d94918b527f4c82db6739686eb621c874b82bc4eb2c4c7c45a2cd85c68d
+    pages_processed: 31
+    pages_blocked: 269
+    assets_total: 44
+    assets_processed: 40
+    sections_total: 3
+    sections_closed: 3
+  claims: 618
+  entities: 237
+  edges: 285
+  evidence: 184
+  graph_sha256: e40dc7f6c5ff5d360291ec4793a42bfde9335309de16546183e1aa4cfd8d265f
 - book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
-  graph_revision: 1
+  graph_revision: 2
   review_status: GENERATED_REVIEW_PENDING
   book_status:
     pages_total: 206
-    pages_processed: 8
-    pages_blocked: 198
-    assets_total: 8
-    assets_processed: 8
-    sections_total: 1
-    sections_closed: 1
-  claims: 93
-  entities: 71
-  edges: 69
-  evidence: 14
-  rights_gate: PASS
-  rights_flagged: 0
-  graph_sha256: 2b5ed971a918257acb66ce050f61858f5cc62e029c0575e68a66f0bd7d1b4da2
+    pages_processed: 15
+    pages_blocked: 191
+    assets_total: 15
+    assets_processed: 11
+    sections_total: 2
+    sections_closed: 2
+  claims: 291
+  entities: 181
+  edges: 222
+  evidence: 27
+  graph_sha256: 15156125cc36a92176eb72b765bc0c4ab61171763a1fbaa0fbb69cd75ff1cd2f
 - book_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8
   graph_revision: 1
   review_status: GENERATED_REVIEW_PENDING
@@ -53,9 +48,7 @@ inputs:
   entities: 28
   edges: 10
   evidence: 14
-  rights_gate: PASS
-  rights_flagged: 0
-  graph_sha256: 722f4b487b925b9b48d139005b841abeb3b4782585175c67cd1775716e8d2516
+  graph_sha256: b7f769af6d093f9f932bb1f88ef6b22c99dc9cf7daac71f3dd1a703f5199dcd8
 - book_id: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E
   graph_revision: 1
   review_status: GENERATED_REVIEW_PENDING
@@ -71,9 +64,7 @@ inputs:
   entities: 39
   edges: 32
   evidence: 37
-  rights_gate: NOT_RUN
-  rights_flagged: null
-  graph_sha256: f26afaa4981deaec2b6d45ad2999b352e6a26b4953aee418d1caeddbc7adc129
+  graph_sha256: 9f519c58af4aeb47d724c2d4d73d2cc39b2123a46578ec7159568fd9c498b1d7
 - book_id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1
   graph_revision: 1
   review_status: GENERATED_REVIEW_PENDING
@@ -89,9 +80,7 @@ inputs:
   entities: 24
   edges: 17
   evidence: 21
-  rights_gate: PASS
-  rights_flagged: 0
-  graph_sha256: b9d6688be699c46f332553842a75aad9bca5009d919ba178c7b3531c39cea2aa
+  graph_sha256: 59d6f861f19a440b025f7f18dd1417446b474d2b550fac66146b13f9d255ee36
 - book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
   graph_revision: 1
   review_status: GENERATED_REVIEW_PENDING
@@ -107,9 +96,7 @@ inputs:
   entities: 44
   edges: 17
   evidence: 26
-  rights_gate: PASS
-  rights_flagged: 0
-  graph_sha256: 0a521cde1a614a8b1fd14789933662a5cd36d51e0de1fc9a42b41d4b587d2870
+  graph_sha256: 3ec87dcedc695ba85b5a1d7fb952afba18eba7f00fc4882c7d88fb217751069a
 - book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
   graph_revision: 1
   review_status: GENERATED_REVIEW_PENDING
@@ -125,27 +112,7 @@ inputs:
   entities: 36
   edges: 61
   evidence: 69
-  rights_gate: PASS
-  rights_flagged: 0
-  graph_sha256: 087a7463412df2058d6e5e6513aed80d0ce3c04e00a45ec2886bec8266553ce2
-- book_id: book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B
-  graph_revision: 1
-  review_status: GENERATED_REVIEW_PENDING
-  book_status:
-    pages_total: 278
-    pages_processed: 14
-    pages_blocked: 264
-    assets_total: 19
-    assets_processed: 19
-    sections_total: 1
-    sections_closed: 1
-  claims: 37
-  entities: 20
-  edges: 9
-  evidence: 22
-  rights_gate: NOT_RUN
-  rights_flagged: null
-  graph_sha256: 6e0cb1412fdf9b41e83074d2bbec1cec9aeb3dc1bfaad804b8a0063c128f5eac
+  graph_sha256: 1844935858fc72cd7567db640109222c35fbfe418958f7661f9c52fc57a6636f
 - book_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v
   graph_revision: 1
   review_status: GENERATED_REVIEW_PENDING
@@ -161,63 +128,7 @@ inputs:
   entities: 48
   edges: 40
   evidence: 32
-  rights_gate: PASS
-  rights_flagged: 0
-  graph_sha256: 4738eaf46e7e48bf5cfcec51352ccf06eaaafa16914e8c0f7f5bfbbada05997d
-- book_id: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz
-  graph_revision: 1
-  review_status: GENERATED_REVIEW_PENDING
-  book_status:
-    pages_total: 277
-    pages_processed: 16
-    pages_blocked: 261
-    assets_total: 12
-    assets_processed: 12
-    sections_total: 1
-    sections_closed: 1
-  claims: 140
-  entities: 52
-  edges: 33
-  evidence: 71
-  rights_gate: NOT_RUN
-  rights_flagged: null
-  graph_sha256: c2b4257852e224d4ab91a87414be6cd27a16a473a615adf978d8f60b6d0d4d15
-- book_id: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3
-  graph_revision: 1
-  review_status: GENERATED_REVIEW_PENDING
-  book_status:
-    pages_total: 306
-    pages_processed: 7
-    pages_blocked: 299
-    assets_total: 7
-    assets_processed: 6
-    sections_total: 1
-    sections_closed: 1
-  claims: 36
-  entities: 26
-  edges: 17
-  evidence: 11
-  rights_gate: NOT_RUN
-  rights_flagged: null
-  graph_sha256: ad1b8e395beefcbdefa958d2429aa0addc453bc9441c420d9e2df0e603d9633e
-- book_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY
-  graph_revision: 1
-  review_status: GENERATED_REVIEW_PENDING
-  book_status:
-    pages_total: 404
-    pages_processed: 11
-    pages_blocked: 393
-    assets_total: 4
-    assets_processed: 4
-    sections_total: 1
-    sections_closed: 1
-  claims: 168
-  entities: 48
-  edges: 85
-  evidence: 60
-  rights_gate: NOT_RUN
-  rights_flagged: null
-  graph_sha256: 917d432ad0b84df9970d980883f9f3eb52d4becf8361ddbff309e934682b88f7
+  graph_sha256: 9f4c6ae6e23cb9a7e92cbf1747f5616b74454be0281db363163246183a928cdf
 - book_id: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL
   graph_revision: 1
   review_status: GENERATED_REVIEW_PENDING
@@ -233,9 +144,7 @@ inputs:
   entities: 94
   edges: 106
   evidence: 44
-  rights_gate: NOT_RUN
-  rights_flagged: null
-  graph_sha256: d3e43a5fba25bf50e6a106866c79f8fdf9c688278b1e5d8b9ed2b6a7f09e7e1b
+  graph_sha256: a62ba4337340d1d112260892867d36b903e140aacb04e3cdbad8b37f833e4063
 - book_id: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd
   graph_revision: 1
   review_status: GENERATED_REVIEW_PENDING
@@ -251,27 +160,7 @@ inputs:
   entities: 28
   edges: 15
   evidence: 30
-  rights_gate: PASS
-  rights_flagged: 0
-  graph_sha256: f445bebd354587a2b21cafbba3255155ed0133fad9e935cdafc9d3ac529be0a8
-- book_id: book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe
-  graph_revision: 1
-  review_status: GENERATED_REVIEW_PENDING
-  book_status:
-    pages_total: 130
-    pages_processed: 9
-    pages_blocked: 121
-    assets_total: 16
-    assets_processed: 16
-    sections_total: 1
-    sections_closed: 1
-  claims: 116
-  entities: 62
-  edges: 89
-  evidence: 21
-  rights_gate: NOT_RUN
-  rights_flagged: null
-  graph_sha256: 90e55017ac362b185c0380edafee4902090965b3452812f1c7a00212ebfe1f26
+  graph_sha256: ca42c38f7b1b5be168e0aaa33acc26b1f2c8bc2fcc725a39fd96c304ea67204c
 - book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
   graph_revision: 1
   review_status: GENERATED_REVIEW_PENDING
@@ -287,36 +176,33 @@ inputs:
   entities: 41
   edges: 45
   evidence: 21
-  rights_gate: PASS
-  rights_flagged: 0
-  graph_sha256: 1ae27cb0f49f95e810799d3a1b7c9892f265104410bb50c5719fbbdb8615e671
-- book_id: book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe
+  graph_sha256: 4de72eff343767af98cb09372a1d8abb375a61f9b780a2b9b5ed28f397a6a03e
+- book_id: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN
   graph_revision: 1
   review_status: GENERATED_REVIEW_PENDING
   book_status:
-    pages_total: 68
-    pages_processed: 2
-    pages_blocked: 66
-    assets_total: 2
-    assets_processed: 0
+    pages_total: 198
+    pages_processed: 4
+    pages_blocked: 194
+    assets_total: 6
+    assets_processed: 5
     sections_total: 1
     sections_closed: 1
-  claims: 23
-  entities: 19
-  edges: 18
-  evidence: 5
-  rights_gate: NOT_RUN
-  rights_flagged: null
-  graph_sha256: 131de210a8d9bf9daec5999a9e923e4f65dea8f7b03eb351e0ec2b55105ba656
+  claims: 182
+  entities: 99
+  edges: 114
+  evidence: 22
+  graph_sha256: f5aa8f283463ef8441d9ce1a75f782628797f5e6ed665d338a6f17a1ef62a70a
 master:
-  entities: 796
-  claims: 1615
-  edges: 723
-  evidence: 632
-  alignment_candidates: 33
+  books: 18
+  entities: 1126
+  claims: 2356
+  edges: 1215
+  evidence: 717
+  alignment_candidates: 59
 merge_status: PROVISIONAL_NO_ENTITY_COLLAPSE
-expected_base_head: 89adeef869478efaad9e532dd295396a369817fd
-rights_gate:
+expected_base_head: f3fd1bfb20de718b2f0f79978189ad82b256236d
+rights_gate_this_round:
   17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:
     gate: PASS
     flagged: 0
@@ -330,9 +216,9 @@ rights_gate:
     flagged: 0
     corpus: markdown (OCR, approximate)
   1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:
-    gate: NOT_RUN
-    flagged: null
-    corpus: no text corpus (scanned book without markdown layer)
+    gate: PASS
+    flagged: 0
+    corpus: markdown (OCR, approximate)
   1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:
     gate: PASS
     flagged: 0
@@ -354,29 +240,29 @@ rights_gate:
     flagged: 0
     corpus: pdf text-layer dump
   1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:
-    gate: NOT_RUN
-    flagged: null
-    corpus: no text corpus (scanned book without markdown layer)
+    gate: FAIL
+    flagged: 170
+    corpus: markdown (OCR, approximate)
   1wtxnL2CnwTklePxerazLQICo9-lrxzj3:
     gate: NOT_RUN
     flagged: null
     corpus: no text corpus (scanned book without markdown layer)
   1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:
-    gate: NOT_RUN
-    flagged: null
-    corpus: no text corpus (scanned book without markdown layer)
+    gate: FAIL
+    flagged: 82
+    corpus: markdown (OCR, approximate)
   197fgux-sQ8YPhRkInFu0ojbah88W_plL:
-    gate: NOT_RUN
-    flagged: null
-    corpus: no text corpus (scanned book without markdown layer)
+    gate: PASS
+    flagged: 0
+    corpus: markdown (OCR, approximate)
   1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:
     gate: PASS
     flagged: 0
     corpus: markdown (OCR, approximate)
   1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:
-    gate: NOT_RUN
-    flagged: null
-    corpus: no text corpus (scanned book without markdown layer)
+    gate: FAIL
+    flagged: 10
+    corpus: markdown (OCR, approximate)
   16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:
     gate: PASS
     flagged: 0
@@ -386,3 +272,11 @@ rights_gate:
     flagged: null
     corpus: 'markdown OCR layer flagged unreliable: POOR: 1980s typeset book, traditional/variant
       glyphs, RapidOCR garble rate high;'
+  1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:
+    gate: FAIL
+    flagged: 33
+    corpus: markdown (OCR, approximate)
+  1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:
+    gate: PASS
+    flagged: 0
+    corpus: markdown (OCR, approximate)

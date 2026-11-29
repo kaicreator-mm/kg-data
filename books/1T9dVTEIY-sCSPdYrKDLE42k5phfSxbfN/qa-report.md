@@ -1,0 +1,89 @@
+# QA report — book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN (revision 1)
+
+- Scope: c02s1s2; whole-book status BOOK_IN_PROGRESS (partial, not complete).
+- Pages: 4/198 processed (blocked/pending 194 honestly PENDING in ledger).
+- Assets: 5/6 INTERPRETED_SCOPED.
+- Claims: 182 total = 181 book-direct + 1 model-inference; all EXTRACTED_UNCHECKED (no self-promotion).
+- Evidence records: 22; every direct claim carries matching-kind evidence registered in page ledger.
+- Open questions (unknowns carried, not fabricated): see chapter bundles / graph claims.
+- External API upload: NONE (local processing only). Rights: UNKNOWN, recorded not assumed.
+
+## Normalization notes (single-writer integrator)
+
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0044: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0045: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0046: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0053: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0054: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0055: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0056: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0057: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0058: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0059: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0060: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0061: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0062: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0063: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0064: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0065: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0066: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0067: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0068: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0069: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0070: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0071: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0072: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0073: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0074: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0075: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0076: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0077: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0078: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0079: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0080: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0081: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0082: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0083: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0084: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0085: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0086: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0087: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0088: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0089: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0090: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0091: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0092: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0156: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0157: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0158: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0159: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0160: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0161: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0162: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0163: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0164: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0165: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0166: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0167: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0168: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0169: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0170: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0171: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0172: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0173: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0174: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0175: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0176: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0177: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0178: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0179: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0180: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0181: string applicability moved to conditions (not a vehicle tuple)
+- claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0182: string applicability moved to conditions (not a vehicle tuple)
+
+## Residual risks / unfinished
+- Remaining pages are PENDING (not silently skipped); completion requires full-page accounting per SKILL section 5.
+- 图2.6 左下 12 条引线放大后仍不可辨（PARTIAL），相关部件仅有图注或部分编号支持
+- 原书自身不一致处按原样登记、未裁决：图2.2 图题与图内车型标注不符；图2.3 压紧弹簧引线与正文不符；正文'如图2.4所示'与图2.4/图2.5 图题对不上
+- 第 24 页起（带驻车制动机构的鼓式制动器后续等）PENDING
+- RIGHTS GATE PASS: no published text field shares >= 25 identical characters with the book text (285 fields checked against markdown (OCR, approximate)).
