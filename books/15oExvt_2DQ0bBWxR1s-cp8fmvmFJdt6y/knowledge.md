@@ -588,3 +588,255 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `MODEL_INFERENCE`; status: `EXTRACTED_UNCHECKED`; evidence: NONE.  
 - **likely_component_layout**: 按图1-15、图1-16的零件名称与布置推知：离合器盖、压盘、膜片弹簧、离合器片、分离轴承、分离叉及其回位弹簧、卡子等属于离合器及其分离机构，而曲轴、飞轮、变速器上箱体、输入轴、输入轴轴承是图中为表示装配关系画出的周边件  
   Source kind: `MODEL_INFERENCE`; status: `EXTRACTED_UNCHECKED`; evidence: NONE.  
+- **has_answer**: 问15问的是万向传动装置的组成与功用，本条把该问题实体连到答案核心实体万向传动装置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e2.  
+- **has_component**: 按问15答案，万向传动装置主要由万向节和传动轴两大部分构成；本条记录其中的万向节。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e2.  
+- **has_component**: 按问15答案，万向传动装置主要由万向节和传动轴两大部分构成；本条记录其中的传动轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e2.  
+- **has_component**: 当传动距离较远、传动轴分段布置时，还要加装中间支承；本条把中间支承记为万向传动装置的组成件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e2.  
+- **has_function**: 问15给出的功用：万向传动装置用来在轴线相交且相互位置经常变化的两转轴之间传力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e2.  
+- **supplies_power_to**: 图1-21画出的布置：变速器经万向节和传动轴把动力传给驱动桥，分段处设中间支承（图上标出球轴承与中间轴承）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e3.  
+- **labelled_as**: 图1-20图注中编号27的零件为中间轴螺母。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号28的零件为中间轴前箱后轴承。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号29的零件为中间轴后轴承。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号30的零件为2档齿轮滚子轴承。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号31的零件为中间轴前箱后轴承卡圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号32的零件为中间轴后轴承卡圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号33的零件为1、2档同步器组件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号34的零件为3、4档同步器组件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号35的零件为5档同步器组件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号36的零件为1档同步器齿环。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号37的零件为2档同步器齿环。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号38的零件为3、4档同步器齿环。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号39的零件为5档同步器齿环。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号40的零件为1、2档同步器弹簧。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号41的零件为3、4档同步器弹簧。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号42的零件为5档同步器弹簧。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号43的零件为1、2档同步器卡圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号44的零件为3、4档同步器卡圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号45的零件为5档同步器卡圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号46的零件为1、2档同步器滑块。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号47的零件为5档同步器滑块。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号48的零件为3、4档同步器滑块。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号49的零件为倒档齿轮轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号50的零件为倒档空转齿轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号51的零件为倒档齿轮轴螺钉。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号52的零件为倒档齿轮轴垫圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号53的零件亦印作倒档齿轮轴垫圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号54的零件为里程表蜗杆。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号55的零件为里程表蜗轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号56的零件为O形密封圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号57的零件为蜗轮油封。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号58的零件为蜗杆卡圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号59的零件为蜗轮轴套螺栓，规格M8×60-6g。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号60的零件为倒档换档锁紧钢球。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **labelled_as**: 图1-20图注中编号61的零件为倒档锥度环。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p30:e1.  
+- **has_answer**: 问16问的是驱动桥的组成与功用，本条把该问题实体连到答案核心实体驱动桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e2.  
+- **has_component**: 按问16答案，一般汽车驱动桥的构成件有主减速器、差速器、半轴、桥壳与轮毂等；本条记录其中的主减速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e2.  
+- **has_component**: 按问16答案，一般汽车驱动桥的构成件有主减速器、差速器、半轴、桥壳与轮毂等；本条记录其中的差速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e2.  
+- **has_component**: 按问16答案，一般汽车驱动桥的构成件有主减速器、差速器、半轴、桥壳与轮毂等；本条记录其中的半轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e2.  
+- **has_component**: 按问16答案，一般汽车驱动桥的构成件有主减速器、差速器、半轴、桥壳与轮毂等；本条记录其中的桥壳。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e2.  
+- **has_component**: 按问16答案，一般汽车驱动桥的构成件有主减速器、差速器、半轴、桥壳与轮毂等；本条记录其中的轮毂。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e2.  
+- **has_function**: 问16给出的驱动桥功用：转矩先进入主减速器完成增扭降速，随后经差速器分往左右半轴，末端经凸缘盘到达驱动轮轮毂。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e2.  
+- **supplies_power_to**: 按问16所述转矩路线，动力先到主减速器，增扭降速之后交给差速器分配。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e2.  
+- **supplies_power_to**: 按问16所述转矩路线，差速器把动力分配给左右两根半轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e2.  
+- **supplies_power_to**: 按问16所述转矩路线，动力从半轴末端经凸缘盘传到驱动车轮的轮毂。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e2.  
+- **has_function**: 问16答案指出转矩在主减速器处完成两件事：增大转矩，同时按比例降低转速。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e2.  
+- **has_component**: 问16答案指出桥壳由主减速器壳与半轴套管两部分构成；本条记录主减速器壳。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e2.  
+- **has_component**: 问16答案指出桥壳由主减速器壳与半轴套管两部分构成；本条记录半轴套管。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e2.  
+- **supported_on**: 轮毂经由轴承安装支承于半轴套管之上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e2.  
+- **labelled_as**: 图1-22图注中编号1、15对应的零件名称为球壳。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e1.  
+- **labelled_as**: 图1-22图注中编号2、14对应的零件名称为保持架。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e1.  
+- **labelled_as**: 图1-22图注中编号3、12对应的零件名称为球毂。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e1.  
+- **labelled_as**: 图1-22图注中编号4、10对应的零件名称为卡簧。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e1.  
+- **labelled_as**: 图1-22图注中编号5、13对应的零件名称为钢球。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e1.  
+- **labelled_as**: 图1-22图注中编号6、8、19对应的零件名称为抱箍。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e1.  
+- **labelled_as**: 图1-22图注中编号7、20对应的零件名称为防尘罩。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e1.  
+- **labelled_as**: 图1-22图注中编号9对应的零件为半轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e1.  
+- **labelled_as**: 图1-22图注中编号11对应的零件名称为密封垫片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e1.  
+- **labelled_as**: 图1-22图注中编号16对应的零件名称为外球壳罩。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e1.  
+- **labelled_as**: 图1-22图注中编号17对应的零件名称为螺栓。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e1.  
+- **labelled_as**: 图1-22图注中编号18对应的零件名称为锁片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p31:e1.  
+- **has_answer**: 问17问的是转向系统的组成与功用，本条把该问题实体连到答案核心实体转向系统。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p32:e2.  
+- **has_component**: 问17答案称转向系统虽结构形式多样，但都由三部分构成；本条记录转向传动机构。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p32:e2.  
+- **has_component**: 问17答案称转向系统虽结构形式多样，但都由三部分构成；本条记录机械转向器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p32:e2.  
+- **has_component**: 问17答案称转向系统虽结构形式多样，但都由三部分构成；本条记录转向操纵机构。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p32:e2.  
+- **has_function**: 问17给出的功用：使前轮偏转（个别情况下后轮也偏转），途径是驾驶人操纵专设机构让转向桥车轮相对车身纵轴线转出角度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p32:e2.  
+- **has_function**: 问17答案的收尾句（接印刷页22末尾）：转向使汽车在换道、急转和避让障碍等场合能够不间断地更改行驶方向。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p33:e2.  
+- **labelled_as**: 图1-23图注中编号1的零件为主减速器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p32:e1.  
+- **labelled_as**: 图1-23图注中编号2的零件为锥形套。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p32:e1.  
+- **labelled_as**: 图1-23图注中编号3的零件为半轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p32:e1.  
+- **labelled_as**: 图1-23图注中编号4、12对应的零件名称为衬垫。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p32:e1.  
+- **labelled_as**: 图1-23图注中编号5的零件为双头螺柱。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p32:e1.  
+- **labelled_as**: 图1-23图注中编号6的零件为轮毂。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p32:e1.  
+- **labelled_as**: 图1-23图注中编号7的零件为油封。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p32:e1.  
+- **labelled_as**: 图1-23图注中编号8的零件为通气塞。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p32:e1.  
+- **labelled_as**: 图1-23图注中编号9的零件为止动螺钉。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p32:e1.  
+- **labelled_as**: 图1-23图注中编号10的零件为监视孔螺塞。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p32:e1.  
+- **labelled_as**: 图1-23图注中编号11的零件为后桥壳盖。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p32:e1.  
+- **labelled_as**: 图1-23图注中编号13的零件为放油螺塞。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p32:e1.  
+- **labelled_as**: 图1-23图注中编号14的零件为后桥壳（即桥壳）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p32:e1.  
+- **labelled_as**: 图1-23图注中编号15的零件为半轴套管。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p32:e1.  
+- **labelled_as**: 图1-24a图注中编号1的零件为转向盘总成。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p33:e1.  
+- **labelled_as**: 图1-24a图注中编号2的零件为转向管柱。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p33:e1.  
+- **labelled_as**: 图1-24a图注中编号3的零件为转向传动轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p33:e1.  
+- **labelled_as**: 图1-24a图注中编号4的零件为防尘罩。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p33:e1.  
+- **labelled_as**: 图1-24a图注中编号5的零件为转向器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p33:e1.  
+- **labelled_as**: 图1-24a图注中编号6的零件为左拉杆合件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p33:e1.  
+- **labelled_as**: 图1-24a图注中编号7的零件为右拉杆合件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p33:e1.  
+- **labelled_as**: 图1-24b图注中编号1的零件为开口销。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号2的零件为开槽螺母。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号3的零件为右拉杆合件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号4的零件为左拉杆合件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号5的零件为箍带。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号6的零件为防松垫。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号7的零件为转向器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号8的零件为转向器安装胶套。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号9的零件为转向器安装支架。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号10的零件为垫圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号11的零件为螺母。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号12、25对应的零件名称为防尘罩。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号13的零件为卡箍。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号14的零件为右接头座合件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号15的零件为左接头座合件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号16、35对应的零件名称为锁紧螺母。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号17的零件为球头拉杆合件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号18的零件为自紧弹簧。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号19的零件为右伸缩胶套。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号20的零件为左伸缩胶套。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号21的零件为紧固套。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号22的零件为齿条导套。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号23的零件为转向齿条。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号24的零件为油封总成。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号26、27对应的零件名称为挡圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号28的零件为轴承。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号29的零件印作第一转向齿轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号30的零件为滚子轴承。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号31的零件为转向器壳体。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号32的零件为调整楔块。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号33的零件为调整弹簧。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
+- **labelled_as**: 图1-24b图注中编号34的零件为调整螺塞。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p34:e1.  
