@@ -1,0 +1,1760 @@
+{
+ "book_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL",
+ "chapter_id": "u01p15p20",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0201",
+   "label": "换气过程",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0202",
+   "label": "二冲程柴油机",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0203",
+   "label": "换气泵",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0204",
+   "label": "二冲程发动机",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0205",
+   "label": "二冲程汽油机",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0206",
+   "label": "行程",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0207",
+   "label": "发动机工作容积（排量）",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0208",
+   "label": "压缩比",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0209",
+   "label": "汽油发动机",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0210",
+   "label": "柴油发动机",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0211",
+   "label": "曲柄连杆机构",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0212",
+   "label": "机体",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0213",
+   "label": "配气机构",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0214",
+   "label": "燃料供给系",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0215",
+   "label": "化油器式燃料供给系",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0216",
+   "label": "柴油机燃料供给系",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0217",
+   "label": "冷却系",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0218",
+   "label": "水冷式冷却系",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0219",
+   "label": "润滑系",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0220",
+   "label": "点火系",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0221",
+   "label": "汽油喷射式发动机",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0222",
+   "label": "起动系",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0223",
+   "label": "国产内燃机型号编制规则（GB 9417—88）",
+   "kind": "Standard",
+   "applicability": ""
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0224",
+   "label": "EQ6100-1",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0225",
+   "label": "CA6110",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0226",
+   "label": "1E65F",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0227",
+   "label": "汽油机燃油直接喷射系统",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0228",
+   "label": "指示指标",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0229",
+   "label": "有效指标",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0230",
+   "label": "有效转矩 Me",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0231",
+   "label": "有效功率 Pe",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0232",
+   "label": "有效转矩与有效功率换算关系式",
+   "kind": "Formula",
+   "applicability": ""
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0233",
+   "label": "有效耗油率 ge",
+   "kind": "Parameter",
+   "applicability": ""
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0001",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0201",
+   "predicate": "defined_as",
+   "object_id": null,
+   "value": "排气孔排废气→换气孔开启、曲轴箱预压混合气入缸扫气→活塞上行重关两孔为止",
+   "statement": "二冲程汽油机的换气过程指：燃烧后的废气先靠自身压力从排气孔排出，随后换气孔开启，曲轴箱内已预压的混合气进入气缸并把残余废气扫出；该过程一直持续到下一行程活塞再次上行、重新关闭换气孔和排气孔时才结束。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0002",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0205",
+   "predicate": "has_property",
+   "object_id": null,
+   "value": "第一行程上方换气压缩、下方进气；第二行程上方作功换气、下方预压混合气；换气跨两个行程",
+   "statement": "二冲程汽油机两个行程的分工：第一行程中活塞上方进行换气和压缩、活塞下方进行进气；第二行程中活塞上方进行作功和换气、活塞下方预压混合气；换气过程跨越两个行程。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0003",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0202",
+   "predicate": "has_property",
+   "object_id": null,
+   "value": "进气为纯空气，废气由专设排气门排出",
+   "statement": "二冲程柴油机与二冲程汽油机工作循环的主要差别：进入气缸的是纯空气，废气改由专门设置的排气门排出。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0004",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0203",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "把新鲜空气压力提高到0.12~0.14MPa，经缸外空气室和缸壁一圈进气孔送入气缸",
+   "statement": "换气泵的作用：将新鲜空气的压力提升到0.12MPa~0.14MPa，随后经气缸外部的空气室以及气缸壁上一圈进气孔送入气缸内。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "二",
+    "冲",
+    "程",
+    "柴",
+    "油",
+    "机",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0005",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0202",
+   "predicate": "has_property",
+   "object_id": null,
+   "value": "第一行程：换气→压缩→临近上止点喷油自行着火",
+   "statement": "二冲程柴油机第一行程（活塞自下止点上行）：开始时进气孔与排气门均开启，由换气泵加压的新鲜空气入缸完成换气；活塞上移先后关闭进气孔和排气门后，缸内空气被压缩；临近上止点时喷油器喷入雾状柴油并自行着火燃烧。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0006",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0202",
+   "predicate": "has_property",
+   "object_id": null,
+   "value": "第二行程：下行作功→约2/3行程处排气门开→进气孔开换气",
+   "statement": "二冲程柴油机第二行程（活塞下行）：着火后的高温高压燃气推动活塞下行作功；当活塞下行到约三分之二行程处排气门开启，废气靠自身压力排出；此后进气孔开启，换气方式与二冲程汽油机相近。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0007",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0204",
+   "predicate": "has_property",
+   "object_id": null,
+   "value": "进排气近乎重叠→换气有混合气损失且废气难排净、经济性较差；柴油机进纯空气无混合气损失",
+   "statement": "二冲程发动机的进、排气过程几乎完全重叠，换气时既有混合气损失、废气又难排干净，经济性较差；二冲程柴油机由于进气是纯空气，不存在混合气损失。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0008",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0204",
+   "predicate": "has_property",
+   "object_id": null,
+   "value": "一个循环曲轴转一周；同转速作功次数为四冲程2倍；同排量理论功率2倍、实际1.5~1.6倍",
+   "statement": "二冲程发动机完成一个工作循环曲轴仅转一圈，转速相同时作功次数比四冲程多一倍，运转较平稳；与同排量四冲程相比理论功率为两倍，但计入换气时的混合气损失后实际约为1.5~1.6倍。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0009",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0205",
+   "predicate": "has_property",
+   "object_id": null,
+   "value": "摩托车上应用较多",
+   "statement": "二冲程汽油机的应用情况：在摩托车上采用较多。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0010",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0202",
+   "predicate": "has_property",
+   "object_id": null,
+   "value": "无混合气损失、经济性优于二冲程汽油机；一些中型汽车采用",
+   "statement": "二冲程柴油机因没有混合气损失，经济性优于二冲程汽油机，在一些中型汽车上也有采用。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0011",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0202",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图1-7四分图：a换气、b压缩、c喷油着火、d排气门开启并换气；标注换气泵、进气孔、喷油器、排气门、空气室",
+   "statement": "图1-7以a、b、c、d四个分图画出带换气泵的二冲程柴油机工作循环，分别对应换气、压缩、喷油着火、排气门开启并换气四个阶段；图上标注了换气泵、进气孔、喷油器、排气门和空气室。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0012",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0206",
+   "predicate": "defined_as",
+   "object_id": null,
+   "value": "活塞由一个止点移动到另一个止点运动一次的过程",
+   "statement": "行程的定义：活塞从一个止点移动到另一个止点、运动一次的过程称为一个行程（出自「相关链接」补充框）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0013",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0207",
+   "predicate": "has_property",
+   "object_id": null,
+   "value": "衡量轿车等级的重要指标，排量越大轿车等级越高",
+   "statement": "发动机工作容积（排量）是衡量轿车等级的一项重要指标，排量越大，轿车等级越高（出自「相关链接」补充框）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0014",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0208",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "柴油机15~22；汽油机一般6~8（过高爆燃）；现代汽油机改进后可到10左右",
+   "statement": "压缩比取值范围：柴油机压缩比偏高，约在15~22；汽油机压缩比过高会引发爆燃，一般取6~8；现代汽油机经结构和材料改进后压缩比可提高到10左右（出自「相关链接」补充框）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0015",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0208",
+   "predicate": "has_property",
+   "object_id": null,
+   "value": "采用进气增压系统后压缩比可降低",
+   "statement": "发动机采用进气增压系统之后，其压缩比可以适当降低（出自「相关链接」补充框）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "采",
+    "用",
+    "进",
+    "气",
+    "增",
+    "压",
+    "系",
+    "统",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0016",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0209",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "曲柄连杆、配气两大机构＋燃料供给、润滑、冷却、点火、起动五大系统",
+   "statement": "汽油发动机的总体构成：通常由曲柄连杆机构和配气机构两大机构，以及燃料供给系、润滑系、冷却系、点火系、起动系五大系统组成。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0017",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0210",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "两大机构＋四大系统（无点火系）",
+   "statement": "柴油发动机的总体构成：通常由两大机构和四大系统组成，与汽油机相比没有点火系。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0018",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0211",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "机体、活塞连杆组、曲轴飞轮组三部分",
+   "statement": "曲柄连杆机构的组成：由机体、活塞连杆组和曲轴飞轮组三部分构成。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0019",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0211",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "把燃烧热能经活塞直线往复运动转变为曲轴旋转运动，对外输出动力",
+   "statement": "曲柄连杆机构的功能：将燃料燃烧产生的热能，经由活塞的直线往复运动转换为曲轴的旋转运动，从而对外输出动力。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0020",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0212",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "各机构、系统和部件的安装基础；其许多部分同时是配气机构、燃料供给系、冷却系、润滑系的组成部分",
+   "statement": "机体的作用：既是发动机各机构、各系统及一些其他部件的安装基础，其许多部分本身又构成配气机构、燃料供给系、冷却系和润滑系的一部分。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0021",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0213",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "气门组＋气门传动组两部分",
+   "statement": "配气机构的组成：由气门组和气门传动组两部分构成。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0022",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0213",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "按各缸工作顺序与工作循环要求定时开闭进排气门，实现换气",
+   "statement": "配气机构的功能：依照发动机各缸工作顺序和工作循环的要求，定时打开和关闭各缸进、排气门，使发动机得以进行换气过程。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0023",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0214",
+   "predicate": "has_property",
+   "object_id": null,
+   "value": "汽、柴油机燃料供给系因供油系和燃烧过程不同而结构差异大；汽油系分化油器式与燃油直接喷射式",
+   "statement": "汽油机与柴油机的燃料供给系由于供油方式和燃烧过程不同，结构上差别很大；汽油燃料供给系又分为化油器式与燃油直接喷射式两类。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0024",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0215",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "燃油箱、汽油泵、汽油滤清器、化油器等供油部件，连同空气滤清器、进排气歧管及排气消声器",
+   "statement": "通常所用的化油器式燃料供给系，其部件为燃油箱、汽油泵、汽油滤清器、化油器等供油装置，连同空气滤清器、进排气歧管及排气消声器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p17:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0025",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0215",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "按不同工况配制定数量和浓度的可燃混合气供入气缸，燃烧作功后将废气排至大气",
+   "statement": "化油器式燃料供给系的功能：根据发动机不同工况的要求，配出数量与浓度合适的可燃混合气送入气缸，并在燃烧作功之后把废气排到大气中。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p17:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0026",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0216",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "燃油箱、输油泵、喷油泵、柴油滤清器、进排气管、排气消声器等",
+   "statement": "柴油机燃料供给系的部件构成：燃油箱、输油泵、喷油泵、柴油滤清器等，以及进排气管和排气消声器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p17:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0027",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0216",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "向气缸供纯空气、在规定时刻喷入定量雾化柴油以调节输出功率和转速，并将废气排出气缸",
+   "statement": "柴油机燃料供给系的功能：向气缸内供给纯空气，并在规定时刻向缸内喷入定量雾化柴油，以此调节发动机的输出功率和转速，最后把燃烧后的废气排出气缸。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p17:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0028",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0217",
+   "predicate": "has_property",
+   "object_id": null,
+   "value": "分水冷式和风冷式两种；现代汽车一般都采用水冷式",
+   "statement": "冷却系按冷却方式分为水冷式与风冷式两类，现代汽车一般都采用水冷式。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p17:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0029",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0218",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "水泵、散热器、风扇、分水管、节温器、水套（在机体内）等",
+   "statement": "水冷式冷却系的组成：由水泵、散热器、风扇、分水管、节温器以及位于机体内的水套等构成。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p17:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0030",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0217",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "用冷却水冷却高温零件，经散热器把热量散到大气，保证发动机在正常温度状态工作",
+   "statement": "冷却系的功能：利用冷却水对高温零件进行冷却，并通过散热器把热量散发到大气中，从而保证发动机在正常的温度状态下工作。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p17:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0031",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0209",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图1-8发动机全图：剖视示出凸轮轴（罩盖/油封/正时齿轮/轴承）、加油盖、挡油板、进排气门、气门弹簧、液力挺杆、上/下罩盖、气缸垫、气缸盖、气缸体、火花塞、活塞、活塞销、连杆总成、曲轴、主轴承、放油螺钉、中间轴（轴承/正时齿轮）、正时平带、张紧轮、曲轴带轮、空气压缩机带轮、曲轴正时齿轮、曲轴前/后端挡油板、飞轮、油底壳、集滤器、游标尺等",
+   "statement": "图1-8为一台发动机的整体剖视图（图上有火花塞，应为汽油机），标注的部件包括凸轮轴及其罩盖、前端油封、正时齿轮、轴承，加油盖，挡油板，进气门、排气门、气门弹簧、液力挺杆，上罩盖、下罩盖，气缸垫、气缸盖、气缸体，火花塞，活塞、活塞销，连杆总成，曲轴、主轴承、放油螺钉，中间轴及其轴承与正时齿轮，正时平带、张紧轮，曲轴带轮、空气压缩机带轮、曲轴正时齿轮、曲轴前端与后端挡油板，飞轮，油底壳，集滤器，游标尺等；各标注文字可读，但引线与部件的逐一对应未核对。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p17:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "图中标注约40项，仅登记可读标注名，未逐一核对引线指向；标注原文印作「游标尺」（疑为油标尺/机油尺的排印用字）；紧固件类标注（螺栓、垫片、皮带、压紧盖、支架等）未逐项登记"
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0032",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0219",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "机油泵、限压阀、集滤器、机油滤清器与油底壳等",
+   "statement": "润滑系的组成：由机油泵、限压阀、集滤器、机油滤清器与油底壳等构成（书中原文把限压阀列了两次，按一个部件登记）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p18:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "原文部件列举中限压阀出现两次（可能是排版重复），是否确为两个不同位置的限压阀无法从文字判断"
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0033",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0219",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "把润滑油分送至各摩擦面，减小摩擦、减缓磨损，并清洗、冷却摩擦表面，延长发动机寿命",
+   "statement": "润滑系的功能：将润滑油分送到各个摩擦零件的摩擦面上，以减小摩擦力、减缓机件磨损，同时对摩擦表面进行清洗和冷却，从而延长发动机的使用寿命。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p18:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0034",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0221",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图1-9纵剖图：标注进气管、节气门、气缸盖罩、分电器、火花塞、正时传动室盖、气缸盖、排气管、凸轮轴、气缸、气缸体、飞轮、水套、正时齿形带、曲轴带轮、活塞、曲轴正时齿形带轮、曲轴、油底壳",
+   "statement": "图1-9为汽油喷射式发动机的纵剖图，图上标注的部件有进气管、节气门、气缸盖罩、分电器、火花塞、正时传动室盖、气缸盖、排气管、凸轮轴、气缸、气缸体、飞轮、水套、正时齿形带、曲轴带轮、活塞、曲轴正时齿形带轮、曲轴和油底壳。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p18:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0035",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0221",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图1-10横剖图：标注喷油器、排气门、排气道、氧传感器、机油滤清器、进气道、进气门、连杆、曲轴箱、放油螺塞",
+   "statement": "图1-10为汽油喷射式发动机的横剖图，图上标注的部件有喷油器、排气门、排气道、氧传感器、机油滤清器、进气道、进气门、连杆、曲轴箱和放油螺塞。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p18:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0036",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0220",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "电源（蓄电池和发电机）、点火线圈、分电器、火花塞等",
+   "statement": "汽油机点火系的构成：电源（含蓄电池与发电机），再加点火线圈、分电器以及火花塞等。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p18:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0037",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0220",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "按一定时刻向气缸内提供电火花，点燃缸内可燃混合气",
+   "statement": "点火系的功能：按一定时刻向气缸内提供电火花，用来点燃缸内的可燃混合气。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p18:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "汽",
+    "油",
+    "机",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0038",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0222",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "起动机、起动继电器等",
+   "statement": "起动系的组成：由起动机和起动继电器等构成。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0039",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0222",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "带动飞轮旋转获得必要动能和起动转速，使静止发动机起动并转入自行运转",
+   "statement": "起动系的功能：带动飞轮旋转，以获得必要的动能和起动转速，让静止的发动机起动起来并转入自行运转状态。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0040",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0223",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "1988年审定颁布的国家标准 GB 9417—88",
+   "statement": "国产内燃机名称和型号编制方法的国家标准为 GB 9417—88，由国家于1988年重新审定并颁布。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0041",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0223",
+   "predicate": "has_property",
+   "object_id": null,
+   "value": "内燃机名称按所用主要燃料命名（汽油机、柴油机、煤油机等）",
+   "statement": "该标准规定内燃机的名称按其主要使用的燃料来命名，例如汽油机、柴油机、煤油机等。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0042",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0223",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "四项符号：气缸数（阿拉伯数字）；机型系列（缸径数字+行程数拼音首字母）；变型符号（数字改型顺序，短横线隔开）；用途及结构特点（必要时短横线前加机器特征符号）",
+   "statement": "内燃机型号应反映主要结构特征及性能，由四项内容的符号组成：气缸数用阿拉伯数字表示；机型系列用阿拉伯数字表示气缸直径、用汉语拼音首位字母表示完成一个工作循环的行程数；变型符号用数字表示改型顺序并与前面符号以短横线隔开；必要时在短横线前增加表示主要用途和结构特点的机器特征符号。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0043",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0224",
+   "predicate": "decodes_to",
+   "object_id": null,
+   "value": "东风汽车工业公司生产，六缸、四冲程、直列、缸径100mm、水冷、第一种类型产品",
+   "statement": "型号编制示例（汽油机）：EQ6100-1 表示东风汽车工业公司生产的六缸、四冲程、直列、缸径100mm、水冷的第一种类型产品。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0044",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0225",
+   "predicate": "decodes_to",
+   "object_id": null,
+   "value": "第一汽车集团公司生产，六缸、四冲程、直列、缸径110mm、水冷、基本型",
+   "statement": "型号编制示例（柴油机）：CA6110 表示第一汽车集团公司生产的六缸、四冲程、直列、缸径110mm、水冷的基本型产品。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0045",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0223",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "缸数符号用阿拉伯数字；缸径符号用缸径的mm数表示（型号排列图之中部）",
+   "statement": "型号排列图（页边标题「内燃机型号编制规则」）中部规定：缸数符号用阿拉伯数字表示，缸径符号用缸径的毫米数表示。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0046",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0223",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "首部：产品系列符号和换代标志符号由制造厂按需自选字母表示，但需主管标准化机构核准",
+   "statement": "型号排列图首部规定：产品系列符号与换代标志符号，制造厂可按需要自选字母表示，但须经主管部门或主部主管标准化机构核准（图上原文如此）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "图上核准表述原文为「但需主管部委或主部主管标准化机构核准」，措辞本身在原书即有歧义，按图照录"
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0047",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0223",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "冲程符号：E表示二冲程，四冲程不标号",
+   "statement": "型号排列图中部规定：冲程符号用 E 表示二冲程，四冲程则不标注。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0048",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0223",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "气缸排列形式符号：V—V型；P—平距式；无符号—直列或单缸卧式",
+   "statement": "型号排列图中部规定气缸排列形式符号：V 表示 V 型，P 表示平距式，无符号表示直列或单缸卧式（图上原文印作「平距式」）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "图上原文印作「P——平距式」，与 GB 标准常用表述「平卧式」不同，按图照录"
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0049",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0223",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "用途特征符号：Q汽车用、T拖拉机用、M摩托车用、G工程机械用、J铁路机车用、D发电机组用、C船用、无符号通用",
+   "statement": "型号排列图后部规定用途特征符号：Q 汽车用，T 拖拉机用，M 摩托车用，G 工程机械用，J 铁路机车用，D 发电机组用，C 船用，无符号表示通用。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0050",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0223",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "结构特征符号：F风冷、无符号水冷、N凝气冷却、S十字头式、D2可倒转、Z增压",
+   "statement": "型号排列图后部规定结构特征符号：F 表示风冷，无符号表示水冷，N 表示凝气冷却，S 表示十字头式，D2 表示可倒转，Z 表示增压。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0051",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0223",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "尾部区分符号：同一系列产品因改进等原因需区分时，由制造厂选用适当符号表示",
+   "statement": "型号排列图尾部规定区分符号：同系列的产品经改进等变动后需彼此区分时，由制造厂自行选用合适符号表示。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0052",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0226",
+   "predicate": "decodes_to",
+   "object_id": null,
+   "value": "单缸、二冲程、直列、缸径65mm、风冷",
+   "statement": "型号编制示例（柴油机）：1E65F 表示单缸、二冲程、直列、缸径65mm、风冷的柴油机。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p20:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0053",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0223",
+   "predicate": "has_property",
+   "object_id": null,
+   "value": "进口和合资企业发动机编号不受 GB9417—88 限制，由生产企业自行制定",
+   "statement": "进口以及合资企业生产的发动机，其编号规则不受 GB9417—88 限制，一般由生产企业自行制定（出自「相关链接」补充框）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p20:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "进",
+    "口",
+    "及",
+    "合",
+    "资",
+    "企",
+    "业",
+    "生",
+    "产",
+    "的",
+    "发",
+    "动",
+    "机",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0054",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0210",
+   "predicate": "has_property",
+   "object_id": null,
+   "value": "靠混合气自燃着火，故没有点火系",
+   "statement": "柴油机依靠混合气自行着火燃烧，因此不需要点火系（出自「相关链接」补充框）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p20:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0055",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0227",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "多为电子控制；由空气供给系统、燃油供给系统、电子控制系统三大部分组成",
+   "statement": "汽油机的燃油直接喷射系统多采用电子控制形式，整体分三大部分：一是空气供给系统，二是燃油供给系统，三是电子控制系统（出自「相关链接」补充框）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p20:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0056",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0228",
+   "predicate": "defined_as",
+   "object_id": null,
+   "value": "以工质在气缸内对活塞作功为基础的指标；评价实际循环好坏与热变功完善程度；生产使用中应用不多",
+   "statement": "指示指标的定义与用途：凡以工质在缸内对活塞做功的情况作为基础的指标，即为发动机的指示指标；它用于评价实际工作循环进行得好不好、燃料热能变功的完善程度，生产与使用中用得不多。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p20:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0057",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0229",
+   "predicate": "defined_as",
+   "object_id": null,
+   "value": "以曲轴对外输出功率为基础；扣除维持实际循环所消耗的功；评价发动机性能与维修质量都用有效指标",
+   "statement": "有效指标的定义与用途：凡以曲轴向外界输出功率为基础的指标即有效指标；其与指示指标的主要区别，在于扣除了热功转换中维持实际循环所需消耗的功；实际生产和使用中评价发动机性能好坏与维修质量好坏都使用有效指标。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p20:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0058",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0230",
+   "predicate": "has_property",
+   "object_id": null,
+   "value": "Me 与 Pe 同为有效动力性指标，衡量发动机动力性大小",
+   "statement": "有效转矩 Me 和有效功率 Pe 都属于有效动力性指标，用来衡量发动机动力性的大小。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p20:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0059",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0232",
+   "predicate": "defined_as",
+   "object_id": null,
+   "value": "Me = 60×1000Pe/(2πn) = 9550Pe/n（N·m）；n 为发动机转速（r/min）；Pe 单位为 kW",
+   "statement": "有效转矩与有效功率的换算关系式：Me = 60×1000Pe/(2πn) = 9550Pe/n，单位牛·米（N·m）；式中 Me 为有效转矩，Pe 为有效功率（单位 kW），n 为发动机转速（单位 r/min）。（书中该公式未编号）",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p20:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0060",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0231",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "单位为kW；可用测功机和转速计测定其大小",
+   "statement": "有效功率 Pe 的单位是千瓦（kW），其大小可利用测功机和转速计来测定。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p20:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0061",
+   "subject_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0233",
+   "predicate": "defined_as",
+   "object_id": null,
+   "value": "有效经济性指标；每发出1kW有效功率、1h内消耗的燃油克数",
+   "statement": "有效耗油率 ge 是有效经济性指标，定义为发动机每发出 1kW 有效功率、在 1h 内所消耗的燃油克数。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p20:e7"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  }
+ ],
+ "edges": [],
+ "evidence": [
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e1",
+   "source_book_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL",
+   "pdf_page_index": 15,
+   "printed_page_label": "9",
+   "section_id": "u01p15p20",
+   "asset_id": "",
+   "locator": "MD page:15 + page image p0015_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持二冲程汽油机换气过程的收尾描述（排气孔排气、换气孔扫气、活塞上行关孔为止）以及两行程中活塞上下方分工、换气跨越两个行程的小结两条知识",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e2",
+   "source_book_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL",
+   "pdf_page_index": 15,
+   "printed_page_label": "9",
+   "section_id": "u01p15p20",
+   "asset_id": "",
+   "locator": "MD page:15 + page image p0015_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持1.3.2节开头两条知识：二冲程柴油机进气为纯空气且废气经专设排气门排出；换气泵把空气加压到0.12~0.14MPa后经空气室与缸壁一圈进气孔入缸",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e3",
+   "source_book_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL",
+   "pdf_page_index": 15,
+   "printed_page_label": "9",
+   "section_id": "u01p15p20",
+   "asset_id": "",
+   "locator": "MD page:15 + page image p0015_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持二冲程柴油机第一行程的三段过程：换气（进气孔与排气门先开）、压缩（两孔关闭后）、临近上止点喷油自行着火",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e4",
+   "source_book_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL",
+   "pdf_page_index": 15,
+   "printed_page_label": "9",
+   "section_id": "u01p15p20",
+   "asset_id": "",
+   "locator": "MD page:15 + page image p0015_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持二冲程柴油机第二行程过程：燃气推活塞下行作功，约三分之二行程处排气门开启排气，随后进气孔开启换气",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e5",
+   "source_book_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL",
+   "pdf_page_index": 15,
+   "printed_page_label": "9",
+   "section_id": "u01p15p20",
+   "asset_id": "",
+   "locator": "MD page:15 + page image p0015_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持1.3.3节三条特点：进排气重叠导致混合气损失与经济性差、柴油机无此损失；一个循环曲轴转一周、同排量理论功率两倍而实际1.5~1.6倍；二冲程汽油机多用于摩托车、二冲程柴油机用于部分中型汽车",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e6",
+   "source_book_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL",
+   "pdf_page_index": 15,
+   "printed_page_label": "9",
+   "section_id": "u01p15p20",
+   "asset_id": "u01p15p20-15-1",
+   "locator": "MD page:15 图1-7 + page image p0015_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图1-7二冲程柴油机工作循环图，四个分图对应换气、压缩、喷油着火、排气门开启并换气阶段，图上可读出换气泵、进气孔、喷油器、排气门、空气室等标注",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e1",
+   "source_book_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL",
+   "pdf_page_index": 16,
+   "printed_page_label": "10",
+   "section_id": "u01p15p20",
+   "asset_id": "",
+   "locator": "MD page:16 + page image p0016_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "「相关链接」框前两条：行程的定义（活塞在两止点间运动一次）；发动机工作容积即排量是衡量轿车等级的指标、排量越大等级越高",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e2",
+   "source_book_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL",
+   "pdf_page_index": 16,
+   "printed_page_label": "10",
+   "section_id": "u01p15p20",
+   "asset_id": "",
+   "locator": "MD page:16 + page image p0016_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "「相关链接」框压缩比条目：柴油机约15~22、汽油机一般6~8（过高爆燃）、现代汽油机改进后约10、采用进气增压后压缩比可降低",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e3",
+   "source_book_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL",
+   "pdf_page_index": 16,
+   "printed_page_label": "10",
+   "section_id": "u01p15p20",
+   "asset_id": "",
+   "locator": "MD page:16 + page image p0016_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持第2节总体构成：汽油机为两大机构加五大系统、柴油机为两大机构加四大系统且无点火系",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e4",
+   "source_book_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL",
+   "pdf_page_index": 16,
+   "printed_page_label": "10",
+   "section_id": "u01p15p20",
+   "asset_id": "",
+   "locator": "MD page:16 + page image p0016_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持2.1.1节：曲柄连杆机构由机体、活塞连杆组、曲轴飞轮组组成及其运动转换功能；机体兼作安装基础并参与配气、燃料供给、冷却、润滑各系",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e5",
+   "source_book_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL",
+   "pdf_page_index": 16,
+   "printed_page_label": "10",
+   "section_id": "u01p15p20",
+   "asset_id": "",
+   "locator": "MD page:16 + page image p0016_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持2.1.2节：配气机构由气门组和气门传动组组成，按各缸工作顺序与循环要求定时开闭进排气门",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e6",
+   "source_book_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL",
+   "pdf_page_index": 16,
+   "printed_page_label": "10",
+   "section_id": "u01p15p20",
+   "asset_id": "",
+   "locator": "MD page:16 + page image p0016_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持2.1.3节开头：汽、柴油机燃料供给系结构差异大，汽油系分化油器式与燃油直接喷射式两类（组成列举跨页）",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p17:e1",
+   "source_book_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL",
+   "pdf_page_index": 17,
+   "printed_page_label": "11",
+   "section_id": "u01p15p20",
+   "asset_id": "",
+   "locator": "MD page:17 + page image p0017_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持燃料供给系组成与功能四条知识：化油器式系部件列举（跨页收尾）及其配气配浓度功能；柴油机燃料供给系部件列举及其供纯空气、定时喷油调功率转速功能",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p17:e2",
+   "source_book_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL",
+   "pdf_page_index": 17,
+   "printed_page_label": "11",
+   "section_id": "u01p15p20",
+   "asset_id": "",
+   "locator": "MD page:17 + page image p0017_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持2.1.4节三条知识：冷却系分水冷/风冷两类且现代汽车多用水冷；水冷式由水泵、散热器、风扇、分水管、节温器、水套组成；冷却系冷却高温零件并经散热器散热保证正常工作温度",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p17:e3",
+   "source_book_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL",
+   "pdf_page_index": 17,
+   "printed_page_label": "11",
+   "section_id": "u01p15p20",
+   "asset_id": "u01p15p20-17-1",
+   "locator": "MD page:17 图1-8 + page image p0017_150dpi + p0017_crop0_300dpi（局部放大件 p0017_fig18_bottom_labels.png、p0017_fig18_top_labels.png）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图1-8发动机全图的部件标注清单，标注文字经300dpi局部放大核对（底部标注群与顶部标注群），引线逐一对应未核对",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p18:e1",
+   "source_book_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL",
+   "pdf_page_index": 18,
+   "printed_page_label": "12",
+   "section_id": "u01p15p20",
+   "asset_id": "",
+   "locator": "MD page:18 + page image p0018_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持2.1.5节润滑系组成（机油泵、限压阀、集滤器、机油滤清器、油底壳等，原文限压阀列两次）与功能（减摩、缓磨、清洗、冷却摩擦面）",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p18:e2",
+   "source_book_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL",
+   "pdf_page_index": 18,
+   "printed_page_label": "12",
+   "section_id": "u01p15p20",
+   "asset_id": "u01p15p20-18-1",
+   "locator": "MD page:18 图1-9 + page image p0018_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图1-9汽油喷射式发动机纵剖图标注清单：进气管、节气门、气缸盖罩、分电器、火花塞、正时传动室盖、气缸盖、排气管、凸轮轴、气缸、气缸体、飞轮、水套、正时齿形带、曲轴带轮、活塞、曲轴正时齿形带轮、曲轴、油底壳",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p18:e3",
+   "source_book_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL",
+   "pdf_page_index": 18,
+   "printed_page_label": "12",
+   "section_id": "u01p15p20",
+   "asset_id": "u01p15p20-18-2",
+   "locator": "MD page:18 图1-10 + page image p0018_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图1-10汽油喷射式发动机横剖图标注清单：喷油器、排气门、排气道、氧传感器、机油滤清器、进气道、进气门、连杆、曲轴箱、放油螺塞",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p18:e4",
+   "source_book_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL",
+   "pdf_page_index": 18,
+   "printed_page_label": "12",
+   "section_id": "u01p15p20",
+   "asset_id": "",
+   "locator": "MD page:18 + page image p0018_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持2.1.6节点火系组成（电源含蓄电池和发电机、点火线圈、分电器、火花塞）与功能（定时提供电火花点燃混合气）",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e1",
+   "source_book_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL",
+   "pdf_page_index": 19,
+   "printed_page_label": "13",
+   "section_id": "u01p15p20",
+   "asset_id": "",
+   "locator": "MD page:19 + page image p0019_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持2.1.7节起动系组成（起动机、起动继电器等）与功能（带动飞轮获得动能和起动转速使发动机起动运转）",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e2",
+   "source_book_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL",
+   "pdf_page_index": 19,
+   "printed_page_label": "13",
+   "section_id": "u01p15p20",
+   "asset_id": "",
+   "locator": "MD page:19 + page image p0019_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持2.2节三条知识：GB 9417—88 为1988年审定颁布；内燃机名称按主要燃料命名；型号由气缸数、机型系列、变型符号、用途及结构特点四项符号组成",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e3",
+   "source_book_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL",
+   "pdf_page_index": 19,
+   "printed_page_label": "13",
+   "section_id": "u01p15p20",
+   "asset_id": "",
+   "locator": "MD page:19 + page image p0019_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持两个型号编制示例：EQ6100-1（东风、六缸、四冲程、直列、缸径100mm、水冷、第一类型）与 CA6110（一汽、六缸、四冲程、直列、缸径110mm、水冷、基本型）",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e4",
+   "source_book_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL",
+   "pdf_page_index": 19,
+   "printed_page_label": "13",
+   "section_id": "u01p15p20",
+   "asset_id": "u01p15p20-19-1",
+   "locator": "MD page:19 型号排列图 + page image p0019_150dpi + p0019_crop0_300dpi（局部放大件 p0019_model_diagram_left.png、p0019_model_diagram_right.png）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "型号排列顺序图（首部/中部/后部/尾部）经300dpi放大逐条核对：缸数与缸径符号、首部系列换代符号、冲程符号E、排列形式V/平距式/无符号、用途符号QTMGJDC、结构符号F/N/S/D2/Z、尾部区分符号",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p20:e1",
+   "source_book_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL",
+   "pdf_page_index": 20,
+   "printed_page_label": "14",
+   "section_id": "u01p15p20",
+   "asset_id": "",
+   "locator": "MD page:20 + page image p0020_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持型号编制示例：柴油机 1E65F 表示单缸、二冲程、直列、缸径65mm、风冷",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p20:e2",
+   "source_book_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL",
+   "pdf_page_index": 20,
+   "printed_page_label": "14",
+   "section_id": "u01p15p20",
+   "asset_id": "",
+   "locator": "MD page:20 + page image p0020_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "「相关链接」框三条：进口合资发动机编号不受GB9417—88限制由企业自定；柴油机混合气自燃着火故无点火系；汽油机燃油直喷系统多为电控、由空气供给/燃油供给/电子控制三部分组成",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p20:e3",
+   "source_book_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL",
+   "pdf_page_index": 20,
+   "printed_page_label": "14",
+   "section_id": "u01p15p20",
+   "asset_id": "",
+   "locator": "MD page:20 + page image p0020_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持3.1节指示指标与有效指标的定义和用途：指示指标以缸内工质对活塞作功为基础、应用不多；有效指标以曲轴输出功率为基础、扣除维持循环的功，评价性能与维修质量都用它",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p20:e4",
+   "source_book_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL",
+   "pdf_page_index": 20,
+   "printed_page_label": "14",
+   "section_id": "u01p15p20",
+   "asset_id": "",
+   "locator": "MD page:20 + page image p0020_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持3.1.1节开头：有效转矩Me与有效功率Pe同为有效动力性指标，衡量发动机动力性大小",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p20:e5",
+   "source_book_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL",
+   "pdf_page_index": 20,
+   "printed_page_label": "14",
+   "section_id": "u01p15p20",
+   "asset_id": "u01p15p20-20-1",
+   "locator": "MD page:20 公式 + page image p0020_150dpi",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "observation_summary": "公式 Me=60×1000Pe/(2πn)=9550Pe/n（N·m）及符号说明（n为转速r/min），书中未编号，150dpi下公式数字清晰可辨",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p20:e6",
+   "source_book_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL",
+   "pdf_page_index": 20,
+   "printed_page_label": "14",
+   "section_id": "u01p15p20",
+   "asset_id": "",
+   "locator": "MD page:20 + page image p0020_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持3.1.1节末：有效功率Pe单位为kW，可用测功机和转速计测定",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p20:e7",
+   "source_book_id": "book:197fgux-sQ8YPhRkInFu0ojbah88W_plL",
+   "pdf_page_index": 20,
+   "printed_page_label": "14",
+   "section_id": "u01p15p20",
+   "asset_id": "",
+   "locator": "MD page:20 + page image p0020_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持3.1.2节：有效耗油率ge为有效经济性指标，指每发出1kW有效功率、1h内消耗的燃油克数",
+   "reader_model": "glm-flash-free"
+  }
+ ],
+ "open_questions": []
+}

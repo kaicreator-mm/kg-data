@@ -6,6 +6,128 @@ Review: `GENERATED_REVIEW_PENDING`
 
 This is an original summary, not a reproduction of source text; scope and evidence follow each claim.
 
+- **defined_as**: 二冲程汽油机的换气过程指：燃烧后的废气先靠自身压力从排气孔排出，随后换气孔开启，曲轴箱内已预压的混合气进入气缸并把残余废气扫出；该过程一直持续到下一行程活塞再次上行、重新关闭换气孔和排气孔时才结束。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e1.  
+- **has_property**: 二冲程汽油机两个行程的分工：第一行程中活塞上方进行换气和压缩、活塞下方进行进气；第二行程中活塞上方进行作功和换气、活塞下方预压混合气；换气过程跨越两个行程。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e1.  
+- **has_property**: 二冲程柴油机与二冲程汽油机工作循环的主要差别：进入气缸的是纯空气，废气改由专门设置的排气门排出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e2.  
+- **has_function**: 换气泵的作用：将新鲜空气的压力提升到0.12MPa~0.14MPa，随后经气缸外部的空气室以及气缸壁上一圈进气孔送入气缸内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e2.  
+- **has_property**: 二冲程柴油机第一行程（活塞自下止点上行）：开始时进气孔与排气门均开启，由换气泵加压的新鲜空气入缸完成换气；活塞上移先后关闭进气孔和排气门后，缸内空气被压缩；临近上止点时喷油器喷入雾状柴油并自行着火燃烧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e3.  
+- **has_property**: 二冲程柴油机第二行程（活塞下行）：着火后的高温高压燃气推动活塞下行作功；当活塞下行到约三分之二行程处排气门开启，废气靠自身压力排出；此后进气孔开启，换气方式与二冲程汽油机相近。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e4.  
+- **has_property**: 二冲程发动机的进、排气过程几乎完全重叠，换气时既有混合气损失、废气又难排干净，经济性较差；二冲程柴油机由于进气是纯空气，不存在混合气损失。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e5.  
+- **has_property**: 二冲程发动机完成一个工作循环曲轴仅转一圈，转速相同时作功次数比四冲程多一倍，运转较平稳；与同排量四冲程相比理论功率为两倍，但计入换气时的混合气损失后实际约为1.5~1.6倍。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e5.  
+- **has_property**: 二冲程汽油机的应用情况：在摩托车上采用较多。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e5.  
+- **has_property**: 二冲程柴油机因没有混合气损失，经济性优于二冲程汽油机，在一些中型汽车上也有采用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e5.  
+- **illustrated_by**: 图1-7以a、b、c、d四个分图画出带换气泵的二冲程柴油机工作循环，分别对应换气、压缩、喷油着火、排气门开启并换气四个阶段；图上标注了换气泵、进气孔、喷油器、排气门和空气室。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e6.  
+- **defined_as**: 行程的定义：活塞从一个止点移动到另一个止点、运动一次的过程称为一个行程（出自「相关链接」补充框）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e1.  
+- **has_property**: 发动机工作容积（排量）是衡量轿车等级的一项重要指标，排量越大，轿车等级越高（出自「相关链接」补充框）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e1.  
+- **has_value**: 压缩比取值范围：柴油机压缩比偏高，约在15~22；汽油机压缩比过高会引发爆燃，一般取6~8；现代汽油机经结构和材料改进后压缩比可提高到10左右（出自「相关链接」补充框）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e2.  
+- **has_property**: 发动机采用进气增压系统之后，其压缩比可以适当降低（出自「相关链接」补充框）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e2.  
+- **has_value**: 汽油发动机的总体构成：通常由曲柄连杆机构和配气机构两大机构，以及燃料供给系、润滑系、冷却系、点火系、起动系五大系统组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e3.  
+- **has_value**: 柴油发动机的总体构成：通常由两大机构和四大系统组成，与汽油机相比没有点火系。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e3.  
+- **has_value**: 曲柄连杆机构的组成：由机体、活塞连杆组和曲轴飞轮组三部分构成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e4.  
+- **has_function**: 曲柄连杆机构的功能：将燃料燃烧产生的热能，经由活塞的直线往复运动转换为曲轴的旋转运动，从而对外输出动力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e4.  
+- **has_function**: 机体的作用：既是发动机各机构、各系统及一些其他部件的安装基础，其许多部分本身又构成配气机构、燃料供给系、冷却系和润滑系的一部分。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e4.  
+- **has_value**: 配气机构的组成：由气门组和气门传动组两部分构成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e5.  
+- **has_function**: 配气机构的功能：依照发动机各缸工作顺序和工作循环的要求，定时打开和关闭各缸进、排气门，使发动机得以进行换气过程。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e5.  
+- **has_property**: 汽油机与柴油机的燃料供给系由于供油方式和燃烧过程不同，结构上差别很大；汽油燃料供给系又分为化油器式与燃油直接喷射式两类。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e6.  
+- **has_value**: 通常所用的化油器式燃料供给系，其部件为燃油箱、汽油泵、汽油滤清器、化油器等供油装置，连同空气滤清器、进排气歧管及排气消声器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p17:e1.  
+- **has_function**: 化油器式燃料供给系的功能：根据发动机不同工况的要求，配出数量与浓度合适的可燃混合气送入气缸，并在燃烧作功之后把废气排到大气中。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p17:e1.  
+- **has_value**: 柴油机燃料供给系的部件构成：燃油箱、输油泵、喷油泵、柴油滤清器等，以及进排气管和排气消声器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p17:e1.  
+- **has_function**: 柴油机燃料供给系的功能：向气缸内供给纯空气，并在规定时刻向缸内喷入定量雾化柴油，以此调节发动机的输出功率和转速，最后把燃烧后的废气排出气缸。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p17:e1.  
+- **has_property**: 冷却系按冷却方式分为水冷式与风冷式两类，现代汽车一般都采用水冷式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p17:e2.  
+- **has_value**: 水冷式冷却系的组成：由水泵、散热器、风扇、分水管、节温器以及位于机体内的水套等构成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p17:e2.  
+- **has_function**: 冷却系的功能：利用冷却水对高温零件进行冷却，并通过散热器把热量散发到大气中，从而保证发动机在正常的温度状态下工作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p17:e2.  
+- **illustrated_by**: 图1-8为一台发动机的整体剖视图（图上有火花塞，应为汽油机），标注的部件包括凸轮轴及其罩盖、前端油封、正时齿轮、轴承，加油盖，挡油板，进气门、排气门、气门弹簧、液力挺杆，上罩盖、下罩盖，气缸垫、气缸盖、气缸体，火花塞，活塞、活塞销，连杆总成，曲轴、主轴承、放油螺钉，中间轴及其轴承与正时齿轮，正时平带、张紧轮，曲轴带轮、空气压缩机带轮、曲轴正时齿轮、曲轴前端与后端挡油板，飞轮，油底壳，集滤器，游标尺等；各标注文字可读，但引线与部件的逐一对应未核对。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p17:e3.  
+- **has_value**: 润滑系的组成：由机油泵、限压阀、集滤器、机油滤清器与油底壳等构成（书中原文把限压阀列了两次，按一个部件登记）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p18:e1.  
+- **has_function**: 润滑系的功能：将润滑油分送到各个摩擦零件的摩擦面上，以减小摩擦力、减缓机件磨损，同时对摩擦表面进行清洗和冷却，从而延长发动机的使用寿命。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p18:e1.  
+- **illustrated_by**: 图1-9为汽油喷射式发动机的纵剖图，图上标注的部件有进气管、节气门、气缸盖罩、分电器、火花塞、正时传动室盖、气缸盖、排气管、凸轮轴、气缸、气缸体、飞轮、水套、正时齿形带、曲轴带轮、活塞、曲轴正时齿形带轮、曲轴和油底壳。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p18:e2.  
+- **illustrated_by**: 图1-10为汽油喷射式发动机的横剖图，图上标注的部件有喷油器、排气门、排气道、氧传感器、机油滤清器、进气道、进气门、连杆、曲轴箱和放油螺塞。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p18:e3.  
+- **has_value**: 汽油机点火系的构成：电源（含蓄电池与发电机），再加点火线圈、分电器以及火花塞等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p18:e4.  
+- **has_function**: 点火系的功能：按一定时刻向气缸内提供电火花，用来点燃缸内的可燃混合气。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p18:e4.  
+- **has_value**: 起动系的组成：由起动机和起动继电器等构成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e1.  
+- **has_function**: 起动系的功能：带动飞轮旋转，以获得必要的动能和起动转速，让静止的发动机起动起来并转入自行运转状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e1.  
+- **has_value**: 国产内燃机名称和型号编制方法的国家标准为 GB 9417—88，由国家于1988年重新审定并颁布。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e2.  
+- **has_property**: 该标准规定内燃机的名称按其主要使用的燃料来命名，例如汽油机、柴油机、煤油机等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e2.  
+- **has_value**: 内燃机型号应反映主要结构特征及性能，由四项内容的符号组成：气缸数用阿拉伯数字表示；机型系列用阿拉伯数字表示气缸直径、用汉语拼音首位字母表示完成一个工作循环的行程数；变型符号用数字表示改型顺序并与前面符号以短横线隔开；必要时在短横线前增加表示主要用途和结构特点的机器特征符号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e2.  
+- **decodes_to**: 型号编制示例（汽油机）：EQ6100-1 表示东风汽车工业公司生产的六缸、四冲程、直列、缸径100mm、水冷的第一种类型产品。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e3.  
+- **decodes_to**: 型号编制示例（柴油机）：CA6110 表示第一汽车集团公司生产的六缸、四冲程、直列、缸径110mm、水冷的基本型产品。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e3.  
+- **has_value**: 型号排列图（页边标题「内燃机型号编制规则」）中部规定：缸数符号用阿拉伯数字表示，缸径符号用缸径的毫米数表示。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e4.  
+- **has_value**: 型号排列图首部规定：产品系列符号与换代标志符号，制造厂可按需要自选字母表示，但须经主管部门或主部主管标准化机构核准（图上原文如此）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e4.  
+- **has_value**: 型号排列图中部规定：冲程符号用 E 表示二冲程，四冲程则不标注。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e4.  
+- **has_value**: 型号排列图中部规定气缸排列形式符号：V 表示 V 型，P 表示平距式，无符号表示直列或单缸卧式（图上原文印作「平距式」）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e4.  
+- **has_value**: 型号排列图后部规定用途特征符号：Q 汽车用，T 拖拉机用，M 摩托车用，G 工程机械用，J 铁路机车用，D 发电机组用，C 船用，无符号表示通用。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e4.  
+- **has_value**: 型号排列图后部规定结构特征符号：F 表示风冷，无符号表示水冷，N 表示凝气冷却，S 表示十字头式，D2 表示可倒转，Z 表示增压。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e4.  
+- **has_value**: 型号排列图尾部规定区分符号：同系列的产品经改进等变动后需彼此区分时，由制造厂自行选用合适符号表示。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e4.  
+- **decodes_to**: 型号编制示例（柴油机）：1E65F 表示单缸、二冲程、直列、缸径65mm、风冷的柴油机。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p20:e1.  
+- **has_property**: 进口以及合资企业生产的发动机，其编号规则不受 GB9417—88 限制，一般由生产企业自行制定（出自「相关链接」补充框）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p20:e2.  
+- **has_property**: 柴油机依靠混合气自行着火燃烧，因此不需要点火系（出自「相关链接」补充框）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p20:e2.  
+- **has_value**: 汽油机的燃油直接喷射系统多采用电子控制形式，整体分三大部分：一是空气供给系统，二是燃油供给系统，三是电子控制系统（出自「相关链接」补充框）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p20:e2.  
+- **defined_as**: 指示指标的定义与用途：凡以工质在缸内对活塞做功的情况作为基础的指标，即为发动机的指示指标；它用于评价实际工作循环进行得好不好、燃料热能变功的完善程度，生产与使用中用得不多。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p20:e3.  
+- **defined_as**: 有效指标的定义与用途：凡以曲轴向外界输出功率为基础的指标即有效指标；其与指示指标的主要区别，在于扣除了热功转换中维持实际循环所需消耗的功；实际生产和使用中评价发动机性能好坏与维修质量好坏都使用有效指标。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p20:e3.  
+- **has_property**: 有效转矩 Me 和有效功率 Pe 都属于有效动力性指标，用来衡量发动机动力性的大小。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p20:e4.  
+- **defined_as**: 有效转矩与有效功率的换算关系式：Me = 60×1000Pe/(2πn) = 9550Pe/n，单位牛·米（N·m）；式中 Me 为有效转矩，Pe 为有效功率（单位 kW），n 为发动机转速（单位 r/min）。（书中该公式未编号）  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p20:e5.  
+- **has_value**: 有效功率 Pe 的单位是千瓦（kW），其大小可利用测功机和转速计来测定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p20:e6.  
+- **defined_as**: 有效耗油率 ge 是有效经济性指标，定义为发动机每发出 1kW 有效功率、在 1h 内所消耗的燃油克数。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p20:e7.  
 - **defined_by_standard**: 教材依据 GB/T 3730.1—2001《汽车和挂车车辆类型的术语和定义》对车辆进行分类。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p9:e2.  
 - **defined_by_standard**: 教材对车辆分类时，同时以《机动车辆及挂车分类》（GB/T 15089—2001）为依据。  

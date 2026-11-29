@@ -1,0 +1,3414 @@
+{
+ "book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+ "chapter_id": "c01s3",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0201",
+   "label": "内燃机性能指标",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0202",
+   "label": "指示性能指标",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0203",
+   "label": "有效性能指标",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0204",
+   "label": "环境性能指标",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0205",
+   "label": "其他性能指标",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0206",
+   "label": "平均指示压力 pi",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0207",
+   "label": "指示功率 Pi",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0208",
+   "label": "指示效率 ηi",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0209",
+   "label": "指示耗油率 gi",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0210",
+   "label": "循环指示功 Wi",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0211",
+   "label": "每缸工作容积 Vh",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0212",
+   "label": "内燃机转速 n",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0213",
+   "label": "内燃机行程数 τ",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0214",
+   "label": "燃料低热值 Hu",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0215",
+   "label": "每小时燃油消耗量 Gf",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0216",
+   "label": "有效功率 Pe",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0217",
+   "label": "平均有效压力 pe",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0218",
+   "label": "机械损失功率 Pm",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0219",
+   "label": "有效转矩 Te",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0220",
+   "label": "有效效率 ηe",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0221",
+   "label": "有效耗油率 ge",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0222",
+   "label": "机械效率 ηm",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0223",
+   "label": "循环有效功 We",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0224",
+   "label": "495T 型柴油机",
+   "kind": "Concept",
+   "applicability": "内燃机型号编制示例"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0225",
+   "label": "4120F 型柴油机",
+   "kind": "Concept",
+   "applicability": "内燃机型号编制示例"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0226",
+   "label": "YZ6102Q 型柴油机",
+   "kind": "Concept",
+   "applicability": "内燃机型号编制示例"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0227",
+   "label": "循环消耗热量 Q1",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0228",
+   "label": "升功率 PL",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0229",
+   "label": "比质量 Ga",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0230",
+   "label": "内燃机结构质量 G1",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0231",
+   "label": "运转性能指标",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0232",
+   "label": "排气品质（内燃机排放污染）",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0233",
+   "label": "一氧化碳（CO）",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0234",
+   "label": "碳氢化合物（HC）",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0235",
+   "label": "氮氧化物（NOx）",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0236",
+   "label": "二氧化硫（SO2）",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0237",
+   "label": "汽油机",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0238",
+   "label": "柴油机",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0239",
+   "label": "汽油车怠速污染物排放标准（表1-4）",
+   "kind": "Standard",
+   "applicability": "汽油车怠速工况排放"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0240",
+   "label": "柴油车自由加速烟度排放标准（表1-5）",
+   "kind": "Standard",
+   "applicability": "柴油车自由加速烟度排放"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0241",
+   "label": "噪声（内燃机）",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0242",
+   "label": "启动性能（内燃机）",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0243",
+   "label": "可靠性（内燃机）",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0244",
+   "label": "耐久性（内燃机）",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0245",
+   "label": "机械负荷（内燃机）",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0246",
+   "label": "热负荷（内燃机）",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0247",
+   "label": "化学蚀损（内燃机）",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0248",
+   "label": "内燃机热平衡",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0249",
+   "label": "增压柴油机",
+   "kind": "Concept",
+   "applicability": ""
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0001",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0201",
+   "predicate": "has_classification",
+   "object_id": null,
+   "value": "指示性能指标、有效性能指标、环境性能指标、其他性能指标",
+   "statement": "为体现动力性、经济性、运转性与耐久可靠性等方面的特点并便于相互比较，内燃机以性能参数作评价指标，全部指标被划为指示、有效、环境、其他四大类。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0002",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0201",
+   "predicate": "comprises",
+   "object_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0202",
+   "value": null,
+   "statement": "指示性能指标是内燃机性能指标的四大分类之一。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0003",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0201",
+   "predicate": "comprises",
+   "object_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0203",
+   "value": null,
+   "statement": "有效性能指标是内燃机性能指标的四大分类之一。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0004",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0201",
+   "predicate": "comprises",
+   "object_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0204",
+   "value": null,
+   "statement": "环境性能指标是内燃机性能指标的四大分类之一。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0005",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0201",
+   "predicate": "comprises",
+   "object_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0205",
+   "value": null,
+   "statement": "其他性能指标是内燃机性能指标的四大分类之一。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0006",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0202",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "用于评判汽缸内部实际工作循环优劣的指标称作指示性能指标：其中 pi、Pi 反映循环的动力性，ηi、gi 反映循环的经济性；这些指标可借助示功图等测试手段计算求出。",
+   "statement": "用于评判汽缸内部实际工作循环优劣的指标称作指示性能指标：其中 pi、Pi 反映循环的动力性，ηi、gi 反映循环的经济性；这些指标可借助示功图等测试手段计算求出。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0007",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0206",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "平均指示压力被定义为内燃机单位工作容积在一个实际循环中所作出的指示功。",
+   "statement": "平均指示压力被定义为内燃机单位工作容积在一个实际循环中所作出的指示功。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0008",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0206",
+   "predicate": "has_formula",
+   "object_id": null,
+   "value": "pi = Wi / Vh，单位 kPa（式1-5）",
+   "statement": "按式(1-5)，平均指示压力 pi 等于循环指示功 Wi 除以每缸工作容积 Vh，以 kPa 计。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0009",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0210",
+   "predicate": "has_formula",
+   "object_id": null,
+   "value": "Wi = Fi · a · b",
+   "statement": "循环指示功 Wi 指一个实际循环中工质对活塞所作的有用功，单位 J；由 Wi=Fi·a·b 求得，其中 Fi 为示功图面积（cm²），a 为示功图纵坐标比例尺（Pa/cm），b 为示功图横坐标比例尺（m³/cm）。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "OCR 文本把横坐标比例尺单位误作 m²/cm，页面图像实为 m³/cm，以图为准。"
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0010",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0211",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "式(1-5)中的符号 Vh 表示每缸工作容积，单位为 L。",
+   "statement": "式(1-5)中的符号 Vh 表示每缸工作容积，单位为 L。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0011",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0207",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "指示功率指内燃机在单位时间内所作出的指示功。",
+   "statement": "指示功率指内燃机在单位时间内所作出的指示功。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0012",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0207",
+   "predicate": "has_formula",
+   "object_id": null,
+   "value": "Pi = pi × Vh × (n/60) × (2/τ) × i = pi·Vh·n·i / (30τ) × 10^-3，单位 kW（式1-6）",
+   "statement": "按式(1-6)，指示功率可先写成 pi 乘 Vh、乘 n/60、乘 2/τ、乘 i 的形式，整理后为 pi·Vh·n·i 除以 30τ 再乘 10⁻³，以 kW 计。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e7"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0013",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0212",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "式(1-6)中的符号 n 表示内燃机转速，单位 r/min。",
+   "statement": "式(1-6)中的符号 n 表示内燃机转速，单位 r/min。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e7"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0014",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0213",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "式(1-6)中的符号 τ 表示内燃机的行程数。",
+   "statement": "式(1-6)中的符号 τ 表示内燃机的行程数。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e7"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0015",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0208",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "指示效率指实际循环指示功所相当的热量与同期所消耗燃料热量二者的比值。",
+   "statement": "指示效率指实际循环指示功所相当的热量与同期所消耗燃料热量二者的比值。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e8"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0016",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0208",
+   "predicate": "has_formula",
+   "object_id": null,
+   "value": "ηi = Wi / Q1（式1-7）",
+   "statement": "按式(1-7)，指示效率 ηi 等于循环指示功 Wi 与相应消耗热量 Q1 之商。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e9"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0017",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0206",
+   "predicate": "has_figure",
+   "object_id": null,
+   "value": "图1-11 内燃机的指示功与平均指示压力：p-V 坐标下阴影面积表示循环指示功，其等效矩形以 pi 为高、Vh 为宽",
+   "statement": "图1-11 用 p-V 示功图与下方等效矩形直观表达了循环指示功与平均指示压力之间的对应关系：阴影面积即指示功，可折算成以 pi 为高、Vh 为宽的矩形。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e10"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0018",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0224",
+   "predicate": "decodes_to",
+   "object_id": null,
+   "value": "4 缸、直列式、四行程、缸径 95 mm、水冷、配套拖拉机使用的柴油机",
+   "statement": "型号代号 495T 的含义：4 缸、直列布置、四行程，缸径 95 mm，水冷却，属拖拉机用柴油机。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内燃机型号编制示例"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0019",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0225",
+   "predicate": "decodes_to",
+   "object_id": null,
+   "value": "4 缸、四行程、缸径 120 mm、风冷、通用柴油机",
+   "statement": "型号代号 4120F 的含义：4 缸、四行程，缸径 120 mm，风冷却，为通用型柴油机。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内燃机型号编制示例"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0020",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0226",
+   "predicate": "decodes_to",
+   "object_id": null,
+   "value": "扬州柴油机厂制造、6 缸直列、四行程、缸径 102 mm、水冷、车用柴油机",
+   "statement": "型号代号 YZ6102Q 的含义：由扬州柴油机厂生产，6 缸直列、四行程，缸径 102 mm，水冷却，属车用柴油机。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内燃机型号编制示例"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0021",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0227",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "符号 Q1 表示为得到指示功 Wi（J）而消耗的热量，单位 J。",
+   "statement": "符号 Q1 表示为得到指示功 Wi（J）而消耗的热量，单位 J。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0022",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0208",
+   "predicate": "has_formula",
+   "object_id": null,
+   "value": "ηi = 3600·Pi / (Gf·Hu)（式1-8）",
+   "statement": "实测得到指示功率 Pi（kW）与每小时燃油消耗量 Gf（kg/h）后，可按式(1-8)由 ηi=3600Pi/(GfHu) 求指示效率；常数 3600 是 1 kW·h 的热当量（kJ）。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0023",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0215",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "符号 Gf 表示内燃机每小时的燃油消耗量，单位 kg/h。",
+   "statement": "符号 Gf 表示内燃机每小时的燃油消耗量，单位 kg/h。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0024",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0214",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "符号 Hu 表示所用燃料的低热值，单位 kJ/kg。",
+   "statement": "符号 Hu 表示所用燃料的低热值，单位 kJ/kg。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0025",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0209",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "指示耗油率指每作 1 kW·h 指示功所耗用的燃油量，习惯上以克计。",
+   "statement": "指示耗油率指每作 1 kW·h 指示功所耗用的燃油量，习惯上以克计。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0026",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0209",
+   "predicate": "has_formula",
+   "object_id": null,
+   "value": "gi = Gf / Pi × 10^3，单位 g/(kW·h)（式1-9）",
+   "statement": "按式(1-9)，指示耗油率 gi 等于每小时耗油量 Gf 除以指示功率 Pi 再乘 10³，以 g/(kW·h) 计。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0027",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0208",
+   "predicate": "has_formula",
+   "object_id": null,
+   "value": "ηi = 3.6 / (gi·Hu) × 10^6（式1-10）",
+   "statement": "两个经济性指标 ηi 与 gi 之间满足式(1-10)：指示效率等于 3.6 除以 gi 与 Hu 之积再乘 10⁶。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0028",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0203",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "有效性能指标以曲轴输出功率为基础，用来评判内燃机的设计制造水平与整机性能，主要含有效功率与平均有效压力、有效转矩、有效效率及有效耗油率等。",
+   "statement": "有效性能指标以曲轴输出功率为基础，用来评判内燃机的设计制造水平与整机性能，主要含有效功率与平均有效压力、有效转矩、有效效率及有效耗油率等。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0029",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0216",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "有效功率指由试验实测得到的内燃机曲轴输出功率。",
+   "statement": "有效功率指由试验实测得到的内燃机曲轴输出功率。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0030",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0216",
+   "predicate": "has_formula",
+   "object_id": null,
+   "value": "Pe = Pi − Pm，单位 kW（式1-11）",
+   "statement": "按式(1-11)，有效功率 Pe 等于指示功率 Pi 减去机械损失功率 Pm。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e7"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0031",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0216",
+   "predicate": "has_formula",
+   "object_id": null,
+   "value": "Pe = pe·Vh·n·i / (30τ)，单位 kW（式1-12）",
+   "statement": "按式(1-12)，有效功率亦可由平均有效压力表达：Pe 等于 pe、Vh、n、i 连乘后再除以 30τ。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e7"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "已放大复核：书中式(1-12)确实未印出与式(1-6)对应的 ×10⁻³ 因子，按原文记录，可能为原书排印省略。"
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0032",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0218",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "符号 Pm 表示机械损失功率，单位 kW。",
+   "statement": "符号 Pm 表示机械损失功率，单位 kW。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e7"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0033",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0217",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "符号 pe 表示平均有效压力，单位 kPa。",
+   "statement": "符号 pe 表示平均有效压力，单位 kPa。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e7"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0034",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0219",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "有效转矩指在内燃机曲轴处测得的输出转矩，用来表征内燃机克服负荷的能力。",
+   "statement": "有效转矩指在内燃机曲轴处测得的输出转矩，用来表征内燃机克服负荷的能力。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e8"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0035",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0219",
+   "predicate": "has_formula",
+   "object_id": null,
+   "value": "Pe = 2π·Te·n / (60×10^3) = Te·n / 9550，单位 kW（式1-13）",
+   "statement": "按式(1-13)，由有效转矩求有效功率：Pe 等于 2πTe·n 除以 60×10³，亦即 Te·n 除以 9550。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e9"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0036",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0219",
+   "predicate": "has_formula",
+   "object_id": null,
+   "value": "Te = 9550·Pe / n，单位 N·m（式1-14）",
+   "statement": "按式(1-14)，有效转矩 Te 等于 9550 与 Pe 之积除以转速 n，以 N·m 计。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e9"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0037",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0220",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "有效效率指实际循环有效功所相当的热量与所消耗燃料热量二者的比值。",
+   "statement": "有效效率指实际循环有效功所相当的热量与所消耗燃料热量二者的比值。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e10"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0038",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0220",
+   "predicate": "has_formula",
+   "object_id": null,
+   "value": "ηe = We / Q1 = Wi·ηm / Q1 = ηi·ηm（式1-15）",
+   "statement": "按式(1-15)，有效效率 ηe 等于 We 与 Q1 之商，并可展开为 Wi·ηm/Q1，即 ηi 与 ηm 的乘积。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e11"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0039",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0222",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "符号 ηm 表示机械效率，其值为 Pe 与 Pi 之比。",
+   "statement": "符号 ηm 表示机械效率，其值为 Pe 与 Pi 之比。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e11"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0040",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0223",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "符号 We 表示实际循环的有效功。",
+   "statement": "符号 We 表示实际循环的有效功。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e10"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0041",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0221",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "有效耗油率指每作 1 kW·h 有效功所耗用的燃油量，习惯上以克计。",
+   "statement": "有效耗油率指每作 1 kW·h 有效功所耗用的燃油量，习惯上以克计。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e12"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0042",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0221",
+   "predicate": "has_formula",
+   "object_id": null,
+   "value": "ge = Gf / Pe × 10^3，单位 g/(kW·h)（式1-16）",
+   "statement": "按式(1-16)，有效耗油率 ge 等于每小时耗油量 Gf 除以有效功率 Pe 再乘 10³，以 g/(kW·h) 计。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e13"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0043",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0220",
+   "predicate": "has_formula",
+   "object_id": null,
+   "value": "ηe = 3.6 / (ge·Hu) × 10^6（式1-17）",
+   "statement": "由有效效率与有效耗油率的定义可导出式(1-17)：ηe 等于 3.6 除以 ge 与 Hu 之积再乘 10⁶。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0044",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0228",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "升功率指内燃机每升工作容积所发出的有效功率。",
+   "statement": "升功率指内燃机每升工作容积所发出的有效功率。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0045",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0228",
+   "predicate": "has_formula",
+   "object_id": null,
+   "value": "PL = Pe/(Vh·i) = pe·Vh·i·n/(30τ·Vh·i) × 10^-3 = pe·n/(30τ) × 10^-3，单位 kW/L（式1-18）",
+   "statement": "按式(1-18)，升功率等于有效功率除以总工作容积 Vh·i，亦可整理为 pe·n/(30τ) 再乘 10⁻³，以 kW/L 计。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0046",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0228",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "反映排量利用程度；提高升功率是技术发展方向之一",
+   "statement": "升功率反映内燃机对排量的利用程度；书中指出继续提高升功率属于其技术发展的方向之一。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0047",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0229",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "比质量指内燃机结构质量（净质量）与其发出的有效功率（额定功率）的比值，反映内燃机质量的利用程度与结构紧凑性。",
+   "statement": "比质量指内燃机结构质量（净质量）与其发出的有效功率（额定功率）的比值，反映内燃机质量的利用程度与结构紧凑性。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0048",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0229",
+   "predicate": "has_formula",
+   "object_id": null,
+   "value": "Ga = G1 / Pe，单位 kg/kW（式1-19）",
+   "statement": "按式(1-19)，比质量 Ga 等于结构质量 G1 除以有效功率 Pe，以 kg/kW 计。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0049",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0230",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "符号 G1 表示内燃机的结构质量，单位 kg。",
+   "statement": "符号 G1 表示内燃机的结构质量，单位 kg。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0050",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0237",
+   "predicate": "has_typical_range",
+   "object_id": null,
+   "value": "pi 700～1300 kPa；pe 650～1200 kPa；gi 205～320 g/(kW·h)；ge 270～325 g/(kW·h)；ηi 0.25～0.40；ηe 0.25～0.30",
+   "statement": "表1-3 给出汽油机各主要性能指标的参考值范围：平均指示压力、平均有效压力、指示与有效耗油率及两个效率的典型区间如 value 所列。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e7"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "参",
+    "考",
+    "值",
+    "范",
+    "围",
+    "，",
+    "非",
+    "限",
+    "值",
+    "适用对象: 表1-3 内燃机主要性能指标参考值"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0051",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0238",
+   "predicate": "has_typical_range",
+   "object_id": null,
+   "value": "pi 650～1110 kPa；pe 600～950 kPa；gi 170～205 g/(kW·h)；ge 214～285 g/(kW·h)；ηi 0.40～0.50；ηe 0.30～0.40",
+   "statement": "表1-3 给出柴油机各主要性能指标的参考值范围：平均指示压力、平均有效压力、指示与有效耗油率及两个效率的典型区间如 value 所列。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e7"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "参",
+    "考",
+    "值",
+    "范",
+    "围",
+    "，",
+    "非",
+    "限",
+    "值",
+    "适用对象: 表1-3 内燃机主要性能指标参考值"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0052",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0231",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "运转性能指标主要涵盖排气品质、噪声与启动性能等；因其既牵涉环境保护与治理，又直接关系使用者安全与人体健康，故须以统一标准严格管控。",
+   "statement": "运转性能指标主要涵盖排气品质、噪声与启动性能等；因其既牵涉环境保护与治理，又直接关系使用者安全与人体健康，故须以统一标准严格管控。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e8"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0053",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0232",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "排放污染指排出废气内所含的有害成分；这类有害物主要在燃烧过程中生成，须从混合气形成、燃烧过程与排气方式等方面设法控制。",
+   "statement": "排放污染指排出废气内所含的有害成分；这类有害物主要在燃烧过程中生成，须从混合气形成、燃烧过程与排气方式等方面设法控制。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e9"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0054",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0232",
+   "predicate": "comprises",
+   "object_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0233",
+   "value": null,
+   "statement": "一氧化碳（CO）是内燃机排放污染中的主要有害成分之一。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e9"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0055",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0232",
+   "predicate": "comprises",
+   "object_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0234",
+   "value": null,
+   "statement": "碳氢化合物（HC）是内燃机排放污染中的主要有害成分之一。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e9"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0056",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0232",
+   "predicate": "comprises",
+   "object_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0235",
+   "value": null,
+   "statement": "氮氧化物（NOx）是内燃机排放污染中的主要有害成分之一。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e9"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0057",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0232",
+   "predicate": "comprises",
+   "object_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0236",
+   "value": null,
+   "statement": "二氧化硫（SO2）是内燃机排放污染中的主要有害成分之一。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e9"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0058",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0232",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "铅化合物、臭味气体、碳烟等固体微粒；曲轴箱通风孔泄漏的碳氢化合物；汽油箱逸出的燃油蒸汽",
+   "statement": "除 CO、HC、NOx、SO2 外，排放污染还包含铅化合物、臭味气体与碳烟等固体微粒，以及曲轴箱通风孔泄漏的碳氢化合物和汽油箱逸出的燃油蒸汽。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e9"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0059",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0232",
+   "predicate": "has_standard",
+   "object_id": null,
+   "value": "我国已制定废气排放和烟度限制及其测试方法的国家标准（表1-4、表1-5）；世界各国亦制定有内燃机排污标准",
+   "statement": "为保护环境与人体健康，应尽量减少有害排放并对废气净化处理；世界各国已制定内燃机排污标准，我国亦已颁布废气排放与烟度限值及其测试方法的国家标准，即本书表1-4 与表1-5。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e10"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0060",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0239",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "定型汽车：CO I 类 3.5%、II 类 4.0%；HC 四行程 I 类 900、II 类 1200；HC 二行程 I 类 6500、II 类 7000",
+   "statement": "表1-4 规定 1995 年 7 月 1 日以前定型的汽油车怠速污染物限值：CO 按车类 I/II 分别不超过 3.5% 与 4.0%，HC 四行程分别不超过 900 与 1200，二行程分别不超过 6500 与 7000。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e11"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "1",
+    "9",
+    "9",
+    "5",
+    "年",
+    "7",
+    "月",
+    "1",
+    "日",
+    "以",
+    "前",
+    "；",
+    "I",
+    "/",
+    "I",
+    "I",
+    " ",
+    "类",
+    "按",
+    "汽",
+    "车",
+    "最",
+    "大",
+    "总",
+    "质",
+    "量",
+    "划",
+    "分",
+    "（",
+    "续",
+    "表",
+    "注",
+    "：",
+    "I",
+    "≤",
+    "3",
+    "5",
+    "0",
+    "0",
+    "k",
+    "g",
+    "，",
+    "I",
+    "I",
+    "＞",
+    "3",
+    "5",
+    "0",
+    "0",
+    "k",
+    "g",
+    "）",
+    "适用对象: 汽油车怠速污染物排放"
+   ],
+   "counterexamples": "",
+   "unknowns": "表中 HC 数值未印计量单位（CO 以 % 计），数值按表照录。"
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0061",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0239",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "新生产车：CO I 类 4.0%、II 类 4.5%；HC 四行程 I 类 1000、II 类 1500；HC 二行程 I 类 7000、II 类 7800",
+   "statement": "表1-4 规定 1995 年 7 月 1 日以前新生产的汽油车怠速污染物限值：CO 按车类 I/II 分别不超过 4.0% 与 4.5%，HC 四行程分别不超过 1000 与 1500，二行程分别不超过 7000 与 7800。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e11"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "1",
+    "9",
+    "9",
+    "5",
+    "年",
+    "7",
+    "月",
+    "1",
+    "日",
+    "以",
+    "前",
+    "；",
+    "I",
+    "/",
+    "I",
+    "I",
+    " ",
+    "类",
+    "按",
+    "汽",
+    "车",
+    "最",
+    "大",
+    "总",
+    "质",
+    "量",
+    "划",
+    "分",
+    "（",
+    "续",
+    "表",
+    "注",
+    "：",
+    "I",
+    "≤",
+    "3",
+    "5",
+    "0",
+    "0",
+    "k",
+    "g",
+    "，",
+    "I",
+    "I",
+    "＞",
+    "3",
+    "5",
+    "0",
+    "0",
+    "k",
+    "g",
+    "）",
+    "适用对象: 汽油车怠速污染物排放"
+   ],
+   "counterexamples": "",
+   "unknowns": "表中 HC 数值未印计量单位（CO 以 % 计），数值按表照录。"
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0062",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0239",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "在用汽车：CO I 类 4.5%、II 类 5.0%；HC 四行程 I 类 1200、II 类 2000；HC 二行程 I 类 8000、II 类 9000",
+   "statement": "表1-4 规定 1995 年 7 月 1 日以前在用的汽油车怠速污染物限值：CO 按车类 I/II 分别不超过 4.5% 与 5.0%，HC 四行程分别不超过 1200 与 2000，二行程分别不超过 8000 与 9000。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e11"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "1",
+    "9",
+    "9",
+    "5",
+    "年",
+    "7",
+    "月",
+    "1",
+    "日",
+    "以",
+    "前",
+    "；",
+    "I",
+    "/",
+    "I",
+    "I",
+    " ",
+    "类",
+    "按",
+    "汽",
+    "车",
+    "最",
+    "大",
+    "总",
+    "质",
+    "量",
+    "划",
+    "分",
+    "（",
+    "续",
+    "表",
+    "注",
+    "：",
+    "I",
+    "≤",
+    "3",
+    "5",
+    "0",
+    "0",
+    "k",
+    "g",
+    "，",
+    "I",
+    "I",
+    "＞",
+    "3",
+    "5",
+    "0",
+    "0",
+    "k",
+    "g",
+    "）",
+    "适用对象: 汽油车怠速污染物排放"
+   ],
+   "counterexamples": "",
+   "unknowns": "表中 HC 数值未印计量单位（CO 以 % 计），数值按表照录。"
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0063",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0239",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "定型汽车：CO I 类 3.0%、II 类 3.5%；HC 四行程 I 类 600、II 类 900；HC 二行程 I 类 6000、II 类 6500",
+   "statement": "表1-4 续表规定 1995 年 7 月 1 日以后定型的汽油车怠速污染物限值：CO 按车类 I/II 分别不超过 3.0% 与 3.5%，HC 四行程分别不超过 600 与 900，二行程分别不超过 6000 与 6500。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "1",
+    "9",
+    "9",
+    "5",
+    "年",
+    "7",
+    "月",
+    "1",
+    "日",
+    "以",
+    "后",
+    "；",
+    "I",
+    " ",
+    "类",
+    "指",
+    "最",
+    "大",
+    "总",
+    "质",
+    "量",
+    "不",
+    "大",
+    "于",
+    " ",
+    "3",
+    "5",
+    "0",
+    "0",
+    " ",
+    "k",
+    "g",
+    " ",
+    "的",
+    "汽",
+    "车",
+    "，",
+    "I",
+    "I",
+    " ",
+    "类",
+    "指",
+    "大",
+    "于",
+    " ",
+    "3",
+    "5",
+    "0",
+    "0",
+    " ",
+    "k",
+    "g",
+    " ",
+    "的",
+    "汽",
+    "车",
+    "（",
+    "表",
+    "注",
+    "）",
+    "适用对象: 汽油车怠速污染物排放"
+   ],
+   "counterexamples": "",
+   "unknowns": "表中 HC 数值未印计量单位（CO 以 % 计），数值按表照录。"
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0064",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0239",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "新生产车：CO I 类 3.5%、II 类 4.0%；HC 四行程 I 类 700、II 类 1000；HC 二行程 I 类 6500、II 类 7000",
+   "statement": "表1-4 续表规定 1995 年 7 月 1 日以后新生产汽油车的怠速污染物限值：CO 按车类 I/II 分别不超过 3.5% 与 4.0%，HC 四行程分别不超过 700 与 1000，二行程分别不超过 6500 与 7000。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "1",
+    "9",
+    "9",
+    "5",
+    "年",
+    "7",
+    "月",
+    "1",
+    "日",
+    "以",
+    "后",
+    "；",
+    "I",
+    " ",
+    "类",
+    "指",
+    "最",
+    "大",
+    "总",
+    "质",
+    "量",
+    "不",
+    "大",
+    "于",
+    " ",
+    "3",
+    "5",
+    "0",
+    "0",
+    " ",
+    "k",
+    "g",
+    " ",
+    "的",
+    "汽",
+    "车",
+    "，",
+    "I",
+    "I",
+    " ",
+    "类",
+    "指",
+    "大",
+    "于",
+    " ",
+    "3",
+    "5",
+    "0",
+    "0",
+    " ",
+    "k",
+    "g",
+    " ",
+    "的",
+    "汽",
+    "车",
+    "（",
+    "表",
+    "注",
+    "）",
+    "适用对象: 汽油车怠速污染物排放"
+   ],
+   "counterexamples": "",
+   "unknowns": "表中 HC 数值未印计量单位（CO 以 % 计），数值按表照录。"
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0065",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0239",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "在用汽车：CO I 类 4.5%、II 类 4.5%；HC 四行程 I 类 900、II 类 1200；HC 二行程 I 类 7500、II 类 8000",
+   "statement": "表1-4 续表规定 1995 年 7 月 1 日以后在用汽油车的怠速污染物限值：CO 两车类均不超过 4.5%，HC 四行程分别不超过 900 与 1200，二行程分别不超过 7500 与 8000。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "1",
+    "9",
+    "9",
+    "5",
+    "年",
+    "7",
+    "月",
+    "1",
+    "日",
+    "以",
+    "后",
+    "；",
+    "I",
+    " ",
+    "类",
+    "指",
+    "最",
+    "大",
+    "总",
+    "质",
+    "量",
+    "不",
+    "大",
+    "于",
+    " ",
+    "3",
+    "5",
+    "0",
+    "0",
+    " ",
+    "k",
+    "g",
+    " ",
+    "的",
+    "汽",
+    "车",
+    "，",
+    "I",
+    "I",
+    " ",
+    "类",
+    "指",
+    "大",
+    "于",
+    " ",
+    "3",
+    "5",
+    "0",
+    "0",
+    " ",
+    "k",
+    "g",
+    " ",
+    "的",
+    "汽",
+    "车",
+    "（",
+    "表",
+    "注",
+    "）",
+    "适用对象: 汽油车怠速污染物排放"
+   ],
+   "counterexamples": "",
+   "unknowns": "表中 HC 数值未印计量单位（CO 以 % 计），数值按表照录；在用汽车 I、II 两类 CO 限值相同（均为 4.5%）。"
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0066",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0239",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "I 表示最大总质量不大于 3500 kg 的汽车；II 表示最大总质量大于 3500 kg 的汽车",
+   "statement": "表1-4 注释说明车型分类口径：I 类为最大总质量不大于 3500 kg 的汽车，II 类为最大总质量大于 3500 kg 的汽车；该口径适用于表1-4 各限值列。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 表1-4 汽油车怠速污染物排放标准值"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0067",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0240",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "1995年7月1日以前定型汽车：自由加速烟度限值 4.0 FSN",
+   "statement": "表1-5 左栏规定 1995 年 7 月 1 日以前定型柴油车的自由加速烟度限值为 4.0 FSN。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "1",
+    "9",
+    "9",
+    "5",
+    "年",
+    "7",
+    "月",
+    "1",
+    "日",
+    "以",
+    "前",
+    "；",
+    "定",
+    "型",
+    "汽",
+    "车",
+    "适用对象: 柴油车自由加速烟度排放"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0068",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0240",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "1995年7月1日以前新生产车：自由加速烟度限值 4.5 FSN",
+   "statement": "表1-5 左栏规定 1995 年 7 月 1 日以前新生产柴油车的自由加速烟度限值为 4.5 FSN。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "1",
+    "9",
+    "9",
+    "5",
+    "年",
+    "7",
+    "月",
+    "1",
+    "日",
+    "以",
+    "前",
+    "；",
+    "新",
+    "生",
+    "产",
+    "车",
+    "适用对象: 柴油车自由加速烟度排放"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0069",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0240",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "1995年7月1日以前在用汽车：自由加速烟度限值 5.0 FSN",
+   "statement": "表1-5 左栏规定 1995 年 7 月 1 日以前在用柴油车的自由加速烟度限值为 5.0 FSN。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "1",
+    "9",
+    "9",
+    "5",
+    "年",
+    "7",
+    "月",
+    "1",
+    "日",
+    "以",
+    "前",
+    "；",
+    "在",
+    "用",
+    "汽",
+    "车",
+    "适用对象: 柴油车自由加速烟度排放"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0070",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0240",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "1995年7月1日以后定型汽车：自由加速烟度限值 3.5 FSN",
+   "statement": "表1-5 右栏规定 1995 年 7 月 1 日以后定型柴油车的自由加速烟度限值为 3.5 FSN。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "1",
+    "9",
+    "9",
+    "5",
+    "年",
+    "7",
+    "月",
+    "1",
+    "日",
+    "以",
+    "后",
+    "；",
+    "定",
+    "型",
+    "汽",
+    "车",
+    "适用对象: 柴油车自由加速烟度排放"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0071",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0240",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "1995年7月1日以后新生产车：自由加速烟度限值 4.0 FSN",
+   "statement": "表1-5 右栏规定 1995 年 7 月 1 日以后新生产柴油车的自由加速烟度限值为 4.0 FSN。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "1",
+    "9",
+    "9",
+    "5",
+    "年",
+    "7",
+    "月",
+    "1",
+    "日",
+    "以",
+    "后",
+    "；",
+    "新",
+    "生",
+    "产",
+    "车",
+    "适用对象: 柴油车自由加速烟度排放"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0072",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0240",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "1995年7月1日以后在用汽车：自由加速烟度限值 4.5 FSN",
+   "statement": "表1-5 右栏规定 1995 年 7 月 1 日以后在用柴油车的自由加速烟度限值为 4.5 FSN。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "1",
+    "9",
+    "9",
+    "5",
+    "年",
+    "7",
+    "月",
+    "1",
+    "日",
+    "以",
+    "后",
+    "；",
+    "在",
+    "用",
+    "汽",
+    "车",
+    "适用对象: 柴油车自由加速烟度排放"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0073",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0241",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "噪声是对环境的又一类污染；内燃机工作噪声主要由气体噪声、燃烧噪声与机械噪声三部分构成。",
+   "statement": "噪声是对环境的又一类污染；内燃机工作噪声主要由气体噪声、燃烧噪声与机械噪声三部分构成。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0074",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0241",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "气体动力噪声（进排气门、风扇、增压器等）；燃烧噪声（汽缸内）；机械噪声（活塞敲击、配气机构运行、齿轮运转等）",
+   "statement": "内燃机噪声的具体来源包括：进排气门、风扇与增压器等产生的气体动力噪声，汽缸内的燃烧噪声，以及机体内发出的机械噪声，例如活塞敲击声、配气机构运转声与齿轮运转声。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0075",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0241",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "刺激神经、令心绪烦躁、反应变迟钝，重则造成耳聋、高血压及神经系统疾患",
+   "statement": "噪声的健康危害：刺激神经，令人心绪烦躁、反应变迟钝，严重时可造成耳聋、高血压与神经系统方面的疾患。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0076",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0241",
+   "predicate": "has_standard",
+   "object_id": null,
+   "value": "ISO：有保护环境与听力的噪声标准，现代内燃机噪声已远超允许值；我国：机动车允许噪声标准、中小功率柴油机噪声限值标准、噪声测试方法标准；并正从结构机理等方面控制噪声",
+   "statement": "标准与控制现状：国际标准组织（ISO）已提出保护环境与听力的噪声标准，现代内燃机噪声远超允许值；我国已制定机动车允许噪声方面的标准、中小功率柴油机的噪声限值标准以及噪声测试方法标准，并正从结构机理等方面采取多种控制措施。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0077",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0242",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "能可靠启动、启动迅速、启动功率消耗小且启动磨损少，是内燃机启动性能的重要标志；启动性能好坏直接影响车辆机动性、操作者安全与劳动强度。",
+   "statement": "能可靠启动、启动迅速、启动功率消耗小且启动磨损少，是内燃机启动性能的重要标志；启动性能好坏直接影响车辆机动性、操作者安全与劳动强度。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0078",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0242",
+   "predicate": "has_standard",
+   "object_id": null,
+   "value": "不采用特殊低温启动措施时：汽油机 −10℃、柴油机 −5℃ 以下环境条件下，15 s 以内顺利启动并自行运转",
+   "statement": "我国标准的低温启动要求：在不采用特殊低温启动措施的条件下，汽油机于 −10℃、柴油机于 −5℃ 以下的环境中，应能在 15 s 内顺利启动并自行运转。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "不",
+    "采",
+    "用",
+    "特",
+    "殊",
+    "的",
+    "低",
+    "温",
+    "启",
+    "动",
+    "措",
+    "施",
+    "适用对象: 我国国家标准；汽油机与柴油机分别适用"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0079",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0243",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "可靠性指内燃机在规定条件下、规定时间内完成规定功能的能力；可靠性与耐久性共同衡量内燃机在持续负荷运转中工作性能的可靠与耐久程度。",
+   "statement": "可靠性指内燃机在规定条件下、规定时间内完成规定功能的能力；可靠性与耐久性共同衡量内燃机在持续负荷运转中工作性能的可靠与耐久程度。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0080",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0243",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "无故障指标：故障发生前累计工作时间、两次故障间隔时间、无故障工作概率等",
+   "statement": "可靠性评定最常用无故障指标，具体含故障前累计工作时间、两次故障间隔时间与无故障工作概率等。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0081",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0243",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "单项指标：平均首次故障时间、平均故障间隔时间、当量故障率、使用有效度；综合指标：单项指标加权计算得出的可靠性水平评定分数",
+   "statement": "我国汽车行业对载货汽车发动机的可靠性评定已有单项与综合两类指标：单项含平均首次故障时间、平均故障间隔时间、当量故障率与使用有效度；综合指标由单项加权计算得到可靠性水平评定分数。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 我国汽车行业；载货汽车发动机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0082",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0244",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "耐久性的含义：内燃机在规定使用与维修条件的前提下，直至某项技术或经济指标达到极限时仍能完成规定功能的能力。",
+   "statement": "耐久性的含义：内燃机在规定使用与维修条件的前提下，直至某项技术或经济指标达到极限时仍能完成规定功能的能力。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "定义句从第 35 页末跨至第 36 页首，后半句以第 36 页图像与 MD 为准。"
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0083",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0244",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "耐久性常指使用寿命或大修寿命；设计部门按试件磨损定指标，使用部门按工作小时数或行驶里程评定",
+   "statement": "耐久性通常即指内燃机的使用寿命或大修寿命。评定途径有二：设计部门可依主要零件试件在试验中的磨损量确定零件乃至整机的耐久性指标；使用部门则按整机到达极限状态前累计的工作小时数或车辆行驶里程来评定。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p36:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0084",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0243",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "影响因素：材质、加工方法、装配调试、操驶技术、负荷特点、气候因素等",
+   "statement": "可靠性与耐久性受多方面因素影响，例如所用工材质、加工方法、装配调试、操驶技术以及负荷特点、气候因素等；即使同一型号内燃机，二者也会有相当大差别，且与结构组成和工作机理有关。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p36:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0085",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0245",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "机械负荷涵盖两部分应力：气体压力、冲击力与惯性力引起的应力，以及振动、预紧、摩擦等造成的附加应力；它们令内燃机零部件承受拉伸、压缩、弯曲、扭转或其复合成的负荷并产生变形。",
+   "statement": "机械负荷涵盖两部分应力：气体压力、冲击力与惯性力引起的应力，以及振动、预紧、摩擦等造成的附加应力；它们令内燃机零部件承受拉伸、压缩、弯曲、扭转或其复合成的负荷并产生变形。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p36:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0086",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0246",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "零件烧伤、变形破坏配合间隙；材料强度硬度下降加速磨损；润滑油变质结胶恶化润滑；温差过大产生热应力致缸盖底面与活塞顶部变形裂纹",
+   "statement": "热负荷过大的后果：零件因温度过高而丧失工作能力，出现烧伤、变形并破坏配合间隙；材料强度与硬度下降从而加速磨损；润滑油变质结胶使润滑条件恶化、摩擦磨损加剧；零件温差过大还会造成内部热应力过大，例如缸盖底面与活塞顶部发生变形和裂纹。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p36:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0087",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0247",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "汽缸内壁上部高温废气化学蚀损；湿式缸套外壁电化学穴蚀；高压油路、冷却水路、曲轴轴瓦等也可能穴蚀",
+   "statement": "化学蚀损的典型部位：汽缸内壁上部受高温废气化学作用而蚀损；湿式缸套外壁因电化学作用出现穴蚀；高压油路、冷却水路与曲轴轴瓦等结构处亦可能发生穴蚀。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p36:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0088",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0243",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "正常运转/满负荷/正确维护→缓慢下降；长期敲缸、超负荷、过热、飞车→急剧下降",
+   "statement": "在正常运转、满负荷作业并正确技术维护时，机械负荷、热负荷与化学蚀损都处于允许限度内，可靠性与耐久性按规律自然缓慢下降；若长期处于「敲缸」、超负荷、过热、「飞车」等异常状态，内燃机将承受额外的静、动、热负荷并加速蚀损，可靠性与耐久性会急剧下降。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p36:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0089",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0248",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "燃料带入内燃机的热能仅有一部分转变为有效机械能，其余经多种途径散失；这一热量分配关系即内燃机热平衡，一般以热平衡方程式表述。",
+   "statement": "燃料带入内燃机的热能仅有一部分转变为有效机械能，其余经多种途径散失；这一热量分配关系即内燃机热平衡，一般以热平衡方程式表述。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p36:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0090",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0248",
+   "predicate": "has_formula",
+   "object_id": null,
+   "value": "Q = Qe + Qr + Qw + Qs（式1-20）",
+   "statement": "按式(1-20)，每小时进入内燃机的燃料总热量 Q 分解为四项之和：相当于有效功的热量 Qe、随废气排出的热量 Qr、传递给冷却介质的热量 Qw 以及其余热损失 Qs。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p36:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "末项下标已由式(1-21)对应的 q_s 高倍核对确认，记作 Qs。"
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0091",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0248",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "式(1-20)中 Q 指单位时间内进入内燃机的燃料产生的热量；若 Gf 为内燃机每小时耗油量、Hu 为燃料低热值（kJ/kg），则 Q=Gf·Hu。",
+   "statement": "式(1-20)中 Q 指单位时间内进入内燃机的燃料产生的热量；若 Gf 为内燃机每小时耗油量、Hu 为燃料低热值（kJ/kg），则 Q=Gf·Hu。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p36:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0092",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0248",
+   "predicate": "has_formula",
+   "object_id": null,
+   "value": "Qe = 3.6·Pe",
+   "statement": "式(1-20)中相当于有效功的热量 Qe 按 Qe=3.6Pe 计算。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p36:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0093",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0248",
+   "predicate": "has_formula",
+   "object_id": null,
+   "value": "Qr =（M2 + Gf）·c′p·Tr −（M1 + Gf）·cp1·T′0",
+   "statement": "式(1-20)中随废气排出的热量 Qr 等于废气内能与新鲜充量内能之差（不含燃料不完全燃烧的热损失），按式中表达式计算；其中 c′p 与 cp1 分别为废气和新鲜充量的平均定压比热，T′0 为进气管入口处新鲜充量的温度，Tr 为靠近排气门处的废气温度，M1 为每小时排出的废气量，M2 为每小时消耗的空气量。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p36:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "各下标均经 300dpi 高倍核对（M1、M2、c′p、cp1、T′0、Tr）；M1、M2 的定义及与公式各项的搭配按原书照录。"
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0094",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0248",
+   "predicate": "has_formula",
+   "object_id": null,
+   "value": "Qw = G·c·（t2 − t1）",
+   "statement": "式(1-20)中传递给冷却介质的热量 Qw 按 Gc(t2−t1) 计算：G 为冷却水循环量，c 为冷却水比热，t2 与 t1 分别为出水口和进水口处的水温。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p36:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0095",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0248",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "燃料不完全燃烧热损失（应放出与实际放出热量之差）；驱动辅助机构和附属装置的能量消耗；废气热量损失；机体辐射热损失",
+   "statement": "式(1-20)中 Qs 为其余热损失：包括燃料不完全燃烧的热损失（相当于燃料完全燃烧应放出热量与燃烧过程实际放出热量之差），还包括驱动辅助机构与附属装置的能量消耗、废气热量损失和机体辐射热损失等。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p36:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "符号下标经式(1-21) q_s 对照确认，记作 Qs。"
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0096",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0248",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "随负荷、转速、供油/点火提前角等工况与调整参数而变化",
+   "statement": "热平衡并非定值：随负荷、转速、供油或点火提前角等工况参数与调整参数的改变，热平衡会有所不同。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p37:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0097",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0248",
+   "predicate": "has_formula",
+   "object_id": null,
+   "value": "qe + qr + qw + qs = 100%；qe=Qe/Q×100%、qr=Qr/Q×100%、qw=Qw/Q×100%、qs=Qs/Q×100%（式1-21）",
+   "statement": "为估计热平衡方程式中各项的相对大小并便于比较不同内燃机的热平衡特性，常用百分数形式表示热平衡：qe、qr、qw、qs 分别为 Qe、Qr、Qw、Qs 占燃料总热量 Q 的百分比，四者之和恒为 100%（式1-21）。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p37:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0098",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0248",
+   "predicate": "has_figure",
+   "object_id": null,
+   "value": "图1-12 内燃机的热平衡图：分层热流带（废气的能量、传给汽缸壁的热量、内燃机本身的摩擦、驱动辅助机构损失）与热流箭头（可见 Qr 等标注）；图注 a~g：a 从残余废气和排气中回收的热量；b 由汽缸壁传给进气的热量；c 排出废气传给冷却水的热量；d 在摩擦热中传给冷却水的部分热量；e 从排气系统辐射的热量；f 从冷却系和水套壁辐射的热量；g 从曲轴箱壁和其他不冷却部分辐射的热量",
+   "statement": "图1-12 用分层热流带与箭头直观展示内燃机各项热量的流向与相互关系：图中划出废气的能量、传给汽缸壁的热量、内燃机本身的摩擦与驱动辅助机构损失等层次，图注 a~g 逐条说明七条热流线的含义。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p37:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "图内部分热流箭头的下标符号较小，value 中仅收录确认可辨的标注。"
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0099",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0248",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "转变为有效功的热量占比仅 25%～40%；冷却系统吸收的热量占比高达 15%～35%",
+   "statement": "由表1-6 可见：燃料热量中转变为有效功的部分只占总热量的 25%～40%，而冷却系统带走的热量高达 15%～35%。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p37:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0100",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0237",
+   "predicate": "has_typical_range",
+   "object_id": null,
+   "value": "qe 25～30%；qr 30～50%；qw 12～27%；qs 3～55%",
+   "statement": "表1-6 给出汽油机热平衡各项的参考范围：有效功占比 qe、废气占比 qr、冷却占比 qw 与其余损失占比 qs 的典型区间如 value 所列。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p37:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "参",
+    "考",
+    "值",
+    "范",
+    "围",
+    "，",
+    "非",
+    "限",
+    "值",
+    "适用对象: 表1-6 内燃机热平衡中各项数值参考范围（%）"
+   ],
+   "counterexamples": "",
+   "unknowns": "汽油机行 qs 上限印作 55，字形已放大核对，按表照录。"
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0101",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0238",
+   "predicate": "has_typical_range",
+   "object_id": null,
+   "value": "qe 30～40%；qr 25～45%；qw 15～35%；qs 2～10%",
+   "statement": "表1-6 给出柴油机热平衡各项的参考范围：有效功占比 qe、废气占比 qr、冷却占比 qw 与其余损失占比 qs 的典型区间如 value 所列。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p37:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "参",
+    "考",
+    "值",
+    "范",
+    "围",
+    "，",
+    "非",
+    "限",
+    "值",
+    "适用对象: 表1-6 内燃机热平衡中各项数值参考范围（%）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0102",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0249",
+   "predicate": "has_typical_range",
+   "object_id": null,
+   "value": "qe 35～45%；qr 25～40%；qw 10～25%；qs 2～5%",
+   "statement": "表1-6 给出增压柴油机热平衡各项的参考范围：有效功占比 qe、废气占比 qr、冷却占比 qw 与其余损失占比 qs 的典型区间如 value 所列。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p37:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "参",
+    "考",
+    "值",
+    "范",
+    "围",
+    "，",
+    "非",
+    "限",
+    "值",
+    "适用对象: 表1-6 内燃机热平衡中各项数值参考范围（%）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0103",
+   "subject_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0248",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "反映燃料热量有效利用与分配结构、提供动力性经济性信息、反映热流方向、支撑受热机件热负荷与热应力分析、服务可靠性与耐久性分析",
+   "statement": "对内燃机热量平衡进行测定、计算与分析，可反映燃料热量的有效利用与分配结构并提供动力性与经济性信息，还能给出热流方向，为受热机件的热负荷与热应力分析提供依据，进而有利于开展可靠性和耐久性分析以谋求进一步改进。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p37:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:edg:0034",
+   "from_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0201",
+   "to_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0202",
+   "predicate": "comprises",
+   "claim_id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0002"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:edg:0035",
+   "from_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0201",
+   "to_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0203",
+   "predicate": "comprises",
+   "claim_id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0003"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:edg:0036",
+   "from_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0201",
+   "to_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0204",
+   "predicate": "comprises",
+   "claim_id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0004"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:edg:0037",
+   "from_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0201",
+   "to_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0205",
+   "predicate": "comprises",
+   "claim_id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0005"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:edg:0038",
+   "from_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0232",
+   "to_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0233",
+   "predicate": "comprises",
+   "claim_id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0054"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:edg:0039",
+   "from_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0232",
+   "to_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0234",
+   "predicate": "comprises",
+   "claim_id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0055"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:edg:0040",
+   "from_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0232",
+   "to_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0235",
+   "predicate": "comprises",
+   "claim_id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0056"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:edg:0041",
+   "from_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0232",
+   "to_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0236",
+   "predicate": "comprises",
+   "claim_id": "claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s3:0057"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e1",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 32,
+   "printed_page_label": "18",
+   "section_id": "c01s3",
+   "asset_id": "",
+   "locator": "MD page:32 + page image p0032_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "页面顶端三行型号示例，分别解读 495T、4120F、YZ6102Q 三个代号对应的缸数、布置、行程、缸径、冷却与用途。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e2",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 32,
+   "printed_page_label": "18",
+   "section_id": "c01s3",
+   "asset_id": "",
+   "locator": "MD page:32 + page image p0032_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "第三节标题与引言，说明性能指标按四大类划分及其所体现的四方面性能。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e3",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 32,
+   "printed_page_label": "18",
+   "section_id": "c01s3",
+   "asset_id": "",
+   "locator": "MD page:32 + page image p0032_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "「一、指示性能指标」定义段：四项指示指标各自的评定对象与获取途径。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e4",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 32,
+   "printed_page_label": "18",
+   "section_id": "c01s3",
+   "asset_id": "",
+   "locator": "MD page:32 + page image p0032_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "平均指示压力的文字定义句（单位工作容积一个实际循环的指示功）。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e5",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 32,
+   "printed_page_label": "18",
+   "section_id": "c01s3",
+   "asset_id": "c01s3-F32-1",
+   "locator": "page image p0032_150dpi + crop p0032_crop0_300dpi",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "observation_summary": "公式(1-5) pi=Wi/Vh 及式中 Wi=Fi·a·b、Vh 等符号与单位说明。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e6",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 32,
+   "printed_page_label": "18",
+   "section_id": "c01s3",
+   "asset_id": "",
+   "locator": "MD page:32 + page image p0032_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "指示功率的文字定义句（单位时间内的指示功）。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e7",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 32,
+   "printed_page_label": "18",
+   "section_id": "c01s3",
+   "asset_id": "c01s3-F32-2",
+   "locator": "page image p0032_150dpi + crop p0032_crop0_300dpi",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "observation_summary": "公式(1-6)两行等式及 n、τ 符号说明；含 ×10⁻³ 与单位 kW。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e8",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 32,
+   "printed_page_label": "18",
+   "section_id": "c01s3",
+   "asset_id": "",
+   "locator": "MD page:32 + page image p0032_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "指示效率的文字定义句（指示功相当热量与燃料热量之比）。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e9",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 32,
+   "printed_page_label": "18",
+   "section_id": "c01s3",
+   "asset_id": "c01s3-F32-3",
+   "locator": "page image p0032_150dpi + crop p0032_crop0_300dpi",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "observation_summary": "公式(1-7) ηi=Wi/Q1。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e10",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 32,
+   "printed_page_label": "18",
+   "section_id": "c01s3",
+   "asset_id": "c01s3-32-1",
+   "locator": "page image p0032_150dpi + crop p0032_crop0_300dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图1-11 p-V 示功图：阴影面积示指示功，等效矩形高 pi、宽 Vh。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e1",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 33,
+   "printed_page_label": "19",
+   "section_id": "c01s3",
+   "asset_id": "c01s3-F33-1",
+   "locator": "page image p0033_150dpi + crop p0033_crop0_300dpi",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "observation_summary": "Q1 符号说明与公式(1-8) ηi=3600Pi/(GfHu)，注明 3600 为 1kW·h 热当量、Hu 为燃料低热值。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e2",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 33,
+   "printed_page_label": "19",
+   "section_id": "c01s3",
+   "asset_id": "",
+   "locator": "MD page:33 + page image p0033_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "指示耗油率的文字定义句（每千瓦小时指示功的耗油量，以克计）。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e3",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 33,
+   "printed_page_label": "19",
+   "section_id": "c01s3",
+   "asset_id": "c01s3-F33-2",
+   "locator": "page image p0033_150dpi + crop p0033_crop0_300dpi",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "observation_summary": "公式(1-9) gi=Gf/Pi×10³，单位 g/(kW·h)。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e4",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 33,
+   "printed_page_label": "19",
+   "section_id": "c01s3",
+   "asset_id": "c01s3-F33-3",
+   "locator": "page image p0033_150dpi + crop p0033_crop0_300dpi",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "observation_summary": "公式(1-10) ηi=3.6/(gi·Hu)×10⁶，为两经济性指标间关系。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e5",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 33,
+   "printed_page_label": "19",
+   "section_id": "c01s3",
+   "asset_id": "",
+   "locator": "MD page:33 + page image p0033_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "「二、有效性能指标」标题段：以曲轴输出功率为基础评定设计制造水平与整机性能。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e6",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 33,
+   "printed_page_label": "19",
+   "section_id": "c01s3",
+   "asset_id": "",
+   "locator": "MD page:33 + page image p0033_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "有效功率的文字定义句（试验测得的曲轴实际输出功率）。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e7",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 33,
+   "printed_page_label": "19",
+   "section_id": "c01s3",
+   "asset_id": "c01s3-F33-4",
+   "locator": "page image p0033_150dpi + crop p0033_crop0_300dpi",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "observation_summary": "公式(1-11) Pe=Pi−Pm 与(1-12) Pe=pe·Vh·n·i/(30τ)，及 Pm、pe 符号说明。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e8",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 33,
+   "printed_page_label": "19",
+   "section_id": "c01s3",
+   "asset_id": "",
+   "locator": "MD page:33 + page image p0033_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "有效转矩的文字定义句（曲轴上测得的输出转矩，代表克服负荷能力）。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e9",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 33,
+   "printed_page_label": "19",
+   "section_id": "c01s3",
+   "asset_id": "c01s3-F33-5",
+   "locator": "page image p0033_150dpi + crop p0033_crop0_300dpi",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "observation_summary": "公式(1-13)与(1-14)：功率与转矩换算两式，含 9550 系数与单位 N·m。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e10",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 33,
+   "printed_page_label": "19",
+   "section_id": "c01s3",
+   "asset_id": "",
+   "locator": "MD page:33 + page image p0033_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "有效效率的文字定义句与符号 We（实际循环有效功）。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e11",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 33,
+   "printed_page_label": "19",
+   "section_id": "c01s3",
+   "asset_id": "c01s3-F33-6",
+   "locator": "page image p0033_150dpi + crop p0033_crop0_300dpi",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "observation_summary": "公式(1-15) ηe=We/Q1=Wi·ηm/Q1=ηi·ηm 及 ηm=Pe/Pi 说明。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e12",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 33,
+   "printed_page_label": "19",
+   "section_id": "c01s3",
+   "asset_id": "",
+   "locator": "MD page:33 + page image p0033_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "有效耗油率的文字定义句（每千瓦小时有效功的耗油量，以克计）。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e13",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 33,
+   "printed_page_label": "19",
+   "section_id": "c01s3",
+   "asset_id": "c01s3-F33-7",
+   "locator": "page image p0033_150dpi + crop p0033_crop0_300dpi",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "observation_summary": "公式(1-16) ge=Gf/Pe×10³，单位 g/(kW·h)。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e1",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 34,
+   "printed_page_label": "20",
+   "section_id": "c01s3",
+   "asset_id": "c01s3-F34-1",
+   "locator": "page image p0034_150dpi + crop p0034_crop0_300dpi",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "observation_summary": "公式(1-17) ηe=3.6/(ge·Hu)×10⁶，由定义导出的有效指标关系式。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e2",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 34,
+   "printed_page_label": "20",
+   "section_id": "c01s3",
+   "asset_id": "",
+   "locator": "MD page:34 + page image p0034_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "升功率的文字定义句（每升工作容积发出的有效功率）。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e3",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 34,
+   "printed_page_label": "20",
+   "section_id": "c01s3",
+   "asset_id": "c01s3-F34-2",
+   "locator": "page image p0034_150dpi + crop p0034_crop0_300dpi",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "observation_summary": "公式(1-18)三段等式，300dpi 放大核对过分子分母与两处 ×10⁻³。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e4",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 34,
+   "printed_page_label": "20",
+   "section_id": "c01s3",
+   "asset_id": "",
+   "locator": "MD page:34 + page image p0034_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "升功率意义句：反映排量利用程度、提高升功率为发展方向之一。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e5",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 34,
+   "printed_page_label": "20",
+   "section_id": "c01s3",
+   "asset_id": "",
+   "locator": "MD page:34 + page image p0034_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "比质量的文字定义句（结构质量与有效功率之比及其意义）。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e6",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 34,
+   "printed_page_label": "20",
+   "section_id": "c01s3",
+   "asset_id": "c01s3-F34-3",
+   "locator": "page image p0034_150dpi + crop p0034_crop0_300dpi",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "observation_summary": "公式(1-19) Ga=G1/Pe（kg/kW）及 G1 为结构质量（kg）的说明，下标已放大核对。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e7",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 34,
+   "printed_page_label": "20",
+   "section_id": "c01s3",
+   "asset_id": "c01s3-34-1",
+   "locator": "page image p0034_150dpi + crop p0034_crop0_300dpi",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "observation_summary": "表1-3 两行参考值：汽油机与柴油机的 pi、pe、gi、ge、ηi、ηe 典型范围。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e8",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 34,
+   "printed_page_label": "20",
+   "section_id": "c01s3",
+   "asset_id": "",
+   "locator": "MD page:34 + page image p0034_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "「三、运转性能指标」定义段：内容范围与统一标准严控的必要性。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e9",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 34,
+   "printed_page_label": "20",
+   "section_id": "c01s3",
+   "asset_id": "",
+   "locator": "MD page:34 + page image p0034_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "排气品质段：排放污染定义、有害成分清单及生成与控制途径。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e10",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 34,
+   "printed_page_label": "20",
+   "section_id": "c01s3",
+   "asset_id": "",
+   "locator": "MD page:34 + page image p0034_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "各国制定排污标准、我国已定废气排放与烟度限值及测试方法国家标准并引出表1-4、表1-5。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e11",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 34,
+   "printed_page_label": "20",
+   "section_id": "c01s3",
+   "asset_id": "c01s3-34-2",
+   "locator": "page image p0034_150dpi + crop p0034_crop0_300dpi",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "observation_summary": "表1-4 前半（1995年7月1日以前）三行限值：CO 与 HC 四行程/二行程按 I、II 类分列；表头经 300dpi 放大核对。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e1",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 35,
+   "printed_page_label": "21",
+   "section_id": "c01s3",
+   "asset_id": "c01s3-35-1",
+   "locator": "page image p0035_150dpi + crop p0035_crop0_300dpi",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "observation_summary": "表1-4 续（1995年7月1日以后）三行限值与 I/II 类按最大总质量 3500 kg 划分的注；数值经 300dpi 裁块复核。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e2",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 35,
+   "printed_page_label": "21",
+   "section_id": "c01s3",
+   "asset_id": "c01s3-35-2",
+   "locator": "page image p0035_150dpi + crop p0035_crop0_300dpi",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "observation_summary": "表1-5 双栏六行：两个时段下定型/新生产/在用柴油车的自由加速烟度限值（FSN）。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e3",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 35,
+   "printed_page_label": "21",
+   "section_id": "c01s3",
+   "asset_id": "",
+   "locator": "MD page:35 + page image p0035_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "噪声小节：定义与三构成、来源举例、健康危害、ISO 及我国标准与控制措施。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e4",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 35,
+   "printed_page_label": "21",
+   "section_id": "c01s3",
+   "asset_id": "",
+   "locator": "MD page:35 + page image p0035_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "启动性能小节：四项标志、对机动性安全与劳动强度的影响、我国标准 −10℃/−5℃/15 s 规定。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e5",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 35,
+   "printed_page_label": "21",
+   "section_id": "c01s3",
+   "asset_id": "",
+   "locator": "MD page:35 + page image p0035_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "「四、可靠性与耐久性」引言、可靠性定义、无故障指标与我国行业单项/综合指标，及耐久性定义句前半。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p36:e1",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 36,
+   "printed_page_label": "22",
+   "section_id": "c01s3",
+   "asset_id": "",
+   "locator": "MD page:36 + page image p0036_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "耐久性定义句后半、常指使用寿命或大修寿命，及设计部门/使用部门两类评定途径。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p36:e2",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 36,
+   "printed_page_label": "22",
+   "section_id": "c01s3",
+   "asset_id": "",
+   "locator": "MD page:36 + page image p0036_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "影响因素段与机械负荷构成、热负荷过大后果、化学蚀损部位的长段正文。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p36:e3",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 36,
+   "printed_page_label": "22",
+   "section_id": "c01s3",
+   "asset_id": "",
+   "locator": "MD page:36 + page image p0036_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "正常运转与「敲缸」超负荷过热「飞车」等异常工况下可靠耐久性变化对比段。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p36:e4",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 36,
+   "printed_page_label": "22",
+   "section_id": "c01s3",
+   "asset_id": "",
+   "locator": "MD page:36 + page image p0036_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "「五、内燃机的热平衡」引言：热能部分转化、其余散失，以方程式表述热平衡。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p36:e5",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 36,
+   "printed_page_label": "22",
+   "section_id": "c01s3",
+   "asset_id": "c01s3-F36-1",
+   "locator": "page image p0036_150dpi + crop p0036_crop0_300dpi",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "observation_summary": "式(1-20) Q=Qe+Qr+Qw+Qs 及式中 Q=GfHu、Qe=3.6Pe、Qr 表达式（含 c′p、cp1、T′0、Tr、M1、M2）、Qw=Gc(t2−t1)、Qs 内容；全部下标经多轮 300dpi 高倍放大核对。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p37:e1",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 37,
+   "printed_page_label": "23",
+   "section_id": "c01s3",
+   "asset_id": "",
+   "locator": "MD page:37 + page image p0037_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "热平衡随负荷、转速、供油或点火提前角等工况与调整参数变化的句子。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p37:e2",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 37,
+   "printed_page_label": "23",
+   "section_id": "c01s3",
+   "asset_id": "c01s3-F37-1",
+   "locator": "page image p0037_150dpi + crop p0037_crop0_300dpi",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "observation_summary": "式(1-21) qe+qr+qw+qs=100% 及式中四个百分比定义；下标经 300dpi 放大核对。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p37:e3",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 37,
+   "printed_page_label": "23",
+   "section_id": "c01s3",
+   "asset_id": "c01s3-37-1",
+   "locator": "page image p0037_150dpi + crop p0037_crop0_300dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图1-12 热流图及 a~g 七条图注；图中层次带与箭头标注已核对。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p37:e4",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 37,
+   "printed_page_label": "23",
+   "section_id": "c01s3",
+   "asset_id": "",
+   "locator": "MD page:37 + page image p0037_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "表1-6 引出句与两项占比结论（有效功 25%～40%、冷却 15%～35%）。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p37:e5",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 37,
+   "printed_page_label": "23",
+   "section_id": "c01s3",
+   "asset_id": "c01s3-37-2",
+   "locator": "page image p0037_150dpi + crop p0037_crop0_300dpi",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "observation_summary": "表1-6 三行四列参考范围（qe、qr、qw、qs），汽油机行 qs 上限 55 经放大核对照录。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p37:e6",
+   "source_book_id": "book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
+   "pdf_page_index": 37,
+   "printed_page_label": "23",
+   "section_id": "c01s3",
+   "asset_id": "",
+   "locator": "MD page:37 + page image p0037_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "热平衡测定计算分析的用途段（分配结构、动力经济性、热流方向、热负荷热应力与可靠耐久分析）。",
+   "reader_model": "glm-flash-free"
+  }
+ ],
+ "open_questions": [
+  "pdf 第 37 页页面底部已出现第四节标题（影响内燃机工作性能的主要因素）、「一、机械损失及机械效率的主要影响因素」及「1. 机械损失的基本构成」开头段（摩擦损失约占总机械损失 60%～75%，驱动附属装置损失和泵气损失约占 10%～20%，引出表1-7）。该内容属下一节（c01s4）范围，本卷未抽取 claims；若 c01s4 的页范围从 pdf 38 起，需补扫 pdf 37 底部内容。",
+  "表1-4 中 HC 数值列的计量单位未在表头印出（CO 以 % 计），全部 HC 限值按表照录，未推断单位。",
+  "表1-6 汽油机行 qs 上限印作 55（qe+qr+qw+qs=100% 的约束下属异常宽的区间），字形已 300dpi 放大核对，按原书照录，未做修正。"
+ ]
+}

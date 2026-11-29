@@ -1,5 +1,5 @@
 policy: equal normalized label+kind across books -> SAME_AS_CANDIDATE only; no auto same_as_verified; vehicle/transmission-variant merging forbidden without review
-candidates_total: 68
+candidates_total: 71
 candidates:
 - label_normalized: 万向传动装置
   kind: assembly
@@ -261,6 +261,20 @@ candidates:
   - book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k31
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
+- label_normalized: 有效功率pe
+  kind: Parameter
+  candidate_entity_ids:
+  - book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0231
+  - book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0216
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
+- label_normalized: 有效耗油率ge
+  kind: Parameter
+  candidate_entity_ids:
+  - book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0233
+  - book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k0221
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
 - label_normalized: 机油泵
   kind: component
   candidate_entity_ids:
@@ -482,6 +496,13 @@ candidates:
   - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k74
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k114
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0410
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
+- label_normalized: 配气机构
+  kind: Component
+  candidate_entity_ids:
+  - book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0213
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k261
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: 铆钉

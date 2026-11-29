@@ -3219,6 +3219,128 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p160:e3.  
 - **illustrated_by**: 倒档动力传动路线示于图8-27。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p160:e5.  
+- **defined_as**: 二冲程汽油机的换气过程指：燃烧后的废气先靠自身压力从排气孔排出，随后换气孔开启，曲轴箱内已预压的混合气进入气缸并把残余废气扫出；该过程一直持续到下一行程活塞再次上行、重新关闭换气孔和排气孔时才结束。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e1.  
+- **has_property**: 二冲程汽油机两个行程的分工：第一行程中活塞上方进行换气和压缩、活塞下方进行进气；第二行程中活塞上方进行作功和换气、活塞下方预压混合气；换气过程跨越两个行程。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e1.  
+- **has_property**: 二冲程柴油机与二冲程汽油机工作循环的主要差别：进入气缸的是纯空气，废气改由专门设置的排气门排出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e2.  
+- **has_function**: 换气泵的作用：将新鲜空气的压力提升到0.12MPa~0.14MPa，随后经气缸外部的空气室以及气缸壁上一圈进气孔送入气缸内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e2.  
+- **has_property**: 二冲程柴油机第一行程（活塞自下止点上行）：开始时进气孔与排气门均开启，由换气泵加压的新鲜空气入缸完成换气；活塞上移先后关闭进气孔和排气门后，缸内空气被压缩；临近上止点时喷油器喷入雾状柴油并自行着火燃烧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e3.  
+- **has_property**: 二冲程柴油机第二行程（活塞下行）：着火后的高温高压燃气推动活塞下行作功；当活塞下行到约三分之二行程处排气门开启，废气靠自身压力排出；此后进气孔开启，换气方式与二冲程汽油机相近。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e4.  
+- **has_property**: 二冲程发动机的进、排气过程几乎完全重叠，换气时既有混合气损失、废气又难排干净，经济性较差；二冲程柴油机由于进气是纯空气，不存在混合气损失。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e5.  
+- **has_property**: 二冲程发动机完成一个工作循环曲轴仅转一圈，转速相同时作功次数比四冲程多一倍，运转较平稳；与同排量四冲程相比理论功率为两倍，但计入换气时的混合气损失后实际约为1.5~1.6倍。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e5.  
+- **has_property**: 二冲程汽油机的应用情况：在摩托车上采用较多。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e5.  
+- **has_property**: 二冲程柴油机因没有混合气损失，经济性优于二冲程汽油机，在一些中型汽车上也有采用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e5.  
+- **illustrated_by**: 图1-7以a、b、c、d四个分图画出带换气泵的二冲程柴油机工作循环，分别对应换气、压缩、喷油着火、排气门开启并换气四个阶段；图上标注了换气泵、进气孔、喷油器、排气门和空气室。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e6.  
+- **defined_as**: 行程的定义：活塞从一个止点移动到另一个止点、运动一次的过程称为一个行程（出自「相关链接」补充框）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e1.  
+- **has_property**: 发动机工作容积（排量）是衡量轿车等级的一项重要指标，排量越大，轿车等级越高（出自「相关链接」补充框）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e1.  
+- **has_value**: 压缩比取值范围：柴油机压缩比偏高，约在15~22；汽油机压缩比过高会引发爆燃，一般取6~8；现代汽油机经结构和材料改进后压缩比可提高到10左右（出自「相关链接」补充框）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e2.  
+- **has_property**: 发动机采用进气增压系统之后，其压缩比可以适当降低（出自「相关链接」补充框）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e2.  
+- **has_value**: 汽油发动机的总体构成：通常由曲柄连杆机构和配气机构两大机构，以及燃料供给系、润滑系、冷却系、点火系、起动系五大系统组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e3.  
+- **has_value**: 柴油发动机的总体构成：通常由两大机构和四大系统组成，与汽油机相比没有点火系。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e3.  
+- **has_value**: 曲柄连杆机构的组成：由机体、活塞连杆组和曲轴飞轮组三部分构成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e4.  
+- **has_function**: 曲柄连杆机构的功能：将燃料燃烧产生的热能，经由活塞的直线往复运动转换为曲轴的旋转运动，从而对外输出动力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e4.  
+- **has_function**: 机体的作用：既是发动机各机构、各系统及一些其他部件的安装基础，其许多部分本身又构成配气机构、燃料供给系、冷却系和润滑系的一部分。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e4.  
+- **has_value**: 配气机构的组成：由气门组和气门传动组两部分构成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e5.  
+- **has_function**: 配气机构的功能：依照发动机各缸工作顺序和工作循环的要求，定时打开和关闭各缸进、排气门，使发动机得以进行换气过程。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e5.  
+- **has_property**: 汽油机与柴油机的燃料供给系由于供油方式和燃烧过程不同，结构上差别很大；汽油燃料供给系又分为化油器式与燃油直接喷射式两类。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p16:e6.  
+- **has_value**: 通常所用的化油器式燃料供给系，其部件为燃油箱、汽油泵、汽油滤清器、化油器等供油装置，连同空气滤清器、进排气歧管及排气消声器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p17:e1.  
+- **has_function**: 化油器式燃料供给系的功能：根据发动机不同工况的要求，配出数量与浓度合适的可燃混合气送入气缸，并在燃烧作功之后把废气排到大气中。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p17:e1.  
+- **has_value**: 柴油机燃料供给系的部件构成：燃油箱、输油泵、喷油泵、柴油滤清器等，以及进排气管和排气消声器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p17:e1.  
+- **has_function**: 柴油机燃料供给系的功能：向气缸内供给纯空气，并在规定时刻向缸内喷入定量雾化柴油，以此调节发动机的输出功率和转速，最后把燃烧后的废气排出气缸。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p17:e1.  
+- **has_property**: 冷却系按冷却方式分为水冷式与风冷式两类，现代汽车一般都采用水冷式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p17:e2.  
+- **has_value**: 水冷式冷却系的组成：由水泵、散热器、风扇、分水管、节温器以及位于机体内的水套等构成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p17:e2.  
+- **has_function**: 冷却系的功能：利用冷却水对高温零件进行冷却，并通过散热器把热量散发到大气中，从而保证发动机在正常的温度状态下工作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p17:e2.  
+- **illustrated_by**: 图1-8为一台发动机的整体剖视图（图上有火花塞，应为汽油机），标注的部件包括凸轮轴及其罩盖、前端油封、正时齿轮、轴承，加油盖，挡油板，进气门、排气门、气门弹簧、液力挺杆，上罩盖、下罩盖，气缸垫、气缸盖、气缸体，火花塞，活塞、活塞销，连杆总成，曲轴、主轴承、放油螺钉，中间轴及其轴承与正时齿轮，正时平带、张紧轮，曲轴带轮、空气压缩机带轮、曲轴正时齿轮、曲轴前端与后端挡油板，飞轮，油底壳，集滤器，游标尺等；各标注文字可读，但引线与部件的逐一对应未核对。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p17:e3.  
+- **has_value**: 润滑系的组成：由机油泵、限压阀、集滤器、机油滤清器与油底壳等构成（书中原文把限压阀列了两次，按一个部件登记）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p18:e1.  
+- **has_function**: 润滑系的功能：将润滑油分送到各个摩擦零件的摩擦面上，以减小摩擦力、减缓机件磨损，同时对摩擦表面进行清洗和冷却，从而延长发动机的使用寿命。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p18:e1.  
+- **illustrated_by**: 图1-9为汽油喷射式发动机的纵剖图，图上标注的部件有进气管、节气门、气缸盖罩、分电器、火花塞、正时传动室盖、气缸盖、排气管、凸轮轴、气缸、气缸体、飞轮、水套、正时齿形带、曲轴带轮、活塞、曲轴正时齿形带轮、曲轴和油底壳。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p18:e2.  
+- **illustrated_by**: 图1-10为汽油喷射式发动机的横剖图，图上标注的部件有喷油器、排气门、排气道、氧传感器、机油滤清器、进气道、进气门、连杆、曲轴箱和放油螺塞。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p18:e3.  
+- **has_value**: 汽油机点火系的构成：电源（含蓄电池与发电机），再加点火线圈、分电器以及火花塞等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p18:e4.  
+- **has_function**: 点火系的功能：按一定时刻向气缸内提供电火花，用来点燃缸内的可燃混合气。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p18:e4.  
+- **has_value**: 起动系的组成：由起动机和起动继电器等构成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e1.  
+- **has_function**: 起动系的功能：带动飞轮旋转，以获得必要的动能和起动转速，让静止的发动机起动起来并转入自行运转状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e1.  
+- **has_value**: 国产内燃机名称和型号编制方法的国家标准为 GB 9417—88，由国家于1988年重新审定并颁布。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e2.  
+- **has_property**: 该标准规定内燃机的名称按其主要使用的燃料来命名，例如汽油机、柴油机、煤油机等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e2.  
+- **has_value**: 内燃机型号应反映主要结构特征及性能，由四项内容的符号组成：气缸数用阿拉伯数字表示；机型系列用阿拉伯数字表示气缸直径、用汉语拼音首位字母表示完成一个工作循环的行程数；变型符号用数字表示改型顺序并与前面符号以短横线隔开；必要时在短横线前增加表示主要用途和结构特点的机器特征符号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e2.  
+- **decodes_to**: 型号编制示例（汽油机）：EQ6100-1 表示东风汽车工业公司生产的六缸、四冲程、直列、缸径100mm、水冷的第一种类型产品。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e3.  
+- **decodes_to**: 型号编制示例（柴油机）：CA6110 表示第一汽车集团公司生产的六缸、四冲程、直列、缸径110mm、水冷的基本型产品。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e3.  
+- **has_value**: 型号排列图（页边标题「内燃机型号编制规则」）中部规定：缸数符号用阿拉伯数字表示，缸径符号用缸径的毫米数表示。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e4.  
+- **has_value**: 型号排列图首部规定：产品系列符号与换代标志符号，制造厂可按需要自选字母表示，但须经主管部门或主部主管标准化机构核准（图上原文如此）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e4.  
+- **has_value**: 型号排列图中部规定：冲程符号用 E 表示二冲程，四冲程则不标注。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e4.  
+- **has_value**: 型号排列图中部规定气缸排列形式符号：V 表示 V 型，P 表示平距式，无符号表示直列或单缸卧式（图上原文印作「平距式」）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e4.  
+- **has_value**: 型号排列图后部规定用途特征符号：Q 汽车用，T 拖拉机用，M 摩托车用，G 工程机械用，J 铁路机车用，D 发电机组用，C 船用，无符号表示通用。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e4.  
+- **has_value**: 型号排列图后部规定结构特征符号：F 表示风冷，无符号表示水冷，N 表示凝气冷却，S 表示十字头式，D2 表示可倒转，Z 表示增压。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e4.  
+- **has_value**: 型号排列图尾部规定区分符号：同系列的产品经改进等变动后需彼此区分时，由制造厂自行选用合适符号表示。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p19:e4.  
+- **decodes_to**: 型号编制示例（柴油机）：1E65F 表示单缸、二冲程、直列、缸径65mm、风冷的柴油机。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p20:e1.  
+- **has_property**: 进口以及合资企业生产的发动机，其编号规则不受 GB9417—88 限制，一般由生产企业自行制定（出自「相关链接」补充框）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p20:e2.  
+- **has_property**: 柴油机依靠混合气自行着火燃烧，因此不需要点火系（出自「相关链接」补充框）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p20:e2.  
+- **has_value**: 汽油机的燃油直接喷射系统多采用电子控制形式，整体分三大部分：一是空气供给系统，二是燃油供给系统，三是电子控制系统（出自「相关链接」补充框）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p20:e2.  
+- **defined_as**: 指示指标的定义与用途：凡以工质在缸内对活塞做功的情况作为基础的指标，即为发动机的指示指标；它用于评价实际工作循环进行得好不好、燃料热能变功的完善程度，生产与使用中用得不多。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p20:e3.  
+- **defined_as**: 有效指标的定义与用途：凡以曲轴向外界输出功率为基础的指标即有效指标；其与指示指标的主要区别，在于扣除了热功转换中维持实际循环所需消耗的功；实际生产和使用中评价发动机性能好坏与维修质量好坏都使用有效指标。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p20:e3.  
+- **has_property**: 有效转矩 Me 和有效功率 Pe 都属于有效动力性指标，用来衡量发动机动力性的大小。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p20:e4.  
+- **defined_as**: 有效转矩与有效功率的换算关系式：Me = 60×1000Pe/(2πn) = 9550Pe/n，单位牛·米（N·m）；式中 Me 为有效转矩，Pe 为有效功率（单位 kW），n 为发动机转速（单位 r/min）。（书中该公式未编号）  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p20:e5.  
+- **has_value**: 有效功率 Pe 的单位是千瓦（kW），其大小可利用测功机和转速计来测定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p20:e6.  
+- **defined_as**: 有效耗油率 ge 是有效经济性指标，定义为发动机每发出 1kW 有效功率、在 1h 内所消耗的燃油克数。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p20:e7.  
 - **defined_by_standard**: 教材依据 GB/T 3730.1—2001《汽车和挂车车辆类型的术语和定义》对车辆进行分类。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p9:e2.  
 - **defined_by_standard**: 教材对车辆分类时，同时以《机动车辆及挂车分类》（GB/T 15089—2001）为依据。  
@@ -5716,6 +5838,212 @@ This is an original summary, not a reproduction of source text; scope and eviden
 - **research_directions_background**: 引言里提到，内燃机虽然优点突出，但排放污染、噪声振动如何减轻，零部件的可靠性、耐磨性、互换性、修复性以及整机的动力性、经济性如何提高，这些问题至今仍是内燃机科技领域的重要研究内容（这是背景性的表述，按任务纪律只登记为背景，不作为结构原理方面的事实使用）。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0021:e03.  
   Applicability: `{"make":null,"model":null,"note":"汽车与拖拉机通用内燃机教材"}`  
+- **has_classification**: 为体现动力性、经济性、运转性与耐久可靠性等方面的特点并便于相互比较，内燃机以性能参数作评价指标，全部指标被划为指示、有效、环境、其他四大类。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e2.  
+- **comprises**: 指示性能指标是内燃机性能指标的四大分类之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e2.  
+- **comprises**: 有效性能指标是内燃机性能指标的四大分类之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e2.  
+- **comprises**: 环境性能指标是内燃机性能指标的四大分类之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e2.  
+- **comprises**: 其他性能指标是内燃机性能指标的四大分类之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e2.  
+- **has_definition**: 用于评判汽缸内部实际工作循环优劣的指标称作指示性能指标：其中 pi、Pi 反映循环的动力性，ηi、gi 反映循环的经济性；这些指标可借助示功图等测试手段计算求出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e3.  
+- **has_definition**: 平均指示压力被定义为内燃机单位工作容积在一个实际循环中所作出的指示功。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e4.  
+- **has_formula**: 按式(1-5)，平均指示压力 pi 等于循环指示功 Wi 除以每缸工作容积 Vh，以 kPa 计。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e5.  
+- **has_formula**: 循环指示功 Wi 指一个实际循环中工质对活塞所作的有用功，单位 J；由 Wi=Fi·a·b 求得，其中 Fi 为示功图面积（cm²），a 为示功图纵坐标比例尺（Pa/cm），b 为示功图横坐标比例尺（m³/cm）。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e5.  
+- **has_definition**: 式(1-5)中的符号 Vh 表示每缸工作容积，单位为 L。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e5.  
+- **has_definition**: 指示功率指内燃机在单位时间内所作出的指示功。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e6.  
+- **has_formula**: 按式(1-6)，指示功率可先写成 pi 乘 Vh、乘 n/60、乘 2/τ、乘 i 的形式，整理后为 pi·Vh·n·i 除以 30τ 再乘 10⁻³，以 kW 计。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e7.  
+- **has_definition**: 式(1-6)中的符号 n 表示内燃机转速，单位 r/min。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e7.  
+- **has_definition**: 式(1-6)中的符号 τ 表示内燃机的行程数。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e7.  
+- **has_definition**: 指示效率指实际循环指示功所相当的热量与同期所消耗燃料热量二者的比值。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e8.  
+- **has_formula**: 按式(1-7)，指示效率 ηi 等于循环指示功 Wi 与相应消耗热量 Q1 之商。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e9.  
+- **has_figure**: 图1-11 用 p-V 示功图与下方等效矩形直观表达了循环指示功与平均指示压力之间的对应关系：阴影面积即指示功，可折算成以 pi 为高、Vh 为宽的矩形。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e10.  
+- **decodes_to**: 型号代号 495T 的含义：4 缸、直列布置、四行程，缸径 95 mm，水冷却，属拖拉机用柴油机。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e1.  
+- **decodes_to**: 型号代号 4120F 的含义：4 缸、四行程，缸径 120 mm，风冷却，为通用型柴油机。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e1.  
+- **decodes_to**: 型号代号 YZ6102Q 的含义：由扬州柴油机厂生产，6 缸直列、四行程，缸径 102 mm，水冷却，属车用柴油机。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p32:e1.  
+- **has_definition**: 符号 Q1 表示为得到指示功 Wi（J）而消耗的热量，单位 J。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e1.  
+- **has_formula**: 实测得到指示功率 Pi（kW）与每小时燃油消耗量 Gf（kg/h）后，可按式(1-8)由 ηi=3600Pi/(GfHu) 求指示效率；常数 3600 是 1 kW·h 的热当量（kJ）。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e1.  
+- **has_definition**: 符号 Gf 表示内燃机每小时的燃油消耗量，单位 kg/h。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e1.  
+- **has_definition**: 符号 Hu 表示所用燃料的低热值，单位 kJ/kg。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e1.  
+- **has_definition**: 指示耗油率指每作 1 kW·h 指示功所耗用的燃油量，习惯上以克计。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e2.  
+- **has_formula**: 按式(1-9)，指示耗油率 gi 等于每小时耗油量 Gf 除以指示功率 Pi 再乘 10³，以 g/(kW·h) 计。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e3.  
+- **has_formula**: 两个经济性指标 ηi 与 gi 之间满足式(1-10)：指示效率等于 3.6 除以 gi 与 Hu 之积再乘 10⁶。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e4.  
+- **has_definition**: 有效性能指标以曲轴输出功率为基础，用来评判内燃机的设计制造水平与整机性能，主要含有效功率与平均有效压力、有效转矩、有效效率及有效耗油率等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e5.  
+- **has_definition**: 有效功率指由试验实测得到的内燃机曲轴输出功率。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e6.  
+- **has_formula**: 按式(1-11)，有效功率 Pe 等于指示功率 Pi 减去机械损失功率 Pm。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e7.  
+- **has_formula**: 按式(1-12)，有效功率亦可由平均有效压力表达：Pe 等于 pe、Vh、n、i 连乘后再除以 30τ。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e7.  
+- **has_definition**: 符号 Pm 表示机械损失功率，单位 kW。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e7.  
+- **has_definition**: 符号 pe 表示平均有效压力，单位 kPa。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e7.  
+- **has_definition**: 有效转矩指在内燃机曲轴处测得的输出转矩，用来表征内燃机克服负荷的能力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e8.  
+- **has_formula**: 按式(1-13)，由有效转矩求有效功率：Pe 等于 2πTe·n 除以 60×10³，亦即 Te·n 除以 9550。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e9.  
+- **has_formula**: 按式(1-14)，有效转矩 Te 等于 9550 与 Pe 之积除以转速 n，以 N·m 计。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e9.  
+- **has_definition**: 有效效率指实际循环有效功所相当的热量与所消耗燃料热量二者的比值。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e10.  
+- **has_formula**: 按式(1-15)，有效效率 ηe 等于 We 与 Q1 之商，并可展开为 Wi·ηm/Q1，即 ηi 与 ηm 的乘积。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e11.  
+- **has_definition**: 符号 ηm 表示机械效率，其值为 Pe 与 Pi 之比。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e11.  
+- **has_definition**: 符号 We 表示实际循环的有效功。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e10.  
+- **has_definition**: 有效耗油率指每作 1 kW·h 有效功所耗用的燃油量，习惯上以克计。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e12.  
+- **has_formula**: 按式(1-16)，有效耗油率 ge 等于每小时耗油量 Gf 除以有效功率 Pe 再乘 10³，以 g/(kW·h) 计。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p33:e13.  
+- **has_formula**: 由有效效率与有效耗油率的定义可导出式(1-17)：ηe 等于 3.6 除以 ge 与 Hu 之积再乘 10⁶。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e1.  
+- **has_definition**: 升功率指内燃机每升工作容积所发出的有效功率。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e2.  
+- **has_formula**: 按式(1-18)，升功率等于有效功率除以总工作容积 Vh·i，亦可整理为 pe·n/(30τ) 再乘 10⁻³，以 kW/L 计。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e3.  
+- **has_value**: 升功率反映内燃机对排量的利用程度；书中指出继续提高升功率属于其技术发展的方向之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e4.  
+- **has_definition**: 比质量指内燃机结构质量（净质量）与其发出的有效功率（额定功率）的比值，反映内燃机质量的利用程度与结构紧凑性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e5.  
+- **has_formula**: 按式(1-19)，比质量 Ga 等于结构质量 G1 除以有效功率 Pe，以 kg/kW 计。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e6.  
+- **has_definition**: 符号 G1 表示内燃机的结构质量，单位 kg。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e6.  
+- **has_typical_range**: 表1-3 给出汽油机各主要性能指标的参考值范围：平均指示压力、平均有效压力、指示与有效耗油率及两个效率的典型区间如 value 所列。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e7.  
+- **has_typical_range**: 表1-3 给出柴油机各主要性能指标的参考值范围：平均指示压力、平均有效压力、指示与有效耗油率及两个效率的典型区间如 value 所列。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e7.  
+- **has_definition**: 运转性能指标主要涵盖排气品质、噪声与启动性能等；因其既牵涉环境保护与治理，又直接关系使用者安全与人体健康，故须以统一标准严格管控。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e8.  
+- **has_definition**: 排放污染指排出废气内所含的有害成分；这类有害物主要在燃烧过程中生成，须从混合气形成、燃烧过程与排气方式等方面设法控制。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e9.  
+- **comprises**: 一氧化碳（CO）是内燃机排放污染中的主要有害成分之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e9.  
+- **comprises**: 碳氢化合物（HC）是内燃机排放污染中的主要有害成分之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e9.  
+- **comprises**: 氮氧化物（NOx）是内燃机排放污染中的主要有害成分之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e9.  
+- **comprises**: 二氧化硫（SO2）是内燃机排放污染中的主要有害成分之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e9.  
+- **has_value**: 除 CO、HC、NOx、SO2 外，排放污染还包含铅化合物、臭味气体与碳烟等固体微粒，以及曲轴箱通风孔泄漏的碳氢化合物和汽油箱逸出的燃油蒸汽。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e9.  
+- **has_standard**: 为保护环境与人体健康，应尽量减少有害排放并对废气净化处理；世界各国已制定内燃机排污标准，我国亦已颁布废气排放与烟度限值及其测试方法的国家标准，即本书表1-4 与表1-5。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e10.  
+- **has_limit**: 表1-4 规定 1995 年 7 月 1 日以前定型的汽油车怠速污染物限值：CO 按车类 I/II 分别不超过 3.5% 与 4.0%，HC 四行程分别不超过 900 与 1200，二行程分别不超过 6500 与 7000。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e11.  
+- **has_limit**: 表1-4 规定 1995 年 7 月 1 日以前新生产的汽油车怠速污染物限值：CO 按车类 I/II 分别不超过 4.0% 与 4.5%，HC 四行程分别不超过 1000 与 1500，二行程分别不超过 7000 与 7800。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e11.  
+- **has_limit**: 表1-4 规定 1995 年 7 月 1 日以前在用的汽油车怠速污染物限值：CO 按车类 I/II 分别不超过 4.5% 与 5.0%，HC 四行程分别不超过 1200 与 2000，二行程分别不超过 8000 与 9000。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p34:e11.  
+- **has_limit**: 表1-4 续表规定 1995 年 7 月 1 日以后定型的汽油车怠速污染物限值：CO 按车类 I/II 分别不超过 3.0% 与 3.5%，HC 四行程分别不超过 600 与 900，二行程分别不超过 6000 与 6500。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e1.  
+- **has_limit**: 表1-4 续表规定 1995 年 7 月 1 日以后新生产汽油车的怠速污染物限值：CO 按车类 I/II 分别不超过 3.5% 与 4.0%，HC 四行程分别不超过 700 与 1000，二行程分别不超过 6500 与 7000。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e1.  
+- **has_limit**: 表1-4 续表规定 1995 年 7 月 1 日以后在用汽油车的怠速污染物限值：CO 两车类均不超过 4.5%，HC 四行程分别不超过 900 与 1200，二行程分别不超过 7500 与 8000。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e1.  
+- **has_value**: 表1-4 注释说明车型分类口径：I 类为最大总质量不大于 3500 kg 的汽车，II 类为最大总质量大于 3500 kg 的汽车；该口径适用于表1-4 各限值列。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e1.  
+- **has_limit**: 表1-5 左栏规定 1995 年 7 月 1 日以前定型柴油车的自由加速烟度限值为 4.0 FSN。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e2.  
+- **has_limit**: 表1-5 左栏规定 1995 年 7 月 1 日以前新生产柴油车的自由加速烟度限值为 4.5 FSN。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e2.  
+- **has_limit**: 表1-5 左栏规定 1995 年 7 月 1 日以前在用柴油车的自由加速烟度限值为 5.0 FSN。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e2.  
+- **has_limit**: 表1-5 右栏规定 1995 年 7 月 1 日以后定型柴油车的自由加速烟度限值为 3.5 FSN。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e2.  
+- **has_limit**: 表1-5 右栏规定 1995 年 7 月 1 日以后新生产柴油车的自由加速烟度限值为 4.0 FSN。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e2.  
+- **has_limit**: 表1-5 右栏规定 1995 年 7 月 1 日以后在用柴油车的自由加速烟度限值为 4.5 FSN。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e2.  
+- **has_definition**: 噪声是对环境的又一类污染；内燃机工作噪声主要由气体噪声、燃烧噪声与机械噪声三部分构成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e3.  
+- **has_value**: 内燃机噪声的具体来源包括：进排气门、风扇与增压器等产生的气体动力噪声，汽缸内的燃烧噪声，以及机体内发出的机械噪声，例如活塞敲击声、配气机构运转声与齿轮运转声。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e3.  
+- **has_value**: 噪声的健康危害：刺激神经，令人心绪烦躁、反应变迟钝，严重时可造成耳聋、高血压与神经系统方面的疾患。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e3.  
+- **has_standard**: 标准与控制现状：国际标准组织（ISO）已提出保护环境与听力的噪声标准，现代内燃机噪声远超允许值；我国已制定机动车允许噪声方面的标准、中小功率柴油机的噪声限值标准以及噪声测试方法标准，并正从结构机理等方面采取多种控制措施。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e3.  
+- **has_definition**: 能可靠启动、启动迅速、启动功率消耗小且启动磨损少，是内燃机启动性能的重要标志；启动性能好坏直接影响车辆机动性、操作者安全与劳动强度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e4.  
+- **has_standard**: 我国标准的低温启动要求：在不采用特殊低温启动措施的条件下，汽油机于 −10℃、柴油机于 −5℃ 以下的环境中，应能在 15 s 内顺利启动并自行运转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e4.  
+- **has_definition**: 可靠性指内燃机在规定条件下、规定时间内完成规定功能的能力；可靠性与耐久性共同衡量内燃机在持续负荷运转中工作性能的可靠与耐久程度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e5.  
+- **has_value**: 可靠性评定最常用无故障指标，具体含故障前累计工作时间、两次故障间隔时间与无故障工作概率等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e5.  
+- **has_value**: 我国汽车行业对载货汽车发动机的可靠性评定已有单项与综合两类指标：单项含平均首次故障时间、平均故障间隔时间、当量故障率与使用有效度；综合指标由单项加权计算得到可靠性水平评定分数。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e5.  
+- **has_definition**: 耐久性的含义：内燃机在规定使用与维修条件的前提下，直至某项技术或经济指标达到极限时仍能完成规定功能的能力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p35:e5.  
+- **has_value**: 耐久性通常即指内燃机的使用寿命或大修寿命。评定途径有二：设计部门可依主要零件试件在试验中的磨损量确定零件乃至整机的耐久性指标；使用部门则按整机到达极限状态前累计的工作小时数或车辆行驶里程来评定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p36:e1.  
+- **has_value**: 可靠性与耐久性受多方面因素影响，例如所用工材质、加工方法、装配调试、操驶技术以及负荷特点、气候因素等；即使同一型号内燃机，二者也会有相当大差别，且与结构组成和工作机理有关。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p36:e2.  
+- **has_definition**: 机械负荷涵盖两部分应力：气体压力、冲击力与惯性力引起的应力，以及振动、预紧、摩擦等造成的附加应力；它们令内燃机零部件承受拉伸、压缩、弯曲、扭转或其复合成的负荷并产生变形。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p36:e2.  
+- **has_value**: 热负荷过大的后果：零件因温度过高而丧失工作能力，出现烧伤、变形并破坏配合间隙；材料强度与硬度下降从而加速磨损；润滑油变质结胶使润滑条件恶化、摩擦磨损加剧；零件温差过大还会造成内部热应力过大，例如缸盖底面与活塞顶部发生变形和裂纹。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p36:e2.  
+- **has_value**: 化学蚀损的典型部位：汽缸内壁上部受高温废气化学作用而蚀损；湿式缸套外壁因电化学作用出现穴蚀；高压油路、冷却水路与曲轴轴瓦等结构处亦可能发生穴蚀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p36:e2.  
+- **has_value**: 在正常运转、满负荷作业并正确技术维护时，机械负荷、热负荷与化学蚀损都处于允许限度内，可靠性与耐久性按规律自然缓慢下降；若长期处于「敲缸」、超负荷、过热、「飞车」等异常状态，内燃机将承受额外的静、动、热负荷并加速蚀损，可靠性与耐久性会急剧下降。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p36:e3.  
+- **has_definition**: 燃料带入内燃机的热能仅有一部分转变为有效机械能，其余经多种途径散失；这一热量分配关系即内燃机热平衡，一般以热平衡方程式表述。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p36:e4.  
+- **has_formula**: 按式(1-20)，每小时进入内燃机的燃料总热量 Q 分解为四项之和：相当于有效功的热量 Qe、随废气排出的热量 Qr、传递给冷却介质的热量 Qw 以及其余热损失 Qs。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p36:e5.  
+- **has_definition**: 式(1-20)中 Q 指单位时间内进入内燃机的燃料产生的热量；若 Gf 为内燃机每小时耗油量、Hu 为燃料低热值（kJ/kg），则 Q=Gf·Hu。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p36:e5.  
+- **has_formula**: 式(1-20)中相当于有效功的热量 Qe 按 Qe=3.6Pe 计算。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p36:e5.  
+- **has_formula**: 式(1-20)中随废气排出的热量 Qr 等于废气内能与新鲜充量内能之差（不含燃料不完全燃烧的热损失），按式中表达式计算；其中 c′p 与 cp1 分别为废气和新鲜充量的平均定压比热，T′0 为进气管入口处新鲜充量的温度，Tr 为靠近排气门处的废气温度，M1 为每小时排出的废气量，M2 为每小时消耗的空气量。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p36:e5.  
+- **has_formula**: 式(1-20)中传递给冷却介质的热量 Qw 按 Gc(t2−t1) 计算：G 为冷却水循环量，c 为冷却水比热，t2 与 t1 分别为出水口和进水口处的水温。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p36:e5.  
+- **has_value**: 式(1-20)中 Qs 为其余热损失：包括燃料不完全燃烧的热损失（相当于燃料完全燃烧应放出热量与燃烧过程实际放出热量之差），还包括驱动辅助机构与附属装置的能量消耗、废气热量损失和机体辐射热损失等。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p36:e5.  
+- **has_value**: 热平衡并非定值：随负荷、转速、供油或点火提前角等工况参数与调整参数的改变，热平衡会有所不同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p37:e1.  
+- **has_formula**: 为估计热平衡方程式中各项的相对大小并便于比较不同内燃机的热平衡特性，常用百分数形式表示热平衡：qe、qr、qw、qs 分别为 Qe、Qr、Qw、Qs 占燃料总热量 Q 的百分比，四者之和恒为 100%（式1-21）。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p37:e2.  
+- **has_figure**: 图1-12 用分层热流带与箭头直观展示内燃机各项热量的流向与相互关系：图中划出废气的能量、传给汽缸壁的热量、内燃机本身的摩擦与驱动辅助机构损失等层次，图注 a~g 逐条说明七条热流线的含义。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p37:e3.  
+- **has_value**: 由表1-6 可见：燃料热量中转变为有效功的部分只占总热量的 25%～40%，而冷却系统带走的热量高达 15%～35%。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p37:e4.  
+- **has_typical_range**: 表1-6 给出汽油机热平衡各项的参考范围：有效功占比 qe、废气占比 qr、冷却占比 qw 与其余损失占比 qs 的典型区间如 value 所列。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p37:e5.  
+- **has_typical_range**: 表1-6 给出柴油机热平衡各项的参考范围：有效功占比 qe、废气占比 qr、冷却占比 qw 与其余损失占比 qs 的典型区间如 value 所列。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p37:e5.  
+- **has_typical_range**: 表1-6 给出增压柴油机热平衡各项的参考范围：有效功占比 qe、废气占比 qr、冷却占比 qw 与其余损失占比 qs 的典型区间如 value 所列。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p37:e5.  
+- **has_value**: 对内燃机热量平衡进行测定、计算与分析，可反映燃料热量的有效利用与分配结构并提供动力性与经济性信息，还能给出热流方向，为受热机件的热负荷与热应力分析提供依据，进而有利于开展可靠性和耐久性分析以谋求进一步改进。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p37:e6.  
 - **primary_failure_mode**: 阀体本身的失效主要是阀孔或滑阀的机械磨损。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p36:e1.  
 - **may_cause**: 阀孔或滑阀磨损会使滑阀（在电磁阀调节后的油压作用下）反应迟钝。  
