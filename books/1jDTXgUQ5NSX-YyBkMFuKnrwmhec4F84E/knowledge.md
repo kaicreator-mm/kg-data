@@ -6,6 +6,334 @@ Review: `GENERATED_REVIEW_PENDING`
 
 This is an original summary, not a reproduction of source text; scope and evidence follow each claim.
 
+- **has_function**: 电脑检测仪能够通过向汽车电脑发出指令的方式清除其内存储的故障码，从而免去拆卸蓄电池电缆的操作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p13:e1.  
+- **has_storage_behavior**: 故障一经检出，就以故障码形式存在ECU里，要等到蓄电池电缆被拆开才会消除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p13:e1.  
+- **has_limitation**: 并不是每个车型的各控制部分都能用检测仪做上述各类检测；就国内各汽车公司生产的轿车而言，大部分支持用电脑检测仪对自动变速器电脑做这些检测。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p13:e1.  
+- **has_step**: 大部分车型的人工读码做法：用一根导线把故障检测插座里两个特定插孔短接，再按仪表板上自动变速器故障警告灯的闪烁规律判读故障码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p13:e1.  
+- **has_note**: 不同车型的电控自动变速器人工读码方法互不相同，故障检测插座的形状和插孔分布也不一样，具体应查阅相关车型的维修手册。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p13:e1.  
+- **has_answer**: 问6的答案涉及自动变速器油温传感器：图2-1标注其位置，正文说明其把油温转换为电阻值并输入发动机ECU和ECT ECU。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e1.  
+- **has_answer**: 问6的答案涉及输入速度传感器：图2-1放大图与图2-2标注其位置，正文给出安装部位、检测对象和转子齿数。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e1.  
+- **has_answer**: 问6的答案涉及输出速度传感器：图2-1放大图与图2-2标注其位置，正文给出安装部位、检测对象和转子齿数。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e1.  
+- **has_answer**: 问6的答案涉及换挡电磁阀（SL1、SL2、SL3、SL、DSL、SR）：正文说明换挡由这些电磁阀的通断控制，并带失效保护。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2.  
+- **has_answer**: 问6的答案涉及驻车/空挡位置开关总成：正文说明其检测换挡杆位置并把信号送到ECT ECU，图2-1放大图标出其位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2.  
+- **has_answer**: 问6的答案涉及变速器控制开关（O/D主开关）：正文说明其为暂时性开关，决定ECT ECU是否允许换入O/D挡并联动O/D OFF指示灯。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2.  
+- **labeled_in_figure**: 图2-1中标注了组合仪表，标注位于驾驶室图上部（引线指向仪表盘区域）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e2.  
+- **labeled_in_figure**: 图2-1中在组合仪表标注旁一并标注了O/D OFF指示灯。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e2.  
+- **labeled_in_figure**: 图2-1左侧标注了停车灯开关总成，引线指向驾驶席下部踏板一带。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e2.  
+- **labeled_in_figure**: 图2-1右侧标注了ECU，引线指向仪表板右侧内部。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e2.  
+- **labeled_in_figure**: 图2-1在ECU标注的下方标注了ECT ECU，引线同样指向仪表板右侧内部。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e2.  
+- **labeled_in_figure**: 图2-1标注了变速器控制开关（O/D主开关），引线指向换挡杆座附近。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e2.  
+- **labeled_in_figure**: 图2-1左侧下部标注了DLC3，引线指向仪表板下方。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e2.  
+- **labeled_in_figure**: 图2-1下部的变速器放大圆图内标注了转速传感器（输入速度传感器）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e2.  
+- **labeled_in_figure**: 图2-1下部的变速器放大圆图内标注了转速传感器（输出速度传感器）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e2.  
+- **labeled_in_figure**: 图2-1变速器放大圆图内标注了SR换挡电磁阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e2.  
+- **labeled_in_figure**: 图2-1变速器放大圆图内标注了SL换挡电磁阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e2.  
+- **labeled_in_figure**: 图2-1变速器放大圆图内标注了DSL换挡电磁阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e2.  
+- **labeled_in_figure**: 图2-1变速器放大圆图内标注了变速器导线（ATF温度传感器）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e2.  
+- **labeled_in_figure**: 图2-1变速器放大圆图内标注了驻车/空挡位置开关总成。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e2.  
+- **labeled_in_figure**: 图2-1变速器放大圆图内标注了SL2换挡电磁阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e2.  
+- **labeled_in_figure**: 图2-1变速器放大圆图内标注了SL1换挡电磁阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e2.  
+- **labeled_in_figure**: 图2-1变速器放大圆图内标注了SL3换挡电磁阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e2.  
+- **has_function**: 自动变速器油温传感器把油温转换为电阻值，送给发动机ECU和ECT ECU。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e1.  
+- **has_property**: 输入和输出传感器都是电磁式转速传感器，借助霍尔元件准确检测转速，两者装在变速器壳体侧面（书配图2-2）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e1.  
+- **has_property**: 输入传感器装在壳体侧面，检测前离合器鼓的转速，其中间转子齿数为30。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e1.  
+- **has_property**: 输出传感器装在壳体侧面，检测输出轴的转速，其传感器转子齿数为15。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e1.  
+- **has_function**: 从1挡到超速挡的换挡，是通过控制换挡电磁阀SL1、SL2、SL3、SL、DSL和SR的接通与断开来完成的，这些电磁阀由ECT ECU控制。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e1.  
+- **has_function**: 若某个换挡电磁阀的电路发生开路或短路，ECT ECU会控制余下正常的换挡电磁阀，让车辆仍能被顺利控制，这就是失效保护功能。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2.  
+- **has_function**: 驻车/空挡位置开关负责检测换挡杆位置，并把信号送至ECT ECU。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2.  
+- **has_function**: O/D主开关是暂时性开关：按下时O/D OFF指示灯点亮，ECT ECU阻止换入O/D挡；再次按下时指示灯熄灭，ECT ECU允许换入O/D挡。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2.  
+- **has_property**: 关闭点火开关会使O/D OFF指示灯被重设。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2.  
+- **has_answer**: 问7的答案：自动变速器带内置自诊断功能，出现故障时ECT ECU把故障码存进存储器，同时O/D OFF指示灯闪烁提醒驾驶员，按书中程序即可读出存储的故障码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2.  
+- **has_step**: 检查O/D OFF指示灯第1步：把点火开关扭至ON位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2.  
+- **has_step**: 检查O/D OFF指示灯第2步：若灯本来不亮，按动O/D主开关应使其点亮，再次按动应使其熄灭。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2.  
+- **has_note**: 注意：O/D OFF指示灯不点亮或一直点亮时，应按「O/D OFF指示灯电路」项目检查；指示灯闪烁则说明ECU存储器里存有故障码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2.  
+- **has_step**: 读取故障码第1步：点火开关扭至ON位置，但不要启动发动机。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2.  
+- **has_step**: 读取故障码第2步：用维修专用工具SST 09843-18040把DLC3的端子13（TC）和端子4（CG）连接起来。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2.  
+- **requires_tool**: 读取故障码操作需要维修专用工具SST 09843-18040来短接DLC3的TC与CG端子。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2.  
+- **has_note**: 注意：SST若接到错误位置会引发故障；把检查端子接上时，仪表上与自动变速器无关的那些警告灯也会亮起，这并不是系统本身的故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2.  
+- **has_step**: 读取故障码第3步：根据O/D OFF指示灯闪烁的次数读出故障码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2.  
+- **has_note**: 注意：诊断装置运行正常时，O/D OFF指示灯每秒闪烁2次。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2.  
+- **has_note**: 注意：故障码的闪烁方式与发动机电控系统故障码相同；存储器里有2个及以上故障码时，序号较低的先显示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2.  
+- **has_step**: 清除故障码的方法：关闭点火开关后，脱开继电器盒中的EFI熔断丝，持续时间不少于30s。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2.  
+- **has_note**: 注意：若更换了自动变速器或阀体总成，就需要把ECT ECU记忆的值删掉。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2.  
+- **has_step**: 删除记忆值第1步：用维修专用工具SST 09843-18040把DLC3的13（TC）与4（CG）两端子接通。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2.  
+- **requires_tool**: 删除ECT ECU记忆值的操作同样需要维修专用工具SST 09843-18040。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2.  
+- **has_step**: 删除记忆值第2步：点火开关扭到ON后在3s内踏下制动踏板（不要启动发动机），并一直踏住直到第3、4步操作完成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2.  
+- **has_step**: 删除记忆值第3步：在1s内把换挡手柄从P移到R再移回P（P→R→P必须在1s内完成）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2.  
+- **has_step**: 删除记忆值第4步：把上面的第3步重复8次。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2.  
+- **has_note**: 注意：记忆值删除完毕时，O/D OFF指示灯会闪烁2.5s，告知驾驶员操作已完成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2.  
+- **has_step**: 删除记忆值第5步：关闭点火开关，然后再把点火开关扭至ON位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2.  
+- **has_step**: 删除记忆值第6步：在市区道路行驶约15min，期间完成全部操作，即换入每个挡位并做自动跳合动作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2.  
+- **has_property**: 清除故障码时涉及的EFI熔断丝装在继电器盒里。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2.  
+- **has_answer**: 问8的答案：做故障码校核时，如果显示出故障码，就应检查表2-1中该故障码所代表的电路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2.  
+- **has_detection_item**: 表2-1中故障码38的检测项目：变速器油液温度传感器故障。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e3.  
+- **has_indicator_behavior**: 表2-1故障码38行：O/D OFF指示灯闪烁列标○，存储器列标○（符号含义见脚注）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e3.  
+- **may_indicate**: 表2-1中故障码38可能指示的故障部位之一：变速器油液温度传感器电路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e3.  
+- **may_indicate**: 表2-1中故障码38可能指示的故障部位之一：变速器导线（变速器油液温度传感器）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e3.  
+- **may_indicate**: 表2-1中故障码38可能指示的故障部位之一：ECT ECU。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e3.  
+- **has_detection_item**: 表2-1中故障码61的检测项目：输出速度传感器电路无信息。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **has_indicator_behavior**: 表2-1故障码61行：O/D OFF指示灯闪烁列标○，存储器列标○。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **may_indicate**: 表2-1中故障码61可能指示的故障部位之一：输出速度传感器电路开路或短路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **may_indicate**: 表2-1中故障码61可能指示的故障部位之一：转速传感器（输出速度传感器）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **may_indicate**: 表2-1中故障码61可能指示的故障部位之一：ECT ECU。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **may_indicate**: 表2-1中故障码61可能指示的故障部位之一：阀体总成。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **may_indicate**: 表2-1中故障码61可能指示的故障部位之一：自动变速器总成。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **has_detection_item**: 表2-1中故障码62的检测项目：换挡电磁阀A电故障（换挡电磁阀SL1）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **has_indicator_behavior**: 表2-1故障码62行：O/D OFF指示灯闪烁列标○，存储器列标○。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **may_indicate**: 表2-1中故障码62可能指示的故障部位之一：换挡电磁阀SL1电路开路或短路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **may_indicate**: 表2-1中故障码62可能指示的故障部位之一：换挡电磁阀SL1。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **may_indicate**: 表2-1中故障码62可能指示的故障部位之一：ECT ECU。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **has_detection_item**: 表2-1中故障码63的检测项目：换挡电磁阀B电故障（换挡电磁阀SL2）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **has_indicator_behavior**: 表2-1故障码63行：O/D OFF指示灯闪烁列标○，存储器列标○。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **may_indicate**: 表2-1中故障码63可能指示的故障部位之一：换挡电磁阀SL2电路开路或短路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **may_indicate**: 表2-1中故障码63可能指示的故障部位之一：换挡电磁阀SL2。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **may_indicate**: 表2-1中故障码63可能指示的故障部位之一：ECT ECU。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **has_detection_item**: 表2-1中故障码64的检测项目：换挡电磁阀E电故障（换挡电磁阀SL）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **has_indicator_behavior**: 表2-1故障码64行：O/D OFF指示灯闪烁列标○，存储器列标○。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **may_indicate**: 表2-1中故障码64可能指示的故障部位之一：换挡电磁阀SL电路开路或短路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **may_indicate**: 表2-1中故障码64可能指示的故障部位之一：换挡电磁阀SL。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **may_indicate**: 表2-1中故障码64可能指示的故障部位之一：ECT ECU。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **has_detection_item**: 表2-1中故障码65的检测项目：换挡电磁阀F电故障（换挡电磁阀DSL）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **has_indicator_behavior**: 表2-1故障码65行：O/D OFF指示灯闪烁列标○，存储器列标○。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **may_indicate**: 表2-1中故障码65可能指示的故障部位之一：换挡电磁阀DSL电路开路或短路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **may_indicate**: 表2-1中故障码65可能指示的故障部位之一：换挡电磁阀DSL。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **may_indicate**: 表2-1中故障码65可能指示的故障部位之一：ECT ECU。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **has_detection_item**: 表2-1中故障码67的检测项目：输入/涡轮速度传感器电路无信号。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **has_indicator_behavior**: 表2-1故障码67行：O/D OFF指示灯闪烁列标○，存储器列标○。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **may_indicate**: 表2-1中故障码67可能指示的故障部位之一：输入速度传感器电路开路或短路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **may_indicate**: 表2-1中故障码67可能指示的故障部位之一：转速传感器（输入速度传感器）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **may_indicate**: 表2-1中故障码67可能指示的故障部位之一：ECT ECU。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **may_indicate**: 表2-1中故障码67可能指示的故障部位之一：阀体总成。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **may_indicate**: 表2-1中故障码67可能指示的故障部位之一：自动变速器总成。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **has_detection_item**: 表2-1中故障码69的检测项目：换挡电磁阀D电故障（换挡电磁阀SR）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **has_indicator_behavior**: 表2-1故障码69行：O/D OFF指示灯闪烁列标○，存储器列标○。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **may_indicate**: 表2-1中故障码69可能指示的故障部位之一：换挡电磁阀SR电路开路或短路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **may_indicate**: 表2-1中故障码69可能指示的故障部位之一：换挡电磁阀SR。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **may_indicate**: 表2-1中故障码69可能指示的故障部位之一：ECT ECU。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **has_detection_item**: 表2-1中故障码72的检测项目：锁止速度不合适。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **has_indicator_behavior**: 表2-1故障码72（锁止速度不合适）行：O/D OFF指示灯闪烁列标○，存储器列标○。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **may_indicate**: 表2-1中故障码72可能指示的故障部位之一：阀体总成。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **may_indicate**: 表2-1中故障码72可能指示的故障部位之一：变矩器离合器。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **may_indicate**: 表2-1中故障码72可能指示的故障部位之一：ECT ECU。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **may_indicate**: 表2-1中故障码72可能指示的故障部位之一：自动变速器总成。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **has_detection_item**: 表2-1中故障码76的检测项目：换挡电磁阀C电故障（换挡电磁阀SL3）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **has_indicator_behavior**: 表2-1故障码76行：O/D OFF指示灯闪烁列标○，存储器列标○。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **may_indicate**: 表2-1中故障码76可能指示的故障部位之一：换挡电磁阀SL3电路开路或短路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **may_indicate**: 表2-1中故障码76可能指示的故障部位之一：换挡电磁阀SL3。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **may_indicate**: 表2-1中故障码76可能指示的故障部位之一：ECT ECU。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **has_detection_item**: 表2-1中该行的检测项目：发动机和ECT ECU通信线路之间的通信故障；该行故障码经300dpi裁块确认印作72，与锁止速度不合适行同号。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **has_indicator_behavior**: 表2-1通信故障行：O/D OFF指示灯闪烁列标○，存储器列标○。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **may_indicate**: 表2-1中通信故障行可能指示的故障部位之一：ECU电路开路或短路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **may_indicate**: 表2-1中通信故障行可能指示的故障部位之一：ECU（表内仅写ECU，未指明是哪一个控制单元，故未建实体关联）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **may_indicate**: 表2-1中通信故障行可能指示的故障部位之一：ECT ECU。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **has_detection_item**: 表2-1中故障码82的检测项目：发动机转速信号无输出。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **has_indicator_behavior**: 表2-1故障码82行：O/D OFF指示灯闪烁列标○，存储器列标○。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **may_indicate**: 表2-1中故障码82可能指示的故障部位之一：ECU电路开路或短路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **may_indicate**: 表2-1中故障码82可能指示的故障部位之一：ECU（表内仅写ECU，未指明是哪一个控制单元，故未建实体关联）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **may_indicate**: 表2-1中故障码82可能指示的故障部位之一：ECT ECU。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2.  
+- **has_detection_item**: 表2-1中故障码97对应两条检测项目，第一行：驻车/空挡位置开关信号无输入。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e1.  
+- **has_indicator_behavior**: 表2-1故障码97第一行（信号无输入）：O/D OFF指示灯闪烁列标○，存储器列标×（×已由300dpi裁块确认）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e1, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e6.  
+- **may_indicate**: 表2-1中故障码97（信号无输入行）可能指示的故障部位之一：驻车/空挡位置开关电路开路或短路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e1.  
+- **may_indicate**: 表2-1中故障码97（信号无输入行）可能指示的故障部位之一：驻车/空挡位置开关。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e1.  
+- **may_indicate**: 表2-1中故障码97（信号无输入行）可能指示的故障部位之一：ECT ECU。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e1.  
+- **has_detection_item**: 表2-1中故障码97对应两条检测项目，第二行：驻车/空挡位置开关多路输入。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e1.  
+- **has_indicator_behavior**: 表2-1故障码97第二行（多路输入）：O/D OFF指示灯闪烁列标○，存储器列标○。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e1.  
+- **may_indicate**: 表2-1中故障码97（多路输入行）可能指示的故障部位之一：驻车/空挡位置开关电路开路或短路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e1.  
+- **may_indicate**: 表2-1中故障码97（多路输入行）可能指示的故障部位之一：驻车/空挡位置开关。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e1.  
+- **may_indicate**: 表2-1中故障码97（多路输入行）可能指示的故障部位之一：ECT ECU。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e1.  
+- **has_note**: 表2-1脚注①：「O」记号表示O/D OFF指示灯每2s闪烁一次；「×」记号表示O/D OFF指示灯永不闪烁。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e2.  
+- **has_note**: 表2-1脚注②：「O」记号表示ECT ECU在检测出故障码的条件成立时储存该故障码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e2.  
+- **has_note**: 注意：自动变速器内部的离合器、制动器和齿轮等部件损坏时，也会输出故障码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e2.  
+- **has_answer**: 问9的答案：自动变速器ECU的端子排列见图2-3，各端子含义见表2-2；本页只含表2-2的起始部分，表格续于下一页。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e3.  
+- **labeled_in_figure**: 图2-3以三个连接器视图示出自动变速器ECU端子排列，连接器分别标注T9、T10、T11（已经300dpi裁块确认）；连接器内部的针脚编号在300dpi裁块下仍仅部分可辨，未逐个完整辨认，不作抽取。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e4.  
+- **has_standard_voltage**: 表2-2中L端子（T9—27）对E1（T10—21）：点火开关ON且换挡杆位于L挡时，标准电压10～14V。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5.  
+- **has_standard_voltage**: 表2-2中L端子（T9—27）对E1（T10—21）：点火开关ON且换挡杆位于L挡以外的其他挡时，标准电压低于1V。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5.  
+- **has_wire_color**: 表2-2中L端子行的导线颜色为G-W⇔BR。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5.  
+- **has_standard_voltage**: 表2-2中N端子（T9—29）对E1（T10—21）：点火开关ON且换挡杆位于N挡时，标准电压10～14V。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5.  
+- **has_standard_voltage**: 表2-2中N端子（T9—29）对E1（T10—21）：点火开关ON且换挡杆位于N挡以外的其他挡时，标准电压低于1V。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5.  
+- **has_wire_color**: 表2-2中N端子行的导线颜色为GR-R⇔BR。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5.  
+- **has_standard_voltage**: 表2-2中D端子（T9—20）对E1（T10—21）：点火开关ON且换挡杆位于D挡时，标准电压10～14V。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5.  
+- **has_standard_voltage**: 表2-2中D端子（T9—20）对E1（T10—21）：点火开关ON且换挡杆位于D挡以外的其他挡时，标准电压低于1V。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5.  
+- **has_wire_color**: 表2-2中D端子行的导线颜色为R-Y⇔BR。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5.  
+- **has_standard_voltage**: 表2-2中R端子（T9—30）对E1（T10—21）：点火开关ON且换挡杆位于R挡时，标准电压10～14V。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5.  
+- **has_standard_voltage**: 表2-2中R端子（T9—30）对E1（T10—21）：点火开关ON且换挡杆位于R挡以外的其他挡时，标准电压低于1V。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5.  
+- **has_wire_color**: 表2-2中R端子行的导线颜色为R-W⇔BR。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5.  
+- **has_standard_voltage**: 表2-2中2端子（T9—28）对E1（T10—21）：点火开关ON且换挡杆位于2挡时，标准电压10～14V。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5.  
+- **has_standard_voltage**: 表2-2中2端子（T9—28）对E1（T10—21）：点火开关ON且换挡杆位于2挡以外的其他挡时，标准电压低于1V。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5.  
+- **has_wire_color**: 表2-2中2端子行的导线颜色为G-Y⇔BR。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5.  
+- **has_standard_voltage**: 表2-2中P端子（T9—22）对E1（T10—21）：点火开关ON且换挡杆位于P挡时，标准电压10～14V。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5.  
+- **has_standard_voltage**: 表2-2中P端子（T9—22）对E1（T10—21）：点火开关ON且换挡杆位于P挡以外的其他挡时，标准电压低于1V。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5.  
+- **has_wire_color**: 表2-2中P端子行的导线颜色为R⇔BR。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5.  
+- **has_standard_voltage**: 表2-2中SPDM端子（T9—12）对E1（T10—2）：车速40km/h条件下，标准电压栏为「参考脉冲发生4」（E1对端号与该栏文字已经300dpi裁块确认）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e6.  
+- **has_wire_color**: 表2-2中SPDM端子行的导线颜色为W-R⇔BR。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5.  
+- **has_standard_voltage**: 表2-2中DSU端子（T10—1）对E1（T10—21）：锁止解除条件下标准电压低于1V。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5.  
+- **has_standard_voltage**: 表2-2中DSU端子（T10—1）：锁止滑移（ON⇔OFF）条件下，标准电压栏为「参考脉冲发生8」（该栏文字与条件符号已经300dpi裁块确认）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e6.  
+- **has_wire_color**: 表2-2中DSU端子行的导线颜色为B⇔BR。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5.  
+- **has_property**: 表2-2所列各端子的标准电压都以E1端子作为公共对端测得：除SPDM行的对端为E1（T10—2）外，其余各行对端均为E1（T10—21）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5, book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e6.  
 - **has_subsystem**: 自动变速器包含机械系统，书中按系统分述其故障与诊断，机械系统部件长期使用或使用不当会发生故障。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p8:e1.  
 - **has_subsystem**: 自动变速器包含液压控制系统，书中按系统分述其故障与诊断。  

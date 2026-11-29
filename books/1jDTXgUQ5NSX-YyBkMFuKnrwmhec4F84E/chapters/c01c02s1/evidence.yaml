@@ -1,0 +1,142 @@
+evidence:
+- id: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p13:e1
+  source_book_id: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E
+  pdf_page_index: 13
+  printed_page_label: '6'
+  section_id: c01c02s1
+  asset_id: c01c02s1-13-1
+  locator: MD page:13 + page image p0013_150dpi
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持第一章结尾的知识点：故障码存于ECU直到蓄电池电缆被拆开、电脑检测仪可发指令清码从而免拆电缆、并非所有车型都支持检测仪各项检测、国产轿车大部分支持；以及人工读码（短接插座两插孔后按警告灯闪烁规律判读，各车型插座不同需查维修手册）。
+  reader_model: glm-flash-free
+- id: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e1
+  source_book_id: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E
+  pdf_page_index: 14
+  printed_page_label: '7'
+  section_id: c01c02s1
+  asset_id: c01c02s1-14-1
+  locator: MD page:14 + page image p0014_150dpi
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持问6正文（1）（2）（3）的知识点：油温传感器把油温变为电阻值送给两个ECU；输入/输出传感器为电磁式并用霍尔元件、装壳体侧面、分别测前离合器鼓（30齿）与输出轴（15齿）；换挡由SL1/SL2/SL3/SL/DSL/SR通断实现并受ECT ECU控制；末行跨页接入失效保护说明。
+  reader_model: glm-flash-free
+- id: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e2
+  source_book_id: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E
+  pdf_page_index: 14
+  printed_page_label: '7'
+  section_id: c01c02s1
+  asset_id: c01c02s1-F14-1
+  locator: page image p0014_150dpi（图2-1）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 支持图2-1的17个部件标注（组合仪表、O/D OFF指示灯、停车灯开关总成、ECU、ECT ECU、变速器控制开关（O/D主开关）、DLC3、输入/输出速度传感器、SR/SL/DSL/SL1/SL2/SL3换挡电磁阀、变速器导线（ATF温度传感器）、驻车/空挡位置开关总成），驾驶室透视图加变速器放大圆图。
+  reader_model: glm-flash-free
+- id: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e1
+  source_book_id: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E
+  pdf_page_index: 15
+  printed_page_label: '8'
+  section_id: c01c02s1
+  asset_id: c01c02s1-F15-1
+  locator: page image p0015_150dpi（图2-2）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 支持图2-2（输入和输出传感器）：变速器局部放大图上标注了输入速度传感器与输出速度传感器两个部件。
+  reader_model: glm-flash-free
+- id: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2
+  source_book_id: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E
+  pdf_page_index: 15
+  printed_page_label: '8'
+  section_id: c01c02s1
+  asset_id: c01c02s1-15-1
+  locator: MD page:15 + page image p0015_150dpi
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持问6（3）失效保护续句、（4）驻车/空挡位置开关功能、（5）O/D主开关特性及O/D OFF灯重设；以及问7全部内容：内置自诊断说明、O/D OFF灯检查（2步+注意）、读码程序（SST 09843-18040短接DLC3的TC与CG、按闪烁次数读码、每秒2次、多码时小号先显示、接错位置会出故障）、清码（脱开继电器盒内EFI熔断丝不少于30s）、删除ECT
+    ECU记忆值（6步：SST连接、3s内踩制动、1s内P→R→P、重复8次、灯闪2.5s提示、市区行驶约15min）。
+  reader_model: glm-flash-free
+- id: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e3
+  source_book_id: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E
+  pdf_page_index: 15
+  printed_page_label: '8'
+  section_id: c01c02s1
+  asset_id: c01c02s1-T15-1
+  locator: page image p0015_150dpi（表2-1表头及行38）
+  source_kind: BOOK_TABLE_DIRECT
+  observation_summary: 支持问8引言及表2-1表头5列（故障码、检测项目、故障部位、O/D OFF指示灯闪烁、存储器）和首行故障码38：检测项目为变速器油液温度传感器故障，故障部位3项（温度传感器电路、变速器导线、ECT ECU），两列标记均○。
+  reader_model: glm-flash-free
+- id: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1
+  source_book_id: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E
+  pdf_page_index: 16
+  printed_page_label: '9'
+  section_id: c01c02s1
+  asset_id: c01c02s1-T16-1
+  locator: page image p0016_150dpi（表2-1续表61-82）
+  source_kind: BOOK_TABLE_DIRECT
+  observation_summary: 支持表2-1续表的11个数据行（61输出速度传感器无信息、62/63/64/65/69/76各换挡电磁阀电故障、67输入/涡轮速度传感器无信号、72锁止速度不合适、72同号的通信故障行、82发动机转速信号无输出）的检测项目、故障部位清单及两列○标记。
+  reader_model: glm-flash-free
+- id: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2
+  source_book_id: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E
+  pdf_page_index: 16
+  printed_page_label: '9'
+  section_id: c01c02s1
+  asset_id: c01c02s1-T16-1
+  locator: page image p0016_crop0_300dpi（表2-1续表61-82复核）
+  source_kind: BOOK_TABLE_DIRECT
+  observation_summary: 300dpi整页裁块复核：通信故障行故障码确印作72（与锁止行同号）；「换挡电磁阀A/B/E/F/D/C电故障」措辞属实；各行故障部位清单与两列○标记无误。
+  reader_model: glm-flash-free
+- id: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e1
+  source_book_id: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E
+  pdf_page_index: 17
+  printed_page_label: '10'
+  section_id: c01c02s1
+  asset_id: c01c02s1-T17-1
+  locator: page image p0017_150dpi（表2-1续表97两行）
+  source_kind: BOOK_TABLE_DIRECT
+  observation_summary: 支持表2-1续表两行故障码97：驻车/空挡位置开关信号无输入（指示灯○、存储器×）与驻车/空挡位置开关多路输入（指示灯○、存储器○），故障部位均为开关电路、开关本体、ECT ECU三项。
+  reader_model: glm-flash-free
+- id: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e2
+  source_book_id: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E
+  pdf_page_index: 17
+  printed_page_label: '10'
+  section_id: c01c02s1
+  asset_id: c01c02s1-17-1
+  locator: MD page:17 + page image p0017_150dpi（脚注文字经 p0017_crop0_300dpi 复核）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持表2-1的两条脚注与一条注意：○表示O/D OFF灯每2s闪一次、×表示该灯永不闪烁；○表示ECT ECU在检出故障码条件成立时储存故障码；离合器/制动器/齿轮等部件损坏也输出故障码。OCR文本漏掉脚注①整行，以页面图像为准。
+  reader_model: glm-flash-free
+- id: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e3
+  source_book_id: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E
+  pdf_page_index: 17
+  printed_page_label: '10'
+  section_id: c01c02s1
+  asset_id: c01c02s1-17-1
+  locator: MD page:17 + page image p0017_150dpi
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持问9的提问与引言：自动变速器ECU端子排列见图2-3、端子含义见表2-2；表2-2自本页起、续于后页。
+  reader_model: glm-flash-free
+- id: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e4
+  source_book_id: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E
+  pdf_page_index: 17
+  printed_page_label: '10'
+  section_id: c01c02s1
+  asset_id: c01c02s1-F17-1
+  locator: page image p0017_150dpi（图2-3；T9/T10/T11标注经 p0017_crop0_300dpi 复核）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 支持图2-3（自动变速器ECU端子排列）：可辨认三个连接器标注T9、T10、T11；连接器内部针脚编号过小，150dpi与300dpi下均仅部分可辨（PARTIAL）。
+  reader_model: glm-flash-free
+- id: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5
+  source_book_id: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E
+  pdf_page_index: 17
+  printed_page_label: '10'
+  section_id: c01c02s1
+  asset_id: c01c02s1-T17-2
+  locator: page image p0017_150dpi（表2-2起始8个符号行）
+  source_kind: BOOK_TABLE_DIRECT
+  observation_summary: 支持表2-2起始部分8个符号行的导线颜色、条件与标准电压：L/N/D/R/2/P六个挡位端子各配「该挡10～14V、其他挡低于1V」两组条件，SPDM（车速40km/h、参考脉冲发生4）、DSU（锁止解除低于1V、锁止滑移参考脉冲发生8）。
+  reader_model: glm-flash-free
+- id: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e6
+  source_book_id: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E
+  pdf_page_index: 17
+  printed_page_label: '10'
+  section_id: c01c02s1
+  asset_id: c01c02s1-T17-2
+  locator: page image p0017_crop0_300dpi（表2-2小字、脚注与图2-3复核）
+  source_kind: BOOK_TABLE_DIRECT
+  observation_summary: 300dpi整页裁块复核：97两行的○/×标记、脚注①②及注意的文字、表2-2的SPDM行对端E1(T10—2)、「参考脉冲发生4/8」、「锁止滑移(ON⇔OFF)」、DSU行B⇔BR等小字均确认；图2-3的T9/T10/T11标注确认，连接器内部针脚编号仍仅部分可辨。
+  reader_model: glm-flash-free

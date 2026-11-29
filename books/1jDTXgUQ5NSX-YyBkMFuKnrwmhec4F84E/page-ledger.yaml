@@ -167,35 +167,109 @@ pages:
   - book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p12:e7
   note: scanned page visual reading
 - pdf_index: 13
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_VISION
+  section_ids:
+  - c01c02s1
+  assets:
+  - asset_id: c01c02s1-13-1
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: 整页
+    note: null
+  evidence_ids:
+  - book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p13:e1
+  note: scanned page visual reading (markdown OCR layer + page images + 300dpi crops)
 - pdf_index: 14
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_VISION
+  section_ids:
+  - c01c02s1
+  assets:
+  - asset_id: c01c02s1-14-1
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: 整页
+    note: null
+  - asset_id: c01c02s1-F14-1
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox: 整页中部（图2-1连同图题）
+    note: null
+  evidence_ids:
+  - book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e1
+  - book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e2
+  note: scanned page visual reading (markdown OCR layer + page images + 300dpi crops)
 - pdf_index: 15
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_VISION
+  section_ids:
+  - c01c02s1
+  assets:
+  - asset_id: c01c02s1-15-1
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: 整页
+    note: null
+  - asset_id: c01c02s1-F15-1
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox: 左上部（图2-2连同图题）
+    note: null
+  - asset_id: c01c02s1-T15-1
+    asset_kind: TABLE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 下部（表2-1表头及行38）
+    note: null
+  evidence_ids:
+  - book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e1
+  - book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2
+  - book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e3
+  note: scanned page visual reading (markdown OCR layer + page images + 300dpi crops)
 - pdf_index: 16
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_VISION
+  section_ids:
+  - c01c02s1
+  assets:
+  - asset_id: c01c02s1-T16-1
+    asset_kind: TABLE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 整页（表2-1续表61-82）
+    note: null
+  evidence_ids:
+  - book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1
+  - book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2
+  note: scanned page visual reading (markdown OCR layer + page images + 300dpi crops)
 - pdf_index: 17
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_VISION
+  section_ids:
+  - c01c02s1
+  assets:
+  - asset_id: c01c02s1-17-1
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: 表格下方脚注与注意、问9标题及引言
+    note: null
+  - asset_id: c01c02s1-T17-1
+    asset_kind: TABLE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 上部（表2-1续表97两行）
+    note: null
+  - asset_id: c01c02s1-F17-1
+    asset_kind: DIAGRAM
+    asset_status: PARTIAL
+    bbox: 中部（图2-3）
+    note: 图2-3各连接器（T9/T10/T11）内部针脚编号未逐个辨认
+  - asset_id: c01c02s1-T17-2
+    asset_kind: TABLE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 下部（表2-2起始8个符号行）
+    note: null
+  evidence_ids:
+  - book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e1
+  - book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e2
+  - book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e3
+  - book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e4
+  - book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5
+  - book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e6
+  note: scanned page visual reading (markdown OCR layer + page images + 300dpi crops)
 - pdf_index: 18
   page_status: PENDING
   section_ids: []

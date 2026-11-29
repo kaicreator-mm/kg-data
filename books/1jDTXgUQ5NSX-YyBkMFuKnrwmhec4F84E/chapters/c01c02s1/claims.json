@@ -1,0 +1,4252 @@
+{
+ "book_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E",
+ "chapter_id": "c01c02s1",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0201",
+   "label": "电脑故障码人工读取方法",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0204",
+   "label": "电脑检测仪",
+   "kind": "Tool",
+   "applicability": ""
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0205",
+   "label": "故障码在ECU中的存储",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0206",
+   "label": "问6：自动变速器部分零部件位置如何？",
+   "kind": "Question",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0207",
+   "label": "自动变速器油温传感器（ATF温度传感器／变速器油液温度传感器）",
+   "kind": "Sensor",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0208",
+   "label": "输入速度传感器（输入传感器／转速传感器）",
+   "kind": "Sensor",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0209",
+   "label": "输出速度传感器（输出传感器／转速传感器）",
+   "kind": "Sensor",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0210",
+   "label": "换挡电磁阀（SL1/SL2/SL3/SL/DSL/SR 总称）",
+   "kind": "Actuator",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0211",
+   "label": "换挡电磁阀SL1",
+   "kind": "Actuator",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0212",
+   "label": "换挡电磁阀SL2",
+   "kind": "Actuator",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0213",
+   "label": "换挡电磁阀SL3",
+   "kind": "Actuator",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0214",
+   "label": "换挡电磁阀SL",
+   "kind": "Actuator",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0215",
+   "label": "换挡电磁阀DSL",
+   "kind": "Actuator",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0216",
+   "label": "换挡电磁阀SR",
+   "kind": "Actuator",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0217",
+   "label": "驻车/空挡位置开关总成",
+   "kind": "Sensor",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0218",
+   "label": "变速器导线（ATF温度传感器）",
+   "kind": "Wire",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0219",
+   "label": "组合仪表",
+   "kind": "Component",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0220",
+   "label": "O/D OFF指示灯",
+   "kind": "Component",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0221",
+   "label": "停车灯开关总成",
+   "kind": "Component",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0222",
+   "label": "变速器控制开关（O/D主开关）",
+   "kind": "Component",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0223",
+   "label": "DLC3（诊断连接器）",
+   "kind": "Connector",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0224",
+   "label": "ECT ECU",
+   "kind": "ECU",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0225",
+   "label": "发动机ECU（图2-1中标注为ECU）",
+   "kind": "ECU",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0226",
+   "label": "问7：自动变速器电控系统如何进行自诊断？",
+   "kind": "Question",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0227",
+   "label": "O/D OFF指示灯检查（自诊断第一步）",
+   "kind": "Method",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0228",
+   "label": "故障码读取方法（SST短接DLC3端子TC—CG）",
+   "kind": "Method",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0229",
+   "label": "故障码清除方法（脱开EFI熔断丝）",
+   "kind": "Method",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0230",
+   "label": "ECT ECU记忆值删除方法",
+   "kind": "Method",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0231",
+   "label": "EFI熔断丝",
+   "kind": "Fuse",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0232",
+   "label": "维修专用工具SST 09843-18040",
+   "kind": "Tool",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0233",
+   "label": "问8：自动变速器故障码内容有哪些？",
+   "kind": "Question",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0234",
+   "label": "故障码38",
+   "kind": "FaultCode",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0235",
+   "label": "故障码61",
+   "kind": "FaultCode",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0236",
+   "label": "故障码62",
+   "kind": "FaultCode",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0237",
+   "label": "故障码63",
+   "kind": "FaultCode",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0238",
+   "label": "故障码64",
+   "kind": "FaultCode",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0239",
+   "label": "故障码65",
+   "kind": "FaultCode",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k40",
+   "label": "故障码67",
+   "kind": "FaultCode",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k41",
+   "label": "故障码69",
+   "kind": "FaultCode",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k42",
+   "label": "故障码72（锁止速度不合适）",
+   "kind": "FaultCode",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k43",
+   "label": "故障码76",
+   "kind": "FaultCode",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k44",
+   "label": "故障码72（发动机和ECT ECU通信故障行；书页印作72，与锁止行同号）",
+   "kind": "FaultCode",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k45",
+   "label": "故障码82",
+   "kind": "FaultCode",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k46",
+   "label": "故障码97",
+   "kind": "FaultCode",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k47",
+   "label": "阀体总成",
+   "kind": "Component",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k48",
+   "label": "自动变速器总成",
+   "kind": "Component",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k49",
+   "label": "变矩器离合器",
+   "kind": "Component",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k50",
+   "label": "表2-1标记符号（○/×）含义",
+   "kind": "Concept",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k51",
+   "label": "问9：自动变速器ECU端子的含义如何？",
+   "kind": "Question",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k52",
+   "label": "L端子（T9—27）",
+   "kind": "ConnectorPin",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k53",
+   "label": "N端子（T9—29）",
+   "kind": "ConnectorPin",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k54",
+   "label": "D端子（T9—20）",
+   "kind": "ConnectorPin",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k55",
+   "label": "R端子（T9—30）",
+   "kind": "ConnectorPin",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k56",
+   "label": "2端子（T9—28）",
+   "kind": "ConnectorPin",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k57",
+   "label": "P端子（T9—22）",
+   "kind": "ConnectorPin",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k58",
+   "label": "SPDM端子（T9—12）",
+   "kind": "ConnectorPin",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k59",
+   "label": "DSU端子（T10—1）",
+   "kind": "ConnectorPin",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k60",
+   "label": "E1端子（T10—21）",
+   "kind": "ConnectorPin",
+   "applicability": "威驰（VIOS）轿车 / U540E 型自动变速器"
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0001",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0204",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "向汽车电脑发指令，清除其存储的故障码，免去拆蓄电池电缆",
+   "statement": "电脑检测仪能够通过向汽车电脑发出指令的方式清除其内存储的故障码，从而免去拆卸蓄电池电缆的操作。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p13:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0002",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0205",
+   "predicate": "has_storage_behavior",
+   "object_id": null,
+   "value": "故障码自检出起存于ECU，直到蓄电池电缆被拆开才消除",
+   "statement": "故障一经检出，就以故障码形式存在ECU里，要等到蓄电池电缆被拆开才会消除。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p13:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0003",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0204",
+   "predicate": "has_limitation",
+   "object_id": null,
+   "value": "并非所有车型各控制部分都支持；国产轿车大部分支持",
+   "statement": "并不是每个车型的各控制部分都能用检测仪做上述各类检测；就国内各汽车公司生产的轿车而言，大部分支持用电脑检测仪对自动变速器电脑做这些检测。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p13:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "国",
+    "内",
+    "各",
+    "汽",
+    "车",
+    "公",
+    "司",
+    "生",
+    "产",
+    "的",
+    "轿",
+    "车",
+    "大",
+    "部",
+    "分",
+    "适",
+    "用",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0004",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0201",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "短接插座内两个特定插孔，按警告灯闪烁规律读码",
+   "statement": "大部分车型的人工读码做法：用一根导线把故障检测插座里两个特定插孔短接，再按仪表板上自动变速器故障警告灯的闪烁规律判读故障码。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p13:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适",
+    "用",
+    "于",
+    "目",
+    "前",
+    "大",
+    "部",
+    "分",
+    "车",
+    "型",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0005",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0201",
+   "predicate": "has_note",
+   "object_id": null,
+   "value": "各车型插座形状与插孔分布不同，查对应维修手册",
+   "statement": "不同车型的电控自动变速器人工读码方法互不相同，故障检测插座的形状和插孔分布也不一样，具体应查阅相关车型的维修手册。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p13:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0006",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0206",
+   "predicate": "has_answer",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0207",
+   "value": null,
+   "statement": "问6的答案涉及自动变速器油温传感器：图2-1标注其位置，正文说明其把油温转换为电阻值并输入发动机ECU和ECT ECU。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0007",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0206",
+   "predicate": "has_answer",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0208",
+   "value": null,
+   "statement": "问6的答案涉及输入速度传感器：图2-1放大图与图2-2标注其位置，正文给出安装部位、检测对象和转子齿数。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0008",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0206",
+   "predicate": "has_answer",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0209",
+   "value": null,
+   "statement": "问6的答案涉及输出速度传感器：图2-1放大图与图2-2标注其位置，正文给出安装部位、检测对象和转子齿数。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0009",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0206",
+   "predicate": "has_answer",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0210",
+   "value": null,
+   "statement": "问6的答案涉及换挡电磁阀（SL1、SL2、SL3、SL、DSL、SR）：正文说明换挡由这些电磁阀的通断控制，并带失效保护。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0010",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0206",
+   "predicate": "has_answer",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0217",
+   "value": null,
+   "statement": "问6的答案涉及驻车/空挡位置开关总成：正文说明其检测换挡杆位置并把信号送到ECT ECU，图2-1放大图标出其位置。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0011",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0206",
+   "predicate": "has_answer",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0222",
+   "value": null,
+   "statement": "问6的答案涉及变速器控制开关（O/D主开关）：正文说明其为暂时性开关，决定ECT ECU是否允许换入O/D挡并联动O/D OFF指示灯。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0012",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0219",
+   "predicate": "labeled_in_figure",
+   "object_id": null,
+   "value": "图2-1标注了组合仪表",
+   "statement": "图2-1中标注了组合仪表，标注位于驾驶室图上部（引线指向仪表盘区域）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0013",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0220",
+   "predicate": "labeled_in_figure",
+   "object_id": null,
+   "value": "图2-1与组合仪表相邻标注了O/D OFF指示灯",
+   "statement": "图2-1中在组合仪表标注旁一并标注了O/D OFF指示灯。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0014",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0221",
+   "predicate": "labeled_in_figure",
+   "object_id": null,
+   "value": "图2-1标注了停车灯开关总成",
+   "statement": "图2-1左侧标注了停车灯开关总成，引线指向驾驶席下部踏板一带。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0015",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0225",
+   "predicate": "labeled_in_figure",
+   "object_id": null,
+   "value": "图2-1标注了ECU",
+   "statement": "图2-1右侧标注了ECU，引线指向仪表板右侧内部。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0016",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0224",
+   "predicate": "labeled_in_figure",
+   "object_id": null,
+   "value": "图2-1标注了ECT ECU",
+   "statement": "图2-1在ECU标注的下方标注了ECT ECU，引线同样指向仪表板右侧内部。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0017",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0222",
+   "predicate": "labeled_in_figure",
+   "object_id": null,
+   "value": "图2-1标注了变速器控制开关（O/D主开关）",
+   "statement": "图2-1标注了变速器控制开关（O/D主开关），引线指向换挡杆座附近。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0018",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0223",
+   "predicate": "labeled_in_figure",
+   "object_id": null,
+   "value": "图2-1标注了DLC3",
+   "statement": "图2-1左侧下部标注了DLC3，引线指向仪表板下方。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0019",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0208",
+   "predicate": "labeled_in_figure",
+   "object_id": null,
+   "value": "图2-1放大圆图内标注了转速传感器（输入速度传感器）",
+   "statement": "图2-1下部的变速器放大圆图内标注了转速传感器（输入速度传感器）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0020",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0209",
+   "predicate": "labeled_in_figure",
+   "object_id": null,
+   "value": "图2-1放大圆图内标注了转速传感器（输出速度传感器）",
+   "statement": "图2-1下部的变速器放大圆图内标注了转速传感器（输出速度传感器）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0021",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0216",
+   "predicate": "labeled_in_figure",
+   "object_id": null,
+   "value": "图2-1放大圆图内标注了SR换挡电磁阀",
+   "statement": "图2-1变速器放大圆图内标注了SR换挡电磁阀。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0022",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0214",
+   "predicate": "labeled_in_figure",
+   "object_id": null,
+   "value": "图2-1放大圆图内标注了SL换挡电磁阀",
+   "statement": "图2-1变速器放大圆图内标注了SL换挡电磁阀。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0023",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0215",
+   "predicate": "labeled_in_figure",
+   "object_id": null,
+   "value": "图2-1放大圆图内标注了DSL换挡电磁阀",
+   "statement": "图2-1变速器放大圆图内标注了DSL换挡电磁阀。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0024",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0218",
+   "predicate": "labeled_in_figure",
+   "object_id": null,
+   "value": "图2-1放大圆图内标注了变速器导线（ATF温度传感器）",
+   "statement": "图2-1变速器放大圆图内标注了变速器导线（ATF温度传感器）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0025",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0217",
+   "predicate": "labeled_in_figure",
+   "object_id": null,
+   "value": "图2-1放大圆图内标注了驻车/空挡位置开关总成",
+   "statement": "图2-1变速器放大圆图内标注了驻车/空挡位置开关总成。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0026",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0212",
+   "predicate": "labeled_in_figure",
+   "object_id": null,
+   "value": "图2-1放大圆图内标注了SL2换挡电磁阀",
+   "statement": "图2-1变速器放大圆图内标注了SL2换挡电磁阀。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0027",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0211",
+   "predicate": "labeled_in_figure",
+   "object_id": null,
+   "value": "图2-1放大圆图内标注了SL1换挡电磁阀",
+   "statement": "图2-1变速器放大圆图内标注了SL1换挡电磁阀。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0028",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0213",
+   "predicate": "labeled_in_figure",
+   "object_id": null,
+   "value": "图2-1放大圆图内标注了SL3换挡电磁阀",
+   "statement": "图2-1变速器放大圆图内标注了SL3换挡电磁阀。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0029",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0207",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "把油温转换为电阻值，输入发动机ECU和ECT ECU",
+   "statement": "自动变速器油温传感器把油温转换为电阻值，送给发动机ECU和ECT ECU。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0030",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0208",
+   "predicate": "has_property",
+   "object_id": null,
+   "value": "电磁式转速传感器，用霍尔元件检测转速，装在壳体侧面",
+   "statement": "输入和输出传感器都是电磁式转速传感器，借助霍尔元件准确检测转速，两者装在变速器壳体侧面（书配图2-2）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0031",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0208",
+   "predicate": "has_property",
+   "object_id": null,
+   "value": "检测前离合器鼓转速，中间转子齿数30",
+   "statement": "输入传感器装在壳体侧面，检测前离合器鼓的转速，其中间转子齿数为30。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0032",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0209",
+   "predicate": "has_property",
+   "object_id": null,
+   "value": "检测输出轴转速，传感器转子齿数15",
+   "statement": "输出传感器装在壳体侧面，检测输出轴的转速，其传感器转子齿数为15。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0033",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0210",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "1挡至超速挡换挡靠SL1/SL2/SL3/SL/DSL/SR通断实现，由ECT ECU控制",
+   "statement": "从1挡到超速挡的换挡，是通过控制换挡电磁阀SL1、SL2、SL3、SL、DSL和SR的接通与断开来完成的，这些电磁阀由ECT ECU控制。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0034",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0210",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "某电磁阀电路开路/短路时，ECT ECU控制余下正常电磁阀使车辆仍可行驶（失效保护）",
+   "statement": "若某个换挡电磁阀的电路发生开路或短路，ECT ECU会控制余下正常的换挡电磁阀，让车辆仍能被顺利控制，这就是失效保护功能。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0035",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0217",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "检测换挡杆位置，把信号送ECT ECU",
+   "statement": "驻车/空挡位置开关负责检测换挡杆位置，并把信号送至ECT ECU。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0036",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0222",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "按下→O/D OFF灯亮且禁止换入O/D挡；再按→灯灭且允许换入",
+   "statement": "O/D主开关是暂时性开关：按下时O/D OFF指示灯点亮，ECT ECU阻止换入O/D挡；再次按下时指示灯熄灭，ECT ECU允许换入O/D挡。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0037",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0220",
+   "predicate": "has_property",
+   "object_id": null,
+   "value": "关闭点火开关会重设O/D OFF指示灯",
+   "statement": "关闭点火开关会使O/D OFF指示灯被重设。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0038",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0226",
+   "predicate": "has_answer",
+   "object_id": null,
+   "value": "内置自诊断：故障时ECT ECU存码、O/D OFF灯闪烁，按程序可读码",
+   "statement": "问7的答案：自动变速器带内置自诊断功能，出现故障时ECT ECU把故障码存进存储器，同时O/D OFF指示灯闪烁提醒驾驶员，按书中程序即可读出存储的故障码。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0039",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0227",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "点火开关扭到ON",
+   "statement": "检查O/D OFF指示灯第1步：把点火开关扭至ON位置。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0040",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0227",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "按O/D主开关灯应点亮，再按应熄灭",
+   "statement": "检查O/D OFF指示灯第2步：若灯本来不亮，按动O/D主开关应使其点亮，再次按动应使其熄灭。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0041",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0227",
+   "predicate": "has_note",
+   "object_id": null,
+   "value": "灯不亮或常亮→查O/D OFF指示灯电路；灯闪烁→存储器有故障码",
+   "statement": "注意：O/D OFF指示灯不点亮或一直点亮时，应按「O/D OFF指示灯电路」项目检查；指示灯闪烁则说明ECU存储器里存有故障码。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0042",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0228",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "点火开关扭到ON，不启动发动机",
+   "statement": "读取故障码第1步：点火开关扭至ON位置，但不要启动发动机。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0043",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0228",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "用SST 09843-18040连接DLC3端子13（TC）与4（CG）",
+   "statement": "读取故障码第2步：用维修专用工具SST 09843-18040把DLC3的端子13（TC）和端子4（CG）连接起来。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0044",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0228",
+   "predicate": "requires_tool",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0232",
+   "value": null,
+   "statement": "读取故障码操作需要维修专用工具SST 09843-18040来短接DLC3的TC与CG端子。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0045",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0228",
+   "predicate": "has_note",
+   "object_id": null,
+   "value": "接错位置会出故障；接检查端子时无关警告灯会亮，非系统故障",
+   "statement": "注意：SST若接到错误位置会引发故障；把检查端子接上时，仪表上与自动变速器无关的那些警告灯也会亮起，这并不是系统本身的故障。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0046",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0228",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "按O/D OFF灯闪烁次数读出故障码",
+   "statement": "读取故障码第3步：根据O/D OFF指示灯闪烁的次数读出故障码。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0047",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0228",
+   "predicate": "has_note",
+   "object_id": null,
+   "value": "诊断装置正常时指示灯每秒闪2次",
+   "statement": "注意：诊断装置运行正常时，O/D OFF指示灯每秒闪烁2次。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0048",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0228",
+   "predicate": "has_note",
+   "object_id": null,
+   "value": "闪烁方式与发动机故障码相同；多码时号小者先显示",
+   "statement": "注意：故障码的闪烁方式与发动机电控系统故障码相同；存储器里有2个及以上故障码时，序号较低的先显示。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0049",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0229",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "关点火开关，脱开继电器盒内EFI熔断丝不少于30s",
+   "statement": "清除故障码的方法：关闭点火开关后，脱开继电器盒中的EFI熔断丝，持续时间不少于30s。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0050",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0230",
+   "predicate": "has_note",
+   "object_id": null,
+   "value": "更换自动变速器和阀体总成后需删除ECT ECU记忆值",
+   "statement": "注意：若更换了自动变速器或阀体总成，就需要把ECT ECU记忆的值删掉。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0051",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0230",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "用SST 09843-18040连接DLC3端子13（TC）与4（CG）",
+   "statement": "删除记忆值第1步：用维修专用工具SST 09843-18040把DLC3的13（TC）与4（CG）两端子接通。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0052",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0230",
+   "predicate": "requires_tool",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0232",
+   "value": null,
+   "statement": "删除ECT ECU记忆值的操作同样需要维修专用工具SST 09843-18040。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0053",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0230",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "点火开关ON后3s内踩下制动踏板并持续踩住（不启动发动机）",
+   "statement": "删除记忆值第2步：点火开关扭到ON后在3s内踏下制动踏板（不要启动发动机），并一直踏住直到第3、4步操作完成。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0054",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0230",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "1s内把换挡手柄P→R→P",
+   "statement": "删除记忆值第3步：在1s内把换挡手柄从P移到R再移回P（P→R→P必须在1s内完成）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0055",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0230",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "重复第3步8次",
+   "statement": "删除记忆值第4步：把上面的第3步重复8次。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0056",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0230",
+   "predicate": "has_note",
+   "object_id": null,
+   "value": "完成时O/D OFF灯闪烁2.5s",
+   "statement": "注意：记忆值删除完毕时，O/D OFF指示灯会闪烁2.5s，告知驾驶员操作已完成。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0057",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0230",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "关点火开关后再扭到ON",
+   "statement": "删除记忆值第5步：关闭点火开关，然后再把点火开关扭至ON位置。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0058",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0230",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "市区道路行驶约15min，完成各挡位及自动跳合操作",
+   "statement": "删除记忆值第6步：在市区道路行驶约15min，期间完成全部操作，即换入每个挡位并做自动跳合动作。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0059",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0231",
+   "predicate": "has_property",
+   "object_id": null,
+   "value": "位于继电器盒内",
+   "statement": "清除故障码时涉及的EFI熔断丝装在继电器盒里。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0060",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0233",
+   "predicate": "has_answer",
+   "object_id": null,
+   "value": "显示故障码时应检查表2-1中该码对应的电路",
+   "statement": "问8的答案：做故障码校核时，如果显示出故障码，就应检查表2-1中该故障码所代表的电路。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0061",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0234",
+   "predicate": "has_detection_item",
+   "object_id": null,
+   "value": "变速器油液温度传感器故障（即变速器油液温度传感器）",
+   "statement": "表2-1中故障码38的检测项目：变速器油液温度传感器故障。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0062",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0234",
+   "predicate": "has_indicator_behavior",
+   "object_id": null,
+   "value": "O/D OFF指示灯闪烁=○；存储器=○",
+   "statement": "表2-1故障码38行：O/D OFF指示灯闪烁列标○，存储器列标○（符号含义见脚注）。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0063",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0234",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "变速器油液温度传感器电路",
+   "statement": "表2-1中故障码38可能指示的故障部位之一：变速器油液温度传感器电路。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0064",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0234",
+   "predicate": "may_indicate",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0218",
+   "value": null,
+   "statement": "表2-1中故障码38可能指示的故障部位之一：变速器导线（变速器油液温度传感器）。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0065",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0234",
+   "predicate": "may_indicate",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0224",
+   "value": null,
+   "statement": "表2-1中故障码38可能指示的故障部位之一：ECT ECU。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0066",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0235",
+   "predicate": "has_detection_item",
+   "object_id": null,
+   "value": "输出速度传感器电路无信息",
+   "statement": "表2-1中故障码61的检测项目：输出速度传感器电路无信息。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0067",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0235",
+   "predicate": "has_indicator_behavior",
+   "object_id": null,
+   "value": "O/D OFF指示灯闪烁=○；存储器=○",
+   "statement": "表2-1故障码61行：O/D OFF指示灯闪烁列标○，存储器列标○。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0068",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0235",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "输出速度传感器电路开路或短路",
+   "statement": "表2-1中故障码61可能指示的故障部位之一：输出速度传感器电路开路或短路。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0069",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0235",
+   "predicate": "may_indicate",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0209",
+   "value": null,
+   "statement": "表2-1中故障码61可能指示的故障部位之一：转速传感器（输出速度传感器）。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0070",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0235",
+   "predicate": "may_indicate",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0224",
+   "value": null,
+   "statement": "表2-1中故障码61可能指示的故障部位之一：ECT ECU。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0071",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0235",
+   "predicate": "may_indicate",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k47",
+   "value": null,
+   "statement": "表2-1中故障码61可能指示的故障部位之一：阀体总成。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0072",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0235",
+   "predicate": "may_indicate",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k48",
+   "value": null,
+   "statement": "表2-1中故障码61可能指示的故障部位之一：自动变速器总成。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0073",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0236",
+   "predicate": "has_detection_item",
+   "object_id": null,
+   "value": "换挡电磁阀A电故障（换挡电磁阀SL1）",
+   "statement": "表2-1中故障码62的检测项目：换挡电磁阀A电故障（换挡电磁阀SL1）。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0074",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0236",
+   "predicate": "has_indicator_behavior",
+   "object_id": null,
+   "value": "O/D OFF指示灯闪烁=○；存储器=○",
+   "statement": "表2-1故障码62行：O/D OFF指示灯闪烁列标○，存储器列标○。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0075",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0236",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "换挡电磁阀SL1电路开路或短路",
+   "statement": "表2-1中故障码62可能指示的故障部位之一：换挡电磁阀SL1电路开路或短路。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0076",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0236",
+   "predicate": "may_indicate",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0211",
+   "value": null,
+   "statement": "表2-1中故障码62可能指示的故障部位之一：换挡电磁阀SL1。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0077",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0236",
+   "predicate": "may_indicate",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0224",
+   "value": null,
+   "statement": "表2-1中故障码62可能指示的故障部位之一：ECT ECU。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0078",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0237",
+   "predicate": "has_detection_item",
+   "object_id": null,
+   "value": "换挡电磁阀B电故障（换挡电磁阀SL2）",
+   "statement": "表2-1中故障码63的检测项目：换挡电磁阀B电故障（换挡电磁阀SL2）。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0079",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0237",
+   "predicate": "has_indicator_behavior",
+   "object_id": null,
+   "value": "O/D OFF指示灯闪烁=○；存储器=○",
+   "statement": "表2-1故障码63行：O/D OFF指示灯闪烁列标○，存储器列标○。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0080",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0237",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "换挡电磁阀SL2电路开路或短路",
+   "statement": "表2-1中故障码63可能指示的故障部位之一：换挡电磁阀SL2电路开路或短路。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0081",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0237",
+   "predicate": "may_indicate",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0212",
+   "value": null,
+   "statement": "表2-1中故障码63可能指示的故障部位之一：换挡电磁阀SL2。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0082",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0237",
+   "predicate": "may_indicate",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0224",
+   "value": null,
+   "statement": "表2-1中故障码63可能指示的故障部位之一：ECT ECU。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0083",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0238",
+   "predicate": "has_detection_item",
+   "object_id": null,
+   "value": "换挡电磁阀E电故障（换挡电磁阀SL）",
+   "statement": "表2-1中故障码64的检测项目：换挡电磁阀E电故障（换挡电磁阀SL）。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0084",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0238",
+   "predicate": "has_indicator_behavior",
+   "object_id": null,
+   "value": "O/D OFF指示灯闪烁=○；存储器=○",
+   "statement": "表2-1故障码64行：O/D OFF指示灯闪烁列标○，存储器列标○。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0085",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0238",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "换挡电磁阀SL电路开路或短路",
+   "statement": "表2-1中故障码64可能指示的故障部位之一：换挡电磁阀SL电路开路或短路。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0086",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0238",
+   "predicate": "may_indicate",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0214",
+   "value": null,
+   "statement": "表2-1中故障码64可能指示的故障部位之一：换挡电磁阀SL。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0087",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0238",
+   "predicate": "may_indicate",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0224",
+   "value": null,
+   "statement": "表2-1中故障码64可能指示的故障部位之一：ECT ECU。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0088",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0239",
+   "predicate": "has_detection_item",
+   "object_id": null,
+   "value": "换挡电磁阀F电故障（换挡电磁阀DSL）",
+   "statement": "表2-1中故障码65的检测项目：换挡电磁阀F电故障（换挡电磁阀DSL）。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0089",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0239",
+   "predicate": "has_indicator_behavior",
+   "object_id": null,
+   "value": "O/D OFF指示灯闪烁=○；存储器=○",
+   "statement": "表2-1故障码65行：O/D OFF指示灯闪烁列标○，存储器列标○。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0090",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0239",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "换挡电磁阀DSL电路开路或短路",
+   "statement": "表2-1中故障码65可能指示的故障部位之一：换挡电磁阀DSL电路开路或短路。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0091",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0239",
+   "predicate": "may_indicate",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0215",
+   "value": null,
+   "statement": "表2-1中故障码65可能指示的故障部位之一：换挡电磁阀DSL。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0092",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0239",
+   "predicate": "may_indicate",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0224",
+   "value": null,
+   "statement": "表2-1中故障码65可能指示的故障部位之一：ECT ECU。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0093",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k40",
+   "predicate": "has_detection_item",
+   "object_id": null,
+   "value": "输入/涡轮速度传感器电路无信号",
+   "statement": "表2-1中故障码67的检测项目：输入/涡轮速度传感器电路无信号。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0094",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k40",
+   "predicate": "has_indicator_behavior",
+   "object_id": null,
+   "value": "O/D OFF指示灯闪烁=○；存储器=○",
+   "statement": "表2-1故障码67行：O/D OFF指示灯闪烁列标○，存储器列标○。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0095",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k40",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "输入速度传感器电路开路或短路",
+   "statement": "表2-1中故障码67可能指示的故障部位之一：输入速度传感器电路开路或短路。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0096",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k40",
+   "predicate": "may_indicate",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0208",
+   "value": null,
+   "statement": "表2-1中故障码67可能指示的故障部位之一：转速传感器（输入速度传感器）。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0097",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k40",
+   "predicate": "may_indicate",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0224",
+   "value": null,
+   "statement": "表2-1中故障码67可能指示的故障部位之一：ECT ECU。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0098",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k40",
+   "predicate": "may_indicate",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k47",
+   "value": null,
+   "statement": "表2-1中故障码67可能指示的故障部位之一：阀体总成。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0099",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k40",
+   "predicate": "may_indicate",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k48",
+   "value": null,
+   "statement": "表2-1中故障码67可能指示的故障部位之一：自动变速器总成。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0100",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k41",
+   "predicate": "has_detection_item",
+   "object_id": null,
+   "value": "换挡电磁阀D电故障（换挡电磁阀SR）",
+   "statement": "表2-1中故障码69的检测项目：换挡电磁阀D电故障（换挡电磁阀SR）。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0101",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k41",
+   "predicate": "has_indicator_behavior",
+   "object_id": null,
+   "value": "O/D OFF指示灯闪烁=○；存储器=○",
+   "statement": "表2-1故障码69行：O/D OFF指示灯闪烁列标○，存储器列标○。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0102",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k41",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "换挡电磁阀SR电路开路或短路",
+   "statement": "表2-1中故障码69可能指示的故障部位之一：换挡电磁阀SR电路开路或短路。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0103",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k41",
+   "predicate": "may_indicate",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0216",
+   "value": null,
+   "statement": "表2-1中故障码69可能指示的故障部位之一：换挡电磁阀SR。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0104",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k41",
+   "predicate": "may_indicate",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0224",
+   "value": null,
+   "statement": "表2-1中故障码69可能指示的故障部位之一：ECT ECU。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0105",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k42",
+   "predicate": "has_detection_item",
+   "object_id": null,
+   "value": "锁止速度不合适",
+   "statement": "表2-1中故障码72的检测项目：锁止速度不合适。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0106",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k42",
+   "predicate": "has_indicator_behavior",
+   "object_id": null,
+   "value": "O/D OFF指示灯闪烁=○；存储器=○",
+   "statement": "表2-1故障码72（锁止速度不合适）行：O/D OFF指示灯闪烁列标○，存储器列标○。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0107",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k42",
+   "predicate": "may_indicate",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k47",
+   "value": null,
+   "statement": "表2-1中故障码72可能指示的故障部位之一：阀体总成。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0108",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k42",
+   "predicate": "may_indicate",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k49",
+   "value": null,
+   "statement": "表2-1中故障码72可能指示的故障部位之一：变矩器离合器。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0109",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k42",
+   "predicate": "may_indicate",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0224",
+   "value": null,
+   "statement": "表2-1中故障码72可能指示的故障部位之一：ECT ECU。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0110",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k42",
+   "predicate": "may_indicate",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k48",
+   "value": null,
+   "statement": "表2-1中故障码72可能指示的故障部位之一：自动变速器总成。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0111",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k43",
+   "predicate": "has_detection_item",
+   "object_id": null,
+   "value": "换挡电磁阀C电故障（换挡电磁阀SL3）",
+   "statement": "表2-1中故障码76的检测项目：换挡电磁阀C电故障（换挡电磁阀SL3）。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0112",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k43",
+   "predicate": "has_indicator_behavior",
+   "object_id": null,
+   "value": "O/D OFF指示灯闪烁=○；存储器=○",
+   "statement": "表2-1故障码76行：O/D OFF指示灯闪烁列标○，存储器列标○。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0113",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k43",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "换挡电磁阀SL3电路开路或短路",
+   "statement": "表2-1中故障码76可能指示的故障部位之一：换挡电磁阀SL3电路开路或短路。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0114",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k43",
+   "predicate": "may_indicate",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0213",
+   "value": null,
+   "statement": "表2-1中故障码76可能指示的故障部位之一：换挡电磁阀SL3。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0115",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k43",
+   "predicate": "may_indicate",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0224",
+   "value": null,
+   "statement": "表2-1中故障码76可能指示的故障部位之一：ECT ECU。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0116",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k44",
+   "predicate": "has_detection_item",
+   "object_id": null,
+   "value": "发动机与ECT ECU间通信线路通信故障",
+   "statement": "表2-1中该行的检测项目：发动机和ECT ECU通信线路之间的通信故障；该行故障码经300dpi裁块确认印作72，与锁止速度不合适行同号。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": "书页两行（锁止行与通信故障行）均印作72已由300dpi确认；两行同号是否为书中排印问题，无法从页面判断"
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0117",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k44",
+   "predicate": "has_indicator_behavior",
+   "object_id": null,
+   "value": "O/D OFF指示灯闪烁=○；存储器=○",
+   "statement": "表2-1通信故障行：O/D OFF指示灯闪烁列标○，存储器列标○。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0118",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k44",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "ECU电路开路或短路",
+   "statement": "表2-1中通信故障行可能指示的故障部位之一：ECU电路开路或短路。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0119",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k44",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "ECU",
+   "statement": "表2-1中通信故障行可能指示的故障部位之一：ECU（表内仅写ECU，未指明是哪一个控制单元，故未建实体关联）。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0120",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k44",
+   "predicate": "may_indicate",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0224",
+   "value": null,
+   "statement": "表2-1中通信故障行可能指示的故障部位之一：ECT ECU。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0121",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k45",
+   "predicate": "has_detection_item",
+   "object_id": null,
+   "value": "发动机转速信号无输出",
+   "statement": "表2-1中故障码82的检测项目：发动机转速信号无输出。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0122",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k45",
+   "predicate": "has_indicator_behavior",
+   "object_id": null,
+   "value": "O/D OFF指示灯闪烁=○；存储器=○",
+   "statement": "表2-1故障码82行：O/D OFF指示灯闪烁列标○，存储器列标○。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0123",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k45",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "ECU电路开路或短路",
+   "statement": "表2-1中故障码82可能指示的故障部位之一：ECU电路开路或短路。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0124",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k45",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "ECU",
+   "statement": "表2-1中故障码82可能指示的故障部位之一：ECU（表内仅写ECU，未指明是哪一个控制单元，故未建实体关联）。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0125",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k45",
+   "predicate": "may_indicate",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0224",
+   "value": null,
+   "statement": "表2-1中故障码82可能指示的故障部位之一：ECT ECU。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0126",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k46",
+   "predicate": "has_detection_item",
+   "object_id": null,
+   "value": "驻车/空挡位置开关信号无输入（97号码第一行）",
+   "statement": "表2-1中故障码97对应两条检测项目，第一行：驻车/空挡位置开关信号无输入。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0127",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k46",
+   "predicate": "has_indicator_behavior",
+   "object_id": null,
+   "value": "O/D OFF指示灯闪烁=○；存储器=×",
+   "statement": "表2-1故障码97第一行（信号无输入）：O/D OFF指示灯闪烁列标○，存储器列标×（×已由300dpi裁块确认）。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e1",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": "存储器列×的准确含义书页脚注未明示（脚注②只解释了○）"
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0128",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k46",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "驻车/空挡位置开关电路开路或短路",
+   "statement": "表2-1中故障码97（信号无输入行）可能指示的故障部位之一：驻车/空挡位置开关电路开路或短路。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0129",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k46",
+   "predicate": "may_indicate",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0217",
+   "value": null,
+   "statement": "表2-1中故障码97（信号无输入行）可能指示的故障部位之一：驻车/空挡位置开关。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0130",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k46",
+   "predicate": "may_indicate",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0224",
+   "value": null,
+   "statement": "表2-1中故障码97（信号无输入行）可能指示的故障部位之一：ECT ECU。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0131",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k46",
+   "predicate": "has_detection_item",
+   "object_id": null,
+   "value": "驻车/空挡位置开关多路输入（97号码第二行）",
+   "statement": "表2-1中故障码97对应两条检测项目，第二行：驻车/空挡位置开关多路输入。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0132",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k46",
+   "predicate": "has_indicator_behavior",
+   "object_id": null,
+   "value": "O/D OFF指示灯闪烁=○；存储器=○",
+   "statement": "表2-1故障码97第二行（多路输入）：O/D OFF指示灯闪烁列标○，存储器列标○。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0133",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k46",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "驻车/空挡位置开关电路开路或短路",
+   "statement": "表2-1中故障码97（多路输入行）可能指示的故障部位之一：驻车/空挡位置开关电路开路或短路。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0134",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k46",
+   "predicate": "may_indicate",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0217",
+   "value": null,
+   "statement": "表2-1中故障码97（多路输入行）可能指示的故障部位之一：驻车/空挡位置开关。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0135",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k46",
+   "predicate": "may_indicate",
+   "object_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0224",
+   "value": null,
+   "statement": "表2-1中故障码97（多路输入行）可能指示的故障部位之一：ECT ECU。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0136",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k50",
+   "predicate": "has_note",
+   "object_id": null,
+   "value": "①：○=O/D OFF灯每2s闪一次；×=该灯永不闪烁",
+   "statement": "表2-1脚注①：「O」记号表示O/D OFF指示灯每2s闪烁一次；「×」记号表示O/D OFF指示灯永不闪烁。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0137",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k50",
+   "predicate": "has_note",
+   "object_id": null,
+   "value": "②：○=检出故障码条件成立时储存该码",
+   "statement": "表2-1脚注②：「O」记号表示ECT ECU在检测出故障码的条件成立时储存该故障码。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0138",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k50",
+   "predicate": "has_note",
+   "object_id": null,
+   "value": "离合器、制动器、齿轮等损坏也输出故障码",
+   "statement": "注意：自动变速器内部的离合器、制动器和齿轮等部件损坏时，也会输出故障码。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0139",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k51",
+   "predicate": "has_answer",
+   "object_id": null,
+   "value": "端子排列见图2-3（T9/T10/T11），各端子含义见表2-2",
+   "statement": "问9的答案：自动变速器ECU的端子排列见图2-3，各端子含义见表2-2；本页只含表2-2的起始部分，表格续于下一页。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": "表2-2在pdf第17页未完，续表位于第18页（超出本章节页范围）"
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0140",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k51",
+   "predicate": "labeled_in_figure",
+   "object_id": null,
+   "value": "图2-3示出T9、T10、T11三个连接器的端子排列",
+   "statement": "图2-3以三个连接器视图示出自动变速器ECU端子排列，连接器分别标注T9、T10、T11（已经300dpi裁块确认）；连接器内部的针脚编号在300dpi裁块下仍仅部分可辨，未逐个完整辨认，不作抽取。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": "图2-3各针脚编号未逐个完整辨认（150dpi与300dpi下均仅部分可辨）"
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0141",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k52",
+   "predicate": "has_standard_voltage",
+   "object_id": null,
+   "value": "点火开关ON、换挡杆在L挡时10～14V",
+   "statement": "表2-2中L端子（T9—27）对E1（T10—21）：点火开关ON且换挡杆位于L挡时，标准电压10～14V。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "点",
+    "火",
+    "开",
+    "关",
+    "O",
+    "N",
+    "、",
+    "换",
+    "挡",
+    "杆",
+    "位",
+    "于",
+    "L",
+    "挡",
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0142",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k52",
+   "predicate": "has_standard_voltage",
+   "object_id": null,
+   "value": "点火开关ON、换挡杆在L挡以外其他挡时低于1V",
+   "statement": "表2-2中L端子（T9—27）对E1（T10—21）：点火开关ON且换挡杆位于L挡以外的其他挡时，标准电压低于1V。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "点",
+    "火",
+    "开",
+    "关",
+    "O",
+    "N",
+    "、",
+    "换",
+    "挡",
+    "杆",
+    "位",
+    "于",
+    "L",
+    "挡",
+    "以",
+    "外",
+    "的",
+    "其",
+    "他",
+    "挡",
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0143",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k52",
+   "predicate": "has_wire_color",
+   "object_id": null,
+   "value": "G-W⇔BR",
+   "statement": "表2-2中L端子行的导线颜色为G-W⇔BR。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0144",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k53",
+   "predicate": "has_standard_voltage",
+   "object_id": null,
+   "value": "点火开关ON、换挡杆在N挡时10～14V",
+   "statement": "表2-2中N端子（T9—29）对E1（T10—21）：点火开关ON且换挡杆位于N挡时，标准电压10～14V。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "点",
+    "火",
+    "开",
+    "关",
+    "O",
+    "N",
+    "、",
+    "换",
+    "挡",
+    "杆",
+    "位",
+    "于",
+    "N",
+    "挡",
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0145",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k53",
+   "predicate": "has_standard_voltage",
+   "object_id": null,
+   "value": "点火开关ON、换挡杆在N挡以外其他挡时低于1V",
+   "statement": "表2-2中N端子（T9—29）对E1（T10—21）：点火开关ON且换挡杆位于N挡以外的其他挡时，标准电压低于1V。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "点",
+    "火",
+    "开",
+    "关",
+    "O",
+    "N",
+    "、",
+    "换",
+    "挡",
+    "杆",
+    "位",
+    "于",
+    "N",
+    "挡",
+    "以",
+    "外",
+    "的",
+    "其",
+    "他",
+    "挡",
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0146",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k53",
+   "predicate": "has_wire_color",
+   "object_id": null,
+   "value": "GR-R⇔BR",
+   "statement": "表2-2中N端子行的导线颜色为GR-R⇔BR。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0147",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k54",
+   "predicate": "has_standard_voltage",
+   "object_id": null,
+   "value": "点火开关ON、换挡杆在D挡时10～14V",
+   "statement": "表2-2中D端子（T9—20）对E1（T10—21）：点火开关ON且换挡杆位于D挡时，标准电压10～14V。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "点",
+    "火",
+    "开",
+    "关",
+    "O",
+    "N",
+    "、",
+    "换",
+    "挡",
+    "杆",
+    "位",
+    "于",
+    "D",
+    "挡",
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0148",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k54",
+   "predicate": "has_standard_voltage",
+   "object_id": null,
+   "value": "点火开关ON、换挡杆在D挡以外其他挡时低于1V",
+   "statement": "表2-2中D端子（T9—20）对E1（T10—21）：点火开关ON且换挡杆位于D挡以外的其他挡时，标准电压低于1V。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "点",
+    "火",
+    "开",
+    "关",
+    "O",
+    "N",
+    "、",
+    "换",
+    "挡",
+    "杆",
+    "位",
+    "于",
+    "D",
+    "挡",
+    "以",
+    "外",
+    "的",
+    "其",
+    "他",
+    "挡",
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0149",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k54",
+   "predicate": "has_wire_color",
+   "object_id": null,
+   "value": "R-Y⇔BR",
+   "statement": "表2-2中D端子行的导线颜色为R-Y⇔BR。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0150",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k55",
+   "predicate": "has_standard_voltage",
+   "object_id": null,
+   "value": "点火开关ON、换挡杆在R挡时10～14V",
+   "statement": "表2-2中R端子（T9—30）对E1（T10—21）：点火开关ON且换挡杆位于R挡时，标准电压10～14V。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "点",
+    "火",
+    "开",
+    "关",
+    "O",
+    "N",
+    "、",
+    "换",
+    "挡",
+    "杆",
+    "位",
+    "于",
+    "R",
+    "挡",
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0151",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k55",
+   "predicate": "has_standard_voltage",
+   "object_id": null,
+   "value": "点火开关ON、换挡杆在R挡以外其他挡时低于1V",
+   "statement": "表2-2中R端子（T9—30）对E1（T10—21）：点火开关ON且换挡杆位于R挡以外的其他挡时，标准电压低于1V。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "点",
+    "火",
+    "开",
+    "关",
+    "O",
+    "N",
+    "、",
+    "换",
+    "挡",
+    "杆",
+    "位",
+    "于",
+    "R",
+    "挡",
+    "以",
+    "外",
+    "的",
+    "其",
+    "他",
+    "挡",
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0152",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k55",
+   "predicate": "has_wire_color",
+   "object_id": null,
+   "value": "R-W⇔BR",
+   "statement": "表2-2中R端子行的导线颜色为R-W⇔BR。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0153",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k56",
+   "predicate": "has_standard_voltage",
+   "object_id": null,
+   "value": "点火开关ON、换挡杆在2挡时10～14V",
+   "statement": "表2-2中2端子（T9—28）对E1（T10—21）：点火开关ON且换挡杆位于2挡时，标准电压10～14V。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "点",
+    "火",
+    "开",
+    "关",
+    "O",
+    "N",
+    "、",
+    "换",
+    "挡",
+    "杆",
+    "位",
+    "于",
+    "2",
+    "挡",
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0154",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k56",
+   "predicate": "has_standard_voltage",
+   "object_id": null,
+   "value": "点火开关ON、换挡杆在2挡以外其他挡时低于1V",
+   "statement": "表2-2中2端子（T9—28）对E1（T10—21）：点火开关ON且换挡杆位于2挡以外的其他挡时，标准电压低于1V。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "点",
+    "火",
+    "开",
+    "关",
+    "O",
+    "N",
+    "、",
+    "换",
+    "挡",
+    "杆",
+    "位",
+    "于",
+    "2",
+    "挡",
+    "以",
+    "外",
+    "的",
+    "其",
+    "他",
+    "挡",
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0155",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k56",
+   "predicate": "has_wire_color",
+   "object_id": null,
+   "value": "G-Y⇔BR",
+   "statement": "表2-2中2端子行的导线颜色为G-Y⇔BR。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0156",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k57",
+   "predicate": "has_standard_voltage",
+   "object_id": null,
+   "value": "点火开关ON、换挡杆在P挡时10～14V",
+   "statement": "表2-2中P端子（T9—22）对E1（T10—21）：点火开关ON且换挡杆位于P挡时，标准电压10～14V。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "点",
+    "火",
+    "开",
+    "关",
+    "O",
+    "N",
+    "、",
+    "换",
+    "挡",
+    "杆",
+    "位",
+    "于",
+    "P",
+    "挡",
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0157",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k57",
+   "predicate": "has_standard_voltage",
+   "object_id": null,
+   "value": "点火开关ON、换挡杆在P挡以外其他挡时低于1V",
+   "statement": "表2-2中P端子（T9—22）对E1（T10—21）：点火开关ON且换挡杆位于P挡以外的其他挡时，标准电压低于1V。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "点",
+    "火",
+    "开",
+    "关",
+    "O",
+    "N",
+    "、",
+    "换",
+    "挡",
+    "杆",
+    "位",
+    "于",
+    "P",
+    "挡",
+    "以",
+    "外",
+    "的",
+    "其",
+    "他",
+    "挡",
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0158",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k57",
+   "predicate": "has_wire_color",
+   "object_id": null,
+   "value": "R⇔BR",
+   "statement": "表2-2中P端子行的导线颜色为R⇔BR。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0159",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k58",
+   "predicate": "has_standard_voltage",
+   "object_id": null,
+   "value": "车速40km/h时为「参考脉冲发生4」",
+   "statement": "表2-2中SPDM端子（T9—12）对E1（T10—2）：车速40km/h条件下，标准电压栏为「参考脉冲发生4」（E1对端号与该栏文字已经300dpi裁块确认）。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "车",
+    "速",
+    "4",
+    "0",
+    "k",
+    "m",
+    "/",
+    "h",
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0160",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k58",
+   "predicate": "has_wire_color",
+   "object_id": null,
+   "value": "W-R⇔BR",
+   "statement": "表2-2中SPDM端子行的导线颜色为W-R⇔BR。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0161",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k59",
+   "predicate": "has_standard_voltage",
+   "object_id": null,
+   "value": "锁止解除时低于1V",
+   "statement": "表2-2中DSU端子（T10—1）对E1（T10—21）：锁止解除条件下标准电压低于1V。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "锁",
+    "止",
+    "解",
+    "除",
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0162",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k59",
+   "predicate": "has_standard_voltage",
+   "object_id": null,
+   "value": "锁止滑移（ON⇔OFF）时为「参考脉冲发生8」",
+   "statement": "表2-2中DSU端子（T10—1）：锁止滑移（ON⇔OFF）条件下，标准电压栏为「参考脉冲发生8」（该栏文字与条件符号已经300dpi裁块确认）。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "锁",
+    "止",
+    "滑",
+    "移",
+    "（",
+    "O",
+    "N",
+    "⇔",
+    "O",
+    "F",
+    "F",
+    "）",
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0163",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k59",
+   "predicate": "has_wire_color",
+   "object_id": null,
+   "value": "B⇔BR",
+   "statement": "表2-2中DSU端子行的导线颜色为B⇔BR。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0164",
+   "subject_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k60",
+   "predicate": "has_property",
+   "object_id": null,
+   "value": "表2-2各行端子电压均以E1为公共对端",
+   "statement": "表2-2所列各端子的标准电压都以E1端子作为公共对端测得：除SPDM行的对端为E1（T10—2）外，其余各行对端均为E1（T10—21）。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5",
+    "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 威驰（VIOS）轿车 / U540E 型自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0036",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0206",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0207",
+   "predicate": "has_answer",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0006"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0037",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0206",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0208",
+   "predicate": "has_answer",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0007"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0038",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0206",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0209",
+   "predicate": "has_answer",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0008"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0039",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0206",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0210",
+   "predicate": "has_answer",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0009"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0040",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0206",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0217",
+   "predicate": "has_answer",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0010"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0041",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0206",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0222",
+   "predicate": "has_answer",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0011"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0042",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0228",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0232",
+   "predicate": "requires_tool",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0044"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0043",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0230",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0232",
+   "predicate": "requires_tool",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0052"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0044",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0234",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0218",
+   "predicate": "may_indicate",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0064"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0045",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0234",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0224",
+   "predicate": "may_indicate",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0065"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0046",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0235",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0209",
+   "predicate": "may_indicate",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0069"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0047",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0235",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0224",
+   "predicate": "may_indicate",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0070"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0048",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0235",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k47",
+   "predicate": "may_indicate",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0071"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0049",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0235",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k48",
+   "predicate": "may_indicate",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0072"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0050",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0236",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0211",
+   "predicate": "may_indicate",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0076"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0051",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0236",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0224",
+   "predicate": "may_indicate",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0077"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0052",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0237",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0212",
+   "predicate": "may_indicate",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0081"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0053",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0237",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0224",
+   "predicate": "may_indicate",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0082"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0054",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0238",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0214",
+   "predicate": "may_indicate",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0086"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0055",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0238",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0224",
+   "predicate": "may_indicate",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0087"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0056",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0239",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0215",
+   "predicate": "may_indicate",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0091"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0057",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0239",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0224",
+   "predicate": "may_indicate",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0092"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0058",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k40",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0208",
+   "predicate": "may_indicate",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0096"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0059",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k40",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0224",
+   "predicate": "may_indicate",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0097"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0060",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k40",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k47",
+   "predicate": "may_indicate",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0098"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0061",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k40",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k48",
+   "predicate": "may_indicate",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0099"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0062",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k41",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0216",
+   "predicate": "may_indicate",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0103"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0063",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k41",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0224",
+   "predicate": "may_indicate",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0104"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0064",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k42",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k47",
+   "predicate": "may_indicate",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0107"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0065",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k42",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k49",
+   "predicate": "may_indicate",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0108"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0066",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k42",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0224",
+   "predicate": "may_indicate",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0109"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0067",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k42",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k48",
+   "predicate": "may_indicate",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0110"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0068",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k43",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0213",
+   "predicate": "may_indicate",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0114"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0069",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k43",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0224",
+   "predicate": "may_indicate",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0115"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0070",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k44",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0224",
+   "predicate": "may_indicate",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0120"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0071",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k45",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0224",
+   "predicate": "may_indicate",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0125"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0072",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k46",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0217",
+   "predicate": "may_indicate",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0129"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0073",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k46",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0224",
+   "predicate": "may_indicate",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0130"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0074",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k46",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0217",
+   "predicate": "may_indicate",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0134"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:edg:0075",
+   "from_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k46",
+   "to_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ent:k0224",
+   "predicate": "may_indicate",
+   "claim_id": "claim:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:c01c02s1:0135"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p13:e1",
+   "source_book_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E",
+   "pdf_page_index": 13,
+   "printed_page_label": "6",
+   "section_id": "c01c02s1",
+   "asset_id": "c01c02s1-13-1",
+   "locator": "MD page:13 + page image p0013_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持第一章结尾的知识点：故障码存于ECU直到蓄电池电缆被拆开、电脑检测仪可发指令清码从而免拆电缆、并非所有车型都支持检测仪各项检测、国产轿车大部分支持；以及人工读码（短接插座两插孔后按警告灯闪烁规律判读，各车型插座不同需查维修手册）。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e1",
+   "source_book_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E",
+   "pdf_page_index": 14,
+   "printed_page_label": "7",
+   "section_id": "c01c02s1",
+   "asset_id": "c01c02s1-14-1",
+   "locator": "MD page:14 + page image p0014_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持问6正文（1）（2）（3）的知识点：油温传感器把油温变为电阻值送给两个ECU；输入/输出传感器为电磁式并用霍尔元件、装壳体侧面、分别测前离合器鼓（30齿）与输出轴（15齿）；换挡由SL1/SL2/SL3/SL/DSL/SR通断实现并受ECT ECU控制；末行跨页接入失效保护说明。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p14:e2",
+   "source_book_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E",
+   "pdf_page_index": 14,
+   "printed_page_label": "7",
+   "section_id": "c01c02s1",
+   "asset_id": "c01c02s1-F14-1",
+   "locator": "page image p0014_150dpi（图2-1）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "支持图2-1的17个部件标注（组合仪表、O/D OFF指示灯、停车灯开关总成、ECU、ECT ECU、变速器控制开关（O/D主开关）、DLC3、输入/输出速度传感器、SR/SL/DSL/SL1/SL2/SL3换挡电磁阀、变速器导线（ATF温度传感器）、驻车/空挡位置开关总成），驾驶室透视图加变速器放大圆图。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e1",
+   "source_book_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E",
+   "pdf_page_index": 15,
+   "printed_page_label": "8",
+   "section_id": "c01c02s1",
+   "asset_id": "c01c02s1-F15-1",
+   "locator": "page image p0015_150dpi（图2-2）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "支持图2-2（输入和输出传感器）：变速器局部放大图上标注了输入速度传感器与输出速度传感器两个部件。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e2",
+   "source_book_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E",
+   "pdf_page_index": 15,
+   "printed_page_label": "8",
+   "section_id": "c01c02s1",
+   "asset_id": "c01c02s1-15-1",
+   "locator": "MD page:15 + page image p0015_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持问6（3）失效保护续句、（4）驻车/空挡位置开关功能、（5）O/D主开关特性及O/D OFF灯重设；以及问7全部内容：内置自诊断说明、O/D OFF灯检查（2步+注意）、读码程序（SST 09843-18040短接DLC3的TC与CG、按闪烁次数读码、每秒2次、多码时小号先显示、接错位置会出故障）、清码（脱开继电器盒内EFI熔断丝不少于30s）、删除ECT ECU记忆值（6步：SST连接、3s内踩制动、1s内P→R→P、重复8次、灯闪2.5s提示、市区行驶约15min）。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p15:e3",
+   "source_book_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E",
+   "pdf_page_index": 15,
+   "printed_page_label": "8",
+   "section_id": "c01c02s1",
+   "asset_id": "c01c02s1-T15-1",
+   "locator": "page image p0015_150dpi（表2-1表头及行38）",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "observation_summary": "支持问8引言及表2-1表头5列（故障码、检测项目、故障部位、O/D OFF指示灯闪烁、存储器）和首行故障码38：检测项目为变速器油液温度传感器故障，故障部位3项（温度传感器电路、变速器导线、ECT ECU），两列标记均○。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e1",
+   "source_book_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E",
+   "pdf_page_index": 16,
+   "printed_page_label": "9",
+   "section_id": "c01c02s1",
+   "asset_id": "c01c02s1-T16-1",
+   "locator": "page image p0016_150dpi（表2-1续表61-82）",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "observation_summary": "支持表2-1续表的11个数据行（61输出速度传感器无信息、62/63/64/65/69/76各换挡电磁阀电故障、67输入/涡轮速度传感器无信号、72锁止速度不合适、72同号的通信故障行、82发动机转速信号无输出）的检测项目、故障部位清单及两列○标记。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p16:e2",
+   "source_book_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E",
+   "pdf_page_index": 16,
+   "printed_page_label": "9",
+   "section_id": "c01c02s1",
+   "asset_id": "c01c02s1-T16-1",
+   "locator": "page image p0016_crop0_300dpi（表2-1续表61-82复核）",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "observation_summary": "300dpi整页裁块复核：通信故障行故障码确印作72（与锁止行同号）；「换挡电磁阀A/B/E/F/D/C电故障」措辞属实；各行故障部位清单与两列○标记无误。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e1",
+   "source_book_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E",
+   "pdf_page_index": 17,
+   "printed_page_label": "10",
+   "section_id": "c01c02s1",
+   "asset_id": "c01c02s1-T17-1",
+   "locator": "page image p0017_150dpi（表2-1续表97两行）",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "observation_summary": "支持表2-1续表两行故障码97：驻车/空挡位置开关信号无输入（指示灯○、存储器×）与驻车/空挡位置开关多路输入（指示灯○、存储器○），故障部位均为开关电路、开关本体、ECT ECU三项。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e2",
+   "source_book_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E",
+   "pdf_page_index": 17,
+   "printed_page_label": "10",
+   "section_id": "c01c02s1",
+   "asset_id": "c01c02s1-17-1",
+   "locator": "MD page:17 + page image p0017_150dpi（脚注文字经 p0017_crop0_300dpi 复核）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持表2-1的两条脚注与一条注意：○表示O/D OFF灯每2s闪一次、×表示该灯永不闪烁；○表示ECT ECU在检出故障码条件成立时储存故障码；离合器/制动器/齿轮等部件损坏也输出故障码。OCR文本漏掉脚注①整行，以页面图像为准。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e3",
+   "source_book_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E",
+   "pdf_page_index": 17,
+   "printed_page_label": "10",
+   "section_id": "c01c02s1",
+   "asset_id": "c01c02s1-17-1",
+   "locator": "MD page:17 + page image p0017_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持问9的提问与引言：自动变速器ECU端子排列见图2-3、端子含义见表2-2；表2-2自本页起、续于后页。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e4",
+   "source_book_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E",
+   "pdf_page_index": 17,
+   "printed_page_label": "10",
+   "section_id": "c01c02s1",
+   "asset_id": "c01c02s1-F17-1",
+   "locator": "page image p0017_150dpi（图2-3；T9/T10/T11标注经 p0017_crop0_300dpi 复核）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "支持图2-3（自动变速器ECU端子排列）：可辨认三个连接器标注T9、T10、T11；连接器内部针脚编号过小，150dpi与300dpi下均仅部分可辨（PARTIAL）。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e5",
+   "source_book_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E",
+   "pdf_page_index": 17,
+   "printed_page_label": "10",
+   "section_id": "c01c02s1",
+   "asset_id": "c01c02s1-T17-2",
+   "locator": "page image p0017_150dpi（表2-2起始8个符号行）",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "observation_summary": "支持表2-2起始部分8个符号行的导线颜色、条件与标准电压：L/N/D/R/2/P六个挡位端子各配「该挡10～14V、其他挡低于1V」两组条件，SPDM（车速40km/h、参考脉冲发生4）、DSU（锁止解除低于1V、锁止滑移参考脉冲发生8）。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p17:e6",
+   "source_book_id": "book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E",
+   "pdf_page_index": 17,
+   "printed_page_label": "10",
+   "section_id": "c01c02s1",
+   "asset_id": "c01c02s1-T17-2",
+   "locator": "page image p0017_crop0_300dpi（表2-2小字、脚注与图2-3复核）",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "observation_summary": "300dpi整页裁块复核：97两行的○/×标记、脚注①②及注意的文字、表2-2的SPDM行对端E1(T10—2)、「参考脉冲发生4/8」、「锁止滑移(ON⇔OFF)」、DSU行B⇔BR等小字均确认；图2-3的T9/T10/T11标注确认，连接器内部针脚编号仍仅部分可辨。",
+   "reader_model": "glm-flash-free"
+  }
+ ],
+ "open_questions": [
+  "表2-1中锁止行与通信故障行的故障码均印作72（300dpi裁块已确认页面如此）；两行同号是否为书中排印问题，无法从页面判断，如需定论应比对同系列其他版本或原厂资料",
+  "表2-2（ECU端子含义）在本页未完，续表位于pdf第18页，超出本章节（p13-p17）范围，需由后续页的抽取任务衔接",
+  "表2-1存储器列「×」记号的含义，书页脚注仅定义了「○」，未明示「×」",
+  "MD 页锚点的 printed 字段（13/14页为「?」，15页为「38」，16页为「82」）与页面实际印刷页码（6/7/8/9/10，均见于页侧黑块）不一致，以页面图像为准"
+ ]
+}
