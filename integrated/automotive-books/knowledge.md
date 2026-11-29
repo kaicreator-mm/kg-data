@@ -3184,6 +3184,206 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p43:e3.  
 - **has_property**: 总泵与助力器组合在一起即构成三管路制动系统，制动的可靠性因此显著提升；若三管路系统与双管路系统同样坏掉一条制动管路，三管路系统所能保住的最大制动力大于双管路系统。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p43:e3.  
+- **classified_as**: 其分类依据是线圈断电时球阀的开闭情况：断电时开启的为常开型，断电时关闭的为常闭型，共此两种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p50:e1.  
+- **has_part**: 正文列举其组成件中含有电磁线圈。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p50:e1.  
+- **has_part**: 正文列举其组成件中含有衔铁。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p50:e1.  
+- **has_part**: 正文列举其组成件中含有球阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p50:e1.  
+- **has_part**: 正文列举其组成件中含有限压阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p50:e1.  
+- **has_part**: 正文列举其组成件中含有回位弹簧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p50:e1.  
+- **opens_when_deenergized**: 线圈无电流时，回位弹簧把衔铁推到限位杆与缓冲垫圈相抵的位置，衔铁带动顶杆左移使球阀开启，进液口与出液口连通，阀呈开启状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p50:e1.  
+- **closes_when_energized**: 线圈通入一定电流后，衔铁受电磁吸力克服回位弹簧的作用力并带动顶杆右移，把球阀压到阀座上，进液口与出液口之间的通路被截断，阀呈关闭状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p50:e1.  
+- **function_is**: 装在电磁阀内部的限压阀用于限制阀内最高油压，避免电磁阀因压力过高而损坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p50:e1.  
+- **closes_when_deenergized**: 线圈无电流时球阀被压紧在阀座上，阀呈关闭状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p50:e1.  
+- **opens_when_energized**: 线圈通入电流后球阀被推离阀座，阀转入开启状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p50:e1.  
+- **same_structure_as**: 常闭型的结构与动作原理与常开型一致，差别仅在于断电时的初始开闭状态正好相反。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p50:e1.  
+- **usage_status**: 书中指出该型电磁阀是目前ABS系统中应用最多的一种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p50:e2.  
+- **composed_of**: 正文列举其主要组成件：电磁线圈与衔铁、阀体，主弹簧和副弹簧，进液阀、排液阀以及单向阀等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p50:e2.  
+- **has_three_states_controlled_by_current**: 该阀三个阀孔的开与闭取决于线圈是否通电以及通电电流的大小，由此形成三种工作状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p50:e2.  
+- **connects_between**: 阀在制动总泵、车轮制动分泵与回液路三者之间沟通油路，据此对制动压力实施增压、保压与降压的调节。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p50:e2, book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p51:e2.  
+- **application_example**: 书中以波许ABS采用的型号为例给出结构剖视图（图2-14）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p50:e2.  
+- **has_part**: 图2-14剖视图引线标注之一为阀体，属该阀组成件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p51:e1.  
+- **has_part**: 图2-14剖视图引线标注之一为回液路接口，属该阀组成件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p51:e1.  
+- **has_part**: 图2-14剖视图引线标注之一为车轮制动分泵接口，属该阀组成件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p51:e1.  
+- **has_part**: 图2-14剖视图引线标注之一为制动总泵接口，属该阀组成件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p51:e1.  
+- **has_part**: 图2-14剖视图引线标注之一为过滤器（图中上下各标一处），属该阀组成件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p51:e1.  
+- **has_part**: 图2-14剖视图引线标注之一为非磁性支承环（图中上下各标一处），属该阀组成件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p51:e1.  
+- **has_part**: 图2-14剖视图引线标注之一为承接盘（图中两处），属该阀组成件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p51:e1.  
+- **has_part**: 图2-14剖视图引线标注之一为排液阀，属该阀组成件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p51:e1.  
+- **has_part**: 图2-14剖视图引线标注之一为副弹簧，属该阀组成件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p51:e1.  
+- **has_part**: 图2-14剖视图引线标注之一为进液阀，属该阀组成件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p51:e1.  
+- **has_part**: 图2-14剖视图引线标注之一为主弹簧，属该阀组成件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p51:e1.  
+- **has_part**: 图2-14剖视图引线标注之一为衔铁，属该阀组成件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p51:e1.  
+- **has_part**: 图2-14剖视图引线标注之一为电磁线圈，属该阀组成件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p51:e1.  
+- **has_part**: 图2-14剖视图引线标注之一为单向阀，属该阀组成件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p51:e1.  
+- **function_is**: 该过滤器设置在阀的进出液口处，用于滤掉污物以避免阀被堵塞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p51:e2.  
+- **working_stroke_is**: 衔铁的工作行程约0.25mm，借助线圈电磁力实现关闭进液阀并打开排液阀；压装阀体时必须对该行程严格调整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p51:e2.  
+- **service_policy**: 书中强调该阀属精密元件，一旦损坏不允许拆开修理，只能整体更换总成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p51:e2.  
+- **boost_mode_valve_state**: 增压工况下衔铁在主、副弹簧合力下停在极限位置：上端经凸肩推动上压板，把回液球阀压紧在回液管端部阀座上使回液阀关闭；下压板受主弹簧预紧力使进液阀保持开启。制动液自总泵经进液口进入、由出液口直接流向制动分泵，此状态与常规制动一致。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p51:e2.  
+- **sets_boost_current**: 书中给出：增压工况由ECU控制流经电磁阀线圈的电流为零。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p51:e2.  
+- **hold_mode_valve_state**: 保压工况：较小电流产生较小电磁吸力，吸动衔铁下移一段距离（a范围内），主弹簧被压缩，下压板在副弹簧作用下把进液球阀压到进液管端部阀座上，使进液阀关闭；回液阀仍关闭。进液口与回液口均被封堵，制动液无法进出电磁阀，管路压力保持不再增减。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p52:e1.  
+- **hold_mode_current**: 保压工况下流经电磁阀线圈的电流为2~2.5A。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p52:e1.  
+- **depressurize_mode_valve_state**: 减压工况：较大电流对衔铁产生较大电磁吸力，把衔铁吸到下极限位置，衔铁同时带动上压板下移使回液阀开启，进液阀仍关闭，制动液经出液口流出，制动压力随之降低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p52:e1.  
+- **depressurize_mode_current**: 减压工况下流经线圈的电流为5~5.5A。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p52:e1.  
+- **composed_of**: 正文列举其组成件：电磁线圈、衔铁、球阀，以及弹簧、阀体、密封圈与环形滤网等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p52:e1.  
+- **working_positions**: 该阀只有两个工作位置，即保压与减压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p52:e1.  
+- **armature_positions**: 该阀的衔铁同样只有两个活动位置，一个为线圈断电位置（图2-15所示状态），另一个为线圈通电位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p52:e1.  
+- **has_part**: 图2-15图注编号1对应密封座，为该阀组成件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p52:e2.  
+- **has_part**: 图2-15图注编号2对应密封圈，为该阀组成件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p52:e2.  
+- **has_part**: 图2-15图注编号3对应保护套，为该阀组成件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p52:e2.  
+- **has_part**: 图2-15图注编号4对应线圈，为该阀组成件（即电磁线圈）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p52:e2.  
+- **has_part**: 图2-15图注编号5对应第一球阀，为该阀组成件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p52:e2.  
+- **has_part**: 图2-15图注编号6对应弹簧，为该阀组成件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p52:e2.  
+- **has_part**: 图2-15图注编号7对应衔铁，为该阀组成件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p52:e2.  
+- **has_part**: 图2-15图注编号8对应第二球阀，为该阀组成件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p52:e2.  
+- **has_part**: 图2-15图注编号9对应密封圈，为该阀组成件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p52:e2.  
+- **has_part**: 图2-15图注编号10对应连接体，为该阀组成件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p52:e2.  
+- **has_part**: 图2-15图注编号11对应槽，为该阀组成件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p52:e2.  
+- **has_part**: 图2-15图注编号12对应环形滤网，为该阀组成件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p52:e2.  
+- **has_part**: 图2-15图注编号13对应阀体，为该阀组成件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p52:e2.  
+- **has_part**: 图2-15图注编号14对应密封圈，为该阀组成件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p52:e2.  
+- **has_part**: 图2-15图注编号15对应阀连接体，为该阀组成件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p52:e2.  
+- **figure_annotation**: 图2-15在阀的上、下端分别标注高压管路与低压管路，左侧另有引线指向制动器一侧。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p52:e2.  
+- **state_switched_by_duty_ratio**: 电子控制器只需恰当调节线圈电流通与断的比例，就能完成制动压力三种工作状态间的转换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p53:e1.  
+- **boost_mode_valve_state**: 增压工况：线圈断电时槽与衔铁处在下端位置，第一球阀打开，允许高压制动液经阀体上的径向滤网流向制动器，实现增压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p53:e1.  
+- **depressurize_mode_valve_state**: 减压工况：线圈通电产生电磁吸力吸起衔铁，第一球阀关闭而第二球阀开启，制动器内的压力制动液被引向低压管路，实现减压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p53:e1.  
+- **hold_mode_valve_state**: 保压工况：当ECU把线圈电流通与断所占比例控制在适当范围内时，制动器制动液压力的增减均保持不变，即实现保压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p53:e1.  
+- **variant_note**: 组成电磁阀体的电磁阀类型与数量，随各类ABS控制通道的多少及压力调节器结构形式的不同而各异；常见者为二位二通与三位三通两种电磁阀体。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p53:e2.  
+- **composed_of**: 该型电磁阀体由成对的二位二通电磁阀构成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p53:e2.  
+- **channel_example**: 以三通道ABS液压调节器为例，其电磁阀体共装三对二位二通电磁阀，每一控制通道配置一对。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p53:e2.  
+- **has_part**: 每对电磁阀中的常开阀为输入电磁阀，亦称进液电磁阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p53:e2.  
+- **has_part**: 每对电磁阀中的常闭阀为输出电磁阀，亦称出液电磁阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p53:e2.  
+- **per_channel_regulation**: 如此每个控制通道的制动车轮均由一对电磁阀完成防抱死制动的压力调节。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p53:e2.  
+- **installed_between**: 三个常开型输入电磁阀分别布置在制动总泵两腔和液压助力室通向左右两前轮、两后轮制动分泵的制动管路里。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p53:e2.  
+- **installed_between**: 三个常闭型输出电磁阀则分别布置在各制动分泵通往储液箱的制动液通路里（句子跨页至下页结束）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p53:e2.  
+- **composed_of**: 该型电磁阀体由若干只三位三通电磁阀构成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p54:e1.  
+- **count_rule**: 阀内电磁阀的数量取决于ABS控制通道的多少：每个控制通道由一只三位三通电磁阀负责其制动压力调节。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p54:e1.  
+- **channel_example**: 三通道ABS压力调节器所用电磁阀体装三只三位三通电磁阀，四通道的电磁阀体则装四只。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p54:e1.  
+- **type_note**: 主电磁阀属二位三通电磁式开关阀门，不能拆下修理。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p54:e1.  
+- **deenergized_routing**: 线圈断电（ABS停止工作）时，主电磁阀把储液箱到制动总泵内部储液室的回液路接通，同时把液压助力室到内部储液室的制动液通路封闭。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p54:e1.  
+- **energized_routing**: 进行防抱死制动控制时，主电磁阀接通液压助力腔与制动总泵内部储液室之间的通路，并切断通往储液箱的回液路，以供给连续的高压制动液维持ABS正常工作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p54:e1.  
+- **type_note**: 美国达科公司1991年产品的ABS采用柱塞式压力调节器；该调节器为独立部件，通过螺栓与制动总泵连成一体，结构与工作过程均有特点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p54:e1.  
+- **location**: 该调节器安装在制动总泵与车轮制动分泵之间；装配关系见书内图2-16，本体结构见书内图2-17。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p54:e1.  
+- **composed_of**: 主要组成件为直流电动机总成、调压缸总成与传动齿轮组等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p54:e1.  
+- **has_part**: 调节器主要组成之一为直流电动机总成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p54:e1.  
+- **composed_of**: 该总成内装有三只直流电动机。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p54:e1.  
+- **function_is**: 其功用：在电子控制器控制下，经传动齿轮组驱动调压缸柱塞上下运动，从而完成制动压力的调节。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p54:e1, book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p55:e2.  
+- **labelled_as**: 图2-16引线标注之一为制动总泵。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p55:e1.  
+- **labelled_as**: 图2-16引线标注之一为直流电动机体。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p55:e1.  
+- **labelled_as**: 图2-16引线标注之一为固定螺栓。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p55:e1.  
+- **labelled_as**: 图2-16引线标注之一为制动液管。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p55:e1.  
+- **labelled_as**: 图2-16引线标注之一为齿轮盖。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p55:e1.  
+- **figure_annotation**: 图2-16中压力调节器标注所指即该调节器本体；书内另有图2-17为其结构图，位于本任务页范围之外。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p55:e1.  
+- **has_part**: 调节器主要组成之一为调压缸总成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p54:e1.  
+- **has_part**: 调节器主要组成之一为传动齿轮组。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p54:e1.  
+- **composed_of**: 调压缸总成内共有四个调压缸。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p55:e2.  
+- **has_part**: 每个调压缸中装有调压柱塞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p55:e2.  
+- **driven_by**: 调压柱塞由直流电动机经驱动齿轮和传动螺杆来驱动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p55:e2.  
+- **front_wheel_independent_regulation**: 前轮：两个调压柱塞各由一台电动机带动，分别调节左、右前轮分泵的制动压力，互不影响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p55:e2.  
+- **rear_wheel_common_regulation**: 后轮：调节两后轮分泵制动压力的两个调压柱塞共用一台电动机驱动，两后轮分泵的制动压力一起调节。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p55:e2.  
+- **has_part**: 每个调压缸内均设置一个截止阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p55:e2.  
+- **solenoid_layout**: 在调节两前轮制动分泵压力的调压缸里各有一个电磁阀；后轮调压缸则未设电磁阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p55:e2.  
+- **composed_of**: 传动齿轮组由固定在直流电动机轴端的三个小驱动齿轮、三个大齿轮和三个传动螺杆构成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p55:e2.  
+- **drive_path_partial**: 直流电动机受ECU控制转动时，其轴通过轴上的小齿轮带动后续传动件；句子在本页末被截断，完整传动路径见下一页。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p55:e2.  
 - **performs_function**: 当发动机工作时，润滑系要连续不断地把数量充足、压力与温度均合适的洁净润滑油输往全部运动副的摩擦表面，同时在这些摩擦表面之间建立起油膜，从而实现液体摩擦，这就是润滑系的功用。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p128:e1.  
 - **achieves_goal**: 润滑系借助在摩擦表面上形成的油膜来实现液体摩擦，由此使摩擦阻力减小、功率消耗降低、机件磨损减轻，目的在于提高发动机工作的可靠性与耐久性。  

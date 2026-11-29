@@ -1,0 +1,111 @@
+evidence:
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p50:e1
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 50
+  printed_page_label: '40'
+  section_id: c03a
+  asset_id: ''
+  locator: MD page:50 + page image p0050_150dpi
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文给出二位二通阀的组成件列举、按断电状态分成常开常闭两类、常开阀断电与通电两个状态的动作过程、限压阀功用以及常闭阀的动作特征，支撑二位二通阀相关的分类、组成与工况断言。
+  reader_model: glm-flash-free
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p50:e2
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 50
+  printed_page_label: '40'
+  section_id: c03a
+  asset_id: ''
+  locator: MD page:50 + page image p0050_150dpi
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文后半引入三位三通阀，说明其应用地位、组成件、三阀孔受电流控制形成三态，并衔接总泵分泵与回液路之间的压力调节功能。
+  reader_model: glm-flash-free
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p51:e1
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 51
+  printed_page_label: '41'
+  section_id: c03a
+  asset_id: c03a-51-1
+  locator: MD page:51 图2-14 + page image p0051_150dpi + p0051_crop0_300dpi
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 三位三通电磁阀剖面图两侧引线标注部件名（阀体、三个接口、过滤器、非磁性支承环、承接盘、主副弹簧、进出液阀、衔铁、线圈、单向阀），据此建立has_part断言；右下液压高低调整字样含义未定，已记入open_questions。
+  reader_model: glm-flash-free
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p51:e2
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 51
+  printed_page_label: '41'
+  section_id: c03a
+  asset_id: c03a-51-1
+  locator: MD page:51 + page image p0051_150dpi
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文给出增保降压调节功能、进出液口过滤器防堵、衔铁约0.25mm行程及压装调整要求、精密件不可拆修只能换总成，以及增压工况的阀状态与零电流控制。
+  reader_model: glm-flash-free
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p52:e1
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 52
+  printed_page_label: '42'
+  section_id: c03a
+  asset_id: ''
+  locator: MD page:52 + page image p0052_150dpi
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文给出三位三通阀保压工况的动作过程与2~2.5A电流、减压工况的动作过程与5~5.5A电流，并引入二位三通阀的组成、两个工作位置与衔铁两位置。
+  reader_model: glm-flash-free
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p52:e2
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 52
+  printed_page_label: '42'
+  section_id: c03a
+  asset_id: c03a-52-1
+  locator: MD page:52 图2-15 + page image p0052_150dpi
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 二位三通电磁阀剖面图，图注编号1~15逐一给出部件名，图上另标注高压管路、低压管路与制动器；据此建立编号对应断言。
+  reader_model: glm-flash-free
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p53:e1
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 53
+  printed_page_label: '43'
+  section_id: c03a
+  asset_id: ''
+  locator: MD page:53 + page image p0053_150dpi
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文给出二位三通阀由ECU按电流通断比切换三态，以及增压、减压、保压三个工况下球阀开闭与油液流向。
+  reader_model: glm-flash-free
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p53:e2
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 53
+  printed_page_label: '43'
+  section_id: c03a
+  asset_id: ''
+  locator: MD page:53 + page image p0053_150dpi
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文给出电磁阀体的常见分类、二位二通电磁阀体的成对构成、三通道调节器的配置例、输入输出电磁阀的定义及安装管路位置。
+  reader_model: glm-flash-free
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p54:e1
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 54
+  printed_page_label: '44'
+  section_id: c03a
+  asset_id: ''
+  locator: MD page:54 + page image p0054_150dpi
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文给出三位三通电磁阀体数量规则、主电磁阀型式与断电通电两种油路切换、Delco组合式柱塞调节器的定位组成及直流电动机总成开头。
+  reader_model: glm-flash-free
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p55:e1
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 55
+  printed_page_label: '45'
+  section_id: c03a
+  asset_id: c03a-55-1
+  locator: MD page:55 图2-16 + page image p0055_150dpi
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图2-16装配视图引线标注制动总泵、直流电动机体、固定螺栓、制动液管、压力调节器、齿轮盖，据此建立labelled_as断言。
+  reader_model: glm-flash-free
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p55:e2
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 55
+  printed_page_label: '45'
+  section_id: c03a
+  asset_id: ''
+  locator: MD page:55 + page image p0055_150dpi
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文给出直流电动机总成功用续、调压缸总成的缸数柱塞驱动与前后轮调压方式、截止阀与电磁阀布置、传动齿轮组构成及页末被截断的传动链句子。
+  reader_model: glm-flash-free
