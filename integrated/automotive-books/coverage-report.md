@@ -1,18 +1,17 @@
 # Integrated automotive-books coverage report
 
-Generated 2026-11-29T21:20:23+00:00 (UTC).
+Generated 2026-11-29T21:30:26+00:00 (UTC).
 
 - Inventory snapshot: 765 PDFs (765 unique fileIds) — INVENTORY_COMPLETE_AT_SNAPSHOT, not KG complete.
-- Books with a BookGraph in this repository: 19 (4114 claims). Books page-complete: 0. Every BookGraph is chapter-scoped and IN_PROGRESS.
+- Books with a BookGraph in this repository: 19 (4284 claims). Books page-complete: 0. Every BookGraph is chapter-scoped and IN_PROGRESS.
 - Books never started: 745; blocked with reason: 1.
-- Pages processed across those books: 247/5004; every other page is PENDING or blocked in the page ledger.
-- Master graph: 1986 entities, 4114 claims, 67 same-label alignment candidates (none merged).
+- Pages processed across those books: 253/5004; every other page is PENDING or blocked in the page ledger.
+- Master graph: 2088 entities, 4284 claims, 67 same-label alignment candidates (none merged).
 
 ## Rights gate (verbatim overlap with the book's own text; a field fails at 25 identical consecutive characters)
 
-- PASS: 18 books in this build.
+- PASS: 19 books in this build.
 - FAIL, still public with flagged text (reword pending): 0 books.
-- HELD this round (not published): book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe
 
 ## Books published or updated in this round
 
@@ -63,6 +62,9 @@ Generated 2026-11-29T21:20:23+00:00 (UTC).
 
 ### book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96 (revision 1)
 - claims=73 entities=41 edges=45; pages 7/290 processed; assets 6/8; graph sha256 444deac97cf50fd8…
+
+### book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe (revision 2)
+- claims=193 entities=121 edges=111; pages 8/68 processed; assets 0/2; graph sha256 ee77c3d335999cb4…
 
 ### book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q (revision 2)
 - claims=658 entities=271 edges=231; pages 15/366 processed; assets 26/26; graph sha256 98127867d6f8c247…

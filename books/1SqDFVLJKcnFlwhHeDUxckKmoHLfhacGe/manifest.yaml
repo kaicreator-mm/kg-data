@@ -19,26 +19,33 @@ book_status: BOOK_IN_PROGRESS
 book_completed: false
 pilot_scope:
 - chapter_id: front
-  label: 卷首：驾驶人的责任与收获/驾驶十病（部分产出，p3-4；抽取中因配额中断）
+  label: 卷首：驾驶人的责任与收获 / 驾驶十病（部分产出，p3-4；首轮抽取因配额中断）
   pdf_pages_range:
   - 3
   - 4
   printed_pages:
   - '100'
   - null
+- chapter_id: front2
+  label: 卷首续：驾驶十病扣分清单收尾（p5-6）、目次（p7-8、p10）、绪言和本书的内容（p9）
+  pdf_pages_range:
+  - 5
+  - 10
+  printed_pages:
+  - '3'
+  - '2'
 page_offset_printed_minus_pdfindex: null
 historical_artifacts: null
-graph_revision: 1
+graph_revision: 2
 review_status: GENERATED_REVIEW_PENDING
 markdown_layer: md-books/1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe.md (68p OCR, quality flag
   POOR, reference only)
 rights_gate:
-  gate: NOT_RUN
+  gate: PASS
   threshold: 25
-  flagged: null
-  max_run: null
-  corpus_source: 'markdown OCR layer flagged unreliable: POOR: 1980s typeset book,
-    traditional/variant glyphs, RapidOCR garble rate high;'
-  applied_rewrites: 0
+  flagged: 0
+  max_run: 20
+  corpus_source: vision transcription, 8 pages, compared in simplified script
+  applied_rewrites: 1
   skipped_rewrites: 0
   note: null

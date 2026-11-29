@@ -1,10 +1,10 @@
-# QA report — book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe (revision 1)
+# QA report — book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe (revision 2)
 
-- Scope: front; whole-book status BOOK_IN_PROGRESS (partial, not complete).
-- Pages: 2/68 processed (blocked/pending 66 honestly PENDING in ledger).
+- Scope: front, front2; whole-book status BOOK_IN_PROGRESS (partial, not complete).
+- Pages: 8/68 processed (blocked/pending 60 honestly PENDING in ledger).
 - Assets: 0/2 INTERPRETED_SCOPED.
-- Claims: 23 total = 23 book-direct + 0 model-inference; all EXTRACTED_UNCHECKED (no self-promotion).
-- Evidence records: 5; every direct claim carries matching-kind evidence registered in page ledger.
+- Claims: 193 total = 192 book-direct + 1 model-inference; all EXTRACTED_UNCHECKED (no self-promotion).
+- Evidence records: 29; every direct claim carries matching-kind evidence registered in page ledger.
 - Open questions (unknowns carried, not fabricated): see chapter bundles / graph claims.
 - External API upload: NONE (local processing only). Rights: UNKNOWN, recorded not assumed.
 
@@ -33,6 +33,118 @@
 - claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0021: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0022: predicate missing -> 'describes' (edgeless-claim fallback)
 - claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0023: predicate missing -> 'describes' (edgeless-claim fallback)
+- entity book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k01 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k0201 (cross-chapter id dedup, chapter serial 2)
+- entity book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k02 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k0202 (cross-chapter id dedup, chapter serial 2)
+- entity book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k03 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k0203 (cross-chapter id dedup, chapter serial 2)
+- entity book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k04 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k0204 (cross-chapter id dedup, chapter serial 2)
+- entity book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k05 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k0205 (cross-chapter id dedup, chapter serial 2)
+- entity book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k06 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k0206 (cross-chapter id dedup, chapter serial 2)
+- entity book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k07 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k0207 (cross-chapter id dedup, chapter serial 2)
+- entity book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k08 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k0208 (cross-chapter id dedup, chapter serial 2)
+- entity book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k09 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k0209 (cross-chapter id dedup, chapter serial 2)
+- entity book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k10 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k0210 (cross-chapter id dedup, chapter serial 2)
+- entity book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k11 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k0211 (cross-chapter id dedup, chapter serial 2)
+- entity book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k12 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k0212 (cross-chapter id dedup, chapter serial 2)
+- entity book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k13 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k0213 (cross-chapter id dedup, chapter serial 2)
+- entity book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k14 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k0214 (cross-chapter id dedup, chapter serial 2)
+- entity book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k15 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k0215 (cross-chapter id dedup, chapter serial 2)
+- entity book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k16 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k0216 (cross-chapter id dedup, chapter serial 2)
+- entity book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k17 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k0217 (cross-chapter id dedup, chapter serial 2)
+- entity book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k18 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k0218 (cross-chapter id dedup, chapter serial 2)
+- entity book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k19 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ent:k0219 (cross-chapter id dedup, chapter serial 2)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0001 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0019 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0002 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0020 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0003 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0021 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0004 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0022 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0005 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0023 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0006 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0024 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0007 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0025 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0008 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0026 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0009 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0027 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0010 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0028 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0011 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0029 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0012 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0030 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0013 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0031 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0014 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0032 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0015 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0033 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0016 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0034 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0017 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0035 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0018 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0036 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0019 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0037 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0020 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0038 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0021 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0039 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0022 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0040 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0023 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0041 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0024 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0042 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0025 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0043 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0026 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0044 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0027 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0045 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0028 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0046 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0029 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0047 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0030 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0048 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0031 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0049 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0032 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0050 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0033 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0051 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0034 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0052 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0035 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0053 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0036 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0054 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0037 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0055 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0038 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0056 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0039 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0057 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0040 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0058 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0041 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0059 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0042 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0060 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0043 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0061 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0044 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0062 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0045 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0063 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0046 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0064 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0047 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0065 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0048 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0066 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0049 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0067 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0050 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0068 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0051 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0069 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0052 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0070 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0053 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0071 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0054 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0072 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0055 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0073 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0056 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0074 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0057 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0075 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0058 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0076 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0059 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0077 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0060 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0078 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0061 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0079 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0062 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0080 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0063 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0081 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0064 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0082 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0065 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0083 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0066 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0084 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0067 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0085 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0068 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0086 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0069 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0087 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0070 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0088 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0071 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0089 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0072 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0090 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0073 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0091 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0074 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0092 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0075 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0093 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0076 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0094 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0077 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0095 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0078 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0096 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0079 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0097 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0080 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0098 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0081 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0099 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0082 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0100 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0083 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0101 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0084 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0102 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0085 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0103 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0086 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0104 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0087 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0105 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0088 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0106 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0089 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0107 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0090 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0108 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0091 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0109 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0092 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0110 (cross-chapter id dedup)
+- edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0093 -> book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0111 (cross-chapter id dedup)
 - claim:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:front:0022: source_kind BOOK_TABLE_DIRECT -> BOOK_BODY_DIRECT (follows cited evidence)
 - edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0001: rewritten to mirror claim triple (k01 --describes--> k02)
 - edge book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:edg:0002: rewritten to mirror claim triple (k02 --describes--> k03)
@@ -55,7 +167,10 @@
 
 ## Residual risks / unfinished
 - Remaining pages are PENDING (not silently skipped); completion requires full-page accounting per SKILL section 5.
-- 子智能体因配额中断，仅 2/8 页完成
-- 1980s 法规/计分内容标 HISTORICAL_SCOPE
-- 其余页 PENDING
-- RIGHTS GATE NOT_RUN: this book must not be published until the gate passes (None fields with >= 25 identical characters; corpus: markdown OCR layer flagged unreliable: POOR: 1980s typeset book, traditional/variant glyphs, RapidOCR garble rate high;).
+- OCR 文本层不可靠：原文重合审计改用主会话 2026-11-30 的看图转写（第 3-10 页，繁体，繁简归一后比对；拿不准的字以 □ 标出，转写错误只会少算不会多算）；新增页须先转写才能发布
+- 1980s 法规/计分内容标 HISTORICAL_SCOPE；扣分清单 p5 顶部三项的类别标题在上一批的 p4
+- 目次页码与 pdf 页序对不上（pdf 5-6 为印刷页 3、4 的扣分清单，目次第 4 条也标页码 3），未裁决
+- 字形无法确认的 4 处（约 6 个字）未写入任何 claim
+- 第 3 页框图的小方框在 300dpi 下仍模糊：front:0002 写作『正确起步、正确行驶』，主会话 2026-11-30 复看时读作『正确姿势、正确驾驶』；两种读法未能裁决，未经人工确认
+- p11 起 PENDING
+- RIGHTS GATE PASS: no published text field shares >= 25 identical characters with the book text (263 fields checked against vision transcription, 8 pages, compared in simplified script).

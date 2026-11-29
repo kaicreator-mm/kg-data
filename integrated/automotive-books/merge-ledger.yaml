@@ -1,4 +1,4 @@
-merged_at_utc: '2026-11-29T21:20:23+00:00'
+merged_at_utc: '2026-11-29T21:30:26+00:00'
 writer: zcode-main-session:global-integrator (single-writer queue)
 inputs:
 - book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
@@ -257,6 +257,22 @@ inputs:
   edges: 45
   evidence: 21
   graph_sha256: 444deac97cf50fd825092123194577b8aee4fa2827a4f806362903ab6307dc37
+- book_id: book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe
+  graph_revision: 2
+  review_status: GENERATED_REVIEW_PENDING
+  book_status:
+    pages_total: 68
+    pages_processed: 8
+    pages_blocked: 60
+    assets_total: 2
+    assets_processed: 0
+    sections_total: 2
+    sections_closed: 2
+  claims: 193
+  entities: 121
+  edges: 111
+  evidence: 29
+  graph_sha256: ee77c3d335999cb4b00fadee4be97365bdaab5f8b8def048406bdfeeb39156cb
 - book_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q
   graph_revision: 2
   review_status: GENERATED_REVIEW_PENDING
@@ -291,13 +307,13 @@ inputs:
   graph_sha256: b73ee1533a34a1fe42055f2d4e2301deb5d0e0c24deb71721baf4955dc577eaf
 master:
   books: 19
-  entities: 1986
-  claims: 4114
-  edges: 2260
-  evidence: 932
+  entities: 2088
+  claims: 4284
+  edges: 2353
+  evidence: 956
   alignment_candidates: 67
 merge_status: PROVISIONAL_NO_ENTITY_COLLAPSE
-expected_base_head: 0f35ed31aede4121462d5610c5bd3cae822fed59
+expected_base_head: 8580af920329b3ae87dcfac657e0dcc83f833c65
 rights_gate_this_round:
   17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:
     gate: PASS
@@ -364,10 +380,9 @@ rights_gate_this_round:
     flagged: 0
     corpus: markdown (OCR, approximate)
   1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:
-    gate: NOT_RUN
-    flagged: null
-    corpus: 'markdown OCR layer flagged unreliable: POOR: 1980s typeset book, traditional/variant
-      glyphs, RapidOCR garble rate high;'
+    gate: PASS
+    flagged: 0
+    corpus: vision transcription, 8 pages, compared in simplified script
   1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:
     gate: PASS
     flagged: 0
