@@ -1,0 +1,54 @@
+evidence:
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e1
+  source_book_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8
+  pdf_page_index: 8
+  printed_page_label: '5'
+  section_id: c03
+  asset_id: c03-F8-1
+  locator: tiles p0008_r0c0_300dpi.png
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 该瓦片左上区支持供电树与燃油蒸发ECU的抽取——30A EFI MAIN 保险丝、EFI 与 C/OPN 继电器、12 系列接点、N17 的七个内部引脚及线色、C/OPN 触点经 GR 线与 NA1 通往燃油泵的路径、ECU 的 MPMP/EPPM/PPMP/VCPP/CPMP 与 FC/MREL/+B/+B2/#40-#20 引脚排均在此读出。
+  reader_model: glm-flash-free
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e2
+  source_book_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8
+  pdf_page_index: 8
+  printed_page_label: '5'
+  section_id: c03
+  asset_id: c03-F8-1
+  locator: tiles p0008_r0c1_300dpi.png
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 该瓦片顶部给出三行箭头图例（红=电器电源/电路供电、绿=执行器/控制信号、蓝=传感器/反馈信号），并支持加速踏板位置传感器六脚、发电机 ALT 线、正时油压电磁阀两脚、水温传感器两脚、节气门体六脚加屏蔽、10A ETCS/EFI NO.1 保险丝到 ECU 的馈电、以及 ECU 下排
+  reader_model: glm-flash-free
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e3
+  source_book_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8
+  pdf_page_index: 8
+  printed_page_label: '5'
+  section_id: c03
+  asset_id: c03-F8-1
+  locator: tiles p0008_r1c0_300dpi.png, p0008_r1c1_300dpi.png
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 这两块瓦片（配合局部放大）确定了喷油器编号与插接件的对应——C10 为 4 号、C8 为 3 号、C9 为 2 号、C7 为 1 号、C6 为清除电磁阀，以及各脚1 汇入的 W 供电母线；同时覆盖空气流量传感器五脚、C22/C15 两只加热型氧传感器、C20/C31 位置传感器、B-R 公共电源母线、10A STOP/10A IGN 保险丝、E10 数据连接器与
+    AE5 转接的读出。
+  reader_model: glm-flash-free
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e4
+  source_book_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8
+  pdf_page_index: 8
+  printed_page_label: '5'
+  section_id: c03
+  asset_id: c03-F8-1
+  locator: tiles p0008_r2c0_300dpi.png
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 该瓦片（配合六处局部放大）支持下半区抽取——ECU 下部引脚排（FANL/FANH/IGT1-4/IMI/IMO/STA/NSW/STP/ST1- 与 KNK1/EKNK/VCV1/IACA/EIA/IAC+/IAC-/PSW 及八个搭铁引脚）、四只点火线圈 IGT/IGF、钥匙发射ECU 经 AE5 的两根线、点火开关与 7.5A AM1、C30 爆震传感器、C33
+    进气控制电磁阀五脚、C17 机油压力传感器经 CA2 的 BR→B 转接、EC 搭铁经 A41(A)/A42(B) 中继线连接器到 A3、以及 A24/C24/C33/A60 插接件面板图。
+  reader_model: glm-flash-free
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e5
+  source_book_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8
+  pdf_page_index: 8
+  printed_page_label: '5'
+  section_id: c03
+  asset_id: c03-F8-1
+  locator: tiles p0008_r2c1_300dpi.png
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 该瓦片（配合三处局部放大）支持 IGSW/TACH/TC/SPD/CANL/CANH 六个引脚的线色与 AE5 转接读出、驻车控制ECU（A25(C)/A26(A)/A60(B)）的四轮速度信号输入、CANH 引脚组与 SP1 的配置变体点线、E42(A)/E43(B)/E62(G) 中继线连接器及 FE3/EE3 相关转接、图右缘「见ABS系统电路图」指引，以及
+    A26 黑色面板图。
+  reader_model: glm-flash-free

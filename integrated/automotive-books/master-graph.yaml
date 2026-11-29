@@ -7,8 +7,8 @@ source_books:
   revision: 2
   review_status: GENERATED_REVIEW_PENDING
 - book_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8
-  book_graph_sha256: 0bbadf09125a735d6b2435e9ef0f5ce717cc39c30c8881a165dddded67861862
-  revision: 1
+  book_graph_sha256: 0b8cc7b869346e1936d0fe3035c6768ce734aa59d29ca03074e27b6eb4047911
+  revision: 2
   review_status: GENERATED_REVIEW_PENDING
 - book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
   book_graph_sha256: 6e4700a210beb3acac0da17cd327937d653ef4382f500db45c504960d1cc3797
@@ -479,6 +479,118 @@ entities:
   label: FL MAIN 主熔丝 3.0W
   kind: fuse
   applicability: null
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  label: 发动机ECU（插接件 A24(A)/C24(B)）
+  kind: ECU
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0202
+  label: N17 燃油蒸发ECU
+  kind: ECU
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0203
+  label: A17 加速踏板位置传感器
+  kind: Sensor
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0204
+  label: C18(B) 发电机
+  kind: Component
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0205
+  label: C32 凸轮轴正时油压控制电磁阀
+  kind: Actuator
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0206
+  label: C4 发动机冷却液温度传感器
+  kind: Sensor
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0207
+  label: C5 节气门体总成
+  kind: Component
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0208
+  label: C2 空气流量传感器
+  kind: Sensor
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0209
+  label: C22 加热型氧传感器（1列2号）
+  kind: Sensor
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0210
+  label: C15 加热型氧传感器（1列1号）
+  kind: Sensor
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0211
+  label: C20 曲轴位置传感器
+  kind: Sensor
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0212
+  label: C31 凸轮轴位置传感器
+  kind: Sensor
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0213
+  label: C7 1号喷油器
+  kind: Actuator
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0214
+  label: C9 2号喷油器
+  kind: Actuator
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0215
+  label: C8 3号喷油器
+  kind: Actuator
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0216
+  label: C10 4号喷油器
+  kind: Actuator
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0217
+  label: C6 VSV（清除电磁阀）
+  kind: Actuator
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0218
+  label: N10 燃油泵
+  kind: Actuator
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0219
+  label: EFI 继电器
+  kind: Relay
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0220
+  label: C/OPN 继电器
+  kind: Relay
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0221
+  label: C11 1号点火线圈
+  kind: Component
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0222
+  label: C13 2号点火线圈
+  kind: Component
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0223
+  label: C12 3号点火线圈
+  kind: Component
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0224
+  label: C14 4号点火线圈
+  kind: Component
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0225
+  label: E15 钥匙发射ECU
+  kind: ECU
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0226
+  label: E23 点火开关
+  kind: Component
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0227
+  label: A19 驻车制动开关（插接件 A19 蓝色）
+  kind: Component
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0228
+  label: A22 离合器启动开关（A22 黑色）
+  kind: Component
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE（手动变速器车型，图中线注 M/T）
 - id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k03
   label: 120A ALT 熔丝
   kind: fuse
@@ -583,6 +695,114 @@ entities:
   label: 接地点(A1/A3/C4/壳体接地)
   kind: infrastructure
   applicability: null
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k29
+  label: C1(B) 空挡位开关
+  kind: Component
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE（自动变速器车型，图中线注 A/T）
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k30
+  label: ST 继电器
+  kind: Relay
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k31
+  label: 驻车控制ECU（连接器代号 A25(C)/A26(A)/A60(B)）
+  kind: ECU
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k32
+  label: E10 数据连接器（DLC3，E10 黑色）
+  kind: Connector
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k33
+  label: 车轮速度传感器（FL/FR/RL/RR 共4只）
+  kind: Sensor
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k34
+  label: 3号风扇继电器
+  kind: Relay
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k35
+  label: 1、2号风扇继电器
+  kind: Relay
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k36
+  label: C17 机油压力传感器（C17 黑色）
+  kind: Sensor
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k37
+  label: C30 1号爆震传感器（C30 灰色）
+  kind: Sensor
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k38
+  label: C33 进气控制电磁阀（C33 灰色）
+  kind: Actuator
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k39
+  label: A41(A)/A42(B) 中继线连接器
+  kind: Connector
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k40
+  label: A40(A)/E41(B) 中继线连接器
+  kind: Connector
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k41
+  label: E42(A)/E43(B)/E62(G) 中继线连接器
+  kind: Connector
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k42
+  label: A58(A)/E40(B) 中继线连接器
+  kind: Connector
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k43
+  label: 搭铁点 A3
+  kind: GroundPoint
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k44
+  label: 搭铁点 C4
+  kind: GroundPoint
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k45
+  label: 搭铁点 C6
+  kind: GroundPoint
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k46
+  label: 30A EFI MAIN 保险丝
+  kind: Fuse
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k47
+  label: 10A ETCS 保险丝
+  kind: Fuse
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k48
+  label: 10A EFI NO.1 保险丝
+  kind: Fuse
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k49
+  label: 15A EFI NO.2 保险丝
+  kind: Fuse
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k50
+  label: 10A EFI NO.3 保险丝
+  kind: Fuse
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k51
+  label: 7.5A AM1 保险丝
+  kind: Fuse
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k52
+  label: 10A IGN 保险丝
+  kind: Fuse
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k53
+  label: 10A STOP 保险丝
+  kind: Fuse
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k54
+  label: B-R 公共电源线（图内右侧横向馈电母线）
+  kind: Wire
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k55
+  label: W 公共电源线（喷油器/清除电磁阀供电母线）
+  kind: Wire
+  applicability: 2.0L 1AZ-FE / 2.4L 2AZ-FE
 - id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k01
   label: 起动系统
   kind: system
@@ -17359,6 +17579,1478 @@ claims:
   counterexamples: []
   unknowns:
   - 图中触点方向 PARTIAL；此条仅为推断，不作为书页证据
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0001
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k47
+  predicate: supplies_power_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: BAT 侧 10A ETCS 保险丝的输出经接点转接后以 LG 线接入发动机ECU 的 +BM 引脚（3(A)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e1
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0002
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k48
+  predicate: supplies_power_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 10A EFI NO.1 保险丝输出经 2(1A) 接点、W 线进入中继线连接器 A41(A)/A42(B) 的 8(A)/9(A)，换色为 Y 线后接到发动机ECU 的 BATT 引脚（20(A)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0003
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k49
+  predicate: supplies_power_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 15A EFI NO.2 保险丝输出以 R 线向发动机ECU +B（2(A)）馈电；图中该保险丝与 10A EFI NO.3 各引出一根 R 线，两者与 +B/+B2 的逐一对位按并列关系记录。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e1
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: 两根 R 线与 +B/+B2 引脚的左右对应关系未逐段读清
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0004
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k50
+  predicate: supplies_power_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 10A EFI NO.3 保险丝输出以 R 线向发动机ECU +B2（1(A)）馈电（与上一条同属两根并列 R 线）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e1
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: 两根 R 线与 +B/+B2 引脚的左右对应关系未逐段读清
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0005
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k46
+  predicate: supplies_power_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0219
+  value: null
+  statement: 30A EFI MAIN 保险丝（BAT 侧）的输出经接点（1）及 12(1E) 等转接点引至 EFI 继电器触点一侧。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: 分支点未逐段追踪
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0006
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0220
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0218
+  value: null
+  statement: C/OPN 继电器触点输出经 GR 线、接点 13(1E) 与 NA1 转接后向下行至 N10 燃油泵。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: 燃油泵插接件（5 脚）上的具体进线插脚号未读清
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0007
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0202
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 燃油蒸发ECU 的 MGND 端（脚6，W-B 线）经 NA1 与 CA2/CA3 转接接到发动机ECU 的 MPMP 引脚（34(A)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0008
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0202
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 燃油蒸发ECU 的 MTRB 端（脚1，G 线）经转接接到发动机ECU 的 EPPM 引脚（94(B)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0009
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0202
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 燃油蒸发ECU 内发罐压力传感器的 SGND 端（脚2，BR 线）接到发动机ECU 的 PPMP 引脚（71(B)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0010
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0202
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 发罐压力传感器的 VOUT 端（脚3，B 线）接到发动机ECU 的 VCPP 引脚（70(B)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0011
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0202
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 发罐压力传感器的 VCC 端（脚4，Y 线）接到发动机ECU 的 CPMP 引脚（42(A)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0012
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0203
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 加速踏板位置传感器的 VCP2 端（脚1，L 线）接到发动机ECU 的 VCP2 引脚（58(A)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0013
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0203
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 加速踏板位置传感器的 VPA2 端（脚3，R 线）接到发动机ECU 的 VPA2 引脚（56(A)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0014
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0203
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 加速踏板位置传感器的 EPA2 端（脚2，O 线）接到发动机ECU 的 EPA2 引脚（60(A)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0015
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0203
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 加速踏板位置传感器的 VCPA 端（脚4，B 线）接到发动机ECU 的 VCPA 引脚（57(A)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0016
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0203
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 加速踏板位置传感器的 VPA 端（脚6，G 线）接到发动机ECU 的 VPA 引脚（55(A)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0017
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0203
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 加速踏板位置传感器的 EPA 端（脚5，Y 线）接到发动机ECU 的 EPA 引脚（59(A)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0018
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0204
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 发电机插接件 C18(B) 的脚3（B 端）以 L 线接到发动机ECU 的 ALT 引脚（50(B)），即发电量调节信号线。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0019
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0205
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 凸轮轴正时油压控制电磁阀（C32 黑色）的脚1 以 W 线接到发动机ECU 的 OC1+ 引脚（100(B)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0020
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0205
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 凸轮轴正时油压控制电磁阀的脚2 以 B 线接到发动机ECU 的 OC1- 引脚（123(B)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0021
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0206
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 冷却液温度传感器（C4 黑色）的脚2 以 B 线接到发动机ECU 的 THW 引脚（97(B)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0022
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0206
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 冷却液温度传感器的脚1 以 P 线接到发动机ECU 的 ETHW 引脚（96(B)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0023
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0207
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 节气门体总成（C5）的 VTA1 端（脚1，Y 线）接到发动机ECU 的 VTA1 引脚（115(B)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0024
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0207
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 节气门体总成的 VC 端（脚5，B 线）接到发动机ECU 的 VCTA 引脚（67(B)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0025
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0207
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 节气门体总成的 VTA2 端（脚4，W-L 线）接到发动机ECU 的 VTA2 引脚（114(B)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0026
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0207
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 节气门体总成的 E2 端（脚3，P 线）接到发动机ECU 的 ETA 引脚（91(B)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0027
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0207
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 节气门体总成的 M+ 端（脚2，G 线）接到发动机ECU 的 M+ 引脚（42(B)），为节气门电机正极线。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0028
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0207
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 节气门体总成的 M- 端（脚1，R 线）接到发动机ECU 的 M- 引脚（41(B)），为节气门电机负极线。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0029
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0207
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 节气门电机 M+/M- 两根线外包屏蔽层，屏蔽层经 G-R 线接到发动机ECU 的 GE01 引脚（63(B)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0030
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0208
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k54
+  value: null
+  statement: 空气流量传感器的 +B 端经 V 线接到六边形汇流点，汇入页内横向的 B-R 公共电源母线。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: 该母线的左端起点未逐段追踪
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0031
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0208
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 空气流量传感器的 VG 端以 SB 线接到发动机ECU 的 VG 引脚（118(B)），为进气量信号线。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0032
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0208
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 空气流量传感器的 E2G 端以 W 线接到发动机ECU 的 E2G 引脚（116(B)），为传感器地线。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0033
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0208
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 空气流量传感器的 THA 端以 P 线接到发动机ECU 的 THA 引脚（65(B)），为进气温度信号线。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0034
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0208
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 空气流量传感器的 E2 端以 Y 线接到发动机ECU 的 ETHA 引脚（88(B)），为进气温度传感器地线。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0035
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0209
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 加热型氧传感器（1列2号，C22 深灰色）的 OX1B 端（脚3）以带屏蔽层的 W 线接到发动机ECU 的 OX1B 引脚（64(B)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0036
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0209
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 加热型氧传感器（1列2号）的 E2 端（脚4）以 BR 线接到发动机ECU 的 EX1B 引脚（87(B)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0037
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0209
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 加热型氧传感器（1列2号）的 HT1B 端（脚1）以 LG 线接到发动机ECU 的 HT1B 引脚（47(B)），为加热器控制端。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0038
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0209
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k54
+  value: null
+  statement: 加热型氧传感器（1列2号）的 +B 端（脚2）直接接在页内横向 B-R 公共电源母线的右端下行处。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0039
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0210
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 加热型氧传感器（1列1号，C15）的 A1A+ 端（脚3）以带屏蔽层的 L 线接到发动机ECU 的 A1A+ 引脚（112(B)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0040
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0210
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 加热型氧传感器（1列1号）的 A1A- 端（脚4）以带屏蔽层的 P 线接到发动机ECU 的 A1A- 引脚（113(B)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0041
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0210
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 加热型氧传感器（1列1号）的 HA1A 端以 G 线接到发动机ECU 的 HA1A 引脚（109(B)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0042
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0211
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 曲轴位置传感器（C20 黑色）的脚1 以 R 线接到发动机ECU 的 NE+ 引脚（122(B)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0043
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0211
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 曲轴位置传感器的脚2 以 Y 线接到发动机ECU 的 NE- 引脚（121(B)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0044
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0212
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 凸轮轴位置传感器（C31 黑色）的脚1 以 G-R 线接到发动机ECU 的 G2+ 引脚（99(B)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0045
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0212
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 凸轮轴位置传感器的脚2 以 BR 线接到发动机ECU 的 G2- 引脚（98(B)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0046
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0213
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: '1号喷油器（C7）的脚2 以 B 线接到发动机ECU 的 #10 引脚（108(B)），由绿色箭头标示为控制信号方向。'
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e2
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0047
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0213
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k55
+  value: null
+  statement: 1号喷油器（C7）的脚1 以 W 线汇入各喷油器共用的 W 供电母线（红色供电箭头指向该线）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: 该母线左端与继电器输出侧的衔接未逐段追踪
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0048
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0214
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: '2号喷油器（C9）的脚2 以 R 线接到发动机ECU 的 #20 引脚（107(B)）。'
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e2
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0049
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0214
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k55
+  value: null
+  statement: 2号喷油器（C9）的脚1 以 W 线汇入共用 W 供电母线。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0050
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0215
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: '3号喷油器（C8）的脚2 以 Y 线接到发动机ECU 的 #30 引脚（106(B)）。'
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e2
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0051
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0215
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k55
+  value: null
+  statement: 3号喷油器（C8）的脚1 以 W 线汇入共用 W 供电母线。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0052
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0216
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: '4号喷油器（C10）的脚2 以 L 线接到发动机ECU 的 #40 引脚（105(B)）。'
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e2
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0053
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0216
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k55
+  value: null
+  statement: 4号喷油器（C10）的脚1 以 W 线汇入共用 W 供电母线。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0054
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0217
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 清除电磁阀（C6 VSV，黑色）的脚2 以 O 线接到发动机ECU 的 PRG 引脚（49(B)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e2
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0055
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0217
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k55
+  value: null
+  statement: 清除电磁阀（C6 VSV）的脚1 以 W 线汇入共用 W 供电母线。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0056
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k36
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 机油压力传感器（C17 黑色，单脚）的脚1 先以 BR 线经中继线连接器 CA2 转接为 B 线，再接到发动机ECU 的 PSW 引脚（53(A)），蓝色箭头标示传感信号流入方向。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0057
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k37
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 1号爆震传感器（C30 灰色）的脚2 以带屏蔽层的 G 线接到发动机ECU 的 KNK1 引脚（110(B)），蓝色箭头标示信号流入方向；G/R 两线同属一组屏蔽线。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: C30 另一引脚与 EKNK 111(B) 引出的 R（屏蔽）线终点未读清
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0058
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k38
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 进气控制电磁阀（C33）的 VCV1 端（脚3）以 B 线接到发动机ECU 的 VCV1 引脚（103(B)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0059
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k38
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 进气控制电磁阀的 IACA 端（脚1）以 B-W 线接到发动机ECU 的 IACA 引脚（93(B)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0060
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k38
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 进气控制电磁阀的 EIA 端（脚2）以 L 线接到发动机ECU 的 EIA 引脚（126(B)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0061
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k38
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 进气控制电磁阀的 IAC+ 端（脚5）经中继线连接器 CA2 转接后以 L 线接到发动机ECU 的 IAC+ 引脚（33(A)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: CA2 电磁阀侧的线色未读清
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0062
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k38
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 进气控制电磁阀的 IAC- 端（脚4）经中继线连接器 CA2 转接（ECU 侧 W 线、电磁阀侧 G 线）接到发动机ECU 的 IAC- 引脚（52(A)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0063
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: is_grounded_at
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k43
+  value: null
+  statement: 发动机ECU 的 EC 引脚（32(B)）以 B-W 线进入中继线连接器 A41(A)/A42(B) 的 18(A)，经连接器内部转接由 16(B) 引出后接到搭铁点 A3。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0064
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: is_grounded_at
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k43
+  value: null
+  statement: 发动机ECU 的 EOM 引脚（9(B)）以 W 线经中继线连接器 A41(A)/A42(B) 的 16(A)→16(B) 转接为 B-W 线后接到搭铁点 A3；图上 18(A) 与 16 脚柱之间画有内部虚线连接。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: EC 与 EOM 在该连接器内部的并接关系仅按虚线记录
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0065
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: is_grounded_at
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k44
+  value: null
+  statement: 发动机ECU 的 E02 引脚（44(B)）以 B-W 线垂直下行接到搭铁点 C4。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0066
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: is_grounded_at
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k44
+  value: null
+  statement: 发动机ECU 的 ME01 引脚（43(B)）以 B 线（图中粗黑线）折行接入搭铁点 C4。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0067
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: is_grounded_at
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k45
+  value: null
+  statement: 发动机ECU 的 E01 引脚（45(B)）以 B-W 线接入搭铁点 C6。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0068
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: is_grounded_at
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k45
+  value: null
+  statement: 发动机ECU 的 E03 引脚（86(B)）以 B 线折行接入搭铁点 C6。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0069
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: is_grounded_at
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k45
+  value: null
+  statement: 发动机ECU 的 E04 引脚（46(B)）以 W 线折行接入搭铁点 C6。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0070
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: is_grounded_at
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k45
+  value: null
+  statement: 发动机ECU 的 E1 引脚（104(B)）以 B-W 线接入搭铁点 C6。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0071
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0221
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 1号点火线圈（C11）的 IGT1 端（脚3）以 W 线接到发动机ECU 的 IGT1 引脚（85(B)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0072
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0221
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 1号点火线圈的 IGF 端（脚2）以 W-L 线与 2/3/4 号线圈的 IGF 线在六边形汇流点并接后，接到发动机ECU 的 IGF1 引脚（81(B)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0073
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0222
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 2号点火线圈（C13）的 IGT2 端（脚3）以 G-R 线接到发动机ECU 的 IGT2 引脚（84(B)），其 IGF 端（W-L）并入上述共接汇流点。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0074
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0223
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 3号点火线圈（C12）的 IGT3 端（脚3）以 G 线接到发动机ECU 的 IGT3 引脚（83(B)），其 IGF 端（W-L）并入共接汇流点。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0075
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0224
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 4号点火线圈（C14）的 IGT4 端（脚3）以 LG 线接到发动机ECU 的 IGT4 引脚（82(B)），其 IGF 端（W-L）并入共接汇流点。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0076
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0225
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 钥匙发射ECU 的 EFI0 端（脚13）以 L 线经中继线连接器 AE5 转接为 Y 线后接到发动机ECU 的 IMI 引脚（11(A)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0077
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0225
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 钥匙发射ECU 的 ELI1 端（脚12）以 G 线经中继线连接器 AE5 转接（仍为 G 线）接到发动机ECU 的 IMO 引脚（10(A)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0078
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k51
+  predicate: supplies_power_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0226
+  value: null
+  statement: 7.5A AM1 保险丝（BAT 侧）经接点 4(11) 以 O 线接到点火开关 E23 的 AM1 端。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0079
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0226
+  predicate: wired_to
+  object_id: null
+  value: 点火开关 E23 的 ST1 端（脚3）以 GR 线经中继线连接器 EA1（脚6）转接后继续延伸；远端（启动联锁网络一侧）未逐段读清。
+  statement: 点火开关 E23 的 ST1 端（脚3）以 GR 线经中继线连接器 EA1（脚6）转接后继续延伸；远端（启动联锁网络一侧）未逐段读清。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: GR 线远端终点（ST 继电器/ECU ST1- 之间的分支）未读清
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0080
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k52
+  predicate: supplies_power_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 10A IGN 保险丝（BAT 侧）经 9(IG) 接点、Y 线与 12(3F)/12(3K) 转接点接到发动机ECU 的 IGSW 引脚（28(A)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e3
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0081
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k34
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 3号风扇继电器以 R 线接到发动机ECU 的 FANL 引脚（21(A)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0082
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k35
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 1、2号风扇继电器以 W 线接到发动机ECU 的 FANH 引脚（22(A)）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0083
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k29
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  value: null
+  statement: 空挡位开关 C1(B) 的 5(B) 端以 W 线（标注 A/T）汇入启动联锁六边形汇流点，该汇流点另经 LG 线、中继线连接器 CA2、V 线接到发动机ECU 的 STA 引脚（48(A)）；汇流点同时汇集一路 R(M/T) 线。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE（自动变速器车型，图中线注 A/T）'
+  counterexamples: ''
+  unknowns: 汇流点处 R(M/T) 线与离合器启动开关之间的衔接未逐段读清
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0084
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0228
+  predicate: wired_to
+  object_id: null
+  value: 离合器启动开关 A22（黑色，2 脚）的脚2 以 G 线（标注 M/T）经中继线连接器 CA3 下行，脚1 接 R(M/T) 联锁线；CA3 之后的远端未读清。
+  statement: 离合器启动开关 A22（黑色，2 脚）的脚2 以 G 线（标注 M/T）经中继线连接器 CA3 下行，脚1 接 R(M/T) 联锁线；CA3 之后的远端未读清。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE（手动变速器车型，图中线注 M/T）'
+  counterexamples: ''
+  unknowns: CA3 之后与 STA 电路的衔接未读清
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0085
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  object_id: null
+  value: 发动机ECU 的 NSW 引脚（52(B)）以 SB 线（标注 A/T）经中继线连接器 CA2 向上引出；远端未读清。
+  statement: 发动机ECU 的 NSW 引脚（52(B)）以 SB 线（标注 A/T）经中继线连接器 CA2 向上引出；远端未读清。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: NSW 输入线的上游来源未读清
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0086
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  object_id: null
+  value: 发动机ECU 的 STP 引脚（36(A)）以 W 线向上引出；上游来源未读清（邻近 A19 驻车制动开关与启动联锁网络）。
+  statement: 发动机ECU 的 STP 引脚（36(A)）以 W 线向上引出；上游来源未读清（邻近 A19 驻车制动开关与启动联锁网络）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e4
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: STP 输入线的上游来源未读清
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0087
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  object_id: null
+  value: 发动机ECU 的 ST1- 引脚（35(A)）以 GR 线向上引出；上游来源未读清。
+  statement: 发动机ECU 的 ST1- 引脚（35(A)）以 GR 线向上引出；上游来源未读清。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e4
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ST1- 输入线的上游来源未读清
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0088
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0227
+  predicate: wired_to
+  object_id: null
+  value: A19 驻车制动开关为四端子开关：1-2 端子之间画有电阻，3-4 端子之间为联动触点（虚线相连），其插接件面板为 A19 蓝色（4 脚）；脚2 接橙色（R）线、脚3 接 B 线，脚1/脚4 向下引出，远端未读清。
+  statement: A19 驻车制动开关为四端子开关：1-2 端子之间画有电阻，3-4 端子之间为联动触点（虚线相连），其插接件面板为 A19 蓝色（4 脚）；脚2 接橙色（R）线、脚3 接 B 线，脚1/脚4 向下引出，远端未读清。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e4
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: 脚1/脚4 引出线的去向未读清
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0089
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k30
+  predicate: wired_to
+  object_id: null
+  value: ST 继电器位于启动联锁电路中，处于 A/T 与 M/T 启动允许分支的汇合区域；其线圈与触点的具体接线未逐段读清。
+  statement: ST 继电器位于启动联锁电路中，处于 A/T 与 M/T 启动允许分支的汇合区域；其线圈与触点的具体接线未逐段读清。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: ST 继电器各端子的接线未读清
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0090
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k31
+  value: null
+  statement: 发动机ECU 的 CANH 引脚（41(A)）以 B 线接入 CAN 总线，经中继线连接器（A40(A)/E41(B)、E42(A)/E43(B)/E62(G) 等）与驻车控制ECU 的 CANH 侧引脚（11(A)、25(A)）相连。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e4
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: CAN 总线逐段路由未完全追踪；驻车控制ECU 第二、三排引脚（35(B)/14(B)、26(C)/15(C)）的信号名标注未读清
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0091
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k31
+  value: null
+  statement: 发动机ECU 的 CANL 引脚（49(A)）以 W 线接入 CAN 总线，与驻车控制ECU 的 CANL 侧引脚相连（对侧具体引脚号未读清）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e4
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: 驻车控制ECU 的 CANL 引脚号未读清
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0092
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k32
+  value: null
+  statement: 发动机ECU 的 TACH 引脚（15(A)）以 B 线经中继线连接器 AE5（脚6）接到 E10 数据连接器一侧（对应其 TAC 标注引脚）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e3
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: E10 数据连接器上对应引脚的脚号未读清
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0093
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k32
+  value: null
+  statement: 发动机ECU 的 TC 引脚（27(A)）以 P 线经中继线连接器 AE5（脚12）接到 E10 数据连接器的 TC 侧引脚。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e3
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: E10 数据连接器上 TC 脚号未读清（CANH/CANL 的 6/14 可读）
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0094
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  object_id: null
+  value: 发动机ECU 的 SPD 引脚（8(A)）以 L 线经中继线连接器 AE5（脚14）向上引出，方向指向组合仪表一侧；终点未读清。
+  statement: 发动机ECU 的 SPD 引脚（8(A)）以 L 线经中继线连接器 AE5（脚14）向上引出，方向指向组合仪表一侧；终点未读清。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e3
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: SPD 信号上游（组合仪表侧）终点未读清
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0095
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k33
+  predicate: wired_to
+  object_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k31
+  value: null
+  statement: 四个车轮速度传感器（标注为速度传感器）的信号对 FL+/FL-、FR+/FR-、RL+/RL-、RR+/RR- 分别以 LG/V、P/L、R/L、B/W 线进入驻车控制ECU（连接器代号 A25(C)/A26(A)/A60(B)）的 (A)/(B)/(C) 三排引脚。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: 三排引脚 (A)/(B)/(C) 与各轮速信号的逐脚对位未读清
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0096
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k31
+  predicate: wired_to
+  object_id: null
+  value: 驻车控制ECU 的 SP1 信号以点线连至 12(B)(*2)、33(B)(*3)、23(C)(*4) 三个引脚，属随配置变化的内部连线；(*2)(*3)(*4) 注释的图例文字在本页瓦片中未找到。
+  statement: 驻车控制ECU 的 SP1 信号以点线连至 12(B)(*2)、33(B)(*3)、23(C)(*4) 三个引脚，属随配置变化的内部连线；(*2)(*3)(*4) 注释的图例文字在本页瓦片中未找到。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: '* 注释图例未找到；第二、三排引脚的信号名未读清'
+- id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0097
+  subject_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k53
+  predicate: wired_to
+  object_id: null
+  value: 10A STOP 保险丝（BAT 侧）经 8(IG) 接点以 R 线下行；其下行终点未读清。
+  statement: 10A STOP 保险丝（BAT 侧）经 8(IG) 接点以 R 线下行；其下行终点未读清。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2.0L 1AZ-FE / 2.4L 2AZ-FE'
+  counterexamples: ''
+  unknowns: R 线下行终点未读清
 - id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c01q0509:0001
   subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k01
   predicate: has_component
@@ -89134,6 +90826,441 @@ edges:
   to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k19
   predicate: connects_to
   claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c02sc:0023
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0011
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k47
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: supplies_power_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0001
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0012
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k48
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: supplies_power_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0002
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0013
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k49
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: supplies_power_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0003
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0014
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k50
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: supplies_power_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0004
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0015
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k46
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0219
+  predicate: supplies_power_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0005
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0016
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0220
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0218
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0006
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0017
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0202
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0007
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0018
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0202
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0008
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0019
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0202
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0009
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0020
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0202
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0010
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0021
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0202
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0011
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0022
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0203
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0012
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0023
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0203
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0013
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0024
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0203
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0014
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0025
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0203
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0015
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0026
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0203
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0016
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0027
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0203
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0017
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0028
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0204
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0018
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0029
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0205
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0019
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0030
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0205
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0020
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0031
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0206
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0021
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0032
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0206
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0022
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0033
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0207
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0023
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0034
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0207
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0024
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0035
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0207
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0025
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0036
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0207
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0026
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0037
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0207
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0027
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0038
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0207
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0028
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0039
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0207
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0029
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0040
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0208
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k54
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0030
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0041
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0208
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0031
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0042
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0208
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0032
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0043
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0208
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0033
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0044
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0208
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0034
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0045
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0209
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0035
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0046
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0209
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0036
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0047
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0209
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0037
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0048
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0209
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k54
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0038
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0049
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0210
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0039
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0050
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0210
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0040
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0051
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0210
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0041
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0052
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0211
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0042
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0053
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0211
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0043
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0054
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0212
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0044
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0055
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0212
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0045
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0056
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0213
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0046
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0057
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0213
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k55
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0047
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0058
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0214
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0048
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0059
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0214
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k55
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0049
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0060
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0215
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0050
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0061
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0215
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k55
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0051
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0062
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0216
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0052
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0063
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0216
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k55
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0053
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0064
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0217
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0054
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0065
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0217
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k55
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0055
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0066
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k36
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0056
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0067
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k37
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0057
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0068
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k38
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0058
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0069
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k38
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0059
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0070
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k38
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0060
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0071
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k38
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0061
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0072
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k38
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0062
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0073
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k43
+  predicate: is_grounded_at
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0063
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0074
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k43
+  predicate: is_grounded_at
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0064
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0075
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k44
+  predicate: is_grounded_at
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0065
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0076
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k44
+  predicate: is_grounded_at
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0066
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0077
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k45
+  predicate: is_grounded_at
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0067
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0078
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k45
+  predicate: is_grounded_at
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0068
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0079
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k45
+  predicate: is_grounded_at
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0069
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0080
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k45
+  predicate: is_grounded_at
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0070
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0081
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0221
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0071
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0082
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0221
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0072
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0083
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0222
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0073
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0084
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0223
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0074
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0085
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0224
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0075
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0086
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0225
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0076
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0087
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0225
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0077
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0088
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k51
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0226
+  predicate: supplies_power_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0078
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0089
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k52
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: supplies_power_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0080
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0090
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k34
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0081
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0091
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k35
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0082
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0092
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k29
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0083
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0093
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k31
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0090
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0094
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k31
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0091
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0095
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k32
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0092
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0096
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k0201
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k32
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0093
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:edg:0097
+  from_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k33
+  to_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ent:k31
+  predicate: wired_to
+  claim_id: claim:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:c03:0095
 - id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0001
   from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k01
   to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k02
@@ -102355,6 +104482,59 @@ evidence:
   source_kind: BOOK_FIGURE_DIRECT
   observation_summary: M/T 与 A/T 启动使能差异路径清晰。
   reader_model: zcode-main-session (GLM)
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e1
+  source_book_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8
+  pdf_page_index: 8
+  printed_page_label: '5'
+  section_id: c03
+  asset_id: c03-F8-1
+  locator: tiles p0008_r0c0_300dpi.png
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 该瓦片左上区支持供电树与燃油蒸发ECU的抽取——30A EFI MAIN 保险丝、EFI 与 C/OPN 继电器、12 系列接点、N17 的七个内部引脚及线色、C/OPN 触点经 GR 线与 NA1 通往燃油泵的路径、ECU 的 MPMP/EPPM/PPMP/VCPP/CPMP 与 FC/MREL/+B/+B2/#40-#20 引脚排均在此读出。
+  reader_model: glm-flash-free
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e2
+  source_book_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8
+  pdf_page_index: 8
+  printed_page_label: '5'
+  section_id: c03
+  asset_id: c03-F8-1
+  locator: tiles p0008_r0c1_300dpi.png
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 该瓦片顶部给出三行箭头图例（红=电器电源/电路供电、绿=执行器/控制信号、蓝=传感器/反馈信号），并支持加速踏板位置传感器六脚、发电机 ALT 线、正时油压电磁阀两脚、水温传感器两脚、节气门体六脚加屏蔽、10A ETCS/EFI NO.1 保险丝到 ECU 的馈电、以及 ECU 下排
+  reader_model: glm-flash-free
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e3
+  source_book_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8
+  pdf_page_index: 8
+  printed_page_label: '5'
+  section_id: c03
+  asset_id: c03-F8-1
+  locator: tiles p0008_r1c0_300dpi.png, p0008_r1c1_300dpi.png
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 这两块瓦片（配合局部放大）确定了喷油器编号与插接件的对应——C10 为 4 号、C8 为 3 号、C9 为 2 号、C7 为 1 号、C6 为清除电磁阀，以及各脚1 汇入的 W 供电母线；同时覆盖空气流量传感器五脚、C22/C15 两只加热型氧传感器、C20/C31 位置传感器、B-R 公共电源母线、10A STOP/10A IGN 保险丝、E10 数据连接器与
+    AE5 转接的读出。
+  reader_model: glm-flash-free
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e4
+  source_book_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8
+  pdf_page_index: 8
+  printed_page_label: '5'
+  section_id: c03
+  asset_id: c03-F8-1
+  locator: tiles p0008_r2c0_300dpi.png
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 该瓦片（配合六处局部放大）支持下半区抽取——ECU 下部引脚排（FANL/FANH/IGT1-4/IMI/IMO/STA/NSW/STP/ST1- 与 KNK1/EKNK/VCV1/IACA/EIA/IAC+/IAC-/PSW 及八个搭铁引脚）、四只点火线圈 IGT/IGF、钥匙发射ECU 经 AE5 的两根线、点火开关与 7.5A AM1、C30 爆震传感器、C33
+    进气控制电磁阀五脚、C17 机油压力传感器经 CA2 的 BR→B 转接、EC 搭铁经 A41(A)/A42(B) 中继线连接器到 A3、以及 A24/C24/C33/A60 插接件面板图。
+  reader_model: glm-flash-free
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e5
+  source_book_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8
+  pdf_page_index: 8
+  printed_page_label: '5'
+  section_id: c03
+  asset_id: c03-F8-1
+  locator: tiles p0008_r2c1_300dpi.png
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 该瓦片（配合三处局部放大）支持 IGSW/TACH/TC/SPD/CANL/CANH 六个引脚的线色与 AE5 转接读出、驻车控制ECU（A25(C)/A26(A)/A60(B)）的四轮速度信号输入、CANH 引脚组与 SP1 的配置变体点线、E42(A)/E43(B)/E62(G) 中继线连接器及 FE3/EE3 相关转接、图右缘「见ABS系统电路图」指引，以及
+    A26 黑色面板图。
+  reader_model: glm-flash-free
 - id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p16:e1
   source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
   pdf_page_index: 16
