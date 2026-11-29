@@ -304,23 +304,58 @@ pages:
   - book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p22:e1
   note: scanned page visual reading
 - pdf_index: 23
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_VISION
+  section_ids:
+  - c01q04b
+  assets:
+  - asset_id: c01q04b-23-1
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页面中部偏下整幅分解图
+    note: null
+  evidence_ids:
+  - book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p23:e1
+  - book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p23:e2
+  note: scanned page visual reading (markdown OCR layer + page image)
 - pdf_index: 24
-  page_status: PENDING
-  section_ids: []
+  page_status: PROCESSED_VISION
+  section_ids:
+  - c01q04b
   assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  evidence_ids:
+  - book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p24:e1
+  - book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p24:e2
+  - book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p24:e3
+  note: scanned page visual reading (markdown OCR layer + page image)
 - pdf_index: 25
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_VISION
+  section_ids:
+  - c01q04b
+  assets:
+  - asset_id: c01q04b-25-1
+    asset_kind: DIAGRAM
+    asset_status: IDENTIFIED
+    bbox: 页面上部居中
+    note: null
+  - asset_id: c01q04b-25-2
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页中部左侧（图1-17）
+    note: null
+  - asset_id: c01q04b-25-3
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页中部右侧（图1-18）
+    note: null
+  - asset_id: c01q04b-25-4
+    asset_kind: DIAGRAM
+    asset_status: IDENTIFIED
+    bbox: 页中下部居中（图1-19）
+    note: null
+  evidence_ids:
+  - book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p25:e1
+  - book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p25:e2
+  note: scanned page visual reading (markdown OCR layer + page image)
 - pdf_index: 26
   page_status: PENDING
   section_ids: []

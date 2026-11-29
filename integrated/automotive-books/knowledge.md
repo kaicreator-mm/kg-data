@@ -8229,6 +8229,120 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p22:e1.  
 - **used_for**: 图1-9示用拉器拆下转向盘的作业，图例1为拉器、2为配合记号。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p19:e5.  
+- **has_answer**: 问4问的是不可调角度转向柱怎样拆。书中的回答核心是：拆法没有统一套路，须以维修手册为准，随后给出一套典型的拆卸流程，共8个步骤（正文在第23～24页）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p23:e1.  
+- **must_follow_oem_procedure**: 不可调角度转向柱没有通用的拆卸流程：车型、转向柱形式以及变速杆布置位置都会改变具体步骤，书中要求以维修手册内生产厂家推荐的做法为准。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p23:e1.  
+- **depicts**: 图1-15以分解图画法示出不可调角度转向柱，图上用标号1～23标注其组成件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p23:e2.  
+- **labelled_as**: 图1-15图注中，标号1、5、15、18对应的部件是螺母。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p23:e2.  
+- **labelled_as**: 图1-15图注中，标号2对应的部件是转向盘。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p23:e2.  
+- **labelled_as**: 图1-15图注中，标号3对应的部件是转向柱总成。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p23:e2.  
+- **labelled_as**: 图1-15图注中，标号4对应的部件是转向柱支架。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p23:e2.  
+- **labelled_as**: 图1-15图注中，标号6对应的部件是隔音器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p23:e2.  
+- **labelled_as**: 图1-15图注中，标号7对应的部件是密封圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p23:e2.  
+- **labelled_as**: 图1-15图注中，标号8对应的是底板孔（车底板上的穿孔，属车身结构部位而非独立零件）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p23:e2.  
+- **labelled_as**: 图1-15图注中，标号9对应的部件是联轴器总成。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p23:e2.  
+- **labelled_as**: 图1-15图注中，标号10对应的部件是销。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p23:e2.  
+- **labelled_as**: 图1-15图注中，标号11对应的部件是转向器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p23:e2.  
+- **labelled_as**: 图1-15图注中，标号12对应的部件是防尘套。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p23:e2.  
+- **labelled_as**: 图1-15图注中，标号13对应的部件是凸缘盘。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p23:e2.  
+- **labelled_as**: 图1-15图注中，标号14对应的部件是螺钉。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p23:e2.  
+- **labelled_as**: 图1-15图注中，标号16对应的部件是螺柱。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p23:e2.  
+- **labelled_as**: 图1-15图注中，标号17对应的部件是垫圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p23:e2.  
+- **labelled_as**: 图1-15图注中，标号19和23对应的是垫片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p23:e2.  
+- **labelled_as**: 图1-15图注中，标号20对应的部件是固定器螺钉。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p23:e2.  
+- **labelled_as**: 图1-15图注中，标号21对应的部件是电缆槽。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p23:e2.  
+- **labelled_as**: 图1-15图注中，标号22对应的部件是搭铁板。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p23:e2.  
+- **has_step**: 拆卸的第一步是断开蓄电池负极；若车辆装有安全气囊，断电后须等待约1分钟再开始作业。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p24:e1.  
+- **has_step**: 第二步把前轮置于正前方直线行驶方位，并从点火开关上取下钥匙，使转向柱处于锁止状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p24:e1.  
+- **has_step**: 第三步卸下转向柱下方的护盖；有需要时，还要把下装饰板一并拆掉。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p24:e1.  
+- **has_step**: 第四步把接在转向柱上的全部线束插接件拔开。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p24:e1.  
+- **has_step**: 第五步针对变速杆布置在转向柱上的车型：在转向柱的下端把变速链节拆开。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p24:e1.  
+- **has_step**: 第六步把下万向节等联轴节处的紧固螺栓拆掉。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p24:e1.  
+- **has_step**: 第七步卸开转向柱与仪表板之间的连接螺栓。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p24:e1.  
+- **has_step**: 第八步把转向柱小心地从车上取出来，操作中要注意别碰伤装饰件及漆面。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p24:e1.  
+- **has_answer**: 问5问的是不可调角度转向柱的装复方法。书中回答为一套典型安装流程，共8个步骤，要点是按正确位置装复并分两处拧至规定力矩，最后路试验证。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p24:e2.  
+- **has_step**: 安装第一步：先把转向柱放回仪表板下方位置，然后把转向轴插进下万向节里。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p24:e2.  
+- **has_step**: 安装第二步：装上转向柱与仪表板之间的安装螺钉，注意确认转向柱处于正确安装位置，再把螺栓拧到规定力矩。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p24:e2.  
+- **has_step**: 安装第三步：装复下部万向节与联轴器的紧固螺栓，同样要拧到规定力矩。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p24:e2.  
+- **has_step**: 安装第四步：转向柱带变速杆的车型，要把变速链节重新连接好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p24:e2.  
+- **has_step**: 安装第五步：把全部电线插接件按对应关系逐一接回。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p24:e2.  
+- **has_step**: 安装第六步：把转向柱的护盖和下装饰板装回去。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p24:e2.  
+- **has_step**: 安装第七步：把蓄电池负极线重新接好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p24:e2.  
+- **has_step**: 安装第八步：开车路试，检查转向柱工作是否正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p24:e2.  
+- **has_answer**: 问6问的是可坍塌式转向柱的检查方法。书中回答是按维修手册规定执行的一套典型检测步骤（跨第24～25页，共5步），前提是理解该柱须碰撞时能坍塌、平时不误坍塌的功能要求。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p24:e3.  
+- **design_requirement**: 可坍塌式转向柱的功能设计要求：在紧急碰撞工况下柱身要能够坍塌，而正常行驶条件下不允许发生误坍塌。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p24:e3.  
+- **inspection_per_manual**: 这类转向柱的设计因汽车类型不同而有差别，书中要求其检测步骤照维修手册的规定执行。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p24:e3.  
+- **has_step**: 检测第一步：量取支架卡座与卡座槽间的间隙，目的是确保转向柱可以在支架内滑动；若发现配合过紧，要更换支架（参照图1-16）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p24:e3.  
+- **has_step**: 检测第二步：查看螺栓与支架之间是否存在接触；若两者接触，紧急工况下转向柱上的注塑销会不容易折断。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p24:e3.  
+- **has_step**: 检测第三步前半段：查看转向柱套管侧面开口处的注塑销有没有被剪断（参照图1-17、图1-18）；注塑销剪断即说明该转向柱已经坍塌。本步的测量内容续接第25页。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p24:e3.  
+- **has_step**: 检测第三步的续文：从轴承总成的端部量到转向柱上部套管的下缘，这段距离记为d（参照图1-19）；若该距离达不到生产厂家规定值，要换装新套管。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p25:e1.  
+- **depicts**: 图1-16画出转向柱支架上的卡座形状（图注为「转向柱支架卡座」），图上无编号引注。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p25:e2.  
+- **depicts**: 图1-17示出可坍塌式转向柱套管中注塑销所在部位，用于步骤③的剪断目视检查。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p25:e2.  
+- **labelled_as**: 图1-17图注中，标号1对应的是注塑销检视孔。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p25:e2.  
+- **labelled_as**: 图1-17图注中，标号2对应的是转向柱细套管。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p25:e2.  
+- **labelled_as**: 图1-17图注中，标号3对应的是转向柱粗套管。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p25:e2.  
+- **depicts**: 图1-18示出可坍塌式转向柱下部注塑销所在部位，同样用于注塑销剪断检查。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p25:e2.  
+- **labelled_as**: 图1-18图注中，标号1对应的是注塑销检视孔。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p25:e2.  
+- **labelled_as**: 图1-18图注中，标号2对应的是转向柱细套管。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p25:e2.  
+- **labelled_as**: 图1-18图注中，标号3对应的是转向柱粗套管。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p25:e2.  
+- **has_step**: 检测第四步：目视查看变速套管上的注塑销有无剪断；若有剪断，用专用修理设备修理，或更换套管。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p25:e1.  
+- **has_step**: 检测第五步：先拆下连接转向柱与转向器的中间轴，再把千分表测杆抵在转向柱下端并转动转向盘；跳动量若超出生产厂家规定的范围，说明转向轴已弯曲，应予更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p25:e1.  
 - **has_variant**: 三轴驱动的越野汽车中，中、后桥的驱动形式之一是贯通式  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e1.  
 - **has_variant**: 三轴驱动的越野汽车中，中、后桥的驱动形式之一是非贯通式  
