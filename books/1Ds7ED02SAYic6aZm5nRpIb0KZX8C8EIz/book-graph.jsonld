@@ -35,7 +35,7 @@
     {
       "@id": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
       "@type": "auto:KnowledgeGraph",
-      "canonicalJson": "{\"book_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz\",\"coverage_summary\":{\"assets_processed\":12,\"assets_total\":12,\"pages_blocked\":261,\"pages_processed\":16,\"pages_total\":277,\"sections_closed\":1,\"sections_total\":1},\"generation_receipt\":{\"chapters\":[\"c01s1s2\"],\"extractors\":[\"glm-flash-free\"],\"generated_utc\":\"2026-11-26T20:56:45+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"2e2de021fe58262d6dbbd528c9ff1dda4b51aa99a5472545111c73933e51bcf0\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":1,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":31,\"id\":\"c01s1s2\",\"label\":\"第一章 发动机总体构造和工作原理 第一、二节\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":21}],\"source\":{\"drive_file_id\":\"1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz\",\"edition\":null,\"isbn\":null,\"pdf_page_count\":277,\"publication_year\":2006,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"2e2de021fe58262d6dbbd528c9ff1dda4b51aa99a5472545111c73933e51bcf0\",\"title\":\"汽车拖拉机学（第1册 发动机构造与理论）\"}}",
+      "canonicalJson": "{\"book_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz\",\"coverage_summary\":{\"assets_processed\":12,\"assets_total\":12,\"pages_blocked\":261,\"pages_processed\":16,\"pages_total\":277,\"sections_closed\":1,\"sections_total\":1},\"generation_receipt\":{\"chapters\":[\"c01s1s2\"],\"extractors\":[\"glm-flash-free\"],\"generated_utc\":\"2026-11-29T20:50:20+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"2e2de021fe58262d6dbbd528c9ff1dda4b51aa99a5472545111c73933e51bcf0\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":1,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":31,\"id\":\"c01s1s2\",\"label\":\"第一章 发动机总体构造和工作原理 第一、二节\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":21}],\"source\":{\"drive_file_id\":\"1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz\",\"edition\":null,\"isbn\":null,\"pdf_page_count\":277,\"publication_year\":2006,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"2e2de021fe58262d6dbbd528c9ff1dda4b51aa99a5472545111c73933e51bcf0\",\"title\":\"汽车拖拉机学（第1册 发动机构造与理论）\"}}",
       "ontologyVersion": "automotive-books-kg-ontology-1.0",
       "reviewStatus": "GENERATED_REVIEW_PENDING",
       "schemaVersion": "1.0.0"
@@ -569,7 +569,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0021:e01\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0001\",\"pdf_pages\":[21],\"predicate\":\"is_defined_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"发动机是汽车拖拉机的动力源；凡是能使某种形式的能量转变成机械能的机器都可称为发动机，例如热力发动机、水力发动机和风力发动机等。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k01\",\"value\":\"凡是能使某种形式的能量转变成机械能的机器都称为发动机，如热力发动机、水力发动机和风力发动机等\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0021:e01\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0001\",\"pdf_pages\":[21],\"predicate\":\"is_defined_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"汽车拖拉机靠发动机提供动力；任何能够把某种形式的能量转化为机械能的机器，都可以叫作发动机，热力发动机、水力发动机、风力发动机等都是例子。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k01\",\"value\":\"凡是能使某种形式的能量转变成机械能的机器都称为发动机，如热力发动机、水力发动机和风力发动机等\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -579,7 +579,7 @@
       "predicate": "is_defined_as",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "发动机是汽车拖拉机的动力源；凡是能使某种形式的能量转变成机械能的机器都可称为发动机，例如热力发动机、水力发动机和风力发动机等。",
+      "statement": "汽车拖拉机靠发动机提供动力；任何能够把某种形式的能量转化为机械能的机器，都可以叫作发动机，热力发动机、水力发动机、风力发动机等都是例子。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k01",
       "unknowns": [],
@@ -594,7 +594,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0021:e01\",\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0021:e02\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0002\",\"pdf_pages\":[21],\"predicate\":\"is_defined_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"热力发动机是指将燃料燃烧所产生的热能转变成机械能的机器。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k02\",\"value\":\"将燃料燃烧所产生的热能转变成机械能的机器\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0021:e01\",\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0021:e02\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0002\",\"pdf_pages\":[21],\"predicate\":\"is_defined_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"所谓热力发动机，就是把燃料燃烧时放出的热能转换为机械能的那类机器。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k02\",\"value\":\"将燃料燃烧所产生的热能转变成机械能的机器\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -605,7 +605,7 @@
       "predicate": "is_defined_as",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "热力发动机是指将燃料燃烧所产生的热能转变成机械能的机器。",
+      "statement": "所谓热力发动机，就是把燃料燃烧时放出的热能转换为机械能的那类机器。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k02",
       "unknowns": [],
@@ -749,7 +749,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0021:e03\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0008\",\"object_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k03\",\"pdf_pages\":[21],\"predicate\":\"advantage_over\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"与外燃机比较，内燃机热效率高、功率范围广、结构紧凑、质量轻、体积小、使用操作方便、运行安全。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k04\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0021:e03\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0008\",\"object_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k03\",\"pdf_pages\":[21],\"predicate\":\"advantage_over\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"内燃机同外燃机相比，运行安全，使用操作方便，体积小、质量轻、结构紧凑，功率范围广，而且热效率高。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k04\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -760,7 +760,7 @@
       "predicate": "advantage_over",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "与外燃机比较，内燃机热效率高、功率范围广、结构紧凑、质量轻、体积小、使用操作方便、运行安全。",
+      "statement": "内燃机同外燃机相比，运行安全，使用操作方便，体积小、质量轻、结构紧凑，功率范围广，而且热效率高。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k04",
       "unknowns": []
@@ -774,7 +774,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0021:e04\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0009\",\"pdf_pages\":[21],\"predicate\":\"classification_overview\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"内燃机的结构形式很多，往复活塞式内燃机在汽车、拖拉机上应用最为广泛，根据其不同特征可进行分类。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k04\",\"value\":\"结构形式很多，往复活塞式内燃机在汽车、拖拉机上应用最为广泛，可根据不同特征进行分类\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0021:e04\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0009\",\"pdf_pages\":[21],\"predicate\":\"classification_overview\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"内燃机有多种多样的结构形式，其中在汽车和拖拉机上用得最多的是往复活塞式内燃机，它可以按照不同的特征来分类。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k04\",\"value\":\"内燃机结构形式繁多；其中汽车、拖拉机上使用最普遍的是往复活塞式内燃机，可按不同特征加以分类\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -784,11 +784,11 @@
       "predicate": "classification_overview",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "内燃机的结构形式很多，往复活塞式内燃机在汽车、拖拉机上应用最为广泛，根据其不同特征可进行分类。",
+      "statement": "内燃机有多种多样的结构形式，其中在汽车和拖拉机上用得最多的是往复活塞式内燃机，它可以按照不同的特征来分类。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k04",
       "unknowns": [],
-      "value": "结构形式很多，往复活塞式内燃机在汽车、拖拉机上应用最为广泛，可根据不同特征进行分类"
+      "value": "内燃机结构形式繁多；其中汽车、拖拉机上使用最普遍的是往复活塞式内燃机，可按不同特征加以分类"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0010",
@@ -826,7 +826,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"conditions\":[\"按所用燃料分类\"],\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0021:e05\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0011\",\"object_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k06\",\"pdf_pages\":[21],\"predicate\":\"has_type\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"按所用燃料分类，内燃机分为气体燃料内燃机（天然气内燃机、液化石油气内燃机等）——其二为气体燃料内燃机。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k04\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"conditions\":[\"按所用燃料分类\"],\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0021:e05\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0011\",\"object_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k06\",\"pdf_pages\":[21],\"predicate\":\"has_type\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"内燃机按所用燃料来分类时，其中第二类是气体燃料内燃机（如天然气内燃机、液化石油气内燃机等）。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k04\"}",
       "conditions": [
         "按所用燃料分类"
       ],
@@ -839,7 +839,7 @@
       "predicate": "has_type",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "按所用燃料分类，内燃机分为气体燃料内燃机（天然气内燃机、液化石油气内燃机等）——其二为气体燃料内燃机。",
+      "statement": "内燃机按所用燃料来分类时，其中第二类是气体燃料内燃机（如天然气内燃机、液化石油气内燃机等）。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k04",
       "unknowns": []
@@ -907,7 +907,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0021:e06\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0014\",\"pdf_pages\":[21],\"predicate\":\"ignition_mechanism\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"在同样环境条件下柴油的自燃温度比汽油低，所以压燃式内燃机一般通过喷油泵和喷油器将柴油直接喷入汽缸内，并与汽缸内压缩空气均匀混合后使其在高温下自燃。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k07\",\"value\":\"同样环境条件下柴油自燃温度比汽油低，故一般通过喷油泵和喷油器将柴油直接喷入汽缸内，与缸内压缩空气均匀混合后在高温下自燃\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0021:e06\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0014\",\"pdf_pages\":[21],\"predicate\":\"ignition_mechanism\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"在同样环境条件下柴油的自燃温度比汽油低，所以压燃式内燃机一般通过喷油泵和喷油器将柴油直接喷入汽缸内，并与汽缸内压缩空气均匀混合后使其在高温下自燃。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k07\",\"value\":\"在相同的环境条件下，柴油的自燃温度低于汽油；所以通常借助喷油泵和喷油器把柴油直接喷进气缸，让它同缸内压缩空气均匀混合，然后在高温下自行着火\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -921,7 +921,7 @@
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k07",
       "unknowns": [],
-      "value": "同样环境条件下柴油自燃温度比汽油低，故一般通过喷油泵和喷油器将柴油直接喷入汽缸内，与缸内压缩空气均匀混合后在高温下自燃"
+      "value": "在相同的环境条件下，柴油的自燃温度低于汽油；所以通常借助喷油泵和喷油器把柴油直接喷进气缸，让它同缸内压缩空气均匀混合，然后在高温下自行着火"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0015",
@@ -932,7 +932,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0021:e06\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0015\",\"pdf_pages\":[21],\"predicate\":\"ignition_mechanism\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"汽油的自燃温度比柴油高，所以点燃式内燃机通常利用火花塞发出的电火花强制点燃汽油，使其着火燃烧。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k08\",\"value\":\"汽油自燃温度比柴油高，通常利用火花塞发出的电火花强制点燃汽油使其着火燃烧\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0021:e06\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0015\",\"pdf_pages\":[21],\"predicate\":\"ignition_mechanism\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"由于汽油自燃温度较柴油为高，点燃式内燃机一般要靠火花塞产生的电火花去强制点着汽油，使它着火燃烧。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k08\",\"value\":\"汽油自燃温度比柴油高，通常利用火花塞发出的电火花强制点燃汽油使其着火燃烧\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -942,7 +942,7 @@
       "predicate": "ignition_mechanism",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "汽油的自燃温度比柴油高，所以点燃式内燃机通常利用火花塞发出的电火花强制点燃汽油，使其着火燃烧。",
+      "statement": "由于汽油自燃温度较柴油为高，点燃式内燃机一般要靠火花塞产生的电火花去强制点着汽油，使它着火燃烧。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k08",
       "unknowns": [],
@@ -1011,7 +1011,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0021:e07\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0018\",\"pdf_pages\":[21],\"predicate\":\"consists_of\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"内燃机每一次将热能转变为机械能，都必须经过吸入空气、压缩空气并喷入燃料、使混合后的可燃气等着火燃烧而膨胀作功、最后排出废气的一系列连续过程，即完成一个工作循环。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k43\",\"value\":\"吸入空气→压缩空气并喷入燃料使混合后的可燃气等着火燃烧而膨胀作功→排出废气的一系列连续过程\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0021:e07\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0018\",\"pdf_pages\":[21],\"predicate\":\"consists_of\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"内燃机每把热能转化一次机械能，都要依次经历下列连续过程：先把空气吸入，再把空气压缩并喷入燃料，接着让混合好的可燃气等着火燃烧、膨胀作功，最后把废气排出；这一整套过程就是一个工作循环。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k43\",\"value\":\"吸入空气→压缩空气并喷入燃料使混合后的可燃气等着火燃烧而膨胀作功→排出废气的一系列连续过程\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -1021,7 +1021,7 @@
       "predicate": "consists_of",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "内燃机每一次将热能转变为机械能，都必须经过吸入空气、压缩空气并喷入燃料、使混合后的可燃气等着火燃烧而膨胀作功、最后排出废气的一系列连续过程，即完成一个工作循环。",
+      "statement": "内燃机每把热能转化一次机械能，都要依次经历下列连续过程：先把空气吸入，再把空气压缩并喷入燃料，接着让混合好的可燃气等着火燃烧、膨胀作功，最后把废气排出；这一整套过程就是一个工作循环。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k43",
       "unknowns": [],
@@ -1273,7 +1273,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0022:e03\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0028\",\"pdf_pages\":[22],\"predicate\":\"overall_structure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"内燃机是由多个机构和系统组成的复杂机器，即使同一类型其具体构造也多种多样；但就总体而言，主要由曲柄连杆机构、配气机构、燃料供给系统、润滑系统、冷却系统、点火系统、启动系统等组成。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k04\",\"value\":\"主要由曲柄连杆机构、配气机构、燃料供给系统、润滑系统、冷却系统、点火系统、启动系统等组成（多个机构和系统组成的复杂机器）\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0022:e03\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0028\",\"pdf_pages\":[22],\"predicate\":\"overall_structure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"内燃机是一种由若干机构和系统构成的复杂机器，即便是同一类型，具体构造也各不相同；但从总体上看，其组成主要有冷却系统、润滑系统、点火系统、启动系统、燃料供给系统，以及配气机构和曲柄连杆机构等。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k04\",\"value\":\"主要组成部分为点火系统、启动系统、冷却系统、润滑系统、燃料供给系统以及配气机构、曲柄连杆机构等（它是由多个机构和系统构成的复杂机器）\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -1283,11 +1283,11 @@
       "predicate": "overall_structure",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "内燃机是由多个机构和系统组成的复杂机器，即使同一类型其具体构造也多种多样；但就总体而言，主要由曲柄连杆机构、配气机构、燃料供给系统、润滑系统、冷却系统、点火系统、启动系统等组成。",
+      "statement": "内燃机是一种由若干机构和系统构成的复杂机器，即便是同一类型，具体构造也各不相同；但从总体上看，其组成主要有冷却系统、润滑系统、点火系统、启动系统、燃料供给系统，以及配气机构和曲柄连杆机构等。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k04",
       "unknowns": [],
-      "value": "主要由曲柄连杆机构、配气机构、燃料供给系统、润滑系统、冷却系统、点火系统、启动系统等组成（多个机构和系统组成的复杂机器）"
+      "value": "主要组成部分为点火系统、启动系统、冷却系统、润滑系统、燃料供给系统以及配气机构、曲柄连杆机构等（它是由多个机构和系统构成的复杂机器）"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0029",
@@ -1323,7 +1323,7 @@
         "note": null
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":\"黄河（JN1181C13 型汽车）\",\"model\":\"6135Q 型柴油机\",\"note\":null},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0022:e04\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0030\",\"pdf_pages\":[22],\"predicate\":\"product_attributes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"图1-1所示为黄河JN1181C13型汽车用6135Q型立式6缸四行程压燃式水冷柴油机。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k48\",\"value\":\"立式、6缸、四行程、压燃式、水冷柴油机，装用于黄河JN1181C13型汽车\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":\"黄河（JN1181C13 型汽车）\",\"model\":\"6135Q 型柴油机\",\"note\":null},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0022:e04\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0030\",\"pdf_pages\":[22],\"predicate\":\"product_attributes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"图1-1 画出的是一台柴油机：黄河JN1181C13型汽车所用的6135Q型发动机，立式、6缸、四行程、压燃式、水冷。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k48\",\"value\":\"立式、6缸、四行程、压燃式、水冷柴油机，装用于黄河JN1181C13型汽车\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -1333,7 +1333,7 @@
       "predicate": "product_attributes",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "图1-1所示为黄河JN1181C13型汽车用6135Q型立式6缸四行程压燃式水冷柴油机。",
+      "statement": "图1-1 画出的是一台柴油机：黄河JN1181C13型汽车所用的6135Q型发动机，立式、6缸、四行程、压燃式、水冷。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k48",
       "unknowns": [],
@@ -1374,7 +1374,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0022:e06\",\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0023:e01\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0032\",\"object_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k26\",\"pdf_pages\":[22,23],\"predicate\":\"comprises\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"曲柄连杆机构主要由活塞组、连杆组、曲轴飞轮组等组成——组成包含活塞组。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k19\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0022:e06\",\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0023:e01\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0032\",\"object_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k26\",\"pdf_pages\":[22,23],\"predicate\":\"comprises\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"曲柄连杆机构的主要组成部分是曲轴飞轮组、连杆组和活塞组等；本条指其中的活塞组。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k19\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -1386,7 +1386,7 @@
       "predicate": "comprises",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "曲柄连杆机构主要由活塞组、连杆组、曲轴飞轮组等组成——组成包含活塞组。",
+      "statement": "曲柄连杆机构的主要组成部分是曲轴飞轮组、连杆组和活塞组等；本条指其中的活塞组。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k19",
       "unknowns": []
@@ -1400,7 +1400,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0022:e06\",\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0023:e01\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0033\",\"object_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k27\",\"pdf_pages\":[22,23],\"predicate\":\"comprises\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"曲柄连杆机构主要由活塞组、连杆组、曲轴飞轮组等组成——组成包含连杆组。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k19\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0022:e06\",\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0023:e01\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0033\",\"object_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k27\",\"pdf_pages\":[22,23],\"predicate\":\"comprises\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"活塞组、连杆组以及曲轴飞轮组等构成了曲柄连杆机构的主体；本条指其中的连杆组。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k19\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -1412,7 +1412,7 @@
       "predicate": "comprises",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "曲柄连杆机构主要由活塞组、连杆组、曲轴飞轮组等组成——组成包含连杆组。",
+      "statement": "活塞组、连杆组以及曲轴飞轮组等构成了曲柄连杆机构的主体；本条指其中的连杆组。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k19",
       "unknowns": []
@@ -1426,7 +1426,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0022:e06\",\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0023:e01\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0034\",\"object_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k28\",\"pdf_pages\":[22,23],\"predicate\":\"comprises\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"曲柄连杆机构主要由活塞组、连杆组、曲轴飞轮组等组成——组成包含曲轴飞轮组。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k19\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0022:e06\",\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0023:e01\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0034\",\"object_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k28\",\"pdf_pages\":[22,23],\"predicate\":\"comprises\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"曲柄连杆机构主要由曲轴飞轮组、连杆组、活塞组等构成；本条指其中的曲轴飞轮组。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k19\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -1438,7 +1438,7 @@
       "predicate": "comprises",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "曲柄连杆机构主要由活塞组、连杆组、曲轴飞轮组等组成——组成包含曲轴飞轮组。",
+      "statement": "曲柄连杆机构主要由曲轴飞轮组、连杆组、活塞组等构成；本条指其中的曲轴飞轮组。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k19",
       "unknowns": []
@@ -1452,7 +1452,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0022:e06\",\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0023:e01\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0035\",\"pdf_pages\":[22,23],\"predicate\":\"core_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"曲柄连杆机构是柴油机运动和动力传递的核心，即在完成一个工作循环的过程中，通过连杆实现活塞在汽缸中的往复运动与曲轴旋转运动的有机联系，将活塞的推力转变为曲轴的转矩，达到动力输出的最终目的。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k19\",\"value\":\"柴油机运动和动力传递的核心：完成一个工作循环过程中通过连杆实现活塞往复运动与曲轴旋转运动的有机联系，将活塞推力转变为曲轴转矩，达到动力输出的最终目的\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0022:e06\",\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0023:e01\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0035\",\"pdf_pages\":[22,23],\"predicate\":\"core_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"在柴油机中，运动和动力的传递以曲柄连杆机构为核心：每完成一个工作循环，都要靠连杆把活塞在气缸内的往复运动同曲轴的旋转运动联系起来，把活塞的推力转换成曲轴上的转矩，最终实现动力输出。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k19\",\"value\":\"柴油机运动和动力传递的核心：完成一个工作循环过程中通过连杆实现活塞往复运动与曲轴旋转运动的有机联系，将活塞推力转变为曲轴转矩，达到动力输出的最终目的\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -1463,7 +1463,7 @@
       "predicate": "core_function",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "曲柄连杆机构是柴油机运动和动力传递的核心，即在完成一个工作循环的过程中，通过连杆实现活塞在汽缸中的往复运动与曲轴旋转运动的有机联系，将活塞的推力转变为曲轴的转矩，达到动力输出的最终目的。",
+      "statement": "在柴油机中，运动和动力的传递以曲柄连杆机构为核心：每完成一个工作循环，都要靠连杆把活塞在气缸内的往复运动同曲轴的旋转运动联系起来，把活塞的推力转换成曲轴上的转矩，最终实现动力输出。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k19",
       "unknowns": [],
@@ -1478,7 +1478,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0023:e01\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0036\",\"pdf_pages\":[23],\"predicate\":\"supporting_members\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"与曲柄连杆机构直接相关的机体、汽缸套、汽缸盖和油底壳等构件，还是整台柴油机所有机构和系统的支承。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k19\",\"value\":\"与曲柄连杆机构直接相关的机体、汽缸套、汽缸盖和油底壳等构件，是整台柴油机所有机构和系统的支承\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0023:e01\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0036\",\"pdf_pages\":[23],\"predicate\":\"supporting_members\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"机体、汽缸套、汽缸盖以及油底壳这些与曲柄连杆机构直接相关的构件，同时还充当整台柴油机全部机构和系统的支承。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k19\",\"value\":\"机体、汽缸套、汽缸盖、油底壳等构件同曲柄连杆机构直接相关，它们也是支承整台柴油机全部机构和系统的构件\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -1488,11 +1488,11 @@
       "predicate": "supporting_members",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "与曲柄连杆机构直接相关的机体、汽缸套、汽缸盖和油底壳等构件，还是整台柴油机所有机构和系统的支承。",
+      "statement": "机体、汽缸套、汽缸盖以及油底壳这些与曲柄连杆机构直接相关的构件，同时还充当整台柴油机全部机构和系统的支承。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k19",
       "unknowns": [],
-      "value": "与曲柄连杆机构直接相关的机体、汽缸套、汽缸盖和油底壳等构件，是整台柴油机所有机构和系统的支承"
+      "value": "机体、汽缸套、汽缸盖、油底壳等构件同曲柄连杆机构直接相关，它们也是支承整台柴油机全部机构和系统的构件"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0037",
@@ -1529,7 +1529,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0023:e02\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0038\",\"object_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k29\",\"pdf_pages\":[23],\"predicate\":\"comprises\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"配气机构主要由气门组、气门传动组和气门驱动组等组成——组成包含气门组。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k20\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0023:e02\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0038\",\"object_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k29\",\"pdf_pages\":[23],\"predicate\":\"comprises\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"配气机构的主要组成部分有气门驱动组、气门传动组和气门组等；本条指其中的气门组。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k20\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -1540,7 +1540,7 @@
       "predicate": "comprises",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "配气机构主要由气门组、气门传动组和气门驱动组等组成——组成包含气门组。",
+      "statement": "配气机构的主要组成部分有气门驱动组、气门传动组和气门组等；本条指其中的气门组。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k20",
       "unknowns": []
@@ -1554,7 +1554,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0023:e02\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0039\",\"object_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k30\",\"pdf_pages\":[23],\"predicate\":\"comprises\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"配气机构主要由气门组、气门传动组和气门驱动组等组成——组成包含气门传动组。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k20\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0023:e02\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0039\",\"object_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k30\",\"pdf_pages\":[23],\"predicate\":\"comprises\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"气门组、气门传动组以及气门驱动组等是配气机构的主要组成部分；本条指其中的气门传动组。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k20\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -1565,7 +1565,7 @@
       "predicate": "comprises",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "配气机构主要由气门组、气门传动组和气门驱动组等组成——组成包含气门传动组。",
+      "statement": "气门组、气门传动组以及气门驱动组等是配气机构的主要组成部分；本条指其中的气门传动组。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k20",
       "unknowns": []
@@ -1579,7 +1579,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0023:e02\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0040\",\"object_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k31\",\"pdf_pages\":[23],\"predicate\":\"comprises\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"配气机构主要由气门组、气门传动组和气门驱动组等组成——组成包含气门驱动组。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k20\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0023:e02\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0040\",\"object_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k31\",\"pdf_pages\":[23],\"predicate\":\"comprises\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"配气机构主要由气门驱动组、气门传动组、气门组等构成；本条指其中的气门驱动组。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k20\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -1590,7 +1590,7 @@
       "predicate": "comprises",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "配气机构主要由气门组、气门传动组和气门驱动组等组成——组成包含气门驱动组。",
+      "statement": "配气机构主要由气门驱动组、气门传动组、气门组等构成；本条指其中的气门驱动组。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k20",
       "unknowns": []
@@ -1629,7 +1629,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0023:e02\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0042\",\"pdf_pages\":[23],\"predicate\":\"associated_parts\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"与配气机构直接相关的还有设置在汽缸盖内的进气道和排气道及与它们联接的进气歧管和排气歧管、空气滤清器和消声灭火器等构件；增压式柴油机还专门设置了利用废气带动涡轮的增压器。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k20\",\"value\":\"汽缸盖内的进气道和排气道及联接的进气歧管和排气歧管、空气滤清器和消声灭火器等构件；增压式柴油机还专门设置利用废气带动涡轮的增压器\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0023:e02\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0042\",\"pdf_pages\":[23],\"predicate\":\"associated_parts\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"除配气机构本身外，与之直接相关的构件还有：位于气缸盖内的进气道、排气道，同它们相连接的进气歧管、排气歧管，以及空气滤清器和消声灭火器等；对于增压式柴油机，另外还专门装有借助废气来驱动涡轮的增压器。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k20\",\"value\":\"汽缸盖内的进气道和排气道及联接的进气歧管和排气歧管、空气滤清器和消声灭火器等构件；增压式柴油机还专门设置利用废气带动涡轮的增压器\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -1639,7 +1639,7 @@
       "predicate": "associated_parts",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "与配气机构直接相关的还有设置在汽缸盖内的进气道和排气道及与它们联接的进气歧管和排气歧管、空气滤清器和消声灭火器等构件；增压式柴油机还专门设置了利用废气带动涡轮的增压器。",
+      "statement": "除配气机构本身外，与之直接相关的构件还有：位于气缸盖内的进气道、排气道，同它们相连接的进气歧管、排气歧管，以及空气滤清器和消声灭火器等；对于增压式柴油机，另外还专门装有借助废气来驱动涡轮的增压器。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k20",
       "unknowns": [],
@@ -1680,7 +1680,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0023:e03\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0044\",\"pdf_pages\":[23],\"predicate\":\"diesel_composition\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"柴油机燃料供给系统主要有低压油路和高压油路两部分：低压油路依次由燃油箱、柴油滤清器、输油泵和低压油管等组成；高压油路依次由喷油泵、高压油管和喷油器等组成。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k21\",\"value\":\"低压油路（燃油箱→柴油滤清器→输油泵→低压油管）+高压油路（喷油泵→高压油管→喷油器）两部分\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0023:e03\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0044\",\"pdf_pages\":[23],\"predicate\":\"diesel_composition\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"柴油机的燃料供给系统分成低压油路和高压油路两大组成部分。低压油路按顺序包括燃油箱、柴油滤清器、输油泵以及低压油管等；高压油路则依次包括喷油泵、高压油管和喷油器等。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k21\",\"value\":\"低压油路（燃油箱→柴油滤清器→输油泵→低压油管）+高压油路（喷油泵→高压油管→喷油器）两部分\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -1690,7 +1690,7 @@
       "predicate": "diesel_composition",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "柴油机燃料供给系统主要有低压油路和高压油路两部分：低压油路依次由燃油箱、柴油滤清器、输油泵和低压油管等组成；高压油路依次由喷油泵、高压油管和喷油器等组成。",
+      "statement": "柴油机的燃料供给系统分成低压油路和高压油路两大组成部分。低压油路按顺序包括燃油箱、柴油滤清器、输油泵以及低压油管等；高压油路则依次包括喷油泵、高压油管和喷油器等。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k21",
       "unknowns": [],
@@ -1705,7 +1705,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0023:e03\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0045\",\"pdf_pages\":[23],\"predicate\":\"function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"燃料供给系统根据柴油机工作循环的需要和工作负荷的变化，将清洁的高压柴油适时适量地供给喷油器；喷油器又使柴油以雾状喷入燃烧室，继而与汽缸内的压缩空气得以混合并燃烧。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k21\",\"value\":\"根据工作循环需要和工作负荷变化，将清洁的高压柴油适时适量供给喷油器；喷油器使柴油以雾状喷入燃烧室，与汽缸内压缩空气混合并燃烧\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0023:e03\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0045\",\"pdf_pages\":[23],\"predicate\":\"function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"燃料供给系统按照柴油机工作循环的需要以及工作负荷的变化，把清洁的高压柴油在恰当的时间、以恰当的数量送给喷油器；喷油器再让柴油呈雾状喷进燃烧室，随后与气缸内的压缩空气混合并燃烧。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k21\",\"value\":\"根据工作循环需要和工作负荷变化，将清洁的高压柴油适时适量供给喷油器；喷油器使柴油以雾状喷入燃烧室，与汽缸内压缩空气混合并燃烧\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -1715,7 +1715,7 @@
       "predicate": "function",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "燃料供给系统根据柴油机工作循环的需要和工作负荷的变化，将清洁的高压柴油适时适量地供给喷油器；喷油器又使柴油以雾状喷入燃烧室，继而与汽缸内的压缩空气得以混合并燃烧。",
+      "statement": "燃料供给系统按照柴油机工作循环的需要以及工作负荷的变化，把清洁的高压柴油在恰当的时间、以恰当的数量送给喷油器；喷油器再让柴油呈雾状喷进燃烧室，随后与气缸内的压缩空气混合并燃烧。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k21",
       "unknowns": [],
@@ -1756,7 +1756,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0023:e04\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0047\",\"pdf_pages\":[23],\"predicate\":\"composition_and_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"润滑系统一般由机油泵、机油滤清器、限压阀、润滑油道、机油冷却器和油底壳等组成；其功用是将润滑油压送到相对运动零件的摩擦表面，达到减少摩擦阻力、减轻零件磨损、清洗运动零件表面磨屑和冷却、减振、防锈、密封等综合效果。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k22\",\"value\":\"一般由机油泵、机油滤清器、限压阀、润滑油道、机油冷却器和油底壳等组成；功用是将润滑油压送到相对运动零件的摩擦表面，达到减少摩擦阻力、减轻零件磨损、清洗运动零件表面磨屑和冷却、减振、防锈、密封等综合效果\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0023:e04\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0047\",\"pdf_pages\":[23],\"predicate\":\"composition_and_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"润滑系统通常包含油底壳、机油冷却器、润滑油道、限压阀、机油滤清器和机油泵等部件；它的作用是把润滑油压送到彼此相对运动的零件摩擦表面上，从而收到多方面的综合效果：减小摩擦阻力、减轻零件磨损、清掉运动零件表面的磨屑，以及冷却、减振、防锈和密封。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k22\",\"value\":\"一般的组成部分包括油底壳、机油冷却器、润滑油道、限压阀、机油滤清器和机油泵等；其作用是把润滑油压送到相对运动零件的摩擦表面上，取得多方面的综合效果，即减小摩擦阻力、减轻零件磨损、清除运动零件表面磨屑，以及冷却、减振、防锈、密封\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -1766,11 +1766,11 @@
       "predicate": "composition_and_function",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "润滑系统一般由机油泵、机油滤清器、限压阀、润滑油道、机油冷却器和油底壳等组成；其功用是将润滑油压送到相对运动零件的摩擦表面，达到减少摩擦阻力、减轻零件磨损、清洗运动零件表面磨屑和冷却、减振、防锈、密封等综合效果。",
+      "statement": "润滑系统通常包含油底壳、机油冷却器、润滑油道、限压阀、机油滤清器和机油泵等部件；它的作用是把润滑油压送到彼此相对运动的零件摩擦表面上，从而收到多方面的综合效果：减小摩擦阻力、减轻零件磨损、清掉运动零件表面的磨屑，以及冷却、减振、防锈和密封。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k22",
       "unknowns": [],
-      "value": "一般由机油泵、机油滤清器、限压阀、润滑油道、机油冷却器和油底壳等组成；功用是将润滑油压送到相对运动零件的摩擦表面，达到减少摩擦阻力、减轻零件磨损、清洗运动零件表面磨屑和冷却、减振、防锈、密封等综合效果"
+      "value": "一般的组成部分包括油底壳、机油冷却器、润滑油道、限压阀、机油滤清器和机油泵等；其作用是把润滑油压送到相对运动零件的摩擦表面上，取得多方面的综合效果，即减小摩擦阻力、减轻零件磨损、清除运动零件表面磨屑，以及冷却、减振、防锈、密封"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0048",
@@ -1807,7 +1807,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0023:e05\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0049\",\"pdf_pages\":[23],\"predicate\":\"composition_and_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"冷却系统主要由水泵、节温器、散热器、循环水套、分水管、风扇及机油散热器等组成；它使受热零件多余热量得以散发，保证柴油机工作温度不致过高或过低。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k23\",\"value\":\"主要由水泵、节温器、散热器、循环水套、分水管、风扇及机油散热器等组成；使受热零件多余热量得以散发，保证工作温度不致过高或过低\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0023:e05\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0049\",\"pdf_pages\":[23],\"predicate\":\"composition_and_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"冷却系统的主要组成部分是机油散热器、风扇、分水管、循环水套、散热器、节温器和水泵等；它把受热零件上多余的热量散发出去，使柴油机的工作温度既不会太高，也不会太低。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k23\",\"value\":\"主要组成部分包括机油散热器、风扇、分水管、循环水套、散热器、节温器以及水泵等；用以散发受热零件的多余热量，使工作温度保持在不过高、不过低的范围\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -1817,11 +1817,11 @@
       "predicate": "composition_and_function",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "冷却系统主要由水泵、节温器、散热器、循环水套、分水管、风扇及机油散热器等组成；它使受热零件多余热量得以散发，保证柴油机工作温度不致过高或过低。",
+      "statement": "冷却系统的主要组成部分是机油散热器、风扇、分水管、循环水套、散热器、节温器和水泵等；它把受热零件上多余的热量散发出去，使柴油机的工作温度既不会太高，也不会太低。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k23",
       "unknowns": [],
-      "value": "主要由水泵、节温器、散热器、循环水套、分水管、风扇及机油散热器等组成；使受热零件多余热量得以散发，保证工作温度不致过高或过低"
+      "value": "主要组成部分包括机油散热器、风扇、分水管、循环水套、散热器、节温器以及水泵等；用以散发受热零件的多余热量，使工作温度保持在不过高、不过低的范围"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0050",
@@ -1858,7 +1858,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0023:e06\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0051\",\"pdf_pages\":[23],\"predicate\":\"composition\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"启动系统因启动方式不同使其组成各异：利用电动机启动时包括蓄电池、电启动机、传动装置和启动按钮等；利用辅助发动机启动时包括启动发动机、传动机构和操纵机构等；为有利于启动，多数柴油机上还设有减压机构和预热装置。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k24\",\"value\":\"因启动方式不同而各异：电动机启动包括蓄电池、电启动机、传动装置和启动按钮等；辅助发动机启动包括启动发动机、传动机构和操纵机构等；多数柴油机上还设有减压机构和预热装置\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0023:e06\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0051\",\"pdf_pages\":[23],\"predicate\":\"composition\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"启动系统的组成随启动方式而异：用电动机启动的，由启动按钮、传动装置、电启动机和蓄电池等构成；用辅助发动机启动的，由操纵机构、传动机构和启动发动机等构成；为了便于启动，大多数柴油机另外还装有减压机构和预热装置。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k24\",\"value\":\"因启动方式不同而各异：电动机启动包括蓄电池、电启动机、传动装置和启动按钮等；辅助发动机启动包括启动发动机、传动机构和操纵机构等；多数柴油机上还设有减压机构和预热装置\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -1868,7 +1868,7 @@
       "predicate": "composition",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "启动系统因启动方式不同使其组成各异：利用电动机启动时包括蓄电池、电启动机、传动装置和启动按钮等；利用辅助发动机启动时包括启动发动机、传动机构和操纵机构等；为有利于启动，多数柴油机上还设有减压机构和预热装置。",
+      "statement": "启动系统的组成随启动方式而异：用电动机启动的，由启动按钮、传动装置、电启动机和蓄电池等构成；用辅助发动机启动的，由操纵机构、传动机构和启动发动机等构成；为了便于启动，大多数柴油机另外还装有减压机构和预热装置。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k24",
       "unknowns": [],
@@ -2008,7 +2008,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0023:e07\",\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0024:e01\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0057\",\"pdf_pages\":[23,24],\"predicate\":\"gasoline_traditional_composition\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"传统的（化油器式）汽油机燃料供给系统主要由汽油箱、汽油泵、滤清器、化油器、空气滤清器、进气歧管、排气歧管和消声灭火器等组成；它根据汽油机工作循环的需要和工作负荷的变化，将清洁的汽油和空气适时适量混合成浓度合适的可燃混合气并充入汽缸燃烧。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k21\",\"value\":\"传统燃料供给系统主要由汽油箱、汽油泵、滤清器、化油器、空气滤清器、进气歧管、排气歧管和消声灭火器等组成；根据工作循环需要和工作负荷变化，将清洁的汽油和空气适时适量混合成浓度合适的可燃混合气并充入汽缸燃烧\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0023:e07\",\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0024:e01\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0057\",\"pdf_pages\":[23,24],\"predicate\":\"gasoline_traditional_composition\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"传统汽油机（化油器式）的燃料供给系统，主要部件包括化油器、汽油泵、汽油箱、滤清器、空气滤清器，以及进气歧管、排气歧管和消声灭火器等；该系统依照汽油机工作循环的需要和工作负荷的变化，把洁净的汽油与空气按适时、适量的要求混合成浓度适当的可燃混合气，再送入气缸中燃烧。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k21\",\"value\":\"传统燃料供给系统的主要部件有消声灭火器、排气歧管、进气歧管、空气滤清器、化油器、滤清器、汽油泵和汽油箱等；它依照工作循环的需要和工作负荷的变化，把干净的汽油同空气以适时、适量的方式混合成浓度适当的可燃混合气，再充入气缸燃烧\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -2019,11 +2019,11 @@
       "predicate": "gasoline_traditional_composition",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "传统的（化油器式）汽油机燃料供给系统主要由汽油箱、汽油泵、滤清器、化油器、空气滤清器、进气歧管、排气歧管和消声灭火器等组成；它根据汽油机工作循环的需要和工作负荷的变化，将清洁的汽油和空气适时适量混合成浓度合适的可燃混合气并充入汽缸燃烧。",
+      "statement": "传统汽油机（化油器式）的燃料供给系统，主要部件包括化油器、汽油泵、汽油箱、滤清器、空气滤清器，以及进气歧管、排气歧管和消声灭火器等；该系统依照汽油机工作循环的需要和工作负荷的变化，把洁净的汽油与空气按适时、适量的要求混合成浓度适当的可燃混合气，再送入气缸中燃烧。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k21",
       "unknowns": [],
-      "value": "传统燃料供给系统主要由汽油箱、汽油泵、滤清器、化油器、空气滤清器、进气歧管、排气歧管和消声灭火器等组成；根据工作循环需要和工作负荷变化，将清洁的汽油和空气适时适量混合成浓度合适的可燃混合气并充入汽缸燃烧"
+      "value": "传统燃料供给系统的主要部件有消声灭火器、排气歧管、进气歧管、空气滤清器、化油器、滤清器、汽油泵和汽油箱等；它依照工作循环的需要和工作负荷的变化，把干净的汽油同空气以适时、适量的方式混合成浓度适当的可燃混合气，再充入气缸燃烧"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0058",
@@ -2034,7 +2034,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0024:e01\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0058\",\"pdf_pages\":[24],\"predicate\":\"modern_efi_composition\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"现代的燃料供给系统主要由汽油供给系统、空气供给系统和电子控制系统等组成：汽油供给系统包括汽油箱、电动汽油泵、汽油滤清器、汽油压力调节器、喷油器、冷启动喷油器和汽油压力缓冲器等；空气供给系统包括空气滤清器、空气流量计或进气压力传感器、节气门和怠速空气阀等；电子控制系统包括电控单元、各类传感器和执行装置等。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k21\",\"value\":\"汽油供给系统（汽油箱、电动汽油泵、汽油滤清器、汽油压力调节器、喷油器、冷启动喷油器和汽油压力缓冲器等）+空气供给系统（空气滤清器、空气流量计或进气压力传感器、节气门和怠速空气阀等）+电子控制系统（电控单元、各类传感器和执行装置等）\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0024:e01\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0058\",\"pdf_pages\":[24],\"predicate\":\"modern_efi_composition\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"现代燃料供给系统大体上由三部分构成，即电子控制系统、空气供给系统和汽油供给系统。其中汽油供给系统含有汽油压力缓冲器、冷启动喷油器、喷油器、汽油压力调节器、汽油滤清器、电动汽油泵和汽油箱等；空气供给系统含有怠速空气阀、节气门、空气流量计或进气压力传感器以及空气滤清器等；电子控制系统则含有执行装置、各类传感器和电控单元等。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k21\",\"value\":\"构成如下：汽油供给系统，含汽油压力缓冲器、冷启动喷油器、喷油器、汽油压力调节器、汽油滤清器、电动汽油泵、汽油箱等；空气供给系统，含怠速空气阀、节气门、空气流量计或进气压力传感器、空气滤清器等；电子控制系统，含执行装置、各类传感器、电控单元等\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -2044,11 +2044,11 @@
       "predicate": "modern_efi_composition",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "现代的燃料供给系统主要由汽油供给系统、空气供给系统和电子控制系统等组成：汽油供给系统包括汽油箱、电动汽油泵、汽油滤清器、汽油压力调节器、喷油器、冷启动喷油器和汽油压力缓冲器等；空气供给系统包括空气滤清器、空气流量计或进气压力传感器、节气门和怠速空气阀等；电子控制系统包括电控单元、各类传感器和执行装置等。",
+      "statement": "现代燃料供给系统大体上由三部分构成，即电子控制系统、空气供给系统和汽油供给系统。其中汽油供给系统含有汽油压力缓冲器、冷启动喷油器、喷油器、汽油压力调节器、汽油滤清器、电动汽油泵和汽油箱等；空气供给系统含有怠速空气阀、节气门、空气流量计或进气压力传感器以及空气滤清器等；电子控制系统则含有执行装置、各类传感器和电控单元等。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k21",
       "unknowns": [],
-      "value": "汽油供给系统（汽油箱、电动汽油泵、汽油滤清器、汽油压力调节器、喷油器、冷启动喷油器和汽油压力缓冲器等）+空气供给系统（空气滤清器、空气流量计或进气压力传感器、节气门和怠速空气阀等）+电子控制系统（电控单元、各类传感器和执行装置等）"
+      "value": "构成如下：汽油供给系统，含汽油压力缓冲器、冷启动喷油器、喷油器、汽油压力调节器、汽油滤清器、电动汽油泵、汽油箱等；空气供给系统，含怠速空气阀、节气门、空气流量计或进气压力传感器、空气滤清器等；电子控制系统，含执行装置、各类传感器、电控单元等"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0059",
@@ -2059,7 +2059,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0024:e01\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0059\",\"pdf_pages\":[24],\"predicate\":\"efi_advantages\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"基于电子控制燃油喷射装置的应用，显著提高了汽油机的动力性和经济性，并大大降低了废气中的有害排放物；此外汽油喷射燃油供给系统还具有结构紧凑、可靠性高、耗电量少、响应性好、成本低廉等优点，已成功取代化油器式燃油供给系统并逐步得以广泛应用。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k21\",\"value\":\"电子控制燃油喷射装置的应用显著提高汽油机动力性和经济性、大大降低废气有害排放物；汽油喷射燃油供给系统还具有结构紧凑、可靠性高、耗电量少、响应性好、成本低廉等优点，已成功取代化油器式并逐步广泛应用\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0024:e01\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0059\",\"pdf_pages\":[24],\"predicate\":\"efi_advantages\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"由于采用了电子控制燃油喷射装置，汽油机的动力性和经济性得到明显提升，废气里的有害排放物也大幅减少；汽油喷射式燃油供给系统还有着可靠性高、结构紧凑、响应性好、耗电量少、成本低廉等优点，它已经取代了化油器式燃油供给系统，并且应用日益广泛。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k21\",\"value\":\"采用电子控制燃油喷射装置后，汽油机的动力性和经济性明显提高，废气中的有害排放物大幅下降；而且汽油喷射燃油供给系统有着可靠性高、结构紧凑、响应性好、耗电量少、成本低廉等优点，已经取代化油器式系统并逐渐推广开来\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -2069,11 +2069,11 @@
       "predicate": "efi_advantages",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "基于电子控制燃油喷射装置的应用，显著提高了汽油机的动力性和经济性，并大大降低了废气中的有害排放物；此外汽油喷射燃油供给系统还具有结构紧凑、可靠性高、耗电量少、响应性好、成本低廉等优点，已成功取代化油器式燃油供给系统并逐步得以广泛应用。",
+      "statement": "由于采用了电子控制燃油喷射装置，汽油机的动力性和经济性得到明显提升，废气里的有害排放物也大幅减少；汽油喷射式燃油供给系统还有着可靠性高、结构紧凑、响应性好、耗电量少、成本低廉等优点，它已经取代了化油器式燃油供给系统，并且应用日益广泛。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k21",
       "unknowns": [],
-      "value": "电子控制燃油喷射装置的应用显著提高汽油机动力性和经济性、大大降低废气有害排放物；汽油喷射燃油供给系统还具有结构紧凑、可靠性高、耗电量少、响应性好、成本低廉等优点，已成功取代化油器式并逐步广泛应用"
+      "value": "采用电子控制燃油喷射装置后，汽油机的动力性和经济性明显提高，废气中的有害排放物大幅下降；而且汽油喷射燃油供给系统有着可靠性高、结构紧凑、响应性好、耗电量少、成本低廉等优点，已经取代化油器式系统并逐渐推广开来"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0060",
@@ -2084,7 +2084,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0024:e02\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0060\",\"pdf_pages\":[24],\"predicate\":\"compression_ignition_basis\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"柴油机汽缸内燃油燃烧前最高温度可达773～973K（500～700℃），大大超过柴油的自燃温度473～673K（200～400℃），所以柴油喷入汽缸后能够在很短的时间内与空气混合并自行着火燃烧（压燃）。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k18\",\"value\":\"缸内燃油燃烧前最高温度可达773～973K（500～700℃），大大超过柴油的自燃温度473～673K（200～400℃），故柴油喷入汽缸后能在很短时间内与空气混合并自行着火燃烧\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0024:e02\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0060\",\"pdf_pages\":[24],\"predicate\":\"compression_ignition_basis\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"柴油机气缸内燃油燃烧之前，温度最高能升到773～973K（500～700℃），比柴油473～673K（200～400℃）的自燃温度高出很多，因此柴油喷进气缸后用很短的时间就能同空气混合，并自行着火燃烧，也就是压燃。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k18\",\"value\":\"燃油燃烧之前缸内温度最高能升到773～973K（500～700℃），远高于柴油473～673K（200～400℃）的自燃温度，因此柴油喷入汽缸后能在很短时间内同空气混合并自行着火燃烧\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -2094,11 +2094,11 @@
       "predicate": "compression_ignition_basis",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "柴油机汽缸内燃油燃烧前最高温度可达773～973K（500～700℃），大大超过柴油的自燃温度473～673K（200～400℃），所以柴油喷入汽缸后能够在很短的时间内与空气混合并自行着火燃烧（压燃）。",
+      "statement": "柴油机气缸内燃油燃烧之前，温度最高能升到773～973K（500～700℃），比柴油473～673K（200～400℃）的自燃温度高出很多，因此柴油喷进气缸后用很短的时间就能同空气混合，并自行着火燃烧，也就是压燃。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k18",
       "unknowns": [],
-      "value": "缸内燃油燃烧前最高温度可达773～973K（500～700℃），大大超过柴油的自燃温度473～673K（200～400℃），故柴油喷入汽缸后能在很短时间内与空气混合并自行着火燃烧"
+      "value": "燃油燃烧之前缸内温度最高能升到773～973K（500～700℃），远高于柴油473～673K（200～400℃）的自燃温度，因此柴油喷入汽缸后能在很短时间内同空气混合并自行着火燃烧"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0061",
@@ -2109,7 +2109,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0024:e02\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0061\",\"pdf_pages\":[24],\"predicate\":\"necessity_and_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"汽油机可燃混合气燃烧前缸内温度为573～673K（300～400℃），低于汽油的自燃温度，不能自行着火燃烧，因而在汽油机上专门设置了电点火系统；其功用是按各缸点火顺序和一定的点火提前角，及时供给火花塞足够的高压电，使其两电极间产生足够强烈的电火花，保证顺利点燃混合气并膨胀作功。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k25\",\"value\":\"汽油机可燃混合气燃烧前缸内温度为573～673K（300～400℃），低于汽油的自燃温度、不能自行着火燃烧；故设电点火系统，按各缸点火顺序和一定的点火提前角及时供给火花塞足够的高压电，使两电极间产生足够强烈的电火花，保证顺利点燃混合气并膨胀作功\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0024:e02\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0061\",\"pdf_pages\":[24],\"predicate\":\"necessity_and_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"汽油机在可燃混合气燃烧之前，缸内温度只有573～673K（300～400℃），达不到汽油的自燃温度，混合气无法自行着火，所以汽油机上专门装有一套电点火系统。这套系统的功用是：按照各缸的点火顺序以及一定的点火提前角，及时给火花塞提供足够高的电压，让它的两个电极之间产生足够强的电火花，以保证混合气能被顺利点燃并膨胀作功。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k25\",\"value\":\"汽油机缸内可燃混合气在燃烧之前的温度为573～673K（300～400℃），这个温度比汽油的自燃温度低，混合气不会自己着火；因此设置了电点火系统，由它按照各缸点火顺序及一定的点火提前角，及时向火花塞提供足够的高压电，让两电极之间出现足够强烈的电火花，从而保证混合气被顺利点燃并膨胀作功\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -2119,11 +2119,11 @@
       "predicate": "necessity_and_function",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "汽油机可燃混合气燃烧前缸内温度为573～673K（300～400℃），低于汽油的自燃温度，不能自行着火燃烧，因而在汽油机上专门设置了电点火系统；其功用是按各缸点火顺序和一定的点火提前角，及时供给火花塞足够的高压电，使其两电极间产生足够强烈的电火花，保证顺利点燃混合气并膨胀作功。",
+      "statement": "汽油机在可燃混合气燃烧之前，缸内温度只有573～673K（300～400℃），达不到汽油的自燃温度，混合气无法自行着火，所以汽油机上专门装有一套电点火系统。这套系统的功用是：按照各缸的点火顺序以及一定的点火提前角，及时给火花塞提供足够高的电压，让它的两个电极之间产生足够强的电火花，以保证混合气能被顺利点燃并膨胀作功。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k25",
       "unknowns": [],
-      "value": "汽油机可燃混合气燃烧前缸内温度为573～673K（300～400℃），低于汽油的自燃温度、不能自行着火燃烧；故设电点火系统，按各缸点火顺序和一定的点火提前角及时供给火花塞足够的高压电，使两电极间产生足够强烈的电火花，保证顺利点燃混合气并膨胀作功"
+      "value": "汽油机缸内可燃混合气在燃烧之前的温度为573～673K（300～400℃），这个温度比汽油的自燃温度低，混合气不会自己着火；因此设置了电点火系统，由它按照各缸点火顺序及一定的点火提前角，及时向火花塞提供足够的高压电，让两电极之间出现足够强烈的电火花，从而保证混合气被顺利点燃并膨胀作功"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0062",
@@ -2384,7 +2384,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0025:e01\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0072\",\"pdf_pages\":[25],\"predicate\":\"physical_meaning_and_range\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"压缩比表示活塞从下止点运动到上止点时气体在汽缸内被压缩的程度；不同类型的内燃机对压缩比的要求不同，柴油机较高（ε=15～22），汽油机较低（ε=6～11）。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k41\",\"value\":\"表示活塞从下止点运动到上止点时气体在汽缸内被压缩的程度；柴油机较高（ε=15～22），汽油机较低（ε=6～11）\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0025:e01\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0072\",\"pdf_pages\":[25],\"predicate\":\"physical_meaning_and_range\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"活塞从下止点运动到上止点时，气体在气缸内被压缩的程度用压缩比来表示；内燃机类型不同，对压缩比的要求也不同：汽油机较低（ε=6～11），柴油机较高（ε=15～22）。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k41\",\"value\":\"表示活塞从下止点运动到上止点时气体在汽缸内被压缩的程度；柴油机较高（ε=15～22），汽油机较低（ε=6～11）\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -2394,7 +2394,7 @@
       "predicate": "physical_meaning_and_range",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "压缩比表示活塞从下止点运动到上止点时气体在汽缸内被压缩的程度；不同类型的内燃机对压缩比的要求不同，柴油机较高（ε=15～22），汽油机较低（ε=6～11）。",
+      "statement": "活塞从下止点运动到上止点时，气体在气缸内被压缩的程度用压缩比来表示；内燃机类型不同，对压缩比的要求也不同：汽油机较低（ε=6～11），柴油机较高（ε=15～22）。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k41",
       "unknowns": [],
@@ -2434,7 +2434,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0025:e03\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0074\",\"pdf_pages\":[25],\"predicate\":\"cycle_composition\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"四行程内燃机每缸每一工作循环由进气、压缩、膨胀（作功）和排气四个活塞行程所组成，亦即曲轴旋转两周完成一个工作循环。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k09\",\"value\":\"每缸每一工作循环由进气、压缩、膨胀（作功）和排气四个活塞行程所组成；曲轴旋转两周完成一个工作循环\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0025:e03\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0074\",\"pdf_pages\":[25],\"predicate\":\"cycle_composition\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"对四行程内燃机来说，每个缸的每一个工作循环都包含四个活塞行程——排气、膨胀（作功）、压缩和进气，换句话说，曲轴要转两周才完成一个工作循环。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k09\",\"value\":\"每个缸的每一个工作循环都包含排气、膨胀（作功）、压缩、进气这四个活塞行程；曲轴转两周才完成一个工作循环\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -2444,11 +2444,11 @@
       "predicate": "cycle_composition",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "四行程内燃机每缸每一工作循环由进气、压缩、膨胀（作功）和排气四个活塞行程所组成，亦即曲轴旋转两周完成一个工作循环。",
+      "statement": "对四行程内燃机来说，每个缸的每一个工作循环都包含四个活塞行程——排气、膨胀（作功）、压缩和进气，换句话说，曲轴要转两周才完成一个工作循环。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k09",
       "unknowns": [],
-      "value": "每缸每一工作循环由进气、压缩、膨胀（作功）和排气四个活塞行程所组成；曲轴旋转两周完成一个工作循环"
+      "value": "每个缸的每一个工作循环都包含排气、膨胀（作功）、压缩、进气这四个活塞行程；曲轴转两周才完成一个工作循环"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0075",
@@ -2559,7 +2559,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0025:e05\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0079\",\"pdf_pages\":[25],\"predicate\":\"definition_and_use\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"为说明四行程内燃机的工作过程，通常利用单缸内燃机工作循环示功图来分析气体压力p和相应于活塞不同位置的汽缸容积V之间的变化关系；示功图所表示的是活塞处在不同位置时汽缸内压力的变化情况，曲线包容的面积表示一个工作循环中气体在单个汽缸内所作的功。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k44\",\"value\":\"分析气体压力p和相应于活塞不同位置的汽缸容积V之间变化关系的图；表示活塞处于不同位置时汽缸内压力的变化情况；曲线包容的面积表示一个工作循环中气体在单个汽缸内所作的功\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0025:e05\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0079\",\"pdf_pages\":[25],\"predicate\":\"definition_and_use\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"讲解四行程内燃机的工作过程时，一般借助单缸内燃机一个工作循环的示功图，来考察气体压力p随活塞位置而变的汽缸容积V两者之间的关系；示功图反映的是活塞位于各个位置时缸内气体压力的变化，而曲线所围的面积代表一个工作循环里气体在单个汽缸中所做的功。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k44\",\"value\":\"一种用来分析气体压力p与汽缸容积V（对应活塞的各个位置）二者变化关系的图形；它说明活塞在不同位置时缸内压力如何变化；曲线所围面积则代表一个工作循环中气体在单个汽缸内所做的功\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -2569,11 +2569,11 @@
       "predicate": "definition_and_use",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "为说明四行程内燃机的工作过程，通常利用单缸内燃机工作循环示功图来分析气体压力p和相应于活塞不同位置的汽缸容积V之间的变化关系；示功图所表示的是活塞处在不同位置时汽缸内压力的变化情况，曲线包容的面积表示一个工作循环中气体在单个汽缸内所作的功。",
+      "statement": "讲解四行程内燃机的工作过程时，一般借助单缸内燃机一个工作循环的示功图，来考察气体压力p随活塞位置而变的汽缸容积V两者之间的关系；示功图反映的是活塞位于各个位置时缸内气体压力的变化，而曲线所围的面积代表一个工作循环里气体在单个汽缸中所做的功。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k44",
       "unknowns": [],
-      "value": "分析气体压力p和相应于活塞不同位置的汽缸容积V之间变化关系的图；表示活塞处于不同位置时汽缸内压力的变化情况；曲线包容的面积表示一个工作循环中气体在单个汽缸内所作的功"
+      "value": "一种用来分析气体压力p与汽缸容积V（对应活塞的各个位置）二者变化关系的图形；它说明活塞在不同位置时缸内压力如何变化；曲线所围面积则代表一个工作循环中气体在单个汽缸内所做的功"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0080",
@@ -2612,7 +2612,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"conditions\":[\"四行程汽油机\",\"示功图1-4a 曲线r-a\"],\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0025:e06\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0081\",\"pdf_pages\":[25],\"predicate\":\"intake_pressure_progression\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"进气过程开始时活塞位于上止点r，因燃烧室占有一定容积且缸内残留上一循环未排尽的残余废气，缸内压力略高于大气压力；随着活塞从上止点向下止点运动，活塞上方汽缸容积逐渐增大，缸内压力降低到大气压力以下而产生真空吸力，可燃混合气随之经进气管道和进气门被吸入汽缸，直至活塞移至下止点a。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k17\",\"value\":\"进气开始时活塞位于上止点r，因燃烧室容积与残余废气，缸内压力略高于大气压力；活塞下行汽缸容积增大，压力降到大气压力以下产生真空吸力，可燃混合气经进气管道和进气门被吸入汽缸，直至活塞移至下止点a\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"conditions\":[\"四行程汽油机\",\"示功图1-4a 曲线r-a\"],\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0025:e06\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0081\",\"pdf_pages\":[25],\"predicate\":\"intake_pressure_progression\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"进气过程开始的时候，活塞处在上止点r；由于燃烧室本身占有一定的容积，加上缸内还留有上一循环没有排干净的残余废气，所以此时缸内压力比大气压力稍高。活塞由上止点向下止点移动后，其上方的气缸容积不断增大，缸内压力随之降到大气压力以下，形成真空吸力，可燃混合气便经过进气管道和进气门被吸进气缸，一直到活塞到达下止点a为止。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k17\",\"value\":\"进气开始时活塞位于上止点r，因燃烧室容积与残余废气，缸内压力略高于大气压力；活塞下行汽缸容积增大，压力降到大气压力以下产生真空吸力，可燃混合气经进气管道和进气门被吸入汽缸，直至活塞移至下止点a\"}",
       "conditions": [
         "四行程汽油机",
         "示功图1-4a 曲线r-a"
@@ -2625,7 +2625,7 @@
       "predicate": "intake_pressure_progression",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "进气过程开始时活塞位于上止点r，因燃烧室占有一定容积且缸内残留上一循环未排尽的残余废气，缸内压力略高于大气压力；随着活塞从上止点向下止点运动，活塞上方汽缸容积逐渐增大，缸内压力降低到大气压力以下而产生真空吸力，可燃混合气随之经进气管道和进气门被吸入汽缸，直至活塞移至下止点a。",
+      "statement": "进气过程开始的时候，活塞处在上止点r；由于燃烧室本身占有一定的容积，加上缸内还留有上一循环没有排干净的残余废气，所以此时缸内压力比大气压力稍高。活塞由上止点向下止点移动后，其上方的气缸容积不断增大，缸内压力随之降到大气压力以下，形成真空吸力，可燃混合气便经过进气管道和进气门被吸进气缸，一直到活塞到达下止点a为止。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k17",
       "unknowns": [],
@@ -2640,7 +2640,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"conditions\":[\"四行程汽油机\",\"进气终了\"],\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0025:e06\",\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0026:e02\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0082\",\"pdf_pages\":[25,26],\"predicate\":\"intake_end_conditions\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"进气过程中因受空气滤清器、化油器、进气管道和进气门等阻力作用，进气终了时缸内可燃混合气压力pa为0.075～0.09MPa，略低于大气压力，曲线r-a与大气压力线的纵坐标差即为真空度；同时吸入的可燃混合气与汽缸壁、活塞顶等高温机件接触并和前一循环残留在缸内的高温废气混合，致使可燃混合气温度高达370～400K。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k17\",\"value\":\"进气终了缸内可燃混合气压力pa为0.075～0.09MPa，略低于大气压力（曲线r-a基本位于大气压力线以下，纵坐标差为真空度）；吸入的混合气与高温机件接触并同高温残余废气混合，温度高达370～400K\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"conditions\":[\"四行程汽油机\",\"进气终了\"],\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0025:e06\",\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0026:e02\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0082\",\"pdf_pages\":[25,26],\"predicate\":\"intake_end_conditions\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"进气的时候，空气滤清器、化油器、进气管道和进气门等都会产生阻力，因此到进气终了，缸内可燃混合气的压力pa只有0.075～0.09MPa，比大气压力略低，真空度就是曲线r-a与大气压力线之间的纵坐标差；另外，吸入的混合气一方面接触到气缸壁、活塞顶等温度很高的机件，另一方面又同上一循环留在缸内的高温废气相混合，结果可燃混合气的温度高达370～400K。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k17\",\"value\":\"进气结束时，缸内可燃混合气的压力pa是0.075～0.09MPa，稍低于大气压力（曲线r-a大体处在大气压力线的下方，两者的纵坐标差即真空度）；吸进来的混合气既同高温机件接触，又与缸内残留的高温废气混合，温度可达370～400K\"}",
       "conditions": [
         "四行程汽油机",
         "进气终了"
@@ -2654,11 +2654,11 @@
       "predicate": "intake_end_conditions",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "进气过程中因受空气滤清器、化油器、进气管道和进气门等阻力作用，进气终了时缸内可燃混合气压力pa为0.075～0.09MPa，略低于大气压力，曲线r-a与大气压力线的纵坐标差即为真空度；同时吸入的可燃混合气与汽缸壁、活塞顶等高温机件接触并和前一循环残留在缸内的高温废气混合，致使可燃混合气温度高达370～400K。",
+      "statement": "进气的时候，空气滤清器、化油器、进气管道和进气门等都会产生阻力，因此到进气终了，缸内可燃混合气的压力pa只有0.075～0.09MPa，比大气压力略低，真空度就是曲线r-a与大气压力线之间的纵坐标差；另外，吸入的混合气一方面接触到气缸壁、活塞顶等温度很高的机件，另一方面又同上一循环留在缸内的高温废气相混合，结果可燃混合气的温度高达370～400K。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k17",
       "unknowns": [],
-      "value": "进气终了缸内可燃混合气压力pa为0.075～0.09MPa，略低于大气压力（曲线r-a基本位于大气压力线以下，纵坐标差为真空度）；吸入的混合气与高温机件接触并同高温残余废气混合，温度高达370～400K"
+      "value": "进气结束时，缸内可燃混合气的压力pa是0.075～0.09MPa，稍低于大气压力（曲线r-a大体处在大气压力线的下方，两者的纵坐标差即真空度）；吸进来的混合气既同高温机件接触，又与缸内残留的高温废气混合，温度可达370～400K"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0083",
@@ -2669,7 +2669,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"conditions\":[\"四行程汽油机\"],\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0026:e03\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0083\",\"pdf_pages\":[26],\"predicate\":\"compression_stroke_process\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"四行程汽油机压缩行程中，在进气行程终了后曲轴依靠惯性力矩的作用继续旋转，通过连杆推动活塞由下止点向上止点运动，此时进、排气门均关闭；吸进汽缸内的可燃混合气因活塞上方容积的不断缩小，密度不断加大，压力和温度不断升高，为可燃混合气点燃后能迅速燃烧并使内燃机发出较大功率创造了必要条件。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k17\",\"value\":\"进气行程终了后曲轴依靠惯性力矩继续旋转，通过连杆推动活塞由下止点向上止点运动，此时进、排气门均关闭；缸内可燃混合气因活塞上方容积不断缩小而密度加大、压力和温度不断升高，为点燃后迅速燃烧并发出较大功率创造必要条件\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"conditions\":[\"四行程汽油机\"],\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0026:e03\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0083\",\"pdf_pages\":[26],\"predicate\":\"compression_stroke_process\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"就四行程汽油机的压缩行程而言，进气行程一结束，曲轴便在惯性力矩的作用下继续转动，经连杆带动活塞从下止点向上止点移动，这时进、排气门都处于关闭状态；随着活塞上方空间不断变小，已吸入气缸的可燃混合气密度越来越大，压力、温度也随之不断上升，这就为混合气点燃后的迅速燃烧、以及内燃机发出较大功率准备了必要条件。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k17\",\"value\":\"进气行程结束后，曲轴在惯性力矩的作用下继续转动，经连杆带动活塞从下止点向上止点移动，此时进、排气门都关闭；活塞上方的容积不断减小，缸内可燃混合气的密度因此加大，压力和温度也持续升高，这就为混合气点燃后的迅速燃烧和发出较大功率创造了必要条件\"}",
       "conditions": [
         "四行程汽油机"
       ],
@@ -2681,11 +2681,11 @@
       "predicate": "compression_stroke_process",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "四行程汽油机压缩行程中，在进气行程终了后曲轴依靠惯性力矩的作用继续旋转，通过连杆推动活塞由下止点向上止点运动，此时进、排气门均关闭；吸进汽缸内的可燃混合气因活塞上方容积的不断缩小，密度不断加大，压力和温度不断升高，为可燃混合气点燃后能迅速燃烧并使内燃机发出较大功率创造了必要条件。",
+      "statement": "就四行程汽油机的压缩行程而言，进气行程一结束，曲轴便在惯性力矩的作用下继续转动，经连杆带动活塞从下止点向上止点移动，这时进、排气门都处于关闭状态；随着活塞上方空间不断变小，已吸入气缸的可燃混合气密度越来越大，压力、温度也随之不断上升，这就为混合气点燃后的迅速燃烧、以及内燃机发出较大功率准备了必要条件。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k17",
       "unknowns": [],
-      "value": "进气行程终了后曲轴依靠惯性力矩继续旋转，通过连杆推动活塞由下止点向上止点运动，此时进、排气门均关闭；缸内可燃混合气因活塞上方容积不断缩小而密度加大、压力和温度不断升高，为点燃后迅速燃烧并发出较大功率创造必要条件"
+      "value": "进气行程结束后，曲轴在惯性力矩的作用下继续转动，经连杆带动活塞从下止点向上止点移动，此时进、排气门都关闭；活塞上方的容积不断减小，缸内可燃混合气的密度因此加大，压力和温度也持续升高，这就为混合气点燃后的迅速燃烧和发出较大功率创造了必要条件"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0084",
@@ -2750,7 +2750,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0026:e04\",\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0027:e01\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0086\",\"pdf_pages\":[26,27],\"predicate\":\"excessive_ratio_hazards\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"但压缩比过大时，不仅不利于改善燃烧情况，反而会产生爆燃和表面点火等不正常燃烧现象，导致发动机过热、功率下降、油耗增加、寿命降低、机件破坏、排气污染加重等一系列不良后果。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k41\",\"value\":\"压缩比过大时不仅不利于改善燃烧情况，反而会产生爆燃和表面点火等不正常燃烧现象，导致发动机过热、功率下降、油耗增加、寿命降低、机件破坏、排气污染加重等一系列不良后果\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0026:e04\",\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0027:e01\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0086\",\"pdf_pages\":[26,27],\"predicate\":\"excessive_ratio_hazards\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"不过，压缩比若取得过大，对改善燃烧并没有好处，反倒会引起爆燃、表面点火这类异常燃烧，进而带来发动机过热、功率下降、油耗上升、寿命缩短、机件损坏以及排气污染加重等一连串不良后果。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k41\",\"value\":\"压缩比过大时对改善燃烧并无益处，反而会引发爆燃和表面点火等不正常燃烧，使发动机出现过热、功率下降、耗油量增加、使用寿命缩短、机件损坏、排气污染加重等问题\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -2761,11 +2761,11 @@
       "predicate": "excessive_ratio_hazards",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "但压缩比过大时，不仅不利于改善燃烧情况，反而会产生爆燃和表面点火等不正常燃烧现象，导致发动机过热、功率下降、油耗增加、寿命降低、机件破坏、排气污染加重等一系列不良后果。",
+      "statement": "不过，压缩比若取得过大，对改善燃烧并没有好处，反倒会引起爆燃、表面点火这类异常燃烧，进而带来发动机过热、功率下降、油耗上升、寿命缩短、机件损坏以及排气污染加重等一连串不良后果。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k41",
       "unknowns": [],
-      "value": "压缩比过大时不仅不利于改善燃烧情况，反而会产生爆燃和表面点火等不正常燃烧现象，导致发动机过热、功率下降、油耗增加、寿命降低、机件破坏、排气污染加重等一系列不良后果"
+      "value": "压缩比过大时对改善燃烧并无益处，反而会引发爆燃和表面点火等不正常燃烧，使发动机出现过热、功率下降、耗油量增加、使用寿命缩短、机件损坏、排气污染加重等问题"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0087",
@@ -2828,7 +2828,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"conditions\":[\"四行程汽油机\",\"作功行程\"],\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0027:e01\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0089\",\"pdf_pages\":[27],\"predicate\":\"power_stroke_process\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"四行程汽油机作功行程中进、排气门依旧关闭；在压缩接近终了时汽缸盖上的火花塞发出电火花，被压缩的高温高压可燃混合气适时被点燃并迅速燃烧，汽缸内气体压力急剧升高至3～5MPa、相应温度高达2200～2800K；如此高压高温的膨胀燃气急速推动活塞由上止点向下止点运动，并通过连杆带动曲轴旋转且输出机械能。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k17\",\"value\":\"压缩接近终了火花塞发出电火花点燃可燃混合气并迅速燃烧，缸内气体压力急剧升高至3～5MPa、相应温度高达2200～2800K；高压高温膨胀燃气急速推动活塞由上止点向下止点运动，并通过连杆带动曲轴旋转且输出机械能（此行程进、排气门依旧关闭）\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"conditions\":[\"四行程汽油机\",\"作功行程\"],\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0027:e01\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0089\",\"pdf_pages\":[27],\"predicate\":\"power_stroke_process\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"在四行程汽油机的作功行程里，进、排气门仍然关着；压缩过程临近结束时，气缸盖上的火花塞跳火，已经受到压缩的高温高压可燃混合气随即被点燃并很快烧起来，缸内气体压力骤然上升到3～5MPa，温度则高达2200～2800K；这种高温高压的燃气膨胀时猛烈推动活塞从上止点向下止点移动，再经连杆带动曲轴旋转，向外输出机械能。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k17\",\"value\":\"压缩快要结束时，火花塞跳火，点燃可燃混合气并使之迅速燃烧，缸内气体压力随之急剧上升到3～5MPa，温度也高达2200～2800K；膨胀着的高压高温燃气猛烈推动活塞从上止点向下止点移动，经连杆带动曲轴旋转并输出机械能（在这一行程中进、排气门仍然关闭）\"}",
       "conditions": [
         "四行程汽油机",
         "作功行程"
@@ -2841,11 +2841,11 @@
       "predicate": "power_stroke_process",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "四行程汽油机作功行程中进、排气门依旧关闭；在压缩接近终了时汽缸盖上的火花塞发出电火花，被压缩的高温高压可燃混合气适时被点燃并迅速燃烧，汽缸内气体压力急剧升高至3～5MPa、相应温度高达2200～2800K；如此高压高温的膨胀燃气急速推动活塞由上止点向下止点运动，并通过连杆带动曲轴旋转且输出机械能。",
+      "statement": "在四行程汽油机的作功行程里，进、排气门仍然关着；压缩过程临近结束时，气缸盖上的火花塞跳火，已经受到压缩的高温高压可燃混合气随即被点燃并很快烧起来，缸内气体压力骤然上升到3～5MPa，温度则高达2200～2800K；这种高温高压的燃气膨胀时猛烈推动活塞从上止点向下止点移动，再经连杆带动曲轴旋转，向外输出机械能。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k17",
       "unknowns": [],
-      "value": "压缩接近终了火花塞发出电火花点燃可燃混合气并迅速燃烧，缸内气体压力急剧升高至3～5MPa、相应温度高达2200～2800K；高压高温膨胀燃气急速推动活塞由上止点向下止点运动，并通过连杆带动曲轴旋转且输出机械能（此行程进、排气门依旧关闭）"
+      "value": "压缩快要结束时，火花塞跳火，点燃可燃混合气并使之迅速燃烧，缸内气体压力随之急剧上升到3～5MPa，温度也高达2200～2800K；膨胀着的高压高温燃气猛烈推动活塞从上止点向下止点移动，经连杆带动曲轴旋转并输出机械能（在这一行程中进、排气门仍然关闭）"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0090",
@@ -2856,7 +2856,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"conditions\":[\"四行程汽油机\"],\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0027:e01\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0090\",\"pdf_pages\":[27],\"predicate\":\"power_stroke_end_conditions\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"图1-4中曲线z-b表示活塞向下移动过程中活塞上方容积逐渐增加、汽缸内压力和温度逐渐下降；到作功行程终了的b点时，缸内气体压力降至0.3～0.5MPa，相应温度降为1300～1600K。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k17\",\"value\":\"到作功行程终了的b点，缸内气体压力降至0.3～0.5MPa，相应温度降为1300～1600K（曲线z-b表示活塞下移过程中活塞上方容积逐渐增加、压力和温度逐渐下降）\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"conditions\":[\"四行程汽油机\"],\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0027:e01\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0090\",\"pdf_pages\":[27],\"predicate\":\"power_stroke_end_conditions\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"图1-4 的曲线z-b 反映的是：活塞向下移动时，活塞上方的容积不断增大，气缸内压力、温度随之不断降低；到作功行程结束的b点，缸内气体压力已降到0.3～0.5MPa，温度则降为1300～1600K。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k17\",\"value\":\"到作功行程终了的b点，缸内气体压力降至0.3～0.5MPa，相应温度降为1300～1600K（曲线z-b表示活塞下移过程中活塞上方容积逐渐增加、压力和温度逐渐下降）\"}",
       "conditions": [
         "四行程汽油机"
       ],
@@ -2868,7 +2868,7 @@
       "predicate": "power_stroke_end_conditions",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "图1-4中曲线z-b表示活塞向下移动过程中活塞上方容积逐渐增加、汽缸内压力和温度逐渐下降；到作功行程终了的b点时，缸内气体压力降至0.3～0.5MPa，相应温度降为1300～1600K。",
+      "statement": "图1-4 的曲线z-b 反映的是：活塞向下移动时，活塞上方的容积不断增大，气缸内压力、温度随之不断降低；到作功行程结束的b点，缸内气体压力已降到0.3～0.5MPa，温度则降为1300～1600K。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k17",
       "unknowns": [],
@@ -2883,7 +2883,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"conditions\":[\"四行程汽油机\",\"排气行程\"],\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0027:e02\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0091\",\"pdf_pages\":[27],\"predicate\":\"exhaust_stroke_process\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"四行程汽油机排气行程中，曲轴在惯性力矩的作用下继续旋转，通过连杆推动活塞再次由下止点向上止点运动，此时排气门开启、进气门关闭；由于排气系统的阻力作用，缸内废气压力高于大气压力，废气在活塞的推动下经排气门排出。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k17\",\"value\":\"曲轴在惯性力矩作用下继续旋转，通过连杆推动活塞再次由下止点向上止点运动，此时排气门开启、进气门关闭；因排气系统阻力使缸内废气压力高于大气压力，废气在活塞推动下经排气门排出\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"conditions\":[\"四行程汽油机\",\"排气行程\"],\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0027:e02\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0091\",\"pdf_pages\":[27],\"predicate\":\"exhaust_stroke_process\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"排气行程时（四行程汽油机），曲轴靠惯性力矩继续转动，经连杆使活塞再一次从下止点向上止点移动，这时进气门关闭而排气门打开；受排气系统阻力的影响，缸内废气的压力要比大气压力高，于是废气被活塞推着从排气门排出。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k17\",\"value\":\"惯性力矩使曲轴继续转动，经连杆带动活塞又一次从下止点向上止点移动，此时进气门关闭、排气门打开；排气系统存在阻力，缸内废气压力因此高于大气压力，废气便被活塞推着经排气门排出\"}",
       "conditions": [
         "四行程汽油机",
         "排气行程"
@@ -2896,11 +2896,11 @@
       "predicate": "exhaust_stroke_process",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "四行程汽油机排气行程中，曲轴在惯性力矩的作用下继续旋转，通过连杆推动活塞再次由下止点向上止点运动，此时排气门开启、进气门关闭；由于排气系统的阻力作用，缸内废气压力高于大气压力，废气在活塞的推动下经排气门排出。",
+      "statement": "排气行程时（四行程汽油机），曲轴靠惯性力矩继续转动，经连杆使活塞再一次从下止点向上止点移动，这时进气门关闭而排气门打开；受排气系统阻力的影响，缸内废气的压力要比大气压力高，于是废气被活塞推着从排气门排出。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k17",
       "unknowns": [],
-      "value": "曲轴在惯性力矩作用下继续旋转，通过连杆推动活塞再次由下止点向上止点运动，此时排气门开启、进气门关闭；因排气系统阻力使缸内废气压力高于大气压力，废气在活塞推动下经排气门排出"
+      "value": "惯性力矩使曲轴继续转动，经连杆带动活塞又一次从下止点向上止点移动，此时进气门关闭、排气门打开；排气系统存在阻力，缸内废气压力因此高于大气压力，废气便被活塞推着经排气门排出"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0092",
@@ -2911,7 +2911,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"conditions\":[\"四行程汽油机\",\"排气终了\"],\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0027:e02\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0092\",\"pdf_pages\":[27],\"predicate\":\"exhaust_end_conditions\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"到排气终了的r点时，缸内气体压力约为0.105～0.115MPa，相应温度为900～1200K。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k17\",\"value\":\"到排气终了的r点，缸内气体压力约为0.105～0.115MPa，相应温度为900～1200K\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"conditions\":[\"四行程汽油机\",\"排气终了\"],\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0027:e02\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0092\",\"pdf_pages\":[27],\"predicate\":\"exhaust_end_conditions\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"排气过程结束时（即r点），缸内气体的压力大约是0.105～0.115MPa，对应的温度为900～1200K。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k17\",\"value\":\"排气终了（r点）时缸内气体的压力约0.105～0.115MPa，对应的温度为900～1200K\"}",
       "conditions": [
         "四行程汽油机",
         "排气终了"
@@ -2924,11 +2924,11 @@
       "predicate": "exhaust_end_conditions",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "到排气终了的r点时，缸内气体压力约为0.105～0.115MPa，相应温度为900～1200K。",
+      "statement": "排气过程结束时（即r点），缸内气体的压力大约是0.105～0.115MPa，对应的温度为900～1200K。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k17",
       "unknowns": [],
-      "value": "到排气终了的r点，缸内气体压力约为0.105～0.115MPa，相应温度为900～1200K"
+      "value": "排气终了（r点）时缸内气体的压力约0.105～0.115MPa，对应的温度为900～1200K"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0093",
@@ -2967,7 +2967,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"conditions\":[\"压燃式\",\"四行程\",\"压缩行程临近终了\"],\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0027:e03\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0094\",\"pdf_pages\":[27],\"predicate\":\"diesel_fuel_injection\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"四行程柴油机压缩行程临近终了时，喷油泵将柴油压力提高到约10～15MPa，通过喷油器将此高压柴油喷入缸；雾化了的柴油迅速蒸发并与压缩后的高压（3.5～4.5MPa）高温（750～1000K）空气混合，形成可燃混合气并立即自行着火燃烧。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k18\",\"value\":\"压缩行程临近终了时喷油泵将柴油压力提高到约10～15MPa，通过喷油器将高压柴油喷入缸；雾化柴油迅速蒸发并与压缩后的高压（3.5～4.5MPa）高温（750～1000K）空气混合形成可燃混合气并立即自行着火燃烧\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"conditions\":[\"压燃式\",\"四行程\",\"压缩行程临近终了\"],\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0027:e03\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0094\",\"pdf_pages\":[27],\"predicate\":\"diesel_fuel_injection\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"四行程柴油机的压缩行程快要结束时，喷油泵把柴油的压力升到约10～15MPa，再由喷油器把这股高压柴油喷进气缸；雾化后的柴油很快蒸发，同被压缩过的高压（3.5～4.5MPa）、高温（750～1000K）空气相混合，形成可燃混合气，随即自行着火燃烧。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k18\",\"value\":\"在压缩行程接近终了的时刻，喷油泵使柴油压力升高到约10～15MPa，高压柴油经由喷油器喷入缸内；雾化的柴油很快蒸发，同压缩后处于高温（750～1000K）、高压（3.5～4.5MPa）状态的空气混合，形成可燃混合气后立即自行着火燃烧\"}",
       "conditions": [
         "压燃式",
         "四行程",
@@ -2981,11 +2981,11 @@
       "predicate": "diesel_fuel_injection",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "四行程柴油机压缩行程临近终了时，喷油泵将柴油压力提高到约10～15MPa，通过喷油器将此高压柴油喷入缸；雾化了的柴油迅速蒸发并与压缩后的高压（3.5～4.5MPa）高温（750～1000K）空气混合，形成可燃混合气并立即自行着火燃烧。",
+      "statement": "四行程柴油机的压缩行程快要结束时，喷油泵把柴油的压力升到约10～15MPa，再由喷油器把这股高压柴油喷进气缸；雾化后的柴油很快蒸发，同被压缩过的高压（3.5～4.5MPa）、高温（750～1000K）空气相混合，形成可燃混合气，随即自行着火燃烧。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k18",
       "unknowns": [],
-      "value": "压缩行程临近终了时喷油泵将柴油压力提高到约10～15MPa，通过喷油器将高压柴油喷入缸；雾化柴油迅速蒸发并与压缩后的高压（3.5～4.5MPa）高温（750～1000K）空气混合形成可燃混合气并立即自行着火燃烧"
+      "value": "在压缩行程接近终了的时刻，喷油泵使柴油压力升高到约10～15MPa，高压柴油经由喷油器喷入缸内；雾化的柴油很快蒸发，同压缩后处于高温（750～1000K）、高压（3.5～4.5MPa）状态的空气混合，形成可燃混合气后立即自行着火燃烧"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0095",
@@ -2996,7 +2996,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"conditions\":[\"压燃式\",\"四行程\"],\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0027:e03\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0095\",\"pdf_pages\":[27],\"predicate\":\"diesel_combustion_and_output\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"四行程柴油机可燃混合气自行着火燃烧使汽缸内压力和温度急剧升高，分别高达6～9MPa和2000～2500K；如此高压燃气膨胀推动活塞下行，并通过连杆带动曲轴旋转而输出机械功；作功完毕后的废气因活塞上行经排气门排出。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k18\",\"value\":\"着火燃烧使缸内压力和温度急剧升高，分别高达6～9MPa和2000～2500K；高压燃气膨胀推动活塞下行并通过连杆带动曲轴旋转输出机械功；作功完毕后的废气因活塞上行经排气门排出\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"conditions\":[\"压燃式\",\"四行程\"],\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0027:e03\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0095\",\"pdf_pages\":[27],\"predicate\":\"diesel_combustion_and_output\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"在四行程柴油机中，可燃混合气自行着火燃烧后，气缸内的压力和温度都急剧上升，压力高达6～9MPa，温度高达2000～2500K；高压燃气膨胀，推动活塞向下移动，并经连杆带动曲轴转动而输出机械功；作功结束后的废气则在活塞上行时从排气门排出。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k18\",\"value\":\"混合气着火燃烧后，缸内压力、温度急剧升高，压力达到6～9MPa，温度达到2000～2500K；高压燃气膨胀，推动活塞下行，并经连杆带动曲轴旋转、输出机械功；作功完成后，废气在活塞上行时经排气门排出\"}",
       "conditions": [
         "压燃式",
         "四行程"
@@ -3009,11 +3009,11 @@
       "predicate": "diesel_combustion_and_output",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "四行程柴油机可燃混合气自行着火燃烧使汽缸内压力和温度急剧升高，分别高达6～9MPa和2000～2500K；如此高压燃气膨胀推动活塞下行，并通过连杆带动曲轴旋转而输出机械功；作功完毕后的废气因活塞上行经排气门排出。",
+      "statement": "在四行程柴油机中，可燃混合气自行着火燃烧后，气缸内的压力和温度都急剧上升，压力高达6～9MPa，温度高达2000～2500K；高压燃气膨胀，推动活塞向下移动，并经连杆带动曲轴转动而输出机械功；作功结束后的废气则在活塞上行时从排气门排出。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k18",
       "unknowns": [],
-      "value": "着火燃烧使缸内压力和温度急剧升高，分别高达6～9MPa和2000～2500K；高压燃气膨胀推动活塞下行并通过连杆带动曲轴旋转输出机械功；作功完毕后的废气因活塞上行经排气门排出"
+      "value": "混合气着火燃烧后，缸内压力、温度急剧升高，压力达到6～9MPa，温度达到2000～2500K；高压燃气膨胀，推动活塞下行，并经连杆带动曲轴旋转、输出机械功；作功完成后，废气在活塞上行时经排气门排出"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0096",
@@ -3024,7 +3024,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0027:e04\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0096\",\"pdf_pages\":[27],\"predicate\":\"traits\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"汽油机与柴油机比较，具有转速高、质量轻、噪声小、启动易、制造维修成本低等特点。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k17\",\"value\":\"具有转速高、质量轻、噪声小、启动易、制造维修成本低等特点\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0027:e04\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0096\",\"pdf_pages\":[27],\"predicate\":\"traits\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"和柴油机相比，汽油机的特点是启动容易、噪声小、质量轻、转速高，而且制造和维修成本比较低。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k17\",\"value\":\"特点是启动易、噪声小、质量轻、转速高，制造维修成本低\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -3034,11 +3034,11 @@
       "predicate": "traits",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "汽油机与柴油机比较，具有转速高、质量轻、噪声小、启动易、制造维修成本低等特点。",
+      "statement": "和柴油机相比，汽油机的特点是启动容易、噪声小、质量轻、转速高，而且制造和维修成本比较低。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k17",
       "unknowns": [],
-      "value": "具有转速高、质量轻、噪声小、启动易、制造维修成本低等特点"
+      "value": "特点是启动易、噪声小、质量轻、转速高，制造维修成本低"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0097",
@@ -3049,7 +3049,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0027:e04\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0097\",\"object_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k18\",\"pdf_pages\":[27],\"predicate\":\"fuel_consumption_higher_than\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"汽油机的燃油消耗率比柴油机约高25%左右，即燃油经济性较差。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k17\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0027:e04\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0097\",\"object_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k18\",\"pdf_pages\":[27],\"predicate\":\"fuel_consumption_higher_than\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"汽油机的燃油消耗率大约比柴油机高出25%左右，也就是说它的燃油经济性要差一些。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k17\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -3060,7 +3060,7 @@
       "predicate": "fuel_consumption_higher_than",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "汽油机的燃油消耗率比柴油机约高25%左右，即燃油经济性较差。",
+      "statement": "汽油机的燃油消耗率大约比柴油机高出25%左右，也就是说它的燃油经济性要差一些。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k17",
       "unknowns": []
@@ -3099,7 +3099,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0027:e04\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0099\",\"pdf_pages\":[27],\"predicate\":\"application_scope\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"柴油机多用于拖拉机、农业机械和工程机械上，同时也正在向中、轻型货车拓展。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k18\",\"value\":\"多用于拖拉机、农业机械和工程机械上，同时也正在向中、轻型货车拓展\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0027:e04\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0099\",\"pdf_pages\":[27],\"predicate\":\"application_scope\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"拖拉机和农业机械、工程机械上用的大多是柴油机，目前它还在向中、轻型货车领域扩展。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k18\",\"value\":\"多用于拖拉机、农业机械和工程机械上，同时也正在向中、轻型货车拓展\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -3109,7 +3109,7 @@
       "predicate": "application_scope",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "柴油机多用于拖拉机、农业机械和工程机械上，同时也正在向中、轻型货车拓展。",
+      "statement": "拖拉机和农业机械、工程机械上用的大多是柴油机，目前它还在向中、轻型货车领域扩展。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k18",
       "unknowns": [],
@@ -3204,7 +3204,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"conditions\":[\"曲轴箱换气\",\"化油器式\",\"单缸二行程\"],\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0027:e06\",\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0028:e01\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0103\",\"pdf_pages\":[27,28],\"predicate\":\"two_stroke_port_layout\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"利用曲轴箱换气的化油器式单缸二行程汽油机的缸体上有三个孔：按正文口径，排气孔2位于作功时活塞全行程的三分之二处并稍高于换气孔3，进气孔1位于汽缸下部（图1-7图例编号与正文矛盾，以正文为准，见unknowns）。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k17\",\"value\":\"缸体上有三个孔（正文口径）：进气孔1位于汽缸下部；换气孔3居中；排气孔2位于作功时活塞全行程的三分之二处，并稍高于换气孔3\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"conditions\":[\"曲轴箱换气\",\"化油器式\",\"单缸二行程\"],\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0027:e06\",\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0028:e01\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0103\",\"pdf_pages\":[27,28],\"predicate\":\"two_stroke_port_layout\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"利用曲轴箱换气的化油器式单缸二行程汽油机的缸体上有三个孔：按正文口径，排气孔2位于作功时活塞全行程的三分之二处并稍高于换气孔3，进气孔1位于汽缸下部（图1-7图例编号与正文矛盾，以正文为准，见unknowns）。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k17\",\"value\":\"按正文的说法，缸体上开有三个孔：进气孔1 在气缸下部；换气孔3 在中间；排气孔2 则处在作功时活塞全行程三分之二的位置，比换气孔3 略高\"}",
       "conditions": [
         "曲轴箱换气",
         "化油器式",
@@ -3223,7 +3223,7 @@
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k17",
       "unknowns": [],
-      "value": "缸体上有三个孔（正文口径）：进气孔1位于汽缸下部；换气孔3居中；排气孔2位于作功时活塞全行程的三分之二处，并稍高于换气孔3"
+      "value": "按正文的说法，缸体上开有三个孔：进气孔1 在气缸下部；换气孔3 在中间；排气孔2 则处在作功时活塞全行程三分之二的位置，比换气孔3 略高"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0104",
@@ -3263,7 +3263,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"conditions\":[\"曲轴箱换气\",\"化油器式\",\"单缸二行程\"],\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0028:e04\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0105\",\"pdf_pages\":[28],\"predicate\":\"two_stroke_second_stroke\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"二行程汽油机第二行程中：活塞上行到接近压缩上止点时火花塞产生电火花，点燃缸内被压缩的高温高压可燃混合气；气体燃烧使缸内温度和压力迅速升高，高压燃气膨胀迫使活塞向下移动，带动曲轴旋转并输出功率；随着活塞继续向下运动，进气孔逐渐关闭，流入曲轴箱内的混合气被压缩；当活塞接近作功行程下止点时排气孔开启，废气经排气孔、排气管、消声器排放到大气中；随后换气孔打开，曲轴箱内预压缩的新鲜可燃混合气经换气孔进入汽缸内并进一步扫除废气，直至延续到活塞上行将换气孔、排气孔关闭为止。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k17\",\"value\":\"活塞上行接近压缩上止点时火花塞产生电火花点燃缸内被压缩的高温高压可燃混合气，高压燃气膨胀迫使活塞向下移动、带动曲轴旋转并输出功率；随活塞继续下行进气孔逐渐关闭、流入曲轴箱的混合气被压缩；接近作功行程下止点时排气孔开启，废气经排气孔、排气管、消声器排到大气中；随后换气孔打开，曲轴箱内预压缩的新鲜可燃混合气经换气孔进入汽缸并进一步扫除废气，直至活塞上行将换气孔、排气孔关闭为止\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"conditions\":[\"曲轴箱换气\",\"化油器式\",\"单缸二行程\"],\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0028:e04\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0105\",\"pdf_pages\":[28],\"predicate\":\"two_stroke_second_stroke\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"二行程汽油机的第二行程是这样的：活塞上行到快要到达压缩上止点时，火花塞跳火，把缸内经过压缩的高温高压可燃混合气点燃；燃烧使缸内温度、压力迅速上升，高压燃气膨胀后把活塞往下推，曲轴被带动旋转，功率随之输出；活塞继续下行时，进气孔逐渐关闭，先前流进曲轴箱的混合气受到压缩；活塞接近作功行程的下止点，排气孔打开，废气经由排气孔、排气管和消声器排入大气；紧接着换气孔开启，曲轴箱内已经预压缩的新鲜可燃混合气从换气孔进入气缸，并进一步把废气扫出去，这一过程一直持续到活塞上行把换气孔、排气孔重新关闭为止。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k17\",\"value\":\"活塞上行到快要到达压缩上止点时，火花塞跳火点燃缸内被压缩的高温高压可燃混合气；高压燃气膨胀，迫使活塞向下运动，曲轴随之旋转并输出功率；活塞继续下行，进气孔逐渐关闭，流入曲轴箱的混合气受到压缩；到接近作功行程下止点处排气孔开启，废气经排气孔、排气管与消声器排入大气；随后换气孔开启，曲轴箱内预压缩过的新鲜可燃混合气经换气孔进入气缸，并进一步扫除废气，直到活塞上行把换气孔、排气孔关闭为止\"}",
       "conditions": [
         "曲轴箱换气",
         "化油器式",
@@ -3277,11 +3277,11 @@
       "predicate": "two_stroke_second_stroke",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "二行程汽油机第二行程中：活塞上行到接近压缩上止点时火花塞产生电火花，点燃缸内被压缩的高温高压可燃混合气；气体燃烧使缸内温度和压力迅速升高，高压燃气膨胀迫使活塞向下移动，带动曲轴旋转并输出功率；随着活塞继续向下运动，进气孔逐渐关闭，流入曲轴箱内的混合气被压缩；当活塞接近作功行程下止点时排气孔开启，废气经排气孔、排气管、消声器排放到大气中；随后换气孔打开，曲轴箱内预压缩的新鲜可燃混合气经换气孔进入汽缸内并进一步扫除废气，直至延续到活塞上行将换气孔、排气孔关闭为止。",
+      "statement": "二行程汽油机的第二行程是这样的：活塞上行到快要到达压缩上止点时，火花塞跳火，把缸内经过压缩的高温高压可燃混合气点燃；燃烧使缸内温度、压力迅速上升，高压燃气膨胀后把活塞往下推，曲轴被带动旋转，功率随之输出；活塞继续下行时，进气孔逐渐关闭，先前流进曲轴箱的混合气受到压缩；活塞接近作功行程的下止点，排气孔打开，废气经由排气孔、排气管和消声器排入大气；紧接着换气孔开启，曲轴箱内已经预压缩的新鲜可燃混合气从换气孔进入气缸，并进一步把废气扫出去，这一过程一直持续到活塞上行把换气孔、排气孔重新关闭为止。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k17",
       "unknowns": [],
-      "value": "活塞上行接近压缩上止点时火花塞产生电火花点燃缸内被压缩的高温高压可燃混合气，高压燃气膨胀迫使活塞向下移动、带动曲轴旋转并输出功率；随活塞继续下行进气孔逐渐关闭、流入曲轴箱的混合气被压缩；接近作功行程下止点时排气孔开启，废气经排气孔、排气管、消声器排到大气中；随后换气孔打开，曲轴箱内预压缩的新鲜可燃混合气经换气孔进入汽缸并进一步扫除废气，直至活塞上行将换气孔、排气孔关闭为止"
+      "value": "活塞上行到快要到达压缩上止点时，火花塞跳火点燃缸内被压缩的高温高压可燃混合气；高压燃气膨胀，迫使活塞向下运动，曲轴随之旋转并输出功率；活塞继续下行，进气孔逐渐关闭，流入曲轴箱的混合气受到压缩；到接近作功行程下止点处排气孔开启，废气经排气孔、排气管与消声器排入大气；随后换气孔开启，曲轴箱内预压缩过的新鲜可燃混合气经换气孔进入气缸，并进一步扫除废气，直到活塞上行把换气孔、排气孔关闭为止"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0106",
@@ -3292,7 +3292,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"conditions\":[\"带换气泵的二行程柴油机\"],\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0028:e05\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0106\",\"pdf_pages\":[28],\"predicate\":\"function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"二行程柴油机中空气由换气泵提高压力后，经汽缸外部的空气室和汽缸上的进气孔进入汽缸进行换气。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k45\",\"value\":\"将空气提高压力后，经汽缸外部的空气室和汽缸上的进气孔泵入汽缸进行换气（二行程柴油机）\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"conditions\":[\"带换气泵的二行程柴油机\"],\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0028:e05\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0106\",\"pdf_pages\":[28],\"predicate\":\"function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"在二行程柴油机里，空气先由换气泵提高压力，然后经过气缸外面的空气室以及气缸上的进气孔进入气缸，从而实现换气。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k45\",\"value\":\"将空气提高压力后，经汽缸外部的空气室和汽缸上的进气孔泵入汽缸进行换气（二行程柴油机）\"}",
       "conditions": [
         "带换气泵的二行程柴油机"
       ],
@@ -3304,7 +3304,7 @@
       "predicate": "function",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "二行程柴油机中空气由换气泵提高压力后，经汽缸外部的空气室和汽缸上的进气孔进入汽缸进行换气。",
+      "statement": "在二行程柴油机里，空气先由换气泵提高压力，然后经过气缸外面的空气室以及气缸上的进气孔进入气缸，从而实现换气。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k45",
       "unknowns": [],
@@ -3347,7 +3347,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"conditions\":[\"带换气泵\",\"单缸二行程\"],\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0028:e06\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0108\",\"pdf_pages\":[28],\"predicate\":\"two_stroke_first_stroke\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"二行程柴油机第一行程中：活塞由下止点向上止点运动时进气孔和排气孔均已开启，换气泵将提高压力后的空气泵入汽缸进行换气；当活塞继续上行使进气孔和排气孔关闭时开始压缩缸内的空气；当活塞接近上止点时，喷油器向缸内喷入的雾状柴油迅速与空气混合，形成可燃混合气并自行着火燃烧。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k18\",\"value\":\"活塞由下止点向上止点运动时进气孔和排气孔均已开启，换气泵将提高压力后的空气泵入汽缸进行换气；活塞继续上行使两孔关闭时开始压缩缸内空气；活塞接近上止点时喷油器向缸内喷入的雾状柴油迅速与空气混合，形成可燃混合气并自行着火燃烧\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"conditions\":[\"带换气泵\",\"单缸二行程\"],\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0028:e06\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0108\",\"pdf_pages\":[28],\"predicate\":\"two_stroke_first_stroke\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"二行程柴油机的第一行程：活塞从下止点向上止点移动的过程中，进气孔与排气孔起初都开着，换气泵把增压后的空气送入气缸进行换气；活塞继续上行，把进气孔和排气孔遮闭以后，缸内空气开始被压缩；待活塞接近上止点，喷油器喷入缸内的雾状柴油便迅速同空气混合形成可燃混合气，随即自行着火燃烧。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k18\",\"value\":\"活塞从下止点向上止点移动时，排气孔和进气孔都开着，换气泵把提高压力后的空气送入气缸进行换气；活塞再上行一段，两孔关闭，缸内空气开始受压缩；到活塞接近上止点时，喷油器喷入缸内的雾状柴油很快同空气混合，形成可燃混合气并自行着火燃烧\"}",
       "conditions": [
         "带换气泵",
         "单缸二行程"
@@ -3360,11 +3360,11 @@
       "predicate": "two_stroke_first_stroke",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "二行程柴油机第一行程中：活塞由下止点向上止点运动时进气孔和排气孔均已开启，换气泵将提高压力后的空气泵入汽缸进行换气；当活塞继续上行使进气孔和排气孔关闭时开始压缩缸内的空气；当活塞接近上止点时，喷油器向缸内喷入的雾状柴油迅速与空气混合，形成可燃混合气并自行着火燃烧。",
+      "statement": "二行程柴油机的第一行程：活塞从下止点向上止点移动的过程中，进气孔与排气孔起初都开着，换气泵把增压后的空气送入气缸进行换气；活塞继续上行，把进气孔和排气孔遮闭以后，缸内空气开始被压缩；待活塞接近上止点，喷油器喷入缸内的雾状柴油便迅速同空气混合形成可燃混合气，随即自行着火燃烧。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k18",
       "unknowns": [],
-      "value": "活塞由下止点向上止点运动时进气孔和排气孔均已开启，换气泵将提高压力后的空气泵入汽缸进行换气；活塞继续上行使两孔关闭时开始压缩缸内空气；活塞接近上止点时喷油器向缸内喷入的雾状柴油迅速与空气混合，形成可燃混合气并自行着火燃烧"
+      "value": "活塞从下止点向上止点移动时，排气孔和进气孔都开着，换气泵把提高压力后的空气送入气缸进行换气；活塞再上行一段，两孔关闭，缸内空气开始受压缩；到活塞接近上止点时，喷油器喷入缸内的雾状柴油很快同空气混合，形成可燃混合气并自行着火燃烧"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0109",
@@ -3375,7 +3375,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"conditions\":[\"带换气泵\",\"单缸二行程\"],\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0028:e06\",\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0029:e02\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0109\",\"pdf_pages\":[28,29],\"predicate\":\"two_stroke_second_stroke\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"二行程柴油机第二行程中：活塞到达上止点后，可燃混合气着火燃烧产生的高温高压气体推动活塞下行作功；直至排气孔开启，废气随即靠自身压力排出缸外；此后缸内压力随之降低，进气孔开启，进行与二行程汽油机类似的换气过程，直至进气孔完全被遮盖。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k18\",\"value\":\"活塞到达上止点后，可燃混合气着火燃烧产生的高温高压气体推动活塞下行作功；直至排气孔开启，废气随即靠自身压力排出缸外；此后缸内压力随之降低，进气孔开启，进行与二行程汽油机类似的换气过程，直至进气孔完全被遮盖\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"conditions\":[\"带换气泵\",\"单缸二行程\"],\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0028:e06\",\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0029:e02\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0109\",\"pdf_pages\":[28,29],\"predicate\":\"two_stroke_second_stroke\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"二行程柴油机的第二行程：活塞到上止点以后，可燃混合气着火燃烧，所产生的高温高压气体推动活塞向下移动而作功；到排气孔打开时，废气就凭借自身的压力排出缸外；随后缸内压力下降，进气孔打开，开始一个同二行程汽油机相仿的换气过程，一直到进气孔被完全遮住为止。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k18\",\"value\":\"上止点之后，着火燃烧的可燃混合气产生高温高压气体，推动活塞下行而作功；排气孔一开启，废气便靠自身压力排出缸外；接着缸内压力下降、进气孔打开，换气过程与二行程汽油机的大体相同，直到进气孔被完全遮盖\"}",
       "conditions": [
         "带换气泵",
         "单缸二行程"
@@ -3389,11 +3389,11 @@
       "predicate": "two_stroke_second_stroke",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "二行程柴油机第二行程中：活塞到达上止点后，可燃混合气着火燃烧产生的高温高压气体推动活塞下行作功；直至排气孔开启，废气随即靠自身压力排出缸外；此后缸内压力随之降低，进气孔开启，进行与二行程汽油机类似的换气过程，直至进气孔完全被遮盖。",
+      "statement": "二行程柴油机的第二行程：活塞到上止点以后，可燃混合气着火燃烧，所产生的高温高压气体推动活塞向下移动而作功；到排气孔打开时，废气就凭借自身的压力排出缸外；随后缸内压力下降，进气孔打开，开始一个同二行程汽油机相仿的换气过程，一直到进气孔被完全遮住为止。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k18",
       "unknowns": [],
-      "value": "活塞到达上止点后，可燃混合气着火燃烧产生的高温高压气体推动活塞下行作功；直至排气孔开启，废气随即靠自身压力排出缸外；此后缸内压力随之降低，进气孔开启，进行与二行程汽油机类似的换气过程，直至进气孔完全被遮盖"
+      "value": "上止点之后，着火燃烧的可燃混合气产生高温高压气体，推动活塞下行而作功；排气孔一开启，废气便靠自身压力排出缸外；接着缸内压力下降、进气孔打开，换气过程与二行程汽油机的大体相同，直到进气孔被完全遮盖"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0110",
@@ -3404,7 +3404,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0029:e02\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0110\",\"pdf_pages\":[29],\"predicate\":\"is_defined_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"这种利用换气泵纯空气换气、废气经汽缸盖排气门排出的二行程柴油机称为气门-窗孔直流换气式二行程柴油机，它利用纯空气扫除废气，经济性较高。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k46\",\"value\":\"此种形式的内燃机（进气孔开启后由泵入纯空气进行换气、废气经汽缸盖上排气门排出）称为气门-窗孔直流换气式二行程柴油机；它利用纯空气扫除废气，经济性较高\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0029:e02\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0110\",\"pdf_pages\":[29],\"predicate\":\"is_defined_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"这类二行程柴油机靠换气泵用纯空气换气，废气则从气缸盖上的排气门排出，所以叫作气门-窗孔直流换气式二行程柴油机；因为是用纯空气来扫除废气的，它的经济性比较高。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k46\",\"value\":\"此种形式的内燃机（进气孔开启后由泵入纯空气进行换气、废气经汽缸盖上排气门排出）称为气门-窗孔直流换气式二行程柴油机；它利用纯空气扫除废气，经济性较高\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -3414,7 +3414,7 @@
       "predicate": "is_defined_as",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "这种利用换气泵纯空气换气、废气经汽缸盖排气门排出的二行程柴油机称为气门-窗孔直流换气式二行程柴油机，它利用纯空气扫除废气，经济性较高。",
+      "statement": "这类二行程柴油机靠换气泵用纯空气换气，废气则从气缸盖上的排气门排出，所以叫作气门-窗孔直流换气式二行程柴油机；因为是用纯空气来扫除废气的，它的经济性比较高。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k46",
       "unknowns": [],
@@ -3429,7 +3429,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"conditions\":[\"二行程内燃机\",\"图1-9\"],\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0029:e03\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0111\",\"pdf_pages\":[29],\"predicate\":\"indicator_sequence\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"二行程内燃机示功图（图1-9）描述的过程序列为：活塞由下止点向上止点运动并使排气孔完全关闭时（a点）压缩过程开始；直到压缩行程上止点前的c点开始点火（或喷油），c-f线段表明随可燃混合气燃烧缸内压力迅速增高；紧接着燃气高压迫使活塞下行作功至b点，此时排气孔开启；活塞继续下移将换气孔开启，曲轴箱内的新鲜混合气（或纯空气）开始进入汽缸；排气一直延续到活塞到达下止点后、再上行到将排气孔关闭为止。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k10\",\"value\":\"示功图（图1-9）过程：活塞上行至排气孔完全关闭（a点）压缩开始；压缩行程上止点前的c点开始点火（或喷油）；c-f线段表示随可燃混合气燃烧缸内压力迅速增高；燃气高压迫使活塞下行作功至b点；b点后排气孔开启排气；活塞继续下移换气孔开启、新鲜混合气（或纯空气）进入汽缸；排气延续到活塞达下止点后再上行至排气孔关闭为止\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"conditions\":[\"二行程内燃机\",\"图1-9\"],\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0029:e03\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0111\",\"pdf_pages\":[29],\"predicate\":\"indicator_sequence\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"图1-9 是二行程内燃机的示功图，它表示的过程依次是：活塞从下止点向上止点移动，在排气孔被完全关闭的时刻（a点），压缩过程开始；到压缩行程上止点之前的c点，点火（或喷油）开始；c-f 这一段说明可燃混合气燃烧时缸内压力迅速上升；随后高压燃气迫使活塞下行作功，到b点时排气孔打开；活塞再往下移，换气孔开启，曲轴箱里的新鲜混合气（或纯空气）开始进入气缸；排气则一直持续到活塞到达下止点以后、再次上行把排气孔关闭为止。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k10\",\"value\":\"示功图（图1-9）过程：活塞上行至排气孔完全关闭（a点）压缩开始；压缩行程上止点前的c点开始点火（或喷油）；c-f线段表示随可燃混合气燃烧缸内压力迅速增高；燃气高压迫使活塞下行作功至b点；b点后排气孔开启排气；活塞继续下移换气孔开启、新鲜混合气（或纯空气）进入汽缸；排气延续到活塞达下止点后再上行至排气孔关闭为止\"}",
       "conditions": [
         "二行程内燃机",
         "图1-9"
@@ -3442,7 +3442,7 @@
       "predicate": "indicator_sequence",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "二行程内燃机示功图（图1-9）描述的过程序列为：活塞由下止点向上止点运动并使排气孔完全关闭时（a点）压缩过程开始；直到压缩行程上止点前的c点开始点火（或喷油），c-f线段表明随可燃混合气燃烧缸内压力迅速增高；紧接着燃气高压迫使活塞下行作功至b点，此时排气孔开启；活塞继续下移将换气孔开启，曲轴箱内的新鲜混合气（或纯空气）开始进入汽缸；排气一直延续到活塞到达下止点后、再上行到将排气孔关闭为止。",
+      "statement": "图1-9 是二行程内燃机的示功图，它表示的过程依次是：活塞从下止点向上止点移动，在排气孔被完全关闭的时刻（a点），压缩过程开始；到压缩行程上止点之前的c点，点火（或喷油）开始；c-f 这一段说明可燃混合气燃烧时缸内压力迅速上升；随后高压燃气迫使活塞下行作功，到b点时排气孔打开；活塞再往下移，换气孔开启，曲轴箱里的新鲜混合气（或纯空气）开始进入气缸；排气则一直持续到活塞到达下止点以后、再次上行把排气孔关闭为止。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k10",
       "unknowns": [],
@@ -3509,7 +3509,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0029:e03\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0114\",\"pdf_pages\":[29],\"predicate\":\"term_occurrence_as_printed\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"书中出现『自由排气』称谓：在示功图综述段中，该称谓句按原文语序紧接换气孔开启、新鲜充量进入汽缸的表述之后，『此时段』的语义归属存在歧义（见unknowns），此处按原文照录登记。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k52\",\"value\":\"原文语序：『…废气以0.3～0.6MPa压力及声速从缸内排出。活塞继续下移将换气孔开启，曲轴箱内的新鲜混合气（或纯空气）开始进入汽缸，此时段的排气称为自由排气。』——『此时段』的所指存在语序歧义，按原文照录\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0029:e03\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0114\",\"pdf_pages\":[29],\"predicate\":\"term_occurrence_as_printed\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"书中出现『自由排气』称谓：在示功图综述段中，该称谓句按原文语序紧接换气孔开启、新鲜充量进入汽缸的表述之后，『此时段』的语义归属存在歧义（见unknowns），此处按原文照录登记。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k52\",\"value\":\"原句的语序存在歧义：废气以0.3～0.6MPa的压力并按声速从缸内排出；随着活塞继续下移，换气孔被打开，曲轴箱内的新鲜混合气（或纯空气）开始进入汽缸。书中称『此时段』的排气为自由排气，而『此时段』指哪一时段在语序上有歧义，此处照原意记录、不作裁决\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -3523,7 +3523,7 @@
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k52",
       "unknowns": [],
-      "value": "原文语序：『…废气以0.3～0.6MPa压力及声速从缸内排出。活塞继续下移将换气孔开启，曲轴箱内的新鲜混合气（或纯空气）开始进入汽缸，此时段的排气称为自由排气。』——『此时段』的所指存在语序歧义，按原文照录"
+      "value": "原句的语序存在歧义：废气以0.3～0.6MPa的压力并按声速从缸内排出；随着活塞继续下移，换气孔被打开，曲轴箱内的新鲜混合气（或纯空气）开始进入汽缸。书中称『此时段』的排气为自由排气，而『此时段』指哪一时段在语序上有歧义，此处照原意记录、不作裁决"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0115",
@@ -3534,7 +3534,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"conditions\":[\"缸径、行程、压缩比和转速相同\",\"理论值\"],\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0030:e01\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0115\",\"object_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k09\",\"pdf_pages\":[30],\"predicate\":\"theoretical_power_multiple_of\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"二行程内燃机的曲轴每转一圈完成一个工作循环，因此当缸径、行程、压缩比和转速相同时，其理论上的功率为四行程内燃机功率的两倍。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k10\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"conditions\":[\"缸径、行程、压缩比和转速相同\",\"理论值\"],\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0030:e01\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0115\",\"object_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k09\",\"pdf_pages\":[30],\"predicate\":\"theoretical_power_multiple_of\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"曲轴每转一圈，二行程内燃机就完成一个工作循环；所以在缸径、行程、压缩比以及转速都相同的条件下，它的理论功率是四行程内燃机的两倍。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k10\"}",
       "conditions": [
         "缸径、行程、压缩比和转速相同",
         "理论值"
@@ -3548,7 +3548,7 @@
       "predicate": "theoretical_power_multiple_of",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "二行程内燃机的曲轴每转一圈完成一个工作循环，因此当缸径、行程、压缩比和转速相同时，其理论上的功率为四行程内燃机功率的两倍。",
+      "statement": "曲轴每转一圈，二行程内燃机就完成一个工作循环；所以在缸径、行程、压缩比以及转速都相同的条件下，它的理论功率是四行程内燃机的两倍。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k10",
       "unknowns": []
@@ -3562,7 +3562,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"conditions\":[\"转速相同\"],\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0030:e02\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0116\",\"object_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k09\",\"pdf_pages\":[30],\"predicate\":\"firing_frequency_multiple_of\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"当转速相同时，二行程内燃机的作功次数是四行程内燃机的两倍，因此其运转较平稳，单缸机的比较更显著。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k10\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"conditions\":[\"转速相同\"],\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0030:e02\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0116\",\"object_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k09\",\"pdf_pages\":[30],\"predicate\":\"firing_frequency_multiple_of\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"在转速相同的条件下，二行程内燃机作功的次数为四行程内燃机的两倍，所以它运转起来比较平稳，这一点在单缸机上的对比尤其明显。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k10\"}",
       "conditions": [
         "转速相同"
       ],
@@ -3575,7 +3575,7 @@
       "predicate": "firing_frequency_multiple_of",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "当转速相同时，二行程内燃机的作功次数是四行程内燃机的两倍，因此其运转较平稳，单缸机的比较更显著。",
+      "statement": "在转速相同的条件下，二行程内燃机作功的次数为四行程内燃机的两倍，所以它运转起来比较平稳，这一点在单缸机上的对比尤其明显。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k10",
       "unknowns": []
@@ -3589,7 +3589,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0030:e03\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0117\",\"pdf_pages\":[30],\"predicate\":\"valve_train_simplification\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"二行程内燃机没有气门或只有排气门，从而使其配气机构大大简化。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k10\",\"value\":\"没有气门或只有排气门，从而使其配气机构大大简化\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0030:e03\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0117\",\"pdf_pages\":[30],\"predicate\":\"valve_train_simplification\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"二行程内燃机要么不设气门，要么只保留排气门，因此它的配气机构得以大为简化。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k10\",\"value\":\"没有气门或只有排气门，从而使其配气机构大大简化\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -3599,7 +3599,7 @@
       "predicate": "valve_train_simplification",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "二行程内燃机没有气门或只有排气门，从而使其配气机构大大简化。",
+      "statement": "二行程内燃机要么不设气门，要么只保留排气门，因此它的配气机构得以大为简化。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k10",
       "unknowns": [],
@@ -3614,7 +3614,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0030:e04\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0118\",\"pdf_pages\":[30],\"predicate\":\"scavenging_mixture_loss\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"二行程内燃机换气过程中单纯排气、进气的时间极短，以致废气排不尽和部分新鲜气体随废气排出，不可避免地存在新鲜气体与废气的混合；因此其经济性、环保性较四行程内燃机差。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k10\",\"value\":\"换气过程中单纯排气、进气的时间极短，以致废气排不尽和部分新鲜气体随废气排出，不可避免地存在新鲜气体与废气的混合；因此其经济性、环保性较四行程内燃机差\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0030:e04\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0118\",\"pdf_pages\":[30],\"predicate\":\"scavenging_mixture_loss\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"二行程内燃机在换气时，专门用来排气和进气的时间非常短，结果是一部分废气残留缸内，同时又有一部分新鲜气体跟着废气跑掉，新鲜气体与废气难免混在一起；所以同四行程内燃机相比，它的经济性和环保性都要差一些。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k10\",\"value\":\"换气时只进行排气、进气的时间极短，废气因此排不干净，还有些新鲜气体会随废气一同排出，新鲜气体与废气的混合无法避免；故其经济性和环保性不及四行程内燃机\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -3624,11 +3624,11 @@
       "predicate": "scavenging_mixture_loss",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "二行程内燃机换气过程中单纯排气、进气的时间极短，以致废气排不尽和部分新鲜气体随废气排出，不可避免地存在新鲜气体与废气的混合；因此其经济性、环保性较四行程内燃机差。",
+      "statement": "二行程内燃机在换气时，专门用来排气和进气的时间非常短，结果是一部分废气残留缸内，同时又有一部分新鲜气体跟着废气跑掉，新鲜气体与废气难免混在一起；所以同四行程内燃机相比，它的经济性和环保性都要差一些。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k10",
       "unknowns": [],
-      "value": "换气过程中单纯排气、进气的时间极短，以致废气排不尽和部分新鲜气体随废气排出，不可避免地存在新鲜气体与废气的混合；因此其经济性、环保性较四行程内燃机差"
+      "value": "换气时只进行排气、进气的时间极短，废气因此排不干净，还有些新鲜气体会随废气一同排出，新鲜气体与废气的混合无法避免；故其经济性和环保性不及四行程内燃机"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0119",
@@ -3639,7 +3639,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"conditions\":[\"实际值\"],\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0030:e04\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0119\",\"object_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k09\",\"pdf_pages\":[30],\"predicate\":\"actual_power_multiple_of\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"由于换气混合损失，二行程内燃机实际功率只是四行程内燃机的1.5～1.6倍。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k10\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"conditions\":[\"实际值\"],\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0030:e04\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0119\",\"object_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k09\",\"pdf_pages\":[30],\"predicate\":\"actual_power_multiple_of\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"因为存在换气混合损失，二行程内燃机的实际功率仅仅为四行程内燃机的1.5～1.6倍。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k10\"}",
       "conditions": [
         "实际值"
       ],
@@ -3652,7 +3652,7 @@
       "predicate": "actual_power_multiple_of",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "由于换气混合损失，二行程内燃机实际功率只是四行程内燃机的1.5～1.6倍。",
+      "statement": "因为存在换气混合损失，二行程内燃机的实际功率仅仅为四行程内燃机的1.5～1.6倍。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k10",
       "unknowns": []
@@ -3691,7 +3691,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0030:e07\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0121\",\"pdf_pages\":[30],\"predicate\":\"stroke_work_distribution\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"四行程内燃机每一工作循环中，只有一个行程是作功行程，其余三个行程为辅助行程并消耗功。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k09\",\"value\":\"每一工作循环中只有一个行程是作功行程，其余三个行程为辅助行程并消耗功\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0030:e07\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0121\",\"pdf_pages\":[30],\"predicate\":\"stroke_work_distribution\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"在四行程内燃机的每个工作循环里，作功的只有其中一个行程，剩下的三个行程都是要消耗功的辅助行程。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k09\",\"value\":\"每一工作循环中只有一个行程是作功行程，其余三个行程为辅助行程并消耗功\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -3701,7 +3701,7 @@
       "predicate": "stroke_work_distribution",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "四行程内燃机每一工作循环中，只有一个行程是作功行程，其余三个行程为辅助行程并消耗功。",
+      "statement": "在四行程内燃机的每个工作循环里，作功的只有其中一个行程，剩下的三个行程都是要消耗功的辅助行程。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k09",
       "unknowns": [],
@@ -3716,7 +3716,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0030:e07\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0122\",\"pdf_pages\":[30],\"predicate\":\"speed_unevenness_and_mitigation\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"在单缸内燃机中作功行程时的曲轴转速高于其他三个行程时的曲轴转速；曲轴转速的不均匀性使内燃机运转不平稳，各运动件因承受冲击交变载荷而过早磨损或损坏，甚至影响作业机械的作业质量；对此常采用在曲轴上安装飞轮和多缸结构改善这一情况并增大内燃机功率。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k11\",\"value\":\"单缸机作功行程曲轴转速高于其他三个行程；转速不均匀使运转不平稳、运动件承受冲击交变载荷而过早磨损或损坏、甚至影响作业机械作业质量；常采用在曲轴上安装飞轮和多缸结构改善并增大功率\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0030:e07\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0122\",\"pdf_pages\":[30],\"predicate\":\"speed_unevenness_and_mitigation\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"单缸内燃机在作功行程时的曲轴转速，要比其余三个行程时高；转速不均匀会让内燃机运转不平稳，各运动件由于承受冲击性的交变载荷而出现过早磨损甚至损坏，有时还会影响到作业机械的作业质量；为了改善这一点，通常在曲轴上装飞轮，并采用多缸结构，同时这样也能增大内燃机的功率。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k11\",\"value\":\"单缸机作功行程曲轴转速高于其他三个行程；转速不均匀使运转不平稳、运动件承受冲击交变载荷而过早磨损或损坏、甚至影响作业机械作业质量；常采用在曲轴上安装飞轮和多缸结构改善并增大功率\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -3726,7 +3726,7 @@
       "predicate": "speed_unevenness_and_mitigation",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "在单缸内燃机中作功行程时的曲轴转速高于其他三个行程时的曲轴转速；曲轴转速的不均匀性使内燃机运转不平稳，各运动件因承受冲击交变载荷而过早磨损或损坏，甚至影响作业机械的作业质量；对此常采用在曲轴上安装飞轮和多缸结构改善这一情况并增大内燃机功率。",
+      "statement": "单缸内燃机在作功行程时的曲轴转速，要比其余三个行程时高；转速不均匀会让内燃机运转不平稳，各运动件由于承受冲击性的交变载荷而出现过早磨损甚至损坏，有时还会影响到作业机械的作业质量；为了改善这一点，通常在曲轴上装飞轮，并采用多缸结构，同时这样也能增大内燃机的功率。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k11",
       "unknowns": [],
@@ -3741,7 +3741,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0030:e08\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0123\",\"pdf_pages\":[30],\"predicate\":\"firing_uniformity_requirement\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"多缸四行程内燃机各缸活塞连杆均与同一曲轴相联，各缸每一工作循环过程相同，曲轴每旋转两圈各缸均要完成一个工作循环；为保证曲轴转速的均匀性，各缸作功行程应均布在720°曲轴转角内，且每缸作功的先后应得到最佳的合理安排。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k12\",\"value\":\"各缸活塞连杆均与同一曲轴相联、各缸每一工作循环过程相同；曲轴每旋转两圈各缸均要完成一个工作循环；为保证曲轴转速均匀性，各缸作功行程应均布在720°曲轴转角内，且每缸作功的先后应得到最佳的合理安排\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0030:e08\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0123\",\"pdf_pages\":[30],\"predicate\":\"firing_uniformity_requirement\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"多缸四行程内燃机中，各个气缸的活塞连杆都连接在同一根曲轴上，每个缸的工作循环过程都一样，曲轴每转两圈各缸都要完成一个工作循环；要使曲轴转速保持均匀，各缸的作功行程就应当均匀分布在720°的曲轴转角范围之内，并且各缸作功的先后次序要安排得最为合理。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k12\",\"value\":\"各缸的活塞连杆都连在同一根曲轴上，每个缸的工作循环过程相同；曲轴每转两圈，各缸都要完成一个工作循环；要使曲轴转速均匀，各缸作功行程应均匀分布在720°的曲轴转角范围内，并且每缸作功先后的安排要最为合理\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -3751,11 +3751,11 @@
       "predicate": "firing_uniformity_requirement",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "多缸四行程内燃机各缸活塞连杆均与同一曲轴相联，各缸每一工作循环过程相同，曲轴每旋转两圈各缸均要完成一个工作循环；为保证曲轴转速的均匀性，各缸作功行程应均布在720°曲轴转角内，且每缸作功的先后应得到最佳的合理安排。",
+      "statement": "多缸四行程内燃机中，各个气缸的活塞连杆都连接在同一根曲轴上，每个缸的工作循环过程都一样，曲轴每转两圈各缸都要完成一个工作循环；要使曲轴转速保持均匀，各缸的作功行程就应当均匀分布在720°的曲轴转角范围之内，并且各缸作功的先后次序要安排得最为合理。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k12",
       "unknowns": [],
-      "value": "各缸活塞连杆均与同一曲轴相联、各缸每一工作循环过程相同；曲轴每旋转两圈各缸均要完成一个工作循环；为保证曲轴转速均匀性，各缸作功行程应均布在720°曲轴转角内，且每缸作功的先后应得到最佳的合理安排"
+      "value": "各缸的活塞连杆都连在同一根曲轴上，每个缸的工作循环过程相同；曲轴每转两圈，各缸都要完成一个工作循环；要使曲轴转速均匀，各缸作功行程应均匀分布在720°的曲轴转角范围内，并且每缸作功先后的安排要最为合理"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0124",
@@ -3816,7 +3816,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0031:e01\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0126\",\"pdf_pages\":[31],\"predicate\":\"standard_issue\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"为便于内燃机的制造、营销、使用、维修和管理，我国于1991年重新审定颁布了内燃机名称和型号编制方法国家标准GB725—91。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k47\",\"value\":\"我国于1991年重新审定颁布（GB725—91），目的为便于内燃机的制造、营销、使用、维修和管理\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0031:e01\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0126\",\"pdf_pages\":[31],\"predicate\":\"standard_issue\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"为了方便内燃机的制造、营销、使用、维修与管理工作，我国在1991年对内燃机名称和型号编制方法的国家标准GB725—91重新作了审定并颁布。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k47\",\"value\":\"我国于1991年重新审定颁布（GB725—91），目的为便于内燃机的制造、营销、使用、维修和管理\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -3826,7 +3826,7 @@
       "predicate": "standard_issue",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "为便于内燃机的制造、营销、使用、维修和管理，我国于1991年重新审定颁布了内燃机名称和型号编制方法国家标准GB725—91。",
+      "statement": "为了方便内燃机的制造、营销、使用、维修与管理工作，我国在1991年对内燃机名称和型号编制方法的国家标准GB725—91重新作了审定并颁布。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k47",
       "unknowns": [],
@@ -3841,7 +3841,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0031:e01\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0127\",\"pdf_pages\":[31],\"predicate\":\"naming_rule\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"该标准规定内燃机产品名称均按所采用的燃料命名，如柴油机、汽油机、煤气机、沼气机、双（多种）燃料发动机等。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k47\",\"value\":\"内燃机产品名称均按所采用的燃料命名，如柴油机、汽油机、煤气机、沼气机、双（多种）燃料发动机等\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0031:e01\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0127\",\"pdf_pages\":[31],\"predicate\":\"naming_rule\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"按照这一标准，内燃机产品的名称都以所用燃料来定，例如汽油机、柴油机、沼气机、煤气机，以及双（多种）燃料发动机等。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k47\",\"value\":\"内燃机产品名称以所采用的燃料为命名依据，如煤气机、沼气机、汽油机、柴油机、双（多种）燃料发动机等\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -3851,11 +3851,11 @@
       "predicate": "naming_rule",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "该标准规定内燃机产品名称均按所采用的燃料命名，如柴油机、汽油机、煤气机、沼气机、双（多种）燃料发动机等。",
+      "statement": "按照这一标准，内燃机产品的名称都以所用燃料来定，例如汽油机、柴油机、沼气机、煤气机，以及双（多种）燃料发动机等。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k47",
       "unknowns": [],
-      "value": "内燃机产品名称均按所采用的燃料命名，如柴油机、汽油机、煤气机、沼气机、双（多种）燃料发动机等"
+      "value": "内燃机产品名称以所采用的燃料为命名依据，如煤气机、沼气机、汽油机、柴油机、双（多种）燃料发动机等"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0128",
@@ -3892,7 +3892,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0031:e03\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0129\",\"pdf_pages\":[31],\"predicate\":\"head_section_definition\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"型号首部为产品系列符号和（或）换代标志符号，由制造厂根据需要自选相应字母表示，但需主管部门或部主管标准化机构核准。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k47\",\"value\":\"首部为产品系列符号和（或）换代标志符号，由制造厂根据需要自选相应字母表示，但需主管部门或部主管标准化机构核准\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0031:e03\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0129\",\"pdf_pages\":[31],\"predicate\":\"head_section_definition\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"型号的首部是产品系列符号和（或）换代标志符号，用哪几个字母表示由制造厂按需要自行选定，不过要经过主管部门或者部主管标准化机构的核准。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k47\",\"value\":\"首部代表产品系列符号与（或）换代标志符号，相应字母由制造厂视需要自行选取，但须经主管部门或部主管标准化机构核准\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -3902,11 +3902,11 @@
       "predicate": "head_section_definition",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "型号首部为产品系列符号和（或）换代标志符号，由制造厂根据需要自选相应字母表示，但需主管部门或部主管标准化机构核准。",
+      "statement": "型号的首部是产品系列符号和（或）换代标志符号，用哪几个字母表示由制造厂按需要自行选定，不过要经过主管部门或者部主管标准化机构的核准。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k47",
       "unknowns": [],
-      "value": "首部为产品系列符号和（或）换代标志符号，由制造厂根据需要自选相应字母表示，但需主管部门或部主管标准化机构核准"
+      "value": "首部代表产品系列符号与（或）换代标志符号，相应字母由制造厂视需要自行选取，但须经主管部门或部主管标准化机构核准"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0130",
@@ -3917,7 +3917,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0031:e03\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0130\",\"pdf_pages\":[31],\"predicate\":\"middle_section_definition\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"型号中部由缸数符号、行程符号、汽缸排列形式符号、缸径符号组成。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k47\",\"value\":\"中部由缸数符号、行程符号、汽缸排列形式符号、缸径符号组成\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0031:e03\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0130\",\"pdf_pages\":[31],\"predicate\":\"middle_section_definition\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"型号的中部由缸径符号、汽缸排列形式符号、行程符号和缸数符号构成。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k47\",\"value\":\"中部包括缸径符号、汽缸排列形式符号、行程符号以及缸数符号\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -3927,11 +3927,11 @@
       "predicate": "middle_section_definition",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "型号中部由缸数符号、行程符号、汽缸排列形式符号、缸径符号组成。",
+      "statement": "型号的中部由缸径符号、汽缸排列形式符号、行程符号和缸数符号构成。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k47",
       "unknowns": [],
-      "value": "中部由缸数符号、行程符号、汽缸排列形式符号、缸径符号组成"
+      "value": "中部包括缸径符号、汽缸排列形式符号、行程符号以及缸数符号"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0131",
@@ -3967,7 +3967,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0031:e03\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0132\",\"pdf_pages\":[31],\"predicate\":\"tail_section_definition\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"型号尾部为区分符号，同一系列产品因改进等原因需要区分时，由制造厂选用适当符号表示。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k47\",\"value\":\"尾部为区分符号，同一系列产品因改进等原因需要区分时由制造厂选用适当符号表示\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0031:e03\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0132\",\"pdf_pages\":[31],\"predicate\":\"tail_section_definition\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"型号的尾部是区分符号：同一系列的产品如果因为改进等原因而需要加以区分，就由制造厂挑一个合适的符号来表示。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k47\",\"value\":\"尾部为区分符号，同一系列产品因改进等原因需要区分时由制造厂选用适当符号表示\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -3977,7 +3977,7 @@
       "predicate": "tail_section_definition",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "型号尾部为区分符号，同一系列产品因改进等原因需要区分时，由制造厂选用适当符号表示。",
+      "statement": "型号的尾部是区分符号：同一系列的产品如果因为改进等原因而需要加以区分，就由制造厂挑一个合适的符号来表示。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k47",
       "unknowns": [],
@@ -4167,7 +4167,7 @@
         "note": "汽车与拖拉机通用内燃机教材"
       },
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0021:e03\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0140\",\"pdf_pages\":[21],\"predicate\":\"research_directions_background\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"书中引言指出：尽管内燃机优点突出，减轻排放污染、减小噪声振动、提高零部件耐磨性/可靠性/互换性/修复性和整机动力性及经济性仍是内燃机科学技术的重要研究内容（属背景性表述，按任务纪律登记为背景不作为结构原理事实使用）。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k04\",\"value\":\"减轻排放污染、减小噪声振动、提高零部件的耐磨性、可靠性、互换性、修复性和整机动力性及经济性仍是内燃机科学技术的重要研究内容（背景句，非结构/原理事实）\"}",
+      "canonicalJson": "{\"applicability\":{\"make\":null,\"model\":null,\"note\":\"汽车与拖拉机通用内燃机教材\"},\"evidence_ids\":[\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0021:e03\"],\"id\":\"claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0140\",\"pdf_pages\":[21],\"predicate\":\"research_directions_background\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"引言里提到，内燃机虽然优点突出，但排放污染、噪声振动如何减轻，零部件的可靠性、耐磨性、互换性、修复性以及整机的动力性、经济性如何提高，这些问题至今仍是内燃机科技领域的重要研究内容（这是背景性的表述，按任务纪律只登记为背景，不作为结构原理方面的事实使用）。\",\"subject_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k04\",\"value\":\"降低排放污染与噪声振动，让零部件在可靠性、耐磨性、互换性、修复性方面以及整机的动力性、经济性上得到提高，这些至今仍然是内燃机科技领域的重要研究内容（属背景性叙述，不是结构或原理方面的事实）\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -4177,11 +4177,11 @@
       "predicate": "research_directions_background",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "书中引言指出：尽管内燃机优点突出，减轻排放污染、减小噪声振动、提高零部件耐磨性/可靠性/互换性/修复性和整机动力性及经济性仍是内燃机科学技术的重要研究内容（属背景性表述，按任务纪律登记为背景不作为结构原理事实使用）。",
+      "statement": "引言里提到，内燃机虽然优点突出，但排放污染、噪声振动如何减轻，零部件的可靠性、耐磨性、互换性、修复性以及整机的动力性、经济性如何提高，这些问题至今仍是内燃机科技领域的重要研究内容（这是背景性的表述，按任务纪律只登记为背景，不作为结构原理方面的事实使用）。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k04",
       "unknowns": [],
-      "value": "减轻排放污染、减小噪声振动、提高零部件的耐磨性、可靠性、互换性、修复性和整机动力性及经济性仍是内燃机科学技术的重要研究内容（背景句，非结构/原理事实）"
+      "value": "降低排放污染与噪声振动，让零部件在可靠性、耐磨性、互换性、修复性方面以及整机的动力性、经济性上得到提高，这些至今仍然是内燃机科技领域的重要研究内容（属背景性叙述，不是结构或原理方面的事实）"
     },
     {
       "@id": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0021:e01",
@@ -4368,11 +4368,11 @@
       "@type": "auto:Evidence",
       "assetId": null,
       "bookRef": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
-      "canonicalJson": "{\"asset_id\":null,\"id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0022:e04\",\"locator\":\"renders/1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz/pilot-150dpi/p0022_150dpi.png#『1.柴油机的总体结构』段\",\"observation_summary\":\"指出柴油机通常由两大机构四大系统等构成，并引出图1-1所示黄河JN1181C13型汽车用6135Q型立式6缸四行程压燃式水冷柴油机。\",\"pdf_page_index\":22,\"printed_page_label\":\"8\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c01s1s2\",\"source_book_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "canonicalJson": "{\"asset_id\":null,\"id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0022:e04\",\"locator\":\"renders/1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz/pilot-150dpi/p0022_150dpi.png#『1.柴油机的总体结构』段\",\"observation_summary\":\"该页说明柴油机一般由两大机构、四大系统等构成，并以图1-1 的6135Q型立式6缸四行程压燃式水冷柴油机（装于黄河JN1181C13型汽车）作为实例。\",\"pdf_page_index\":22,\"printed_page_label\":\"8\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c01s1s2\",\"source_book_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
       "externalURL": null,
       "externalVersion": null,
       "locator": "renders/1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz/pilot-150dpi/p0022_150dpi.png#『1.柴油机的总体结构』段",
-      "observationSummary": "指出柴油机通常由两大机构四大系统等构成，并引出图1-1所示黄河JN1181C13型汽车用6135Q型立式6缸四行程压燃式水冷柴油机。",
+      "observationSummary": "该页说明柴油机一般由两大机构、四大系统等构成，并以图1-1 的6135Q型立式6缸四行程压燃式水冷柴油机（装于黄河JN1181C13型汽车）作为实例。",
       "pdfPageIndex": 22,
       "printedPageLabel": "8",
       "sectionId": "c01s1s2",
@@ -4683,11 +4683,11 @@
       "@type": "auto:Evidence",
       "assetId": null,
       "bookRef": "https://example.org/automotive-books-kg/book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz",
-      "canonicalJson": "{\"asset_id\":null,\"id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0025:e03\",\"locator\":\"renders/1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz/pilot-150dpi/p0025_150dpi.png#『二、四行程内燃机工作原理』标题及总述段\",\"observation_summary\":\"四行程内燃机每缸每一工作循环由进气、压缩、膨胀（作功）、排气四个活塞行程组成，曲轴旋转两周完成一个工作循环，见表1-1。\",\"pdf_page_index\":25,\"printed_page_label\":\"11\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c01s1s2\",\"source_book_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "canonicalJson": "{\"asset_id\":null,\"id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ev:p0025:e03\",\"locator\":\"renders/1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz/pilot-150dpi/p0025_150dpi.png#『二、四行程内燃机工作原理』标题及总述段\",\"observation_summary\":\"该页说明：对四行程内燃机而言，每个缸的每一个工作循环都包含排气、膨胀（作功）、压缩、进气这四个活塞行程，曲轴转两周完成一个工作循环（见表1-1）。\",\"pdf_page_index\":25,\"printed_page_label\":\"11\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c01s1s2\",\"source_book_id\":\"book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
       "externalURL": null,
       "externalVersion": null,
       "locator": "renders/1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz/pilot-150dpi/p0025_150dpi.png#『二、四行程内燃机工作原理』标题及总述段",
-      "observationSummary": "四行程内燃机每缸每一工作循环由进气、压缩、膨胀（作功）、排气四个活塞行程组成，曲轴旋转两周完成一个工作循环，见表1-1。",
+      "observationSummary": "该页说明：对四行程内燃机而言，每个缸的每一个工作循环都包含排气、膨胀（作功）、压缩、进气这四个活塞行程，曲轴转两周完成一个工作循环（见表1-1）。",
       "pdfPageIndex": 25,
       "printedPageLabel": "11",
       "sectionId": "c01s1s2",

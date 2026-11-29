@@ -35,7 +35,7 @@
     {
       "@id": "https://example.org/automotive-books-kg/book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe",
       "@type": "auto:KnowledgeGraph",
-      "canonicalJson": "{\"book_id\":\"book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe\",\"coverage_summary\":{\"assets_processed\":16,\"assets_total\":16,\"pages_blocked\":121,\"pages_processed\":9,\"pages_total\":130,\"sections_closed\":1,\"sections_total\":1},\"generation_receipt\":{\"chapters\":[\"c08\"],\"extractors\":[\"glm-flash-free\"],\"generated_utc\":\"2026-11-26T20:56:51+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"59d759bd8a760fffc4d1af685f20747089fed88575afacd77b00b3ad2e362c91\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":1,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":94,\"id\":\"c08\",\"label\":\"第八章 转向系统（齿轮齿条/循环球/液压助力/电动助力/可变齿比/后轮转向剖视；含 p87 第七章尾边界）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":87}],\"source\":{\"drive_file_id\":\"1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe\",\"edition\":null,\"isbn\":null,\"pdf_page_count\":130,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"59d759bd8a760fffc4d1af685f20747089fed88575afacd77b00b3ad2e362c91\",\"title\":\"汽车构造透视图典 车身与底盘（陈新亚编著）\"}}",
+      "canonicalJson": "{\"book_id\":\"book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe\",\"coverage_summary\":{\"assets_processed\":16,\"assets_total\":16,\"pages_blocked\":121,\"pages_processed\":9,\"pages_total\":130,\"sections_closed\":1,\"sections_total\":1},\"generation_receipt\":{\"chapters\":[\"c08\"],\"extractors\":[\"glm-flash-free\"],\"generated_utc\":\"2026-11-29T20:50:27+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"59d759bd8a760fffc4d1af685f20747089fed88575afacd77b00b3ad2e362c91\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":1,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":94,\"id\":\"c08\",\"label\":\"第八章 转向系统（齿轮齿条/循环球/液压助力/电动助力/可变齿比/后轮转向剖视；含 p87 第七章尾边界）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":87}],\"source\":{\"drive_file_id\":\"1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe\",\"edition\":null,\"isbn\":null,\"pdf_page_count\":130,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"59d759bd8a760fffc4d1af685f20747089fed88575afacd77b00b3ad2e362c91\",\"title\":\"汽车构造透视图典 车身与底盘（陈新亚编著）\"}}",
       "ontologyVersion": "automotive-books-kg-ontology-1.0",
       "reviewStatus": "GENERATED_REVIEW_PENDING",
       "schemaVersion": "1.0.0"
@@ -959,7 +959,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"正\",\"文\",\"小\",\"节\",\"《\",\"可\",\"变\",\"齿\",\"比\",\"转\",\"向\",\"系\",\"统\",\"》\",\"（\",\"p\",\"r\",\"i\",\"n\",\"t\",\"e\",\"d\",\" \",\"8\",\"2\",\"）\",\"适用对象: 通用（可变齿比转向）\"],\"evidence_ids\":[\"book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ev:p88:e1\"],\"id\":\"claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0008\",\"object_id\":null,\"predicate\":\"describes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"可变齿比转向系统的转向齿比是可变的：齿条中间位置的转向齿比较小，而两端的转向齿比较大。\",\"subject_id\":\"book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ent:k06\",\"value\":\"可变齿比转向系统的转向齿比是可变的：齿条中间位置的转向齿比较小，而两端的转向齿比较大。\"}",
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"正\",\"文\",\"小\",\"节\",\"《\",\"可\",\"变\",\"齿\",\"比\",\"转\",\"向\",\"系\",\"统\",\"》\",\"（\",\"p\",\"r\",\"i\",\"n\",\"t\",\"e\",\"d\",\" \",\"8\",\"2\",\"）\",\"适用对象: 通用（可变齿比转向）\"],\"evidence_ids\":[\"book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ev:p88:e1\"],\"id\":\"claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0008\",\"object_id\":null,\"predicate\":\"describes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"可变齿比转向系统的特点在于其转向齿比可变：齿条处于中间位置时，转向齿比较小；位于两端时，转向齿比较大。\",\"subject_id\":\"book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ent:k06\",\"value\":\"可变齿比转向系统的转向齿比并不固定：齿条处在中间位置时，转向齿比较小；齿条位于两端时，转向齿比较大。\"}",
       "conditions": [
         "正",
         "文",
@@ -997,11 +997,11 @@
       "predicate": "describes",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "可变齿比转向系统的转向齿比是可变的：齿条中间位置的转向齿比较小，而两端的转向齿比较大。",
+      "statement": "可变齿比转向系统的特点在于其转向齿比可变：齿条处于中间位置时，转向齿比较小；位于两端时，转向齿比较大。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ent:k06",
       "unknowns": [],
-      "value": "可变齿比转向系统的转向齿比是可变的：齿条中间位置的转向齿比较小，而两端的转向齿比较大。"
+      "value": "可变齿比转向系统的转向齿比并不固定：齿条处在中间位置时，转向齿比较小；齿条位于两端时，转向齿比较大。"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0009",
@@ -2982,7 +2982,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"正\",\"文\",\"小\",\"节\",\"《\",\"随\",\"速\",\"电\",\"动\",\"助\",\"力\",\"转\",\"向\",\"工\",\"作\",\"原\",\"理\",\"》\",\"（\",\"p\",\"r\",\"i\",\"n\",\"t\",\"e\",\"d\",\" \",\"8\",\"5\",\"）\",\"适用对象: 大众\"],\"evidence_ids\":[\"book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ev:p91:e2\"],\"id\":\"claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0060\",\"object_id\":\"book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ent:k32\",\"predicate\":\"describes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"随速电动助力施加助力的第四步：中间齿轮C与转向丝杆D上的齿条啮合，从而对转向拉杆施加一定的助力。\",\"subject_id\":\"book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ent:k32\",\"value\":\"随速电动助力施加助力的第四步：中间齿轮C与转向丝杆D上的齿条啮合，从而对转向拉杆施加一定的助力。\"}",
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"正\",\"文\",\"小\",\"节\",\"《\",\"随\",\"速\",\"电\",\"动\",\"助\",\"力\",\"转\",\"向\",\"工\",\"作\",\"原\",\"理\",\"》\",\"（\",\"p\",\"r\",\"i\",\"n\",\"t\",\"e\",\"d\",\" \",\"8\",\"5\",\"）\",\"适用对象: 大众\"],\"evidence_ids\":[\"book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ev:p91:e2\"],\"id\":\"claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0060\",\"object_id\":\"book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ent:k32\",\"predicate\":\"describes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"在随速电动助力施加助力的过程中，第四步为：中间齿轮C与转向丝杆D上的齿条彼此啮合，由此对转向拉杆施加一定的助力。\",\"subject_id\":\"book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ent:k32\",\"value\":\"就随速电动助力施加助力而言，其第四步是：中间齿轮C和转向丝杆D上的齿条相互啮合，从而给转向拉杆施加一定的助力。\"}",
       "conditions": [
         "正",
         "文",
@@ -3025,11 +3025,11 @@
       "predicate": "describes",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "随速电动助力施加助力的第四步：中间齿轮C与转向丝杆D上的齿条啮合，从而对转向拉杆施加一定的助力。",
+      "statement": "在随速电动助力施加助力的过程中，第四步为：中间齿轮C与转向丝杆D上的齿条彼此啮合，由此对转向拉杆施加一定的助力。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ent:k32",
       "unknowns": [],
-      "value": "随速电动助力施加助力的第四步：中间齿轮C与转向丝杆D上的齿条啮合，从而对转向拉杆施加一定的助力。"
+      "value": "就随速电动助力施加助力而言，其第四步是：中间齿轮C和转向丝杆D上的齿条相互啮合，从而给转向拉杆施加一定的助力。"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0061",
@@ -4006,7 +4006,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"正\",\"文\",\"小\",\"节\",\"《\",\"奥\",\"迪\",\"动\",\"态\",\"转\",\"向\",\"系\",\"统\",\"》\",\"（\",\"p\",\"r\",\"i\",\"n\",\"t\",\"e\",\"d\",\" \",\"8\",\"7\",\"）\",\"适用对象: 奥迪\"],\"evidence_ids\":[\"book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ev:p93:e1\"],\"id\":\"claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0088\",\"object_id\":\"book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ent:k44\",\"predicate\":\"describes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"谐波齿轮最里面的部件是波发生器（Wave Generator，简称WG），即最里面带轴承的那个内转子，它是椭圆形的。\",\"subject_id\":\"book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ent:k44\",\"value\":\"谐波齿轮最里面的部件是波发生器（Wave Generator，简称WG），即最里面带轴承的那个内转子，它是椭圆形的。\"}",
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"正\",\"文\",\"小\",\"节\",\"《\",\"奥\",\"迪\",\"动\",\"态\",\"转\",\"向\",\"系\",\"统\",\"》\",\"（\",\"p\",\"r\",\"i\",\"n\",\"t\",\"e\",\"d\",\" \",\"8\",\"7\",\"）\",\"适用对象: 奥迪\"],\"evidence_ids\":[\"book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ev:p93:e1\"],\"id\":\"claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0088\",\"object_id\":\"book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ent:k44\",\"predicate\":\"describes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"处在谐波齿轮最内侧的部件为波发生器（Wave Generator，简称WG）。它就是那个带轴承且位于最里面的内转子，其外形呈椭圆形。\",\"subject_id\":\"book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ent:k44\",\"value\":\"在谐波齿轮中，位于最里面的那个部件叫做波发生器（Wave Generator，简称WG）。它也就是最里面带轴承的那个内转子，形状为椭圆形。\"}",
       "conditions": [
         "正",
         "文",
@@ -4045,11 +4045,11 @@
       "predicate": "describes",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "谐波齿轮最里面的部件是波发生器（Wave Generator，简称WG），即最里面带轴承的那个内转子，它是椭圆形的。",
+      "statement": "处在谐波齿轮最内侧的部件为波发生器（Wave Generator，简称WG）。它就是那个带轴承且位于最里面的内转子，其外形呈椭圆形。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ent:k44",
       "unknowns": [],
-      "value": "谐波齿轮最里面的部件是波发生器（Wave Generator，简称WG），即最里面带轴承的那个内转子，它是椭圆形的。"
+      "value": "在谐波齿轮中，位于最里面的那个部件叫做波发生器（Wave Generator，简称WG）。它也就是最里面带轴承的那个内转子，形状为椭圆形。"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0089",
@@ -4106,7 +4106,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"正\",\"文\",\"小\",\"节\",\"《\",\"奥\",\"迪\",\"动\",\"态\",\"转\",\"向\",\"系\",\"统\",\"》\",\"（\",\"p\",\"r\",\"i\",\"n\",\"t\",\"e\",\"d\",\" \",\"8\",\"7\",\"）\",\"适用对象: 奥迪\"],\"evidence_ids\":[\"book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ev:p93:e1\"],\"id\":\"claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0090\",\"object_id\":\"book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ent:k44\",\"predicate\":\"describes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"谐波齿轮的第三个部件是最外侧的钢轮（Circular Spline，简称CS），它连接于转向轴的输出端，驱动转向机构。\",\"subject_id\":\"book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ent:k44\",\"value\":\"谐波齿轮的第三个部件是最外侧的钢轮（Circular Spline，简称CS），它连接于转向轴的输出端，驱动转向机构。\"}",
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"正\",\"文\",\"小\",\"节\",\"《\",\"奥\",\"迪\",\"动\",\"态\",\"转\",\"向\",\"系\",\"统\",\"》\",\"（\",\"p\",\"r\",\"i\",\"n\",\"t\",\"e\",\"d\",\" \",\"8\",\"7\",\"）\",\"适用对象: 奥迪\"],\"evidence_ids\":[\"book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ev:p93:e1\"],\"id\":\"claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0090\",\"object_id\":\"book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ent:k44\",\"predicate\":\"describes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"谐波齿轮包含的第三个部件为钢轮（Circular Spline，简称CS），其位于最外侧，与转向轴的输出端相连，用来驱动转向机构。\",\"subject_id\":\"book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ent:k44\",\"value\":\"谐波齿轮的第三个组成部件是钢轮（Circular Spline，简称CS），其位置最靠外侧，与转向轴的输出端相连，负责驱动转向机构。\"}",
       "conditions": [
         "正",
         "文",
@@ -4145,11 +4145,11 @@
       "predicate": "describes",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "谐波齿轮的第三个部件是最外侧的钢轮（Circular Spline，简称CS），它连接于转向轴的输出端，驱动转向机构。",
+      "statement": "谐波齿轮包含的第三个部件为钢轮（Circular Spline，简称CS），其位于最外侧，与转向轴的输出端相连，用来驱动转向机构。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ent:k44",
       "unknowns": [],
-      "value": "谐波齿轮的第三个部件是最外侧的钢轮（Circular Spline，简称CS），它连接于转向轴的输出端，驱动转向机构。"
+      "value": "谐波齿轮的第三个组成部件是钢轮（Circular Spline，简称CS），其位置最靠外侧，与转向轴的输出端相连，负责驱动转向机构。"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0091",
@@ -4627,7 +4627,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"正\",\"文\",\"小\",\"节\",\"《\",\"后\",\"轮\",\"转\",\"向\",\"系\",\"统\",\"》\",\"（\",\"p\",\"r\",\"i\",\"n\",\"t\",\"e\",\"d\",\" \",\"8\",\"8\",\"）\",\"适用对象: 雷诺Laguna GT\"],\"evidence_ids\":[\"book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ev:p94:e1\"],\"id\":\"claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0104\",\"object_id\":null,\"predicate\":\"describes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"雷诺Laguna GT后轮转向角最大可改变3.5°。\",\"subject_id\":\"book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ent:k55\",\"value\":\"雷诺Laguna GT后轮转向角最大可改变3.5°。\"}",
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"正\",\"文\",\"小\",\"节\",\"《\",\"后\",\"轮\",\"转\",\"向\",\"系\",\"统\",\"》\",\"（\",\"p\",\"r\",\"i\",\"n\",\"t\",\"e\",\"d\",\" \",\"8\",\"8\",\"）\",\"适用对象: 雷诺Laguna GT\"],\"evidence_ids\":[\"book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ev:p94:e1\"],\"id\":\"claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0104\",\"object_id\":null,\"predicate\":\"describes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"雷诺Laguna GT的后轮转向角至多能够改变3.5°。\",\"subject_id\":\"book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ent:k55\",\"value\":\"在雷诺Laguna GT上，后轮转向角的可变幅度最大为3.5°。\"}",
       "conditions": [
         "正",
         "文",
@@ -4663,11 +4663,11 @@
       "predicate": "describes",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "雷诺Laguna GT后轮转向角最大可改变3.5°。",
+      "statement": "雷诺Laguna GT的后轮转向角至多能够改变3.5°。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ent:k55",
       "unknowns": [],
-      "value": "雷诺Laguna GT后轮转向角最大可改变3.5°。"
+      "value": "在雷诺Laguna GT上，后轮转向角的可变幅度最大为3.5°。"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:c08:0105",

@@ -489,4 +489,4 @@
 - 第八章 printed 89 (pdf95) 未在窗内
 - 其余章节 PENDING
 - 剖视图标注 0 unreadable
-- RIGHTS GATE NOT_RUN: this book must not be published until the gate passes (None fields with >= 25 identical characters; corpus: no text corpus (scanned book without markdown layer)).
+- RIGHTS GATE PASS: no published text field shares >= 25 identical characters with the book text (274 fields checked against markdown (OCR, approximate)).

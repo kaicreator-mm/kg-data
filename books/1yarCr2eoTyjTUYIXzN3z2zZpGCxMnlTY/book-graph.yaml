@@ -209,7 +209,7 @@ claims:
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k01
   predicate: component_layout
   object_id: null
-  value: 观察1)：发动机左侧安装有空气滤清器、化油器、曲轴箱通风装置、进排气总管、发电机、起动机、机油粗滤器、机油压力感应塞、油压警报感应塞、放水开关、水泵、硅油风扇离合器等附件。
+  value: 观察1)：发动机左侧所装附件包括硅油风扇离合器、水泵、放水开关、油压警报感应塞、机油压力感应塞、机油粗滤器、起动机、发电机、进排气总管、曲轴箱通风装置、化油器、空气滤清器等
   conditions:
   - 教材示范作业
   - 实训1.1.1 CA6102 型汽油机的观察
@@ -223,12 +223,12 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: 观察1)：发动机左侧安装有空气滤清器、化油器、曲轴箱通风装置、进排气总管、发电机、起动机、机油粗滤器、机油压力感应塞、油压警报感应塞、放水开关、水泵、硅油风扇离合器等附件。
+  statement: 观察1)：发动机左侧装有以下附件：硅油风扇离合器、水泵、放水开关、油压警报感应塞、机油压力感应塞、机油粗滤器、起动机、发电机、进排气总管、曲轴箱通风装置、化油器以及空气滤清器。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0002
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k01
   predicate: component_layout
   object_id: null
-  value: 观察2)：发动机右侧安装有空气压缩机、机油尺、离心式机油（细）滤清器、分电器、汽油泵、曲轴箱通风装置滤清器、水温感应塞、扭振减振器、油底壳、飞轮壳等附件。
+  value: 观察2)：发动机右侧装有飞轮壳、油底壳、扭振减振器、水温感应塞、曲轴箱通风装置滤清器、汽油泵、分电器、离心式机油（细）滤清器、机油尺和空气压缩机等附件
   conditions:
   - 教材示范作业
   - 实训1.1.1 CA6102 型汽油机的观察
@@ -242,7 +242,7 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: 观察2)：发动机右侧安装有空气压缩机、机油尺、离心式机油（细）滤清器、分电器、汽油泵、曲轴箱通风装置滤清器、水温感应塞、扭振减振器、油底壳、飞轮壳等附件。
+  statement: 观察2)：发动机右侧装的附件有飞轮壳、油底壳、扭振减振器、水温感应塞、曲轴箱通风装置滤清器、汽油泵、分电器、离心式机油（细）滤清器、机油尺以及空气压缩机等。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0003
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k01
   predicate: internal_structure
@@ -494,7 +494,7 @@ claims:
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k02
   predicate: disassembly_step
   object_id: null
-  value: 步骤9)：卸下空气滤清器与曲轴箱通风装置进气口滤清器的连接管。
+  value: 步骤9)：拆下空气滤清器与曲轴箱通风装置进气口滤清器之间的连接管
   conditions:
   - 教材示范作业
   - 实训1.1.2 CA6102 型汽油机的解体
@@ -508,7 +508,7 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: 步骤9)：卸下空气滤清器与曲轴箱通风装置进气口滤清器的连接管。
+  statement: 步骤9)：把连接空气滤清器和曲轴箱通风装置进气口滤清器的那根管子卸下来。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0017
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k02
   predicate: disassembly_removes
@@ -570,7 +570,7 @@ claims:
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k01
   predicate: figure_annotation_index
   object_id: null
-  value: 图1.51 标注对照：1.空气压缩机；2.机油标尺；3.离心式机油滤清器；4.分电器；5.汽油泵；6.曲轴箱通风滤清器；7.扭转减震器；8.水温感应塞；9.油底壳；10.飞轮壳。
+  value: 图1.51 各编号对应的部件：空气压缩机为1，机油标尺为2，离心式机油滤清器为3，分电器为4，汽油泵为5，曲轴箱通风滤清器为6，扭转减震器为7，水温感应塞为8，油底壳为9，飞轮壳为10
   conditions:
   - 教材示范作业
   - 实训1.1.1 CA6102 型汽油机的观察
@@ -584,7 +584,7 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: 图1.51 标注对照：1.空气压缩机；2.机油标尺；3.离心式机油滤清器；4.分电器；5.汽油泵；6.曲轴箱通风滤清器；7.扭转减震器；8.水温感应塞；9.油底壳；10.飞轮壳。
+  statement: 图1.51 中各编号对应的部件为：空气压缩机是1，机油标尺是2，离心式机油滤清器是3，分电器是4，汽油泵是5，曲轴箱通风滤清器是6，扭转减震器是7，水温感应塞是8，油底壳是9，飞轮壳是10。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0021
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k02
   predicate: disassembly_removes
@@ -855,7 +855,7 @@ claims:
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k02
   predicate: disassembly_removes
   object_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k27
-  value: (2)步骤5)：抽出推杆，并标出原始位置（如用刮刀在杆上写出顺序号）。
+  value: (2)步骤5)：抽出推杆并标明其原始位置（如以刮刀在杆上写出顺序号）
   conditions:
   - 教材示范作业
   - 实训1.1.2 CA6102 型汽油机的解体
@@ -869,7 +869,7 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: (2)步骤5)：抽出推杆，并标出原始位置（如用刮刀在杆上写出顺序号）。
+  statement: (2)步骤5)：把推杆抽出来，同时标明它原来的位置（例如拿刮刀在推杆上写出顺序号）。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0036
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k02
   predicate: loosening_sequence
@@ -893,7 +893,7 @@ claims:
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k02
   predicate: handling_precaution
   object_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k24
-  value: (2)步骤7)：手锤轻击缸盖四周后平稳抬下，放置于平稳之处并侧置；若平置，缸盖下结合面要用木板垫平，防止磕碰或变形。
+  value: (2)步骤7)：以手锤轻击缸盖四周后将其平稳抬下，置于平稳之处并侧放；若需平置，缸盖下结合面应用木板垫平，防止磕碰、变形
   conditions:
   - 教材示范作业
   - 实训1.1.2 CA6102 型汽油机的解体
@@ -907,7 +907,7 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: (2)步骤7)：手锤轻击缸盖四周后平稳抬下，放置于平稳之处并侧置；若平置，缸盖下结合面要用木板垫平，防止磕碰或变形。
+  statement: (2)步骤7)：用锤子在气缸盖四周轻轻敲击，然后把缸盖平稳地抬下来，放在平稳的地方并侧着放；如果要平放，缸盖下面的结合面须用木板垫平，以免磕碰或变形。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0038
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k02
   predicate: disassembly_removes
@@ -969,7 +969,7 @@ claims:
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k02
   predicate: disassembly_removes
   object_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k28
-  value: (2)步骤9-③)：卸下挺杆导向体螺栓，拔出导向体；取下挺杆按顺序做好标记。
+  value: (2)步骤9-③)：拧下挺杆导向体螺栓并拔出导向体；取出的挺杆按顺序做好标记
   conditions:
   - 教材示范作业
   - 实训1.1.2 CA6102 型汽油机的解体
@@ -983,7 +983,7 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: (2)步骤9-③)：卸下挺杆导向体螺栓，拔出导向体；取下挺杆按顺序做好标记。
+  statement: (2)步骤9-③)：把挺杆导向体的螺栓卸下，再将导向体拔出来；取下挺杆时按先后顺序做好标记。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0042
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k02
   predicate: disassembly_step
@@ -1102,7 +1102,7 @@ claims:
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k02
   predicate: cleaning_step
   object_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k24
-  value: (3)步骤7)：检查各缸气缸盖上是否有积炭；若有，将活塞摇至接近上止点，用废锯条将积炭清除，然后用抹布擦或用压缩空气吹净。
+  value: (3)步骤7)：检查各缸气缸盖上有无积炭；有积炭时，把活塞摇至接近上止点，以废锯条清除积炭，随后用抹布擦净或用压缩空气吹净
   conditions:
   - 教材示范作业
   - 实训1.1.2 CA6102 型汽油机的解体
@@ -1116,7 +1116,7 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: (3)步骤7)：检查各缸气缸盖上是否有积炭；若有，将活塞摇至接近上止点，用废锯条将积炭清除，然后用抹布擦或用压缩空气吹净。
+  statement: (3)步骤7)：查看各缸气缸盖上有没有积炭；如果有，就把活塞摇到接近上止点的位置，拿废锯条把积炭刮除干净，再用抹布擦拭或者用压缩空气吹干净。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0049
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k02
   predicate: disassembly_step
@@ -1159,7 +1159,7 @@ claims:
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k02
   predicate: disassembly_step
   object_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k30
-  value: (3)步骤8-③)：用手锤轻击瓦盖并取下，取下瓦片，在瓦背上做出相应缸号、记号（如用锯条或刮刀写上如『6』下）。
+  value: (3)步骤8-③)：以手锤轻击瓦盖并取下，随后取下瓦片，在瓦背上标出相应缸号、记号（如拿锯条或刮刀写上『6』下）
   conditions:
   - 教材示范作业
   - 实训1.1.2 CA6102 型汽油机的解体
@@ -1173,7 +1173,7 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: (3)步骤8-③)：用手锤轻击瓦盖并取下，取下瓦片，在瓦背上做出相应缸号、记号（如用锯条或刮刀写上如『6』下）。
+  statement: (3)步骤8-③)：用锤子轻轻敲击瓦盖后把它取下，再取下瓦片，并在瓦背上标出对应的缸号和记号（例如拿锯条或刮刀刻写『6』下之类的字样）。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0052
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k02
   predicate: disassembly_step
@@ -1254,7 +1254,7 @@ claims:
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k02
   predicate: caution
   object_id: null
-  value: 注意1)：每缸上、下瓦片不能相混，各缸瓦片更不能相混，否则将破坏原来的配合关系。
+  value: 注意1)：每缸的上、下瓦片不可互换混用，各缸之间的瓦片尤其不能混在一起，否则原有的配合关系将遭破坏
   conditions:
   - 教材示范作业
   - 实训1.1.2 CA6102 型汽油机的解体
@@ -1268,7 +1268,7 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: 注意1)：每缸上、下瓦片不能相混，各缸瓦片更不能相混，否则将破坏原来的配合关系。
+  statement: 注意1)：同一气缸的上瓦片和下瓦片不得混用，不同气缸之间的瓦片更加不能混用，不然原有的配合关系会被破坏。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0057
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k02
   predicate: caution
@@ -1311,7 +1311,7 @@ claims:
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k02
   predicate: disassembly_removes
   object_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k10
-  value: (4)步骤2)：检查或在扭振减振器与曲轴皮带轮上打上安装记号，卸下扭振减振器，用拉出器卸下皮带轮。
+  value: (4)步骤2)：在扭振减振器与曲轴皮带轮上确认（或打出）安装记号后，卸下扭振减振器，再用拉出器把皮带轮卸下
   conditions:
   - 教材示范作业
   - 实训1.1.2 CA6102 型汽油机的解体
@@ -1325,7 +1325,7 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: (4)步骤2)：检查或在扭振减振器与曲轴皮带轮上打上安装记号，卸下扭振减振器，用拉出器卸下皮带轮。
+  statement: (4)步骤2)：查看扭振减振器和曲轴皮带轮上有无安装记号，没有就打上；随后拆下扭振减振器，皮带轮则用拉出器拆下。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0060
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k02
   predicate: disassembly_removes
@@ -1387,7 +1387,7 @@ claims:
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k02
   predicate: marking_principle
   object_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k30
-  value: (4)步骤6)：检查主轴瓦盖上有无安装序号，若无用钢字打上相应序号（从前至后1～7），同时注意观察瓦盖的安装方向。
+  value: (4)步骤6)：检查主轴瓦盖上有无安装序号，没有时用钢字打上相应序号（从前至后1～7），并注意观察瓦盖的安装方向
   conditions:
   - 教材示范作业
   - 实训1.1.2 CA6102 型汽油机的解体
@@ -1401,12 +1401,12 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: (4)步骤6)：检查主轴瓦盖上有无安装序号，若无用钢字打上相应序号（从前至后1～7），同时注意观察瓦盖的安装方向。
+  statement: (4)步骤6)：查看主轴瓦盖上是否已有安装序号；没有的话，用钢字在瓦盖上打上对应的序号（由前到后依次为1～7）；同时留意瓦盖的安装方向。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0064
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k02
   predicate: loosening_sequence
   object_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k33
-  value: (4)步骤7)：观察飞轮的定位方式（本机采用定位销定位），用扁铲撬起飞轮固定螺栓锁片，对角交叉分2～3次扭松飞轮螺栓至卸下。
+  value: (4)步骤7)：观察飞轮的定位方式（本机为定位销定位）后，以扁铲撬起飞轮固定螺栓锁片，对角交叉地分2～3次将飞轮螺栓扭松并卸下
   conditions:
   - 教材示范作业
   - 实训1.1.2 CA6102 型汽油机的解体
@@ -1420,7 +1420,7 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: (4)步骤7)：观察飞轮的定位方式（本机采用定位销定位），用扁铲撬起飞轮固定螺栓锁片，对角交叉分2～3次扭松飞轮螺栓至卸下。
+  statement: (4)步骤7)：先观察飞轮是怎样定位的（本机用定位销定位）；再用扁铲把飞轮固定螺栓的锁片撬起，按对角交叉的顺序分2～3次把飞轮螺栓扭松，直到全部卸下。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0065
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k02
   predicate: disassembly_removes
@@ -1710,7 +1710,7 @@ claims:
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: assembly_requirement
   object_id: null
-  value: 要求7)：必须备有清洁的润滑油、机油，各相对运动表面必须进行加油润滑。
+  value: 要求7)：须准备好清洁的润滑油与机油，并对各相对运动表面加油润滑
   conditions:
   - 教材示范作业
   - 实训1.1.3 解放 CA6102 型汽油机的总装
@@ -1724,7 +1724,7 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: 要求7)：必须备有清洁的润滑油、机油，各相对运动表面必须进行加油润滑。
+  statement: 要求7)：清洁的润滑油和机油必须事先备好；凡是有相对运动的表面，都必须加油予以润滑。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0081
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: assembly_requirement
@@ -1748,7 +1748,7 @@ claims:
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: process_taboo
   object_id: null
-  value: 要求9)：装配时严禁使用易掉碎沫的抹布，否则易堵机油泵集油滤网和油道。
+  value: 要求9)：装配时不得使用易掉碎沫的抹布，以免堵塞机油泵集油滤网与油道
   conditions:
   - 教材示范作业
   - 实训1.1.3 解放 CA6102 型汽油机的总装
@@ -1762,12 +1762,12 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: 要求9)：装配时严禁使用易掉碎沫的抹布，否则易堵机油泵集油滤网和油道。
+  statement: 要求9)：装配过程中严格禁止使用容易掉碎沫的抹布，不然碎沫容易把机油泵的集油滤网和油道堵住。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0083
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: assembly_prep
   object_id: null
-  value: (2)步骤1)：气缸体装配前，对所有油道（孔）、主轴瓦孔、凸轮轴孔、螺纹孔和定位孔用压缩空气吹净，不得有脏物。
+  value: (2)步骤1)：装配气缸体以前，应使用压缩空气吹净主轴瓦孔、凸轮轴孔、螺纹孔、定位孔以及各个油道（孔），不得留有脏物
   conditions:
   - 教材示范作业
   - 实训1.1.3 解放 CA6102 型汽油机的总装
@@ -1781,7 +1781,7 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: (2)步骤1)：气缸体装配前，对所有油道（孔）、主轴瓦孔、凸轮轴孔、螺纹孔和定位孔用压缩空气吹净，不得有脏物。
+  statement: (2)步骤1)：在装配气缸体之前，要用压缩空气把全部油道（孔）以及主轴瓦孔、凸轮轴孔、螺纹孔、定位孔吹干净，里面不能留有脏物。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0084
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: assembly_prep
@@ -1881,7 +1881,7 @@ claims:
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: assembly_installs
   object_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k31
-  value: (3)步骤4)：曲轴轴颈涂上机油，将曲轴抬落在座瓦孔中；注意曲轴上推垫圈（止推片）对正安装位置，以防损坏。
+  value: (3)步骤4)：在曲轴轴颈上涂机油后，把曲轴抬落于座瓦孔中；须注意曲轴上推垫圈（止推片）对正安装位置，防止损坏
   conditions:
   - 教材示范作业
   - 实训1.1.3 解放 CA6102 型汽油机的总装
@@ -1895,7 +1895,7 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: (3)步骤4)：曲轴轴颈涂上机油，将曲轴抬落在座瓦孔中；注意曲轴上推垫圈（止推片）对正安装位置，以防损坏。
+  statement: (3)步骤4)：给曲轴轴颈涂机油，再把曲轴抬放到座瓦孔里；注意让曲轴的上推垫圈（止推片）对准安装位置，以免损坏。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0090
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: assembly_installs
@@ -1957,7 +1957,7 @@ claims:
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: clearance_spec
   object_id: null
-  value: (3)步骤7-①)：第一主轴瓦的止推垫圈与曲轴轴颈端面之间的间隙为0.15～0.35mm。
+  value: (3)步骤7-①)：第一主轴瓦止推垫圈和曲轴轴颈端面间的间隙应是0.15～0.35mm
   conditions:
   - 教材示范作业
   - 实训1.1.3 解放 CA6102 型汽油机的总装
@@ -1971,7 +1971,7 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: (3)步骤7-①)：第一主轴瓦的止推垫圈与曲轴轴颈端面之间的间隙为0.15～0.35mm。
+  statement: (3)步骤7-①)：曲轴轴颈端面与第一主轴瓦止推垫圈之间的间隙为0.15～0.35mm。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0094
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: clearance_spec
@@ -2090,7 +2090,7 @@ claims:
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: assembly_prep
   object_id: null
-  value: (4)步骤2)：转动曲轴使某两缸曲轴轴颈处于最下（相对于机体上平面），将其中一个轴颈涂上机油，相应气缸套内也要涂上机油。
+  value: (4)步骤2)：转动曲轴，使某两缸曲轴轴颈位于最下（相对于机体上平面），在其中的一个轴颈上涂机油，相应气缸套内亦需涂机油
   conditions:
   - 教材示范作业
   - 实训1.1.3 解放 CA6102 型汽油机的总装
@@ -2104,7 +2104,7 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: (4)步骤2)：转动曲轴使某两缸曲轴轴颈处于最下（相对于机体上平面），将其中一个轴颈涂上机油，相应气缸套内也要涂上机油。
+  statement: (4)步骤2)：转动曲轴，让某两缸的曲轴轴颈转到最下面的位置（相对机体上平面而言）；给其中一个轴颈涂机油，对应的气缸套内壁同样要涂上机油。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0101
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: assembly_installs
@@ -2147,7 +2147,7 @@ claims:
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: assembly_step
   object_id: null
-  value: (4)步骤5)：用活塞环卡子和钳子夹紧活塞环，用木棒（或锤把）将其推入气缸套内，使瓦片卡（落）到曲轴的轴颈上。
+  value: (4)步骤5)：借助活塞环卡子与钳子夹住活塞环，以木棒（或锤把）将其送入气缸套内，使瓦片卡（落）到曲轴的轴颈上
   conditions:
   - 教材示范作业
   - 实训1.1.3 解放 CA6102 型汽油机的总装
@@ -2161,12 +2161,12 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: (4)步骤5)：用活塞环卡子和钳子夹紧活塞环，用木棒（或锤把）将其推入气缸套内，使瓦片卡（落）到曲轴的轴颈上。
+  statement: (4)步骤5)：先用活塞环卡子和钳子把活塞环夹紧，再用木棒（或锤把）把它推进气缸套，让瓦片卡（落）在曲轴轴颈上。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0104
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: assembly_step
   object_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k30
-  value: (4)步骤6)：将该缸连杆下瓦片涂上机油并检查瓦片定位凸台与瓦盖凹槽完整无损，然后装瓦盖使配对记号在同一侧，穿上螺栓拧上螺母。
+  value: (4)步骤6)：在该缸连杆下瓦片上涂机油，并确认瓦片定位凸台与瓦盖凹槽完整无损；随后装上瓦盖，使其配对记号处于同一侧，穿上螺栓、拧上螺母
   conditions:
   - 教材示范作业
   - 实训1.1.3 解放 CA6102 型汽油机的总装
@@ -2180,7 +2180,7 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: (4)步骤6)：将该缸连杆下瓦片涂上机油并检查瓦片定位凸台与瓦盖凹槽完整无损，然后装瓦盖使配对记号在同一侧，穿上螺栓拧上螺母。
+  statement: (4)步骤6)：给该缸连杆的下瓦片涂机油，同时查看瓦片的定位凸台和瓦盖凹槽是否完整无损；接着装上瓦盖，让配对记号位于同一侧，再穿入螺栓并拧上螺母。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0105
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: torque_spec
@@ -2280,7 +2280,7 @@ claims:
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: check_spec
   object_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k13
-  value: (5)步骤1)：检查飞轮壳定位环（空心定位销）是否损坏，损坏后应更换新定位环，以保证飞轮壳与气缸体间的正确安装位置。
+  value: (5)步骤1)：飞轮壳定位环（空心定位销）若有损坏应换新件，以保证飞轮壳和气缸体之间的安装位置正确
   conditions:
   - 教材示范作业
   - 实训1.1.3 解放 CA6102 型汽油机的总装
@@ -2294,7 +2294,7 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: (5)步骤1)：检查飞轮壳定位环（空心定位销）是否损坏，损坏后应更换新定位环，以保证飞轮壳与气缸体间的正确安装位置。
+  statement: (5)步骤1)：查看飞轮壳的定位环（即空心定位销）有无损坏；如有损坏必须换上新的定位环，这样飞轮壳相对气缸体才能处在正确的安装位置。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0111
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: torque_spec
@@ -2318,7 +2318,7 @@ claims:
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: assembly_installs
   object_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k33
-  value: (5)步骤3)：检查飞轮定位销完好（否则修整或更换）；螺栓醮机油并套上锁片拧入螺栓孔，分2～3次按十字交叉方法依次拧到100～120N·m，然后将锁片翻边，翻边应紧贴于螺栓六方的平面上。
+  value: (5)步骤3)：确认飞轮定位销完好（否则修整或更换）后，将醮了机油并套上锁片的螺栓拧进螺栓孔，按十字交叉方式分2～3次依次拧至100～120N·m，再把锁片翻边，使其紧贴螺栓六方的平面
   conditions:
   - 教材示范作业
   - 实训1.1.3 解放 CA6102 型汽油机的总装
@@ -2332,12 +2332,12 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: (5)步骤3)：检查飞轮定位销完好（否则修整或更换）；螺栓醮机油并套上锁片拧入螺栓孔，分2～3次按十字交叉方法依次拧到100～120N·m，然后将锁片翻边，翻边应紧贴于螺栓六方的平面上。
+  statement: (5)步骤3)：先确认飞轮定位销完好无损（不合格的要修整或换新）；再给螺栓醮上机油、套好锁片后拧进螺栓孔，按十字交叉的顺序分2～3次逐个拧到100～120N·m；最后把锁片翻边，翻边须贴紧在螺栓六方的平面上。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0113
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: clearance_spec
   object_id: null
-  value: (6)步骤1)：检查止推突缘与凸轮轴第一道轴颈之间的间隙为0.08～0.208mm，否则应修整或更换突缘。
+  value: (6)步骤1)：止推突缘和凸轮轴第一道轴颈之间的间隙应为0.08～0.208mm，不符时需修整或更换突缘
   conditions:
   - 教材示范作业
   - 实训1.1.3 解放 CA6102 型汽油机的总装
@@ -2351,12 +2351,12 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: (6)步骤1)：检查止推突缘与凸轮轴第一道轴颈之间的间隙为0.08～0.208mm，否则应修整或更换突缘。
+  statement: (6)步骤1)：止推突缘同凸轮轴第一道轴颈之间的间隙经检查应为0.08～0.208mm；达不到时须对突缘进行修整或将其更换。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0114
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: assembly_prep
   object_id: null
-  value: (6)步骤2)：若正时齿轮盖定位环拆（掉）下，应将定位环压入气缸体前端，必须保证定位环完好。
+  value: (6)步骤2)：如果正时齿轮盖定位环已拆（掉）下，须将该定位环压入气缸体前端，并确保定位环完好
   conditions:
   - 教材示范作业
   - 实训1.1.3 解放 CA6102 型汽油机的总装
@@ -2370,12 +2370,12 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: (6)步骤2)：若正时齿轮盖定位环拆（掉）下，应将定位环压入气缸体前端，必须保证定位环完好。
+  statement: (6)步骤2)：正时齿轮盖的定位环如果被拆（掉）下来，要把它重新压进气缸体前端，并且定位环必须完好无损。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0115
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: assembly_prep
   object_id: null
-  value: (6)步骤3)：先后将正时齿轮室垫板的密封垫、正时齿轮盖垫板套在缸体前端的定位环上，并用靠近凸轮轴孔侧的两个螺栓紧固在气缸体上。
+  value: (6)步骤3)：先把正时齿轮室垫板的密封垫套上缸体前端的定位环，再把正时齿轮盖垫板套上；之后用靠近凸轮轴孔侧的两个螺栓将其紧固于气缸体
   conditions:
   - 教材示范作业
   - 实训1.1.3 解放 CA6102 型汽油机的总装
@@ -2389,12 +2389,12 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: (6)步骤3)：先后将正时齿轮室垫板的密封垫、正时齿轮盖垫板套在缸体前端的定位环上，并用靠近凸轮轴孔侧的两个螺栓紧固在气缸体上。
+  statement: (6)步骤3)：按先后次序把正时齿轮室垫板的密封垫和正时齿轮盖垫板套到缸体前端的定位环上，再用靠近凸轮轴孔一侧的两个螺栓把它们紧固到气缸体上。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0116
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: assembly_prep
   object_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k34
-  value: (6)步骤4)：将凸轮轴各正时齿轮、支承轴颈、分电器驱动齿轮和凸轮轴衬套涂上机油，把凸轮轴装入衬套内。
+  value: (6)步骤4)：在凸轮轴衬套和凸轮轴的各正时齿轮、支承轴颈、分电器驱动齿轮上涂抹机油后，将凸轮轴装入衬套内
   conditions:
   - 教材示范作业
   - 实训1.1.3 解放 CA6102 型汽油机的总装
@@ -2408,7 +2408,7 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: (6)步骤4)：将凸轮轴各正时齿轮、支承轴颈、分电器驱动齿轮和凸轮轴衬套涂上机油，把凸轮轴装入衬套内。
+  statement: (6)步骤4)：给凸轮轴衬套以及凸轮轴上的各正时齿轮、支承轴颈、分电器驱动齿轮都涂上机油，然后把凸轮轴装进衬套内。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0117
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: timing_alignment
@@ -2527,7 +2527,7 @@ claims:
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: assembly_installs
   object_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k37
-  value: (7)步骤3)：把机油集滤器总成及密封垫装于油泵上，并将支架固定在第二道轴瓦盖上。
+  value: (7)步骤3)：将机油集滤器总成及其密封垫安装到油泵上，并把支架固定于第二道轴瓦盖
   conditions:
   - 教材示范作业
   - 实训1.1.3 解放 CA6102 型汽油机的总装
@@ -2541,7 +2541,7 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: (7)步骤3)：把机油集滤器总成及密封垫装于油泵上，并将支架固定在第二道轴瓦盖上。
+  statement: (7)步骤3)：机油集滤器总成连同它的密封垫一起装到油泵上，支架则固定在第二道轴瓦盖处。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0124
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: assembly_step
@@ -2565,7 +2565,7 @@ claims:
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: assembly_prep
   object_id: null
-  value: (8)步骤2)：检查曲轴前油封，必要时更换，并将油封内孔涂上机油。
+  value: (8)步骤2)：对曲轴前油封进行检查，必要时予以更换，并在油封内孔涂上机油
   conditions:
   - 教材示范作业
   - 实训1.1.3 解放 CA6102 型汽油机的总装
@@ -2579,12 +2579,12 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: (8)步骤2)：检查曲轴前油封，必要时更换，并将油封内孔涂上机油。
+  statement: (8)步骤2)：查看曲轴前油封，需要时就更换，并给油封的内孔涂上机油。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0126
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: assembly_installs
   object_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k38
-  value: (8)步骤3)：用定位销把垫片、密封垫、正时齿轮室盖依次装在机体前面的定位环上，务必使垫片、密封垫、机体、正时齿轮盖底平面平齐之后，扭紧正时齿轮室盖上的两个定位孔螺栓。
+  value: (8)步骤3)：以定位销定位，把垫片、密封垫和正时齿轮室盖依次装到机体前面的定位环上；待机体、垫片、密封垫与正时齿轮盖底平面平齐之后，再把正时齿轮室盖的两个定位孔螺栓扭紧
   conditions:
   - 教材示范作业
   - 实训1.1.3 解放 CA6102 型汽油机的总装
@@ -2598,12 +2598,12 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: (8)步骤3)：用定位销把垫片、密封垫、正时齿轮室盖依次装在机体前面的定位环上，务必使垫片、密封垫、机体、正时齿轮盖底平面平齐之后，扭紧正时齿轮室盖上的两个定位孔螺栓。
+  statement: (8)步骤3)：借助定位销，按垫片、密封垫、正时齿轮室盖的先后顺序把它们装到机体前面的定位环上；一定要让机体、垫片、密封垫以及正时齿轮盖的底平面处于同一平面，然后才把正时齿轮室盖上两个定位孔的螺栓扭紧。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0127
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: assembly_prep
   object_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k44
-  value: (8)步骤4)：将发动机前悬置支架的内表面涂上黄油，并套在正时齿轮盖上。
+  value: (8)步骤4)：发动机前悬置支架的内表面涂以黄油后，套到正时齿轮盖上
   conditions:
   - 教材示范作业
   - 实训1.1.3 解放 CA6102 型汽油机的总装
@@ -2617,12 +2617,12 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: (8)步骤4)：将发动机前悬置支架的内表面涂上黄油，并套在正时齿轮盖上。
+  statement: (8)步骤4)：在发动机前悬置支架的内表面涂抹黄油，然后把它套到正时齿轮盖上。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0128
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: torque_spec
   object_id: null
-  value: (8)步骤5)：用紧固螺栓把发电机支架、正时齿轮室盖、密封垫、垫片等同机体紧固在一起，螺栓应分2～3次拧到80～100N·m 的力矩。
+  value: (8)步骤5)：把发电机支架、正时齿轮室盖以及密封垫、垫片用紧固螺栓一同固定在机体上，螺栓力矩分2～3次达到80～100N·m
   conditions:
   - 教材示范作业
   - 实训1.1.3 解放 CA6102 型汽油机的总装
@@ -2636,12 +2636,12 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: (8)步骤5)：用紧固螺栓把发电机支架、正时齿轮室盖、密封垫、垫片等同机体紧固在一起，螺栓应分2～3次拧到80～100N·m 的力矩。
+  statement: (8)步骤5)：发电机支架、正时齿轮室盖连同密封垫和垫片，用紧固螺栓一起固定到机体上；这些螺栓的力矩要分2～3次逐步拧到80～100N·m。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0129
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: assembly_prep
   object_id: null
-  value: (9)步骤1)：涂胶——在气缸体与正时齿轮室盖垫板接口处、第七道主轴内瓦盖与气缸体结合部位涂上密封胶以防漏油。
+  value: (9)步骤1)：涂胶——于气缸体与正时齿轮室盖垫板接口处及第七道主轴内瓦盖与气缸体结合部位涂密封胶，以防漏油
   conditions:
   - 教材示范作业
   - 实训1.1.3 解放 CA6102 型汽油机的总装
@@ -2655,7 +2655,7 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: (9)步骤1)：涂胶——在气缸体与正时齿轮室盖垫板接口处、第七道主轴内瓦盖与气缸体结合部位涂上密封胶以防漏油。
+  statement: (9)步骤1)：涂胶：气缸体同正时齿轮室盖垫板的接口处，以及第七道主轴内瓦盖与气缸体的结合部位，都要涂上密封胶来防止漏油。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0130
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: assembly_installs
@@ -2698,7 +2698,7 @@ claims:
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: check_spec
   object_id: null
-  value: (9)步骤4)：检查密封垫不得有间隙，也不应有明显的挤出现象，否则说明局部过松或过紧。
+  value: (9)步骤4)：密封垫经检查不应有间隙，也不应明显挤出，否则说明局部过松或过紧
   conditions:
   - 教材示范作业
   - 实训1.1.3 解放 CA6102 型汽油机的总装
@@ -2712,7 +2712,7 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: (9)步骤4)：检查密封垫不得有间隙，也不应有明显的挤出现象，否则说明局部过松或过紧。
+  statement: (9)步骤4)：检查密封垫，既不允许存在间隙，也不应该出现明显的挤出；如果有，表明局部地方过松或者过紧。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0133
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: assembly_installs
@@ -2907,7 +2907,7 @@ claims:
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: assembly_installs
   object_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k23
-  value: (11)步骤7)：装进、排气歧管垫及歧管，螺栓醮上少许机油，从中间向两端拧至30～40N·m 的力矩。
+  value: (11)步骤7)：装上进、排气歧管垫及歧管，螺栓醮少许机油后，按从中间向两端的顺序拧至30～40N·m 力矩
   conditions:
   - 教材示范作业
   - 实训1.1.3 解放 CA6102 型汽油机的总装
@@ -2921,7 +2921,7 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: (11)步骤7)：装进、排气歧管垫及歧管，螺栓醮上少许机油，从中间向两端拧至30～40N·m 的力矩。
+  statement: (11)步骤7)：安装进、排气歧管垫和歧管；螺栓先醮上少量机油，然后由中间往两边拧紧，力矩达到30～40N·m。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0144
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: assembly_prep
@@ -3021,7 +3021,7 @@ claims:
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: check_spec
   object_id: null
-  value: (12)步骤6)：同时检查各摇臂应转动灵活，摇臂两端与摇臂轴支座间轴向间隙应小于0.05mm。
+  value: (12)步骤6)：同时检查各摇臂是否转动灵活，其两端与摇臂轴支座间的轴向间隙应小于0.05mm
   conditions:
   - 教材示范作业
   - 实训1.1.3 解放 CA6102 型汽油机的总装
@@ -3035,7 +3035,7 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: (12)步骤6)：同时检查各摇臂应转动灵活，摇臂两端与摇臂轴支座间轴向间隙应小于0.05mm。
+  statement: (12)步骤6)：与此同时要检查各个摇臂，要求转动灵活，并且摇臂两端与摇臂轴支座之间的轴向间隙小于0.05mm。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0150
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: clearance_spec
@@ -3059,7 +3059,7 @@ claims:
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: assembly_step
   object_id: null
-  value: (12)步骤8)：气门间隙检查调整后，在摇臂轴、调整螺栓及气门帽等处浇上机油。
+  value: (12)步骤8)：气门间隙经检查调整之后，向摇臂轴、调整螺栓及气门帽等处浇机油
   conditions:
   - 教材示范作业
   - 实训1.1.3 解放 CA6102 型汽油机的总装
@@ -3073,7 +3073,7 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: (12)步骤8)：气门间隙检查调整后，在摇臂轴、调整螺栓及气门帽等处浇上机油。
+  statement: (12)步骤8)：检查并调整完气门间隙以后，要往摇臂轴、调整螺栓以及气门帽等部位浇机油。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0152
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: assembly_step
@@ -3116,7 +3116,7 @@ claims:
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: assembly_prep
   object_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k39
-  value: (13)步骤2)：曲轴皮带轮清洗干净后，检查其与前油封接触面有无刮伤或损坏，必要时用砂纸打光。
+  value: (13)步骤2)：清洗曲轴皮带轮之后，检查该皮带轮与前油封的接触面是否存在刮伤、损坏，必要时以砂纸打光
   conditions:
   - 教材示范作业
   - 实训1.1.3 解放 CA6102 型汽油机的总装
@@ -3130,7 +3130,7 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: (13)步骤2)：曲轴皮带轮清洗干净后，检查其与前油封接触面有无刮伤或损坏，必要时用砂纸打光。
+  statement: (13)步骤2)：把曲轴皮带轮清洗干净，然后查看它同前油封相接触的表面有没有刮伤或损坏，需要时用砂纸打磨光亮。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0155
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k42
   predicate: measured_at
@@ -3192,7 +3192,7 @@ claims:
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: assembly_installs
   object_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k40
-  value: (13)步骤5)：起动爪螺纹醮机油拧入曲轴前端螺孔中，最后拧至245～295N·m 的力矩。
+  value: (13)步骤5)：起动爪螺纹醮机油后拧入曲轴前端螺孔，最后达到245～295N·m 的力矩
   conditions:
   - 教材示范作业
   - 实训1.1.3 解放 CA6102 型汽油机的总装
@@ -3206,7 +3206,7 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: (13)步骤5)：起动爪螺纹醮机油拧入曲轴前端螺孔中，最后拧至245～295N·m 的力矩。
+  statement: (13)步骤5)：把起动爪的螺纹醮上机油，拧进曲轴前端的螺孔里，最终拧到245～295N·m 的力矩。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0159
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: assembly_installs
@@ -3344,7 +3344,7 @@ claims:
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: tension_spec
   object_id: null
-  value: (14)步骤4-③)：调整气泵皮带张紧度——皮带挠度在12.5mm 时的作用力应在25～45N 范围内，然后将气泵底座固定螺栓扭紧。
+  value: (14)步骤4-③)：气泵皮带张紧度的调整要求是，皮带挠度达到12.5mm 时作用力在25～45N 范围以内，随后扭紧气泵底座固定螺栓
   conditions:
   - 教材示范作业
   - 实训1.1.3 解放 CA6102 型汽油机的总装
@@ -3358,7 +3358,7 @@ claims:
     make: 一汽解放
     model: CA6102 汽油机
     note: 实训教材示范对象
-  statement: (14)步骤4-③)：调整气泵皮带张紧度——皮带挠度在12.5mm 时的作用力应在25～45N 范围内，然后将气泵底座固定螺栓扭紧。
+  statement: (14)步骤4-③)：对气泵皮带的张紧度进行调整：当皮带挠度为12.5mm 时，作用力应处在25～45N 之间；调好后把气泵底座的固定螺栓扭紧。
 - id: claim:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:lab11:0167
   subject_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k03
   predicate: assembly_step
@@ -3832,7 +3832,7 @@ evidence:
   asset_id: null
   locator: pilot-150dpi/p0059_150dpi.png + pilot-crops-300dpi/p0059_crop0_300dpi.png#实训1.1.1 观察1)
   source_kind: BOOK_BODY_DIRECT
-  observation_summary: 观察第1项：发动机左侧布置有空气滤清器、化油器、曲轴箱通风装置、进排气总管、发电机、起动机、机油粗滤器、机油压力与油压警报感应塞、放水开关、水泵、硅油风扇离合器等。
+  observation_summary: 观察第1项所列的发动机左侧附件，包括硅油风扇离合器、水泵、放水开关、机油压力与油压警报感应塞、机油粗滤器、起动机、发电机、进排气总管、曲轴箱通风装置、化油器以及空气滤清器。
   reader_model: ''
 - id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p0059:e02
   source_book_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY
@@ -3842,7 +3842,7 @@ evidence:
   asset_id: null
   locator: pilot-150dpi/p0059_150dpi.png + pilot-crops-300dpi/p0059_crop0_300dpi.png#实训1.1.1 观察2)
   source_kind: BOOK_BODY_DIRECT
-  observation_summary: 观察第2项：发动机右侧布置有空气压缩机、机油尺、离心式机油细滤清器、分电器、汽油泵、通风装置滤清器、水温感应塞、扭振减振器、油底壳、飞轮壳等。
+  observation_summary: 观察第2项所列的发动机右侧附件，包括飞轮壳、油底壳、扭振减振器、水温感应塞、通风装置滤清器、汽油泵、分电器、离心式机油细滤清器、机油尺以及空气压缩机等。
   reader_model: ''
 - id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ev:p0059:e03
   source_book_id: book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY
@@ -4444,7 +4444,7 @@ generation_receipt:
   writer: zcode-main-session:book-integrator
   extractors:
   - zcode-main-session
-  generated_utc: '2026-11-26T20:56:48+00:00'
+  generated_utc: '2026-11-29T20:50:22+00:00'
   source_pdf_sha256: ddaae1ff9acd984d0e0de35e72c501b0c197e9f76bda4f19cc63d34e6e9cbe7c
   chapters:
   - lab11

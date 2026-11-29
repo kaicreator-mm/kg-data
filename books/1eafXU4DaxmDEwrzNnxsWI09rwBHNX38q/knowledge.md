@@ -1,0 +1,1326 @@
+# Automotive book knowledge (canonical-derived)
+
+Source: `book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q`
+
+Review: `GENERATED_REVIEW_PENDING`
+
+This is an original summary, not a reproduction of source text; scope and evidence follow each claim.
+
+- **has_variant**: 三轴驱动的越野汽车中，中、后桥的驱动形式之一是贯通式  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e1.  
+- **has_variant**: 三轴驱动的越野汽车中，中、后桥的驱动形式之一是非贯通式  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e1.  
+- **has_property**: 三轴驱动越野汽车中、后桥的驱动形式共有两种  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e1.  
+- **used_for**: 万向传动装置的用途之一是连接断开式驱动桥  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e1.  
+- **used_for**: 万向传动装置的用途之一是连接转向驱动桥  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e1.  
+- **has_property**: 转向驱动桥的前轮既是转向轮又是驱动轮  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e1.  
+- **requires_precondition**: 转向驱动桥的前轮作为转向轮，要求能在最大转角范围内任意偏转某一角度  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e1.  
+- **requires_precondition**: 转向驱动桥的半轴作为驱动轮一侧的传力件，要求在车轮偏转过程中不间断地把动力从主减速器传到车轮  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e1.  
+- **has_structure**: 转向驱动桥的半轴不能制成整体，而要分段并用万向节连接  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e1.  
+- **realizes_mechanism**: 分段半轴之间用万向节连接，用来适应汽车行驶时半轴各段交角不断变化的需要  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e1.  
+- **has_component**: 转向驱动桥采用独立悬架时，靠近主减速器处也需要装万向节  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e1.  
+- **has_component**: 前驱动轮采用非独立悬架时，转向驱动桥只需在转向轮附近装一个万向节  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e1.  
+- **used_for**: 万向传动装置用于汽车的传动系统  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e1.  
+- **used_for**: 万向传动装置还可用于动力输出装置  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e1.  
+- **used_for**: 万向传动装置还可用于转向操纵机构  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e1.  
+- **has_component**: 转向操纵机构中常设置万向传动装置  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e1.  
+- **has_property**: 受制于整体布置，转向盘轴线同转向器输入轴的轴线无法重合。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e1.  
+- **causes**: 由于转向盘轴线与转向器输入轴轴线不能重合，转向操纵机构中也常设置万向传动装置  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e1.  
+- **performs_function**: 就功用来说，万向节负责在两根转轴之间传递动力，这两根轴的相互位置与它们之间的夹角都在不停地变化。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e2.  
+- **has_variant**: 万向节按扭转方向上是否有明显的弹性分类，其中一类是刚性万向节  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e2.  
+- **has_variant**: 万向节按扭转方向上是否有明显的弹性分类，其中一类是挠性万向节  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e2.  
+- **realizes_mechanism**: 刚性万向节靠零件的铰链式连接传递动力  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e2.  
+- **realizes_mechanism**: 挠性万向节靠弹性零件传递动力  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e2.  
+- **has_property**: 挠性万向节有缓冲减振作用  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e2.  
+- **has_variant**: 刚性万向节分为三类，其中一类是不等速万向节  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e2.  
+- **has_variant**: 刚性万向节分为三类，其中一类是准等速万向节  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e2.  
+- **has_variant**: 刚性万向节分为三类，其中一类是等速万向节  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e2.  
+- **has_variant**: 不等速万向节常用的型式是十字轴式  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e2.  
+- **has_property**: 十字轴式刚性万向节构造简单  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e3.  
+- **has_property**: 十字轴式刚性万向节传动可靠  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e3.  
+- **has_property**: 十字轴式刚性万向节效率高  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e3.  
+- **allows_shaft_angle**: 十字轴式刚性万向节允许两传动轴之间有较大的夹角，一般为15°～20°  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e3.  
+- **used_for**: 十字轴式刚性万向节普遍应用于各类汽车的传动系统中  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e3.  
+- **has_component**: 十字轴式刚性万向节有两个万向节叉（图17-3中的2和6）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e3.  
+- **has_component**: 十字轴式刚性万向节装有十字轴（图17-3中的4）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e3.  
+- **has_component**: 十字轴式刚性万向节在十字轴轴颈和万向节叉孔之间装有滚针轴承  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e3.  
+- **has_component**: 十字轴式刚性万向节用轴承盖（图17-3中的1）固定套筒  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e3.  
+- **has_component**: 十字轴式刚性万向节装有注油嘴（图17-3中的3）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e3.  
+- **has_component**: 十字轴式刚性万向节的十字轴轴颈上套有毛毡油封（图17-3中的7）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e3.  
+- **has_component**: 十字轴式刚性万向节的十字轴中部装有安全阀（图17-3中的5）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e3.  
+- **has_structure**: 十字轴式刚性万向节两万向节叉上的孔分别活套在十字轴的两对轴颈上  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e3.  
+- **realizes_mechanism**: 当主动轴旋转时，从动轴不仅能够跟着旋转，还能绕十字轴中心朝任意方向摆动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e3.  
+- **has_component**: 十字轴式刚性万向节的滚动轴承由滚针（图17-3中的8）和套筒组成  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e3.  
+- **has_component**: 十字轴式刚性万向节的滚动轴承由滚针和套筒（图17-3中的9）组成  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e3.  
+- **performs_function**: 在十字轴轴颈和万向节叉孔之间装滚针轴承是为了减小摩擦损失、提高传动效率  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e3.  
+- **performs_function**: 套筒用螺钉和轴承盖固定在万向节叉上  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e3.  
+- **performs_function**: 用锁片把固定轴承盖的螺钉拧紧，防止轴承在离心力作用下从万向节叉内脱出  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e3.  
+- **has_structure**: 为了润滑轴承，十字轴做成空心的，并有油路通向轴颈  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e3.  
+- **performs_function**: 润滑油从注油嘴注入十字轴内腔  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e3.  
+- **performs_function**: 套在十字轴轴颈上、装在金属座圈内的毛毡油封用来避免润滑油流出及尘垢进入轴承  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e3.  
+- **has_structure**: 十字轴中部的安全阀带有弹簧  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e3.  
+- **performs_function**: 十字轴内腔的润滑油压力大于允许值时，安全阀被顶开而润滑油外溢  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e3.  
+- **performs_function**: 安全阀溢油使油封不致因油压过高而损坏  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e3.  
+- **has_failure_mode**: 十字轴式刚性万向节的损坏以十字轴轴颈和滚针轴承的磨损为标志  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e3.  
+- **affects**: 润滑与密封直接影响十字轴式刚性万向节的使用寿命  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e3.  
+- **has_component**: 出于提升密封性能的考虑，近些年十字轴式刚性万向节里大多使用图17-4给出的那种橡胶油封。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e3.  
+- **has_property**: 橡胶油封的密封性能远优于老式毛毡或软木垫油封  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e3.  
+- **realizes_mechanism**: 用注油枪注入润滑油使内腔油压大于允许值时，多余的润滑油从橡胶油封内圆表面与十字轴轴颈接触处溢出  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e3.  
+- **has_property**: 采用图17-4所示橡胶油封时，十字轴上无需安装安全阀  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e3.  
+  Counterexamples: 图17-3所示的结构在十字轴中部装有带弹簧的安全阀5
+- **has_variant**: 万向节滚针轴承的轴向定位方式有盖板式  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e3.  
+- **has_variant**: 万向节滚针轴承的轴向定位方式还有内、外挡圈固定式  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e3.  
+- **has_property**: 内、外挡圈固定式的特点是工作可靠  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e3.  
+- **has_property**: 内、外挡圈固定式的特点是零件少  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e3.  
+- **has_property**: 内、外挡圈固定式的特点是结构简单  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e3.  
+- **has_property**: 若输入轴与输出轴之间存在夹角，则单个十字轴式刚性万向节无法使两轴具有相等的角速度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e3.  
+- **has_layout**: 运动分析的位置①：主动叉处于垂直位置，十字轴平面与主动叉轴相垂直  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p101:e1.  
+- **has_layout**: 运动分析的位置②：主动叉处于水平位置，十字轴平面与从动叉轴相垂直  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p101:e1.  
+- **has_parameter**: 位置①的设定中主动叉轴为垂直布置，并以ω1等角速旋转  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p101:e1.  
+- **has_property**: 从位置①（图17-5(a)）转到位置②（图17-5(b)），万向节转动了90°；再转90°又回到位置①  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p101:e1, book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e1.  
+- **has_parameter**: 从动叉轴与主动叉轴之间有一夹角α，从动叉轴的角速度为ω2  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p101:e1.  
+- **has_property**: 十字轴的旋转半径OA与OB相等，均记为r  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p101:e1.  
+- **has_velocity_formula**: 位置①十字轴随主动叉轴一起转动时，A点的线速度 vA1 = rω1  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p101:e2.  
+- **has_velocity_formula**: 位置①十字轴随从动叉轴一起转动时，A点的线速度 vA2 = rω2cosα  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p101:e2.  
+- **has_angular_velocity_relation**: 位置①由vA1=vA2得 ω2=ω1/cosα，此时从动叉轴角速度大于主动叉轴角速度  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p101:e2.  
+- **has_velocity_formula**: 位置②十字轴随主动叉轴一起转动时，B点的线速度 vB1 = rω1cosα  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p101:e3.  
+- **has_velocity_formula**: 位置②十字轴随从动叉轴一起转动时，B点的线速度 vB2 = rω2  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p101:e3.  
+- **has_angular_velocity_relation**: 位置②由vB1=vB2得 ω2=ω1cosα，此时从动叉轴角速度小于主动叉轴角速度  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p101:e3.  
+- **has_property**: 主动叉轴以等角速转动时，从动叉轴是不等角速转动的  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p101:e1.  
+- **has_structure**: 图17-4的剖视图显示十字轴为空心、油路从内腔通向轴颈，图中箭头表示润滑油的流向  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p101:e5.  
+- **has_component**: 图17-4图例中的标注1为油封挡圈  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p101:e5.  
+- **has_component**: 图17-4图例中的标注3为油封座  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p101:e5.  
+- **has_layout**: 图17-5(a)中主动叉画成竖直且顶端标A，主动叉轴1的轴线画成水平并标有ω1，从动叉轴2的轴线与其成夹角α并标有ω2，十字轴3画成斜杆，O为中心，OA处标有r和α  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p101:e6.  
+- **has_layout**: 图17-5(b)中主动叉画成水平，主动叉轴1的轴线画成水平并标有ω1，从动叉轴2的轴线与其成夹角α并标有ω2，过O的斜杆顶端标B，OB处标有r和α  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p101:e6.  
+- **has_layout**: 图17-3是十字轴式刚性万向节的分解轴测图，图例标出轴承盖1、万向节叉2和6、注油嘴3、十字轴4、安全阀5、油封7、滚针8、套筒9  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p101:e4.  
+- **has_property**: 万向节转到位置②（图17-5(b)）时，从动叉轴的角速度为最小值  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e1.  
+- **has_property**: 万向节位于位置①（图17-5(a)）时，从动叉轴的角速度为最大值  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e1.  
+- **has_property**: 从动叉轴角速度的变化以180°为一个周期  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e1.  
+- **has_property**: 在180°内从动叉轴时快时慢  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e1.  
+- **has_property**: 两轴的平均速度相等，即主动叉轴转一周，从动叉轴也转一周  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e1.  
+- **is_defined_as**: 所谓传动的不等速性，指的是主动叉轴和从动叉轴在旋转一周的过程中，彼此的瞬时角速度无法始终保持相等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e1.  
+- **affects**: 由速度公式可知，两轴交角α越大，转角差越大  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e1.  
+- **affects**: 两轴交角α越大，万向节传动的不等速性越严重  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e1.  
+- **causes**: 单万向节传动的不等速性使从动叉轴及与其相连的传动部件产生扭转振动  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e1.  
+- **causes**: 从动叉轴及相连传动部件的扭转振动产生附加的交变载荷  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e1.  
+- **affects**: 附加的交变载荷影响部件寿命  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e1.  
+- **realizes_mechanism**: 在两端之间采用双十字轴式万向节传动时，第一万向节的不等速效应有可能被第二万向节的不等速效应抵消，从而实现两轴间的等角速传动  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e2.  
+- **used_for**: 双万向节传动用于在两端部件的轴之间传动，书中举的例子是变速器的输出轴和驱动桥的输入轴  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e2.  
+- **requires_precondition**: 双万向节等角速传动的两个必要条件之一：第一万向节两轴间夹角α1与第二万向节两轴间夹角α2相等  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e2.  
+- **requires_precondition**: 双万向节实现等角速传动所要求的两个必要条件之一是：第一万向节上的从动叉与第二万向节上的主动叉处在同一个平面内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e2.  
+- **has_parameter**: 第一万向节两轴间的夹角记为α1  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e2.  
+- **has_parameter**: 第二万向节两轴间的夹角记为α2  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e2.  
+- **is_ensured_by**: 第一万向节从动叉与第二万向节主动叉同平面这一条件，完全可以由从动叉轴和万向节叉的正确装配来保证  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e2.  
+- **requires_precondition**: 只有当驱动轮采用独立悬架时，才有可能借助整车总布置设计与总装配工艺方面的保证来实现α1=α2这一条件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e2.  
+- **is_ensured_by**: 驱动轮独立悬架时，α1=α2靠整车的总布置设计和总装配工艺来保证  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e2.  
+- **has_property**: 驱动轮采用独立悬架时，主减速器和变速器的相对位置是固定的  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e2.  
+- **causes**: 驱动轮采用非独立悬架时，弹性悬架的振动使驱动桥输入轴与变速器输出轴的相对位置不断变化  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e2.  
+- **has_property**: 驱动轮采用非独立悬架时，不可能在任何时刻都保证α1=α2  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e2.  
+- **has_property**: 在驱动轮采用非独立悬架的情况下，这两个部件之间的万向传动只能把传动的不等速性控制到尽可能小。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e2.  
+- **has_property**: 万向节只要存在交角（α1或α2），工作过程中内部各零件之间就有相对运动  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e3.  
+- **causes**: 万向节内部各零件之间的相对运动导致摩擦损失  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e3.  
+- **affects**: 万向节内部各零件之间的相对运动降低传动效率  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e3.  
+- **affects**: 万向节的交角越大，传动效率越低  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e3.  
+- **has_design_guideline**: 在汽车总布置上，应尽量减小α1和α2  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e3.  
+- **has_property**: 上述双万向节传动能近似地解决等速传动问题  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e3.  
+- **has_limitation**: 在转向驱动桥的分段半轴间，双万向节传动在布置上受轴向尺寸的限制  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e3.  
+- **has_property**: 转向驱动桥的转向轮要求偏转角度大，达30°～40°  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e3.  
+- **has_limitation**: 由于布置上受轴向尺寸限制且转向轮要求偏转角度大（30°～40°），双万向节传动已难以适应转向驱动桥分段半轴间的场合  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e3.  
+- **has_property**: 等速和准等速万向节只要用一个，即能实现或基本实现等角速传动  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e3.  
+- **has_component**: 在转向驱动桥中，广泛采用等角速万向节  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e3.  
+- **has_design_basis**: 准等速万向节是根据双万向节实现等速传动的原理而设计的  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e3.  
+- **has_variant**: 准等速万向节常见的有双联式万向节  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e2, book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e3.  
+- **has_variant**: 准等速万向节常见的有三销轴式万向节  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e2, book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e3.  
+- **is_a**: 就本质而言，双联式万向节其实就是传动轴长度缩至最小的一套双万向节等速传动装置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e3.  
+- **has_property**: 双联式万向节中的双联叉相当于两个在同一平面的万向节叉  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e3.  
+- **requires_precondition**: 双联式万向节欲使轴1和轴2的角速度相等，应保证α1=α2  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e3.  
+- **has_component**: 双联式万向节结构中装有分度机构  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e3.  
+- **performs_function**: 分度机构使双联叉的对称线平分所连两轴的夹角  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e3.  
+- **has_layout**: 图17-6中变速器与驱动桥之间是一根倾斜的传动轴，两端各有一个万向节；靠变速器一端标有叉1、叉2和夹角α1，靠驱动桥一端标有叉3、叉4和夹角α2  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e4.  
+- **has_component**: 图17-6图例标明编号1、3为主动叉  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e4.  
+- **has_component**: 图17-6图例标明编号2、4为从动叉  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e4.  
+- **has_layout**: 图17-7(a)画出轴1、轴2处于同一直线时的双联式万向节；图17-7(b)画出两轴成夹角时的情况，α1标在轴1的轴线与过上端铰接中心的斜线之间，α2标在轴2的轴线与过下端铰接中心的斜线之间  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p102:e5.  
+- **has_component**: 双联式万向节的万向节叉6内端有球头（图17-8）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p103:e1.  
+- **has_component**: 双联式万向节有球碗（图17-8中的9）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p103:e1.  
+- **mates_with**: 万向节叉内端的球头与球碗的内圆面配合  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p103:e1.  
+- **has_component**: 双联式万向节有球碗座（图17-8中的2）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p103:e1.  
+- **is_installed_in**: 球碗座镶嵌在万向节叉1的内端  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p103:e1.  
+- **coincides_with**: 球头与球碗的中心与十字轴中心的连线中点重合  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p103:e1.  
+- **has_property**: 在万向节叉6相对万向节叉1发生一定角度范围内摆动的情况下，双联叉5同样被带动而偏转相应角度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p103:e1.  
+- **has_property**: 双联叉被带动偏转使两十字轴中心连线与两万向节叉1和6轴线的交角（即α1和α2）差值很小  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p103:e1.  
+- **has_property**: 双联式万向节两轴角速度接近相等，其差值在允许范围内  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p103:e1.  
+- **has_property**: 双联式万向节具有准等速传动特性  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p103:e1.  
+- **has_property**: 双联式万向节允许有较大的轴间夹角  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p103:e2.  
+- **has_property**: 双联式万向节结构简单  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p103:e2.  
+- **has_property**: 双联式万向节制造方便  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p103:e2.  
+- **has_property**: 双联式万向节工作可靠  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p103:e2.  
+- **used_for**: 双联式万向节在转向驱动桥中的应用逐渐增多  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p103:e2.  
+- **has_component**: 切诺基轻型越野汽车的前传动轴与分动器前输出轴之间采用双联式万向节  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p103:e2.  
+- **is_derived_from**: 三销轴式万向节属于准等速万向节，由双联式万向节演变发展而来。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p103:e2.  
+- **has_component**: 三销轴式万向节主要有两个偏心轴叉（图17-9中的1和3）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p103:e2.  
+- **has_component**: 三销轴式万向节主要有两个三销轴（图17-9中的2和4）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p103:e2.  
+- **has_component**: 三销轴式万向节主要有6个轴承  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p103:e2.  
+- **has_component**: 三销轴式万向节的主要组成中包括密封件  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p103:e2.  
+- **has_layout**: 图17-8是双联式万向节的装配剖视图：左端为万向节叉1，右端为万向节叉6，中部为双联叉5及球头、球碗定心结构，图例标出1至11号零件  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p103:e3.  
+- **has_component**: 图17-8图例中的标注3为衬套  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p103:e3.  
+- **has_component**: 图17-8图例中的标注4为防护圈  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p103:e3.  
+- **has_component**: 图17-8图例中的标注7为油封  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p103:e3.  
+- **has_component**: 图17-8图例中的标注8、10为垫圈  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p103:e3.  
+- **has_component**: 图17-8图例中的标注11为弹簧  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p103:e3.  
+- **has_layout**: 图17-9由轴测分解图(a)和原理简图(b)组成，(b)图标出Q1-Q1'、Q2-Q2'、R-R'三根轴线和中心O  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p103:e4.  
+- **has_component**: 图17-9图例中的标注1为主动偏心轴叉  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p103:e4.  
+- **has_component**: 图17-9图例中的标注3为从动偏心轴叉  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p103:e4.  
+- **has_component**: 图17-9图例中的标注5为卡环  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p103:e4.  
+- **has_component**: 图17-9图例中的标注7为衬套  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p103:e4.  
+- **has_component**: 图17-9图例中的标注8为毡圈  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p103:e4.  
+- **has_component**: 图17-9图例中的标注9为密封罩  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p103:e4.  
+- **is_made_in_one_piece_with**: 主动偏心轴叉与转向驱动桥的内半轴制成一体  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e1.  
+- **is_made_in_one_piece_with**: 从动偏心轴叉与转向驱动桥的外半轴制成一体  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e1.  
+- **has_structure**: 偏心轴叉的叉孔中心线与叉轴中心线互相垂直但不相交  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e1.  
+- **has_structure**: 三销轴的大端有一个穿通的轴承孔，其中心线与小端轴颈中心线重合  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e1.  
+- **has_structure**: 三销轴靠近大端两侧有两段轴颈，其中心线与小端轴颈中心线垂直并相交  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e1.  
+- **mates_with**: 装合过程中，每一偏心轴叉以其两叉孔与一个三销轴大端的两轴颈相配合。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e1.  
+- **has_structure**: 装合时两个三销轴的小端轴颈互相插入对方的大端轴承孔内  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e1.  
+- **has_layout**: 装合后形成Q1-Q1'、Q2-Q2'和R-R'三根轴线  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e1.  
+- **has_component**: 三销轴式万向节中，同主动偏心轴叉1相连接的三销轴4，其两个轴颈端面与轴承座6之间安置着推力垫片10。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e1.  
+- **has_component**: 三销轴式万向节有轴承座（图17-9中的6）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e1.  
+- **has_property**: 除与主动偏心轴叉相连的三销轴的两个轴颈端面外，其余各轴颈端面均无推力垫片  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e1.  
+- **has_property**: 其余各轴颈端面与轴承座之间留有较大的空隙  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e1.  
+- **has_design_purpose**: 推力垫片只装两处、其余轴颈端面留较大空隙，是为了保证在转向时三销轴式万向节不致发生运动干涉现象  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e1.  
+- **has_property**: 三销轴式万向节最大的特点，是容许相邻的两轴之间具有较大的交角。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e1.  
+- **allows_shaft_angle**: 三销轴式万向节允许相邻两轴的交角最大可达45°  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e1.  
+- **used_for**: 在转向驱动桥中可以采用三销轴式万向节  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e1.  
+- **causes**: 在转向驱动桥中采用三销轴式万向节可使汽车获得较小的转弯半径  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e1.  
+- **causes**: 在转向驱动桥中采用三销轴式万向节提高了汽车的机动性  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e1.  
+- **has_limitation**: 三销轴式万向节的缺点是所占空间较大  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e1.  
+- **realizes_mechanism**: 等速万向节的基本原理，是在结构上确保万向节运转时传力点恒处于两轴交角的平分面上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e2.  
+- **has_property**: 图17-10用来说明等速原理的是一对大小相同的锥齿轮  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e2.  
+- **has_layout**: 两锥齿轮的接触点A位于两齿轮轴线交角α的角平分面上  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e2.  
+- **has_property**: 由A点到两轴的垂直距离都等于r  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e2.  
+- **has_property**: 在A点两齿轮的圆周速度是相等的  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e2.  
+- **has_property**: 因在A点圆周速度相等，两锥齿轮旋转的角速度也相等  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e2.  
+- **causes**: 若万向节的传力点在其交角变化时始终位于角平分面上，则可使两万向节叉保持等角速的关系  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e2.  
+- **has_variant**: 目前汽车上广泛应用的等速万向节有球叉式万向节  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e2, book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e2.  
+- **has_variant**: 目前汽车上广泛应用的等速万向节有球笼式万向节  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e2, book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e2.  
+- **has_variant**: 目前汽车上广泛应用的等速万向节有自由三枢轴式万向节  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e2, book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e2.  
+- **has_component**: 球叉式万向节有主动叉（图17-11中的6）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e3.  
+- **has_component**: 球叉式万向节有从动叉（图17-11中的1）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e3.  
+- **is_made_in_one_piece_with**: 球叉式万向节的主动叉6与内半轴制成一体  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e3.  
+- **is_made_in_one_piece_with**: 球叉式万向节的从动叉1与外半轴制成一体  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e3.  
+- **has_component**: 球叉式万向节在主、从动叉上各有四个曲面凹槽  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e3.  
+- **has_component**: 主、从动叉的凹槽装合后形成两个相交的环形槽，作为钢球滚道  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e3.  
+- **has_component**: 球叉式万向节有四个传动钢球（图17-11中的5），放在槽中  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e3.  
+- **has_component**: 球叉式万向节有中心钢球（图17-11中的4）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e3.  
+- **performs_function**: 中心钢球放在两叉中心的凹槽内，以定中心  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e3.  
+- **has_structure**: 为顺利地将钢球装入槽内，在中心钢球上铣出一个凹面，凹面中央有一深孔  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e3.  
+- **has_component**: 球叉式万向节有定位销（图17-11中的3）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e3.  
+- **has_component**: 球叉式万向节有锁止销（图17-11中的2）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e3.  
+- **performs_function**: 定位销先装入从动叉内，装合后插入中心钢球的球孔中  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e3.  
+- **performs_function**: 锁止销插入的孔位于从动叉上、与定位销相垂直，借此限制定位销的轴向移动，从而保证中心钢球处于正确位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e3.  
+- **performs_function**: 装入第四个传动钢球时，把中心钢球的凹面朝向未放钢球的凹槽，以便装入该钢球  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e3.  
+- **assembly_step**: 球叉式万向节装合第1步：先将定位销3装入从动叉内  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e3.  
+- **assembly_step**: 球叉式万向节装合第2步：放入中心钢球  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e3.  
+- **assembly_step**: 球叉式万向节装合第3步：在两球叉槽中陆续装入三个传动钢球  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e3.  
+- **assembly_step**: 球叉式万向节装合第4步：将中心钢球的凹面朝向未放钢球的凹槽，装入第四个传动钢球  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e3.  
+- **assembly_step**: 球叉式万向节装合的第5步：让中心钢球上的孔对着从动叉孔，把从动叉轴提起来，使定位销得以插入球孔内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e3.  
+- **assembly_step**: 球叉式万向节装合第6步：将锁止销2插入从动叉上与定位销垂直的孔中  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e3.  
+- **has_property**: 主动叉和从动叉凹槽的中心线是以O1、O2为圆心的两个半径相等的圆  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e3.  
+- **has_layout**: 图17-10中两锥齿轮轴线的延长线向上汇交于齿轮顶部标有A的点，A到两轴的垂直距离分别标为r，两轴交角α被竖直对称线分成两个α/2，O点标在A点下方的齿轮轮廓内  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e4.  
+- **has_layout**: 图17-11是球叉式万向节的分解轴测图，图例标出从动叉1、锁止销2、定位销3、中心钢球4、传动钢球5、主动叉6  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e5.  
+- **has_layout**: 图17-12中两轴成夹角，两轴轴线与竖直对称线之间的夹角均标为α/2，O1、O2分列在O的两侧  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p104:e6.  
+- **has_property**: 圆心O1、O2与万向节中心O的距离相等  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e1.  
+- **has_layout**: 只要主动轴与从动轴按任意角度相交，传动钢球的中心便总是处在两圆的交点上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e1.  
+- **has_layout**: 所有传动钢球都位于角平分面上  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e1.  
+- **realizes_mechanism**: 球叉式万向节的传动钢球都位于角平分面上，因而保证了等角速传动  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e1.  
+- **has_property**: 球叉式万向节结构简单  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e1.  
+- **allows_shaft_angle**: 球叉式万向节允许轴间最大交角为32°～33°  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e1.  
+- **used_for**: 球叉式万向节一般应用于转向驱动桥中  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e1.  
+- **used_for**: 球叉式万向节通常用于中小型越野汽车转向驱动桥  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e1.  
+- **has_variant**: 近年来，有些球叉式万向节省去了定位销和锁止销，靠压力装配  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e1.  
+- **has_property**: 此类球叉式万向节不再设置定位销及锁止销，中心钢球上同样不带凹面，依靠压力进行装配。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e1.  
+- **has_property**: 省去定位销和锁止销的压力装配式球叉式万向节结构更为简单  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e1.  
+- **has_limitation**: 省去定位销和锁止销的压力装配式球叉式万向节拆装不便  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e1.  
+- **has_property**: 球叉式万向节工作时只有两个传动钢球传力  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e1.  
+- **has_property**: 球叉式万向节反转时由另两个传动钢球传力  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e1.  
+- **has_property**: 因只有两个传动钢球传力，钢球与滚道之间接触压力大  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e1.  
+- **has_property**: 球叉式万向节钢球与滚道之间磨损快  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e1.  
+- **has_property**: 钢球与滚道的磨损快，影响球叉式万向节的使用寿命  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e1.  
+- **has_component**: 球笼式万向节有星形套（图17-13中的7）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e2.  
+- **has_structure**: 星形套以内花键与主动轴相连  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e2.  
+- **has_structure**: 星形套的外表面有六条凹槽，形成内滚道  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e2.  
+- **has_component**: 球笼式万向节有主动轴（图17-13中的1）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e2.  
+- **has_component**: 球笼式万向节有球形壳（图17-13中的8）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e2.  
+- **has_structure**: 球形壳的内表面有六条相应的凹槽，形成外滚道  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e2.  
+- **has_component**: 球笼式万向节有六个钢球，分别装在各条凹槽中  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e2.  
+- **has_component**: 球笼式万向节有保持架（球笼）（图17-13中的4）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e2.  
+- **performs_function**: 保持架（球笼）使六个钢球保持在一个平面内  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e2.  
+- **has_power_flow**: 球笼式万向节的动力由主动轴1经钢球6、球形壳8输出  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e2.  
+- **has_structure**: 对球笼式万向节而言，其外滚道中心A同内滚道中心B处于万向节中心O的两侧，并且到O的距离彼此相等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e2.  
+- **has_structure**: 球笼式万向节的钢球中心C到A、B两点的距离相等  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e2.  
+- **has_structure**: 无论保持架的内、外球面，还是星形套的外球面与球形壳的内球面，其共同球心都是万向节中心O。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e2.  
+- **has_property**: 当两轴交角变化时，保持架可沿内、外球面滑动  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e2.  
+- **performs_function**: 保持架沿内、外球面滑动，以保持钢球在一定位置  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e2.  
+- **has_property**: 由于OA=OB、CA=CB、CO是共边，三角形COA与三角形COB全等  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e2.  
+- **has_property**: 由两个三角形全等，得∠COA=∠COB  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e2.  
+- **has_layout**: 在两轴按任意角α相交时，其传力钢球C都处在交角的平分面上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e2.  
+- **has_property**: 此时钢球到主动轴和从动轴的距离a和b相等  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e2.  
+- **has_property**: 钢球到主动轴和从动轴的距离相等，从而保证从动轴与主动轴以相等的角速度旋转  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e2.  
+- **allows_shaft_angle**: 即使两轴交角最大达到47°，球笼式万向节照样能够传递转矩。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e2.  
+- **has_property**: 球笼式万向节在工作时，无论传动方向如何，六个钢球全部传力  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e2.  
+- **has_property**: 与球叉式万向节相比，球笼式万向节改善了受力状况  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e2.  
+- **has_property**: 球笼式万向节承载能力强  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e2.  
+- **has_property**: 与球叉式万向节相比，球笼式万向节减轻了磨损  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e2.  
+- **has_property**: 球笼式万向节结构紧凑  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e2.  
+- **has_property**: 球笼式万向节拆装方便  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e2.  
+- **has_property**: 球笼式万向节的应用越来越广泛  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e2.  
+- **has_component**: 国产红旗牌CA7220型轿车的前转向驱动桥在转向节处采用球笼式万向节（RF节）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e2.  
+- **has_component**: 捷达轿车的前转向驱动桥在转向节处采用球笼式万向节（RF节）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e2.  
+- **has_component**: 桑塔纳轿车的前转向驱动桥在转向节处采用球笼式万向节（RF节）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e2.  
+- **has_component**: 夏利轿车的前转向驱动桥在转向节处采用球笼式万向节（RF节）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e2.  
+- **is_a**: 上述球笼式万向节的结构形式简称RF节  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e2.  
+- **has_component**: 图17-13图例中的标注2、5为钢带箍  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e3.  
+- **has_component**: 图17-13图例中的标注3为外罩  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e3.  
+- **has_component**: 图17-13图例中的标注9为卡环  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e3.  
+- **has_layout**: 图17-13由左下的分解图和右上的装配剖视图组成，剖视图中星形套位于球形壳内侧，钢球夹在两者之间  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p105:e3.  
+- **is_a**: 伸缩型球笼式万向节简称VL节，是球笼式万向节的一种  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p106:e1.  
+- **has_structure**: VL节的内、外滚道是圆筒形的  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p106:e1.  
+- **has_component**: VL节有星形套（图17-15中的2）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p106:e1.  
+- **has_component**: VL节有筒形壳（图17-15中的4）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p106:e1.  
+- **has_component**: VL节有保持架（球笼）（图17-15中的3）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p106:e1.  
+- **has_component**: VL节有钢球（图17-15中的5）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p106:e1.  
+- **has_property**: 在传递转矩过程中，VL节的星形套2与筒形壳4可以沿轴向相对移动  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p106:e1.  
+- **has_property**: 由于星形套与筒形壳可沿轴向相对移动，VL节可省去其他万向传动装置中必须有的滑动花键，使结构简化  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p106:e1.  
+- **realizes_mechanism**: VL节星形套与筒形壳之间的轴向相对移动是通过钢球沿内、外滚道滚动来实现的  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p106:e1.  
+- **has_property**: 与滑动花键相比，VL节的滑动阻力小  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p106:e1.  
+- **used_for**: VL节最适用于断开式驱动桥  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p106:e1.  
+- **has_structure**: VL节保持架的内球面中心B和外球面中心A分别处在万向节中心O两侧，并且到O的距离相等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p106:e1.  
+- **has_structure**: VL节内钢球的中心C与A、B之间的距离彼此相等，从而确保万向节实现等角速传动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p106:e1.  
+- **has_layout**: 上述几种国产轿车所采用的VL节，在转向驱动桥中均布置在靠差速器的一侧（内侧）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p106:e2.  
+- **has_property**: RF节是轴向不能伸缩的固定型球笼式万向节  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p106:e2.  
+- **has_layout**: RF节在转向驱动桥中布置在转向节处（外侧）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p106:e2.  
+- **has_component**: 自由三枢轴式万向节有三个枢轴  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p106:e2.  
+- **has_layout**: 三个枢轴位于同一平面内成120°  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p106:e2.  
+- **has_layout**: 图17-14的剖视图中两轴交角α被竖直对称线分成两个α/2；标出主动轴1、保持架2、钢球3（其中心为C）、星形套4、球形壳5，A与B分列在O的两侧，钢球中心到两轴的距离均标为a  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p106:e3.  
+- **has_component**: 图17-15图例中的标注1为主动轴  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p106:e4.  
+- **has_layout**: 图17-15的剖视图中圆筒形的筒形壳4套在星形套2之外，保持架3和钢球5位于两者之间，主动轴1从右侧伸出；A标在O的左侧、B标在O的右侧，C标在顶部钢球的中心  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p106:e4.  
+- **has_component**: 图17-16中传动轴（半轴）的一端装有球笼式万向节RF节（标注1）  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p106:e5.  
+- **has_component**: 图17-16中传动轴（半轴）的另一端装有伸缩型球笼式万向节VL节（标注5）  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p106:e5.  
+- **has_component**: 图17-16中传动轴（半轴）上装有两个防尘罩（标注2、4）  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p106:e5.  
+- **has_layout**: 图17-16中RF节1画在传动轴的左端，VL节5画在右端，两个防尘罩2、4分别位于两节与传动轴之间  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p106:e5.  
+- **has_layout**: 图17-17左侧为沿轴向排列的分解图，右侧为装配后的轴测图  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p106:e6.  
+- **has_component**: 图17-17图例首项为锁定三角架  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p106:e6.  
+- **has_component**: 图17-17图例中的标注2为橡胶紧固件  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p106:e6.  
+- **has_component**: 图17-17图例中的标注3为保护罩  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p106:e6.  
+- **has_component**: 图17-17图例中的标注4为保护罩卡箍  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p106:e6.  
+- **has_component**: 图17-17图例中的标注6为止推块  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p106:e6.  
+- **has_component**: 图17-17图例中的标注7为垫圈  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p106:e6.  
+- **has_component**: 图17-17图例中的标注8为三枢轴组件  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p106:e6.  
+- **has_component**: 图17-17图例中的标注9为外座圈  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p106:e6.  
+- **has_component**: 图17-17图例中的标注10为传动轴  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p106:e6.  
+- **has_structure**: 枢轴的轴线垂直于传动轴，并且与传动轴轴线交于同一点  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e1.  
+- **has_component**: 自由三枢轴式万向节有漏斗形轴（图17-17中的5）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e1.  
+- **has_component**: 漏斗形轴的筒形部分加工出三个均匀分布的槽形轨道  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e1.  
+- **has_property**: 槽形轨道的配合面为部分圆柱面  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e1.  
+- **has_component**: 自由三枢轴式万向节有三个滚子轴承，分别装入槽形轨道中  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e1.  
+- **is_installed_in**: 三个滚子轴承分别装入漏斗形轴的槽形轨道中  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e1.  
+- **has_property**: 三枢轴有自动定心作用  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e1.  
+- **has_property**: 当输出轴与输入轴交角为0°时，自由三枢轴式万向节能自动使两轴轴线重合  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e1.  
+- **has_property**: 在输出轴和输入轴的交角不等于0°的情况下，滚子轴承能够沿枢轴轴线移动，同时也能沿槽形轨道滑动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e1.  
+- **performs_function**: 滚子轴承沿枢轴轴线移动和沿槽形轨道滑动，保证了输入轴和输出轴之间始终可以传递力  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e1.  
+- **has_structure**: 滚子轴承的外表面为球面  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e1.  
+- **causes**: 因滚子轴承外表面为球面、与之配合的轨道为圆柱面，可以保证枢轴轴线与相应槽形轨道的轴线始终相交  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e1.  
+- **has_property**: 自由三枢轴式万向节是等速传动  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e1.  
+- **has_reference**: 脚注❶指出：自由三枢轴式万向节传动等速性的证明较为复杂，其证明可参见北京理工大学出版社出版、伍德荣等译的《万向节与传动轴》  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e5.  
+- **has_component**: 挠性万向节中有弹性件  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e2.  
+- **realizes_mechanism**: 凭借其内部弹性件产生的弹性变形，挠性万向节得以在两轴相交进行传动时避免出现机械干涉。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e2.  
+- **has_variant**: 挠性万向节的弹性件可以是橡胶盘  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e2.  
+- **has_variant**: 挠性万向节的弹性件可以是橡胶金属套筒  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e2.  
+- **has_variant**: 挠性万向节的弹性件可以是六角形橡胶圈  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e2.  
+- **has_property**: 弹性件的弹性变形量有限  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e2.  
+- **allows_shaft_angle**: 挠性万向节一般用于两轴间夹角不大于（3°～5°）的万向传动场合  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e2.  
+- **has_limitation**: 挠性万向节一般用于只有微量轴向位移的万向传动场合  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e2.  
+- **used_for**: 挠性万向节常用来连接固定安装在车架上的两个部件  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e2.  
+- **performs_function**: 挠性万向节的用途在于连接车架上的两个部件，借此消除制造安装误差与车架变形给传动造成的影响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e2.  
+- **is_a**: 图17-18给出的是LS400轿车以及部分皇冠轿车等车型的转向操纵机构所采用的挠性万向节。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e2.  
+- **has_component**: LS400轿车的转向操纵机构中采用挠性万向节  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e2.  
+- **has_component**: 部分皇冠轿车的转向操纵机构中采用挠性万向节  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e2.  
+- **has_component**: 图17-18所示挠性万向节有橡胶件（弹性件，标注2）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e2.  
+- **has_component**: 图17-18所示挠性万向节有连接螺栓（标注1）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e2.  
+- **has_component**: 图17-18所示挠性万向节有万向节叉（标注9）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e2.  
+- **has_component**: 图17-18所示挠性万向节有主动轴（标注5）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e2.  
+- **has_component**: 图17-18所示挠性万向节有从动轴（标注8）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e2.  
+- **is_connected_by**: 作为弹性件的橡胶2借助螺栓1，交错地同主、从动轴5、8所装的万向节叉9分别相连。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e2.  
+- **has_component**: 在主、从动件之间，图17-18所示挠性万向节装有定心装置  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e2.  
+- **has_component**: 定心装置在主动轴叉的轴心孔中装有定心钢球（标注3）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e2.  
+- **has_component**: 定心装置在主动轴叉的轴心孔中装有球座  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e2.  
+- **has_component**: 定心装置在主动轴叉的轴心孔中装有锁止卡环  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e2.  
+- **has_component**: 定心装置在主动轴叉的轴心孔中装有油封  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e2.  
+- **performs_function**: 定心钢球起定心作用  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e2.  
+- **has_structure**: 从动叉轴通过定心装置油封的内孔  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e2.  
+- **has_property**: 该挠性万向节的刚度较小  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e2.  
+- **performs_function**: 装有定心装置，避免了因万向节刚度较小、高速行驶时引起轴线偏离增大产生的振动和噪声  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e2.  
+- **has_component**: 图17-18图例中的标注4为润滑脂加注孔  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e3.  
+- **has_component**: 图17-18图例中的标注6为传动凸缘  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e3.  
+- **has_property**: 图17-18图例把标注9的万向节叉称为传动凸缘叉  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e3.  
+- **has_layout**: 图17-18由左侧的装配剖视图、中部的分解图和右侧的轴测图组成；剖视图中橡胶件位于上下两处并各由螺栓连接；轴测图上标有“装配标记”字样  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e3.  
+- **part_of**: 传动轴是万向传动装置中的主要传力部件  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e4.  
+- **connects**: 传动轴通常连接变速器（与驱动桥之间）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e4.  
+- **connects**: 传动轴通常连接驱动桥（与变速器之间）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e4.  
+- **connects**: 在转向驱动桥和断开式驱动桥中，传动轴用来连接差速器（和驱动轮）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e4.  
+- **connects**: 在转向驱动桥和断开式驱动桥中，传动轴用来连接驱动轮（和差速器）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e4.  
+- **has_component**: 因为汽车行进期间变速器与驱动桥之间的相对位置经常发生变动，为防止出现运动干涉，传动轴内部装设了滑动花键连接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e4.  
+- **has_component**: 传动轴的滑动花键连接由滑动叉和花键轴组成  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e4.  
+- **has_component**: 传动轴的滑动花键连接由滑动叉和花键轴组成  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e4.  
+- **performs_function**: 滑动花键连接用来实现传动轴长度的变化  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e4.  
+- **has_component**: 为减少磨损，传动轴中还装有加注润滑脂的油嘴  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e4.  
+- **has_component**: 为减少磨损，传动轴中还装有油封  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e4.  
+- **has_component**: 为减少磨损，传动轴中还装有堵盖  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e4.  
+- **has_component**: 为减少磨损，传动轴中还装有防尘套  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e4.  
+- **causes**: 传动轴在高速旋转时，由于离心力作用将产生剧烈振动  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e4.  
+- **has_property**: 锁柄位于锁定毂的中心位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e1.  
+- **used_for**: 转动锁柄可以把锁定毂置于锁定状态，或使其脱离锁定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e1.  
+- **part_of**: 锁柄是锁定毂上的零件（图18-32 件1）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e1.  
+- **applies_force_to**: 转动锁柄的控制手柄所施加或释放的力，作用在毂离合器的压力弹簧（件3）上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e1.  
+- **part_of**: 压力弹簧（件3）设置在毂离合器上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e1.  
+- **engages_with**: 当毂处于锁定位置时，弹簧压力使离合器与内毂接合。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e1.  
+- **connected_to**: 与离合器接合的内毂是和半轴相连的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e1.  
+- **connected_to**: 离合器连接到外毂。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e1.  
+- **performs_function**: 由于离合器连接到外毂，离合器接合后就把半轴与毂连接起来。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e1.  
+- **disengages_from**: 在脱离锁定的位置，离合器不与内毂接合。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e1.  
+- **has_state**: 离合器脱开时，车轮可以在轴承上自由旋转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e1.  
+- **used_for**: 锁定毂的用途主要是：当车辆长时间采用两轮驱动模式时，让前轮和前驱动半轴分开、不再接合。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e3.  
+- **can_be_disconnected_from**: 长时间选用两轮驱动模式时，可借锁定毂使前驱动半轴与前轮脱离接合。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e3.  
+- **has_state**: 锁定毂脱开时，前轮作为自由轮转动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e3.  
+- **has_labeled_parts**: 图18-32（锁定毂）的图注列出四个编号零件：锁柄、内离合器环、压力弹簧和半轴套环。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e2.  
+- **has_position**: 图18-32 用两幅剖视图分别表示锁定毂的'锁定'位置和'自由'位置。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e2.  
+- **has_view**: 图18-32 除两幅剖视图外，还有一幅锁定毂端面视图。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e2.  
+- **has_property**: 图18-32 的端面视图上，旋钮旁标有'Free'和'Lock'字样及箭头。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e2.  
+- **has_alias**: 全时四轮驱动系统又称全轮驱动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e4.  
+- **is_defined_as**: 全时四轮驱动系统始终处于四轮驱动状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e4.  
+- **has_limitation**: 全时四轮驱动系统不适用于越野行驶。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e4.  
+- **used_for**: 全时四轮驱动系统是为在不良附着力情况下（如结冰或积雪的道路上）增加汽车性能、产生最大驱动力而设计的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e4.  
+- **has_component**: 全时四轮驱动系统（图18-33）的主要组成是轴间差速器、传动轴、前驱动桥与后驱动桥；本条指轴间差速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e5.  
+- **has_component**: 按图18-33，全时四轮驱动系统的基本构成包括前驱动桥、后驱动桥、传动轴以及轴间差速器；本条指传动轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e5.  
+- **has_component**: 图18-33 所示的全时四轮驱动系统由后驱动桥、前驱动桥、传动轴和轴间差速器等主要部分构成；本条指前驱动桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e5.  
+- **has_component**: 轴间差速器、传动轴、前驱动桥和后驱动桥是全时四轮驱动系统（见图18-33）的主要组成部分；本条指后驱动桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e5.  
+- **performs_function**: 全时四轮驱动系统通常用一个轴间差速器来分配前、后桥之间的动力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e7.  
+- **has_lock_mode**: 轴间差速器可以自动锁定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e7.  
+- **has_lock_mode**: 轴间差速器也可以由驾驶员通过开关手动锁定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e7.  
+- **has_labeled_parts**: 图18-33（全轮驱动系统）的图注列出七个编号：发动机、变速器、轴间差速器、后桥总成、传动轴、变速器第二轴和前桥总成。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e6.  
+- **is_located_at**: 图18-33 的俯视示意图中，轴间差速器（件3）画在变速器（件2）的后端、变速器第二轴（件6）所在位置。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e6.  
+- **connects**: 图18-33 中传动轴（件5）从轴间差速器（件3）向后延伸，接到图注所称的后桥总成（件4）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e6.  
+- **has_alias**: 黏液联轴差速器简称 VC。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e8.  
+- **used_for**: 黏液联轴差速器广泛用于全时四轮驱动系统的轴间连接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e8.  
+- **performs_function**: 黏液联轴差速器同时起联轴器作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e8.  
+- **performs_function**: 黏液联轴差速器同时起防滑差速器作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e8.  
+- **has_structure**: 黏液联轴差速器的基本结构是密封在壳体中的多片离合器（图18-34）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e8.  
+- **has_component**: 黏液联轴差速器由一个内装若干紧配合薄圆钢盘、充满黏稠液体的圆筒等组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e8.  
+- **connected_to**: 一组内盘（件6）与输入轴连接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e9.  
+- **installed_on**: 另一组外盘（件1）装在联轴器壳（件3）上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e9.  
+- **connected_to**: 外盘装在联轴器壳上并与输出轴（件2）相连。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e9.  
+- **realizes_mechanism**: 输入轴的转矩依靠圆筒内黏稠液体油膜的剪切力传递给输出轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e9.  
+- **is_identified_as**: 黏液联轴差速器的输入轴就是前驱动桥主减速器的主动轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e9.  
+- **driven_by**: 黏液联轴差速器的输入轴直接由变速器驱动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e9.  
+- **drives**: 黏液联轴差速器的输出轴经传动轴驱动后桥主减速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e9.  
+- **has_property**: 由于利用液体传递力矩，前、后驱动桥之间自然可以存在速度差。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e9.  
+- **uses_medium**: 黏液联轴差速器传递转矩的工作介质一般是硅油。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e10.  
+- **has_property**: 书中列出硅油的特性：黏度稳定性好、抗剪切性强，以及抗氧化、低挥发和闪点高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e10.  
+- **proportional_to**: 黏液联轴差速器传递的转矩与硅油密度、黏度、圆盘片数和半径成正比。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e10.  
+- **inversely_proportional_to**: 黏液联轴差速器传递的转矩与内、外圆盘的间隙成反比。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e10.  
+- **proportional_to**: 黏液联轴差速器传递的转矩还与主、从动轴的转速差成正比。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e10.  
+- **realizes_mechanism**: 输入轴与输出轴出现转速差时，硅油被搅动，温度升高并产生热膨胀，使硅油黏度和黏液联轴差速器内部压力增高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e10.  
+- **has_property**: 当转速差增大时，硅油黏度与黏液联轴差速器内部压力上升得也越多，经输入轴传给输出轴的转矩随之增大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e10.  
+- **performs_function**: 输出转矩随转速差变化的特性使转矩能按驱动桥的实际需要自动分流。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e11.  
+- **performs_function**: 该特性还能实现类似防滑差速器的防滑锁止功能。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e11.  
+- **has_behavior**: 当后桥阻力大时，输出轴转速下降，与输入轴的速度差增大，黏液联轴差速器向后驱动桥输出更大的转矩。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e11.  
+- **has_behavior**: 与后桥阻力大时相反，此时前驱动桥获得较大的转矩。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p133:e1.  
+- **has_behavior**: 当前驱动桥因陷入泥坑或悬空而空转时，输入、输出轴转速差会在很短的时间里急剧增加。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p133:e1.  
+- **has_behavior**: 转速差急剧增加使黏液联轴差速器内温度和压力急剧升高，把输入、输出轴抱死。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p133:e1.  
+- **has_behavior**: 输入、输出轴抱死后，变速器输出的转矩大部分传至后驱动桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p133:e1.  
+- **has_behavior**: 当后轮空转时，输出轴被动地随输入轴以几乎相同的速度转动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p133:e1.  
+- **has_behavior**: 后轮空转时，变速器输出的转矩大部分传至前驱动桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p133:e1.  
+- **has_similar_function_to**: 这样，黏液联轴差速器与防滑差速器一样，在一个驱动桥无法产生较大驱动力时，把转矩传到具有更大驱动力的车桥上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p133:e1.  
+- **has_labeled_parts**: 图18-34（黏液联轴差速器）的图注列出六个编号零件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p133:e2.  
+- **has_view**: 图18-34 包含 (a) 结构图和 (b) 分解图两个分图。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p133:e2.  
+- **is_oriented**: 图18-34 分解图在输入轴（件4）一端标有方向'前'，在另一端标有方向'后'。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p133:e2.  
+- **used_for**: 在前桥差速器、后桥差速器或者两者之中，黏液联轴差速器同样能够充当防滑装置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p133:e3.  
+- **used_for**: 高性能全轮驱动汽车把黏液联轴差速器用在轴间差速器和后差速器上，目的是让汽车高速过弯时的表现和操控性更好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p133:e3.  
+- **is_based_on**: 电子控制自动全轮驱动系统以前轮驱动传动系统为基础。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p133:e4.  
+- **uses_as_interaxle_differential**: 该系统使用黏液联轴差速器作轴间差速器，把动力传递到后部。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p133:e4.  
+- **realizes_mechanism**: 电子控制系统根据路况对黏液联轴差速器内黏液的压力进行控制。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p133:e4.  
+- **realizes_mechanism**: 通过控制黏液的压力来控制前、后桥的动力分配。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p133:e4.  
+- **has_alias**: 全轮驱动系统的电子控制装置，又被称作变速器控制装置或者 ECU。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p133:e4.  
+- **part_of**: ECU 是全轮驱动系统的电子控制装置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p133:e4.  
+- **uses_sensor**: 系统中的传感器监视前、后驱动桥与发动机的速度，以及发动机和动力传动系统上的负载。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p133:e5.  
+- **receives_input_from**: 电子控制装置 ECU 接收来自传感器的信号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p133:e5.  
+- **sends_control_signal_to**: ECU 接收传感器信号，经分析后向负载螺线管发出控制信号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p133:e5.  
+- **has_working_mode**: 负载螺线管在给定占空比的脉冲作用下非常迅速地循环开、关。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p133:e5.  
+- **controls**: 负载螺线管的循环开、关控制轴间差速器的液流。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p133:e5.  
+- **controls**: 通过控制液流，进而控制轴间差速器内离合器片的接合与分离。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p133:e5.  
+- **has_component**: 轴间差速器内设有离合器片。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p133:e5.  
+- **has_property**: 离合器片的接合与分离使动力按一定比例向前、后桥分配。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p133:e5.  
+- **has_property**: 动力这样分流的过程非常快，驾驶员察觉不到驱动力方面出了问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p133:e5.  
+- **has_labeled_parts**: 图18-35 的图注列出七个编号零件及 ECU。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p133:e6.  
+- **is_connected_to**: 图18-35 中 ECU 与负载螺线管（件1）之间画有连线。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p133:e6.  
+- **has_wired_sensor**: 图18-35 中四个传感器方框（件4～7）各用导线连接到 ECU。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p133:e6.  
+- **outputs_to**: 图18-35 中轴间差速器（件3）两端分别标有'至前桥'和'至后桥'。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p133:e6.  
+- **has_spec**: 一般情况下，前后桥之间的动力分配比例可在下述范围内变化：前轮驱动占 95% 而后轮驱动占 5%，一直到前轮驱动占 50% 同时后轮驱动也占 50%。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p133:e5, book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e1.  
+- **has_behavior**: 某些按需求启动的四轮驱动系统只有在第一驱动桥开始分离之后，才向第二驱动桥供给动力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e1.  
+- **has_main_part**: 6.1 节'驱动桥主要零件检修'把主减速器锥齿轮副、主减速器壳、差速器、后桥壳和半轴套管、半轴、轮毂列为驱动桥的主要检修对象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e2, book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e3, book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e4, book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e5, book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e2, book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e3.  
+- **part_of**: 6.1.1 节在'主减速器锥齿轮副'项下对主动锥齿轮提出检修要求。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e2.  
+- **part_of**: 6.1.1 节在'主减速器锥齿轮副'项下对从动锥齿轮提出检修要求。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e2.  
+- **has_acceptance_criterion**: 主减速器的主动齿轮和从动齿轮不应有裂纹。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e2.  
+- **has_acceptance_criterion**: 齿轮的工作面上不允许出现明显的斑点、剥落、缺损，也不允许有阶梯形的磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e2.  
+- **remedied_by**: 不满足上述要求时，齿轮必须成对更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e2.  
+- **has_tolerance**: 主动锥齿轮轮齿锥面的径向圆跳动公差为 0.05mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e2.  
+- **has_fit_requirement**: 主动锥齿轮前、后轴承与轴颈、轴承孔的配合应符合原厂规定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e2.  
+- **has_requirement**: 从动锥齿轮采用铆钉连接时，铆钉连接应牢固可靠。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e2.  
+- **has_requirement**: 当从动锥齿轮采用螺栓连接时，连接螺栓要按原厂规定拧紧，并且锁止必须可靠。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e2.  
+- **has_acceptance_criterion**: 主减速器壳壳体应无裂损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e3.  
+- **has_tolerance**: 主减速器壳各部位螺纹的损伤不得多于两牙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e3.  
+- **remedied_by**: 壳体裂损或螺纹损伤多于两牙时，应换新。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e3.  
+- **has_tolerance**: 差速器左、右轴承孔同轴度公差为 0.10mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e3.  
+- **has_tolerance**: 平行度公差要求：减速器壳前端面与圆柱主动齿轮轴承（或侧盖）孔轴线、差速器轴承孔轴线之间，当轴线长度超过 200mm 时取 0.12mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e3.  
+- **has_tolerance**: 平行度公差要求：差速器轴承孔轴线和圆柱主动齿轮轴承（或侧盖）孔轴线相对于减速器壳前端面，在轴线长度不大于 200mm 的情况下取 0.10mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e3.  
+- **has_tolerance**: 主减速器壳纵轴线对横轴线的垂直度公差，在纵轴线长度 300mm 以上时为 0.16mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e3.  
+- **has_tolerance**: 主减速器壳纵轴线对横轴线的垂直度公差，在纵轴线长度小于或等于 300mm 时为 0.12mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e3.  
+- **has_requirement**: 主减速器壳的纵、横轴线应位于同一平面。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e3.  
+  Counterexamples: 双曲线齿轮结构除外
+- **has_tolerance**: 纵、横轴线的位置度公差为 0.08mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e3.  
+- **has_fit_requirement**: 主减速器壳与侧盖的配合应符合原厂规定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e3.  
+- **has_fit_requirement**: 减速器壳（或侧盖）同圆柱主动齿轮轴承之间的配合，要满足原厂的规定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e3.  
+- **is_inspected_by**: 差速器的检修包括检查差速器壳、检查齿轮、检查行星齿轮和行星齿轮轴、检查半轴齿轮花键间隙、检查止推垫圈五项。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e4.  
+- **has_acceptance_criterion**: 差速器壳上同行星齿轮垫圈、半轴齿轮垫圈相接触的表面应当光洁，不能有沟槽。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e4.  
+- **remedied_by**: 接触面若有细小沟槽，可用砂纸打磨，然后更换新垫圈。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e4.  
+- **has_acceptance_criterion**: 差速器壳上不得有裂纹。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e4.  
+- **remedied_by**: 差速器壳出现裂纹时，应更换新件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e4.  
+- **has_acceptance_criterion**: 半轴齿轮不得有裂纹。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e4.  
+- **has_acceptance_criterion**: 半轴齿轮的工作表面不应有明显的斑点、齿面脱落和缺损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e4.  
+- **has_acceptance_criterion**: 行星齿轮不得有裂纹。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e4.  
+- **has_acceptance_criterion**: 行星齿轮的工作表面不应有明显的斑点、齿面脱落和缺损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e4.  
+- **has_clearance_with**: 分别测量行星齿轮轴的外径与行星齿轮的内径，其差值应在 0.1～0.2mm 之间。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e4.  
+- **remedied_by**: 轴外径与齿轮内径之差不在 0.1～0.2mm 之间时，应更换新件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e4.  
+- **is_inspected_by**: 检查半轴齿轮花键间隙时，先在台虎钳上夹紧半轴，再把半轴齿轮安装在半轴上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e4.  
+- **is_inspected_by**: 然后前后推动半轴齿轮，使其沿花键齿侧方向摆动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e4.  
+- **is_inspected_by**: 用百分表测量半轴齿轮的摆动值，此值即为花键间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e4.  
+- **has_tolerance**: 半轴齿轮花键间隙应在 0.2～0.5mm 之间。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e4.  
+- **remedied_by**: 花键间隙不在 0.2～0.5mm 之间时，应更换新件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e4.  
+- **has_acceptance_criterion**: 行星齿轮垫圈不应有过度磨损和破损现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e4.  
+- **remedied_by**: 行星齿轮垫圈过度磨损或破损时，应更换新件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e4.  
+- **has_acceptance_criterion**: 半轴齿轮垫圈不应有过度磨损和破损现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e4.  
+- **remedied_by**: 半轴齿轮垫圈过度磨损或破损时，应更换新件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e4.  
+- **requires_precondition**: 检查后桥壳和半轴套管前，应拆下桥壳，并将壳内的油污清洗干净后仔细检查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e5.  
+- **has_acceptance_criterion**: 桥壳上不应有裂纹。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e5.  
+- **has_acceptance_criterion**: 半轴套管上不应有裂纹。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e5.  
+- **has_tolerance**: 桥壳各处的螺纹损伤不得超过两牙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e5.  
+- **has_tolerance**: 半轴套管各处的螺纹损伤不得超过两牙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e5.  
+- **is_inspected_by**: 对半轴套管还应进行探伤检查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e5.  
+- **has_tolerance**: 钢板弹簧座定位孔的磨损不得大于 1.5mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e5.  
+- **remedied_by**: 定位孔磨损超限时先进行补焊，然后按原位置重新钻孔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p134:e5.  
+- **has_tolerance**: 钢板弹簧座的厚度减少量不得大于 2mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e1.  
+- **is_measured_with_datum**: 桥壳以半轴套管的两内端轴颈的公共轴线为基准。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e1.  
+- **has_tolerance**: 检测时以半轴套管两个内端轴颈的公共轴线作为基准；若两个外端轴颈的径向圆跳动误差大于 0.25mm，就需要校正。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e1.  
+- **has_tolerance**: 校正后的径向圆跳动误差不得大于 0.08mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e1.  
+- **has_fit_requirement**: 半轴套管装进桥壳轴承孔后，二者的配合以及套管的伸出长度都要满足原厂规定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e1.  
+- **remedied_by**: 桥壳上的轴承孔若磨损严重，处理办法是把座孔镗大到加大的修理尺寸，再换上与之相配的修理尺寸半轴套管。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e1.  
+- **has_fit_requirement**: 滚动轴承与桥壳的配合应符合原厂规定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e1.  
+- **remedied_by**: 如滚动轴承与桥壳的配合处过于松旷，可用刷镀法修复轴承孔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e1.  
+- **is_inspected_by**: 对半轴应进行隐伤检查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e2.  
+- **has_acceptance_criterion**: 半轴上不允许有任何形式的裂纹存在。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e2.  
+- **has_acceptance_criterion**: 半轴花键应无明显的扭转变形。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e2.  
+- **has_tolerance**: 检测以半轴轴线为基准；半轴中段那段未经加工的圆柱面，其径向圆跳动误差不允许超过 1.3mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e2.  
+- **has_tolerance**: 以半轴轴线为基准，半轴花键外圆柱面的径向圆跳动误差不得大于 0.25mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e2.  
+- **has_tolerance**: 半轴凸缘内侧端面圆跳动误差不得大于 0.15mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e2.  
+- **remedied_by**: 径向圆跳动超限时，应进行冷压校正。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e2.  
+- **remedied_by**: 端面圆跳动超限时，可对端面进行修正。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e2.  
+- **has_tolerance**: 半轴花键同半轴齿轮、凸缘键槽之间的侧隙，其增大量不能超过原设计所规定的 0.15mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e2.  
+- **has_spline_fit_with**: 半轴花键与半轴齿轮及凸缘键槽相配合。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e2.  
+- **has_component**: 前轮驱动汽车的半轴总成带有两侧等角速万向节。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e2.  
+- **requires_additional_check**: 对前轮驱动汽车的半轴总成，除半轴的常规检查外还应进行 a、b、c 三项作业。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e2.  
+- **has_acceptance_criterion**: 外端球笼万向节用手感检查应无径向间隙感。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e2.  
+- **remedied_by**: 外端球笼万向节有径向间隙感时，应予更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e2.  
+- **has_acceptance_criterion**: 内侧三叉式万向节可沿轴向滑动，但应无明显的径向间隙感。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e2.  
+- **remedied_by**: 内侧三叉式万向节有明显的径向间隙感时，换新。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e2.  
+- **has_acceptance_criterion**: 防尘套不应有老化破裂。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e2.  
+- **has_acceptance_criterion**: 防尘套卡箍应有效可靠。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e2.  
+- **remedied_by**: 防尘套老化破裂或卡箍失效时，换新。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e2.  
+- **has_acceptance_criterion**: 轮毂应无裂纹。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e3.  
+- **remedied_by**: 轮毂有裂纹时，更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e3.  
+- **has_tolerance**: 轮毂各部位螺纹的损伤不得多于两牙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e3.  
+- **has_tolerance**: 轮毂与半轴凸缘的结合端面对轴承孔公共轴线的端面圆跳动公差为 0.15mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e3.  
+- **has_tolerance**: 轮毂与制动鼓的结合端面对轴承孔公共轴线的端面圆跳动公差为 0.15mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e3.  
+- **remedied_by**: 上述端面圆跳动超值时，可车削修复。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e3.  
+- **has_fit_requirement**: 轮毂轴承孔与轴承的配合应符合原厂规定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e3.  
+- **remedied_by**: 轮毂轴承孔磨损逾限时，可用刷镀或喷焊修理。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e3.  
+- **used_as_example_for**: 6.2 节以东风EQ1090E型汽车为例说明驱动桥的调整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e4.  
+- **supports**: 主动齿轮（主动锥齿轮）由两个圆锥滚子轴承支承。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e4.  
+- **is_adjusted_by**: 在图18-8中，通过更换不同厚度的垫片14 调整垫片总厚度，可以调整两圆锥滚子轴承的预紧度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e4.  
+- **has_spec**: 用弹簧测力计测量主动齿轮支承轴承的预紧力矩，应为 1.5～3.5N·m。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e4.  
+- **is_measured_by**: 主动齿轮支承轴承的预紧力矩用弹簧测力计测量（图18-36）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e4.  
+- **has_adjust_rule**: 若发现预紧度过大，则增加垫片的总厚度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e4.  
+- **has_adjust_rule**: 与预紧度过大时相反，预紧度过小时减小垫片的总厚度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e4.  
+- **is_measured_by**: 图18-36 画出弹簧测力计钩住主动锥齿轮凸缘处、由手向外拉动的测量姿态。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e5.  
+- **supports**: 支承从动齿轮（即差速器壳）的圆锥滚子轴承（图18-8 件3）承托差速器壳。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e6.  
+- **is_adjusted_by**: 支承从动齿轮的圆锥滚子轴承3 的预紧度，由两端轴承调整螺母2 调整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e6.  
+- **has_spec**: 用弹簧测力计测量从动齿轮支承轴承的预紧力矩，调整后应为 1.5～3.5N·m。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e6.  
+- **is_adjusted_regarding**: 对主、从动锥齿轮的啮合进行调整，包含两方面：一是啮合印迹，二是齿侧间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e7.  
+- **requires_precondition**: 主、从动锥齿轮啮合的调整在主、从动锥齿轮轴承预紧度调整好之后进行。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e7.  
+- **is_checked_by**: 在从动锥齿轮上选定相邻 120° 的三个轮齿，在其凸面上薄而均匀地涂上红丹。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e7.  
+- **uses_marker**: 啮合印迹检查用红丹作显示剂。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e7.  
+- **is_checked_by**: 涂红丹后转动主动锥齿轮带动从动锥齿轮数圈，观察接触痕迹。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e7.  
+- **has_spec**: 接触痕迹应离小端端部 2～4mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e7.  
+- **has_spec**: 接触痕迹的长度不小于齿长的 60%。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e7.  
+- **has_spec**: 齿高方向的接触痕迹不应小于齿高的 50%。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e7.  
+- **has_spec**: 接触痕迹一般应距齿顶 0.8～1.6mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e7.  
+- **has_spec**: 齿侧间隙应为 0.15～0.40mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e7.  
+- **is_measured_at**: 测量的部位选在从动锥齿轮大端齿的凸面上，沿圆周大体等距地选取，一共测三个齿。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e7.  
+- **is_measured_by**: 用百分表测量齿侧间隙，测量时垂直于齿大端的凸面（图18-38）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p135:e7.  
+- **has_spec**: 图18-37 在接触痕迹与齿顶之间标注 0.8～1.6。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p136:e1.  
+- **has_spec**: 图18-37 在接触痕迹与小端之间标注 2～4。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p136:e1.  
+- **has_spec**: 图18-37 用 L 表示齿长，并用 3/5 L 标出接触痕迹沿齿长的长度。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p136:e1.  
+- **is_measured_by**: 图18-38 画出一手把百分表触头顶住从动锥齿轮轮齿，另一手在另一侧扶着轮齿。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p136:e2.  
+- **remedied_by**: 齿轮副的啮合达不到要求时，需要按表18-2 列出的方法再作调整，调到合格为止。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p136:e3.  
+- **takes_priority_over**: 如果在调整中印迹和侧隙出现矛盾，以满足印迹要求为先，侧隙可稍大些。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p136:e3.  
+- **has_limit**: 印迹与侧隙矛盾而放宽侧隙时，侧隙最大不应超过 1mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p136:e3.  
+- **remedied_by**: 侧隙超过 1mm 时，必须重新选配齿轮副。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p136:e3.  
+- **has_adjust_rule**: 表18-2'齿轮移动方向'栏的表头注明：先实线，后虚线。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p136:e4.  
+- **has_adjust_rule**: 表18-2 第1行的调整方法第一步：将从动锥齿轮向主动锥齿轮移拢。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p136:e4.  
+- **has_adjust_rule**: 表18-2 第1行：若这时齿隙过小，则将主动锥齿轮向外移开。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p136:e4.  
+- **has_move_direction_diagram**: 表18-2 第1行'齿轮移动方向'栏的箭头为：实线为从动锥齿轮指向主动锥齿轮一侧的水平箭头，虚线为主动锥齿轮沿其轴线向外的箭头，与该行调整方法的两步次序一致。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p136:e4.  
+- **has_adjust_rule**: 表18-2 第2行的调整方法第一步：将从动锥齿轮自主动锥齿轮移开。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p136:e4.  
+- **has_adjust_rule**: 表18-2 第2行：若这时齿隙过大，则将主动锥齿轮移拢。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p136:e4.  
+- **has_move_direction_diagram**: 表18-2 第2行'齿轮移动方向'栏的箭头为：实线为从动锥齿轮背离主动锥齿轮一侧的水平箭头，虚线为主动锥齿轮沿其轴线移拢的箭头，与该行调整方法的两步次序一致。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p136:e4.  
+- **has_adjust_rule**: 表18-2 第3行的调整方法第一步：将主动锥齿轮向从动锥齿轮移拢。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p136:e4.  
+- **has_adjust_rule**: 表18-2 第3行：若这时齿隙过小，则将从动锥齿轮移开。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p136:e4.  
+- **has_move_direction_diagram**: 表18-2 第3行'齿轮移动方向'栏的箭头为：实线为主动锥齿轮沿其轴线移拢的箭头，虚线为从动锥齿轮背离主动锥齿轮一侧的水平箭头，与该行调整方法的两步次序一致。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p136:e4.  
+- **has_adjust_rule**: 表18-2 第4行的调整方法第一步：将主动锥齿轮自从动锥齿轮移开。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p136:e4.  
+- **has_adjust_rule**: 表18-2 第4行：若这时齿隙过大，则将从动齿轮移拢。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p136:e4.  
+- **has_move_direction_diagram**: 表18-2 第4行'齿轮移动方向'栏的箭头为：实线为主动锥齿轮沿其轴线移开的箭头，虚线为从动锥齿轮指向主动锥齿轮一侧的水平箭头，与该行调整方法的两步次序一致。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p136:e4.  
+- **has_contact_pattern_diagram**: 表18-2'从动齿轮面接触区'栏对每种情形分别给出向前行驶、向后行驶两个接触区示意图（黑色区域）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p136:e4.  
+- **is_adjusted_by**: 图18-39 是桑塔纳轿车的单级主减速器；它的两个圆锥滚子轴承，其预紧度靠换用厚度不同的调整垫片7 来调整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p136:e5.  
+- **has_adjust_rule**: 若发现预紧度过大，则增加垫片的总厚度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p136:e5.  
+- **has_adjust_rule**: 与预紧度过大时相反，预紧度过小时减小垫片的总厚度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p136:e5.  
+- **is_adjusted_by**: 差速器支承轴承的预紧度是靠换用厚度不同的调整垫片3、11 来调整的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p136:e5.  
+- **has_adjust_rule**: 差速器支承轴承处加厚垫片，预紧度变大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p136:e5.  
+- **has_adjust_rule**: 差速器支承轴承处减薄垫片，预紧度变小。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p136:e5.  
+- **gear_mesh_is_adjusted_by**: 把调整垫片3、7、11 的厚度加厚或减薄，就能让齿轮啮合达到要求。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p136:e5.  
+- **requires_precondition**: 主减速器和差速器经修理组装和调整后应进行磨合试验。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p136:e6.  
+- **has_purpose**: 磨合试验的目的之一是改善零件相互配合表面的接触情况。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p136:e6.  
+- **has_purpose**: 磨合试验的目的之二是检查修理装配的质量。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p136:e6.  
+- **is_consistent_with**: 图18-37 标注的接触痕迹长度 3/5 L 折合齿长的 60%，与正文'长度不小于齿长的60%'的数值相符。  
+  Source kind: `MODEL_INFERENCE`; status: `EXTRACTED_UNCHECKED`; evidence: NONE.  
+- **requires_precondition**: 试验时先要加注规定量的润滑油。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e1.  
+- **has_property**: 试验润滑油的黏度应比正常使用的润滑油黏度略低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e1.  
+- **is_performed_on**: 试验时把驱动桥放在试验台上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e1.  
+- **has_spec**: 主减速器的主动齿轮由电动机驱动，转速保持在 800～1200r/min。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e1.  
+- **includes_test**: 分别进行无负荷正转和无负荷反转试验，各不少于 10min。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e1.  
+- **includes_test**: 无负荷试验之后还应进行有负荷正转和有负荷反转试验。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e1.  
+- **has_method**: 做有负荷试验时，驱动桥被安装在磨合试验台上，其两个输出端各接一台两侧的平衡发电机，负载即由这些平衡发电机提供。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e1.  
+- **has_purpose**: 由平衡发电机充当负载进行试验，以促进驱动桥的进一步磨合。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e1.  
+- **has_labeled_parts**: 图18-39（桑塔纳轿车单级主减速器）的图注列出十三个编号零件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e2.  
+- **has_acceptance_criterion**: 要求在试验中不允许有敲击声和高、低速挡变化的响声。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e3.  
+- **has_acceptance_criterion**: 试验中所有转动件与不转动件之间均不得有相互碰撞的情况。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e3.  
+- **has_acceptance_criterion**: 试验中各结合部位不允许有漏油现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e3.  
+- **has_spec**: 试验结束后，各个轴承的温升不得高于 25℃——用手去摸时感觉是凉的，或者只是微微发热。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e3.  
+- **remedied_by**: 出现上述敲击声或响声、碰撞、漏油、轴承温升超过 25℃ 等情况时，应重新调整装配。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e3.  
+- **has_post_action**: 试验结束后，放净桥壳中的润滑油，拧紧放油螺塞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e4.  
+- **uses_lubricant**: 放油后按规定加入双曲线齿轮油。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e4.  
+- **is_a**: 表18-3 把'直行响'列为驱动桥异响的一种。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **is_a**: 表18-3 把'转弯响'列为驱动桥异响的一种。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **has_possible_cause**: 表18-3 把'油封有磨损或毁坏'列为'壳体漏油'的故障原因之一。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **is_remedied_by**: 表18-3 对故障原因'油封有磨损或毁坏'给出的排除方法是：更换油封。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **has_possible_cause**: 表18-3 把'轴承固定螺母松脱'列为'壳体漏油'的故障原因之一。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **is_remedied_by**: 表18-3 对故障原因'轴承固定螺母松脱'给出的排除方法是：更换固定螺母。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **has_possible_cause**: 表18-3 把'变速器壳裂'列为'壳体漏油'的故障原因之一。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **is_remedied_by**: 表18-3 对故障原因'变速器壳裂'给出的排除方法是：如必需则修理。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **has_possible_cause**: 表18-3 把'齿轮油加注过多'列为'壳体漏油'的故障原因之一。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **is_remedied_by**: 表18-3 对故障原因'齿轮油加注过多'给出的排除方法是：放出部分齿轮油。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **has_possible_cause**: 表18-3 把'油量太多或油质不良'列为'主动锥齿轮轴漏油'的故障原因之一。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **is_remedied_by**: 表18-3 对故障原因'油量太多或油质不良'给出的排除方法是：泄掉、更换油料。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **has_possible_cause**: 表18-3 把'油封磨损或损坏'列为'主动锥齿轮轴漏油'的故障原因之一。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **is_remedied_by**: 表18-3 对故障原因'油封磨损或损坏'给出的排除方法是：更换油封。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **has_possible_cause**: 表18-3 把'前端凸缘松开或磨损'列为'主动锥齿轮轴漏油'的故障原因之一。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **is_remedied_by**: 表18-3 对故障原因'前端凸缘松开或磨损'给出的排除方法是：扭紧或更换凸缘。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **has_possible_cause**: 表18-3 把'轴承预紧力过大'列为'轴承过热'的故障原因之一。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **is_remedied_by**: 表18-3 对故障原因'轴承预紧力过大'给出的排除方法是：重新调整。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **has_possible_cause**: 表18-3 把'润滑不好'列为'轴承过热'的故障原因之一。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **is_remedied_by**: 表18-3 对故障原因'润滑不好'给出的排除方法是：检查油位，不足时补充。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **has_possible_cause**: 表18-3 把'轴承或齿面间隙过小'列为'轴承过热'的故障原因之一。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **is_remedied_by**: 表18-3 对故障原因'轴承或齿面间隙过小'给出的排除方法是：重新调整。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **has_possible_cause**: 表18-3 把'轴承装配过紧'列为'驱动桥过热'的故障原因之一。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **is_remedied_by**: 表18-3 对故障原因'轴承装配过紧'给出的排除方法是：重新调整。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **has_possible_cause**: 表18-3 把'齿轮啮合间隙过小'列为'驱动桥过热'的故障原因之一。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **is_remedied_by**: 表18-3 对故障原因'齿轮啮合间隙过小'给出的排除方法是：重新调整。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **has_possible_cause**: 表18-3 把'缺少齿轮油或齿轮油黏度太小'列为'驱动桥过热'的故障原因之一。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **is_remedied_by**: 表18-3 对故障原因'缺少齿轮油或齿轮油黏度太小'给出的排除方法是：添加或更换齿轮油。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **has_possible_cause**: 表18-3 把'主、从动齿轮副啮合间隙过大'列为'直行响'的故障原因之一。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **is_remedied_by**: 表18-3 对故障原因'主、从动齿轮副啮合间隙过大'给出的排除方法是：重新调整啮合间隙。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **has_possible_cause**: 表18-3 把'主、从动齿轮严重磨损或损坏'列为'直行响'的故障原因之一。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **is_remedied_by**: 表18-3 对故障原因'主、从动齿轮严重磨损或损坏'给出的排除方法是：成套更换主、从动齿轮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **has_possible_cause**: 表18-3 把'花键严重磨损'列为'直行响'的故障原因之一。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **is_remedied_by**: 表18-3 对故障原因'花键严重磨损'给出的排除方法是：更换半轴齿轮或半轴。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **has_possible_cause**: 表18-3 把'轴承严重磨损'列为'直行响'的故障原因之一。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **is_remedied_by**: 表18-3 对故障原因'轴承严重磨损'给出的排除方法是：更换轴承。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **has_possible_cause**: 表18-3 把'从动齿轮摆动'列为'直行响'的故障原因之一。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **is_remedied_by**: 表18-3 对故障原因'从动齿轮摆动'给出的排除方法是：更换主减速器壳。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **has_possible_cause**: 表18-3 把'差速器齿轮严重磨损'列为'转弯响'的故障原因之一。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **is_remedied_by**: 表18-3 对故障原因'差速器齿轮严重磨损'给出的排除方法是：更换差速器齿轮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **has_possible_cause**: 表18-3 把'差速器十字轴严重磨损'列为'转弯响'的故障原因之一。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **is_remedied_by**: 表18-3 对故障原因'差速器十字轴严重磨损'给出的排除方法是：更换差速器十字轴。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **has_possible_cause**: 表18-3 把'止推垫片严重磨损'列为'转弯响'的故障原因之一。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **is_remedied_by**: 表18-3 对故障原因'止推垫片严重磨损'给出的排除方法是：更换止推垫片。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  

@@ -20,7 +20,7 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ev:p88:e2.  
 - **describes**: 可变齿比转向系统的齿条不同于传统齿轮齿条式转向系统疏密一致的齿条，采用两边稀疏、中间细密的齿比结构。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ev:p88:e1.  
-- **describes**: 可变齿比转向系统的转向齿比是可变的：齿条中间位置的转向齿比较小，而两端的转向齿比较大。  
+- **describes**: 可变齿比转向系统的特点在于其转向齿比可变：齿条处于中间位置时，转向齿比较小；位于两端时，转向齿比较大。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ev:p88:e1.  
 - **describes**: 高速行驶时打方向盘角度较小，只使用齿比较密的中间齿条段，转向显得精确和稳定。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ev:p88:e1.  
@@ -124,7 +124,7 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ev:p91:e2.  
 - **describes**: 中间蜗轮B与中间齿轮C同轴，蜗轮B旋转时带动同轴的中间齿轮C转动。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ev:p91:e2.  
-- **describes**: 随速电动助力施加助力的第四步：中间齿轮C与转向丝杆D上的齿条啮合，从而对转向拉杆施加一定的助力。  
+- **describes**: 在随速电动助力施加助力的过程中，第四步为：中间齿轮C与转向丝杆D上的齿条彼此啮合，由此对转向拉杆施加一定的助力。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ev:p91:e2.  
 - **describes**: 随速电动助力转向系统构造图标注了电动机蜗杆A。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ev:p91:e3.  
@@ -180,11 +180,11 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ev:p93:e1.  
 - **describes**: 谐波齿轮（叠合齿轮）主要由三个部件组成。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ev:p93:e1.  
-- **describes**: 谐波齿轮最里面的部件是波发生器（Wave Generator，简称WG），即最里面带轴承的那个内转子，它是椭圆形的。  
+- **describes**: 处在谐波齿轮最内侧的部件为波发生器（Wave Generator，简称WG）。它就是那个带轴承且位于最里面的内转子，其外形呈椭圆形。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ev:p93:e1.  
 - **describes**: 谐波齿轮的第二个部件是薄壁柔轮（Flex Spline，简称FS），为椭圆形内转子上可以产生变形的薄壁柔轮。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ev:p93:e1.  
-- **describes**: 谐波齿轮的第三个部件是最外侧的钢轮（Circular Spline，简称CS），它连接于转向轴的输出端，驱动转向机构。  
+- **describes**: 谐波齿轮包含的第三个部件为钢轮（Circular Spline，简称CS），其位于最外侧，与转向轴的输出端相连，用来驱动转向机构。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ev:p93:e1.  
 - **describes**: 奥迪汽车动态转向系统构造图标注了电动机。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ev:p93:e2.  
@@ -212,7 +212,7 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ev:p94:e1.  
 - **describes**: 宝马7系后轮转向角最大达3°。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ev:p94:e1.  
-- **describes**: 雷诺Laguna GT后轮转向角最大可改变3.5°。  
+- **describes**: 雷诺Laguna GT的后轮转向角至多能够改变3.5°。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ev:p94:e1.  
 - **describes**: 低速时后轮与前轮转向相反，以增进汽车的灵敏性、减小转弯直径。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ev:p94:e1.  

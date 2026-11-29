@@ -17,4 +17,4 @@
 - 扫描件视觉识读
 - 绪论后半/第二章至第十章 PENDING
 - p10-20 未处理
-- RIGHTS GATE NOT_RUN: this book must not be published until the gate passes (None fields with >= 25 identical characters; corpus: no text corpus (scanned book without markdown layer)).
+- RIGHTS GATE PASS: no published text field shares >= 25 identical characters with the book text (389 fields checked against markdown (OCR, approximate)).

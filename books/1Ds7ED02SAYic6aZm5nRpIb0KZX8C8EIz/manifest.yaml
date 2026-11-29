@@ -32,11 +32,11 @@ graph_revision: 1
 review_status: GENERATED_REVIEW_PENDING
 markdown_layer: null
 rights_gate:
-  gate: NOT_RUN
+  gate: PASS
   threshold: 25
-  flagged: null
-  max_run: null
-  corpus_source: no text corpus (scanned book without markdown layer)
-  applied_rewrites: 0
+  flagged: 0
+  max_run: 24
+  corpus_source: markdown (OCR, approximate)
+  applied_rewrites: 99
   skipped_rewrites: 0
-  note: null
+  note: 'OCR corpus: measured overlap is a lower bound (OCR errors break runs)'

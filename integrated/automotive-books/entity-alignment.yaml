@@ -1,6 +1,20 @@
 policy: equal normalized label+kind across books -> SAME_AS_CANDIDATE only; no auto same_as_verified; vehicle/transmission-variant merging forbidden without review
-candidates_total: 59
+candidates_total: 65
 candidates:
+- label_normalized: 万向传动装置
+  kind: assembly
+  candidate_entity_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0312
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0201
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
+- label_normalized: 万向节
+  kind: component
+  candidate_entity_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0331
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0202
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
 - label_normalized: 主减速器
   kind: component
   candidate_entity_ids:
@@ -20,6 +34,8 @@ candidates:
   candidate_entity_ids:
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0323
   - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k04
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k13
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k172
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: 传统点火系统
@@ -79,11 +95,19 @@ candidates:
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0351
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
+- label_normalized: 前驱动桥
+  kind: assembly
+  candidate_entity_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0311
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k14
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
 - label_normalized: 半轴
   kind: component
   candidate_entity_ids:
   - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0209
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0325
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k07
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: 单向离合器
@@ -121,11 +145,25 @@ candidates:
   - book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k16
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
+- label_normalized: 变速器
+  kind: component
+  candidate_entity_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0205
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k23
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
 - label_normalized: 变速器输入轴
   kind: component
   candidate_entity_ids:
   - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0213
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0322
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
+- label_normalized: 后驱动桥
+  kind: assembly
+  candidate_entity_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0324
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k15
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: 喷油器
@@ -164,6 +202,8 @@ candidates:
   candidate_entity_ids:
   - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0208
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0317
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k35
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0217
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: 微机控制点火系统
@@ -237,6 +277,13 @@ candidates:
   candidate_entity_ids:
   - book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k09
   - book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k11
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
+- label_normalized: 汽车传动系统
+  kind: system
+  candidate_entity_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0201
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0212
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: 汽车电气设备
