@@ -200,7 +200,7 @@
    "subject_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k02",
    "predicate": "used_for",
    "object_id": null,
-   "value": "根据灯的亮灭及明暗程度判断电路有无断路、短路和搭铁故障以及被测电路的电压大小",
+   "value": "看灯是否点亮、亮度高低，即可判断电路有没有断路、短路或搭铁，并可估计被测电压的高低",
    "statement": "测试灯用于汽车电路故障检查，据灯亮灭明暗判断断路/短路/搭铁故障及电压大小。",
    "source_kind": "BOOK_FIGURE_DIRECT",
    "evidence_ids": [
@@ -218,7 +218,7 @@
    "predicate": "is_composed_of",
    "object_id": null,
    "value": "12V/2～20W 灯泡、导线和各种型号的探针",
-   "statement": "12V 无源测试灯由 12V/2～20W 灯泡、导线和各种型号的探针组成。",
+   "statement": "12V 无源测试灯的构成是：一只 12V/2～20W 的灯泡、连接导线，以及探针（有多种型号）。",
    "source_kind": "BOOK_FIGURE_DIRECT",
    "evidence_ids": [
     "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p12:e1"
@@ -251,7 +251,7 @@
    "subject_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k03",
    "predicate": "diagnosed_by",
    "object_id": null,
-   "value": "检测时鳄鱼夹搭铁，另一端接电器部件电源接头：灯亮说明电源电路无故障；灯不亮则顺电流方向依次找第二、第三检测点直到灯亮，故障点可判断为在最后两个测试点之间的线路或电器部件上",
+   "value": "检测时把鳄鱼夹接到搭铁上，探针一端接到电器部件的电源接头。灯点亮，表明电源电路正常。灯不点亮，就沿着电流方向继续找第二个、第三个检测点，直到灯点亮为止；这时故障就位于最后那两个测试点之间的线路或电器部件上",
    "statement": "无源测试灯检测流程：灯不亮顺电流方向逐点测试，故障位于最后两个测试点之间的线路或部件。",
    "source_kind": "BOOK_FIGURE_DIRECT",
    "evidence_ids": [
@@ -286,7 +286,7 @@
    "predicate": "used_for",
    "object_id": null,
    "value": "检查电气线路断路和短路故障",
-   "statement": "12V 有源测试灯可用来检查电气线路断路和短路故障。",
+   "statement": "电气线路出现断路或短路时，可以用 12V 有源测试灯来检查。",
    "source_kind": "BOOK_BODY_DIRECT",
    "evidence_ids": [
     "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p12:e2"
@@ -320,7 +320,7 @@
    "predicate": "requires_safety_constraint",
    "object_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k10",
    "value": null,
-   "statement": "不可用测试灯检查汽车计算机控制系统故障，除非维修手册中有特殊说明方可进行。",
+   "statement": "汽车计算机控制系统的故障不要用测试灯去检查；只有维修手册里另有专门说明时才可以这样做。",
    "source_kind": "BOOK_BODY_DIRECT",
    "evidence_ids": [
     "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p12:e2"
@@ -353,7 +353,7 @@
    "subject_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k05",
    "predicate": "measures",
    "object_id": null,
-   "value": "直流电压、直流电流、交流电压、静态电阻、音频电平等；有的还能测量交流电流、电容、电感以及晶体管的某些参数",
+   "value": "可测量直流电压、直流电流、交流电压、静态电阻和音频电平等项目；部分型号还可测量交流电流、电容、电感以及晶体管的一项或多项参数",
    "statement": "指针式万用表可测量直流电压/直流电流/交流电压/静态电阻/音频电平等，部分型号可测交流电流/电容/电感/晶体管参数。",
    "source_kind": "BOOK_BODY_DIRECT",
    "evidence_ids": [
@@ -523,7 +523,7 @@
    "subject_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k07",
    "predicate": "is_composed_of",
    "object_id": null,
-   "value": "显示器、功能按钮、测试项目选择开关、测量温度插座、测量电流插座和公共插座及外壳",
+   "value": "其面板部分包括显示器与功能按钮、用来选取测试项目的开关、温度和电流两个测量插座、一个公共插座，再加上外壳",
    "statement": "汽车专用万用表由显示器/功能按钮/测试项目选择开关/温度插座/电流插座/公共插座及外壳组成。",
    "source_kind": "BOOK_TABLE_DIRECT",
    "evidence_ids": [
@@ -601,7 +601,7 @@
    "predicate": "measured_by",
    "object_id": "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k20",
    "value": null,
-   "statement": "起动机起动电流用霍尔式电流传感夹夹在蓄电池线上测量：400mV 挡（1mV 相当于 1A），按下最小/最大功能按钮，拆下点火高压线，用起动机转动曲轴 2～3s，显示屏即显示起动电流。",
+   "statement": "测量起动电流时，把霍尔式电流传感夹夹到蓄电池线上，万用表选 400mV 挡（该挡位下 1mV 对应 1A），并按下最小/最大功能按钮；然后拆掉点火高压线，让起动机带动曲轴转 2～3s，起动电流的读数就出现在显示屏上。",
    "source_kind": "BOOK_TABLE_DIRECT",
    "evidence_ids": [
     "book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p18:e1"

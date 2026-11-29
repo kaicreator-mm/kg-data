@@ -16,7 +16,7 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p12:e1.  
 - **used_for**: 测试灯用于汽车电路故障检查，据灯亮灭明暗判断断路/短路/搭铁故障及电压大小。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p12:e1.  
-- **is_composed_of**: 12V 无源测试灯由 12V/2～20W 灯泡、导线和各种型号的探针组成。  
+- **is_composed_of**: 12V 无源测试灯的构成是：一只 12V/2～20W 的灯泡、连接导线，以及探针（有多种型号）。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p12:e1.  
 - **used_for**: 12V 无源测试灯用于检查电源电路各线端是否有电。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p12:e1.  
@@ -24,11 +24,11 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p12:e1.  
 - **is_composed_of**: 12V 有源测试灯与无源灯结构基本相同，手柄内加装 2 节 1.5V 干电池。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p12:e1.  
-- **used_for**: 12V 有源测试灯可用来检查电气线路断路和短路故障。  
+- **used_for**: 电气线路出现断路或短路时，可以用 12V 有源测试灯来检查。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p12:e2.  
 - **diagnosed_by**: 有源测试灯断路/短路检查的判别流程（含故障区段判定规则）。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p12:e2.  
-- **requires_safety_constraint**: 不可用测试灯检查汽车计算机控制系统故障，除非维修手册中有特殊说明方可进行。  
+- **requires_safety_constraint**: 汽车计算机控制系统的故障不要用测试灯去检查；只有维修手册里另有专门说明时才可以这样做。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p12:e2.  
 - **has_variant**: 指针式万用表有 500 型、MF9 型、MF10 型等多种型号。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p12:e2.  
@@ -60,7 +60,7 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p18:e1.  
 - **has_design_characteristic**: 喷油器喷油脉冲宽度计算公式 Sp=η/fp。  
   Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p18:e1.  
-- **measured_by**: 起动机起动电流用霍尔式电流传感夹夹在蓄电池线上测量：400mV 挡（1mV 相当于 1A），按下最小/最大功能按钮，拆下点火高压线，用起动机转动曲轴 2～3s，显示屏即显示起动电流。  
+- **measured_by**: 测量起动电流时，把霍尔式电流传感夹夹到蓄电池线上，万用表选 400mV 挡（该挡位下 1mV 对应 1A），并按下最小/最大功能按钮；然后拆掉点火高压线，让起动机带动曲轴转 2～3s，起动电流的读数就出现在显示屏上。  
   Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p18:e1.  
 - **used_for**: 钳形电流表可在不断开电路的情况下直接测量大电流，弥补万用表需断开串联且只能测小电流的限制。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p19:e1.  

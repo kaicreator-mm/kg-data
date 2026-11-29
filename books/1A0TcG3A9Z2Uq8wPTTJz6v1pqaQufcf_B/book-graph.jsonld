@@ -35,7 +35,7 @@
     {
       "@id": "https://example.org/automotive-books-kg/book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B",
       "@type": "auto:KnowledgeGraph",
-      "canonicalJson": "{\"book_id\":\"book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B\",\"coverage_summary\":{\"assets_processed\":19,\"assets_total\":19,\"pages_blocked\":264,\"pages_processed\":14,\"pages_total\":278,\"sections_closed\":1,\"sections_total\":1},\"generation_receipt\":{\"chapters\":[\"u01t2t3\"],\"extractors\":[\"zcode-main-session (GLM)\"],\"generated_utc\":\"2026-11-26T20:56:44+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"d7e47fca57f4aba44416b5e8fcebb61ebf158aeca5fce83f4e61e46c047f521d\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":1,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":22,\"id\":\"u01t2t3\",\"label\":\"单元一 课题2 汽车电气系统基本检测工具的使用 + 课题3 汽车电路与电气元件的检测\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":11}],\"source\":{\"drive_file_id\":\"1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B\",\"edition\":\"第二版\",\"isbn\":null,\"pdf_page_count\":278,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"d7e47fca57f4aba44416b5e8fcebb61ebf158aeca5fce83f4e61e46c047f521d\",\"title\":\"汽车电气设备构造与维修（第二版）\"}}",
+      "canonicalJson": "{\"book_id\":\"book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B\",\"coverage_summary\":{\"assets_processed\":19,\"assets_total\":19,\"pages_blocked\":264,\"pages_processed\":14,\"pages_total\":278,\"sections_closed\":1,\"sections_total\":1},\"generation_receipt\":{\"chapters\":[\"u01t2t3\"],\"extractors\":[\"zcode-main-session (GLM)\"],\"generated_utc\":\"2026-11-29T21:15:37+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"d7e47fca57f4aba44416b5e8fcebb61ebf158aeca5fce83f4e61e46c047f521d\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":1,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":22,\"id\":\"u01t2t3\",\"label\":\"单元一 课题2 汽车电气系统基本检测工具的使用 + 课题3 汽车电路与电气元件的检测\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":11}],\"source\":{\"drive_file_id\":\"1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B\",\"edition\":\"第二版\",\"isbn\":null,\"pdf_page_count\":278,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"d7e47fca57f4aba44416b5e8fcebb61ebf158aeca5fce83f4e61e46c047f521d\",\"title\":\"汽车电气设备构造与维修（第二版）\"}}",
       "ontologyVersion": "automotive-books-kg-ontology-1.0",
       "reviewStatus": "GENERATED_REVIEW_PENDING",
       "schemaVersion": "1.0.0"
@@ -331,7 +331,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":null,\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p12:e1\"],\"id\":\"claim:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:u01t2t3:0005\",\"object_id\":null,\"predicate\":\"used_for\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"测试灯用于汽车电路故障检查，据灯亮灭明暗判断断路/短路/搭铁故障及电压大小。\",\"subject_id\":\"book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k02\",\"unknowns\":[],\"value\":\"根据灯的亮灭及明暗程度判断电路有无断路、短路和搭铁故障以及被测电路的电压大小\"}",
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p12:e1\"],\"id\":\"claim:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:u01t2t3:0005\",\"object_id\":null,\"predicate\":\"used_for\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"测试灯用于汽车电路故障检查，据灯亮灭明暗判断断路/短路/搭铁故障及电压大小。\",\"subject_id\":\"book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k02\",\"unknowns\":[],\"value\":\"看灯是否点亮、亮度高低，即可判断电路有没有断路、短路或搭铁，并可估计被测电压的高低\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -345,14 +345,14 @@
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k02",
       "unknowns": [],
-      "value": "根据灯的亮灭及明暗程度判断电路有无断路、短路和搭铁故障以及被测电路的电压大小"
+      "value": "看灯是否点亮、亮度高低，即可判断电路有没有断路、短路或搭铁，并可估计被测电压的高低"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:u01t2t3:0006",
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":null,\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p12:e1\"],\"id\":\"claim:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:u01t2t3:0006\",\"object_id\":null,\"predicate\":\"is_composed_of\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"12V 无源测试灯由 12V/2～20W 灯泡、导线和各种型号的探针组成。\",\"subject_id\":\"book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k03\",\"unknowns\":[],\"value\":\"12V/2～20W 灯泡、导线和各种型号的探针\"}",
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p12:e1\"],\"id\":\"claim:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:u01t2t3:0006\",\"object_id\":null,\"predicate\":\"is_composed_of\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"12V 无源测试灯的构成是：一只 12V/2～20W 的灯泡、连接导线，以及探针（有多种型号）。\",\"subject_id\":\"book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k03\",\"unknowns\":[],\"value\":\"12V/2～20W 灯泡、导线和各种型号的探针\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -362,7 +362,7 @@
       "predicate": "is_composed_of",
       "safetyScope": null,
       "sourceKind": "BOOK_FIGURE_DIRECT",
-      "statement": "12V 无源测试灯由 12V/2～20W 灯泡、导线和各种型号的探针组成。",
+      "statement": "12V 无源测试灯的构成是：一只 12V/2～20W 的灯泡、连接导线，以及探针（有多种型号）。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k03",
       "unknowns": [],
@@ -394,7 +394,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":null,\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p12:e1\"],\"id\":\"claim:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:u01t2t3:0008\",\"object_id\":null,\"predicate\":\"diagnosed_by\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"无源测试灯检测流程：灯不亮顺电流方向逐点测试，故障位于最后两个测试点之间的线路或部件。\",\"subject_id\":\"book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k03\",\"unknowns\":[],\"value\":\"检测时鳄鱼夹搭铁，另一端接电器部件电源接头：灯亮说明电源电路无故障；灯不亮则顺电流方向依次找第二、第三检测点直到灯亮，故障点可判断为在最后两个测试点之间的线路或电器部件上\"}",
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p12:e1\"],\"id\":\"claim:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:u01t2t3:0008\",\"object_id\":null,\"predicate\":\"diagnosed_by\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"无源测试灯检测流程：灯不亮顺电流方向逐点测试，故障位于最后两个测试点之间的线路或部件。\",\"subject_id\":\"book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k03\",\"unknowns\":[],\"value\":\"检测时把鳄鱼夹接到搭铁上，探针一端接到电器部件的电源接头。灯点亮，表明电源电路正常。灯不点亮，就沿着电流方向继续找第二个、第三个检测点，直到灯点亮为止；这时故障就位于最后那两个测试点之间的线路或电器部件上\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -408,7 +408,7 @@
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k03",
       "unknowns": [],
-      "value": "检测时鳄鱼夹搭铁，另一端接电器部件电源接头：灯亮说明电源电路无故障；灯不亮则顺电流方向依次找第二、第三检测点直到灯亮，故障点可判断为在最后两个测试点之间的线路或电器部件上"
+      "value": "检测时把鳄鱼夹接到搭铁上，探针一端接到电器部件的电源接头。灯点亮，表明电源电路正常。灯不点亮，就沿着电流方向继续找第二个、第三个检测点，直到灯点亮为止；这时故障就位于最后那两个测试点之间的线路或电器部件上"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:u01t2t3:0009",
@@ -436,7 +436,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":null,\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p12:e2\"],\"id\":\"claim:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:u01t2t3:0010\",\"object_id\":null,\"predicate\":\"used_for\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"12V 有源测试灯可用来检查电气线路断路和短路故障。\",\"subject_id\":\"book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k04\",\"unknowns\":[],\"value\":\"检查电气线路断路和短路故障\"}",
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p12:e2\"],\"id\":\"claim:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:u01t2t3:0010\",\"object_id\":null,\"predicate\":\"used_for\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"电气线路出现断路或短路时，可以用 12V 有源测试灯来检查。\",\"subject_id\":\"book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k04\",\"unknowns\":[],\"value\":\"检查电气线路断路和短路故障\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -446,7 +446,7 @@
       "predicate": "used_for",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "12V 有源测试灯可用来检查电气线路断路和短路故障。",
+      "statement": "电气线路出现断路或短路时，可以用 12V 有源测试灯来检查。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k04",
       "unknowns": [],
@@ -478,7 +478,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":null,\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p12:e2\"],\"id\":\"claim:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:u01t2t3:0012\",\"object_id\":\"book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k10\",\"predicate\":\"requires_safety_constraint\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"不可用测试灯检查汽车计算机控制系统故障，除非维修手册中有特殊说明方可进行。\",\"subject_id\":\"book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k02\",\"unknowns\":[],\"value\":null}",
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p12:e2\"],\"id\":\"claim:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:u01t2t3:0012\",\"object_id\":\"book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k10\",\"predicate\":\"requires_safety_constraint\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"汽车计算机控制系统的故障不要用测试灯去检查；只有维修手册里另有专门说明时才可以这样做。\",\"subject_id\":\"book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k02\",\"unknowns\":[],\"value\":null}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -489,7 +489,7 @@
       "predicate": "requires_safety_constraint",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "不可用测试灯检查汽车计算机控制系统故障，除非维修手册中有特殊说明方可进行。",
+      "statement": "汽车计算机控制系统的故障不要用测试灯去检查；只有维修手册里另有专门说明时才可以这样做。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k02",
       "unknowns": []
@@ -520,7 +520,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":null,\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p12:e2\"],\"id\":\"claim:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:u01t2t3:0014\",\"object_id\":null,\"predicate\":\"measures\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"指针式万用表可测量直流电压/直流电流/交流电压/静态电阻/音频电平等，部分型号可测交流电流/电容/电感/晶体管参数。\",\"subject_id\":\"book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k05\",\"unknowns\":[],\"value\":\"直流电压、直流电流、交流电压、静态电阻、音频电平等；有的还能测量交流电流、电容、电感以及晶体管的某些参数\"}",
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p12:e2\"],\"id\":\"claim:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:u01t2t3:0014\",\"object_id\":null,\"predicate\":\"measures\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"指针式万用表可测量直流电压/直流电流/交流电压/静态电阻/音频电平等，部分型号可测交流电流/电容/电感/晶体管参数。\",\"subject_id\":\"book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k05\",\"unknowns\":[],\"value\":\"可测量直流电压、直流电流、交流电压、静态电阻和音频电平等项目；部分型号还可测量交流电流、电容、电感以及晶体管的一项或多项参数\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -534,7 +534,7 @@
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k05",
       "unknowns": [],
-      "value": "直流电压、直流电流、交流电压、静态电阻、音频电平等；有的还能测量交流电流、电容、电感以及晶体管的某些参数"
+      "value": "可测量直流电压、直流电流、交流电压、静态电阻和音频电平等项目；部分型号还可测量交流电流、电容、电感以及晶体管的一项或多项参数"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:u01t2t3:0015",
@@ -730,7 +730,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":null,\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p18:e1\"],\"id\":\"claim:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:u01t2t3:0024\",\"object_id\":null,\"predicate\":\"is_composed_of\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"汽车专用万用表由显示器/功能按钮/测试项目选择开关/温度插座/电流插座/公共插座及外壳组成。\",\"subject_id\":\"book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k07\",\"unknowns\":[],\"value\":\"显示器、功能按钮、测试项目选择开关、测量温度插座、测量电流插座和公共插座及外壳\"}",
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p18:e1\"],\"id\":\"claim:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:u01t2t3:0024\",\"object_id\":null,\"predicate\":\"is_composed_of\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"汽车专用万用表由显示器/功能按钮/测试项目选择开关/温度插座/电流插座/公共插座及外壳组成。\",\"subject_id\":\"book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k07\",\"unknowns\":[],\"value\":\"其面板部分包括显示器与功能按钮、用来选取测试项目的开关、温度和电流两个测量插座、一个公共插座，再加上外壳\"}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -744,7 +744,7 @@
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k07",
       "unknowns": [],
-      "value": "显示器、功能按钮、测试项目选择开关、测量温度插座、测量电流插座和公共插座及外壳"
+      "value": "其面板部分包括显示器与功能按钮、用来选取测试项目的开关、温度和电流两个测量插座、一个公共插座，再加上外壳"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:u01t2t3:0025",
@@ -822,7 +822,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":null,\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p18:e1\"],\"id\":\"claim:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:u01t2t3:0028\",\"object_id\":\"book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k20\",\"predicate\":\"measured_by\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"起动机起动电流用霍尔式电流传感夹夹在蓄电池线上测量：400mV 挡（1mV 相当于 1A），按下最小/最大功能按钮，拆下点火高压线，用起动机转动曲轴 2～3s，显示屏即显示起动电流。\",\"subject_id\":\"book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k19\",\"unknowns\":[],\"value\":null}",
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[],\"counterexamples\":[],\"evidence_ids\":[\"book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ev:p18:e1\"],\"id\":\"claim:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:u01t2t3:0028\",\"object_id\":\"book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k20\",\"predicate\":\"measured_by\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"测量起动电流时，把霍尔式电流传感夹夹到蓄电池线上，万用表选 400mV 挡（该挡位下 1mV 对应 1A），并按下最小/最大功能按钮；然后拆掉点火高压线，让起动机带动曲轴转 2～3s，起动电流的读数就出现在显示屏上。\",\"subject_id\":\"book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k19\",\"unknowns\":[],\"value\":null}",
       "conditions": [],
       "counterexamples": [],
       "evidenceRef": [
@@ -833,7 +833,7 @@
       "predicate": "measured_by",
       "safetyScope": null,
       "sourceKind": "BOOK_TABLE_DIRECT",
-      "statement": "起动机起动电流用霍尔式电流传感夹夹在蓄电池线上测量：400mV 挡（1mV 相当于 1A），按下最小/最大功能按钮，拆下点火高压线，用起动机转动曲轴 2～3s，显示屏即显示起动电流。",
+      "statement": "测量起动电流时，把霍尔式电流传感夹夹到蓄电池线上，万用表选 400mV 挡（该挡位下 1mV 对应 1A），并按下最小/最大功能按钮；然后拆掉点火高压线，让起动机带动曲轴转 2～3s，起动电流的读数就出现在显示屏上。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B:ent:k19",
       "unknowns": []

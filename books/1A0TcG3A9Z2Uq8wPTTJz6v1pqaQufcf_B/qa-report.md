@@ -34,4 +34,4 @@
 - 图/表证据由主会话仅在 150dpi 整页图上读取，未打开 300dpi 裁块逐格核对；表格单元格数值（如二极管反向电阻阈值）需独立审核用高分辨率复核
 - 课题1 行业现状内容按背景登记未抽取
 - 单元二至单元末 PENDING
-- RIGHTS GATE NOT_RUN: this book must not be published until the gate passes (None fields with >= 25 identical characters; corpus: no text corpus (scanned book without markdown layer)).
+- RIGHTS GATE PASS: no published text field shares >= 25 identical characters with the book text (109 fields checked against markdown (OCR, approximate)).
