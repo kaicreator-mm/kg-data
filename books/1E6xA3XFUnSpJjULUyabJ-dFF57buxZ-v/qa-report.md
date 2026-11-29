@@ -1,20 +1,110 @@
-# QA report — book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v (revision 1)
+# QA report — book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v (revision 2)
 
-- Scope: c03s123; whole-book status BOOK_IN_PROGRESS (partial, not complete).
-- Pages: 10/303 processed (blocked/pending 293 honestly PENDING in ledger).
-- Assets: 13/13 INTERPRETED_SCOPED.
-- Claims: 83 total = 83 book-direct + 0 model-inference; all EXTRACTED_UNCHECKED (no self-promotion).
-- Evidence records: 32; every direct claim carries matching-kind evidence registered in page ledger.
+- Scope: c03s123, c03s3; whole-book status BOOK_IN_PROGRESS (partial, not complete).
+- Pages: 21/303 processed (blocked/pending 282 honestly PENDING in ledger).
+- Assets: 27/37 INTERPRETED_SCOPED.
+- Claims: 229 total = 228 book-direct + 1 model-inference; all EXTRACTED_UNCHECKED (no self-promotion).
+- Evidence records: 77; every direct claim carries matching-kind evidence registered in page ledger.
 - Open questions (unknowns carried, not fabricated): see chapter bundles / graph claims.
 - External API upload: NONE (local processing only). Rights: UNKNOWN, recorded not assumed.
 
 ## Normalization notes (single-writer integrator)
 
-- none
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k01 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0201 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k02 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0202 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k04 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0204 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k05 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0205 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k06 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0206 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k07 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0207 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k08 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0208 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k09 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0209 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k10 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0210 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k11 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0211 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k12 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0212 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k13 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0213 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k14 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0214 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k15 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0215 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k16 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0216 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k17 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0217 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k18 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0218 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k19 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0219 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k20 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0220 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k21 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0221 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k22 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0222 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k23 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0223 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k24 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0224 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k25 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0225 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k26 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0226 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k27 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0227 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k28 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0228 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k29 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0229 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k30 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0230 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k31 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0231 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k32 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0232 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k33 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0233 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k34 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0234 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k35 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0235 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k36 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0236 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k37 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0237 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k38 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0238 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k39 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0239 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k40 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0240 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k41 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0241 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k42 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0242 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k43 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0243 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k44 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0244 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k45 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0245 (cross-chapter id dedup, chapter serial 2)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k46 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0246 (cross-chapter id dedup, chapter serial 2)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0016: has_specification -> has_design_characteristic (no unit/test_condition measurement)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0017: has_specification -> has_design_characteristic (no unit/test_condition measurement)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0089: has_specification -> has_design_characteristic (no unit/test_condition measurement)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0001 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0041 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0002 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0042 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0003 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0043 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0004 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0044 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0005 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0045 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0006 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0046 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0007 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0047 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0008 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0048 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0009 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0049 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0010 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0050 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0011 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0051 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0012 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0052 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0013 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0053 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0014 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0054 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0015 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0055 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0016 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0056 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0017 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0057 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0018 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0058 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0019 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0059 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0020 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0060 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0021 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0061 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0022 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0062 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0023 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0063 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0024 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0064 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0025 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0065 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0026 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0066 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0027 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0067 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0028 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0068 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0029 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0069 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0030 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0070 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0031 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0071 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0032 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0072 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0033 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0073 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0034 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0074 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0035 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0075 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0036 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0076 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0037 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0077 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0038 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0078 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0039 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0079 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0040 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0080 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0041 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0081 (cross-chapter id dedup)
 
 ## Residual risks / unfinished
 - Remaining pages are PENDING (not silently skipped); completion requires full-page accounting per SKILL section 5.
-- 第三节检测方法正文续至 pdf42 起未抽取
 - 图3-12 内部小字阀代号未逐一核验（PARTIAL）
-- 其余章节 PENDING
-- RIGHTS GATE PASS: no published text field shares >= 25 identical characters with the book text (188 fields checked against pdf text-layer dump).
+- c03s3：p46–51 多幅图的表盘刻度、标签小字在 300dpi 下不可辨（PARTIAL），next_step 仍为 ZOOM_CROP
+- 原书疑似误植处按原文登记：p48 '12in'（图内为 12inHg，另列 MODEL_INFERENCE）；p49 '不需要实现对阀体进行清洗'；p52 'TC740 故障码'、'最后在常温下使用'
+- p42 页首两段属第二节收尾、p52 下半属第四节开头，已按页范围登记
+- 第四节 pdf 53 起、其余章节 PENDING
+- RIGHTS GATE PASS: no published text field shares >= 25 identical characters with the book text (533 fields checked against pdf text-layer dump).

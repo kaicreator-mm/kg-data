@@ -1,0 +1,4976 @@
+{
+ "book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+ "chapter_id": "c03s1",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0201",
+   "label": "自动变速器",
+   "kind": "system",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0202",
+   "label": "液力传动装置",
+   "kind": "device",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0203",
+   "label": "手动变速器",
+   "kind": "system",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0204",
+   "label": "离合器（手动变速器用）",
+   "kind": "component",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "label": "液力耦合器",
+   "kind": "component",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "label": "液力变矩器",
+   "kind": "component",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0207",
+   "label": "综合式液力变矩器",
+   "kind": "component",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0208",
+   "label": "带锁止离合器的综合式液力变矩器",
+   "kind": "component",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0209",
+   "label": "发动机",
+   "kind": "system",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0210",
+   "label": "变速器",
+   "kind": "system",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0211",
+   "label": "自动变速器油液（ATF）",
+   "kind": "medium",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0212",
+   "label": "飞轮",
+   "kind": "component",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0213",
+   "label": "曲轴后端法兰",
+   "kind": "component",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0215",
+   "label": "汽车行驶负荷",
+   "kind": "parameter",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0216",
+   "label": "涡轮转矩（液力变矩器）",
+   "kind": "parameter",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0217",
+   "label": "涡轮转速（液力变矩器）",
+   "kind": "parameter",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0218",
+   "label": "底盘传动系统",
+   "kind": "system",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0219",
+   "label": "液力变矩器轮毂上的缺口",
+   "kind": "component",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0220",
+   "label": "自动变速器油泵",
+   "kind": "component",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0221",
+   "label": "装用自动变速器的汽车",
+   "kind": "vehicle",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0222",
+   "label": "膜片弹簧式离合器",
+   "kind": "component",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0223",
+   "label": "盖尔曼·费丁格（Dr. Fottinger）",
+   "kind": "person",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0224",
+   "label": "Sinclair Vickers（教程称英国人）",
+   "kind": "person",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0225",
+   "label": "辛普森式行星齿轮机构",
+   "kind": "component",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0226",
+   "label": "1930 年在汽车上试用的自动变速器（辛普森式行星齿轮机构加液力耦合器）",
+   "kind": "historical_product",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0227",
+   "label": "British Daimlar Car Corp 公司",
+   "kind": "organization",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0228",
+   "label": "克莱斯勒公司",
+   "kind": "organization",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0229",
+   "label": "导轮（综合式液力变矩器）",
+   "kind": "component",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0230",
+   "label": "自由轮",
+   "kind": "component",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0231",
+   "label": "泵轮（液力耦合器）",
+   "kind": "component",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0232",
+   "label": "涡轮（液力耦合器）",
+   "kind": "component",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0233",
+   "label": "液力耦合器壳体",
+   "kind": "component",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0234",
+   "label": "自动变速器输入轴",
+   "kind": "component",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0235",
+   "label": "两只电扇的动力传递类比",
+   "kind": "analogy",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0236",
+   "label": "电扇 A",
+   "kind": "analogy_object",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k37",
+   "label": "电扇 B",
+   "kind": "analogy_object",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k38",
+   "label": "空气",
+   "kind": "analogy_object",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k39",
+   "label": "涡轮叶片（液力耦合器）",
+   "kind": "component",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k40",
+   "label": "冲击力 Fa",
+   "kind": "parameter",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k41",
+   "label": "反作用力 Fb",
+   "kind": "parameter",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k42",
+   "label": "合力 Fc",
+   "kind": "parameter",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k43",
+   "label": "油液循环工作时产生的涡流运动",
+   "kind": "phenomenon",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k44",
+   "label": "导环",
+   "kind": "component",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k45",
+   "label": "泵轮叶片（液力耦合器）",
+   "kind": "component",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k46",
+   "label": "圆周流动（环流）",
+   "kind": "phenomenon",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k47",
+   "label": "循环流动（涡流）",
+   "kind": "phenomenon",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k48",
+   "label": "螺旋状旋转流动",
+   "kind": "phenomenon",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k49",
+   "label": "泵轮与涡轮之间的转速差",
+   "kind": "parameter",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k50",
+   "label": "涡轮负荷",
+   "kind": "parameter",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k51",
+   "label": "转矩特性（液力耦合器）",
+   "kind": "characteristic",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k52",
+   "label": "效率特性（液力耦合器）",
+   "kind": "characteristic",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k53",
+   "label": "变矩比 K",
+   "kind": "parameter",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k54",
+   "label": "传动效率 η",
+   "kind": "parameter",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k55",
+   "label": "滑转率",
+   "kind": "parameter",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k56",
+   "label": "发动机转速",
+   "kind": "parameter",
+   "applicability": null
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k57",
+   "label": "速比",
+   "kind": "parameter",
+   "applicability": null
+  }
+ ],
+ "claims": [
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0001",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0202",
+   "predicate": "is_used_in",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0201",
+   "value": "装在自动变速器上发动机与变速器之间",
+   "statement": "自动变速器在发动机和变速器之间装有一套液力传动装置，发动机的动力经它送入变速器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0002",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0201",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "无离合器",
+   "statement": "教程指出，自动变速器中不设离合器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0003",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0202",
+   "predicate": "performs_function",
+   "object_id": null,
+   "value": "承担手动变速器中离合器的作用",
+   "statement": "这套液力传动装置在自动变速器上所起的作用，等同于手动变速器里的离合器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0004",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0203",
+   "predicate": "has_component",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0204",
+   "value": "离合器",
+   "statement": "在手动变速器上，发动机的动力经离合器送入变速器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0005",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0202",
+   "predicate": "has_variant",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "value": "液力耦合器",
+   "statement": "液力耦合器是教程所列液力传动装置中的一种。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e2",
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0006",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0202",
+   "predicate": "has_variant",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "value": "液力变矩器",
+   "statement": "液力变矩器是教程所列液力传动装置中的一种。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e2",
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0007",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0202",
+   "predicate": "has_variant",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0207",
+   "value": "综合式液力变矩器",
+   "statement": "综合式液力变矩器是教程所列液力传动装置中的一种。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e2",
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0008",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0202",
+   "predicate": "has_variant",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0208",
+   "value": "带锁止离合器的综合式液力变矩器",
+   "statement": "带锁止离合器的综合式液力变矩器是教程所列液力传动装置中的一种。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e2",
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0009",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "evolved_into",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "value": "液力变矩器",
+   "statement": "按教程给出的演变顺序，液力耦合器之后出现的是液力变矩器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0010",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "predicate": "evolved_into",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0207",
+   "value": "综合式液力变矩器",
+   "statement": "演变顺序中，液力变矩器之后是综合式液力变矩器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0011",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0207",
+   "predicate": "evolved_into",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0208",
+   "value": "带锁止离合器的综合式液力变矩器",
+   "statement": "演变顺序的最后一环是带锁止离合器的综合式液力变矩器，它排在综合式液力变矩器之后。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0012",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0208",
+   "predicate": "has_property",
+   "object_id": null,
+   "value": "现代汽车采用的形式",
+   "statement": "现代汽车使用的液力传动装置，就是带锁止离合器的综合式液力变矩器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e2",
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0013",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0202",
+   "predicate": "has_property",
+   "object_id": null,
+   "value": "逐步发展起来",
+   "statement": "教程说明这几种液力传动装置是逐步发展而来的。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0014",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "predicate": "refers_to",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0208",
+   "value": "如无特殊说明",
+   "statement": "术语约定：后续内容如无特殊说明，本书所说的液力变矩器都指带锁止离合器的综合式液力变矩器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0015",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "predicate": "has_property",
+   "object_id": null,
+   "value": "自动变速器不可缺少的核心组成部分",
+   "statement": "液力变矩器是自动变速器里不可缺少的核心组成部分。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0016",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "predicate": "is_installed_between",
+   "object_id": null,
+   "value": "发动机和变速器之间",
+   "statement": "液力变矩器布置在发动机与变速器之间。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0017",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "predicate": "performs_function",
+   "object_id": null,
+   "value": "平稳地传递动力",
+   "statement": "液力变矩器能够平稳地把动力传递过去。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0018",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "允许发动机与变速器间出现一些滑转",
+   "statement": "液力变矩器允许发动机与变速器之间出现一些滑转。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0019",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "predicate": "performs_function",
+   "object_id": null,
+   "value": "停车时不脱开动力档也能维持发动机运转",
+   "statement": "有了这种滑转，汽车停车时即使不脱开动力档，发动机也能维持运转。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "停车时"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0020",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "predicate": "uses_medium",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0211",
+   "value": "油液（ATF）",
+   "statement": "液力变矩器以油液（ATF）作为介质。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0021",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "predicate": "performs_function",
+   "object_id": null,
+   "value": "传递和增大发动机转矩",
+   "statement": "液力变矩器借助油液把发动机传来的转矩传递出去并加以增大。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0022",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "predicate": "is_bolted_to",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0212",
+   "value": "用螺栓固定",
+   "statement": "液力变矩器用螺栓与发动机飞轮拧紧固定在一起。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0023",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "predicate": "is_bolted_to",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0213",
+   "value": "用螺栓固定",
+   "statement": "液力变矩器也可用螺栓与发动机曲轴后端法兰拧紧固定。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0024",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "predicate": "rotates_in_sync_with",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0209",
+   "value": "与发动机同步、转速相同",
+   "statement": "由于上述固定方式，液力变矩器跟发动机同步转动，二者转速相同。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0025",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "predicate": "has_function_set",
+   "object_id": null,
+   "value": "八个主要功能",
+   "statement": "教程归纳液力变矩器共有八项主要功能：自动离合器作用、自动无级变矩与变速作用、飞轮作用、减振隔振作用、发动机制动作用、过载保护作用、驱动油泵工作、实现机械连接。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e2",
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e3",
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e4",
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e5",
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e6",
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e7",
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e8",
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e9",
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e10"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0026",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "predicate": "performs_function",
+   "object_id": null,
+   "value": "自动离合器作用",
+   "statement": "发动机输出的动力经液力变矩器送入自动变速器的输入轴，此时它起的是离合器作用。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0027",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0221",
+   "predicate": "eliminates_use_of",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0222",
+   "value": "取消了传统的膜片弹簧式离合器",
+   "statement": "装用自动变速器的汽车因此取消了传统的膜片弹簧式离合器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0028",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0221",
+   "predicate": "has_advantage",
+   "object_id": null,
+   "value": "大大减轻了驾驶人的劳动强度",
+   "statement": "驾驶人的劳动强度因此大大减轻。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0029",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "predicate": "performs_function",
+   "object_id": null,
+   "value": "自动无级变矩、变速作用",
+   "statement": "液力变矩器能自动进行无级变矩和无级变速。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0030",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0216",
+   "predicate": "varies_with",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0215",
+   "value": "负荷增大或减小则自动增大或减小",
+   "statement": "汽车行驶中负荷增大或减小时，液力变矩器的涡轮转矩会随之自动增大或减小。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0031",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0217",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "随之自动降低或升高",
+   "statement": "与此同时涡轮的转速也会跟着自动降低或者升高。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0032",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "predicate": "performs_function",
+   "object_id": null,
+   "value": "飞轮作用",
+   "statement": "液力变矩器内部充满 ATF 时转动质量较大，完全能像传统飞轮那样让发动机运转平稳。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "液力变矩器内部充满自动变速器油液"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0033",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0212",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "飞轮质量较小，仅满足起动需要",
+   "statement": "因此，配自动变速器的发动机其飞轮质量较小，只需满足起动发动机的要求。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "发动机配置自动变速器"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0034",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "主、从动件之间无刚性连接",
+   "statement": "液力变矩器靠液力作用实现耦合传动，在锁止离合器分离时主、从动件之间没有刚性连接。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "锁止离合器分离时"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0035",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "predicate": "performs_function",
+   "object_id": null,
+   "value": "减振：吸收减小发动机扭振",
+   "statement": "在这种情况下，液力变矩器能靠 ATF 的阻尼吸收并减小发动机的扭振。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "锁止离合器分离时"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0036",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "predicate": "performs_function",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0218",
+   "value": "隔振：隔离扭振向底盘传动系统的传递",
+   "statement": "它还能把这种扭振隔离，不让其传向底盘传动系统，从而使发动机和底盘传动系统的使用寿命得到提高。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "锁止离合器分离时"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0037",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "predicate": "performs_function",
+   "object_id": null,
+   "value": "发动机制动作用",
+   "statement": "汽车下长坡时，液力变矩器的耦合作用能让动力反向传到发动机，由气缸压力对滑行产生制动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e7"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "汽车下长坡行驶时"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0038",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "predicate": "performs_function",
+   "object_id": null,
+   "value": "过载保护作用",
+   "statement": "当行驶工况突然变化造成过载时，液力变矩器对发动机有保护作用。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e8"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "汽车行驶工况突然变化而出现过载"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0039",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "predicate": "has_component",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0219",
+   "value": "轮毂上的缺口",
+   "statement": "液力变矩器的轮毂上设有缺口。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e9"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0040",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0219",
+   "predicate": "has_alias",
+   "object_id": null,
+   "value": "油泵驱动轴套",
+   "statement": "液力变矩器轮毂上的这个缺口又叫油泵驱动轴套。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e9"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0041",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "predicate": "drives",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0220",
+   "value": "驱动自动变速器油泵",
+   "statement": "自动变速器油泵由液力变矩器轮毂上的缺口带动工作。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e9"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0042",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "predicate": "performs_function",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0210",
+   "value": "机械连接",
+   "statement": "锁止离合器锁止时，液力变矩器可在需要时形成机械连接，把发动机动力以机械方式直接送给变速器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e10"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "锁止离合器锁止时"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0043",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "predicate": "has_advantage",
+   "object_id": null,
+   "value": "提高燃油经济性",
+   "statement": "这种机械连接带来的好处是燃油经济性提高。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e10"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "锁止离合器锁止时"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0044",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "has_history_event",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0223",
+   "value": "1905 年",
+   "statement": "1905年，德国人盖尔曼·费丁格（英文名写作 Dr. Fottinger）创造出液力耦合器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e11"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0045",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "has_history_event",
+   "object_id": null,
+   "value": "作为蒸汽机减速器用于船舶上",
+   "statement": "这种耦合器被用作蒸汽机的减速器，装在船舶上使用。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e11",
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0046",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "has_history_event",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0224",
+   "value": "1928 年",
+   "statement": "Sinclair Vickers（教程称其为英国人）在1928年把耦合器创造成功并推向实用化。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型",
+    "教程第 1 条称液力耦合器 1905 年已由费丁格创造，第 2 条又称 1928 年由 Sinclair Vickers 创造，两说的关系教程未作说明"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0047",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0226",
+   "predicate": "has_component",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0225",
+   "value": "辛普森式行星齿轮机构",
+   "statement": "1930年在汽车上试用的那台自动变速器，其组成之一是辛普森式行星齿轮机构。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0048",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0226",
+   "predicate": "has_component",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "value": "液力耦合器",
+   "statement": "这台自动变速器的另一个组成件是液力耦合器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0049",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0226",
+   "predicate": "was_trialed_by",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0227",
+   "value": "1930 年在汽车上试用",
+   "statement": "1930年，British Daimler Car Corp 这家公司把该自动变速器装上汽车试用。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0050",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0207",
+   "predicate": "has_history_event",
+   "object_id": null,
+   "value": "1940 年用于汽车自动变速器并批量生产",
+   "statement": "1940年，这种综合式液力变矩器开始用于汽车自动变速器，并投入批量生产。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0051",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0207",
+   "predicate": "has_component",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0229",
+   "value": "导轮（装在自由轮上）",
+   "statement": "这里的综合式液力变矩器，其导轮安装在自由轮上。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0052",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0229",
+   "predicate": "is_mounted_on",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0230",
+   "value": "自由轮",
+   "statement": "该综合式液力变矩器的导轮装在自由轮上。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0053",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "以 ATF 为介质传递动力和转矩的装置",
+   "statement": "液力耦合器是一种以自动变速器油液为介质来传递动力和转矩的装置。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0054",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "has_history_event",
+   "object_id": null,
+   "value": "20 世纪初",
+   "statement": "20世纪初，液力耦合器开始用在以蒸汽机为动力的船舶上。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0055",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "has_history_event",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0228",
+   "value": "第二次世界大战前夕，第一次装在手动变速器汽车上",
+   "statement": "第二次世界大战前夕，克莱斯勒公司率先把液力耦合器装到手动变速器汽车上。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0056",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "requires_component",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0204",
+   "value": "耦合器与变速器之间必须另装一个离合器",
+   "statement": "为了在换档时让发动机与变速器彻底分离、减小齿轮冲击，液力耦合器和变速器之间还必须加设一个离合器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "液力耦合器装用在手动变速器汽车上时"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0057",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "has_advantage",
+   "object_id": null,
+   "value": "使汽车起步平稳、减小传动系中的冲击载荷",
+   "statement": "这种布置下使用液力耦合器的长处是汽车起步平稳、传动系冲击载荷减小。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "液力耦合器装用在手动变速器汽车上时"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0058",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "has_disadvantage",
+   "object_id": null,
+   "value": "未能完全免除操纵离合器的动作",
+   "statement": "短处之一是驾驶人对离合器的操纵动作并没有被完全省掉。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "液力耦合器装用在手动变速器汽车上时"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0059",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "has_disadvantage",
+   "object_id": null,
+   "value": "使整个传动系的重量增大、纵向尺寸增加",
+   "statement": "短处之二是整个传动系因此变得更重，纵向尺寸也更长。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "液力耦合器装用在手动变速器汽车上时"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0060",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "has_disadvantage",
+   "object_id": null,
+   "value": "有液流损失，效率低于单用离合器",
+   "statement": "此外耦合器内部有液流损失，其传动效率低于只用离合器的方案。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "液力耦合器装用在手动变速器汽车上时"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0061",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "has_application_status",
+   "object_id": null,
+   "value": "目前液力耦合器在汽车上已经淘汰",
+   "statement": "因此，教程称液力耦合器如今在汽车上已被淘汰。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型",
+    "“目前”所指的时间点教程未注明"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0062",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "has_component",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0231",
+   "value": "泵轮",
+   "statement": "泵轮是简单液力耦合器的三个基本元件之一。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0063",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "has_component",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0232",
+   "value": "涡轮",
+   "statement": "涡轮是简单液力耦合器的三个基本元件之一。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0064",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "has_component",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0233",
+   "value": "壳体",
+   "statement": "壳体是简单液力耦合器的三个基本元件之一。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0065",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "has_structure",
+   "object_id": null,
+   "value": "三个基本元件：两个直径相同的工作轮加壳体",
+   "statement": "简单的液力耦合器只含三个基本元件，其中泵轮和涡轮是两个直径相同的工作轮，另一个是壳体。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0066",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "has_structure",
+   "object_id": null,
+   "value": "形如圆环的两半，沿直径方向布置从中心向外辐射的叶片",
+   "statement": "泵轮与涡轮的外形好比一个圆环剖开的两半，各自沿直径方向布置着自中心向外辐射的叶片。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0067",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "泵轮和涡轮的叶片数目通常不相等",
+   "statement": "泵轮与涡轮的叶片数通常做得互不相同，为的是避免液流脉动周期性地冲击工作轮而引起振动，让耦合器工作得更平稳。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0068",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "大多数为铝铸成，也有冲压和焊接方法制造",
+   "statement": "泵轮和涡轮大多用铝铸造，也有采用冲压、焊接工艺制造的。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0069",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "约3～4mm",
+   "statement": "两个工作轮装合后，彼此相对的端面之间留有约3～4mm的空隙。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "泵轮和涡轮装合后"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0070",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "has_structure",
+   "object_id": null,
+   "value": "圆形或椭圆形的环状空腔",
+   "statement": "两轮的内腔合在一起，构成圆形或者椭圆形的环状空腔。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0071",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0233",
+   "predicate": "is_filled_with",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0211",
+   "value": "自动变速器油液",
+   "statement": "液力耦合器的壳体内充满自动变速器油液。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0072",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0233",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "除后端接油泵外其余部分密封",
+   "statement": "壳体只有后端与油泵相连，其余部分均处于密封状态。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0073",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0233",
+   "predicate": "is_connected_to",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0220",
+   "value": "后端与油泵连接",
+   "statement": "液力耦合器壳体的后端与油泵相连接。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0074",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0233",
+   "predicate": "is_connected_to",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0212",
+   "value": "与发动机的飞轮连接",
+   "statement": "液力耦合器的壳体与发动机飞轮连接。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3",
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0075",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0231",
+   "predicate": "is_connected_to",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0233",
+   "value": "叶片直接连接在外壳上",
+   "statement": "泵轮的叶片直接连在耦合器的外壳上。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0076",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0231",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "与发动机的转速和转向均相同",
+   "statement": "泵轮的转速和转向都与发动机一致。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0077",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0231",
+   "predicate": "has_name_origin",
+   "object_id": null,
+   "value": "作用就像一个油泵，因此称为泵轮",
+   "statement": "由于泵轮的功用如同油泵，故得名泵轮。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0078",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0231",
+   "predicate": "has_role",
+   "object_id": null,
+   "value": "输入元件",
+   "statement": "泵轮是液力耦合器的输入元件。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0079",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0232",
+   "predicate": "is_connected_to",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0234",
+   "value": "经花键接变速器输入轴",
+   "statement": "位于壳体内的涡轮，其中心部分经花键与变速器的输入轴相连。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0080",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0232",
+   "predicate": "has_role",
+   "object_id": null,
+   "value": "输出元件",
+   "statement": "涡轮是液力耦合器的输出元件。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0081",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0232",
+   "predicate": "drives",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0210",
+   "value": "将动力输入到变速器",
+   "statement": "涡轮一旦转动，就把动力输入到变速器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0082",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图3-1 液力耦合器结构示意图",
+   "statement": "图3-1把液力耦合器的两个工作轮分开画出：左边一件标注涡轮，右边一件标注泵轮，两件中心都可见由中心向外辐射的叶片。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0083",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "has_analogy",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0235",
+   "value": "两个电扇的类比",
+   "statement": "教程用两只电扇来解释液力耦合器的工作原理。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0084",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0236",
+   "predicate": "is_opposed_to",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k37",
+   "value": "相对而设，间隔几厘米",
+   "statement": "电扇 A 与电扇 B 相对安放，两者之间隔着几厘米的距离。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0085",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k37",
+   "predicate": "is_driven_by",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0236",
+   "value": "被电扇 A 的气流吹转",
+   "statement": "接通电扇 A 的电源后，电源断开的电扇 B 被 A 吹出的空气推动叶片而旋转。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "电扇 A 接通电源",
+    "电扇 B 的电源处于断开状态"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0086",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0235",
+   "predicate": "realizes_mechanism",
+   "object_id": null,
+   "value": "通过空气实现动力传递",
+   "statement": "两只电扇借助空气完成了动力传递。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0087",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0235",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图3-2 风扇耦合原理",
+   "statement": "风扇耦合原理图分左右两幅，都画有通电的电扇 A 和未插电源的电扇 B，箭头表示 A 吹出的气流射向 B。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0088",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0235",
+   "predicate": "has_limitation",
+   "object_id": null,
+   "value": "空气密度较小，不可能进行有效的动力传递",
+   "statement": "实际上空气密度小，靠空气不可能有效地传递动力。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0089",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "采用 ATF 后能产生更高的动力传递效率",
+   "statement": "改用自动变速器油液作传力介质后，液力耦合器的动力传递效率更高。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0090",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0231",
+   "predicate": "analogous_to",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0236",
+   "value": "相当于电扇 A",
+   "statement": "在电扇类比中，泵轮扮演电扇 A 的角色。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0091",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0232",
+   "predicate": "analogous_to",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k37",
+   "value": "相当于电扇 B",
+   "statement": "在电扇类比中，涡轮扮演电扇 B 的角色。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0092",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0211",
+   "predicate": "analogous_to",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k38",
+   "value": "相当于空气",
+   "statement": "在电扇类比中，自动变速器油液相当于空气。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0093",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "泵轮和涡轮之间的距离非常近",
+   "statement": "泵轮与涡轮彼此间的距离非常近。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0094",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0211",
+   "predicate": "rotates_with",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0231",
+   "value": "在泵轮的带动下与泵轮一起旋转",
+   "statement": "发动机运转而变速器挂在某一档时，因耦合器与飞轮相连，壳体内的自动变速器油液被泵轮带着一同旋转。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "发动机运转",
+    "变速器正处于某一档",
+    "耦合器与飞轮连接"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0095",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0211",
+   "predicate": "has_motion",
+   "object_id": null,
+   "value": "绕泵轮轴线作圆周运动",
+   "statement": "这时的液体绕着泵轮轴线作圆周运动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "发动机运转",
+    "变速器正处于某一档"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0096",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0211",
+   "predicate": "has_motion",
+   "object_id": null,
+   "value": "离心力作用下从泵轮叶片的内缘向外流动",
+   "statement": "液体同时在离心力作用下沿泵轮叶片由内缘流向外缘。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "发动机运转",
+    "变速器正处于某一档"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0097",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0211",
+   "predicate": "has_pressure_distribution",
+   "object_id": null,
+   "value": "外缘的压力较高，内缘的压力较低",
+   "statement": "此时外缘压力较高，内缘压力较低。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "发动机运转",
+    "变速器正处于某一档"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0098",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0231",
+   "predicate": "is_enclosed_in",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0233",
+   "value": "与涡轮封闭在一个壳体内",
+   "statement": "泵轮和涡轮封闭在同一个壳体内。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0099",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0232",
+   "predicate": "is_enclosed_in",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0233",
+   "value": "与泵轮封闭在一个壳体内",
+   "statement": "涡轮和泵轮封闭在同一个壳体内。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0100",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0211",
+   "predicate": "has_flow_path",
+   "object_id": null,
+   "value": "泵轮外缘→涡轮外缘→涡轮内缘→回到泵轮→再被甩到外缘",
+   "statement": "被甩到泵轮外缘的油液冲向涡轮外缘，再沿涡轮叶片流向涡轮内缘并返回泵轮，随后又被泵轮甩到外缘。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0101",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0211",
+   "predicate": "has_flow_path",
+   "object_id": null,
+   "value": "在泵轮和涡轮叶片槽之间不断循环",
+   "statement": "油液就这样先从泵轮流到涡轮，再折回泵轮，在泵轮和涡轮的叶片槽之间不断循环。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0102",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0209",
+   "predicate": "applies_torque_to",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0231",
+   "value": "旋转力矩",
+   "statement": "在循环过程中，发动机把旋转力矩施加给泵轮。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0103",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0231",
+   "predicate": "gives_kinetic_energy_to",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0211",
+   "value": "使静止的油液获得动能",
+   "statement": "泵轮随即让原本静止的自动变速器油液获得动能。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0104",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0211",
+   "predicate": "transfers_kinetic_energy_to",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0232",
+   "value": "一部分动能",
+   "statement": "油液冲击涡轮叶片时，把自己的一部分动能交给涡轮。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0105",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0232",
+   "predicate": "drives",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0234",
+   "value": "带动自动变速器的输入轴旋转",
+   "statement": "涡轮被推动后带动自动变速器输入轴转动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0106",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0232",
+   "predicate": "converts_energy",
+   "object_id": null,
+   "value": "油液的部分动能→机械能",
+   "statement": "涡轮承担的任务，是把自动变速器油液的一部分动能转化成机械能。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0107",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0211",
+   "predicate": "rotates_with",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0231",
+   "value": "按泵轮的同样方向回转",
+   "statement": "发动机驱动耦合器转动时，泵轮里的油液按与泵轮相同的方向回转。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e7"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "发动机驱动耦合器转动时"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0108",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0211",
+   "predicate": "has_motion",
+   "object_id": null,
+   "value": "沿着泵轮叶片从内缘向外流动",
+   "statement": "泵轮转速升高时，离心力驱使油液沿泵轮叶片由内缘流向外缘。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e7"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "随着泵轮转速的升高"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0109",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0211",
+   "predicate": "has_motion",
+   "object_id": null,
+   "value": "从泵轮外缘向外喷出",
+   "statement": "泵轮转速升到一定值后，油液便从泵轮外缘向外喷出。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e7"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "泵轮的转速达到一定值时"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型",
+    "教程未给出“一定值”的具体转速数值和单位"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0110",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0211",
+   "predicate": "flows_into",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k39",
+   "value": "从泵轮外缘喷出后进入涡轮叶片",
+   "statement": "从泵轮喷出的油液随即进入涡轮叶片。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e8"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0111",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k39",
+   "predicate": "is_subject_to_force",
+   "object_id": null,
+   "value": "冲击力 Fa、反作用力 Fb",
+   "statement": "涡轮叶片一面受到油液的冲击力 Fa，一面受到反作用力 Fb。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e8"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型",
+    "MD 文本层把下标写成普通字符 Fa、Fb；页面图像中为斜体 F 加下标 a、b（以图像为准）"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0112",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k42",
+   "predicate": "is_resultant_of",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k40",
+   "value": "Fa 与 Fb 的合力",
+   "statement": "Fc 是冲击力 Fa 与反作用力 Fb 合成的合力。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e8",
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型",
+    "MD 文本层把下标写成普通字符；页面图像中为斜体字母加下标（以图像为准）"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0113",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k42",
+   "predicate": "is_resultant_of",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k41",
+   "value": "Fa 与 Fb 的合力",
+   "statement": "反作用力 Fb 与冲击力 Fa 合成合力 Fc。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e8",
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型",
+    "MD 文本层把下标写成普通字符；页面图像中为斜体字母加下标（以图像为准）"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0114",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k42",
+   "predicate": "drives",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0232",
+   "value": "推动涡轮与泵轮同向旋转的力",
+   "statement": "这个合力 Fc 便是让涡轮朝泵轮相同转向旋转的推动力。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e8",
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型",
+    "MD 文本层把下标写成普通字符；页面图像中为斜体字母加下标（以图像为准）"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0115",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k42",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图3-3 转矩的传递",
+   "statement": "转矩传递示意图在标有涡轮、泵轮的两组竖线之间画出流线，流线底部同一起点引出三个力矢量：Fa 指向左下，Fb 指向右下，Fc 竖直向下，三者的终点连成一个三角形。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0116",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0211",
+   "predicate": "has_flow_path",
+   "object_id": null,
+   "value": "冲击涡轮叶片释放能量后，沿涡轮叶片由外缘流入内缘",
+   "statement": "油液冲击涡轮叶片并释放能量之后，顺着涡轮叶片由外缘流向内缘。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0117",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0232",
+   "predicate": "redirects_flow_to",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0231",
+   "value": "使油液改变方向回流到泵轮中心部分",
+   "statement": "靠涡轮的曲线表面，油液被改变方向并折回泵轮的中心部位，下一个工作循环由此开始。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0118",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0211",
+   "predicate": "has_phenomenon",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k43",
+   "value": "产生涡流运动",
+   "statement": "油液循环流动时会产生涡流运动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "油液循环工作时"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0119",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k43",
+   "predicate": "has_effect",
+   "object_id": null,
+   "value": "妨碍油液正常流动，耦合器中心部位尤其明显",
+   "statement": "这种涡流运动会妨碍油液的正常流动，在耦合器的中心部位尤其明显。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型",
+    "此处的“涡流运动”与后文“循环流动（涡流）”是否同一概念，教程未作说明"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0120",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0232",
+   "predicate": "has_component",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k44",
+   "value": "导环",
+   "statement": "涡轮上制作有导环。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0121",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0231",
+   "predicate": "has_component",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k44",
+   "value": "导环",
+   "statement": "泵轮上制作有导环。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0122",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k44",
+   "predicate": "performs_function",
+   "object_id": null,
+   "value": "引导涡轮和泵轮之间的油液",
+   "statement": "导环用来引导涡轮与泵轮之间的油液，让油液尽量通畅地流动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0123",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k44",
+   "predicate": "has_effect",
+   "object_id": null,
+   "value": "减少内部损失，增加传动效率",
+   "statement": "导环的效果是内部损失减少，传动效率提高。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0124",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0231",
+   "predicate": "converts_energy",
+   "object_id": null,
+   "value": "发动机的机械能→自动变速器油液的液体动能",
+   "statement": "泵轮一转动，发动机的机械能就被转换成油液的液体动能。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "发动机带动泵轮"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0125",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0211",
+   "predicate": "flows_into",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0232",
+   "value": "高速进入涡轮，推动涡轮转动",
+   "statement": "油液高速进入涡轮并推动涡轮转动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0126",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0232",
+   "predicate": "converts_energy",
+   "object_id": null,
+   "value": "液体动能→机械能，经输入轴输出",
+   "statement": "液体动能又变回机械能，经自动变速器的输入轴输出。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0127",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "工作完全取决于内部液体的流动",
+   "statement": "液力耦合器的工作状况完全由其内部液体的流动决定。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0128",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0211",
+   "predicate": "flows_toward",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0232",
+   "value": "离心力作用下沿叶片外缘喷出，流向涡轮",
+   "statement": "发动机带动泵轮时，泵轮叶片内的油液受离心力作用沿叶片外缘喷出，射向涡轮。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "发动机带动泵轮"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0129",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "has_flow_form",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k46",
+   "value": "圆周流动（环流）",
+   "statement": "圆周流动（又称环流）是液力耦合器内部油液的流动形式之一。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e6",
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e7"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0130",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "has_flow_form",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k47",
+   "value": "循环流动（涡流）",
+   "statement": "循环流动（又称涡流）是液力耦合器内部油液两种流动形式中的另一种。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e6",
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e8"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0131",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k46",
+   "predicate": "has_alias",
+   "object_id": null,
+   "value": "环流",
+   "statement": "圆周流动的别名叫环流。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e6",
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e7"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0132",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k47",
+   "predicate": "has_alias",
+   "object_id": null,
+   "value": "涡流",
+   "statement": "循环流动又称涡流。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e6",
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e8"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0133",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "has_flow_form",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k48",
+   "value": "螺旋状旋转流动",
+   "statement": "上述两种流动形式相互复合，形成螺旋状的旋转流动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0134",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k48",
+   "predicate": "depends_on",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k49",
+   "value": "取决于泵轮和涡轮的转速差",
+   "statement": "泵轮与涡轮二者转速差的大小，决定着这种螺旋状旋转流动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0135",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k46",
+   "predicate": "has_direction",
+   "object_id": null,
+   "value": "与泵轮的转动方向一致",
+   "statement": "圆周流动的方向跟泵轮转向一致。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e7"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0136",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k46",
+   "predicate": "is_caused_by",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k45",
+   "value": "由泵轮叶片的圆周运动推动油液引起",
+   "statement": "泵轮叶片作圆周运动并推动油液，由此引起圆周流动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e7"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0137",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k46",
+   "predicate": "exerts_force_on",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0232",
+   "value": "把转动的力施加到涡轮上",
+   "statement": "遇到转速较低或者静止不动的涡轮叶片时，这股油流就把转动的作用力施加给涡轮。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e7"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "涡轮转速较低或静止"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0138",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k47",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "油液由泵轮流向涡轮后又流回泵轮，在叶片槽之间形成的循环油流",
+   "statement": "所谓循环流动，是油液先从泵轮流到涡轮，再折返泵轮，在两轮叶片槽之间来回循环的油流。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e8"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0139",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k47",
+   "predicate": "occurs_only_when",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k49",
+   "value": "两轮转速有差异时才发生",
+   "statement": "这种循环流动只有在泵轮与涡轮转速不一致时才会出现。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e8"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0140",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图3-4 油液的圆周流动与循环流动",
+   "statement": "油液流动示意图由三幅小图组成：左图标出涡轮和泵轮，中间一幅是没有任何文字标注的环圈轨迹，右图在一圈小环上分别标注环流与涡流。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e9"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0141",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "两种运动同时发生",
+   "statement": "液力耦合器内部油液的这两种运动是同时发生的。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e10"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0142",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "has_dominant_flow",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k47",
+   "value": "以循环流动为主",
+   "statement": "泵轮转得快而涡轮因负荷较大转速下降时，耦合器里的油液便以循环流动占主导。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e10"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "泵轮快速转动",
+    "涡轮的负荷较大使转速降低"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0143",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k46",
+   "predicate": "has_behavior",
+   "object_id": null,
+   "value": "圆周流动速度增大",
+   "statement": "载荷一旦被克服、涡轮转速上升，工作油液的圆周流动速度随之增大。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e10"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "载荷被克服",
+    "涡轮转速增加"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0144",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "has_characteristic",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k51",
+   "value": "转矩特性",
+   "statement": "转矩特性是液力耦合器工作特性的主要内容之一。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0145",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "has_characteristic",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k52",
+   "value": "效率特性",
+   "statement": "效率特性是液力耦合器工作特性的另一项主要内容。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0146",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k51",
+   "predicate": "is_expressed_by",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k53",
+   "value": "变矩比",
+   "statement": "转矩特性用变矩比来表示。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0147",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k53",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "涡轮输出转矩除以泵轮输入转矩",
+   "statement": "变矩比定义为涡轮输出转矩除以泵轮输入转矩。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0148",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k53",
+   "predicate": "has_formula",
+   "object_id": null,
+   "value": "K = Mt / Mp",
+   "statement": "变矩比的表达式为 K = Mt / Mp。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型",
+    "MD 文本层把下标写成普通字符；页面图像中为斜体字母加下标（以图像为准）"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0149",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k53",
+   "predicate": "formula_symbols",
+   "object_id": null,
+   "value": "K—变矩比；Mt—涡轮输出转矩；Mp—泵轮输入转矩",
+   "statement": "式中符号 K 代表变矩比，Mt 代表涡轮输出转矩，Mp 代表泵轮输入转矩。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0150",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "has_torque_relation",
+   "object_id": null,
+   "value": "泵轮交给油液的转矩＝油液交给涡轮的转矩",
+   "statement": "教程依据动量守恒定理指出，对液力耦合器而言，泵轮交给油液的转矩与油液交给涡轮的转矩相等。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0151",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k53",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "K = 1",
+   "statement": "因此液力耦合器的变矩比 K = 1。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0152",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k52",
+   "predicate": "is_expressed_by",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k54",
+   "value": "传动效率",
+   "statement": "效率特性用传动效率来表示。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0153",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k54",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "涡轮输出功率除以泵轮输入功率",
+   "statement": "传动效率定义为涡轮输出功率除以泵轮输入功率。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0154",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k54",
+   "predicate": "has_formula",
+   "object_id": null,
+   "value": "η = Pt / Pp × 100%",
+   "statement": "效率表达式的第一种形式为 η = Pt / Pp × 100%。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e7"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型",
+    "MD 文本层把下标写成普通字符；页面图像中为斜体字母加下标（以图像为准）"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0155",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k54",
+   "predicate": "has_formula",
+   "object_id": null,
+   "value": "η = Mt·nt / (Mp·np) × 100%",
+   "statement": "效率表达式的第二种形式为 η = Mt·nt / (Mp·np) × 100%（图像中写作 Mt nt 除以 Mp np，t、p 为下标）。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e7"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型",
+    "MD 文本层把下标写成普通字符；页面图像中为斜体字母加下标（以图像为准）"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0156",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k54",
+   "predicate": "has_formula",
+   "object_id": null,
+   "value": "η = nt / np × 100%",
+   "statement": "效率表达式的第三种形式为 η = nt / np × 100%。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e7"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型",
+    "MD 文本层把下标写成普通字符；页面图像中为斜体字母加下标（以图像为准）"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0157",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k54",
+   "predicate": "formula_symbols",
+   "object_id": null,
+   "value": "Pt—涡轮输出功率；Pp—泵轮输入功率；Mt—涡轮输出转矩；nt—涡轮转速；Mp—泵轮输入转矩；np—泵轮转速",
+   "statement": "式中 Pt 代表涡轮输出功率，Pp 代表泵轮输入功率，Mt 代表涡轮输出转矩，nt 代表涡轮转速，Mp 代表泵轮输入转矩，np 代表泵轮转速。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e8"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0158",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k54",
+   "predicate": "has_behavior",
+   "object_id": null,
+   "value": "趋近于 0",
+   "statement": "发动机转速低时泵轮与涡轮的转速差很大：涡轮转速趋近于0，泵轮转速则大于或等于发动机怠速，这时的传动效率同样趋近于0。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e9"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "发动机低速运转",
+    "泵轮和涡轮之间的转速差大",
+    "涡轮转速趋近于0",
+    "泵轮转速大于或等于发动机怠速"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0159",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k54",
+   "predicate": "has_behavior",
+   "object_id": null,
+   "value": "趋近于 1",
+   "statement": "发动机高速运转时两者转速差变小，涡轮转速趋近于泵轮转速，传动效率随之趋近于1。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e10"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "发动机高速运转",
+    "泵轮和涡轮之间的转速差小",
+    "涡轮转速趋近于泵轮转速"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0160",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "has_power_loss_cause",
+   "object_id": null,
+   "value": "液流冲击、摩擦与发热造成的功率损失",
+   "statement": "泵轮输入功率与涡轮输出功率之间有一个差值，它来自液流冲击、摩擦和发热所造成的功率损失。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e11"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0161",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "has_power_loss_cause",
+   "object_id": null,
+   "value": "主要原因是泵轮与涡轮之间的相对滑动",
+   "statement": "这些损失的主要根源，是泵轮与涡轮之间存在的相对滑动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e11"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0162",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k55",
+   "predicate": "used_to_express",
+   "object_id": null,
+   "value": "滑动程度",
+   "statement": "滑动程度通常用滑转率来表示。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e11"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0163",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k55",
+   "predicate": "has_formula",
+   "object_id": null,
+   "value": "滑转率 = (np − nt) / np × 100%",
+   "statement": "滑转率的表达式为 (np − nt) / np × 100%。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e12"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型",
+    "MD 文本层把下标写成普通字符；页面图像中为斜体字母加下标（以图像为准）"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0164",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k55",
+   "predicate": "formula_symbols",
+   "object_id": null,
+   "value": "np—泵轮转速；nt—涡轮转速",
+   "statement": "式中 np 代表泵轮转速，nt 代表涡轮转速。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e13"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0165",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k55",
+   "predicate": "depends_on",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k56",
+   "value": "有极大关系",
+   "statement": "滑转率与发动机转速之间的关系极大。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e14"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0166",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k55",
+   "predicate": "depends_on",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k50",
+   "value": "有极大关系",
+   "statement": "滑转率与涡轮负荷之间的关系极大。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e14"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0167",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k55",
+   "predicate": "has_effect",
+   "object_id": null,
+   "value": "使油液产生足够的循环流动，涡轮从泵轮处得到足够能量",
+   "statement": "存在一定的滑转率，可以使油液产生足够的循环流动，涡轮从而能从泵轮处得到足够的能量。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e14"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0168",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k54",
+   "predicate": "has_optimum",
+   "object_id": null,
+   "value": "速比约90%、滑转率10% 时效率最高",
+   "statement": "高转速轻负荷工况下，当速比约为90%、滑转率为10% 时传动效率达到最高。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e14"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "高转速轻负荷工况"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型",
+    "教程未给出“速比”的定义式",
+    "教程未给出最高传动效率的具体数值"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0169",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k54",
+   "predicate": "has_behavior",
+   "object_id": null,
+   "value": "传动效率将大为下降",
+   "statement": "但涡轮负荷增加或者泵轮转速降低时，传动效率会大幅下降。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e14"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "涡轮负荷增加或泵轮转速降低时"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0170",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k55",
+   "predicate": "has_behavior",
+   "object_id": null,
+   "value": "滑转率将要大大增加",
+   "statement": "如果需要更大的输出转矩，两轮之间的滑转率就会大幅增加。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e14"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "需要增加输出转矩时"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0171",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k55",
+   "predicate": "has_effect",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k47",
+   "value": "油液作循环流动的强度增加",
+   "statement": "滑转率加大后，油液作循环流动的强度增加。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e14"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "需要增加输出转矩时"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0172",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k47",
+   "predicate": "has_effect",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0232",
+   "value": "作用在涡轮上的动能增加",
+   "statement": "循环流动增强，涡轮上得到的动能随之增加。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e14"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "需要增加输出转矩时"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0173",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0232",
+   "predicate": "has_behavior",
+   "object_id": null,
+   "value": "涡轮上产生的转矩增大",
+   "statement": "涡轮上的动能增加，因而涡轮上产生的转矩增大。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e14"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "需要增加输出转矩时"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0174",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "performs_function",
+   "object_id": null,
+   "value": "停车时不脱开传动系，发动机可维持怠速",
+   "statement": "液力耦合器允许车辆在停车时不脱开传动系，而发动机仍能维持怠速运转。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e15"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "停车时"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型",
+    "本句的原因从句（“因为在发动机低速……”）延续到 pdf 第 60 页，属另一批次范围，本批未读取"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0175",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k54",
+   "predicate": "has_derivation_precondition",
+   "object_id": null,
+   "value": "前提：Mt = Mp",
+   "statement": "效率表达式由第二种形式化到第三种形式（η = nt / np × 100%），前提是涡轮输出转矩与泵轮输入转矩相等，即 Mt = Mp；这与教程对液力耦合器给出的变矩比 K = 1 相符。",
+   "source_kind": "MODEL_INFERENCE",
+   "evidence_ids": [],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型",
+    "属模型推理，教程未明写该化简前提"
+   ]
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0176",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k57",
+   "predicate": "has_inferred_definition",
+   "object_id": null,
+   "value": "速比 = nt / np = 1 − 滑转率",
+   "statement": "教程把速比约 90% 与滑转率 10% 并列，又给出滑转率 = (np − nt) / np；据此可推得速比就是涡轮转速与泵轮转速之比 nt / np，并且速比 = 1 − 滑转率。教程本身未给速比的定义式。",
+   "source_kind": "MODEL_INFERENCE",
+   "evidence_ids": [],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "教程未绑定车型",
+    "属模型推理；教程未给出速比的定义式"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0062",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0202",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0201",
+   "predicate": "is_used_in",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0001"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0063",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0203",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0204",
+   "predicate": "has_component",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0004"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0064",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0202",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "has_variant",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0005"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0065",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0202",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "predicate": "has_variant",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0006"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0066",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0202",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0207",
+   "predicate": "has_variant",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0007"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0067",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0202",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0208",
+   "predicate": "has_variant",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0008"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0068",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "predicate": "evolved_into",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0009"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0069",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0207",
+   "predicate": "evolved_into",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0010"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0070",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0207",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0208",
+   "predicate": "evolved_into",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0011"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0071",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0208",
+   "predicate": "refers_to",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0014"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0072",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0211",
+   "predicate": "uses_medium",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0020"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0073",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0212",
+   "predicate": "is_bolted_to",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0022"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0074",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0213",
+   "predicate": "is_bolted_to",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0023"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0075",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0209",
+   "predicate": "rotates_in_sync_with",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0024"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0076",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0221",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0222",
+   "predicate": "eliminates_use_of",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0027"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0077",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0216",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0215",
+   "predicate": "varies_with",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0030"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0078",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0218",
+   "predicate": "performs_function",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0036"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0079",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0219",
+   "predicate": "has_component",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0039"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0080",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0220",
+   "predicate": "drives",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0041"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0081",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0206",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0210",
+   "predicate": "performs_function",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0042"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0082",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0223",
+   "predicate": "has_history_event",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0044"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0083",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0224",
+   "predicate": "has_history_event",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0046"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0084",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0226",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0225",
+   "predicate": "has_component",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0047"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0085",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0226",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "predicate": "has_component",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0048"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0086",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0226",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0227",
+   "predicate": "was_trialed_by",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0049"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0087",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0207",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0229",
+   "predicate": "has_component",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0051"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0088",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0229",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0230",
+   "predicate": "is_mounted_on",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0052"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0089",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0228",
+   "predicate": "has_history_event",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0055"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0090",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0204",
+   "predicate": "requires_component",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0056"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0091",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0231",
+   "predicate": "has_component",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0062"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0092",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0232",
+   "predicate": "has_component",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0063"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0093",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0233",
+   "predicate": "has_component",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0064"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0094",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0233",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0211",
+   "predicate": "is_filled_with",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0071"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0095",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0233",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0220",
+   "predicate": "is_connected_to",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0073"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0096",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0233",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0212",
+   "predicate": "is_connected_to",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0074"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0097",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0231",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0233",
+   "predicate": "is_connected_to",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0075"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0098",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0232",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0234",
+   "predicate": "is_connected_to",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0079"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0099",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0232",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0210",
+   "predicate": "drives",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0081"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0100",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0235",
+   "predicate": "has_analogy",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0083"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0101",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0236",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k37",
+   "predicate": "is_opposed_to",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0084"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0102",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k37",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0236",
+   "predicate": "is_driven_by",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0085"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0103",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0231",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0236",
+   "predicate": "analogous_to",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0090"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0104",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0232",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k37",
+   "predicate": "analogous_to",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0091"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0105",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0211",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k38",
+   "predicate": "analogous_to",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0092"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0106",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0211",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0231",
+   "predicate": "rotates_with",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0094"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0107",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0231",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0233",
+   "predicate": "is_enclosed_in",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0098"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0108",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0232",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0233",
+   "predicate": "is_enclosed_in",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0099"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0109",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0209",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0231",
+   "predicate": "applies_torque_to",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0102"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0110",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0231",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0211",
+   "predicate": "gives_kinetic_energy_to",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0103"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0111",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0211",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0232",
+   "predicate": "transfers_kinetic_energy_to",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0104"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0112",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0232",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0234",
+   "predicate": "drives",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0105"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0113",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0211",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0231",
+   "predicate": "rotates_with",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0107"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0114",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0211",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k39",
+   "predicate": "flows_into",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0110"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0115",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k42",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k40",
+   "predicate": "is_resultant_of",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0112"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0116",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k42",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k41",
+   "predicate": "is_resultant_of",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0113"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0117",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k42",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0232",
+   "predicate": "drives",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0114"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0118",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0232",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0231",
+   "predicate": "redirects_flow_to",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0117"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0119",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0211",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k43",
+   "predicate": "has_phenomenon",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0118"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0120",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0232",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k44",
+   "predicate": "has_component",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0120"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0121",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0231",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k44",
+   "predicate": "has_component",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0121"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0122",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0211",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0232",
+   "predicate": "flows_into",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0125"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0123",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0211",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0232",
+   "predicate": "flows_toward",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0128"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0124",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k46",
+   "predicate": "has_flow_form",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0129"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0125",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k47",
+   "predicate": "has_flow_form",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0130"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0126",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k48",
+   "predicate": "has_flow_form",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0133"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0127",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k48",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k49",
+   "predicate": "depends_on",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0134"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0128",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k46",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k45",
+   "predicate": "is_caused_by",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0136"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0129",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k46",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0232",
+   "predicate": "exerts_force_on",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0137"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0130",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k47",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k49",
+   "predicate": "occurs_only_when",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0139"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0131",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k47",
+   "predicate": "has_dominant_flow",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0142"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0132",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k51",
+   "predicate": "has_characteristic",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0144"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0133",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0205",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k52",
+   "predicate": "has_characteristic",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0145"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0134",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k51",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k53",
+   "predicate": "is_expressed_by",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0146"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0135",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k52",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k54",
+   "predicate": "is_expressed_by",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0152"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0136",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k55",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k56",
+   "predicate": "depends_on",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0165"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0137",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k55",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k50",
+   "predicate": "depends_on",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0166"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0138",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k55",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k47",
+   "predicate": "has_effect",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0171"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0139",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k47",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0232",
+   "predicate": "has_effect",
+   "claim_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s1:0172"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e1",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 54,
+   "printed_page_label": null,
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:54 + page image p0054_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "模块引言段：自动变速器不设离合器，发动机与变速器之间的液力传动装置承担着离合器的角色",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e2",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 54,
+   "printed_page_label": null,
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:54 + page image p0054_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "演变顺序行：四种液力传动装置依次用箭头相连，由液力耦合器一路发展到带锁止离合器的综合式液力变矩器；该句跨页未完",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e1",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 55,
+   "printed_page_label": "47",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:55 + page image p0055_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "承接上页的演变说明（现代汽车采用带锁止离合器的综合式液力变矩器，几种装置逐步发展而来），以及术语约定：未加说明时本书所称液力变矩器即指该形式",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e2",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 55,
+   "printed_page_label": "47",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:55 + page image p0055_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "功能一节总述段：安装位置、平稳传力并允许滑转、以 ATF 为介质传递并增大转矩、用螺栓固定而与发动机同步，合计八项主要功能",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e3",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 55,
+   "printed_page_label": "47",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:55 + page image p0055_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "功能 1：充当自动离合器，装自动变速器的汽车因此取消膜片弹簧式离合器并减轻驾驶人劳动强度",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e4",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 55,
+   "printed_page_label": "47",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:55 + page image p0055_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "功能 2：自动无级变矩与变速——涡轮转矩随负荷自动增减，涡轮转速随之自动升降",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e5",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 55,
+   "printed_page_label": "47",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:55 + page image p0055_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "功能 3：充当飞轮——充满油液的变矩器转动质量大，配自动变速器的发动机飞轮较小",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e6",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 55,
+   "printed_page_label": "47",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:55 + page image p0055_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "功能 4：减振隔振——锁止离合器分离时主、从动件无刚性连接，靠油液阻尼吸收并隔离发动机扭振",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e7",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 55,
+   "printed_page_label": "47",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:55 + page image p0055_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "功能 5：汽车下长坡时经耦合作用把动力反传回发动机，产生发动机制动",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e8",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 55,
+   "printed_page_label": "47",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:55 + page image p0055_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "功能 6：行驶工况突变出现过载时对发动机起保护作用",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e9",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 55,
+   "printed_page_label": "47",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:55 + page image p0055_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "功能 7：经液力变矩器轮毂上的缺口（油泵驱动轴套）驱动自动变速器油泵",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e10",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 55,
+   "printed_page_label": "47",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:55 + page image p0055_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "功能 8：锁止离合器锁止时形成机械连接，提高燃油经济性",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e11",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 55,
+   "printed_page_label": "47",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:55 + page image p0055_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "发展历史第 1 条的起始部分：1905 年德国人盖尔曼·费丁格创造液力耦合器，用作蒸汽机减速器（句子跨页）",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e1",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 56,
+   "printed_page_label": "48",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:56 + page image p0056_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "发展历史第 1 条结尾及第 2–4 条：1905 年的耦合器用作船用蒸汽机减速器；1928 年耦合器由英国人 Sinclair Vickers 创造成功并实用化；1930 年 British Daimlar Car Corp 这家公司把自动变速器装车试用；1940 年导轮装在自由轮上的那种综合式液力变矩器投入批量生产",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e2",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 56,
+   "printed_page_label": "48",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:56 + page image p0056_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "课题一引言：液力耦合器的定义、早期船舶应用与克莱斯勒装车经过、与手动变速器搭配时仍需另装离合器及其优缺点、目前已在汽车上淘汰",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 56,
+   "printed_page_label": "48",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:56 + page image p0056_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "结构段前半：三个基本元件、两轮外形与叶片数、材料、约 3～4mm 的端面空隙、环状空腔、壳体充油与密封（句子跨页）",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e4",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 56,
+   "printed_page_label": "48",
+   "section_id": "c03s1",
+   "asset_id": "c03s1-F56-1",
+   "locator": "MD page:56 + page image p0056_150dpi + crop p0056_crop0_300dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "结构示意图：左右分开画出两个带辐射状叶片的圆盘状工作轮，左标涡轮、右标泵轮",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e1",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 57,
+   "printed_page_label": "49",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:57 + page image p0057_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "结构段后半：壳体接发动机飞轮；泵轮叶片连在外壳上并与发动机同转速同转向，是输入元件；涡轮经花键接输入轴，是输出元件",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e2",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 57,
+   "printed_page_label": "49",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:57 + page image p0057_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "工作原理首段：两只电扇相隔几厘米相对放置，通电的 A 把断电的 B 吹转，二者借空气传递动力",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e3",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 57,
+   "printed_page_label": "49",
+   "section_id": "c03s1",
+   "asset_id": "c03s1-F57-1",
+   "locator": "MD page:57 + page image p0057_150dpi + crop p0057_crop0_300dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "风扇耦合原理图：左为简图、右为立体图，都画出通电的电扇 A、未插电源的电扇 B，以及由 A 指向 B 的气流箭头",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e4",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 57,
+   "printed_page_label": "49",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:57 + page image p0057_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "空气密度小、不能有效传力；改用 ATF 后效率更高；泵轮、涡轮、油液分别对应电扇 A、电扇 B、空气，且泵轮与涡轮距离非常近",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e5",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 57,
+   "printed_page_label": "49",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:57 + page image p0057_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "发动机运转、变速器挂某一档时，壳体内油液随泵轮旋转并绕泵轮轴线作圆周运动，在离心力下由内缘向外缘流动，外缘压力较高、内缘压力较低",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e6",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 57,
+   "printed_page_label": "49",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:57 + page image p0057_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "油液由泵轮外缘冲到涡轮外缘、再沿涡轮叶片流回泵轮并不断循环；泵轮使油液获得动能，油液把一部分动能传给涡轮，涡轮把部分动能转换成机械能",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e7",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 57,
+   "printed_page_label": "49",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:57 + page image p0057_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "工作过程首段：泵轮内油液同向回转，转速升高后由内缘向外缘流动，达到一定值时从外缘向外喷出",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e8",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 57,
+   "printed_page_label": "49",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:57 + page image p0057_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "工作过程第二段起始：喷出的油液进入涡轮叶片，叶片受到冲击力 Fa 与反作用力 Fb（句子跨页）",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e1",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 58,
+   "printed_page_label": "50",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:58 + page image p0058_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "工作过程第二段结尾：Fa 与 Fb 的合力 Fc 就是让涡轮与泵轮朝同一方向旋转的力",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e2",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 58,
+   "printed_page_label": "50",
+   "section_id": "c03s1",
+   "asset_id": "c03s1-F58-1",
+   "locator": "MD page:58 + page image p0058_150dpi + crop p0058_crop0_300dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "转矩传递示意图：涡轮、泵轮两组竖线之间画有流线，下方以同一起点引出 Fa、Fb、Fc 三个力矢量并连成三角形",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e3",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 58,
+   "printed_page_label": "50",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:58 + page image p0058_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "油液在涡轮叶片释放能量后由外缘流向内缘，靠涡轮的曲线表面改向后折回泵轮中心，由此进入下一个循环",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e4",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 58,
+   "printed_page_label": "50",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:58 + page image p0058_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "油液循环时产生的涡流运动会阻碍油液流动（中心尤甚），因此在涡轮和泵轮上制作导环引导两轮之间的油液，以减少内部损失、增加传动效率",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e5",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 58,
+   "printed_page_label": "50",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:58 + page image p0058_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "能量转换：泵轮把发动机的机械能转变成油液的液体动能；油液高速进入涡轮推动其转动，液体动能又变回机械能并由输入轴输出",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e6",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 58,
+   "printed_page_label": "50",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:58 + page image p0058_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "耦合器的工作取决于内部液体流动；油液有圆周流动（环流）与循环流动（涡流）两种形式，二者复合成螺旋状的旋转流动，由泵轮和涡轮的转速差决定",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e7",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 58,
+   "printed_page_label": "50",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:58 + page image p0058_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "圆周流动：方向与泵轮转动方向一致、又称环流，由泵轮叶片的圆周运动引起；油液冲到转速较低或静止的涡轮叶片上时把转动的力施加到涡轮上",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e8",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 58,
+   "printed_page_label": "50",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:58 + page image p0058_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "循环流动：油液由泵轮流向涡轮又流回泵轮，在两轮叶片槽之间形成循环油流，又称涡流；只在泵轮与涡轮存在转速差异时才发生",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e9",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 58,
+   "printed_page_label": "50",
+   "section_id": "c03s1",
+   "asset_id": "c03s1-F58-2",
+   "locator": "MD page:58 + page image p0058_150dpi + crop p0058_crop1_300dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "油液流动示意图三幅：左图标涡轮与泵轮，中间一幅为无文字的环圈轨迹，右图在一圈小环上分别标出环流与涡流",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e10",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 58,
+   "printed_page_label": "50",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:58 + page image p0058_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "两种运动同时发生：泵轮快转而涡轮负荷大、转速低时以循环流动为主；载荷被克服、涡轮转速增加时圆周流动速度增大",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e1",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 59,
+   "printed_page_label": "51",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:59 + page image p0059_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "工作特性开头一句：主要指转矩特性和效率特性",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e2",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 59,
+   "printed_page_label": "51",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:59 + page image p0059_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "转矩特性：用变矩比表示；变矩比取涡轮输出转矩与泵轮输入转矩之比",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e3",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 59,
+   "printed_page_label": "51",
+   "section_id": "c03s1",
+   "asset_id": "c03s1-F59-1",
+   "locator": "MD page:59 + page image p0059_150dpi + formula K = Mt / Mp",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "observation_summary": "变矩比表达式：K 等于 Mt 除以 Mp",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e4",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 59,
+   "printed_page_label": "51",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:59 + page image p0059_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "变矩比公式符号说明：K、Mt、Mp 各自代表的量",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e5",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 59,
+   "printed_page_label": "51",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:59 + page image p0059_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "依据动量守恒定理，泵轮传给油液的转矩与油液传给涡轮的转矩相等，故变矩比等于 1",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e6",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 59,
+   "printed_page_label": "51",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:59 + page image p0059_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "效率特性：用传动效率表示；传动效率取涡轮输出功率与泵轮输入功率之比",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e7",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 59,
+   "printed_page_label": "51",
+   "section_id": "c03s1",
+   "asset_id": "c03s1-F59-2",
+   "locator": "MD page:59 + page image p0059_150dpi + formula η",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "observation_summary": "传动效率表达式的三步写法：功率之比、转矩与转速乘积之比、转速之比，均乘以 100%",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e8",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 59,
+   "printed_page_label": "51",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:59 + page image p0059_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "效率公式符号说明：Pt、Pp、Mt、nt、Mp、np 各自代表的量",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e9",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 59,
+   "printed_page_label": "51",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:59 + page image p0059_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "发动机低速、两轮转速差大、涡轮转速趋近于 0 而泵轮转速不低于怠速时，传动效率趋近于 0",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e10",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 59,
+   "printed_page_label": "51",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:59 + page image p0059_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "发动机高速、两轮转速差小、涡轮转速趋近于泵轮转速时，传动效率趋近于 1",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e11",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 59,
+   "printed_page_label": "51",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:59 + page image p0059_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "泵轮与涡轮功率之差源于液流冲击、摩擦和发热造成的功率损失，主因是两轮相对滑动；用滑转率表达滑动程度",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e12",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 59,
+   "printed_page_label": "51",
+   "section_id": "c03s1",
+   "asset_id": "c03s1-F59-3",
+   "locator": "MD page:59 + page image p0059_150dpi + formula 滑转率",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "observation_summary": "滑转率表达式：泵轮转速减涡轮转速之差再除以泵轮转速，乘以 100%",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e13",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 59,
+   "printed_page_label": "51",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:59 + page image p0059_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "滑转率公式符号说明：np 为泵轮转速，nt 为涡轮转速",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e14",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 59,
+   "printed_page_label": "51",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:59 + page image p0059_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "滑转率与发动机转速、涡轮负荷关系极大；一定滑转率保证油液循环流动；高转速轻负荷下速比约 90%（滑转率 10%）时效率最高，负荷增加或泵轮转速降低则效率大降；需增大输出转矩时滑转率大增、循环流动增强、涡轮转矩增大",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e15",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 59,
+   "printed_page_label": "51",
+   "section_id": "c03s1",
+   "asset_id": null,
+   "locator": "MD page:59 + page image p0059_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "段首（句子跨页未完）：液力耦合器允许停车时不脱开传动系而维持发动机怠速运转，原因从句续于下一页",
+   "reader_model": "glm-flash-user"
+  }
+ ],
+ "open_questions": [
+  "p54 学习目标/知识要点属教材体例，只登记未抽 claim；其中“液力耦合器与液力变矩器的区别”在本批页范围内没有对应正文。",
+  "p55→p56 发展历史：第 1 条称液力耦合器 1905 年由费丁格创造，第 2 条称 1928 年由 Sinclair Vickers 创造并实用化，两说的关系教程未说明。",
+  "p57 工作过程：“当泵轮的转速达到一定值时，油液从泵轮外缘向外喷出”，该“一定值”教程未给具体转速和单位。",
+  "p58 工作过程段的“涡流运动”（被描述为阻碍油液正常流动）与“四、液体流动”中的“循环流动（涡流）”是否同一概念，教程未说明。",
+  "p59 “速比约为90%（滑转率为10%）”中的“速比”在教程本部分没有定义式（已另列 MODEL_INFERENCE claim）；最高传动效率的具体数值也未给出。",
+  "p59 效率特性给出的 0 与 1 均为“趋近于”的极限表述，教程未给实测效率曲线或数据。",
+  "p59 末段“液力耦合器允许在停车时……因为在发动机低速”一句跨页，原因从句在 pdf 第 60 页（课题二，另一批次），本批只抽取了主句。",
+  "本批所有 claim 均未绑定具体车型；实体编号自 k01 起，与已完成的 c03s2t4 章存在同号实体（如“液力变矩器”“泵轮”“涡轮”），需由集成方按书级去重/对齐处理。"
+ ]
+}

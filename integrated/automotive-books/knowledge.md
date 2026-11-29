@@ -6,6 +6,358 @@ Review: `PROVISIONAL_NO_ENTITY_COLLAPSE`
 
 This is an original summary, not a reproduction of source text; scope and evidence follow each claim.
 
+- **is_used_in**: 自动变速器在发动机和变速器之间装有一套液力传动装置，发动机的动力经它送入变速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e1.  
+- **has_design_characteristic**: 教程指出，自动变速器中不设离合器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e1.  
+- **performs_function**: 这套液力传动装置在自动变速器上所起的作用，等同于手动变速器里的离合器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e1.  
+- **has_component**: 在手动变速器上，发动机的动力经离合器送入变速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e1.  
+- **has_variant**: 液力耦合器是教程所列液力传动装置中的一种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e2, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e1.  
+- **has_variant**: 液力变矩器是教程所列液力传动装置中的一种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e2, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e1.  
+- **has_variant**: 综合式液力变矩器是教程所列液力传动装置中的一种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e2, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e1.  
+- **has_variant**: 带锁止离合器的综合式液力变矩器是教程所列液力传动装置中的一种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e2, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e1.  
+- **evolved_into**: 按教程给出的演变顺序，液力耦合器之后出现的是液力变矩器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e2.  
+- **evolved_into**: 演变顺序中，液力变矩器之后是综合式液力变矩器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e2.  
+- **evolved_into**: 演变顺序的最后一环是带锁止离合器的综合式液力变矩器，它排在综合式液力变矩器之后。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e2.  
+- **has_property**: 现代汽车使用的液力传动装置，就是带锁止离合器的综合式液力变矩器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e2, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e1.  
+- **has_property**: 教程说明这几种液力传动装置是逐步发展而来的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e1.  
+- **refers_to**: 术语约定：后续内容如无特殊说明，本书所说的液力变矩器都指带锁止离合器的综合式液力变矩器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e1.  
+- **has_property**: 液力变矩器是自动变速器里不可缺少的核心组成部分。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e2.  
+- **is_installed_between**: 液力变矩器布置在发动机与变速器之间。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e2.  
+- **performs_function**: 液力变矩器能够平稳地把动力传递过去。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e2.  
+- **has_design_characteristic**: 液力变矩器允许发动机与变速器之间出现一些滑转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e2.  
+- **performs_function**: 有了这种滑转，汽车停车时即使不脱开动力档，发动机也能维持运转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e2.  
+- **uses_medium**: 液力变矩器以油液（ATF）作为介质。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e2.  
+- **performs_function**: 液力变矩器借助油液把发动机传来的转矩传递出去并加以增大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e2.  
+- **is_bolted_to**: 液力变矩器用螺栓与发动机飞轮拧紧固定在一起。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e2.  
+- **is_bolted_to**: 液力变矩器也可用螺栓与发动机曲轴后端法兰拧紧固定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e2.  
+- **rotates_in_sync_with**: 由于上述固定方式，液力变矩器跟发动机同步转动，二者转速相同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e2.  
+- **has_function_set**: 教程归纳液力变矩器共有八项主要功能：自动离合器作用、自动无级变矩与变速作用、飞轮作用、减振隔振作用、发动机制动作用、过载保护作用、驱动油泵工作、实现机械连接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e2, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e3, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e4, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e5, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e6, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e7, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e8, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e9, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e10.  
+- **performs_function**: 发动机输出的动力经液力变矩器送入自动变速器的输入轴，此时它起的是离合器作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e3.  
+- **eliminates_use_of**: 装用自动变速器的汽车因此取消了传统的膜片弹簧式离合器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e3.  
+- **has_advantage**: 驾驶人的劳动强度因此大大减轻。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e3.  
+- **performs_function**: 液力变矩器能自动进行无级变矩和无级变速。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e4.  
+- **varies_with**: 汽车行驶中负荷增大或减小时，液力变矩器的涡轮转矩会随之自动增大或减小。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e4.  
+- **has_design_characteristic**: 与此同时涡轮的转速也会跟着自动降低或者升高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e4.  
+- **performs_function**: 液力变矩器内部充满 ATF 时转动质量较大，完全能像传统飞轮那样让发动机运转平稳。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e5.  
+- **has_design_characteristic**: 因此，配自动变速器的发动机其飞轮质量较小，只需满足起动发动机的要求。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e5.  
+- **has_design_characteristic**: 液力变矩器靠液力作用实现耦合传动，在锁止离合器分离时主、从动件之间没有刚性连接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e6.  
+- **performs_function**: 在这种情况下，液力变矩器能靠 ATF 的阻尼吸收并减小发动机的扭振。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e6.  
+- **performs_function**: 它还能把这种扭振隔离，不让其传向底盘传动系统，从而使发动机和底盘传动系统的使用寿命得到提高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e6.  
+- **performs_function**: 汽车下长坡时，液力变矩器的耦合作用能让动力反向传到发动机，由气缸压力对滑行产生制动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e7.  
+- **performs_function**: 当行驶工况突然变化造成过载时，液力变矩器对发动机有保护作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e8.  
+- **has_component**: 液力变矩器的轮毂上设有缺口。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e9.  
+- **has_alias**: 液力变矩器轮毂上的这个缺口又叫油泵驱动轴套。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e9.  
+- **drives**: 自动变速器油泵由液力变矩器轮毂上的缺口带动工作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e9.  
+- **performs_function**: 锁止离合器锁止时，液力变矩器可在需要时形成机械连接，把发动机动力以机械方式直接送给变速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e10.  
+- **has_advantage**: 这种机械连接带来的好处是燃油经济性提高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e10.  
+- **has_history_event**: 1905年，德国人盖尔曼·费丁格（英文名写作 Dr. Fottinger）创造出液力耦合器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e11.  
+- **has_history_event**: 这种耦合器被用作蒸汽机的减速器，装在船舶上使用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p55:e11, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e1.  
+- **has_history_event**: Sinclair Vickers（教程称其为英国人）在1928年把耦合器创造成功并推向实用化。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e1.  
+- **has_component**: 1930年在汽车上试用的那台自动变速器，其组成之一是辛普森式行星齿轮机构。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e1.  
+- **has_component**: 这台自动变速器的另一个组成件是液力耦合器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e1.  
+- **was_trialed_by**: 1930年，British Daimler Car Corp 这家公司把该自动变速器装上汽车试用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e1.  
+- **has_history_event**: 1940年，这种综合式液力变矩器开始用于汽车自动变速器，并投入批量生产。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e1.  
+- **has_component**: 这里的综合式液力变矩器，其导轮安装在自由轮上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e1.  
+- **is_mounted_on**: 该综合式液力变矩器的导轮装在自由轮上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e1.  
+- **has_definition**: 液力耦合器是一种以自动变速器油液为介质来传递动力和转矩的装置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e2.  
+- **has_history_event**: 20世纪初，液力耦合器开始用在以蒸汽机为动力的船舶上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e2.  
+- **has_history_event**: 第二次世界大战前夕，克莱斯勒公司率先把液力耦合器装到手动变速器汽车上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e2.  
+- **requires_component**: 为了在换档时让发动机与变速器彻底分离、减小齿轮冲击，液力耦合器和变速器之间还必须加设一个离合器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e2.  
+- **has_advantage**: 这种布置下使用液力耦合器的长处是汽车起步平稳、传动系冲击载荷减小。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e2.  
+- **has_disadvantage**: 短处之一是驾驶人对离合器的操纵动作并没有被完全省掉。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e2.  
+- **has_disadvantage**: 短处之二是整个传动系因此变得更重，纵向尺寸也更长。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e2.  
+- **has_disadvantage**: 此外耦合器内部有液流损失，其传动效率低于只用离合器的方案。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e2.  
+- **has_application_status**: 因此，教程称液力耦合器如今在汽车上已被淘汰。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e2.  
+- **has_component**: 泵轮是简单液力耦合器的三个基本元件之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3.  
+- **has_component**: 涡轮是简单液力耦合器的三个基本元件之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3.  
+- **has_component**: 壳体是简单液力耦合器的三个基本元件之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3.  
+- **has_structure**: 简单的液力耦合器只含三个基本元件，其中泵轮和涡轮是两个直径相同的工作轮，另一个是壳体。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3.  
+- **has_structure**: 泵轮与涡轮的外形好比一个圆环剖开的两半，各自沿直径方向布置着自中心向外辐射的叶片。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3.  
+- **has_design_characteristic**: 泵轮与涡轮的叶片数通常做得互不相同，为的是避免液流脉动周期性地冲击工作轮而引起振动，让耦合器工作得更平稳。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3.  
+- **has_design_characteristic**: 泵轮和涡轮大多用铝铸造，也有采用冲压、焊接工艺制造的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3.  
+- **has_design_characteristic**: 两个工作轮装合后，彼此相对的端面之间留有约3～4mm的空隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3.  
+- **has_structure**: 两轮的内腔合在一起，构成圆形或者椭圆形的环状空腔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3.  
+- **is_filled_with**: 液力耦合器的壳体内充满自动变速器油液。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3.  
+- **has_design_characteristic**: 壳体只有后端与油泵相连，其余部分均处于密封状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3.  
+- **is_connected_to**: 液力耦合器壳体的后端与油泵相连接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3.  
+- **is_connected_to**: 液力耦合器的壳体与发动机飞轮连接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e3, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e1.  
+- **is_connected_to**: 泵轮的叶片直接连在耦合器的外壳上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e1.  
+- **has_design_characteristic**: 泵轮的转速和转向都与发动机一致。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e1.  
+- **has_name_origin**: 由于泵轮的功用如同油泵，故得名泵轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e1.  
+- **has_role**: 泵轮是液力耦合器的输入元件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e1.  
+- **is_connected_to**: 位于壳体内的涡轮，其中心部分经花键与变速器的输入轴相连。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e1.  
+- **has_role**: 涡轮是液力耦合器的输出元件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e1.  
+- **drives**: 涡轮一旦转动，就把动力输入到变速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e1.  
+- **illustrated_by**: 图3-1把液力耦合器的两个工作轮分开画出：左边一件标注涡轮，右边一件标注泵轮，两件中心都可见由中心向外辐射的叶片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p56:e4.  
+- **has_analogy**: 教程用两只电扇来解释液力耦合器的工作原理。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e2.  
+- **is_opposed_to**: 电扇 A 与电扇 B 相对安放，两者之间隔着几厘米的距离。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e2.  
+- **is_driven_by**: 接通电扇 A 的电源后，电源断开的电扇 B 被 A 吹出的空气推动叶片而旋转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e2.  
+- **realizes_mechanism**: 两只电扇借助空气完成了动力传递。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e2.  
+- **illustrated_by**: 风扇耦合原理图分左右两幅，都画有通电的电扇 A 和未插电源的电扇 B，箭头表示 A 吹出的气流射向 B。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e3.  
+- **has_limitation**: 实际上空气密度小，靠空气不可能有效地传递动力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e4.  
+- **has_design_characteristic**: 改用自动变速器油液作传力介质后，液力耦合器的动力传递效率更高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e4.  
+- **analogous_to**: 在电扇类比中，泵轮扮演电扇 A 的角色。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e4.  
+- **analogous_to**: 在电扇类比中，涡轮扮演电扇 B 的角色。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e4.  
+- **analogous_to**: 在电扇类比中，自动变速器油液相当于空气。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e4.  
+- **has_design_characteristic**: 泵轮与涡轮彼此间的距离非常近。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e4.  
+- **rotates_with**: 发动机运转而变速器挂在某一档时，因耦合器与飞轮相连，壳体内的自动变速器油液被泵轮带着一同旋转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e5.  
+- **has_motion**: 这时的液体绕着泵轮轴线作圆周运动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e5.  
+- **has_motion**: 液体同时在离心力作用下沿泵轮叶片由内缘流向外缘。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e5.  
+- **has_pressure_distribution**: 此时外缘压力较高，内缘压力较低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e5.  
+- **is_enclosed_in**: 泵轮和涡轮封闭在同一个壳体内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e6.  
+- **is_enclosed_in**: 涡轮和泵轮封闭在同一个壳体内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e6.  
+- **has_flow_path**: 被甩到泵轮外缘的油液冲向涡轮外缘，再沿涡轮叶片流向涡轮内缘并返回泵轮，随后又被泵轮甩到外缘。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e6.  
+- **has_flow_path**: 油液就这样先从泵轮流到涡轮，再折回泵轮，在泵轮和涡轮的叶片槽之间不断循环。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e6.  
+- **applies_torque_to**: 在循环过程中，发动机把旋转力矩施加给泵轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e6.  
+- **gives_kinetic_energy_to**: 泵轮随即让原本静止的自动变速器油液获得动能。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e6.  
+- **transfers_kinetic_energy_to**: 油液冲击涡轮叶片时，把自己的一部分动能交给涡轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e6.  
+- **drives**: 涡轮被推动后带动自动变速器输入轴转动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e6.  
+- **converts_energy**: 涡轮承担的任务，是把自动变速器油液的一部分动能转化成机械能。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e6.  
+- **rotates_with**: 发动机驱动耦合器转动时，泵轮里的油液按与泵轮相同的方向回转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e7.  
+- **has_motion**: 泵轮转速升高时，离心力驱使油液沿泵轮叶片由内缘流向外缘。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e7.  
+- **has_motion**: 泵轮转速升到一定值后，油液便从泵轮外缘向外喷出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e7.  
+- **flows_into**: 从泵轮喷出的油液随即进入涡轮叶片。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e8.  
+- **is_subject_to_force**: 涡轮叶片一面受到油液的冲击力 Fa，一面受到反作用力 Fb。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e8.  
+- **is_resultant_of**: Fc 是冲击力 Fa 与反作用力 Fb 合成的合力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e8, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e1.  
+- **is_resultant_of**: 反作用力 Fb 与冲击力 Fa 合成合力 Fc。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e8, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e1.  
+- **drives**: 这个合力 Fc 便是让涡轮朝泵轮相同转向旋转的推动力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p57:e8, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e1.  
+- **illustrated_by**: 转矩传递示意图在标有涡轮、泵轮的两组竖线之间画出流线，流线底部同一起点引出三个力矢量：Fa 指向左下，Fb 指向右下，Fc 竖直向下，三者的终点连成一个三角形。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e2.  
+- **has_flow_path**: 油液冲击涡轮叶片并释放能量之后，顺着涡轮叶片由外缘流向内缘。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e3.  
+- **redirects_flow_to**: 靠涡轮的曲线表面，油液被改变方向并折回泵轮的中心部位，下一个工作循环由此开始。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e3.  
+- **has_phenomenon**: 油液循环流动时会产生涡流运动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e4.  
+- **has_effect**: 这种涡流运动会妨碍油液的正常流动，在耦合器的中心部位尤其明显。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e4.  
+- **has_component**: 涡轮上制作有导环。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e4.  
+- **has_component**: 泵轮上制作有导环。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e4.  
+- **performs_function**: 导环用来引导涡轮与泵轮之间的油液，让油液尽量通畅地流动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e4.  
+- **has_effect**: 导环的效果是内部损失减少，传动效率提高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e4.  
+- **converts_energy**: 泵轮一转动，发动机的机械能就被转换成油液的液体动能。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e5.  
+- **flows_into**: 油液高速进入涡轮并推动涡轮转动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e5.  
+- **converts_energy**: 液体动能又变回机械能，经自动变速器的输入轴输出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e5.  
+- **has_design_characteristic**: 液力耦合器的工作状况完全由其内部液体的流动决定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e6.  
+- **flows_toward**: 发动机带动泵轮时，泵轮叶片内的油液受离心力作用沿叶片外缘喷出，射向涡轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e6.  
+- **has_flow_form**: 圆周流动（又称环流）是液力耦合器内部油液的流动形式之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e6, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e7.  
+- **has_flow_form**: 循环流动（又称涡流）是液力耦合器内部油液两种流动形式中的另一种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e6, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e8.  
+- **has_alias**: 圆周流动的别名叫环流。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e6, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e7.  
+- **has_alias**: 循环流动又称涡流。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e6, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e8.  
+- **has_flow_form**: 上述两种流动形式相互复合，形成螺旋状的旋转流动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e6.  
+- **depends_on**: 泵轮与涡轮二者转速差的大小，决定着这种螺旋状旋转流动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e6.  
+- **has_direction**: 圆周流动的方向跟泵轮转向一致。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e7.  
+- **is_caused_by**: 泵轮叶片作圆周运动并推动油液，由此引起圆周流动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e7.  
+- **exerts_force_on**: 遇到转速较低或者静止不动的涡轮叶片时，这股油流就把转动的作用力施加给涡轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e7.  
+- **has_definition**: 所谓循环流动，是油液先从泵轮流到涡轮，再折返泵轮，在两轮叶片槽之间来回循环的油流。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e8.  
+- **occurs_only_when**: 这种循环流动只有在泵轮与涡轮转速不一致时才会出现。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e8.  
+- **illustrated_by**: 油液流动示意图由三幅小图组成：左图标出涡轮和泵轮，中间一幅是没有任何文字标注的环圈轨迹，右图在一圈小环上分别标注环流与涡流。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e9.  
+- **has_design_characteristic**: 液力耦合器内部油液的这两种运动是同时发生的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e10.  
+- **has_dominant_flow**: 泵轮转得快而涡轮因负荷较大转速下降时，耦合器里的油液便以循环流动占主导。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e10.  
+- **has_behavior**: 载荷一旦被克服、涡轮转速上升，工作油液的圆周流动速度随之增大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p58:e10.  
+- **has_characteristic**: 转矩特性是液力耦合器工作特性的主要内容之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e1.  
+- **has_characteristic**: 效率特性是液力耦合器工作特性的另一项主要内容。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e1.  
+- **is_expressed_by**: 转矩特性用变矩比来表示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e2.  
+- **has_definition**: 变矩比定义为涡轮输出转矩除以泵轮输入转矩。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e2.  
+- **has_formula**: 变矩比的表达式为 K = Mt / Mp。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e3.  
+- **formula_symbols**: 式中符号 K 代表变矩比，Mt 代表涡轮输出转矩，Mp 代表泵轮输入转矩。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e4.  
+- **has_torque_relation**: 教程依据动量守恒定理指出，对液力耦合器而言，泵轮交给油液的转矩与油液交给涡轮的转矩相等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e5.  
+- **has_value**: 因此液力耦合器的变矩比 K = 1。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e5.  
+- **is_expressed_by**: 效率特性用传动效率来表示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e6.  
+- **has_definition**: 传动效率定义为涡轮输出功率除以泵轮输入功率。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e6.  
+- **has_formula**: 效率表达式的第一种形式为 η = Pt / Pp × 100%。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e7.  
+- **has_formula**: 效率表达式的第二种形式为 η = Mt·nt / (Mp·np) × 100%（图像中写作 Mt nt 除以 Mp np，t、p 为下标）。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e7.  
+- **has_formula**: 效率表达式的第三种形式为 η = nt / np × 100%。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e7.  
+- **formula_symbols**: 式中 Pt 代表涡轮输出功率，Pp 代表泵轮输入功率，Mt 代表涡轮输出转矩，nt 代表涡轮转速，Mp 代表泵轮输入转矩，np 代表泵轮转速。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e8.  
+- **has_behavior**: 发动机转速低时泵轮与涡轮的转速差很大：涡轮转速趋近于0，泵轮转速则大于或等于发动机怠速，这时的传动效率同样趋近于0。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e9.  
+- **has_behavior**: 发动机高速运转时两者转速差变小，涡轮转速趋近于泵轮转速，传动效率随之趋近于1。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e10.  
+- **has_power_loss_cause**: 泵轮输入功率与涡轮输出功率之间有一个差值，它来自液流冲击、摩擦和发热所造成的功率损失。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e11.  
+- **has_power_loss_cause**: 这些损失的主要根源，是泵轮与涡轮之间存在的相对滑动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e11.  
+- **used_to_express**: 滑动程度通常用滑转率来表示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e11.  
+- **has_formula**: 滑转率的表达式为 (np − nt) / np × 100%。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e12.  
+- **formula_symbols**: 式中 np 代表泵轮转速，nt 代表涡轮转速。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e13.  
+- **depends_on**: 滑转率与发动机转速之间的关系极大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e14.  
+- **depends_on**: 滑转率与涡轮负荷之间的关系极大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e14.  
+- **has_effect**: 存在一定的滑转率，可以使油液产生足够的循环流动，涡轮从而能从泵轮处得到足够的能量。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e14.  
+- **has_optimum**: 高转速轻负荷工况下，当速比约为90%、滑转率为10% 时传动效率达到最高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e14.  
+- **has_behavior**: 但涡轮负荷增加或者泵轮转速降低时，传动效率会大幅下降。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e14.  
+- **has_behavior**: 如果需要更大的输出转矩，两轮之间的滑转率就会大幅增加。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e14.  
+- **has_effect**: 滑转率加大后，油液作循环流动的强度增加。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e14.  
+- **has_effect**: 循环流动增强，涡轮上得到的动能随之增加。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e14.  
+- **has_behavior**: 涡轮上的动能增加，因而涡轮上产生的转矩增大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e14.  
+- **performs_function**: 液力耦合器允许车辆在停车时不脱开传动系，而发动机仍能维持怠速运转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p59:e15.  
+- **has_derivation_precondition**: 效率表达式由第二种形式化到第三种形式（η = nt / np × 100%），前提是涡轮输出转矩与泵轮输入转矩相等，即 Mt = Mp；这与教程对液力耦合器给出的变矩比 K = 1 相符。  
+  Source kind: `MODEL_INFERENCE`; status: `EXTRACTED_UNCHECKED`; evidence: NONE.  
+- **has_inferred_definition**: 教程把速比约 90% 与滑转率 10% 并列，又给出滑转率 = (np − nt) / np；据此可推得速比就是涡轮转速与泵轮转速之比 nt / np，并且速比 = 1 − 滑转率。教程本身未给速比的定义式。  
+  Source kind: `MODEL_INFERENCE`; status: `EXTRACTED_UNCHECKED`; evidence: NONE.  
 - **operating_characteristic**: 在液力耦合器驱动车辆行驶的情况下，涡轮的转速总是比泵轮转速低；假如泵轮与涡轮的转速相同，那么依靠油液传递动力的过程便会停止。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0060:e04.  
 - **occurs_in**: 冲击损失发生于液力耦合器传递动力的过程中：油液回流到泵轮时因涡轮叶片的反作用，流动方向变为与泵轮转向相反；油液以多种方向回跳和散射以致流动受扰动，这种现象称为冲击损失。  
@@ -3607,6 +3959,333 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p37:e3, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p37:e4.  
 - **quality_requirement**: 第三节点题句：阀体质量保证依赖科学的检测与修复工艺及系统（培训），句子跨页未完。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p41:e5.  
+- **requires_precondition**: 作者要求相关人员接受这些工艺培训，日常操作中严格按照既定的工艺规范来做，并得到有效监督；本句开头在上一页，主语未出现在本页。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e1.  
+- **has_source_basis**: 书中说明，下文关于如何对完整阀体做翻新的工艺流程介绍，取材于国外行业的一些经验总结，定位为可供参考，面向阀体维修和翻新的技术人员。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e1.  
+- **depends_on**: 作者观点：维修阀体最关键的因素在于操作者做事是否细心认真、是否善于学习和思考，这比昂贵的设备重要得多。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e1.  
+- **is_assessed_as**: 书中先澄清一种常见误解：很多人以为要维修阀体，就必须有大量设备投入，并对油路有非常深入的知识；作者认为事实并非如此。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e1.  
+- **leads_to**: 作者认为这种认识往往把人引向两种结果：一是害怕阀体维修，靠更换阀体总成来解决问题；二是把重金投到昂贵的阀体设备上，最终收效甚微。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e1.  
+- **can_be_solved_with**: 作者称有很多阀体问题其实可以靠成本很低的小工具来解决，而能否合理使用这些工具，依靠的是人员的技术素养。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e1.  
+- **cannot_replace**: 再制造概念流行之后，不少人以为靠规范的再制造流程就能把人员因素降到最低，从而减少人为随意操作造成的质量问题；作者认为，没有好的技术人员和维修人员，既不可能设计出好的工艺规范，也不可能把已制定好的工艺规范执行好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e1.  
+- **differs_from**: 变速器后市场企业（书中包括维修企业和再制造企业）要再利用大量旧零件，作者认为其难点和技术侧重点与原厂制造新件完全不同，对人员素质的依赖比生产厂商大很多。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e1.  
+- **differs_from**: 作者特别把这一点与发动机的再制造工艺区分开：发动机再制造主要依赖机加工的水平，而变速器后市场企业对人员素质的依赖要大得多。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e1.  
+- **requires**: 作者认为，如果不对人员的技术培训加以重视，一定是事倍功半。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e1.  
+- **has_process_guidance**: 作者建议阀体从变速器上拆下来之后先别急着完全解体，因为在完全解体之前还有不少简单而实用的检测步骤可以进行。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e2.  
+- **has_inspection_item**: 完全解体之前首先可以检查的一项是阀体密封垫，见图3-16。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e2.  
+- **may_cause**: 密封垫不良会造成阀体油路之间的交叉渗漏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e2.  
+- **may_cause**: 密封垫不良会造成变速器入档滞后。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e2.  
+- **may_cause**: 密封垫不良会造成离合器损坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e2.  
+- **has_design_characteristic**: 按书中数据，美款变速器新的阀体垫厚度通常在 0.20～0.23 mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e2.  
+- **has_design_characteristic**: 在正常的阀体紧固力矩之下，新阀体垫的厚度会减小到 0.15～0.18 mm（同为美款变速器的数据）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e2.  
+- **has_defect**: 密封垫上出现任何缺陷都会带来问题：比如一个被单向锁球压出的印记，就可能使密封垫局部的厚度增大 0.2 mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e2.  
+- **has_defect**: 一个原先已经使用过的衬垫，被书中列为会造成油路交叉渗漏的密封垫缺陷之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e2.  
+- **has_defect**: 阀体隔板没有和密封垫对准也属密封垫缺陷，可能会使厚度增大 0.3 mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e2.  
+- **has_possible_cause**: 书中指出，上述这些密封垫缺陷（锁球压痕、用过的衬垫、隔板未对准）都会造成油路交叉渗漏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e2.  
+- **performs_function**: 阀体的初步检查能够提前把一些明显的故障点排除掉。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e3.  
+- **has_known_fault_site**: 书中以图3-17 中的 4L60E 阀体为例：图上显示的 3 个地方（A、B、C）就是可以最先确定的故障点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e3.  
+  Applicability: `{"transmission_code":"4L60E"}`  
+- **leads_to**: A 处的 L 形定位销没有放准确，会导致无 4 档的故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e3.  
+  Applicability: `{"transmission_code":"4L60E"}`  
+- **leads_to**: B 处的冷却阀被卡滞在关闭位置，会导致油温过高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e3.  
+  Applicability: `{"transmission_code":"4L60E"}`  
+- **leads_to**: B 处冷却阀卡在关闭位置，还会使 TCC 的表现变差。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e3.  
+  Applicability: `{"transmission_code":"4L60E"}`  
+- **may_cause**: C 处的油路板上出现冲孔印记，可能会造成油路交叉渗漏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e3.  
+  Applicability: `{"transmission_code":"4L60E"}`  
+- **has_inspection_guidance**: 作者提示，接手的阀体若已被别人修理过，问题往往反而更复杂，这时需要更多地关注一些细节地方。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e3.  
+- **tested_by**: 在油路板上观察各滑阀的边缘有没有撬痕时（见图3-18），用指甲去检查阀芯的边缘是一个常用的好办法。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e3.  
+- **has_inspection_criterion**: 书中的要求是：滑阀工作表面的边缘一定不能有撬痕。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e3.  
+- **leads_to**: 滑阀的尖锐表面一旦被破坏，将会引起滑阀卡滞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e3.  
+- **uses_tool**: 图3-19 显示了正确挑动滑阀的方法：使用一字旋具去挑动滑阀的内侧面。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e3.  
+- **prohibits_contact_with**: 挑动滑阀时绝对不要触及滑阀工作面的边缘。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e3.  
+- **illustrated_by**: 图3-16 是阀体密封垫的实物照片：深色垫片上分布着大小、形状不一的孔，图中没有标注文字和尺寸数据。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e2.  
+- **illustrated_by**: 图3-17（阀体的密封面）是 4L60E 阀体油路板的局部照片，上面用虚线圆加字母标出三处：A 在右上、C 在中部、B 在右下。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e3.  
+  Applicability: `{"transmission_code":"4L60E"}`  
+- **illustrated_by**: 图3-18 的照片显示：手指捏住一根阶梯形滑阀，用拇指指甲贴着阀芯的棱边进行检查。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e4.  
+- **illustrated_by**: 图3-19 的照片显示：一字旋具的刀头伸到阀体内滑阀的内侧面处，旁边放着弯钩状挑针和另一把旋具。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e5.  
+- **has_principle**: 阀体各油路是相互联系的，其中一些油路是从别的油路分支出来的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e1.  
+- **has_check_order**: 对具体的换档故障，要按“执行元件、分支油路、主油路”这一次序倒过来检查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e1.  
+- **diagnosed_by**: 遇到档位缺失或换档故障码时，先检查该档的动力传动图，然后根据油路图，从离合器油路开始倒着检查到相关的控制阀；作者把它比作照着地图倒推，找回故障的起点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e1.  
+- **requires_checking**: 故障现象若是换档打滑、延迟或其他换档品质方面的问题，就需要检查所有的调压油路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e1.  
+- **requires_checking**: 换档打滑、延迟或其他换档品质问题，还需要检查所有的增压油路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e1.  
+- **diagnosed_by**: 若是 TCC 锁止故障码或打滑问题，就从变矩器开始倒着往回查，一直回到主调压阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e1.  
+- **has_possible_cause**: 书中强调，从变矩器到主调压阀之间，任何一个中间环节都会导致锁止故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e1.  
+- **diagnosed_by**: 通用别克 4T65E 变速器出现换档品质问题时，依照图3-20 所示逐级往回追查，先后涉及七个部件：先查蓄能器，随后依次是蓄能器阀、转矩信号阀、EPC 电磁阀和 AFL 阀，最后是主调压阀与增压阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e1.  
+  Applicability: `{"make":"通用别克","transmission_code":"4T65E"}`  
+- **diagnosed_by**: 若是锁止故障，则从变矩器查起，先查阀体里的锁止控制阀和锁止调压阀，随后检查 AFL 阀与 EPC 电磁阀，再往下是转矩信号调节阀和增压阀，最后到主调压阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e1.  
+  Applicability: `{"make":"通用别克","transmission_code":"4T65E"}`  
+- **has_common_fault**: 另一个例子是丰田 U250E：书中的常见故障是离合器容易烧毁。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e1.  
+  Applicability: `{"make":"丰田","transmission_code":"U250E"}`  
+- **has_diagnostic_use**: 对 U250E 离合器烧毁问题的分析路径：在传动图上逐档核对 C0、C1、B1、B2、B3 的作用情况，看有没有离合器在应当工作时得不到足够供油，或在不应工作时油路里仍有油压，然后顺着离合器反查到控制它的油路；本句开头承接上页。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p44:e1.  
+  Applicability: `{"make":"丰田","transmission_code":"U250E"}`  
+- **has_failure_pattern**: 在 U250E 上，C0 与 C1 这两个离合器按书中说法属于经常烧损的部位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p44:e1.  
+  Applicability: `{"make":"丰田","transmission_code":"U250E"}`  
+- **has_possible_cause**: 其烧毁的故障根源之一，是阀体中的离合器作用控制阀（图3-21）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p44:e1.  
+  Applicability: `{"make":"丰田","transmission_code":"U250E"}`  
+- **has_design_attribute**: 这个离合器控制阀因为阀的长度较长，热车时容易发生卡滞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p44:e1.  
+  Applicability: `{"make":"丰田","transmission_code":"U250E"}`  
+- **performs_function**: 该阀的职能是一个开关阀：决定通往 C1（前进档离合器）、C0（直接档离合器）与 B1（2档制动器）油路的油液通断。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p44:e1.  
+  Applicability: `{"make":"丰田","transmission_code":"U250E"}`  
+- **leads_to**: 阀卡住时这些离合器、制动器的供油失常：换档过程中有时两个离合器没有一个进入作用状态，发动机在空档上转动，驾驶人换档时会感觉打滑和脱档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p44:e1.  
+  Applicability: `{"make":"丰田","transmission_code":"U250E"}`  
+- **leads_to**: 另一种卡滞后果是有时两个离合器同时处于作用状态，变速器同时处在两个档位上，即书中所称的“打结状态”，换档时能明显感到不顺畅。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p44:e1.  
+  Applicability: `{"make":"丰田","transmission_code":"U250E"}`  
+- **reduces_atf_flow**: 此外，阀在卡滞状态下会削减流向 C0、C1、B1 的 ATF 流量，极端时这些执行元件完全得不到流量，这正是它们反复烧毁的原因。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p44:e1.  
+  Applicability: `{"make":"丰田","transmission_code":"U250E"}`  
+- **illustrated_by**: 图3-21 为产品渲染图：一只多台阶滑阀正从标注为“U150/U250下阀板”的铝阀板孔中抽出，标注离合器作用控制阀及零件号 27741-18K，另标注弹簧与端塞，左下角是标注“工具包 F-27741-TL18”的工具包和两根杆状工具。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p44:e3.  
+  Applicability: `{"make":"丰田","transmission_code":"U250E"}`  
+- **illustrated_by**: 图3-20 是方框加箭头的油路关系图：主油压进入 AFL阀；AFL阀分出三条去向——EPC电磁阀、1-2、3-4换档电磁阀，以及沿顶部标为主油压的连线进入转矩信号调节阀；EPC电磁阀也指向转矩信号调节阀；转矩信号调节阀分出标为转矩信号的支路进入 1-2、2-3、3-4 蓄压阀框并指向换档品质，同时向下进入增压阀；增压阀经标为增压信号的箭头进入主调压阀；主调压阀分出标为调节主油压的油路，一路回到主油压管线，一路向下进入 TCC锁止作用阀/TCC锁止调压阀框，该框再指向变矩器锁止问题。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p44:e2.  
+  Applicability: `{"make":"通用别克","transmission_code":"4T65E"}`  
+- **tested_by**: 阀体彻底分解之前可用的油路测试手段，书中列举了湿气测试、真空测试、气压测试、光照与滑阀摆动等几种，并说明它们各有长短。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e1.  
+- **requires_precondition**: 书中给这些分解前测试定了一个共同前提：先把阀体洗净并彻底吹干，否则测试效果会打折扣。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e1.  
+- **has_usage_timing**: 作者纠正“测阀体就要用阀体测试仪”的想法：分解前的旧阀体一般不上测试仪，因为杂质会弄脏测试仪里的测试液；这类综合测试安排在修复完、装好电磁阀之后；修复前后各测一遍既被杂质问题挡住，也因太费时、时间成本过高而不可行，成熟的翻新厂商都只在修复并组装后测。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e1.  
+- **has_usage_limitation**: 书中的另一个提醒：一线修理工不会拿阀体测试仪去找故障点，那样既费时又对人的要求过高；他们需要的是又快又简单的手段，用来找出阀体上需要修复的磨损部位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e1.  
+- **illustrated_by**: 图3-22 是三幅圆形特写加一幅矩形照片的拼图：左为阀体上夹装湿气测试板、手指指向油路口的湿气测试；中为标注“4L60E压力调节阀”的阀孔内滑阀端部、间隙透光的特写（光照法）；右为两把旋具插入油路开口摇动滑阀、阀端插有硬币的特写，标注“插入硬币使阀移动到其工作位置”（摆动法）。两处引线标注文字均可辨认。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e2.  
+- **has_procedure**: 光照法的做法：借助高强度手电筒看目测范围内的磨损，间隙大到一定程度时，光线能穿过去而被看到；书中视之为目测范围内有效的观察手段。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e3.  
+- **has_procedure**: 摆动法的操作（图3-22 右图）：往 4L60E 主调压阀里放一枚硬币，把阀推到它的工作位置——书中特别说明滑阀停着的位置未必就是工作位置——然后用两把一字旋具插进油路开口去摇动滑阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e3.  
+  Applicability: `{"transmission_code":"4L60E"}`  
+- **detects**: 若滑阀或阀孔磨损严重，摇动时手上能感到明显的晃动；书中评价：只要阀被准确放到工作位置，这个办法虽然简单却很有效。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e3.  
+  Applicability: `{"transmission_code":"4L60E"}`  
+- **uses_tool**: 湿气测试法（图3-22 中左图）用调低了压力的压缩气，经一块简单的湿气测试板把气吹进待测油路口，该测试板的索奈克斯零件号为 SWAT-P1。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e4.  
+- **requires_precondition**: 湿气测试对气源有硬性要求：气压必须低于 30lbf/in²；同时要先往被测油路里滴少量 ATF。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e4.  
+- **detects**: 判读方式：一旦阀孔或滑阀有磨损，油路里的 ATF 很快就会被气流从相邻油路口顶出来。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e4.  
+- **has_advantage**: 书中对湿气测试法的评价是简单、有效、花钱极少，过去在国外行业里用得很普遍。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e4.  
+- **has_limitation**: 它的短板在于给不出量化结果、数据无从记录，全凭工人手上的经验；面对更精密的电控变速器精度不够用，所以这几年逐步让位给真空测试法。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e4.  
+- **has_principle**: 真空测试法的原理：拿真空泵对油路抽真空，磨损越厉害，读数掉得越低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e4.  
+- **has_advantage**: 书中认为真空法精度好、上手容易，还能留下可记录的量化数据，对一线工人来说是最实用的手段。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e4.  
+- **uses_tool**: 真空测试要配索奈克斯 VACTEST-01K 真空调试台（见图3-23），再接一台真空泵。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e4.  
+- **has_cost**: 成本方面：比湿气测试法略贵一点，可跟昂贵的阀体测试仪一比，只能算很小的投入。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e4.  
+- **requires_calibration**: 书中的硬性要求：真空测试台在投入使用前必须先做校验，没校验过的台子读数不作数。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p46:e2.  
+- **has_calibration_procedure**: 校验共六步，须结合图3-25 的指示来做：先装好台子并确认 TEST 与 CAL 两个接头之间没有接扩口软管；打开电子真空泵；调 PUMP 阀门让真空表（满量程 30inHg）停在 5inHg；用手指堵住台子侧面面板上的标定节流孔；调 BLEED 阀门把读数提到 25inHg；如此往复，直到 5inHg 与 25inHg 两个读数都能稳定达到。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p46:e2.  
+- **illustrated_by**: 图3-23 实物照片：深色块体印有 sonnax 标识与 TEST、CAL 两个接口小字，上方装一只真空表，两个滚花旋钮由箭头标注为 BLEED 与 PUMP；一条湿气测试板带压入式接头、放在标注为泡沫垫的黑色垫上；引线另标注软管、扩管口接头螺母，以及修包中不含的真空泵。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p46:e1.  
+- **illustrated_by**: 图3-24 剖面示意：真空测试板盖住阀体上被测的油路口，空气从阀体下方的开口进入（箭头标“空气”），沿标注为“测试的油路”的通道上行，再穿过测试板与软管被抽走（箭头标“空气”）；阀孔内画有带弹簧的滑阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p46:e3.  
+- **has_calibration_result**: 按上述步骤标定完成后，台子的测试结果就能做到前后一致、可以复现；正式测试时把软管从 CAL 接头拔下，插到湿气测试板的压入式接头上即可。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p47:e2.  
+- **has_selection_criterion**: 选泵看真空容量——单位时间里能抽走的空气量，书中写作最多要达到 85L/min，并称之为选泵的关键指标；容量不足的泵会让测量失准。图3-26 给出推荐泵型，性能接近的产品都可用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p47:e2.  
+- **requires_precondition**: 要把真空测试做准，先决条件仍是把阀体洗净吹干——残留在油路里的杂质和 ATF 会帮着密封漏点，读数因此失真。书中同时说明清洗吹干虽费时，却是小型修理厂能用的最好办法。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p47:e3.  
+- **has_content**: 索奈克斯的阀体改良件目录及其发布的阀体修复资料、技术通报里，都画出了常见阀体上各油路的湿气与真空测试点；被标出的油路正是最常见的失效部位，资料还写明这些部位失效后的症状与成因，以及每个检测点的真空参考标准。书中认为这类信息对维修人员参考价值很高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p47:e3.  
+- **has_reference_standard**: 真空读数的基准：表满量程 30inHg；就书中所给，多数新阀体应能抽到 20～22inHg。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p47:e3.  
+- **has_threshold**: 判断线：真空读数跌破 18inHg，油路就可能有磨损问题，需要修复或更换阀体。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p47:e3.  
+- **has_reference_standard**: 用索奈克斯修复件修过的油路，真空值按书中说法应落在 22～25inHg。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p47:e3.  
+- **has_exception**: 例外情形：个别油路构造不同，最低合格线可能只有 14 或 16inHg，具体到每个油路的数值要看索奈克斯资料的特别标注。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p47:e3.  
+- **illustrated_by**: 图3-27 照片：一只手捏着软管端头抵在阀体的油路口上；阀体上方斜放着一块带 sonnax 标识的透明板，引线标注为索奈克斯湿气测试板；板上接头标 335U，阀体上的五个油路口分别标 340U、339U、309U、302U、303U。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p47:e5.  
+  Applicability: `{"make":"大众","transmission_code":"01M/01N"}`  
+- **illustrated_by**: 图3-26 是推荐真空泵的照片：卧式旋片泵，左侧电机、右侧带提手的泵体，顶部有加油口盖等部件，底部为底座。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p47:e4.  
+- **has_design_characteristic**: 真空测试台所配真空表的满量程为 30inHg，书中在校验步骤与参考标准两处都提到这一量程。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p46:e2.  
+- **illustrated_by**: 图3-25 为左右两幅校验步骤示意，中间以波浪线分隔并标“校准步骤”：左图注“调节 PUMP 阀门直至仪表显示为 5inHg”，带圈字母 A 指测试台左侧软管、B 指接至真空电子泵的软管接头、C 指向台上的一个旋钮；右图注“调节 BLEED 阀门直至仪表显示为 25inHg”，D 注明用手指按住小孔、E 指向另一个旋钮，并有接至真空电子泵的标注。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p47:e1.  
+- **requires_operator_understanding**: 真空测试对人的要求：先弄懂测试原理，动手时清楚自己测的是哪一条油路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e1.  
+- **has_correct_practice**: 摆测试板的要领：只罩住要测的那个油路口（图3-29）；如果把旁边相邻的油路也一起罩进去，读数会偏高、不可信。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e1.  
+  Counterexamples: 图3-28：测试板把待测油路的相邻油路一并盖住的错误摆位，测得的数据是虚高的
+- **illustrated_by**: 图3-28 照片：一块长条形透明平板测试板压在阀体油路面上，覆盖范围明显不止一个油路口，引线标注“待测油路”指向板下的一处油路口。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e2.  
+- **illustrated_by**: 图3-29 照片：手指把一件小板压在阀体单个油路口上，旁边的油路露在外面未被遮住；图上没有文字标注。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e3.  
+- **allows_custom_tool**: 要测的阀体油路形状各式各样，为了方便，可以自制各种形状的测试板（图3-30）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e1.  
+- **illustrated_by**: 图3-30 照片：三块透明板料摆在浅色台面上——左侧一块带 sonnax 标识、上缘凸出一个小舌且舌上有细管接头；中间一块长方形板，上端有接头、下端有小孔；右侧一块更大的长方形板，中部有接头。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e4.  
+- **has_position_dependent_standard**: 真空标准随油路位置而变，书中以图3-31 说明：靠两边的油路要抽到 18～20inHg，中间几个位置抽到 12in 就合格（正文单位印作 in）。道理在于边上测的是油路末端的单侧间隙，中间位置的油路两头都开口、一次同时测两侧，间隙相当于加倍，所以读数天然要低一半左右。操作者须对测试原理和油路板构造有基本理解。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e1.  
+- **illustrated_by**: 图3-31 是阀体油路板照片，上面叠印五个读数标注，自左至右为 20inHg、12inHg、12inHg、18inHg、18inHg；图中没有说明这是哪款变速器的阀体。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e5.  
+- **applies_to**: 书中把气吹法的适用对象定位为大型再制造厂，用它换效率。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e6.  
+- **uses_tool**: 气吹法要配按阀体型号量身开发的测试板（图3-32）：压缩气从测试板上的接头吹进油路，气压值在压力表上读出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e6.  
+- **performs_function**: 图3-32 中的气缸作用是稳压：维修车间的气源压力本来就不稳，没有它读数会受影响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e6.  
+- **has_throughput_feature**: 对于由三四块阀板拼成的阀体，专门开发的测试板能把它们一次全部装夹固定，工人只需对着板上各接头逐条油路测过去；效率高，也便于把操作做成标准动作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e6.  
+- **supports_automation**: 在此之上还能再走一步自动化：进气切换交给设备自动完成，每条油路的测试数据自动存进电脑；数据攒上一段时间，阀板的失效规律就显出来了，厂里据此给这款阀体定出自己的固定修复菜单。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e6.  
+- **reads_unit_as**: 推理：第48页正文中“达到 12in 即可”一句的单位印刷不完整，而图3-31 对应中间位置的标注是 12inHg，故把正文 12in 理解为 12inHg。  
+  Source kind: `MODEL_INFERENCE`; status: `EXTRACTED_UNCHECKED`; evidence: NONE.  
+- **has_definition**: 修复菜单的定义（承接上页）：一张列出必须修复的部位和所需修复零件的清单；照单施工，翻新既快又有质量保证。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p49:e1.  
+- **illustrated_by**: 图3-32 黑白照片：上下两块带脚的平板测试板——上面一块布满成排压入式接头，板面中部放着一副深色垫板状零件；下面一块固定着带电磁阀的阀体，多根透明管从接头引到阀体。右上方是一只横卧的气罐，罐身 CRAFTSMAN 字样可辨；气罐前是装在调压组件上的两块压力表，另有小型调压过滤件与管路。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p49:e2.  
+  Applicability: `{"transmission_code":"09G"}`  
+- **has_advantage**: 气吹法对批量再制造的吸引力：阀体可以不洗就上板测（对比真空法必须先洗后吹干），省下大量清洗和装配工时；工人不必懂阀体或测试原理，对每个接头逐个测压、做记录即可；修不修由管理人员照数据拍板。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p49:e1.  
+- **has_limitation**: 代价在板子上：测试板必须按型号定制，还得经得住反复拆装，成本因此降不下来，只适合批量生产的场合。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p49:e1.  
+- **has_contamination_site**: 阀体里的滑阀与阀孔，尤其是同阀套配合的位置，最容易积脏；不靠特殊清洗手段，阀体不分解时这些脏东西很难清干净；有时阀套内的杂质甚至会把阀套和阀芯咬住、难以取下。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p49:e3.  
+- **tested_by**: 分解之后的最佳测试窗口：把每个阀、每个阀套都拆出来，彻底洗净完全吹干，这时做真空检测的准确度最高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p49:e3.  
+- **visually_inspectable_when**: 对带阀套的阀，磨损程度可以直接用眼看：把阀芯从阀套里抽出一点再晃一晃，间隙过大时手感非常明显（图3-33）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p49:e3.  
+- **applies_to**: 有些阀还能用垂度测试法来查磨损，书中举的是 4T60E 或 CD4E 的锁止离合器阀（图3-34）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p49:e4.  
+  Applicability: `{"transmission_code":"4T60E/CD4E"}`  
+- **has_procedure**: 垂度测试的做法：把阀倒着插回阀孔，阀孔与阀芯工作面之间的间隙会让阀往下垂；垂出多少一旦越过某个量，就说明磨损已经超限。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p49:e4.  
+- **has_threshold_basis**: 临界下垂量不是一个通用数：每种阀各有其值，取决于滑阀自身的几何尺寸，可以用相似三角形的关系算出来。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p49:e4.  
+- **uses_tool**: 总成测试的时机与对象：阀体修复之后装上电磁阀，作为一个总成放进阀体测试仪里测。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p50:e3.  
+- **has_principle**: 总成测试的原理：测试仪在车外模拟变速器的运转状态，把变速器电控单元绕开，直接驱动电磁阀和阀体；跟前述那些测试完全是两回事，每条油路都有自己的油压读数，介质用 ATF 或专用测试液，属于液压测试。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p50:e3.  
+- **has_status**: 书中的定位与现状：阀体测试仪是阀体检测的最后一道、也是最顶级的设备；国内专业厂用得很少，原因除了价格高，更在于读懂那一堆油压数据得靠技术功底较深的工程师，一般修理工玩不转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p50:e3.  
+- **has_limitation**: 设备本身的短板：市面上测试仪的阀体驱动还不成熟，碰到 6 档及以上的新型阀体，随机驱动程序很难复现实车行驶状态，测试效果和成功率都上不去；所以国外的再制造厂商都自己给特定阀体写测试程序。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p50:e3.  
+- **has_alternative_test**: 对小厂的建议：与其依赖模拟驱动，不如直接在实车上测阀体——书中认为原车总比模拟程序强；前提是厂里得承接整台变速器的维修，并且手头真有实车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p50:e3.  
+- **illustrated_by**: 图3-33 照片：阀芯从阀套里抽出一截的特写，圆筒形阀套、伸出的阀芯杆与杆上的横向销槽都清晰可见；图上没有文字标注。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p50:e1.  
+- **illustrated_by**: 图3-34 圆形特写：铝阀体阀孔里的滑阀杆端朝下伸出，一只带表盘的指针式测表从下往上把测头顶在杆端，旁边有手指扶住；表盘上品牌字样在放大裁块下可辨为 Peacock。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p50:e2.  
+- **illustrated_by**: 图3-35 照片：阀体夹装在测试设备里，测试液四处喷溅；引线标注“严重泄漏”指向其中一处喷油部位。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p50:e4.  
+- **illustrated_by**: 图3-36 是一台柜式阀体测试仪的照片：前面板印 SuperFlow 标识，顶部是敞开的槽体，右侧悬臂支架上放一台笔记本电脑，设备底下装脚轮；背景有大幅轮廓艺术字，被画框裁掉一部分。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p50:e5.  
+- **uses_tool**: 流量测试法是阀体测试仪之外一种成本低廉的选择：用索奈流量计测油路的泄漏量，尤其是查锁止或散热油路的时候。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p51:e1.  
+- **has_capability**: 索奈流量计的两种用法与精度：它精度较高，挂到车上能监测散热器的 ATF 流量（图3-37），接到阀体测试仪或总成测试台上则用来量油路的泄漏流量。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p51:e1.  
+- **complementary_to**: 流量数据与油压数据的关系：前者是后者的有力补充，而在变矩器、散热器和润滑油路这几处，看流量比看油压更要紧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p51:e1.  
+- **has_sensitivity**: 灵敏度例证：小到 CD4E 主调压阀平衡油路那种泄漏量，索奈流量计照样能测出来。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p51:e1.  
+  Applicability: `{"transmission_code":"CD4E"}`  
+- **requires_companion**: 流量测试的配套要求：单靠流量计不行——它必须接在液压测试机（例如阀体测试仪）上，同时还要配一台带示波功能的万用表或解码器；因为流量计自身那块数码显示器分辨率不够，抓不住流量的细小变化。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p51:e1.  
+- **has_connected_use**: 按正文说明，图3-38 的接法是把索奈流量计探头串进测试仪上的锁止油路，用来盯锁止或散热油路的流量变化；从这组流量数据能推断阀体锁止油路与主调压阀油路的功能状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p51:e1.  
+- **illustrated_by**: 图3-38 俯视照片：带电磁阀的阀体装在浅色测试台板上，多根透明管与黑色线缆连到阀体；引线标注“索奈流量计探头”指向左上方的圆筒形探头及其线缆，“散热器油路流量调节阀”指向右上方管路里的一只调节阀；两处标注均可辨认。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p51:e3.  
+- **illustrated_by**: 图3-37 从车内驾驶位拍摄：转向盘、仪表台与后视镜入镜，后视镜下方的垫板上挂着一只带数码显示窗的小型流量计，两根细管往下引。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p51:e2.  
+- **has_advantage**: 书中给索奈流量计的正面评价：测得准，价格也不贵。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e1.  
+- **has_limitation**: 它的软肋在探头：不耐热，油温一旦上到 90～100℃ 以上，探头就烧了。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e1.  
+- **has_usage_constraint**: 使用温度约束分两种场景：路试没问题，因为探头装在散热器回油管上，油已经被散热器降过温；上测试台就得盯住测试液的加热温度，书上的原话是“最后在常温下使用”。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e1.  
+- **has_fault_root**: 本田变速器锁止相关问题的根源，按书中分析在于阀体内的锁止油路设计。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e2.  
+  Applicability: `{"make":"本田"}`  
+- **leads_to**: 锁止油路设计问题的直接后果：变矩器或散热油路的流量上不去，也就是变矩器供油不足。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e2.  
+  Applicability: `{"make":"本田"}`  
+- **has_common_fault**: 本田变速器经常出现的一类故障：由变矩器供油不足引发变矩器锁止抖动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e2.  
+  Applicability: `{"make":"本田"}`  
+- **has_common_fault**: 同一根源的另一类常见后果：变矩器内的锁止离合器烧毁。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e2.  
+  Applicability: `{"make":"本田"}`  
+- **tested_by**: 书中给出的检测路径：拿索奈流量计监测本田变速器的散热流量并做分析，据此定位阀体内锁止油路的问题，图3-39 即为实例。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e2.  
+  Applicability: `{"make":"本田"}`  
+- **illustrated_by**: 图3-39 是一张折线图：左上角图题“本田MAXA4档和5档”，纵轴标“流量/频率”，刻度为双值标签（0.0/0、0.4/56、0.6/83、0.8/111、1.0/139、1.2/167、1.4/194、1.6/222、1.8/250、2.0/278、2.2/305、2.4/333、2.6/361，未见 0.2 档标签），右上角标“正常流量、差的流量”；横轴分六个行车阶段——热车 P 档、热车怠速、R 档与 D 档、1～3 档加速、4 档与 5 档滑行、TCC 作用、停车后再走；实线代表正常的锁止释放油路流量，虚线代表差的锁止释放油路流量。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e3.  
+  Applicability: `{"make":"本田","transmission_code":"MAXA"}`  
+- **has_flow_reference_value**: 图3-39 图内注明的两条判读基准：状态差的油路往往要等转速爬到 1500r/min 以后散热器流量才起得来；而热车怠速工况下正常流量不应低于 0.8。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e3.  
+  Applicability: `{"make":"本田"}`  
+- **has_overheat_related_symptoms**: 图3-39 图下列出的高温相关故障现象清单：锁止摩擦片失效、过热故障码为 TC740（图中原文如此）、TCC 锁止抖动，以及工作温度过高，温度区间印作 115～182℃。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e3.  
+  Applicability: `{"make":"本田"}`  
+- **remedied_by**: 图3-39 图注还给出修复效果：换上索奈克斯改良型锁止调压阀 98892-04K 之后，油温降到不超过 82℃。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e3.  
+  Applicability: `{"make":"本田","transmission_code":"MAXA"}`  
+- **can_check**: 油压表的检查清单（第四节开头）：油泵状态、主油压增压情况、压力调节阀与增压阀的工作状况，以及最低、最高主油压值，都在它的能力范围内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e4.  
+- **can_detect**: 油压表还能干两件看似超范围的事：不拆油底壳就查出滤网壳上的裂缝；判断升档冲击是不是装了非原厂摩擦片造成的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e4.  
+- **has_usage_decline**: 书中观察到的现状：油压表被很多修理人员冷落，有人工具箱里压根没有一个油压表，诊断不靠油压值，只顾一个劲换零件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e4.  
 - **part_of**: 冷却系统（冷却系）是发动机的组成系统；本书第四章研究对象为『发动机冷却系统的构造与维修』。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p37:e1.  
 - **has_component**: 冷却系统的组成包括冷却装置（知识网络『组成』分支之一）。  
@@ -3663,6 +4342,160 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p38:e8.  
 - **has_component**: 膨胀水箱属于水冷却系的主要零部件之一；教学目标中列为重点掌握的是水泵、散热器、节温器以及膨胀水箱等部件的构造和工作原理。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p37:e2.  
+- **has_lubrication_method**: 本章章首的知识网络图把润滑方式分成三类，压力润滑排在第一类。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1.  
+- **has_lubrication_method**: 本章章首的知识网络图把润滑方式分成三类，飞溅润滑是其中的第二类。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1.  
+- **has_lubrication_method**: 本章章首的知识网络图把润滑方式分成三类，定期润滑是其中的第三类。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1.  
+- **has_component**: 知识网络图在“组成”之下单列油泵一项，其下再分型式、构造和工作原理三个分支。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1.  
+- **has_component**: 在知识网络图的“组成”分支里，供给装置是与油泵、滤清装置、仪表与信号并列的四项之一。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1.  
+- **has_component**: 在知识网络图的“组成”分支里，滤清装置是与油泵、供给装置、仪表与信号并列的四项之一。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1.  
+- **has_component**: 在知识网络图的“组成”分支里，仪表与信号是与油泵、供给装置、滤清装置并列的四项之一。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1.  
+- **has_type**: 知识网络图在油泵的型式分支下只列了齿轮式和转子式两种，齿轮式机油泵是其中之一。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1.  
+- **has_type**: 知识网络图在油泵的型式分支下只列了齿轮式和转子式两种，转子式机油泵是其中之一。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1.  
+- **has_component**: 知识网络图把油底壳划归润滑系的供给装置。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1.  
+- **has_component**: 知识网络图把油管划归润滑系的供给装置。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1.  
+- **has_component**: 知识网络图把限压阀划归润滑系的供给装置。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1.  
+- **has_component**: 知识网络图把集滤器划归润滑系的滤清装置。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1.  
+- **has_component**: 知识网络图把粗滤器划归润滑系的滤清装置。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1.  
+- **has_component**: 知识网络图把细滤器划归润滑系的滤清装置。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1.  
+- **has_component**: 知识网络图把油压传感器划归润滑系的仪表与信号部分。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1.  
+- **has_component**: 知识网络图把油压报警器划归润滑系的仪表与信号部分。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1.  
+- **has_component**: 知识网络图把指示灯划归润滑系的仪表与信号部分。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1.  
+- **has_component**: 知识网络图把机油压力表划归润滑系的仪表与信号部分。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1.  
+- **has_filtration_form**: 知识网络图把机油滤清形式作为润滑系的一个独立分支，下面列了三种形式，全流过滤式是其中之一。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1.  
+- **has_filtration_form**: 知识网络图把机油滤清形式作为润滑系的一个独立分支，下面列了三种形式，分流过滤式是其中之一。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1.  
+- **has_filtration_form**: 知识网络图把机油滤清形式作为润滑系的一个独立分支，下面列了三种形式，并联过滤式是其中之一。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1.  
+- **requires_component**: 教材比较表把油泵写在压力润滑的主要机件一栏，同一栏还有油管或油道。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1.  
+- **requires_component**: 教材比较表把油管写在压力润滑的主要机件一栏，与油泵并列，并注明也可用油道。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1.  
+- **requires_component**: 教材比较表把油道写在压力润滑的主要机件一栏，与油泵并列，并注明也可用油管。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1.  
+- **lubricates**: 按教材比较表，曲轴主轴承这类部位采用压力润滑。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1.  
+- **lubricates**: 按教材比较表，连杆轴承采用压力润滑。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1.  
+- **lubricates**: 按教材比较表，凸轮轴轴承采用压力润滑。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1.  
+- **lubricates**: 按教材比较表，摇臂轴衬套采用压力润滑。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1.  
+- **lubricates**: 教材比较表把连杆小端衬套也列为压力润滑部位，但加了限定：只在部分车型上如此。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1.  
+- **has_friction_type**: 教材比较表把压力润滑部位所受的摩擦归为液体摩擦。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1.  
+- **affected_by**: 教材比较表列出的压力润滑影响因素只有一项，即系统压力。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1.  
+- **realizes_mechanism**: 教材比较表在飞溅润滑的主要机件一栏写的是“运动件飞溅”，也就是靠运动件把机油溅起来。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1.  
+- **lubricates**: 按教材比较表，气缸壁采用飞溅润滑。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1.  
+- **lubricates**: 按教材比较表，凸轮采用飞溅润滑。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1.  
+- **lubricates**: 按教材比较表，气门杆尾端采用飞溅润滑。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1.  
+- **lubricates**: 按教材比较表，气门导管采用飞溅润滑。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1.  
+- **lubricates**: 按教材比较表，挺柱采用飞溅润滑。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1.  
+- **lubricates**: 按教材比较表，推杆采用飞溅润滑。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1.  
+- **has_friction_type**: 教材比较表把飞溅润滑部位的摩擦种类写成介于液体摩擦和半干摩擦之间。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1.  
+- **affected_by**: 教材比较表列出的飞溅润滑影响因素有两项，其中一项是转速。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1.  
+- **affected_by**: 教材比较表列出的飞溅润滑影响因素有两项，其中另一项是油面高度。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1.  
+- **realizes_mechanism**: 教材比较表在定期润滑的主要机件一栏写的是人工或机械加注设备。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1.  
+- **lubricates**: 按教材比较表，水泵轴承采用定期润滑。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1.  
+- **lubricates**: 按教材比较表，变速器一轴前轴承采用定期润滑。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1.  
+- **lubricates**: 按教材比较表，十字轴万向节轴承采用定期润滑。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1.  
+- **lubricates**: 按教材比较表，发电机轴承采用定期润滑。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1.  
+- **has_friction_type**: 教材比较表把定期润滑部位的摩擦种类写成半干摩擦。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1.  
+- **affected_by**: 教材比较表列出的定期润滑影响因素有两项，其中一项是加注油量。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1.  
+- **affected_by**: 教材比较表列出的定期润滑影响因素有两项，其中另一项是加入时间间隔。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1.  
+- **has_filter_type**: 教材滤清方式表把全流过滤式对应的滤清器类型写作过滤式。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e2.  
+- **has_filtered_oil_destination**: 教材滤清方式表写明，全流过滤式滤清后的机油流向主油道。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e2.  
+- **connects_to**: 教材滤清方式表写明，全流过滤式的滤清器与主油道之间是串联关系。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e2.  
+- **has_filter_type**: 教材滤清方式表把分流过滤式对应的滤清器类型写作离心式。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e2.  
+- **has_filtered_oil_destination**: 教材滤清方式表写明，分流过滤式滤清后的机油流回油底壳。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e2.  
+- **connects_to**: 教材滤清方式表写明，分流过滤式的滤清器与主油道之间是并联关系。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e2.  
+- **uses_filter**: 并联过滤式同时设粗、细两个滤清器，教材滤清方式表注明其中的粗滤器属于过滤式。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e2.  
+- **uses_filter**: 并联过滤式同时设粗、细两个滤清器，教材滤清方式表注明其中的细滤器属于离心式。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e2.  
+- **has_filtered_oil_destination**: 在并联过滤式下，机油先经粗滤器滤清，然后进入主油道。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e2.  
+- **has_filtered_oil_destination**: 在并联过滤式下，机油经细滤器滤清后流回油底壳。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e2.  
+- **connects_to**: 在并联过滤式下，粗滤器接在主油路中的方式是串联。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e2.  
+- **connects_to**: 在并联过滤式下，细滤器接在主油路中的方式是并联。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e2.  
+- **located_at**: 教材各阀表写明，机油泵限压阀设在机油泵的出油口。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e3.  
+- **connects_to**: 教材各阀表写明，机油泵限压阀与主油道之间是并联关系。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e3.  
+- **performs_function**: 教材各阀表给出的机油泵限压阀作用是对油泵进行过载保护。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e3.  
+- **has_opening_pressure**: 教材各阀表在开启压力栏给出的机油泵限压阀开启压力是 600KPa（书中 K 大写、a 小写的印法，即 600 kPa）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e3.  
+- **located_at**: 教材各阀表写明，旁通阀装在机油滤清器上。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e3.  
+- **has_connection_with**: 教材各阀表写明，旁通阀与滤清器芯之间是并联关系。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e3.  
+- **has_opening_pressure**: 教材各阀表给出旁通阀的开启压力：滤芯内、外侧的压力差达到 150—180KPa（书中 K 大写、a 小写的印法，即 150—180 kPa）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e3.  
+- **performs_function**: 教材各阀表说明：滤清器堵塞时旁通阀打开，机油仍能进入主油道，使各部位得到正常润滑。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e3.  
+- **located_at**: 教材各阀表写明，进油限压阀安装在离心式细滤器的入口处。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e3.  
+- **has_connection_with**: 教材各阀表写明，进油限压阀与细滤器之间是串联关系。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e3.  
+- **connects_to**: 教材各阀表写明，进油限压阀（连同细滤器）与主油路之间是并联关系。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e3.  
+- **has_opening_pressure**: 教材各阀表在开启压力栏给出的进油限压阀压力值是 100KPa（书中 K 大写、a 小写的印法，即 100 kPa）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e3.  
+- **performs_function**: 教材各阀表说明：机油压力不到 100KPa 时进油限压阀关闭，为的是让具有一定流量和压力的机油用于润滑。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e3.  
+- **same_as**: 推断（书中未明说）：章首知识网络在供给装置下列出的“限压阀”，与各阀表里的“机油泵限压阀”应是同一部件；依据只是该阀与油底壳、油管同列在供给装置之下，而机油泵限压阀正是装在油泵出油口的供油侧限压阀。需人工确认。  
+  Source kind: `MODEL_INFERENCE`; status: `EXTRACTED_UNCHECKED`; evidence: NONE.  
+- **has_valve_opening_pressure_order**: 推断（书中只给出各阀数值，没有写出排序）：把各阀表的三组开启压力数值按大小排列，由低到高依次是进油限压阀 100KPa、旁通阀 150—180KPa、机油泵限压阀 600KPa；其中旁通阀的数值是滤芯内外的压差，与另两个阀的油道压力不是同一种量，这里的排序只按数值大小进行。对应第 50 页简答题第 9 题问到的排序，需人工确认。  
+  Source kind: `MODEL_INFERENCE`; status: `EXTRACTED_UNCHECKED`; evidence: NONE.  
 - **describes**: 齿轮齿条式转向系统包含转向柱（构造示意图中转向盘下方与转向齿轮相连的杆件）。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ev:p88:e2.  
 - **describes**: 齿轮齿条式转向系统包含转向齿轮，转向齿轮装于转向柱下端。  
@@ -5597,7 +6430,7 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p11:e1, book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p11:e2.  
 - **is_composed_of**: 汽车电气设备第二部分为汽车电子控制系统。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p11:e1, book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p11:e2.  
-- **has_component**: 汽车电气设备包括电源系统、起动系统、点火系统、照明与信号系统、信息显示与警报系统、辅助电气系统和配电装置等。  
+- **has_component**: 汽车电气设备由这样几部分构成：配电装置、辅助电气系统、信息显示与警报系统、照明与信号系统、点火系统、起动系统以及电源系统等。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p11:e1, book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p11:e2.  
 - **has_subsystem**: 汽车电气系统包含起动系统。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p14:e2.  
@@ -5611,7 +6444,7 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p14:e2.  
 - **has_subsystem**: 汽车电气系统包含配电装置。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p14:e2.  
-- **is_composed_of**: 电源系统主要由蓄电池、发电机和调节器组成；在汽车装备的蓄电池和发电机两个直流电源中蓄电池是辅助电源、发电机是主要电源，蓄电池与发电机并联工作，整车电器与电子设备均与两个直流电源并联连接。  
+- **is_composed_of**: 电源系统的主要组成部分是调节器、发电机和蓄电池；汽车上装有蓄电池、发电机这两个直流电源，前者是辅助电源，后者是主要电源，两者并联工作，而全车的电器和电子设备也都并联接在这两个直流电源上。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p11:e1, book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p11:e2.  
 - **is_composed_of**: 电源系统包含发电机（主要电源）。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p11:e1, book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p11:e2.  
@@ -5623,13 +6456,13 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p11:e1, book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p11:e2.  
 - **has_config_variant**: 调节器分离安装的特点与优缺点。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p11:e1, book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p11:e2.  
-- **indicates**: 图0-2 电源线路中电子调节器只调节发电机输出电压一项功能，并采用电流表指示蓄电池的充放电状态；电流表安装在组合仪表盘上占用较大空间，适用于电源系统结构简单、有足够安装空间的载货汽车。  
+- **indicates**: 图0-2 所示的电源线路里，电子调节器仅有调节发电机输出电压这一项功能，蓄电池的充放电状态则靠电流表来指示；电流表装在组合仪表盘上，所占空间较大，所以这种方案适用于电源系统比较简单、安装空间足够的载货汽车。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p13:e1.  
-- **indicates**: 图0-3 电源线路中电子调节器具有调节发电机输出电压和控制充电指示灯指示蓄电池充放电状态多种功能；充电指示灯占用空间小，适用于结构紧凑的小轿车。  
+- **indicates**: 在图0-3 的电源线路里，电子调节器不只是调节发电机的输出电压，还能控制充电指示灯来反映蓄电池的充放电状态；由于充电指示灯占用的空间不大，这种方案适合结构紧凑的小轿车。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p13:e2.  
-- **integrates**: 当电子调节器安装在交流发电机上组成整体式交流发电机时，调节器一般采用多功能集成电路（IC）调节器；整体式交流发电机电源系统的显著特点是交流发电机与 IC 调节器之间无需再使用导线连接，电源系统线路大大简化、故障率大大降低；但一旦电源系统发生故障，不能就车诊断出故障发生在交流发电机还是电子调节器，需要更换整体式交流发电机才能继续行驶。  
+- **integrates**: 如果把电子调节器装到交流发电机上，构成整体式交流发电机，那么调节器一般就选用多功能的集成电路（IC）调节器；这类电源系统最明显的特点是，交流发电机和 IC 调节器之间不必再用导线相连，线路因此大为简化，故障率也明显下降；不过电源系统一旦出了故障，就无法就车判断问题出在交流发电机上还是电子调节器上，只有换掉整体式交流发电机，车辆才能继续行驶。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p13:e3.  
-- **is_composed_of**: 现代汽车普遍采用电磁控制式起动系统，主要由起动机、起动继电器和点火起动开关组成，功用是起动发动机。  
+- **is_composed_of**: 电磁控制式起动系统在现代汽车上已得到普遍应用，它的组成包括点火起动开关、起动继电器和起动机，其功用就是使发动机起动。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p13:e3.  
 - **is_composed_of**: 起动系统包含起动继电器。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p13:e3.  
@@ -5637,13 +6470,13 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p13:e3.  
 - **not_applicable_to**: 柴油机不装备点火系统的原因（压燃）。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p13:e3.  
-- **has_variant**: 按控制方式不同，汽车点火系统可分为传统点火系统、电子点火系统和微机控制点火系统三种类型；传统点火系统仅在早期生产的汽车上采用。  
+- **has_variant**: 以控制方式来划分，汽车点火系统有微机控制点火系统、电子点火系统和传统点火系统这三类；其中传统点火系统只在早期生产的汽车上使用过。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p13:e3.  
-- **has_variant**: 点火系统第二类为电子点火系统；工业发达国家 20 世纪 60 年代、国内于 80 年代开始采用；目前载货汽车普遍采用电子点火系统。  
+- **has_variant**: 点火系统的第二类是电子点火系统；工业发达国家从 20 世纪 60 年代起开始使用它，国内则始于 80 年代；目前它在载货汽车上已很普遍。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p13:e3.  
-- **has_variant**: 点火系统第三类为微机控制点火系统；小轿车已普遍采用；主要由安装在发动机上的各种传感器、发动机电控单元、点火控制器、点火线圈和火花塞等组成。  
+- **has_variant**: 点火系统的第三类是微机控制点火系统，如今小轿车上已普遍使用；它的主要组成部分包括火花塞、点火线圈、点火控制器、发动机电控单元，以及装在发动机上的各种传感器等。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p13:e3, book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p14:e2.  
-- **is_composed_of**: 电子点火系统主要由点火信号发生器、点火控制器、点火线圈和火花塞等组成。  
+- **is_composed_of**: 电子点火系统的主要构成部件是火花塞、点火线圈、点火控制器和点火信号发生器等。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p13:e3.  
 - **performs_function**: 照明与信号系统的功能与组成。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p14:e2.  
@@ -5653,7 +6486,7 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p14:e2.  
 - **is_composed_of**: 配电装置包括控制开关/保险装置/中央继电器接线盒/配电线束和连接器等。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p14:e2.  
-- **is_composed_of**: 现代汽车电子控制系统都是由传感器、电控单元和执行器三部分组成的机电一体化控制系统；控制功能和控制对象不同，采用控制部件的结构型式以及数量各不相同；目的是提高汽车的整体性能。  
+- **is_composed_of**: 现代汽车的电子控制系统是一种机电一体化控制系统，由执行器、电控单元和传感器这三部分构成；随着控制功能与控制对象的不同，所用控制部件在结构型式和数量上也各不一样；其目的在于让汽车的整体性能得到提高。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p14:e2.  
 - **has_classification**: 汽车电子控制系统两种分类法（按功能七类/按结构四类）。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p14:e2.  

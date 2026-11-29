@@ -1,0 +1,2527 @@
+{
+ "book_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1",
+ "chapter_id": "c05",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0201",
+   "label": "发动机润滑系",
+   "kind": "SYSTEM",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0202",
+   "label": "压力润滑",
+   "kind": "LUBRICATION_METHOD",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0203",
+   "label": "飞溅润滑",
+   "kind": "LUBRICATION_METHOD",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0204",
+   "label": "定期润滑",
+   "kind": "LUBRICATION_METHOD",
+   "applicability": "汽车各总成（教材未限定车型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0205",
+   "label": "机油泵",
+   "kind": "COMPONENT",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0206",
+   "label": "齿轮式机油泵",
+   "kind": "COMPONENT",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0207",
+   "label": "转子式机油泵",
+   "kind": "COMPONENT",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0208",
+   "label": "润滑系供给装置",
+   "kind": "COMPONENT_GROUP",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0209",
+   "label": "油底壳",
+   "kind": "COMPONENT",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0210",
+   "label": "油管",
+   "kind": "COMPONENT",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0211",
+   "label": "限压阀",
+   "kind": "VALVE",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0212",
+   "label": "滤清装置",
+   "kind": "COMPONENT_GROUP",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0213",
+   "label": "集滤器",
+   "kind": "COMPONENT",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0214",
+   "label": "粗滤器",
+   "kind": "COMPONENT",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0215",
+   "label": "细滤器",
+   "kind": "COMPONENT",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0216",
+   "label": "仪表与信号装置",
+   "kind": "COMPONENT_GROUP",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0217",
+   "label": "油压传感器",
+   "kind": "COMPONENT",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0218",
+   "label": "油压报警器",
+   "kind": "COMPONENT",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0219",
+   "label": "指示灯",
+   "kind": "COMPONENT",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0220",
+   "label": "机油压力表",
+   "kind": "COMPONENT",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0221",
+   "label": "全流过滤式",
+   "kind": "FILTRATION_FORM",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0222",
+   "label": "分流过滤式",
+   "kind": "FILTRATION_FORM",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0223",
+   "label": "并联过滤式",
+   "kind": "FILTRATION_FORM",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0224",
+   "label": "曲轴主轴承",
+   "kind": "COMPONENT",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k25",
+   "label": "连杆轴承",
+   "kind": "COMPONENT",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k26",
+   "label": "凸轮轴轴承",
+   "kind": "COMPONENT",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k27",
+   "label": "摇臂轴衬套",
+   "kind": "COMPONENT",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k28",
+   "label": "连杆小端衬套",
+   "kind": "COMPONENT",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k29",
+   "label": "气缸壁",
+   "kind": "COMPONENT",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k30",
+   "label": "凸轮",
+   "kind": "COMPONENT",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k31",
+   "label": "气门杆尾端",
+   "kind": "COMPONENT",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k32",
+   "label": "气门导管",
+   "kind": "COMPONENT",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k33",
+   "label": "挺柱",
+   "kind": "COMPONENT",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k34",
+   "label": "推杆",
+   "kind": "COMPONENT",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k35",
+   "label": "水泵轴承",
+   "kind": "COMPONENT",
+   "applicability": "汽车各总成（教材未限定车型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k36",
+   "label": "变速器一轴前轴承",
+   "kind": "COMPONENT",
+   "applicability": "汽车各总成（教材未限定车型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k37",
+   "label": "十字轴万向节轴承",
+   "kind": "COMPONENT",
+   "applicability": "汽车各总成（教材未限定车型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k38",
+   "label": "发电机轴承",
+   "kind": "COMPONENT",
+   "applicability": "汽车各总成（教材未限定车型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k39",
+   "label": "油道",
+   "kind": "COMPONENT",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k40",
+   "label": "液体摩擦",
+   "kind": "FRICTION_TYPE",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k41",
+   "label": "半干摩擦",
+   "kind": "FRICTION_TYPE",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k42",
+   "label": "系统压力",
+   "kind": "PARAMETER",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k43",
+   "label": "转速",
+   "kind": "PARAMETER",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k44",
+   "label": "油面高度",
+   "kind": "PARAMETER",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k45",
+   "label": "加注油量",
+   "kind": "PARAMETER",
+   "applicability": "汽车各总成（教材未限定车型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k46",
+   "label": "加入时间间隔",
+   "kind": "PARAMETER",
+   "applicability": "汽车各总成（教材未限定车型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k47",
+   "label": "主油道",
+   "kind": "COMPONENT",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k48",
+   "label": "机油泵限压阀",
+   "kind": "VALVE",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k49",
+   "label": "旁通阀",
+   "kind": "VALVE",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k50",
+   "label": "进油限压阀",
+   "kind": "VALVE",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k51",
+   "label": "离心式机油细滤器",
+   "kind": "COMPONENT",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k52",
+   "label": "机油滤清器",
+   "kind": "COMPONENT",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k53",
+   "label": "滤清器芯",
+   "kind": "COMPONENT",
+   "applicability": "发动机润滑系（教材未限定机型）"
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0001",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0201",
+   "predicate": "has_lubrication_method",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0202",
+   "value": "压力润滑",
+   "statement": "本章章首的知识网络图把润滑方式分成三类，压力润滑排在第一类。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材第五章章首“知识网络”括号树状图（仅为框架性归纳，未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "知识网络未给出压力润滑的定义和适用部位"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0002",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0201",
+   "predicate": "has_lubrication_method",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0203",
+   "value": "飞溅润滑",
+   "statement": "本章章首的知识网络图把润滑方式分成三类，飞溅润滑是其中的第二类。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材第五章章首“知识网络”括号树状图（仅为框架性归纳，未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "知识网络未给出飞溅润滑的定义和适用部位"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0003",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0201",
+   "predicate": "has_lubrication_method",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0204",
+   "value": "定期润滑",
+   "statement": "本章章首的知识网络图把润滑方式分成三类，定期润滑是其中的第三类。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材第五章章首“知识网络”括号树状图（仅为框架性归纳，未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "知识网络未给出定期润滑的定义和适用部位"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0004",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0201",
+   "predicate": "has_component",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0205",
+   "value": "机油泵",
+   "statement": "知识网络图在“组成”之下单列油泵一项，其下再分型式、构造和工作原理三个分支。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材第五章章首“知识网络”括号树状图（仅为框架性归纳，未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "知识网络未说明机油泵的具体构造"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0005",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0201",
+   "predicate": "has_component",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0208",
+   "value": "供给装置",
+   "statement": "在知识网络图的“组成”分支里，供给装置是与油泵、滤清装置、仪表与信号并列的四项之一。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材第五章章首“知识网络”括号树状图（仅为框架性归纳，未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "知识网络未说明供给装置的油路走向"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0006",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0201",
+   "predicate": "has_component",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0212",
+   "value": "滤清装置",
+   "statement": "在知识网络图的“组成”分支里，滤清装置是与油泵、供给装置、仪表与信号并列的四项之一。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材第五章章首“知识网络”括号树状图（仅为框架性归纳，未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "知识网络未说明各滤清器的过滤精度"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0007",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0201",
+   "predicate": "has_component",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0216",
+   "value": "仪表与信号",
+   "statement": "在知识网络图的“组成”分支里，仪表与信号是与油泵、供给装置、滤清装置并列的四项之一。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材第五章章首“知识网络”括号树状图（仅为框架性归纳，未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "知识网络未说明各仪表与信号装置的动作压力或报警压力"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0008",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0205",
+   "predicate": "has_type",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0206",
+   "value": "齿轮式",
+   "statement": "知识网络图在油泵的型式分支下只列了齿轮式和转子式两种，齿轮式机油泵是其中之一。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材第五章章首“知识网络”括号树状图（仅为框架性归纳，未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "知识网络未说明齿轮式机油泵的构造与工作原理"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0009",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0205",
+   "predicate": "has_type",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0207",
+   "value": "转子式",
+   "statement": "知识网络图在油泵的型式分支下只列了齿轮式和转子式两种，转子式机油泵是其中之一。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材第五章章首“知识网络”括号树状图（仅为框架性归纳，未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "知识网络未说明转子式机油泵的构造与工作原理"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0010",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0208",
+   "predicate": "has_component",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0209",
+   "value": "油底壳",
+   "statement": "知识网络图把油底壳划归润滑系的供给装置。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材第五章章首“知识网络”括号树状图（仅为框架性归纳，未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "知识网络只列条目，没有给出该部件的构造、参数或工作细节"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0011",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0208",
+   "predicate": "has_component",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0210",
+   "value": "油管",
+   "statement": "知识网络图把油管划归润滑系的供给装置。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材第五章章首“知识网络”括号树状图（仅为框架性归纳，未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "知识网络只列条目，没有给出该部件的构造、参数或工作细节"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0012",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0208",
+   "predicate": "has_component",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0211",
+   "value": "限压阀",
+   "statement": "知识网络图把限压阀划归润滑系的供给装置。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材第五章章首“知识网络”括号树状图（仅为框架性归纳，未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "知识网络中的“限压阀”未注明是否即各阀表中的“机油泵限压阀”"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0013",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0212",
+   "predicate": "has_component",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0213",
+   "value": "集滤器",
+   "statement": "知识网络图把集滤器划归润滑系的滤清装置。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材第五章章首“知识网络”括号树状图（仅为框架性归纳，未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "知识网络只列条目，没有给出该部件的构造、参数或工作细节"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0014",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0212",
+   "predicate": "has_component",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0214",
+   "value": "粗滤器",
+   "statement": "知识网络图把粗滤器划归润滑系的滤清装置。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材第五章章首“知识网络”括号树状图（仅为框架性归纳，未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "知识网络只列条目，没有给出该部件的构造、参数或工作细节"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0015",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0212",
+   "predicate": "has_component",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0215",
+   "value": "细滤器",
+   "statement": "知识网络图把细滤器划归润滑系的滤清装置。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材第五章章首“知识网络”括号树状图（仅为框架性归纳，未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "知识网络只列条目，没有给出该部件的构造、参数或工作细节"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0016",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0216",
+   "predicate": "has_component",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0217",
+   "value": "油压传感器",
+   "statement": "知识网络图把油压传感器划归润滑系的仪表与信号部分。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材第五章章首“知识网络”括号树状图（仅为框架性归纳，未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "知识网络只列条目，没有给出该部件的构造、参数或工作细节"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0017",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0216",
+   "predicate": "has_component",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0218",
+   "value": "油压报警器",
+   "statement": "知识网络图把油压报警器划归润滑系的仪表与信号部分。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材第五章章首“知识网络”括号树状图（仅为框架性归纳，未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "知识网络只列条目，没有给出该部件的构造、参数或工作细节"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0018",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0216",
+   "predicate": "has_component",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0219",
+   "value": "指示灯",
+   "statement": "知识网络图把指示灯划归润滑系的仪表与信号部分。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材第五章章首“知识网络”括号树状图（仅为框架性归纳，未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "知识网络只列条目，没有给出该部件的构造、参数或工作细节"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0019",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0216",
+   "predicate": "has_component",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0220",
+   "value": "机油压力表",
+   "statement": "知识网络图把机油压力表划归润滑系的仪表与信号部分。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材第五章章首“知识网络”括号树状图（仅为框架性归纳，未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "知识网络只列条目，没有给出该部件的构造、参数或工作细节"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0020",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0201",
+   "predicate": "has_filtration_form",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0221",
+   "value": "全流过滤式",
+   "statement": "知识网络图把机油滤清形式作为润滑系的一个独立分支，下面列了三种形式，全流过滤式是其中之一。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材第五章章首“知识网络”括号树状图（仅为框架性归纳，未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "知识网络未说明各种滤清形式的油路走向"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0021",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0201",
+   "predicate": "has_filtration_form",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0222",
+   "value": "分流过滤式",
+   "statement": "知识网络图把机油滤清形式作为润滑系的一个独立分支，下面列了三种形式，分流过滤式是其中之一。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材第五章章首“知识网络”括号树状图（仅为框架性归纳，未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "知识网络未说明各种滤清形式的油路走向"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0022",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0201",
+   "predicate": "has_filtration_form",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0223",
+   "value": "并联过滤式",
+   "statement": "知识网络图把机油滤清形式作为润滑系的一个独立分支，下面列了三种形式，并联过滤式是其中之一。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材第五章章首“知识网络”括号树状图（仅为框架性归纳，未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "知识网络未说明各种滤清形式的油路走向"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0023",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0202",
+   "predicate": "requires_component",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0205",
+   "value": "油泵",
+   "statement": "教材比较表把油泵写在压力润滑的主要机件一栏，同一栏还有油管或油道。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑方式比较表（未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "表中未给出各润滑部位的具体油压、间隙等数值"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0024",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0202",
+   "predicate": "requires_component",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0210",
+   "value": "油管",
+   "statement": "教材比较表把油管写在压力润滑的主要机件一栏，与油泵并列，并注明也可用油道。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑方式比较表（未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "表中未给出各润滑部位的具体油压、间隙等数值"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0025",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0202",
+   "predicate": "requires_component",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k39",
+   "value": "油道",
+   "statement": "教材比较表把油道写在压力润滑的主要机件一栏，与油泵并列，并注明也可用油管。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑方式比较表（未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "表中未给出各润滑部位的具体油压、间隙等数值"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0026",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0202",
+   "predicate": "lubricates",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0224",
+   "value": "曲轴主轴承",
+   "statement": "按教材比较表，曲轴主轴承这类部位采用压力润滑。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑方式比较表（未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "表中未给出各润滑部位的具体油压、间隙等数值"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0027",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0202",
+   "predicate": "lubricates",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k25",
+   "value": "连杆轴承",
+   "statement": "按教材比较表，连杆轴承采用压力润滑。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑方式比较表（未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "表中未给出各润滑部位的具体油压、间隙等数值"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0028",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0202",
+   "predicate": "lubricates",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k26",
+   "value": "凸轮轴轴承",
+   "statement": "按教材比较表，凸轮轴轴承采用压力润滑。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑方式比较表（未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "表中未给出各润滑部位的具体油压、间隙等数值"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0029",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0202",
+   "predicate": "lubricates",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k27",
+   "value": "摇臂轴衬套",
+   "statement": "按教材比较表，摇臂轴衬套采用压力润滑。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑方式比较表（未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "表中未给出各润滑部位的具体油压、间隙等数值"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0030",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0202",
+   "predicate": "lubricates",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k28",
+   "value": "连杆小端衬套",
+   "statement": "教材比较表把连杆小端衬套也列为压力润滑部位，但加了限定：只在部分车型上如此。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑方式比较表（未限定机型）",
+    "仅部分车型",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "教材未说明哪些车型的连杆小端衬套采用压力润滑、哪些车型不采用"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0031",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0202",
+   "predicate": "has_friction_type",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k40",
+   "value": "液体摩擦",
+   "statement": "教材比较表把压力润滑部位所受的摩擦归为液体摩擦。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑方式比较表（未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0032",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0202",
+   "predicate": "affected_by",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k42",
+   "value": "系统压力",
+   "statement": "教材比较表列出的压力润滑影响因素只有一项，即系统压力。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑方式比较表（未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "系统压力的正常范围及其对压力润滑影响的定量关系，表中未给出"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0033",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0203",
+   "predicate": "realizes_mechanism",
+   "object_id": null,
+   "value": "运动件飞溅（靠运动件把机油溅起）",
+   "statement": "教材比较表在飞溅润滑的主要机件一栏写的是“运动件飞溅”，也就是靠运动件把机油溅起来。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑方式比较表（未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0034",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0203",
+   "predicate": "lubricates",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k29",
+   "value": "气缸壁",
+   "statement": "按教材比较表，气缸壁采用飞溅润滑。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑方式比较表（未限定机型）",
+    "该栏列举末尾带“等”字，列举未尽",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "表中未给出各润滑部位的具体油压、间隙等数值"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0035",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0203",
+   "predicate": "lubricates",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k30",
+   "value": "凸轮",
+   "statement": "按教材比较表，凸轮采用飞溅润滑。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑方式比较表（未限定机型）",
+    "该栏列举末尾带“等”字，列举未尽",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "表中未给出各润滑部位的具体油压、间隙等数值"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0036",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0203",
+   "predicate": "lubricates",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k31",
+   "value": "气门杆尾端",
+   "statement": "按教材比较表，气门杆尾端采用飞溅润滑。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑方式比较表（未限定机型）",
+    "该栏列举末尾带“等”字，列举未尽",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "表中未给出各润滑部位的具体油压、间隙等数值"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0037",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0203",
+   "predicate": "lubricates",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k32",
+   "value": "气门导管",
+   "statement": "按教材比较表，气门导管采用飞溅润滑。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑方式比较表（未限定机型）",
+    "该栏列举末尾带“等”字，列举未尽",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "表中未给出各润滑部位的具体油压、间隙等数值"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0038",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0203",
+   "predicate": "lubricates",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k33",
+   "value": "挺柱",
+   "statement": "按教材比较表，挺柱采用飞溅润滑。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑方式比较表（未限定机型）",
+    "该栏列举末尾带“等”字，列举未尽",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "表中未给出各润滑部位的具体油压、间隙等数值"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0039",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0203",
+   "predicate": "lubricates",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k34",
+   "value": "推杆",
+   "statement": "按教材比较表，推杆采用飞溅润滑。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑方式比较表（未限定机型）",
+    "该栏列举末尾带“等”字，列举未尽",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "表中未给出各润滑部位的具体油压、间隙等数值"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0040",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0203",
+   "predicate": "has_friction_type",
+   "object_id": null,
+   "value": "液体摩擦和半干摩擦之间",
+   "statement": "教材比较表把飞溅润滑部位的摩擦种类写成介于液体摩擦和半干摩擦之间。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑方式比较表（未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0041",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0203",
+   "predicate": "affected_by",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k43",
+   "value": "转速",
+   "statement": "教材比较表列出的飞溅润滑影响因素有两项，其中一项是转速。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑方式比较表（未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "转速影响飞溅润滑的定量关系，表中未给出"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0042",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0203",
+   "predicate": "affected_by",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k44",
+   "value": "油面高度",
+   "statement": "教材比较表列出的飞溅润滑影响因素有两项，其中另一项是油面高度。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑方式比较表（未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "油面高度影响飞溅润滑的定量关系，表中未给出"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0043",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0204",
+   "predicate": "realizes_mechanism",
+   "object_id": null,
+   "value": "人工或机械加注设备加注",
+   "statement": "教材比较表在定期润滑的主要机件一栏写的是人工或机械加注设备。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑方式比较表（未限定机型）",
+    "适用对象: 汽车各总成（教材未限定车型）"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0044",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0204",
+   "predicate": "lubricates",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k35",
+   "value": "水泵轴承",
+   "statement": "按教材比较表，水泵轴承采用定期润滑。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑方式比较表（未限定机型）",
+    "适用对象: 汽车各总成（教材未限定车型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "定期润滑所用油的牌号和加注量，表中未给出"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0045",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0204",
+   "predicate": "lubricates",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k36",
+   "value": "变速器一轴前轴承",
+   "statement": "按教材比较表，变速器一轴前轴承采用定期润滑。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑方式比较表（未限定机型）",
+    "适用对象: 汽车各总成（教材未限定车型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "定期润滑所用油的牌号和加注量，表中未给出"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0046",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0204",
+   "predicate": "lubricates",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k37",
+   "value": "十字轴万向节轴承",
+   "statement": "按教材比较表，十字轴万向节轴承采用定期润滑。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑方式比较表（未限定机型）",
+    "适用对象: 汽车各总成（教材未限定车型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "定期润滑所用油的牌号和加注量，表中未给出"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0047",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0204",
+   "predicate": "lubricates",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k38",
+   "value": "发电机轴承",
+   "statement": "按教材比较表，发电机轴承采用定期润滑。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑方式比较表（未限定机型）",
+    "适用对象: 汽车各总成（教材未限定车型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "定期润滑所用油的牌号和加注量，表中未给出"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0048",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0204",
+   "predicate": "has_friction_type",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k41",
+   "value": "半干摩擦",
+   "statement": "教材比较表把定期润滑部位的摩擦种类写成半干摩擦。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑方式比较表（未限定机型）",
+    "适用对象: 汽车各总成（教材未限定车型）"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0049",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0204",
+   "predicate": "affected_by",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k45",
+   "value": "加注油量",
+   "statement": "教材比较表列出的定期润滑影响因素有两项，其中一项是加注油量。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑方式比较表（未限定机型）",
+    "适用对象: 汽车各总成（教材未限定车型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "加注油量的具体数值，表中未给出"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0050",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0204",
+   "predicate": "affected_by",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k46",
+   "value": "加入时间间隔",
+   "statement": "教材比较表列出的定期润滑影响因素有两项，其中另一项是加入时间间隔。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑方式比较表（未限定机型）",
+    "适用对象: 汽车各总成（教材未限定车型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "加入时间间隔的具体数值，表中未给出"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0051",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0221",
+   "predicate": "has_filter_type",
+   "object_id": null,
+   "value": "过滤式",
+   "statement": "教材滤清方式表把全流过滤式对应的滤清器类型写作过滤式。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”机油滤清方式表（未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "表中未给出各种滤清方式的过滤精度和滤清器更换周期"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0052",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0221",
+   "predicate": "has_filtered_oil_destination",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k47",
+   "value": "主油道",
+   "statement": "教材滤清方式表写明，全流过滤式滤清后的机油流向主油道。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”机油滤清方式表（未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "表中未给出各种滤清方式的过滤精度和滤清器更换周期"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0053",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0221",
+   "predicate": "connects_to",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k47",
+   "value": "串联",
+   "statement": "教材滤清方式表写明，全流过滤式的滤清器与主油道之间是串联关系。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”机油滤清方式表（未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "表中未给出各种滤清方式的过滤精度和滤清器更换周期"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0054",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0222",
+   "predicate": "has_filter_type",
+   "object_id": null,
+   "value": "离心式",
+   "statement": "教材滤清方式表把分流过滤式对应的滤清器类型写作离心式。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”机油滤清方式表（未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "表中未给出各种滤清方式的过滤精度和滤清器更换周期"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0055",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0222",
+   "predicate": "has_filtered_oil_destination",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0209",
+   "value": "油底壳",
+   "statement": "教材滤清方式表写明，分流过滤式滤清后的机油流回油底壳。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”机油滤清方式表（未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "表中未给出各种滤清方式的过滤精度和滤清器更换周期"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0056",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0222",
+   "predicate": "connects_to",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k47",
+   "value": "并联",
+   "statement": "教材滤清方式表写明，分流过滤式的滤清器与主油道之间是并联关系。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”机油滤清方式表（未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "表中未给出各种滤清方式的过滤精度和滤清器更换周期"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0057",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0223",
+   "predicate": "uses_filter",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0214",
+   "value": "过滤式（粗滤器）",
+   "statement": "并联过滤式同时设粗、细两个滤清器，教材滤清方式表注明其中的粗滤器属于过滤式。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”机油滤清方式表（未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "表中未给出各种滤清方式的过滤精度和滤清器更换周期"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0058",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0223",
+   "predicate": "uses_filter",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0215",
+   "value": "离心式（细滤器）",
+   "statement": "并联过滤式同时设粗、细两个滤清器，教材滤清方式表注明其中的细滤器属于离心式。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”机油滤清方式表（未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "表中未给出各种滤清方式的过滤精度和滤清器更换周期"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0059",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0214",
+   "predicate": "has_filtered_oil_destination",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k47",
+   "value": "主油道",
+   "statement": "在并联过滤式下，机油先经粗滤器滤清，然后进入主油道。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”机油滤清方式表（未限定机型）",
+    "并联过滤式",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "表中未给出各种滤清方式的过滤精度和滤清器更换周期"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0060",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0215",
+   "predicate": "has_filtered_oil_destination",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0209",
+   "value": "油底壳",
+   "statement": "在并联过滤式下，机油经细滤器滤清后流回油底壳。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”机油滤清方式表（未限定机型）",
+    "并联过滤式",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "表中未给出各种滤清方式的过滤精度和滤清器更换周期"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0061",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0214",
+   "predicate": "connects_to",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k47",
+   "value": "串联在主油路中",
+   "statement": "在并联过滤式下，粗滤器接在主油路中的方式是串联。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”机油滤清方式表（未限定机型）",
+    "并联过滤式",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "表中未给出各种滤清方式的过滤精度和滤清器更换周期"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0062",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0215",
+   "predicate": "connects_to",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k47",
+   "value": "并联在主油路中",
+   "statement": "在并联过滤式下，细滤器接在主油路中的方式是并联。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”机油滤清方式表（未限定机型）",
+    "并联过滤式",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "表中未给出各种滤清方式的过滤精度和滤清器更换周期"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0063",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k48",
+   "predicate": "located_at",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0205",
+   "value": "出油口",
+   "statement": "教材各阀表写明，机油泵限压阀设在机油泵的出油口。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑油路各阀连接关系及作用表（未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0064",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k48",
+   "predicate": "connects_to",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k47",
+   "value": "并联",
+   "statement": "教材各阀表写明，机油泵限压阀与主油道之间是并联关系。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑油路各阀连接关系及作用表（未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "限压阀与油路并联的具体接管方式，表中未画出油路简图"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0065",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k48",
+   "predicate": "performs_function",
+   "object_id": null,
+   "value": "对机油泵起过载保护",
+   "statement": "教材各阀表给出的机油泵限压阀作用是对油泵进行过载保护。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑油路各阀连接关系及作用表（未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "限压阀开启后机油的回流去向，表中未说明"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0066",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k48",
+   "predicate": "has_opening_pressure",
+   "object_id": null,
+   "value": "600KPa（书中印法，即 600 kPa）",
+   "statement": "教材各阀表在开启压力栏给出的机油泵限压阀开启压力是 600KPa（书中 K 大写、a 小写的印法，即 600 kPa）。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑油路各阀连接关系及作用表（未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "开启压力所对应的机型或油泵型号，表中未注明",
+    "书中压力单位印作 KPa（K 大写、a 小写），按法定计量单位应为 kPa",
+    "测量条件（转速、油温）表中未给出"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0067",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k49",
+   "predicate": "located_at",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k52",
+   "value": "机油滤清器上",
+   "statement": "教材各阀表写明，旁通阀装在机油滤清器上。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑油路各阀连接关系及作用表（未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0068",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k49",
+   "predicate": "has_connection_with",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k53",
+   "value": "并联",
+   "statement": "教材各阀表写明，旁通阀与滤清器芯之间是并联关系。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑油路各阀连接关系及作用表（未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0069",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k49",
+   "predicate": "has_opening_pressure",
+   "object_id": null,
+   "value": "滤芯内外压力差 150—180KPa（书中印法，即 150—180 kPa）",
+   "statement": "教材各阀表给出旁通阀的开启压力：滤芯内、外侧的压力差达到 150—180KPa（书中 K 大写、a 小写的印法，即 150—180 kPa）。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑油路各阀连接关系及作用表（未限定机型）",
+    "滤清器堵塞、进出口出现压差时",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "开启压力所对应的机型或油泵型号，表中未注明",
+    "书中压力单位印作 KPa（K 大写、a 小写），按法定计量单位应为 kPa",
+    "测量条件（转速、油温）表中未给出"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0070",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k49",
+   "predicate": "performs_function",
+   "object_id": null,
+   "value": "滤清器堵塞时开启，机油仍能进入主油道，保证各部位正常润滑",
+   "statement": "教材各阀表说明：滤清器堵塞时旁通阀打开，机油仍能进入主油道，使各部位得到正常润滑。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑油路各阀连接关系及作用表（未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "旁通阀开启后机油是否经过滤芯，表中未说明"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0071",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k50",
+   "predicate": "located_at",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k51",
+   "value": "入口",
+   "statement": "教材各阀表写明，进油限压阀安装在离心式细滤器的入口处。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑油路各阀连接关系及作用表（未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0072",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k50",
+   "predicate": "has_connection_with",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k51",
+   "value": "串联",
+   "statement": "教材各阀表写明，进油限压阀与细滤器之间是串联关系。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑油路各阀连接关系及作用表（未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0073",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k50",
+   "predicate": "connects_to",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k47",
+   "value": "并联（与主油路）",
+   "statement": "教材各阀表写明，进油限压阀（连同细滤器）与主油路之间是并联关系。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑油路各阀连接关系及作用表（未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "进油限压阀与主油路并联的具体接管方式，表中未画出油路简图"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0074",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k50",
+   "predicate": "has_opening_pressure",
+   "object_id": null,
+   "value": "100KPa（书中印法，即 100 kPa）",
+   "statement": "教材各阀表在开启压力栏给出的进油限压阀压力值是 100KPa（书中 K 大写、a 小写的印法，即 100 kPa）。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑油路各阀连接关系及作用表（未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "开启压力所对应的机型或油泵型号，表中未注明",
+    "书中压力单位印作 KPa（K 大写、a 小写），按法定计量单位应为 kPa",
+    "测量条件（转速、油温）表中未给出"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0075",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k50",
+   "predicate": "performs_function",
+   "object_id": null,
+   "value": "机油压力低于 100KPa 时关闭，保证有一定流量和压力的机油用于润滑",
+   "statement": "教材各阀表说明：机油压力不到 100KPa 时进油限压阀关闭，为的是让具有一定流量和压力的机油用于润滑。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "教材“要点点击”润滑油路各阀连接关系及作用表（未限定机型）",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "该阀在油压达到或超过 100KPa 时的开启程度与流量，表中未说明"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0076",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k48",
+   "predicate": "same_as",
+   "object_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0211",
+   "value": "限压阀",
+   "statement": "推断（书中未明说）：章首知识网络在供给装置下列出的“限压阀”，与各阀表里的“机油泵限压阀”应是同一部件；依据只是该阀与油底壳、油管同列在供给装置之下，而机油泵限压阀正是装在油泵出油口的供油侧限压阀。需人工确认。",
+   "source_kind": "MODEL_INFERENCE",
+   "evidence_ids": [],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "模型推断，非书中直接陈述",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "书中没有任何一句话把这两个名称直接对应起来，需人工核对后续正文"
+   ]
+  },
+  {
+   "id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0077",
+   "subject_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0201",
+   "predicate": "has_valve_opening_pressure_order",
+   "object_id": null,
+   "value": "由低到高：进油限压阀（100KPa）＜旁通阀（150—180KPa，滤芯内外压差）＜机油泵限压阀（600KPa）",
+   "statement": "推断（书中只给出各阀数值，没有写出排序）：把各阀表的三组开启压力数值按大小排列，由低到高依次是进油限压阀 100KPa、旁通阀 150—180KPa、机油泵限压阀 600KPa；其中旁通阀的数值是滤芯内外的压差，与另两个阀的油道压力不是同一种量，这里的排序只按数值大小进行。对应第 50 页简答题第 9 题问到的排序，需人工确认。",
+   "source_kind": "MODEL_INFERENCE",
+   "evidence_ids": [],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "模型推断：依据第 45 页表 3 的三组数值做大小比较，非书中直接陈述",
+    "适用对象: 发动机润滑系（教材未限定机型）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "旁通阀开启压力是压差，另两个阀是油道压力，三者严格意义上的可比性书中没有说明",
+    "书中没有给出各数值的测量条件（转速、油温），排序是否在所有工况下都成立无法确认"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0033",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0201",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0202",
+   "predicate": "has_lubrication_method",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0001"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0034",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0201",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0203",
+   "predicate": "has_lubrication_method",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0002"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0035",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0201",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0204",
+   "predicate": "has_lubrication_method",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0003"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0036",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0201",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0205",
+   "predicate": "has_component",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0004"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0037",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0201",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0208",
+   "predicate": "has_component",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0005"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0038",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0201",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0212",
+   "predicate": "has_component",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0006"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0039",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0201",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0216",
+   "predicate": "has_component",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0007"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0040",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0205",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0206",
+   "predicate": "has_type",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0008"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0041",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0205",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0207",
+   "predicate": "has_type",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0009"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0042",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0208",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0209",
+   "predicate": "has_component",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0010"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0043",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0208",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0210",
+   "predicate": "has_component",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0011"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0044",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0208",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0211",
+   "predicate": "has_component",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0012"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0045",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0212",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0213",
+   "predicate": "has_component",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0013"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0046",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0212",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0214",
+   "predicate": "has_component",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0014"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0047",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0212",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0215",
+   "predicate": "has_component",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0015"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0048",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0216",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0217",
+   "predicate": "has_component",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0016"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0049",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0216",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0218",
+   "predicate": "has_component",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0017"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0050",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0216",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0219",
+   "predicate": "has_component",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0018"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0051",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0216",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0220",
+   "predicate": "has_component",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0019"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0052",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0201",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0221",
+   "predicate": "has_filtration_form",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0020"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0053",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0201",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0222",
+   "predicate": "has_filtration_form",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0021"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0054",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0201",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0223",
+   "predicate": "has_filtration_form",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0022"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0055",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0202",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0205",
+   "predicate": "requires_component",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0023"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0056",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0202",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0210",
+   "predicate": "requires_component",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0024"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0057",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0202",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k39",
+   "predicate": "requires_component",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0025"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0058",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0202",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0224",
+   "predicate": "lubricates",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0026"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0059",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0202",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k25",
+   "predicate": "lubricates",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0027"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0060",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0202",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k26",
+   "predicate": "lubricates",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0028"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0061",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0202",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k27",
+   "predicate": "lubricates",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0029"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0062",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0202",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k28",
+   "predicate": "lubricates",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0030"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0063",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0202",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k40",
+   "predicate": "has_friction_type",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0031"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0064",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0202",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k42",
+   "predicate": "affected_by",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0032"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0065",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0203",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k29",
+   "predicate": "lubricates",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0034"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0066",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0203",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k30",
+   "predicate": "lubricates",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0035"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0067",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0203",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k31",
+   "predicate": "lubricates",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0036"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0068",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0203",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k32",
+   "predicate": "lubricates",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0037"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0069",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0203",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k33",
+   "predicate": "lubricates",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0038"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0070",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0203",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k34",
+   "predicate": "lubricates",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0039"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0071",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0203",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k43",
+   "predicate": "affected_by",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0041"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0072",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0203",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k44",
+   "predicate": "affected_by",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0042"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0073",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0204",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k35",
+   "predicate": "lubricates",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0044"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0074",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0204",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k36",
+   "predicate": "lubricates",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0045"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0075",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0204",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k37",
+   "predicate": "lubricates",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0046"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0076",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0204",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k38",
+   "predicate": "lubricates",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0047"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0077",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0204",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k41",
+   "predicate": "has_friction_type",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0048"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0078",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0204",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k45",
+   "predicate": "affected_by",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0049"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0079",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0204",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k46",
+   "predicate": "affected_by",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0050"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0080",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0221",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k47",
+   "predicate": "has_filtered_oil_destination",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0052"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0081",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0221",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k47",
+   "predicate": "connects_to",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0053"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0082",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0222",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0209",
+   "predicate": "has_filtered_oil_destination",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0055"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0083",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0222",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k47",
+   "predicate": "connects_to",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0056"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0084",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0223",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0214",
+   "predicate": "uses_filter",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0057"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0085",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0223",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0215",
+   "predicate": "uses_filter",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0058"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0086",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0214",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k47",
+   "predicate": "has_filtered_oil_destination",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0059"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0087",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0215",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0209",
+   "predicate": "has_filtered_oil_destination",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0060"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0088",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0214",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k47",
+   "predicate": "connects_to",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0061"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0089",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0215",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k47",
+   "predicate": "connects_to",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0062"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0090",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k48",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k0205",
+   "predicate": "located_at",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0063"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0091",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k48",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k47",
+   "predicate": "connects_to",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0064"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0092",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k49",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k52",
+   "predicate": "located_at",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0067"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0093",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k49",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k53",
+   "predicate": "has_connection_with",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0068"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0094",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k50",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k51",
+   "predicate": "located_at",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0071"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0095",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k50",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k51",
+   "predicate": "has_connection_with",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0072"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0096",
+   "from_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k50",
+   "to_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k47",
+   "predicate": "connects_to",
+   "claim_id": "claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c05:0073"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1",
+   "source_book_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1",
+   "pdf_page_index": 44,
+   "printed_page_label": "39",
+   "section_id": "c05",
+   "asset_id": "c05-F44-1",
+   "locator": "page image p0044_150dpi + p0044_crop0_300dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "第五章章首的知识网络括号树：根节点为发动机润滑系，分出作用、润滑方式、组成、机油滤清形式四个分支，各分支的末级词条均已逐一辨认。",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1",
+   "source_book_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1",
+   "pdf_page_index": 45,
+   "printed_page_label": "40",
+   "section_id": "c05",
+   "asset_id": "c05-F45-1",
+   "locator": "page image p0045_150dpi + p0045_crop0_300dpi",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "observation_summary": "三种润滑方式（压力、飞溅、定期）的横向比较表，每种方式给出主要机件、被润滑部位、摩擦种类和影响因素四项。",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e2",
+   "source_book_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1",
+   "pdf_page_index": 45,
+   "printed_page_label": "40",
+   "section_id": "c05",
+   "asset_id": "c05-F45-2",
+   "locator": "page image p0045_150dpi + p0045_crop0_300dpi",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "observation_summary": "三种机油滤清方式的对比表，列出各自所用滤清器类型、滤后机油的去向以及滤清器与主油道之间的串并联关系。",
+   "reader_model": "glm-flash-user"
+  },
+  {
+   "id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e3",
+   "source_book_id": "book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1",
+   "pdf_page_index": 45,
+   "printed_page_label": "40",
+   "section_id": "c05",
+   "asset_id": "c05-F45-3",
+   "locator": "page image p0045_150dpi + p0045_crop0_300dpi",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "observation_summary": "润滑油路中三个阀（机油泵限压阀、旁通阀、进油限压阀）的安装位置与连接关系、作用和开启压力表；压力值按书中印法为 KPa。",
+   "reader_model": "glm-flash-user"
+  }
+ ],
+ "open_questions": [
+  "第 43 页（印刷页 38）是第四章冷却系章末习题第 7–11 题的续页，页面上没有任何润滑系内容；本批只登记了该页的观察，没有据此产出 c05 的 claim，该页习题应归第四章批次处理。",
+  "压力单位：第 45 页表 3 把千帕印作“KPa”（K 大写、a 小写）。claim 的 value 保留书中印法并括注 kPa，数值未改动；是否需要在发布时统一为 kPa 请审核方决定。",
+  "第 44 页知识网络在供给装置下列出的“限压阀”与第 45 页表 3 的“机油泵限压阀”是否为同一部件，书中没有明说；已作为 MODEL_INFERENCE claim（无证据、无边）记录，待人工确认。",
+  "书内数值不一致：第 47 页判断题第 5 题写旁通阀开启压差为 0.15—0.17MPa，而第 45 页表 3 写的是 150—180KPa（即 0.15—0.18MPa），上限相差 0.01MPa。判断题在书中没有答案，本批以表 3 为准抽取，判断题里的数值没有采用；这是否属于教材印刷差错或故意设置的错误选项，需人工判断。",
+  "第 47 页判断题第 2 题写机油泵限压阀与机油泵体上的主油道串联，与第 45 页表 3 的“并联”相反；判断题没有答案，题目本身是待判断正误的陈述，本批没有抽取，表 3 的说法作为书中直接内容保留。",
+  "第 46–47 页是强化训练的填空题与名词解释题，全部只有空格或待解释的术语，书中没有给出答案；这些题目涉及的内容（机油温度范围、油压数值、机油泵组成等）在本批页段内没有对应正文，无法从本批页面得到答案，因此未抽取 claim。",
+  "第 48–49 页是判断题的后半部分与选择题，书中都没有给出答案；选择题备选项中的数值（如细滤器、粗滤器滤出杂质直径的备选值，机油与燃油消耗比的备选值）只是待选项，书中没有指明哪一项正确，本批没有把这些数值当作书给参数，也未抽取 claim。",
+  "第 50 页是简答题第 5–16 题，书中没有答案，未抽取 claim。其中第 9 题要求给三个阀的开启压力排序：书中只给数值、没有给排序结论，本批把按表 3 数值做大小比较得到的顺序作为 MODEL_INFERENCE claim（无证据、无边）记录，旁通阀的数值是压差而另两个阀是油道压力，可比性需人工确认。",
+  "本批只到第 50 页（印刷页 45）为止，该页仍是本章强化训练的简答题；第五章后续内容（下一批次）未读也未写入。本批 8 页中只有第 44 页（知识网络）和第 45 页（三个表）提供了可抽取的润滑系正文内容，机油泵构造、油路、曲轴箱通风等细节在本批页段内没有对应正文。"
+ ]
+}

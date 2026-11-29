@@ -1,0 +1,4143 @@
+{
+ "book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+ "chapter_id": "c03s3",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0201",
+   "label": "阀体",
+   "kind": "assembly",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0202",
+   "label": "阀体密封垫",
+   "kind": "component",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0204",
+   "label": "滑阀（阀芯）",
+   "kind": "component",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0206",
+   "label": "油路板",
+   "kind": "component",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0207",
+   "label": "阀体油路交叉渗漏",
+   "kind": "failure_mode",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0208",
+   "label": "入档滞后",
+   "kind": "symptom",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0209",
+   "label": "离合器损坏",
+   "kind": "failure_mode",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0210",
+   "label": "单向锁球压痕（阀体密封垫上的缺陷）",
+   "kind": "failure_mode",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0211",
+   "label": "使用过的旧衬垫（被再次使用）",
+   "kind": "failure_mode",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0212",
+   "label": "阀体隔板与密封垫未对准",
+   "kind": "failure_mode",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0213",
+   "label": "4L60E 阀体",
+   "kind": "component",
+   "applicability": {
+    "transmission_code": "4L60E"
+   }
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0214",
+   "label": "阀体的初步检查",
+   "kind": "inspection_method",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0215",
+   "label": "L 形定位销未准确放置（4L60E 阀体 A 处）",
+   "kind": "failure_mode",
+   "applicability": {
+    "transmission_code": "4L60E"
+   }
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0216",
+   "label": "无 4 档故障（4L60E）",
+   "kind": "symptom",
+   "applicability": {
+    "transmission_code": "4L60E"
+   }
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0217",
+   "label": "冷却阀卡滞于关闭位置（4L60E 阀体 B 处）",
+   "kind": "failure_mode",
+   "applicability": {
+    "transmission_code": "4L60E"
+   }
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0218",
+   "label": "油温过高（4L60E 阀体 B 处后果）",
+   "kind": "symptom",
+   "applicability": {
+    "transmission_code": "4L60E"
+   }
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0219",
+   "label": "TCC 表现差（4L60E 阀体 B 处后果）",
+   "kind": "symptom",
+   "applicability": {
+    "transmission_code": "4L60E"
+   }
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0220",
+   "label": "油路板冲孔印记（4L60E 阀体 C 处）",
+   "kind": "failure_mode",
+   "applicability": {
+    "transmission_code": "4L60E"
+   }
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0221",
+   "label": "用指甲检查滑阀（阀芯）边缘",
+   "kind": "inspection_method",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0222",
+   "label": "滑阀尖锐边缘（工作面边缘）被破坏",
+   "kind": "failure_mode",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0223",
+   "label": "滑阀卡滞",
+   "kind": "failure_mode",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0224",
+   "label": "挑动滑阀的正确方法（图3-19）",
+   "kind": "procedure",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0225",
+   "label": "一字旋具",
+   "kind": "tool",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0226",
+   "label": "油路排查的基本思路",
+   "kind": "diagnostic_method",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0227",
+   "label": "档位缺失或换档故障码",
+   "kind": "symptom",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0228",
+   "label": "换档打滑、延迟或其他换档品质问题",
+   "kind": "symptom",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0229",
+   "label": "TCC 锁止故障码或打滑问题",
+   "kind": "symptom",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0232",
+   "label": "通用别克 4T65E 变速器",
+   "kind": "transmission_model",
+   "applicability": {
+    "make": "通用别克",
+    "transmission_code": "4T65E"
+   }
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0233",
+   "label": "4T65E 换档品质问题",
+   "kind": "symptom",
+   "applicability": {
+    "make": "通用别克",
+    "transmission_code": "4T65E"
+   }
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0234",
+   "label": "4T65E 锁止故障",
+   "kind": "symptom",
+   "applicability": {
+    "make": "通用别克",
+    "transmission_code": "4T65E"
+   }
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0244",
+   "label": "丰田 U250E 变速器",
+   "kind": "transmission_model",
+   "applicability": {
+    "make": "丰田",
+    "transmission_code": "U250E"
+   }
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0245",
+   "label": "丰田 U250E 离合器容易烧毁",
+   "kind": "failure_mode",
+   "applicability": {
+    "make": "丰田",
+    "transmission_code": "U250E"
+   }
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0246",
+   "label": "U250E 的 C0、C1、B1、B2、B3 执行元件",
+   "kind": "component_group",
+   "applicability": {
+    "make": "丰田",
+    "transmission_code": "U250E"
+   }
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k50",
+   "label": "调压油路",
+   "kind": "oil_circuit",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k51",
+   "label": "增压油路",
+   "kind": "oil_circuit",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k55",
+   "label": "变矩器到主调压阀之间的中间环节（TCC 锁止故障排查）",
+   "kind": "component_group",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k56",
+   "label": "阀体维修与翻新（人员因素）",
+   "kind": "process",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k57",
+   "label": "操作人员的细心程度与学习思考能力（人员因素）",
+   "kind": "concept",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k58",
+   "label": "误区：阀体维修必须大量设备投入并深入了解油路",
+   "kind": "misconception",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k59",
+   "label": "规范化的再制造流程",
+   "kind": "concept",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k60",
+   "label": "变速器后市场企业（维修企业与再制造企业）",
+   "kind": "organization_type",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k61",
+   "label": "原厂新件制造",
+   "kind": "process",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k62",
+   "label": "发动机再制造工艺",
+   "kind": "process",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k63",
+   "label": "人员的技术培训",
+   "kind": "process",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k64",
+   "label": "阀体翻新工艺流程与工艺规范",
+   "kind": "process",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k65",
+   "label": "离合器作用控制阀（丰田 U150/U250，图3-21，索奈克斯 27741-18K）",
+   "kind": "component",
+   "applicability": {
+    "make": "丰田",
+    "transmission_code": "U250E"
+   }
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k66",
+   "label": "打结状态（两个离合器同时作用，变速器同时处两个档位）",
+   "kind": "failure_mode",
+   "applicability": {
+    "make": "丰田",
+    "transmission_code": "U250E"
+   }
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k67",
+   "label": "换档打滑与脱档感（U250E 离合器均不作用时）",
+   "kind": "symptom",
+   "applicability": {
+    "make": "丰田",
+    "transmission_code": "U250E"
+   }
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k68",
+   "label": "U250E 的 C0 与 C1 离合器",
+   "kind": "component_group",
+   "applicability": {
+    "make": "丰田",
+    "transmission_code": "U250E"
+   }
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k69",
+   "label": "湿气测试法",
+   "kind": "inspection_method",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k70",
+   "label": "真空测试法",
+   "kind": "inspection_method",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k71",
+   "label": "光照法",
+   "kind": "inspection_method",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k72",
+   "label": "滑阀摆动法",
+   "kind": "inspection_method",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k73",
+   "label": "阀体测试仪",
+   "kind": "tool",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k74",
+   "label": "湿气测试板（索奈克斯零件号 SWAT-P1）",
+   "kind": "tool",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k75",
+   "label": "真空调试台（索奈克斯零件号 VACTEST-01K）",
+   "kind": "tool",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k76",
+   "label": "真空表（真空测试台所配，满量程 30inHg）",
+   "kind": "tool",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k77",
+   "label": "真空泵（含图3-26 推荐的电子真空泵）",
+   "kind": "tool",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k78",
+   "label": "索奈克斯阀体改良件目录、修复资料与技术通报",
+   "kind": "document",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k79",
+   "label": "大众 01M/01N 阀体",
+   "kind": "transmission_model",
+   "applicability": {
+    "make": "大众",
+    "transmission_code": "01M/01N"
+   }
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k80",
+   "label": "气压测试法（气吹法）",
+   "kind": "inspection_method",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k81",
+   "label": "气压测试板（针对具体阀体型号专门开发）",
+   "kind": "tool",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k82",
+   "label": "稳压气缸（气压测试设备中）",
+   "kind": "tool",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k83",
+   "label": "自制真空测试板（各种形状）",
+   "kind": "tool",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k84",
+   "label": "修复菜单（必须修复的位置及所用修复零件的列表）",
+   "kind": "concept",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k85",
+   "label": "锁止离合器阀（4T60E 或 CD4E）",
+   "kind": "component",
+   "applicability": {
+    "transmission_code": "4T60E/CD4E"
+   }
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k86",
+   "label": "阀套",
+   "kind": "component",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k87",
+   "label": "09G 阀体",
+   "kind": "transmission_model",
+   "applicability": {
+    "transmission_code": "09G"
+   }
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k88",
+   "label": "垂度测试法",
+   "kind": "inspection_method",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k89",
+   "label": "阀体总成测试",
+   "kind": "inspection_method",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k90",
+   "label": "流量测试法",
+   "kind": "inspection_method",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k91",
+   "label": "索奈流量计",
+   "kind": "tool",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k92",
+   "label": "带示波功能的万用表或解码器",
+   "kind": "tool",
+   "applicability": null
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k93",
+   "label": "本田变速器（图3-39 图题为本田 MAXA）",
+   "kind": "transmission_model",
+   "applicability": {
+    "make": "本田"
+   }
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k94",
+   "label": "本田阀体内锁止油路设计问题",
+   "kind": "failure_mode",
+   "applicability": {
+    "make": "本田"
+   }
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k95",
+   "label": "本田变矩器锁止抖动",
+   "kind": "symptom",
+   "applicability": {
+    "make": "本田"
+   }
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k96",
+   "label": "本田变矩器锁止离合器烧毁",
+   "kind": "failure_mode",
+   "applicability": {
+    "make": "本田"
+   }
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k97",
+   "label": "索奈克斯改良型锁止调压阀 98892-04K",
+   "kind": "component",
+   "applicability": {
+    "make": "本田",
+    "transmission_code": "MAXA"
+   }
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k98",
+   "label": "油压表",
+   "kind": "tool",
+   "applicability": null
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0001",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k64",
+   "predicate": "requires_precondition",
+   "object_id": null,
+   "value": "操作人员接受这些工艺培训；日常操作严格按既定工艺规范进行并得到有效监督",
+   "statement": "作者要求相关人员接受这些工艺培训，日常操作中严格按照既定的工艺规范来做，并得到有效监督；本句开头在上一页，主语未出现在本页。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "该内容位于 pdf 第42页页首，属第二节（阀体翻新工艺流程）的收尾部分，本批按页范围登记"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "首句为跨页残句，主语在 pdf 第41页，本批未读取"
+   ]
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0002",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k64",
+   "predicate": "has_source_basis",
+   "object_id": null,
+   "value": "国外行业内的一些经验总结（作者称可供参考）",
+   "statement": "书中说明，下文关于如何对完整阀体做翻新的工艺流程介绍，取材于国外行业的一些经验总结，定位为可供参考，面向阀体维修和翻新的技术人员。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "该内容位于 pdf 第42页页首，属第二节（阀体翻新工艺流程）的收尾部分，本批按页范围登记"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0003",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k56",
+   "predicate": "depends_on",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k57",
+   "value": null,
+   "statement": "作者观点：维修阀体最关键的因素在于操作者做事是否细心认真、是否善于学习和思考，这比昂贵的设备重要得多。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "作者经验性表述",
+    "该内容位于 pdf 第42页页首，属第二节（阀体翻新工艺流程）的收尾部分，本批按页范围登记"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0004",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k58",
+   "predicate": "is_assessed_as",
+   "object_id": null,
+   "value": "作者认为这种认识并不正确",
+   "statement": "书中先澄清一种常见误解：很多人以为要维修阀体，就必须有大量设备投入，并对油路有非常深入的知识；作者认为事实并非如此。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "作者经验性表述",
+    "该内容位于 pdf 第42页页首，属第二节（阀体翻新工艺流程）的收尾部分，本批按页范围登记"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0005",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k58",
+   "predicate": "leads_to",
+   "object_id": null,
+   "value": "因惧怕阀体维修而以更换阀体总成了事；或投入重金购置昂贵的阀体设备却收效甚微",
+   "statement": "作者认为这种认识往往把人引向两种结果：一是害怕阀体维修，靠更换阀体总成来解决问题；二是把重金投到昂贵的阀体设备上，最终收效甚微。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "作者经验性表述（“往往”）",
+    "该内容位于 pdf 第42页页首，属第二节（阀体翻新工艺流程）的收尾部分，本批按页范围登记"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0006",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k56",
+   "predicate": "can_be_solved_with",
+   "object_id": null,
+   "value": "成本很低的小工具（书中未列举具体工具）",
+   "statement": "作者称有很多阀体问题其实可以靠成本很低的小工具来解决，而能否合理使用这些工具，依靠的是人员的技术素养。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "该内容位于 pdf 第42页页首，属第二节（阀体翻新工艺流程）的收尾部分，本批按页范围登记"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0007",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k59",
+   "predicate": "cannot_replace",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k57",
+   "value": null,
+   "statement": "再制造概念流行之后，不少人以为靠规范的再制造流程就能把人员因素降到最低，从而减少人为随意操作造成的质量问题；作者认为，没有好的技术人员和维修人员，既不可能设计出好的工艺规范，也不可能把已制定好的工艺规范执行好。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "作者经验性表述",
+    "该内容位于 pdf 第42页页首，属第二节（阀体翻新工艺流程）的收尾部分，本批按页范围登记"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0008",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k60",
+   "predicate": "differs_from",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k61",
+   "value": null,
+   "statement": "变速器后市场企业（书中包括维修企业和再制造企业）要再利用大量旧零件，作者认为其难点和技术侧重点与原厂制造新件完全不同，对人员素质的依赖比生产厂商大很多。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "作者经验性表述",
+    "该内容位于 pdf 第42页页首，属第二节（阀体翻新工艺流程）的收尾部分，本批按页范围登记"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0009",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k60",
+   "predicate": "differs_from",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k62",
+   "value": null,
+   "statement": "作者特别把这一点与发动机的再制造工艺区分开：发动机再制造主要依赖机加工的水平，而变速器后市场企业对人员素质的依赖要大得多。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "作者经验性表述",
+    "该内容位于 pdf 第42页页首，属第二节（阀体翻新工艺流程）的收尾部分，本批按页范围登记"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0010",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k60",
+   "predicate": "requires",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k63",
+   "value": null,
+   "statement": "作者认为，如果不对人员的技术培训加以重视，一定是事倍功半。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "作者经验性表述",
+    "该内容位于 pdf 第42页页首，属第二节（阀体翻新工艺流程）的收尾部分，本批按页范围登记"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0011",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0201",
+   "predicate": "has_process_guidance",
+   "object_id": null,
+   "value": "从变速器上拆下后不要急于完全解体",
+   "statement": "作者建议阀体从变速器上拆下来之后先别急着完全解体，因为在完全解体之前还有不少简单而实用的检测步骤可以进行。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "维修操作建议（书中做法），非 OEM 规范"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0012",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0201",
+   "predicate": "has_inspection_item",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0202",
+   "value": null,
+   "statement": "完全解体之前首先可以检查的一项是阀体密封垫，见图3-16。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0013",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0202",
+   "predicate": "may_cause",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0207",
+   "value": null,
+   "statement": "密封垫不良会造成阀体油路之间的交叉渗漏。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0014",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0202",
+   "predicate": "may_cause",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0208",
+   "value": null,
+   "statement": "密封垫不良会造成变速器入档滞后。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0015",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0202",
+   "predicate": "may_cause",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0209",
+   "value": null,
+   "statement": "密封垫不良会造成离合器损坏。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0016",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0202",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "0.20～0.23 mm",
+   "statement": "按书中数据，美款变速器新的阀体垫厚度通常在 0.20～0.23 mm。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "书中仅限定为“美款变速器”，未给出具体型号",
+    "书中一般性数值，未注明数据来源"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "具体车型或变速器型号书中未指明"
+   ]
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0017",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0202",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "0.15～0.18 mm",
+   "statement": "在正常的阀体紧固力矩之下，新阀体垫的厚度会减小到 0.15～0.18 mm（同为美款变速器的数据）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "书中仅限定为“美款变速器”，未给出具体型号",
+    "书中一般性数值，未注明数据来源"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "“正常的阀体紧固力矩”的具体数值书中未给出",
+    "具体车型或变速器型号书中未指明"
+   ]
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0018",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0202",
+   "predicate": "has_defect",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0210",
+   "value": "局部厚度可能增大 0.2 mm",
+   "statement": "密封垫上出现任何缺陷都会带来问题：比如一个被单向锁球压出的印记，就可能使密封垫局部的厚度增大 0.2 mm。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "书中用“可能”表述"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0019",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0202",
+   "predicate": "has_defect",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0211",
+   "value": null,
+   "statement": "一个原先已经使用过的衬垫，被书中列为会造成油路交叉渗漏的密封垫缺陷之一。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "括号内的 0.3 mm 增量在原文中紧跟“隔板未对准”一项，是否同样适用于“用过的衬垫”书中未明说"
+   ]
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0020",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0202",
+   "predicate": "has_defect",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0212",
+   "value": "厚度可能增大 0.3 mm",
+   "statement": "阀体隔板没有和密封垫对准也属密封垫缺陷，可能会使厚度增大 0.3 mm。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "书中用“可能”表述"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0021",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0207",
+   "predicate": "has_possible_cause",
+   "object_id": null,
+   "value": "密封垫缺陷：单向锁球压痕、使用过的旧衬垫、阀体隔板未与密封垫对准",
+   "statement": "书中指出，上述这些密封垫缺陷（锁球压痕、用过的衬垫、隔板未对准）都会造成油路交叉渗漏。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0022",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0214",
+   "predicate": "performs_function",
+   "object_id": null,
+   "value": "事先排除一些明显的故障点",
+   "statement": "阀体的初步检查能够提前把一些明显的故障点排除掉。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0023",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0213",
+   "predicate": "has_known_fault_site",
+   "object_id": null,
+   "value": "图3-17 标出的 A、B、C 三处",
+   "statement": "书中以图3-17 中的 4L60E 阀体为例：图上显示的 3 个地方（A、B、C）就是可以最先确定的故障点。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": {
+    "transmission_code": "4L60E"
+   },
+   "conditions": [
+    "作者经验性表述（示例）"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0024",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0215",
+   "predicate": "leads_to",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0216",
+   "value": null,
+   "statement": "A 处的 L 形定位销没有放准确，会导致无 4 档的故障。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": {
+    "transmission_code": "4L60E"
+   },
+   "conditions": [
+    "指图3-17 中 4L60E 阀体的 A 处"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0025",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0217",
+   "predicate": "leads_to",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0218",
+   "value": null,
+   "statement": "B 处的冷却阀被卡滞在关闭位置，会导致油温过高。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": {
+    "transmission_code": "4L60E"
+   },
+   "conditions": [
+    "指图3-17 中 4L60E 阀体的 B 处"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0026",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0217",
+   "predicate": "leads_to",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0219",
+   "value": null,
+   "statement": "B 处冷却阀卡在关闭位置，还会使 TCC 的表现变差。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": {
+    "transmission_code": "4L60E"
+   },
+   "conditions": [
+    "指图3-17 中 4L60E 阀体的 B 处"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "原文以“等问题”带过，未列举其他后果"
+   ]
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0027",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0220",
+   "predicate": "may_cause",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0207",
+   "value": null,
+   "statement": "C 处的油路板上出现冲孔印记，可能会造成油路交叉渗漏。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": {
+    "transmission_code": "4L60E"
+   },
+   "conditions": [
+    "指图3-17 中 4L60E 阀体的 C 处",
+    "书中用“可能”表述"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0028",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0201",
+   "predicate": "has_inspection_guidance",
+   "object_id": null,
+   "value": "已被别人修理过的阀体问题往往更复杂，需更关注细节部位",
+   "statement": "作者提示，接手的阀体若已被别人修理过，问题往往反而更复杂，这时需要更多地关注一些细节地方。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "作者经验性表述（“往往”）"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0029",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0204",
+   "predicate": "tested_by",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0221",
+   "value": null,
+   "statement": "在油路板上观察各滑阀的边缘有没有撬痕时（见图3-18），用指甲去检查阀芯的边缘是一个常用的好办法。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0030",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0204",
+   "predicate": "has_inspection_criterion",
+   "object_id": null,
+   "value": "工作表面的边缘不得存在撬痕",
+   "statement": "书中的要求是：滑阀工作表面的边缘一定不能有撬痕。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "书中要求，非 OEM 规范"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0031",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0222",
+   "predicate": "leads_to",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0223",
+   "value": null,
+   "statement": "滑阀的尖锐表面一旦被破坏，将会引起滑阀卡滞。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0032",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0224",
+   "predicate": "uses_tool",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0225",
+   "value": null,
+   "statement": "图3-19 显示了正确挑动滑阀的方法：使用一字旋具去挑动滑阀的内侧面。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "维修操作建议（书中做法），非 OEM 规范"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0033",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0224",
+   "predicate": "prohibits_contact_with",
+   "object_id": null,
+   "value": "滑阀工作面的边缘",
+   "statement": "挑动滑阀时绝对不要触及滑阀工作面的边缘。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "书中给出的操作禁忌，非 OEM 规范"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0034",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0202",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图3-16（阀体密封垫实物照片）",
+   "statement": "图3-16 是阀体密封垫的实物照片：深色垫片上分布着大小、形状不一的孔，图中没有标注文字和尺寸数据。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0035",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0213",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图3-17 中 A、C、B 三处虚线圆标记",
+   "statement": "图3-17（阀体的密封面）是 4L60E 阀体油路板的局部照片，上面用虚线圆加字母标出三处：A 在右上、C 在中部、B 在右下。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": {
+    "transmission_code": "4L60E"
+   },
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "图上仅有字母，A、C、B 各自对应的零件由正文说明，图中无零件名称标注"
+   ]
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0036",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0221",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图3-18（对阀芯边缘的检查）",
+   "statement": "图3-18 的照片显示：手指捏住一根阶梯形滑阀，用拇指指甲贴着阀芯的棱边进行检查。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0037",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0224",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图3-19（挑动滑阀时要注意）",
+   "statement": "图3-19 的照片显示：一字旋具的刀头伸到阀体内滑阀的内侧面处，旁边放着弯钩状挑针和另一把旋具。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0038",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0226",
+   "predicate": "has_principle",
+   "object_id": null,
+   "value": "各油路相互联系，有些油路从另一些油路中分支出来",
+   "statement": "阀体各油路是相互联系的，其中一些油路是从别的油路分支出来的。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0039",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0226",
+   "predicate": "has_check_order",
+   "object_id": null,
+   "value": "执行元件 → 分支油路 → 主油路（倒着检查）",
+   "statement": "对具体的换档故障，要按“执行元件、分支油路、主油路”这一次序倒过来检查。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "书中给出的排查思路，非 OEM 规范"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0040",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0227",
+   "predicate": "diagnosed_by",
+   "object_id": null,
+   "value": "先查动力传动图，再按油路图从离合器油路倒查到相关的控制阀",
+   "statement": "遇到档位缺失或换档故障码时，先检查该档的动力传动图，然后根据油路图，从离合器油路开始倒着检查到相关的控制阀；作者把它比作照着地图倒推，找回故障的起点。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0041",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0228",
+   "predicate": "requires_checking",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k50",
+   "value": null,
+   "statement": "故障现象若是换档打滑、延迟或其他换档品质方面的问题，就需要检查所有的调压油路。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0042",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0228",
+   "predicate": "requires_checking",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k51",
+   "value": null,
+   "statement": "换档打滑、延迟或其他换档品质问题，还需要检查所有的增压油路。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0043",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0229",
+   "predicate": "diagnosed_by",
+   "object_id": null,
+   "value": "从变矩器开始倒查，回到主调压阀",
+   "statement": "若是 TCC 锁止故障码或打滑问题，就从变矩器开始倒着往回查，一直回到主调压阀。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0044",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0229",
+   "predicate": "has_possible_cause",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k55",
+   "value": null,
+   "statement": "书中强调，从变矩器到主调压阀之间，任何一个中间环节都会导致锁止故障。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0045",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0233",
+   "predicate": "diagnosed_by",
+   "object_id": null,
+   "value": "蓄能器 → 蓄能器阀 → 转矩信号阀 → EPC 电磁阀 → AFL 阀 → 主调压阀 → 增压阀",
+   "statement": "通用别克 4T65E 变速器出现换档品质问题时，依照图3-20 所示逐级往回追查，先后涉及七个部件：先查蓄能器，随后依次是蓄能器阀、转矩信号阀、EPC 电磁阀和 AFL 阀，最后是主调压阀与增压阀。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": {
+    "make": "通用别克",
+    "transmission_code": "4T65E"
+   },
+   "conditions": [
+    "书中给出的示例排查次序，非 OEM 规范"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "此处书中写作“转矩信号阀”，同页锁止故障排查链与图3-20 写作“转矩信号调节阀”，本批按同一部件处理"
+   ]
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0046",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0234",
+   "predicate": "diagnosed_by",
+   "object_id": null,
+   "value": "变矩器 → 锁止控制阀与锁止调压阀 → AFL 阀 → EPC 电磁阀 → 转矩信号调节阀 → 增压阀 → 主调压阀",
+   "statement": "若是锁止故障，则从变矩器查起，先查阀体里的锁止控制阀和锁止调压阀，随后检查 AFL 阀与 EPC 电磁阀，再往下是转矩信号调节阀和增压阀，最后到主调压阀。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": {
+    "make": "通用别克",
+    "transmission_code": "4T65E"
+   },
+   "conditions": [
+    "书中给出的示例排查次序，非 OEM 规范"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0047",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0244",
+   "predicate": "has_common_fault",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0245",
+   "value": null,
+   "statement": "另一个例子是丰田 U250E：书中的常见故障是离合器容易烧毁。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": {
+    "make": "丰田",
+    "transmission_code": "U250E"
+   },
+   "conditions": [
+    "作者经验性表述（“常见”）"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0048",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0246",
+   "predicate": "has_diagnostic_use",
+   "object_id": null,
+   "value": "从传动图分析各档位上 C0、C1、B1、B2、B3 的工作状态，判断离合器是否在该工作时供油不足、或在不该工作时有油压，再从离合器查到其控制油路",
+   "statement": "对 U250E 离合器烧毁问题的分析路径：在传动图上逐档核对 C0、C1、B1、B2、B3 的作用情况，看有没有离合器在应当工作时得不到足够供油，或在不应工作时油路里仍有油压，然后顺着离合器反查到控制它的油路；本句开头承接上页。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p44:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": {
+    "make": "丰田",
+    "transmission_code": "U250E"
+   },
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "句子自 pdf 第43页跨入本页，起始半句在上一批已登记的证据中"
+   ]
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0049",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k68",
+   "predicate": "has_failure_pattern",
+   "object_id": null,
+   "value": "书中称 C0 和 C1 是经常烧毁的离合器",
+   "statement": "在 U250E 上，C0 与 C1 这两个离合器按书中说法属于经常烧损的部位。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p44:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": {
+    "make": "丰田",
+    "transmission_code": "U250E"
+   },
+   "conditions": [
+    "作者经验性表述"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0050",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k68",
+   "predicate": "has_possible_cause",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k65",
+   "value": null,
+   "statement": "其烧毁的故障根源之一，是阀体中的离合器作用控制阀（图3-21）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p44:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": {
+    "make": "丰田",
+    "transmission_code": "U250E"
+   },
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0051",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k65",
+   "predicate": "has_design_attribute",
+   "object_id": null,
+   "value": "阀的长度较长，容易在热车时卡滞",
+   "statement": "这个离合器控制阀因为阀的长度较长，热车时容易发生卡滞。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p44:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": {
+    "make": "丰田",
+    "transmission_code": "U250E"
+   },
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0052",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k65",
+   "predicate": "performs_function",
+   "object_id": null,
+   "value": "C1（前进档离合器）、C0（直接档离合器）、B1（2 档制动器）油路的开关阀",
+   "statement": "该阀的职能是一个开关阀：决定通往 C1（前进档离合器）、C0（直接档离合器）与 B1（2档制动器）油路的油液通断。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p44:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": {
+    "make": "丰田",
+    "transmission_code": "U250E"
+   },
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0053",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k65",
+   "predicate": "leads_to",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k67",
+   "value": null,
+   "statement": "阀卡住时这些离合器、制动器的供油失常：换档过程中有时两个离合器没有一个进入作用状态，发动机在空档上转动，驾驶人换档时会感觉打滑和脱档。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p44:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": {
+    "make": "丰田",
+    "transmission_code": "U250E"
+   },
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0054",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k65",
+   "predicate": "leads_to",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k66",
+   "value": null,
+   "statement": "另一种卡滞后果是有时两个离合器同时处于作用状态，变速器同时处在两个档位上，即书中所称的“打结状态”，换档时能明显感到不顺畅。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p44:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": {
+    "make": "丰田",
+    "transmission_code": "U250E"
+   },
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0055",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k65",
+   "predicate": "reduces_atf_flow",
+   "object_id": null,
+   "value": "卡滞时削减流向 C0、C1、B1 的 ATF 流量，极端时完全断流，导致这几个执行元件反复烧毁",
+   "statement": "此外，阀在卡滞状态下会削减流向 C0、C1、B1 的 ATF 流量，极端时这些执行元件完全得不到流量，这正是它们反复烧毁的原因。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p44:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": {
+    "make": "丰田",
+    "transmission_code": "U250E"
+   },
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0056",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k65",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图3-21（丰田U250 经常出现故障的离合器控制阀）",
+   "statement": "图3-21 为产品渲染图：一只多台阶滑阀正从标注为“U150/U250下阀板”的铝阀板孔中抽出，标注离合器作用控制阀及零件号 27741-18K，另标注弹簧与端塞，左下角是标注“工具包 F-27741-TL18”的工具包和两根杆状工具。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p44:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": {
+    "make": "丰田",
+    "transmission_code": "U250E"
+   },
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "图内标注阀板写作 U150/U250，图题与正文写作 U250/U250E，本批按同一阀的同一阀板处理"
+   ]
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0057",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0232",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图3-20（别克4T65E 的油路关系）",
+   "statement": "图3-20 是方框加箭头的油路关系图：主油压进入 AFL阀；AFL阀分出三条去向——EPC电磁阀、1-2、3-4换档电磁阀，以及沿顶部标为主油压的连线进入转矩信号调节阀；EPC电磁阀也指向转矩信号调节阀；转矩信号调节阀分出标为转矩信号的支路进入 1-2、2-3、3-4 蓄压阀框并指向换档品质，同时向下进入增压阀；增压阀经标为增压信号的箭头进入主调压阀；主调压阀分出标为调节主油压的油路，一路回到主油压管线，一路向下进入 TCC锁止作用阀/TCC锁止调压阀框，该框再指向变矩器锁止问题。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p44:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": {
+    "make": "通用别克",
+    "transmission_code": "4T65E"
+   },
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0058",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0201",
+   "predicate": "tested_by",
+   "object_id": null,
+   "value": "分解前可用的手段：湿气测试、真空测试、气压测试、光照、滑阀摆动等（各有利弊）",
+   "statement": "阀体彻底分解之前可用的油路测试手段，书中列举了湿气测试、真空测试、气压测试、光照与滑阀摆动等几种，并说明它们各有长短。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0059",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0201",
+   "predicate": "requires_precondition",
+   "object_id": null,
+   "value": "先有效清洗、然后彻底吹干，再进行各种测试；不清洗并吹干会直接影响测试效果",
+   "statement": "书中给这些分解前测试定了一个共同前提：先把阀体洗净并彻底吹干，否则测试效果会打折扣。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0060",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k73",
+   "predicate": "has_usage_timing",
+   "object_id": null,
+   "value": "阀体分解前通常不用阀体测试仪；它在阀体修复完并安装电磁阀后作综合测试用；成熟翻新厂商通常只在阀体和电磁阀修复后并组装后才进行这种测试",
+   "statement": "作者纠正“测阀体就要用阀体测试仪”的想法：分解前的旧阀体一般不上测试仪，因为杂质会弄脏测试仪里的测试液；这类综合测试安排在修复完、装好电磁阀之后；修复前后各测一遍既被杂质问题挡住，也因太费时、时间成本过高而不可行，成熟的翻新厂商都只在修复并组装后测。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "作者经验性表述"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0061",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k73",
+   "predicate": "has_usage_limitation",
+   "object_id": null,
+   "value": "一线维修技工不可能用它来分析故障点（费时且对维修工要求过高）；一线工人需要快速简便的方法来判别阀体需要修复的磨损失效点",
+   "statement": "书中的另一个提醒：一线修理工不会拿阀体测试仪去找故障点，那样既费时又对人的要求过高；他们需要的是又快又简单的手段，用来找出阀体上需要修复的磨损部位。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "作者经验性表述"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0062",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0201",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图3-22（各种简单的测试方法）",
+   "statement": "图3-22 是三幅圆形特写加一幅矩形照片的拼图：左为阀体上夹装湿气测试板、手指指向油路口的湿气测试；中为标注“4L60E压力调节阀”的阀孔内滑阀端部、间隙透光的特写（光照法）；右为两把旋具插入油路开口摇动滑阀、阀端插有硬币的特写，标注“插入硬币使阀移动到其工作位置”（摆动法）。两处引线标注文字均可辨认。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0063",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k71",
+   "predicate": "has_procedure",
+   "object_id": null,
+   "value": "除目测法外，用高强度手电筒照射；磨损间隙过大时，足够的光线可穿过间隙被观察到（图3-22 的中图）",
+   "statement": "光照法的做法：借助高强度手电筒看目测范围内的磨损，间隙大到一定程度时，光线能穿过去而被看到；书中视之为目测范围内有效的观察手段。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "维修操作建议（书中做法），非 OEM 规范"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0064",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k72",
+   "predicate": "has_procedure",
+   "object_id": null,
+   "value": "在 4L60E 主调压阀上插入 1 个硬币，使阀移动到其工作位置（滑阀的静止位置并非总是工作位置），再用 2 个一字旋具插入油路的开口摇动滑阀",
+   "statement": "摆动法的操作（图3-22 右图）：往 4L60E 主调压阀里放一枚硬币，把阀推到它的工作位置——书中特别说明滑阀停着的位置未必就是工作位置——然后用两把一字旋具插进油路开口去摇动滑阀。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": {
+    "transmission_code": "4L60E"
+   },
+   "conditions": [
+    "维修操作建议（书中做法），非 OEM 规范"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0065",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k72",
+   "predicate": "detects",
+   "object_id": null,
+   "value": "滑阀或阀孔的严重磨损（可感觉到明显的晃动）",
+   "statement": "若滑阀或阀孔磨损严重，摇动时手上能感到明显的晃动；书中评价：只要阀被准确放到工作位置，这个办法虽然简单却很有效。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": {
+    "transmission_code": "4L60E"
+   },
+   "conditions": [
+    "维修操作建议（书中做法），非 OEM 规范"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "可感知晃动对应的磨损量数值书中未给出"
+   ]
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0066",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k69",
+   "predicate": "uses_tool",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k74",
+   "value": null,
+   "statement": "湿气测试法（图3-22 中左图）用调低了压力的压缩气，经一块简单的湿气测试板把气吹进待测油路口，该测试板的索奈克斯零件号为 SWAT-P1。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0067",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k69",
+   "predicate": "requires_precondition",
+   "object_id": null,
+   "value": "压缩气压力必须小于 30lbf/in²；油路中事先滴入少量 ATF",
+   "statement": "湿气测试对气源有硬性要求：气压必须低于 30lbf/in²；同时要先往被测油路里滴少量 ATF。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0068",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k69",
+   "predicate": "detects",
+   "object_id": null,
+   "value": "阀孔或滑阀磨损——磨损时 ATF 很快会从相邻的油路开口被吹出",
+   "statement": "判读方式：一旦阀孔或滑阀有磨损，油路里的 ATF 很快就会被气流从相邻油路口顶出来。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0069",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k69",
+   "predicate": "has_advantage",
+   "object_id": null,
+   "value": "简单有效、成本极低，曾在国外行业内广泛使用",
+   "statement": "书中对湿气测试法的评价是简单、有效、花钱极少，过去在国外行业里用得很普遍。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0070",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k69",
+   "predicate": "has_limitation",
+   "object_id": null,
+   "value": "无法定量、没有办法记录数据、完全要靠操作工人的经验；对更精密的电控变速器显得精度不够，近年来逐渐被真空测试法取代（图3-23 和图3-24）",
+   "statement": "它的短板在于给不出量化结果、数据无从记录，全凭工人手上的经验；面对更精密的电控变速器精度不够用，所以这几年逐步让位给真空测试法。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0071",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k70",
+   "predicate": "has_principle",
+   "object_id": null,
+   "value": "用真空泵测试油路的磨损程度；磨损程度越高，所得的真空读数就越低",
+   "statement": "真空测试法的原理：拿真空泵对油路抽真空，磨损越厉害，读数掉得越低。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0072",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k70",
+   "predicate": "has_advantage",
+   "object_id": null,
+   "value": "精度高、容易操作；读数是可记录的量化数据；对一线工人来说最实用",
+   "statement": "书中认为真空法精度好、上手容易，还能留下可记录的量化数据，对一线工人来说是最实用的手段。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "作者经验性表述"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0073",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k70",
+   "predicate": "uses_tool",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k75",
+   "value": null,
+   "statement": "真空测试要配索奈克斯 VACTEST-01K 真空调试台（见图3-23），再接一台真空泵。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0074",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k70",
+   "predicate": "has_cost",
+   "object_id": null,
+   "value": "投入成本略高于湿气测试法，但相比昂贵的阀体测试仪是非常小的投入",
+   "statement": "成本方面：比湿气测试法略贵一点，可跟昂贵的阀体测试仪一比，只能算很小的投入。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0075",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k75",
+   "predicate": "requires_calibration",
+   "object_id": null,
+   "value": "使用前必须先校验；只有在校验后，每次测量出来的读数才有意义",
+   "statement": "书中的硬性要求：真空测试台在投入使用前必须先做校验，没校验过的台子读数不作数。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p46:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0076",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k75",
+   "predicate": "has_calibration_procedure",
+   "object_id": null,
+   "value": "1）按图3-23 装好测试台，确认 TEST 接头与 CAL 接头之间没有接扩口软管；2）打开电子真空泵；3）调 PUMP 阀门，让真空表（满量程 30inHg）停在 5inHg；4）用手指堵住测试台侧面面板上的标定节流孔；5）调 BLEED 阀门，把读数提到 25inHg；6）把 3）、4）、5）反复做几轮，直到 5inHg 与 25inHg 两个读数都能稳定达到",
+   "statement": "校验共六步，须结合图3-25 的指示来做：先装好台子并确认 TEST 与 CAL 两个接头之间没有接扩口软管；打开电子真空泵；调 PUMP 阀门让真空表（满量程 30inHg）停在 5inHg；用手指堵住台子侧面面板上的标定节流孔；调 BLEED 阀门把读数提到 25inHg；如此往复，直到 5inHg 与 25inHg 两个读数都能稳定达到。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p46:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "书中给出的校验步骤，适用于索奈克斯 VACTEST-01K 真空测试台",
+    "判定阈值均带单位：5inHg、25inHg、满量程 30inHg"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0077",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k75",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图3-23（真空测试台）",
+   "statement": "图3-23 实物照片：深色块体印有 sonnax 标识与 TEST、CAL 两个接口小字，上方装一只真空表，两个滚花旋钮由箭头标注为 BLEED 与 PUMP；一条湿气测试板带压入式接头、放在标注为泡沫垫的黑色垫上；引线另标注软管、扩管口接头螺母，以及修包中不含的真空泵。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p46:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "真空表表盘的刻度数字与指针位置在 300dpi 裁块下模糊不可辨"
+   ]
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0078",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k70",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图3-24（真空测试的原理）",
+   "statement": "图3-24 剖面示意：真空测试板盖住阀体上被测的油路口，空气从阀体下方的开口进入（箭头标“空气”），沿标注为“测试的油路”的通道上行，再穿过测试板与软管被抽走（箭头标“空气”）；阀孔内画有带弹簧的滑阀。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p46:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0079",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k75",
+   "predicate": "has_calibration_result",
+   "object_id": null,
+   "value": "校验后测试结果前后一致、可重复；测试时把软管从 CAL 接头处断开，插入湿气测试板上的压入式接头",
+   "statement": "按上述步骤标定完成后，台子的测试结果就能做到前后一致、可以复现；正式测试时把软管从 CAL 接头拔下，插到湿气测试板的压入式接头上即可。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p47:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0080",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k77",
+   "predicate": "has_selection_criterion",
+   "object_id": null,
+   "value": "泵的真空容量（单位时间的空气抽出量）最多要达到 85L/min，这是选用真空泵的关键指标；容量太小的泵会影响测量的准确性；图3-26 为推荐使用的泵，与它类似或接近的都可以",
+   "statement": "选泵看真空容量——单位时间里能抽走的空气量，书中写作最多要达到 85L/min，并称之为选泵的关键指标；容量不足的泵会让测量失准。图3-26 给出推荐泵型，性能接近的产品都可用。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p47:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "书中数值：85L/min（单位为每分钟升）"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "原文“最多要达到 85L/min”的措辞与“应达到”的通常理解存在出入，本批按原文登记"
+   ]
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0081",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k70",
+   "predicate": "requires_precondition",
+   "object_id": null,
+   "value": "必须先把阀体清洗并吹干；油路内残留的杂质和 ATF 对真空都会起密封作用，从而影响真空读数",
+   "statement": "要把真空测试做准，先决条件仍是把阀体洗净吹干——残留在油路里的杂质和 ATF 会帮着密封漏点，读数因此失真。书中同时说明清洗吹干虽费时，却是小型修理厂能用的最好办法。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p47:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "作者经验性表述（“小型修理厂能使用的最好办法”）"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0082",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k78",
+   "predicate": "has_content",
+   "object_id": null,
+   "value": "标明常见阀体各油路的湿气测试和真空测试位置；这些已标出测试位置的油路是常见失效的油路；并说明这些部位失效后产生的症状与失效原因；还清晰标出各油路真空检测点的参考标准",
+   "statement": "索奈克斯的阀体改良件目录及其发布的阀体修复资料、技术通报里，都画出了常见阀体上各油路的湿气与真空测试点；被标出的油路正是最常见的失效部位，资料还写明这些部位失效后的症状与成因，以及每个检测点的真空参考标准。书中认为这类信息对维修人员参考价值很高。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p47:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0083",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k70",
+   "predicate": "has_reference_standard",
+   "object_id": null,
+   "value": "大多数新阀体的标准是 20～22inHg（真空表满量程 30inHg）",
+   "statement": "真空读数的基准：表满量程 30inHg；就书中所给，多数新阀体应能抽到 20～22inHg。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p47:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "书中数值带单位：20～22inHg、满量程 30inHg",
+    "来源为索奈克斯资料中标注的参考标准"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0084",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k70",
+   "predicate": "has_threshold",
+   "object_id": null,
+   "value": "真空读数跌破 18inHg 就可能有问题，需要修复或更换阀体",
+   "statement": "判断线：真空读数跌破 18inHg，油路就可能有磨损问题，需要修复或更换阀体。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p47:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "书中数值带单位：18inHg；书中用“可能”表述"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0085",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k70",
+   "predicate": "has_reference_standard",
+   "object_id": null,
+   "value": "索奈克斯修复件修复后：真空值应落在 22～25inHg",
+   "statement": "用索奈克斯修复件修过的油路，真空值按书中说法应落在 22～25inHg。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p47:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "书中数值带单位：22～25inHg"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0086",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k70",
+   "predicate": "has_exception",
+   "object_id": null,
+   "value": "有些油路由于构造不同，最低标准也可能在 14 或 16inHg；具体数值在索奈克斯的资料中都有特别标出",
+   "statement": "例外情形：个别油路构造不同，最低合格线可能只有 14 或 16inHg，具体到每个油路的数值要看索奈克斯资料的特别标注。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p47:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "书中数值带单位：14 或 16inHg"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0087",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k79",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图3-27（大众01M/01N 阀体的真空测试点）",
+   "statement": "图3-27 照片：一只手捏着软管端头抵在阀体的油路口上；阀体上方斜放着一块带 sonnax 标识的透明板，引线标注为索奈克斯湿气测试板；板上接头标 335U，阀体上的五个油路口分别标 340U、339U、309U、302U、303U。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p47:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": {
+    "make": "大众",
+    "transmission_code": "01M/01N"
+   },
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "测试板上印的小字（零件号等）在 300dpi 裁块下不可辨"
+   ]
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0088",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k77",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图3-26（电子真空泵）",
+   "statement": "图3-26 是推荐真空泵的照片：卧式旋片泵，左侧电机、右侧带提手的泵体，顶部有加油口盖等部件，底部为底座。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p47:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "泵体上的品牌与型号标签文字在 300dpi 裁块下模糊不可辨"
+   ]
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0089",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k76",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "满量程 30inHg",
+   "statement": "真空测试台所配真空表的满量程为 30inHg，书中在校验步骤与参考标准两处都提到这一量程。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p46:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "书中数值带单位：30inHg"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0090",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k75",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图3-25（真空测试台的校验）",
+   "statement": "图3-25 为左右两幅校验步骤示意，中间以波浪线分隔并标“校准步骤”：左图注“调节 PUMP 阀门直至仪表显示为 5inHg”，带圈字母 A 指测试台左侧软管、B 指接至真空电子泵的软管接头、C 指向台上的一个旋钮；右图注“调节 BLEED 阀门直至仪表显示为 25inHg”，D 注明用手指按住小孔、E 指向另一个旋钮，并有接至真空电子泵的标注。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p47:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "两块真空表的表盘刻度数字在 300dpi 裁块下不可辨"
+   ]
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0091",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k70",
+   "predicate": "requires_operator_understanding",
+   "object_id": null,
+   "value": "操作者须理解真空测试的原理，必须知道现在测的是哪条油路",
+   "statement": "真空测试对人的要求：先弄懂测试原理，动手时清楚自己测的是哪一条油路。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0092",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k70",
+   "predicate": "has_correct_practice",
+   "object_id": null,
+   "value": "测试板只盖住待测油路（图3-29）；盖住待测油路的相邻油路会使测出的数据虚高",
+   "statement": "摆测试板的要领：只罩住要测的那个油路口（图3-29）；如果把旁边相邻的油路也一起罩进去，读数会偏高、不可信。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [
+    "图3-28：测试板把待测油路的相邻油路一并盖住的错误摆位，测得的数据是虚高的"
+   ],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0093",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k70",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图3-28（错误的测试）",
+   "statement": "图3-28 照片：一块长条形透明平板测试板压在阀体油路面上，覆盖范围明显不止一个油路口，引线标注“待测油路”指向板下的一处油路口。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "测试板边缘的小字印字不可辨"
+   ]
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0094",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k70",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图3-29（正确的测试）",
+   "statement": "图3-29 照片：手指把一件小板压在阀体单个油路口上，旁边的油路露在外面未被遮住；图上没有文字标注。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0095",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k70",
+   "predicate": "allows_custom_tool",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k83",
+   "value": null,
+   "statement": "要测的阀体油路形状各式各样，为了方便，可以自制各种形状的测试板（图3-30）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0096",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k83",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图3-30（自制各种形状的真空测试板）",
+   "statement": "图3-30 照片：三块透明板料摆在浅色台面上——左侧一块带 sonnax 标识、上缘凸出一个小舌且舌上有细管接头；中间一块长方形板，上端有接头、下端有小孔；右侧一块更大的长方形板，中部有接头。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "左侧板上的小字印字不可辨"
+   ]
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0097",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k70",
+   "predicate": "has_position_dependent_standard",
+   "object_id": null,
+   "value": "不同油路位置有不同真空标准：图3-31 中靠近两边的油路测试标准为 18～20inHg，中间几个测试位置达到 12in 即可（正文单位印作 in）；原因：边上测试位置是油路末端、真空只测一端的油路间隙；中间位置的油路两边都有开口、同时测两边而间隙加倍，故读数约小一半",
+   "statement": "真空标准随油路位置而变，书中以图3-31 说明：靠两边的油路要抽到 18～20inHg，中间几个位置抽到 12in 就合格（正文单位印作 in）。道理在于边上测的是油路末端的单侧间隙，中间位置的油路两头都开口、一次同时测两侧，间隙相当于加倍，所以读数天然要低一半左右。操作者须对测试原理和油路板构造有基本理解。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "书中数值带单位：18～20inHg；中间位置正文印作“12in”，单位不完整"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0098",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0206",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图3-31（不同位置的油路有不同的真空测试标准）",
+   "statement": "图3-31 是阀体油路板照片，上面叠印五个读数标注，自左至右为 20inHg、12inHg、12inHg、18inHg、18inHg；图中没有说明这是哪款变速器的阀体。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0099",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k80",
+   "predicate": "applies_to",
+   "object_id": null,
+   "value": "大型再制造厂（效率更快的气吹法）",
+   "statement": "书中把气吹法的适用对象定位为大型再制造厂，用它换效率。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0100",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k80",
+   "predicate": "uses_tool",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k81",
+   "value": null,
+   "statement": "气吹法要配按阀体型号量身开发的测试板（图3-32）：压缩气从测试板上的接头吹进油路，气压值在压力表上读出。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0101",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k82",
+   "predicate": "performs_function",
+   "object_id": null,
+   "value": "稳定气压；维修车间里的气压通常不稳定，不用气缸会影响读数",
+   "statement": "图3-32 中的气缸作用是稳压：维修车间的气源压力本来就不稳，没有它读数会受影响。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0102",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k80",
+   "predicate": "has_throughput_feature",
+   "object_id": null,
+   "value": "有的阀体由三四块阀板组成，用这种专门开发的测试板可把这些阀板同时固定在一块测试板上，工人按测试板上的接头逐一测试各个油路；速度快且容易操作标准化",
+   "statement": "对于由三四块阀板拼成的阀体，专门开发的测试板能把它们一次全部装夹固定，工人只需对着板上各接头逐条油路测过去；效率高，也便于把操作做成标准动作。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0103",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k80",
+   "predicate": "supports_automation",
+   "object_id": null,
+   "value": "大型再制造企业可进一步自动化：自动控制各油路的进气切换、自动把各油路测试数据记录到电脑内；测试积累一段时间后容易发现阀板失效的规律，从而针对该款阀体设计出固定的修复菜单",
+   "statement": "在此之上还能再走一步自动化：进气切换交给设备自动完成，每条油路的测试数据自动存进电脑；数据攒上一段时间，阀板的失效规律就显出来了，厂里据此给这款阀体定出自己的固定修复菜单。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0104",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k70",
+   "predicate": "reads_unit_as",
+   "object_id": null,
+   "value": "正文印作“12in”的中间位置标准，按图3-31 同位置标注“12inHg”理解",
+   "statement": "推理：第48页正文中“达到 12in 即可”一句的单位印刷不完整，而图3-31 对应中间位置的标注是 12inHg，故把正文 12in 理解为 12inHg。",
+   "source_kind": "MODEL_INFERENCE",
+   "evidence_ids": [],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "推理依据：正文（MD page:48）与图3-31 图内标注的对照"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0105",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k84",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "必须修复的位置以及所使用的修复零件的列表；据此可高效地进行阀体翻新并保证质量",
+   "statement": "修复菜单的定义（承接上页）：一张列出必须修复的部位和所需修复零件的清单；照单施工，翻新既快又有质量保证。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p49:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0106",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k87",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图3-32（09G 阀体的空气测试设备）",
+   "statement": "图3-32 黑白照片：上下两块带脚的平板测试板——上面一块布满成排压入式接头，板面中部放着一副深色垫板状零件；下面一块固定着带电磁阀的阀体，多根透明管从接头引到阀体。右上方是一只横卧的气罐，罐身 CRAFTSMAN 字样可辨；气罐前是装在调压组件上的两块压力表，另有小型调压过滤件与管路。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p49:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": {
+    "transmission_code": "09G"
+   },
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "两块压力表的表盘刻度与读数不可辨",
+    "气罐标签上除 CRAFTSMAN 外的小字不可辨",
+    "调压过滤件与管路上的刻度不可辨"
+   ]
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0107",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k80",
+   "predicate": "has_advantage",
+   "object_id": null,
+   "value": "批量再制造时最大好处是阀体不必事先清洗（真空测试法则需先清洗吹干），省下大量清洗与装配工时；不要求操作者懂阀体或测试原理，逐个接头测压并做记录；管理人员依据记录数据决定是否修复",
+   "statement": "气吹法对批量再制造的吸引力：阀体可以不洗就上板测（对比真空法必须先洗后吹干），省下大量清洗和装配工时；工人不必懂阀体或测试原理，对每个接头逐个测压、做记录即可；修不修由管理人员照数据拍板。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p49:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "原文印作“不需要实现对阀体进行清洗”，“实现”疑为“事先”的排印误植，本批按文义登记为“事先”"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0108",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k80",
+   "predicate": "has_limitation",
+   "object_id": null,
+   "value": "测试板须按型号定制，还要经得住阀体的反复拆装，成本因此偏高，只适合批量生产的场合",
+   "statement": "代价在板子上：测试板必须按型号定制，还得经得住反复拆装，成本因此降不下来，只适合批量生产的场合。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p49:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0109",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0204",
+   "predicate": "has_contamination_site",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k86",
+   "value": null,
+   "statement": "阀体里的滑阀与阀孔，尤其是同阀套配合的位置，最容易积脏；不靠特殊清洗手段，阀体不分解时这些脏东西很难清干净；有时阀套内的杂质甚至会把阀套和阀芯咬住、难以取下。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p49:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0110",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0201",
+   "predicate": "tested_by",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k70",
+   "value": "阀体完全分解、每个阀和阀套都拆下并彻底清洗完全吹干后，此时进行真空检测最准确",
+   "statement": "分解之后的最佳测试窗口：把每个阀、每个阀套都拆出来，彻底洗净完全吹干，这时做真空检测的准确度最高。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p49:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0111",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0204",
+   "predicate": "visually_inspectable_when",
+   "object_id": null,
+   "value": "带阀套的滑阀可直接目测到过度的磨损间隙：将阀芯略微在阀套中抽出并摇动，可明显感觉到阀套与阀芯之间磨损过度（图3-33）",
+   "statement": "对带阀套的阀，磨损程度可以直接用眼看：把阀芯从阀套里抽出一点再晃一晃，间隙过大时手感非常明显（图3-33）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p49:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0112",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k88",
+   "predicate": "applies_to",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k85",
+   "value": null,
+   "statement": "有些阀还能用垂度测试法来查磨损，书中举的是 4T60E 或 CD4E 的锁止离合器阀（图3-34）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p49:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": {
+    "transmission_code": "4T60E/CD4E"
+   },
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0113",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k88",
+   "predicate": "has_procedure",
+   "object_id": null,
+   "value": "阀倒着插回阀孔；阀孔与阀芯工作面之间的间隙会让滑阀下垂；垂量越过一定的量即判磨损已超限",
+   "statement": "垂度测试的做法：把阀倒着插回阀孔，阀孔与阀芯工作面之间的间隙会让阀往下垂；垂出多少一旦越过某个量，就说明磨损已经超限。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p49:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "维修操作建议（书中做法），非 OEM 规范"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0114",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k88",
+   "predicate": "has_threshold_basis",
+   "object_id": null,
+   "value": "每种阀的临界下垂量由滑阀的几何尺寸决定，可以通过相似三角形原理来计算求得",
+   "statement": "临界下垂量不是一个通用数：每种阀各有其值，取决于滑阀自身的几何尺寸，可以用相似三角形的关系算出来。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p49:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "各阀的具体临界下垂量数值书中未给出"
+   ]
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0115",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k89",
+   "predicate": "uses_tool",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k73",
+   "value": null,
+   "statement": "总成测试的时机与对象：阀体修复之后装上电磁阀，作为一个总成放进阀体测试仪里测。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p50:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0116",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k89",
+   "predicate": "has_principle",
+   "object_id": null,
+   "value": "测试仪在车外复现变速器的运转状态，把变速器电控单元绕开，直接驱动电磁阀与阀体做测试；与此前各种测试方法完全不同；每条油路都有对应的油压读数；介质用 ATF 或专用测试液（液压测试）",
+   "statement": "总成测试的原理：测试仪在车外模拟变速器的运转状态，把变速器电控单元绕开，直接驱动电磁阀和阀体；跟前述那些测试完全是两回事，每条油路都有自己的油压读数，介质用 ATF 或专用测试液，属于液压测试。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p50:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0117",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k73",
+   "predicate": "has_status",
+   "object_id": null,
+   "value": "阀体测试仪是阀体检测的最后终极测试设备；目前国内专业厂家使用程度很低——价格昂贵，且分析各种油压数据需要技术程度较高的工程师，普通修理工不容易掌握",
+   "statement": "书中的定位与现状：阀体测试仪是阀体检测的最后一道、也是最顶级的设备；国内专业厂用得很少，原因除了价格高，更在于读懂那一堆油压数据得靠技术功底较深的工程师，一般修理工玩不转。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p50:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "作者经验性表述"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0118",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k73",
+   "predicate": "has_limitation",
+   "object_id": null,
+   "value": "市场上供应的阀体测试仪对阀体的驱动还不完善，尤其对 6 档及以上新型变速器阀体，设备自带驱动程序难以有效模拟实车行驶状态，导致测试不完善、成功率有待提高；目前国外再制造厂商都自行开发对某些阀体的测试程序",
+   "statement": "设备本身的短板：市面上测试仪的阀体驱动还不成熟，碰到 6 档及以上的新型阀体，随机驱动程序很难复现实车行驶状态，测试效果和成功率都上不去；所以国外的再制造厂商都自己给特定阀体写测试程序。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p50:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "作者经验性表述"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0119",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0201",
+   "predicate": "has_alternative_test",
+   "object_id": null,
+   "value": "小型专业维修厂用实车测阀体可能更可行——模拟驱动程序比不上原车；前提是承接整台变速器的维修、手头有实车",
+   "statement": "对小厂的建议：与其依赖模拟驱动，不如直接在实车上测阀体——书中认为原车总比模拟程序强；前提是厂里得承接整台变速器的维修，并且手头真有实车。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p50:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "作者经验性表述（“可能是更可行的办法”）"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0120",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0204",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图3-33（摇摆测试）",
+   "statement": "图3-33 照片：阀芯从阀套里抽出一截的特写，圆筒形阀套、伸出的阀芯杆与杆上的横向销槽都清晰可见；图上没有文字标注。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p50:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0121",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k88",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图3-34（垂度测试）",
+   "statement": "图3-34 圆形特写：铝阀体阀孔里的滑阀杆端朝下伸出，一只带表盘的指针式测表从下往上把测头顶在杆端，旁边有手指扶住；表盘上品牌字样在放大裁块下可辨为 Peacock。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p50:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "表盘刻度数字与指针读数在裁块下不可辨"
+   ]
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0122",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k89",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图3-35（阀体总成测试）",
+   "statement": "图3-35 照片：阀体夹装在测试设备里，测试液四处喷溅；引线标注“严重泄漏”指向其中一处喷油部位。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p50:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0123",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k73",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图3-36（阀体测试仪）",
+   "statement": "图3-36 是一台柜式阀体测试仪的照片：前面板印 SuperFlow 标识，顶部是敞开的槽体，右侧悬臂支架上放一台笔记本电脑，设备底下装脚轮；背景有大幅轮廓艺术字，被画框裁掉一部分。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p50:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "SuperFlow 标识下方的小字标语模糊，未确证",
+    "背景艺术字无法辨读"
+   ]
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0124",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k90",
+   "predicate": "uses_tool",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k91",
+   "value": null,
+   "statement": "流量测试法是阀体测试仪之外一种成本低廉的选择：用索奈流量计测油路的泄漏量，尤其是查锁止或散热油路的时候。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p51:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0125",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k91",
+   "predicate": "has_capability",
+   "object_id": null,
+   "value": "精度较高；挂在车上使用时可测散热器的 ATF 流量（图3-37）；连接在阀体测试仪或总成测试台上时可测油路中的泄漏流量",
+   "statement": "索奈流量计的两种用法与精度：它精度较高，挂到车上能监测散热器的 ATF 流量（图3-37），接到阀体测试仪或总成测试台上则用来量油路的泄漏流量。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p51:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0126",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k90",
+   "predicate": "complementary_to",
+   "object_id": null,
+   "value": "泄漏流量是对油压值的很好补充；在变矩器、散热器、润滑油路中，流量测试比油压测试更重要",
+   "statement": "流量数据与油压数据的关系：前者是后者的有力补充，而在变矩器、散热器和润滑油路这几处，看流量比看油压更要紧。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p51:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0127",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k91",
+   "predicate": "has_sensitivity",
+   "object_id": null,
+   "value": "即便像 CD4E 主调压阀平衡油路中这么小的泄漏量也能有效地测出",
+   "statement": "灵敏度例证：小到 CD4E 主调压阀平衡油路那种泄漏量，索奈流量计照样能测出来。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p51:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": {
+    "transmission_code": "CD4E"
+   },
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0128",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k90",
+   "predicate": "requires_companion",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k92",
+   "value": "必须搭配液压测试机（如阀体测试仪）一起工作，同时要配一台带示波功能的万用表或解码器；流量计自带的数码显示器精度不足以捕捉流量的微小变化",
+   "statement": "流量测试的配套要求：单靠流量计不行——它必须接在液压测试机（例如阀体测试仪）上，同时还要配一台带示波功能的万用表或解码器；因为流量计自身那块数码显示器分辨率不够，抓不住流量的细小变化。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p51:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0129",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k91",
+   "predicate": "has_connected_use",
+   "object_id": null,
+   "value": "图3-38 显示在阀体测试仪中锁止油路连接一个索奈流量计的探头，测锁止或散热油路的流量变化；由此流量信息可分析阀体的锁止油路和主调压阀油路的功能状态",
+   "statement": "按正文说明，图3-38 的接法是把索奈流量计探头串进测试仪上的锁止油路，用来盯锁止或散热油路的流量变化；从这组流量数据能推断阀体锁止油路与主调压阀油路的功能状态。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p51:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0130",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k91",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图3-38（索奈流量计与阀体测试台一起使用）",
+   "statement": "图3-38 俯视照片：带电磁阀的阀体装在浅色测试台板上，多根透明管与黑色线缆连到阀体；引线标注“索奈流量计探头”指向左上方的圆筒形探头及其线缆，“散热器油路流量调节阀”指向右上方管路里的一只调节阀；两处标注均可辨认。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p51:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0131",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k91",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图3-37（路试中实时监测散热流量）",
+   "statement": "图3-37 从车内驾驶位拍摄：转向盘、仪表台与后视镜入镜，后视镜下方的垫板上挂着一只带数码显示窗的小型流量计，两根细管往下引。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p51:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "显示屏读数数字与机身品牌字样在 300dpi 裁块下模糊不可辨"
+   ]
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0132",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k91",
+   "predicate": "has_advantage",
+   "object_id": null,
+   "value": "测量精确，而且成本较低",
+   "statement": "书中给索奈流量计的正面评价：测得准，价格也不贵。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0133",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k91",
+   "predicate": "has_limitation",
+   "object_id": null,
+   "value": "探头不耐热；油温上到 90～100℃ 以上，探头就会被烧坏",
+   "statement": "它的软肋在探头：不耐热，油温一旦上到 90～100℃ 以上，探头就烧了。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "书中数值带单位：90～100℃"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0134",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k91",
+   "predicate": "has_usage_constraint",
+   "object_id": null,
+   "value": "装在车上路试时使用不会有问题——探头接在散热器的回油管上，此时 ATF 已经过散热器的降温；在阀体测试台上使用则要注意测试液的加热温度，最后在常温下使用（原文如此）",
+   "statement": "使用温度约束分两种场景：路试没问题，因为探头装在散热器回油管上，油已经被散热器降过温；上测试台就得盯住测试液的加热温度，书上的原话是“最后在常温下使用”。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "原文印作“最后在常温下使用”，措辞疑有误植，本批按原文登记"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "“最后在常温下使用”是否为“最好在常温下使用”之误，书中无佐证"
+   ]
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0135",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k93",
+   "predicate": "has_fault_root",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k94",
+   "value": null,
+   "statement": "本田变速器锁止相关问题的根源，按书中分析在于阀体内的锁止油路设计。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": {
+    "make": "本田"
+   },
+   "conditions": [
+    "作者经验性表述"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0136",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k94",
+   "predicate": "leads_to",
+   "object_id": null,
+   "value": "导致变矩器或散热油路流量不足（变矩器供油不足）",
+   "statement": "锁止油路设计问题的直接后果：变矩器或散热油路的流量上不去，也就是变矩器供油不足。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": {
+    "make": "本田"
+   },
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0137",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k93",
+   "predicate": "has_common_fault",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k95",
+   "value": null,
+   "statement": "本田变速器经常出现的一类故障：由变矩器供油不足引发变矩器锁止抖动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": {
+    "make": "本田"
+   },
+   "conditions": [
+    "作者经验性表述（“经常”）"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0138",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k93",
+   "predicate": "has_common_fault",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k96",
+   "value": null,
+   "statement": "同一根源的另一类常见后果：变矩器内的锁止离合器烧毁。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": {
+    "make": "本田"
+   },
+   "conditions": [
+    "作者经验性表述（“经常”）"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0139",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k93",
+   "predicate": "tested_by",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k91",
+   "value": "用索奈流量计监测本田变速器的散热流量并做分析，定位其阀体内锁止油路的问题（图3-39）",
+   "statement": "书中给出的检测路径：拿索奈流量计监测本田变速器的散热流量并做分析，据此定位阀体内锁止油路的问题，图3-39 即为实例。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": {
+    "make": "本田"
+   },
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0140",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k93",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图3-39（通过流量测试来检验阀体的锁止油路问题）",
+   "statement": "图3-39 是一张折线图：左上角图题“本田MAXA4档和5档”，纵轴标“流量/频率”，刻度为双值标签（0.0/0、0.4/56、0.6/83、0.8/111、1.0/139、1.2/167、1.4/194、1.6/222、1.8/250、2.0/278、2.2/305、2.4/333、2.6/361，未见 0.2 档标签），右上角标“正常流量、差的流量”；横轴分六个行车阶段——热车 P 档、热车怠速、R 档与 D 档、1～3 档加速、4 档与 5 档滑行、TCC 作用、停车后再走；实线代表正常的锁止释放油路流量，虚线代表差的锁止释放油路流量。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": {
+    "make": "本田",
+    "transmission_code": "MAXA"
+   },
+   "conditions": [],
+   "counterexamples": [],
+   "unknowns": [
+    "纵轴流量/频率的单位图中未注明"
+   ]
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0141",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k93",
+   "predicate": "has_flow_reference_value",
+   "object_id": null,
+   "value": "虚线（状态差的锁止释放油路）往往转速要达到 1500r/min 后才能增加散热器流量；正常值不应低于 0.8（热车怠速时）",
+   "statement": "图3-39 图内注明的两条判读基准：状态差的油路往往要等转速爬到 1500r/min 以后散热器流量才起得来；而热车怠速工况下正常流量不应低于 0.8。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": {
+    "make": "本田"
+   },
+   "conditions": [
+    "图中数值带单位：1500r/min；0.8 为纵轴流量值（频率对应值 111）"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0142",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k93",
+   "predicate": "has_overheat_related_symptoms",
+   "object_id": null,
+   "value": "高温问题的相关故障现象：锁止摩擦片失效、过热故障码是 TC740 故障码（图中原文如此）、TCC 锁止抖动、工作温度过高（115～182℃）",
+   "statement": "图3-39 图下列出的高温相关故障现象清单：锁止摩擦片失效、过热故障码为 TC740（图中原文如此）、TCC 锁止抖动，以及工作温度过高，温度区间印作 115～182℃。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": {
+    "make": "本田"
+   },
+   "conditions": [
+    "图中数值带单位：115～182℃",
+    "TC740 为图中印字，正文未作说明"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "TC740 故障码的含义与出处书中未解释"
+   ]
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0143",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k93",
+   "predicate": "remedied_by",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k97",
+   "value": "在安装了索奈克斯改良型锁止调压阀 98892-04K 后，油温降到不超过 82℃",
+   "statement": "图3-39 图注还给出修复效果：换上索奈克斯改良型锁止调压阀 98892-04K 之后，油温降到不超过 82℃。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": {
+    "make": "本田",
+    "transmission_code": "MAXA"
+   },
+   "conditions": [
+    "图中数值带单位：不超过 82℃"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0144",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k98",
+   "predicate": "can_check",
+   "object_id": null,
+   "value": "检查油泵状态；主油压的增压情况；压力调节阀、增压阀的运行状况；主油压的最低值与最高值等",
+   "statement": "油压表的检查清单（第四节开头）：油泵状态、主油压增压情况、压力调节阀与增压阀的工作状况，以及最低、最高主油压值，都在它的能力范围内。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "该内容属第四节（巧用油压表来诊断自动变速器故障）开头，落在本批页范围内，按页登记"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0145",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k98",
+   "predicate": "can_detect",
+   "object_id": null,
+   "value": "滤网壳上的一个裂缝（不需要拆出油底壳）；是否使用了非原厂的摩擦片而导致了升档冲击",
+   "statement": "油压表还能干两件看似超范围的事：不拆油底壳就查出滤网壳上的裂缝；判断升档冲击是不是装了非原厂摩擦片造成的。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "该内容属第四节（巧用油压表来诊断自动变速器故障）开头，落在本批页范围内，按页登记"
+   ],
+   "counterexamples": [],
+   "unknowns": []
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0146",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k98",
+   "predicate": "has_usage_decline",
+   "object_id": null,
+   "value": "很多修理人员忽视油压表的效用，工具箱中可能从来没有一个油压表，不通过检测油压值来找诊断思路，而只是通过一味地更换零件来（处理问题；句子跨页）",
+   "statement": "书中观察到的现状：油压表被很多修理人员冷落，有人工具箱里压根没有一个油压表，诊断不靠油压值，只顾一个劲换零件。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "作者经验性表述",
+    "该内容属第四节（巧用油压表来诊断自动变速器故障）开头，落在本批页范围内，按页登记"
+   ],
+   "counterexamples": [],
+   "unknowns": [
+    "该句后半跨至 pdf 第53页，本批未读取"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0041",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k56",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k57",
+   "predicate": "depends_on",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0003"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0042",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k59",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k57",
+   "predicate": "cannot_replace",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0007"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0043",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k60",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k61",
+   "predicate": "differs_from",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0008"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0044",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k60",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k62",
+   "predicate": "differs_from",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0009"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0045",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k60",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k63",
+   "predicate": "requires",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0010"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0046",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0201",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0202",
+   "predicate": "has_inspection_item",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0012"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0047",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0202",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0207",
+   "predicate": "may_cause",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0013"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0048",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0202",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0208",
+   "predicate": "may_cause",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0014"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0049",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0202",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0209",
+   "predicate": "may_cause",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0015"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0050",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0202",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0210",
+   "predicate": "has_defect",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0018"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0051",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0202",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0211",
+   "predicate": "has_defect",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0019"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0052",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0202",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0212",
+   "predicate": "has_defect",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0020"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0053",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0215",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0216",
+   "predicate": "leads_to",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0024"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0054",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0217",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0218",
+   "predicate": "leads_to",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0025"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0055",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0217",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0219",
+   "predicate": "leads_to",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0026"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0056",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0220",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0207",
+   "predicate": "may_cause",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0027"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0057",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0204",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0221",
+   "predicate": "tested_by",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0029"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0058",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0222",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0223",
+   "predicate": "leads_to",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0031"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0059",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0224",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0225",
+   "predicate": "uses_tool",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0032"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0060",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0228",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k50",
+   "predicate": "requires_checking",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0041"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0061",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0228",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k51",
+   "predicate": "requires_checking",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0042"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0062",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0229",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k55",
+   "predicate": "has_possible_cause",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0044"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0063",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0244",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0245",
+   "predicate": "has_common_fault",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0047"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0064",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k68",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k65",
+   "predicate": "has_possible_cause",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0050"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0065",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k65",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k67",
+   "predicate": "leads_to",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0053"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0066",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k65",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k66",
+   "predicate": "leads_to",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0054"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0067",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k69",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k74",
+   "predicate": "uses_tool",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0066"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0068",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k70",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k75",
+   "predicate": "uses_tool",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0073"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0069",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k70",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k83",
+   "predicate": "allows_custom_tool",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0095"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0070",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k80",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k81",
+   "predicate": "uses_tool",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0100"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0071",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0204",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k86",
+   "predicate": "has_contamination_site",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0109"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0072",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0201",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k70",
+   "predicate": "tested_by",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0110"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0073",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k88",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k85",
+   "predicate": "applies_to",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0112"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0074",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k89",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k73",
+   "predicate": "uses_tool",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0115"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0075",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k90",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k91",
+   "predicate": "uses_tool",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0124"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0076",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k90",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k92",
+   "predicate": "requires_companion",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0128"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0077",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k93",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k94",
+   "predicate": "has_fault_root",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0135"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0078",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k93",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k95",
+   "predicate": "has_common_fault",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0137"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0079",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k93",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k96",
+   "predicate": "has_common_fault",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0138"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0080",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k93",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k91",
+   "predicate": "tested_by",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0139"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0081",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k93",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k97",
+   "predicate": "remedied_by",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c03s3:0143"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 42,
+   "printed_page_label": "34",
+   "section_id": "c03s3",
+   "asset_id": null,
+   "locator": "MD page:42 + page image p0042_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "pdf 第42页页首两段：承接上页的工艺培训与工艺规范句；作者关于阀体维修靠人员细心与思考而非昂贵设备、再制造流程不能替代人员作用、后市场企业比原厂制造和发动机再制造更依赖人员素质的观点。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 42,
+   "printed_page_label": "34",
+   "section_id": "c03s3",
+   "asset_id": null,
+   "locator": "MD page:42 + page image p0042_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "pdf 第42页正文：阀体拆下后不宜立即完全解体；密封垫不良的后果，美款变速器新阀体垫及紧固后的厚度范围，三类密封垫缺陷及其可能的厚度增量与交叉渗漏。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p42:e3",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 42,
+   "printed_page_label": "34",
+   "section_id": "c03s3",
+   "asset_id": null,
+   "locator": "MD page:42 + page image p0042_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "pdf 第42页正文：4L60E 阀体上 A、B、C 三处可先确定的故障点及各自后果；接手他人修过的阀体时要查滑阀边缘撬痕，用指甲检查，边缘不得有撬痕，图3-19 用一字旋具挑滑阀内侧面的正确做法。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 43,
+   "printed_page_label": "35",
+   "section_id": "c03s3",
+   "asset_id": null,
+   "locator": "MD page:43 + page image p0043_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "pdf 第43页正文：油路相互关联，换档故障按执行元件、分支油路、主油路倒查；三类现象各自的追查路线；别克 4T65E 换档品质问题与锁止故障的排查链；引出丰田 U250E 离合器烧毁的例子（句子续于下页）。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 43,
+   "printed_page_label": "35",
+   "section_id": "c03s3",
+   "asset_id": "c03s3-F43-1",
+   "locator": "figure 图3-16, pdf page 43, crop p0043_crop0_300dpi.png, bbox [45.0, 62.1, 168.0, 241.4] pt",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图3-16 阀体密封垫实物照片：深色垫片上分布多个圆孔、长孔和异形孔，无标注文字、无数据。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e3",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 43,
+   "printed_page_label": "35",
+   "section_id": "c03s3",
+   "asset_id": "c03s3-F43-2",
+   "locator": "figure 图3-17, pdf page 43, crop p0043_crop1_300dpi.png, bbox [168.8, 62.1, 485.2, 241.3] pt",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图3-17 4L60E 阀体油路板局部照片：三处位置用虚线圆加字母标出，A 在右上、C 在中部、B 在右下。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e4",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 43,
+   "printed_page_label": "35",
+   "section_id": "c03s3",
+   "asset_id": "c03s3-F43-3",
+   "locator": "figure 图3-18, pdf page 43, crop p0043_crop2_300dpi.png, bbox [45.5, 272.8, 264.5, 416.2] pt",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图3-18 手指捏持阶梯形滑阀、拇指指甲贴着阀芯棱边检查的特写照片，无标注文字。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p43:e5",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 43,
+   "printed_page_label": "35",
+   "section_id": "c03s3",
+   "asset_id": "c03s3-F43-4",
+   "locator": "figure 图3-19, pdf page 43, crop p0043_crop3_300dpi.png, bbox [265.5, 270.4, 484.5, 416.2] pt",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图3-19 小型一字旋具刀头伸到阀体内滑阀内侧面的照片，旁边放着弯钩状挑针与另一把旋具，无标注文字。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p44:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 44,
+   "printed_page_label": "36",
+   "section_id": "c03s3",
+   "asset_id": null,
+   "locator": "MD page:44 + page image p0044_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "pdf 第44页正文：由离合器反查其控制油路；C0、C1 经常烧毁，祸根之一是阀体内的离合器作用控制阀（图3-21），该阀长、热车易卡滞，是通往 C1、C0、B1 油路的开关阀；卡滞后供油异常、打滑脱档、两离合器同时作用的打结状态、ATF 流量下降乃至断流并反复烧毁执行元件。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p44:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 44,
+   "printed_page_label": "36",
+   "section_id": "c03s3",
+   "asset_id": "c03s3-F44-1",
+   "locator": "figure 图3-20, pdf page 44, crop p0044_crop0_300dpi.png, bbox [98.6, 62.1, 414.5, 245.8] pt",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图3-20 别克4T65E 油路关系框图：主油压进 AFL阀，AFL阀分流至 EPC电磁阀与 1-2、3-4换档电磁阀，顶部主油压连线接入转矩信号调节阀；转矩信号去 1-2、2-3、3-4蓄压阀框并指向换档品质；增压信号进主调压阀；调节主油压回主油压管线并进 TCC锁止作用阀/TCC锁止调压阀框，指向变矩器锁止问题。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p44:e3",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 44,
+   "printed_page_label": "36",
+   "section_id": "c03s3",
+   "asset_id": "c03s3-F44-2",
+   "locator": "figure 图3-21, pdf page 44, crop p0044_crop1_300dpi.png, bbox [101.6, 433.9, 411.4, 672.7] pt",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图3-21 产品渲染图：U150/U250 下阀板中抽出的多台阶滑阀，标注离合器作用控制阀与编号 27741-18K，另标注弹簧与端塞，左下为工具包 F-27741-TL18 及两根杆状工具。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 45,
+   "printed_page_label": "37",
+   "section_id": "c03s3",
+   "asset_id": null,
+   "locator": "MD page:45 + page image p0045_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "pdf 第45页正文：分解前可用的测试方法列举与先清洗吹干的前提；对“阀体测试只用阀体测试仪”的纠正（分解前不用、修复装电磁阀后综合测试、成熟厂商只在修复组装后测、杂质污染测试液、费时）；一线技工需要快速简便的方法判别磨损失效点。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 45,
+   "printed_page_label": "37",
+   "section_id": "c03s3",
+   "asset_id": "c03s3-F45-1",
+   "locator": "figure 图3-22, pdf page 45, crop p0045_crop0_300dpi.png, bbox [217.8, 266.8, 485.1, 448.9] pt",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图3-22 各种简单的测试方法拼图：左为夹装湿气测试板的手持阀体（湿气测试），中为 4L60E压力调节阀 阀孔内滑阀端部透光特写（光照法），右为插入硬币、两把旋具摇动滑阀的特写（摆动法）；两处标注文字均可辨认。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e3",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 45,
+   "printed_page_label": "37",
+   "section_id": "c03s3",
+   "asset_id": null,
+   "locator": "MD page:45 + page image p0045_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "pdf 第45页正文：光照法（高强度手电筒观察目测范围内的磨损，间隙过大时光线可穿过）与摆动法（4L60E 主调压阀上插硬币移到工作位置，两把一字旋具摇动滑阀，磨损严重时有明显晃动感）。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p45:e4",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 45,
+   "printed_page_label": "37",
+   "section_id": "c03s3",
+   "asset_id": null,
+   "locator": "MD page:45 + page image p0045_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "pdf 第45页正文：湿气测试法（压缩气须小于 30lbf/in²、经 SWAT-P1 测试板吹入预滴 ATF 的油路口、磨损时 ATF 从相邻开口吹出）的优点与不能定量的缺点、渐被真空测试法取代；真空测试法用真空泵、磨损越重读数越低、精度高可记录、需 VACTEST-01K 调试台与真空泵、投入远小于阀体测试仪。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p46:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 46,
+   "printed_page_label": "38",
+   "section_id": "c03s3",
+   "asset_id": "c03s3-F46-1",
+   "locator": "figure 图3-23, pdf page 46, crop p0046_crop0_300dpi.png, bbox [96.2, 62.1, 416.8, 283.8] pt",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图3-23 真空测试台实物照片：带 sonnax 标识的块体上装真空表、TEST 与 CAL 接头标记、标示为 BLEED 与 PUMP 的两个旋钮；压入式接头装在湿气测试板上、置于泡沫垫上；另有软管、扩管口接头螺母，真空泵标注为修包中不含。真空表表盘刻度数字与指针位置在 300dpi 裁块下模糊不可辨。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p46:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 46,
+   "printed_page_label": "38",
+   "section_id": "c03s3",
+   "asset_id": null,
+   "locator": "MD page:46 + page image p0046_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "pdf 第46页正文：真空测试台使用前必须先校验，校验后读数才有意义；六步校验步骤（组装并确认 TEST 至 CAL 之间无扩口软管、开电子真空泵、调 PUMP 阀至 5inHg（满量程 30inHg）、手指封住侧面标定节流孔、调 BLEED 阀至 25inHg、重复直至读数稳定达到 5 与 25inHg），须结合图3-25 操作。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p46:e3",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 46,
+   "printed_page_label": "38",
+   "section_id": "c03s3",
+   "asset_id": "c03s3-F46-2",
+   "locator": "figure 图3-24, pdf page 46, crop p0046_crop1_300dpi.png, bbox [99.3, 440.4, 413.7, 673.6] pt",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图3-24 真空测试的原理剖面示意图：真空测试板盖住被测油路口，空气自阀体下方开口进入（标注空气、箭头向上），穿过标注为测试的油路的通道，再经测试板与软管被抽出（标注空气、箭头向上）；阀孔内画有带弹簧的滑阀。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p47:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 47,
+   "printed_page_label": "39",
+   "section_id": "c03s3",
+   "asset_id": "c03s3-F47-1",
+   "locator": "figure 图3-25, pdf page 47, crop p0047_crop0_300dpi.png, bbox [74.7, 62.1, 455.3, 199.6] pt",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图3-25 真空测试台的校验示意（左右两幅，中间波浪线分隔并标校准步骤）：左图注调节 PUMP 阀门直至仪表显示为 5inHg，带圈 A 在左侧软管处、B 在接至真空电子泵的软管接头、C 指向一个旋钮；右图注调节 BLEED 阀门直至仪表显示为 25inHg，D 注明用手指按住小孔、E 指向另一旋钮，另有接至真空电子泵标注。两块表盘刻度数字不可辨。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p47:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 47,
+   "printed_page_label": "39",
+   "section_id": "c03s3",
+   "asset_id": null,
+   "locator": "MD page:47 + page image p0047_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "pdf 第47页正文：标定完成后测试结果前后一致、可重复，软管从 CAL 接头断开插入湿气测试板上的压入式接头即可测试；真空泵的真空容量（单位时间空气抽出量）最多要达到 85L/min，是选泵关键指标，容量太小影响测量准确性；图3-26 为推荐用泵，类似或接近的均可。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p47:e3",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 47,
+   "printed_page_label": "39",
+   "section_id": "c03s3",
+   "asset_id": null,
+   "locator": "MD page:47 + page image p0047_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "pdf 第47页正文：真空测试须先清洗并吹干阀体（残留杂质与 ATF 对真空起密封作用影响读数），虽费时但是小型修理厂的最好办法；索奈克斯改良件目录、修复资料与技术通报标明常见阀体各油路的湿气与真空测试位置（均为常见失效油路）及失效症状、原因与各检测点参考标准；满量程 30inHg、多数新阀体 20～22inHg、18inHg 以下可能有问题需修复或更换、索奈克斯修复件修复后 22～25inHg、个别油路最低标准 14 或 16inHg（资料中特别标出）。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p47:e4",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 47,
+   "printed_page_label": "39",
+   "section_id": "c03s3",
+   "asset_id": "c03s3-F47-2",
+   "locator": "figure 图3-26, pdf page 47, crop p0047_crop1_300dpi.png, bbox [45.8, 519.3, 223.7, 681.6] pt",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图3-26 电子真空泵实物照片：左侧电机、右侧带提手的旋片式泵体，顶部有加油盖等部件，底部为底座；泵体上的品牌与型号标签文字在 300dpi 裁块下模糊不可辨。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p47:e5",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 47,
+   "printed_page_label": "39",
+   "section_id": "c03s3",
+   "asset_id": "c03s3-F47-3",
+   "locator": "figure 图3-27, pdf page 47, crop p0047_crop2_300dpi.png, bbox [231.2, 476.1, 484.3, 677.0] pt",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图3-27 大众01M/01N 阀体的真空测试点照片：一只手把软管端头抵在阀体油路口上，阀体上方斜放带 sonnax 标识的透明测试板（引线标注为索奈克斯湿气测试板）；标注测试板上接头为 335U，阀体油路口为 340U、339U、309U、302U、303U。测试板上印的小字不可辨。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 48,
+   "printed_page_label": "40",
+   "section_id": "c03s3",
+   "asset_id": null,
+   "locator": "MD page:48 + page image p0048_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "pdf 第48页正文：真空测试要求理解原理、知道所测油路；图3-28 盖住相邻油路为错误做法（数据虚高）、图3-29 为正确做法；油路形状各异可自制各种形状测试板（图3-30）；不同位置标准不同——图3-31 中靠两边油路 18～20inHg、中间几个位置达到 12in 即可（正文单位印作 in），边上为油路末端只测一端间隙、中间两边都有开口同时测两边而间隙加倍故读数小一半左右。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 48,
+   "printed_page_label": "40",
+   "section_id": "c03s3",
+   "asset_id": "c03s3-F48-1",
+   "locator": "figure 图3-28, pdf page 48, crop p0048_crop0_300dpi.png, bbox [37.2, 148.9, 285.9, 268.8] pt",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图3-28 错误的测试照片：长条形透明平板测试板压在阀体油路面上、覆盖范围明显大于单个油路口，手指按住板子；引线标注“待测油路”指向板下一处油路口。板边缘小字印字不可辨。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e3",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 48,
+   "printed_page_label": "40",
+   "section_id": "c03s3",
+   "asset_id": "c03s3-F48-2",
+   "locator": "figure 图3-29, pdf page 48, crop p0048_crop1_300dpi.png, bbox [284.4, 148.9, 476.0, 268.8] pt",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图3-29 正确的测试照片：手指把小测试板压在阀体的单个油路口上，未遮住旁边油路，左上角有一把小旋具类工具；图上无文字标注。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e4",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 48,
+   "printed_page_label": "40",
+   "section_id": "c03s3",
+   "asset_id": "c03s3-F48-3",
+   "locator": "figure 图3-30, pdf page 48, crop p0048_crop2_300dpi.png, bbox [36.6, 379.0, 223.7, 524.2] pt",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图3-30 自制各种形状的真空测试板照片：三块透明板料平放——左侧带 sonnax 标识、有凸出小舌（舌上有细管接头），中间长方形板（上端接头、下端小孔），右侧较大的长方形板（中部有接头）。左侧板上的小字印字不可辨。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e5",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 48,
+   "printed_page_label": "40",
+   "section_id": "c03s3",
+   "asset_id": "c03s3-F48-4",
+   "locator": "figure 图3-31, pdf page 48, crop p0048_crop3_300dpi.png, bbox [224.4, 379.0, 476.5, 524.2] pt",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图3-31 不同位置的油路有不同的真空测试标准：阀体油路板照片叠印五个读数标注，自左至右为 20inHg、12inHg、12inHg、18inHg、18inHg；图中未注明是哪款变速器的阀体。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p48:e6",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 48,
+   "printed_page_label": "40",
+   "section_id": "c03s3",
+   "asset_id": null,
+   "locator": "MD page:48 + page image p0048_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "pdf 第48页正文：气压测试法开头——大型再制造厂可用效率更快的气吹法；需按阀体型号量身开发的测试板（图3-32）；压缩气经测试板接头吹入油路、压力表读数；气缸用于稳定气压（车间气压不稳、不用气缸影响读数）；三四块阀板的阀体可同时固定在一块测试板上逐一测试；可自动化（自动切换进气、自动记录数据于电脑）并据积累数据发现阀板失效规律、设计固定修复菜单（末词跨页）。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p49:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 49,
+   "printed_page_label": "41",
+   "section_id": "c03s3",
+   "asset_id": null,
+   "locator": "MD page:49 + page image p0049_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "pdf 第49页正文：修复菜单指必须修复的位置以及所使用的修复零件的列表，据此高效翻新并保证质量；气压测试优点——批量再制造不必事先清洗阀体（真空法需先清洗吹干，原文印作“不需要实现”）、不要求操作者理解阀体或原理、逐接头测试记录、管理人员依数据决定修复；缺点——测试板需定制且须耐多次拆装、成本较高、只适用批量生产。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p49:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 49,
+   "printed_page_label": "41",
+   "section_id": "c03s3",
+   "asset_id": "c03s3-F49-1",
+   "locator": "figure 图3-32, pdf page 49, crop p0049_crop0_300dpi.png, bbox [67.7, 101.9, 462.4, 401.2] pt",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图3-32 09G 阀体的空气测试设备黑白照片：两块带脚平板测试板——上方一块成排布压入式接头并放有深色垫板状零件，下方一块固定带电磁阀的阀体、多根透明管接到接头；右上方横卧气罐（罐身 CRAFTSMAN 字样可辨）与装在调压组件上的两块压力表、调压过滤件与管路。压力表刻度与读数、气罐标签小字、调压件刻度不可辨。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p49:e3",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 49,
+   "printed_page_label": "41",
+   "section_id": "c03s3",
+   "asset_id": null,
+   "locator": "MD page:49 + page image p0049_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "pdf 第49页正文：滑阀与阀孔、尤其与阀套之间易积聚杂质，不用特殊清洗方法不易在不分解时清除，阀套内杂质甚至使阀套和阀芯难以取下；完全分解、拆下每个阀和阀套并彻底清洗完全吹干后做真空检测最准确；带阀套的滑阀可直接目测过度磨损间隙——把阀芯略从阀套中抽出并摇动可明显感觉磨损过度（图3-33）。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p49:e4",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 49,
+   "printed_page_label": "41",
+   "section_id": "c03s3",
+   "asset_id": null,
+   "locator": "MD page:49 + page image p0049_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "pdf 第49页正文：垂度测试法——有些阀可用，如 4T60E、CD4E 的锁止离合器阀（图3-34）；把阀倒插入阀孔，阀孔与阀芯工作面之间的间隙使滑阀下垂，超过一定下垂量即判别磨损量已超最大限度；临界下垂量由滑阀几何尺寸决定，可用相似三角形原理计算求得。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p50:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 50,
+   "printed_page_label": "42",
+   "section_id": "c03s3",
+   "asset_id": "c03s3-F50-1",
+   "locator": "figure 图3-33, pdf page 50, crop p0050_crop0_300dpi.png, bbox [44.4, 62.1, 296.3, 205.9] pt",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图3-33 摇摆测试特写照片：阀芯从阀套中抽出一部分，阀套为圆筒形、阀芯杆伸出一端，可见横向销槽结构；无文字标注。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p50:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 50,
+   "printed_page_label": "42",
+   "section_id": "c03s3",
+   "asset_id": "c03s3-F50-2",
+   "locator": "figure 图3-34, pdf page 50, crop p0050_crop1_300dpi.png, bbox [300.5, 62.1, 468.6, 205.9] pt; brand read via zoom _scratch/zoom/z_p50_c1_dial.png",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图3-34 垂度测试圆形特写照片：铝阀体阀孔内滑阀杆端朝下伸出，带表盘的指针式测表测头自下而上顶在杆端，旁有手指；表盘品牌字样 Peacock 经放大裁块（_scratch/zoom/z_p50_c1_dial.png）可辨，表盘刻度数字与读数不可辨；无其他标注文字。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p50:e3",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 50,
+   "printed_page_label": "42",
+   "section_id": "c03s3",
+   "asset_id": null,
+   "locator": "MD page:50 + page image p0050_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "pdf 第50页正文：阀体修复装电磁阀后作为总成在阀体测试仪中测试；测试仪模拟变速器运行状态、绕过变速器电控单元控制电磁阀与阀体；每条油路有对应油压读数，用 ATF 或专用测试液液压测试；阀体测试仪是最后终极测试设备；国内专业厂家使用程度低（价格贵、数据分析需高技术工程师）；驱动程序对 6 档及以上新型变速器难以模拟实车、成功率有待提高；国外再制造厂商自行开发测试程序；小型专业维修厂用实车测试可能更可行但须能修整台变速器且有实车。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p50:e4",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 50,
+   "printed_page_label": "42",
+   "section_id": "c03s3",
+   "asset_id": "c03s3-F50-3",
+   "locator": "figure 图3-35, pdf page 50, crop p0050_crop2_300dpi.png, bbox [35.5, 501.3, 265.6, 677.7] pt",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图3-35 阀体总成测试照片：阀体装夹在测试设备中、测试液喷溅，引线标注“严重泄漏”指向一处喷油部位；另有阀件、夹具与管路。标注可辨认。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p50:e5",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 50,
+   "printed_page_label": "42",
+   "section_id": "c03s3",
+   "asset_id": "c03s3-F50-4",
+   "locator": "figure 图3-36, pdf page 50, crop p0050_crop3_300dpi.png, bbox [265.2, 501.3, 476.7, 677.8] pt",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图3-36 阀体测试仪宣传照：柜式设备，前面板印 SuperFlow 标识（其下小字标语模糊，疑为 TECHNOLOGIES GROUP，未确证），顶部为敞开槽体，右侧悬臂支架托一台笔记本电脑，设备带脚轮；背景大幅轮廓艺术字被画框裁切、无法辨读。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p51:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 51,
+   "printed_page_label": "43",
+   "section_id": "c03s3",
+   "asset_id": null,
+   "locator": "MD page:51 + page image p0051_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "pdf 第51页正文：流量测试法成本低廉，用索奈流量计测油路泄漏量，尤其锁止或散热油路；挂车使用测散热器 ATF 流量（图3-37），接阀体测试仪或总成测试台测泄漏流量，是油压值的补充；变矩器、散热器、润滑油路中流量测试比油压更重要；CD4E 主调压阀平衡油路的小泄漏也能测出；须与液压测试机（如阀体测试仪）及带示波功能的万用表或解码器同用，流量计自带数码显示器精度不足以捕捉微小变化；图3-38 的探头接法及可分析的油路功能状态。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p51:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 51,
+   "printed_page_label": "43",
+   "section_id": "c03s3",
+   "asset_id": "c03s3-F51-1",
+   "locator": "figure 图3-37, pdf page 51, crop p0051_crop0_300dpi.png, bbox [217.8, 128.7, 485.5, 332.7] pt",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图3-37 路试中实时监测散热流量照片：车内驾驶位视角（转向盘、仪表台、后视镜可见），后视镜下方垫板上悬挂一只带数码显示窗的小型流量计，两根细管向下引出。显示屏读数数字与机身品牌字样在 300dpi 裁块下模糊不可辨。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p51:e3",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 51,
+   "printed_page_label": "43",
+   "section_id": "c03s3",
+   "asset_id": "c03s3-F51-2",
+   "locator": "figure 图3-38, pdf page 51, crop p0051_crop1_300dpi.png, bbox [111.7, 416.8, 418.6, 675.4] pt",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图3-38 索奈流量计与阀体测试台一起使用俯视照片：带电磁阀的阀体装在浅色测试台板上，多根透明管与黑色线缆相连；引线标注“索奈流量计探头”（指向左上方圆筒形探头及线缆）与“散热器油路流量调节阀”（指向右上方管路中的一只调节阀）。两处标注可辨认。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 52,
+   "printed_page_label": "44",
+   "section_id": "c03s3",
+   "asset_id": null,
+   "locator": "MD page:52 + page image p0052_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "pdf 第52页正文：索奈流量计优点（测量精确、成本较低）与缺点（探头不耐热，ATF 达 90～100℃ 以上会被烧坏）；装车路试使用不会有问题（探头接在散热器回油管上，ATF 已过散热器降温）；在阀体测试台上使用要注意测试液加热温度，原文印作“最后在常温下使用”。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 52,
+   "printed_page_label": "44",
+   "section_id": "c03s3",
+   "asset_id": null,
+   "locator": "MD page:52 + page image p0052_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "pdf 第52页正文：图3-39 为用索奈流量计检测分析本田变速器散热流量、找出阀体内锁止油路问题；本田变速器经常因变矩器供油不足导致变矩器锁止抖动或锁止离合器烧毁，根源是阀体内锁止油路的设计导致变矩器或散热油路流量不足。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e3",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 52,
+   "printed_page_label": "44",
+   "section_id": "c03s3",
+   "asset_id": "c03s3-F52-1",
+   "locator": "figure 图3-39, pdf page 52, crop p0052_crop0_300dpi.png, bbox [41.0, 196.0, 472.3, 508.5] pt",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图3-39 折线图（本田MAXA 4档和5档）：纵轴“流量/频率”双值刻度（0.0/0、0.4/56、0.6/83、0.8/111、1.0/139、1.2/167、1.4/194、1.6/222、1.8/250、2.0/278、2.2/305、2.4/333、2.6/361，未见 0.2 档标签），右上角标“正常流量、差的流量”；横轴六个阶段（热车 P 档；热车怠速、R 档、D 档；1～3 档加速；4 档、5 档滑行；TCC 作用；停车后再走）；实线为正常的锁止释放油路流量、虚线为差的锁止释放油路流量；图内注虚线往往转速要达到 1500r/min 后才能增加散热器流量、正常值不应低于 0.8（热车怠速时）；图下图注两行：高温问题的相关故障现象（锁止摩擦片失效、过热故障码是 TC740 故障码、TCC 锁止抖动、工作温度过高 115～182℃）；安装索奈克斯改良型锁止调压阀 98892-04K 后油温降到不超过 82℃。全部文字与数字在 300dpi 裁块下可辨认。",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e4",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 52,
+   "printed_page_label": "44",
+   "section_id": "c03s3",
+   "asset_id": null,
+   "locator": "MD page:52 + page image p0052_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "pdf 第52页下半为下一节开头：四、巧用油压表来诊断自动变速器故障——油压表早在变速器用电脑之前就是诊断工具，可检查油泵状态、主油压增压情况、压力调节阀与增压阀运行状况、最低与最高主油压值，甚至不拆油底壳查出滤网壳裂缝，还能判断升档冲击是否因非原厂摩擦片；第二段：很多修理人员忽视油压表，工具箱里可能从来没有，不靠油压值理诊断思路而只换件（句子跨页至 pdf 第53页，本批未读后半）。",
+   "reader_model": "glm-flash-free"
+  }
+ ],
+ "open_questions": [
+  "pdf 第42页页首两段（工艺培训残句与“误区/人员因素”段）属第二节阀体翻新工艺流程的收尾，本批按页范围登记并抽取，是否并入前一批次（pdf 36–41）由整合方决定；首句主语在 pdf 第41页，未读。",
+  "4T65E 换档品质排查链中的“转矩信号阀”与锁止排查链及图3-20 中的“转矩信号调节阀”是否为同一阀，书中未明说（本批按同一部件处理并在 claim 中注明）。",
+  "美款变速器阀体垫厚度的具体适用车型，以及“正常的阀体紧固力矩”的数值，书中未给出。",
+  "图3-39 图注中的“过热故障码是 TC740 故障码”仅见图内印字，正文未说明该故障码的含义与出处。",
+  "pdf 第47页“真空容量……最多要达到 85L/min”的原文措辞与“应达到”的通常理解有出入，本批按原文登记，最终语义需人工复核。",
+  "pdf 第49页“不需要实现对阀体进行清洗”与第52页“最后在常温下使用”两处疑为排印误植（“事先”“最好”），本批按原文登记并在 claim 中注明。",
+  "pdf 第52页末段（第四节第二段）句子跨至 pdf 第53页，后半句未读。"
+ ]
+}

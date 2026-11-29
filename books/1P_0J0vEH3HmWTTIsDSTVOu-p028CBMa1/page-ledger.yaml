@@ -306,53 +306,101 @@ pages:
   - book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p42:e2
   note: scanned page visual reading
 - pdf_index: 43
-  page_status: PENDING
-  section_ids: []
+  page_status: PROCESSED_VISION
+  section_ids:
+  - c05
   assets: []
   evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  note: scanned page visual reading (markdown OCR layer + page images)
 - pdf_index: 44
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_VISION
+  section_ids:
+  - c05
+  assets:
+  - asset_id: c05-F44-1
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 52.8
+    - 189.5
+    - 319.0
+    - 522.9
+    note: null
+  evidence_ids:
+  - book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p44:e1
+  note: scanned page visual reading (markdown OCR layer + page images)
 - pdf_index: 45
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_VISION
+  section_ids:
+  - c05
+  assets:
+  - asset_id: c05-F45-1
+    asset_kind: TABLE
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 43.2
+    - 121.4
+    - 472.6
+    - 249.5
+    note: null
+  - asset_id: c05-F45-2
+    asset_kind: TABLE
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 48.0
+    - 293.6
+    - 465.4
+    - 376.6
+    note: null
+  - asset_id: c05-F45-3
+    asset_kind: TABLE
+    asset_status: INTERPRETED_SCOPED
+    bbox:
+    - 48.0
+    - 413.5
+    - 465.4
+    - 559.8
+    note: null
+  evidence_ids:
+  - book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e1
+  - book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e2
+  - book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p45:e3
+  note: scanned page visual reading (markdown OCR layer + page images)
 - pdf_index: 46
-  page_status: PENDING
-  section_ids: []
+  page_status: PROCESSED_VISION
+  section_ids:
+  - c05
   assets: []
   evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  note: scanned page visual reading (markdown OCR layer + page images)
 - pdf_index: 47
-  page_status: PENDING
-  section_ids: []
+  page_status: PROCESSED_VISION
+  section_ids:
+  - c05
   assets: []
   evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  note: scanned page visual reading (markdown OCR layer + page images)
 - pdf_index: 48
-  page_status: PENDING
-  section_ids: []
+  page_status: PROCESSED_VISION
+  section_ids:
+  - c05
   assets: []
   evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  note: scanned page visual reading (markdown OCR layer + page images)
 - pdf_index: 49
-  page_status: PENDING
-  section_ids: []
+  page_status: PROCESSED_VISION
+  section_ids:
+  - c05
   assets: []
   evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  note: scanned page visual reading (markdown OCR layer + page images)
 - pdf_index: 50
-  page_status: PENDING
-  section_ids: []
+  page_status: PROCESSED_VISION
+  section_ids:
+  - c05
   assets: []
   evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  note: scanned page visual reading (markdown OCR layer + page images)
 - pdf_index: 51
   page_status: PENDING
   section_ids: []

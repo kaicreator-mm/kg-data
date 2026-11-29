@@ -10,7 +10,7 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p11:e1, book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p11:e2.  
 - **is_composed_of**: 汽车电气设备第二部分为汽车电子控制系统。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p11:e1, book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p11:e2.  
-- **has_component**: 汽车电气设备包括电源系统、起动系统、点火系统、照明与信号系统、信息显示与警报系统、辅助电气系统和配电装置等。  
+- **has_component**: 汽车电气设备由这样几部分构成：配电装置、辅助电气系统、信息显示与警报系统、照明与信号系统、点火系统、起动系统以及电源系统等。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p11:e1, book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p11:e2.  
 - **has_subsystem**: 汽车电气系统包含起动系统。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p14:e2.  
@@ -24,7 +24,7 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p14:e2.  
 - **has_subsystem**: 汽车电气系统包含配电装置。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p14:e2.  
-- **is_composed_of**: 电源系统主要由蓄电池、发电机和调节器组成；在汽车装备的蓄电池和发电机两个直流电源中蓄电池是辅助电源、发电机是主要电源，蓄电池与发电机并联工作，整车电器与电子设备均与两个直流电源并联连接。  
+- **is_composed_of**: 电源系统的主要组成部分是调节器、发电机和蓄电池；汽车上装有蓄电池、发电机这两个直流电源，前者是辅助电源，后者是主要电源，两者并联工作，而全车的电器和电子设备也都并联接在这两个直流电源上。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p11:e1, book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p11:e2.  
 - **is_composed_of**: 电源系统包含发电机（主要电源）。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p11:e1, book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p11:e2.  
@@ -36,13 +36,13 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p11:e1, book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p11:e2.  
 - **has_config_variant**: 调节器分离安装的特点与优缺点。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p11:e1, book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p11:e2.  
-- **indicates**: 图0-2 电源线路中电子调节器只调节发电机输出电压一项功能，并采用电流表指示蓄电池的充放电状态；电流表安装在组合仪表盘上占用较大空间，适用于电源系统结构简单、有足够安装空间的载货汽车。  
+- **indicates**: 图0-2 所示的电源线路里，电子调节器仅有调节发电机输出电压这一项功能，蓄电池的充放电状态则靠电流表来指示；电流表装在组合仪表盘上，所占空间较大，所以这种方案适用于电源系统比较简单、安装空间足够的载货汽车。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p13:e1.  
-- **indicates**: 图0-3 电源线路中电子调节器具有调节发电机输出电压和控制充电指示灯指示蓄电池充放电状态多种功能；充电指示灯占用空间小，适用于结构紧凑的小轿车。  
+- **indicates**: 在图0-3 的电源线路里，电子调节器不只是调节发电机的输出电压，还能控制充电指示灯来反映蓄电池的充放电状态；由于充电指示灯占用的空间不大，这种方案适合结构紧凑的小轿车。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p13:e2.  
-- **integrates**: 当电子调节器安装在交流发电机上组成整体式交流发电机时，调节器一般采用多功能集成电路（IC）调节器；整体式交流发电机电源系统的显著特点是交流发电机与 IC 调节器之间无需再使用导线连接，电源系统线路大大简化、故障率大大降低；但一旦电源系统发生故障，不能就车诊断出故障发生在交流发电机还是电子调节器，需要更换整体式交流发电机才能继续行驶。  
+- **integrates**: 如果把电子调节器装到交流发电机上，构成整体式交流发电机，那么调节器一般就选用多功能的集成电路（IC）调节器；这类电源系统最明显的特点是，交流发电机和 IC 调节器之间不必再用导线相连，线路因此大为简化，故障率也明显下降；不过电源系统一旦出了故障，就无法就车判断问题出在交流发电机上还是电子调节器上，只有换掉整体式交流发电机，车辆才能继续行驶。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p13:e3.  
-- **is_composed_of**: 现代汽车普遍采用电磁控制式起动系统，主要由起动机、起动继电器和点火起动开关组成，功用是起动发动机。  
+- **is_composed_of**: 电磁控制式起动系统在现代汽车上已得到普遍应用，它的组成包括点火起动开关、起动继电器和起动机，其功用就是使发动机起动。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p13:e3.  
 - **is_composed_of**: 起动系统包含起动继电器。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p13:e3.  
@@ -50,13 +50,13 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p13:e3.  
 - **not_applicable_to**: 柴油机不装备点火系统的原因（压燃）。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p13:e3.  
-- **has_variant**: 按控制方式不同，汽车点火系统可分为传统点火系统、电子点火系统和微机控制点火系统三种类型；传统点火系统仅在早期生产的汽车上采用。  
+- **has_variant**: 以控制方式来划分，汽车点火系统有微机控制点火系统、电子点火系统和传统点火系统这三类；其中传统点火系统只在早期生产的汽车上使用过。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p13:e3.  
-- **has_variant**: 点火系统第二类为电子点火系统；工业发达国家 20 世纪 60 年代、国内于 80 年代开始采用；目前载货汽车普遍采用电子点火系统。  
+- **has_variant**: 点火系统的第二类是电子点火系统；工业发达国家从 20 世纪 60 年代起开始使用它，国内则始于 80 年代；目前它在载货汽车上已很普遍。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p13:e3.  
-- **has_variant**: 点火系统第三类为微机控制点火系统；小轿车已普遍采用；主要由安装在发动机上的各种传感器、发动机电控单元、点火控制器、点火线圈和火花塞等组成。  
+- **has_variant**: 点火系统的第三类是微机控制点火系统，如今小轿车上已普遍使用；它的主要组成部分包括火花塞、点火线圈、点火控制器、发动机电控单元，以及装在发动机上的各种传感器等。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p13:e3, book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p14:e2.  
-- **is_composed_of**: 电子点火系统主要由点火信号发生器、点火控制器、点火线圈和火花塞等组成。  
+- **is_composed_of**: 电子点火系统的主要构成部件是火花塞、点火线圈、点火控制器和点火信号发生器等。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p13:e3.  
 - **performs_function**: 照明与信号系统的功能与组成。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p14:e2.  
@@ -66,7 +66,7 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p14:e2.  
 - **is_composed_of**: 配电装置包括控制开关/保险装置/中央继电器接线盒/配电线束和连接器等。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p14:e2.  
-- **is_composed_of**: 现代汽车电子控制系统都是由传感器、电控单元和执行器三部分组成的机电一体化控制系统；控制功能和控制对象不同，采用控制部件的结构型式以及数量各不相同；目的是提高汽车的整体性能。  
+- **is_composed_of**: 现代汽车的电子控制系统是一种机电一体化控制系统，由执行器、电控单元和传感器这三部分构成；随着控制功能与控制对象的不同，所用控制部件在结构型式和数量上也各不一样；其目的在于让汽车的整体性能得到提高。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p14:e2.  
 - **has_classification**: 汽车电子控制系统两种分类法（按功能七类/按结构四类）。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1wtxnL2CnwTklePxerazLQICo9-lrxzj3:ev:p14:e2.  

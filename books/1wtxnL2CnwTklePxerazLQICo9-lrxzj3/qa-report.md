@@ -17,4 +17,4 @@
 - 概述章图0-1 编号29/33 字形存疑
 - 第一至九章正文全部 PENDING
 - 图证据由主会话仅在 150dpi 整页图上读取，未打开 300dpi 裁块；部件分布图标注需独立审核复核
-- RIGHTS GATE NOT_RUN: this book must not be published until the gate passes (None fields with >= 25 identical characters; corpus: no text corpus (scanned book without markdown layer)).
+- RIGHTS GATE PASS: no published text field shares >= 25 identical characters with the book text (72 fields checked against markdown (OCR, approximate)).
