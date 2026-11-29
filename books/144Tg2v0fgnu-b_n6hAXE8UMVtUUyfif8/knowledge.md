@@ -288,3 +288,161 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e5.  
 - **wired_to**: 10A STOP 保险丝（BAT 侧）经 8(IG) 接点以 R 线下行；其下行终点未读清。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e3.  
+- **supplies_power_to**: BAT 侧 30A EFI MAIN 保险丝输出经接点（1）与 12(1E) 等转接点引至 EFI 继电器触点一侧。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e1.  
+- **supplies_power_to**: BAT 侧 20A A/F 保险丝经接点 2(A) 向空燃比继电器触点侧供电。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e1.  
+- **supplies_power_to**: BAT 侧 10A IG2 保险丝输出经接点向 IG2 继电器供电。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e1.  
+- **supplies_power_to**: BAT 侧 20A ST AM2 保险丝以 B(*2) 线接点火开关 E23 的 AM2 端。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e1.  
+- **supplies_power_to**: BAT 侧 7.5A AM1 保险丝经接点 4(1) 以 O(*2) 线接点火开关 E23 的 AM1 端。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e1.  
+- **supplies_power_to**: BAT 侧 7.5A AM2 保险丝输出以 Y(*1) 线经转接接到车身ECU 的 AM2 引脚（4(A)）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e1.  
+- **supplies_power_to**: 10A IGN 保险丝（点火开关处于 IG 位置时通电）经 9(IG) 接点、Y 线与 12(3F) 转接接到发动机ECU 的 IGSW 引脚。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e2.  
+- **supplies_power_to**: BAT 侧 10A STOP 保险丝经 8(IG) 接点以 B 线接 A19 制动灯开关一侧。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e2.  
+- **wired_to**: 点火开关 E23 画有 AM1/ACC/IG1/ST1/AM2/IG2/ST2 七组触点；其中 ACC/IG1/ST1/ST2 的引出线未逐段读清。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e1.  
+- **wired_to**: 车身ECU 引脚排可辨：AM1（6(B)，L(*1) 线）、AM2（4(A)，Y(*1) 线）、IG2D（11(A)，LG(*1) 线）、STR2（6(D)，V(*1) 线）、STR（8(B)，G 线）；另有 ACCR/STSW/CANL/CANH/TACH 标签（P(*1)/GR(*1) 等线），其后段脚号未读清。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e1, book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e2.  
+- **wired_to**: 启动切断继电器与 ST 继电器、车身ECU 的 STR/STSW/ACCR 引脚同处智能钥匙启动允许电路（*1 配置）；各端子逐段接线未读清。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e1.  
+- **wired_to**: 燃油蒸发ECU 的 VGND 端（脚8，W 线）经 NA1 与 CA2 转接接到发动机ECU 的 VPMP 引脚（42(A)）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e2.  
+- **wired_to**: 发罐压力传感器的 SGND 端（脚2，BR 线）经转接接到发动机ECU 的 EPPM 引脚（76(B)）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e2.  
+- **wired_to**: 发罐压力传感器的 VOUT 端（脚3，B 线）经转接接到发动机ECU 的 PPMP 引脚（77(B)）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e2.  
+- **wired_to**: 发罐压力传感器的 VCC 端（脚4，Y 线）经转接接到发动机ECU 的 VCPP 引脚（75(B)）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e2.  
+- **wired_to**: 燃油蒸发ECU 的 MTRB 端（脚1，G 线）经转接接到发动机ECU 的 MPMP 引脚（34(A)）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e2.  
+- **wired_to**: 燃油蒸发ECU 的 MGND 端（脚6，W-B 线）与排气阀的 VLVB 端（脚9，GR 线）引出方向可辨，但远端去向未读清。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e2.  
+- **wired_to**: 空气流量传感器的 E2G 端以 LG 线接到发动机ECU 的 E2G 引脚（73(B)）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e2.  
+- **wired_to**: 空气流量传感器的 VG 端以 L-B 线接到发动机ECU 的 VG 引脚（72(B)），为进气量信号线。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e2.  
+- **wired_to**: 空气流量传感器的 THA、E2 端分别以 P、G-R 线接到发动机ECU 的 THA、ETHA 引脚，为进气温度信号与地线。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e2.  
+- **wired_to**: 曲轴位置传感器 C50 以带屏蔽层的 G 线接到发动机ECU 的 NE+ 引脚（110(B)，小字）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e2, book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e4.  
+- **wired_to**: 加热型氧传感器（2列2号）C51 的 OX2B、E2、HT2B 引脚经屏蔽线接到发动机ECU 的 OX2B、EX2B、HT2B 对应引脚。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e4.  
+- **wired_to**: 加热型氧传感器（1列2号）C52 的 OX1B、HT1B、E2 引脚经屏蔽线接到发动机ECU 的 OX1B、HT1B、EX1B 对应引脚。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e4.  
+- **wired_to**: C51 与 C52 的 +B 引脚均有引出线，但馈电来源未读清（疑与空燃比继电器输出相关，未证实）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e4.  
+- **wired_to**: 加热型氧传感器（1列1号）C15 的 A1A+（脚3，L 线）、A1A-（脚4，P 线）、HA1A（脚1，G 线）以屏蔽线接到发动机ECU 的 A1A+（93(B)）、A1A-（116(B)）、HA1A（109(B)）引脚。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e5.  
+- **wired_to**: C15 的 +B 引脚（脚2）以 W 线向下汇入图中带 (D) 圈号标注的横向母线；该母线的性质与起点未读清。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e5.  
+- **wired_to**: 加热型氧传感器（2列1号）C35 的 A2A+（脚3，BR 线）、A2A-（脚4，Y 线）、HA2A（脚1，B-W 线）以屏蔽线接到发动机ECU 的 A2A+（120(B)）、A2A-（119(B)）、HA2A（109(B)）引脚。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e5.  
+- **wired_to**: C35 的 +B 引脚（脚2）以 B 线向下汇入横向母线（与 C15 的 +B 汇流方式类似）；母线起点未读清。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e5.  
+- **wired_to**: 1号爆震传感器 V1 经 CV1 转接与屏蔽线接到发动机ECU 的 KNK1 引脚（95(B)，R 线）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e5.  
+- **wired_to**: 2号爆震传感器 V2 经 CV1 转接与屏蔽线接到发动机ECU 的爆震信号引脚（EKNK 94(B) 一侧，G 线可见）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e5.  
+- **wired_to**: VVT传感器（1列进气侧）C41 的 WV1+、WV1-、VC 引脚接到发动机ECU 的 WV1+（69(B)）、WV1-（92(B)）、VCV1（115(B)）引脚。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e5.  
+- **wired_to**: VVT传感器（2列进气侧）C45 的 WV+、WV-、VC 引脚接到发动机ECU 的 WV2+（67(B)）、WV2-（90(B)）、VCV2（113(B)）引脚。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e5.  
+- **wired_to**: VVT传感器（1列排气侧）C40 的 EV1+、EV1-、VC2 引脚接到发动机ECU 的 EV1+（68(B)）、EV1-（91(B)）、VCE1（114(B)）引脚。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e5.  
+- **wired_to**: VVT传感器（2列排气侧）C44 的 EV2+、EV2-、VC2 引脚接到发动机ECU 的 EV2+（66(B)）、EV2-（89(B)）及 VCE2 引脚。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e5.  
+- **wired_to**: 凸轮轴正时机油控制电磁阀（右排气侧）C42 的两根线接到发动机ECU 排气侧 OCV 控制引脚（OE1+（12(B)）、OE1-（10(B)）小字可辨）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e5.  
+- **wired_to**: 凸轮轴正时机油控制电磁阀（左排气侧）C46 的两根线接到发动机ECU 的 OE2+、OE2- 引脚。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e5.  
+- **wired_to**: 凸轮轴正时机油控制电磁阀（右进气侧）C43 的两根线接到发动机ECU 的 OC1+、OC1- 引脚。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e5.  
+- **wired_to**: 凸轮轴正时机油控制电磁阀（左进气侧）C47 的两根线接到发动机ECU 的 OC2+、OC2- 引脚。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e5.  
+- **wired_to**: 1缸喷油器 C7 的控制线接到发动机ECU 的 #10 引脚（45(B)，小字）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e2, book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e4.  
+- **wired_to**: 2缸喷油器 C9 的控制线接到发动机ECU 的 #20 引脚（44(B)，小字）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e2, book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e4.  
+- **wired_to**: 3缸喷油器 C8 的控制线接到发动机ECU 的 #30 引脚（43(B)，小字）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e2, book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e4.  
+- **wired_to**: 4缸喷油器 C10 的控制线接到发动机ECU 的 #40 引脚（42(A)，小字）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e2, book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e4.  
+- **wired_to**: 5缸喷油器 C36 的控制线接到发动机ECU 的 #50 引脚（脚号小字疑为 76(B)，与上半区 EPPM 疑似重号，置信低）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e2.  
+- **wired_to**: 6缸喷油器 C31 的控制线接到发动机ECU 的 #60 引脚（脚号小字疑为 77(B)，与上半区 PPMP 疑似重号，置信低）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e2.  
+- **wired_to**: 1缸喷油器 C7 的脚1 以 W 线汇入六缸喷油器共用的 W 供电母线。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e4.  
+- **wired_to**: 2缸喷油器 C9 的脚1 以 W 线汇入共用 W 供电母线。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e4.  
+- **wired_to**: 3缸喷油器 C8 的脚1 以 W 线汇入共用 W 供电母线。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e4.  
+- **wired_to**: 4缸喷油器 C10 的脚1 以 W 线汇入共用 W 供电母线。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e4.  
+- **wired_to**: 5缸喷油器 C36 的脚1 以 W 线汇入共用 W 供电母线。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e4.  
+- **wired_to**: 6缸喷油器 C31 的脚1 以 W 线汇入共用 W 供电母线。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e4.  
+- **wired_to**: 发罐清除电磁阀 C6（脚1 侧为 G-R 线可辨）经汇流点与转接接到发动机ECU 的 PRG 引脚（108(B)，V 线）一侧。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e2.  
+- **wired_to**: C24 VSV电磁阀（另一只标签小字未读清的电磁阀与其并列）经 B/W-L 等线接到发动机ECU 的 ACIS（107(B)）、ACM（42(B)）引脚一带。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e2.  
+- **wired_to**: 冷却液温度传感器 C4 的脚2 以 B 线接到发动机ECU 的 THW 引脚（79(B)），脚1 以 P 线接到 ETHW 引脚（78(B)）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e5.  
+- **wired_to**: 节气门体总成 C5 的 VTA1（脚1，Y 线）、VC（脚2，B 线）、VTA2（脚3，W-L 线）、E2（脚4，P 线）分别接到发动机ECU 的 VTA1（98(B)）、VCTA（96(B)）、VTA2（99(B)）、ETA（97(B)）引脚。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e5.  
+- **wired_to**: 节气门电机 M+（脚5，G 线）与 M-（脚6，R 线）接到发动机ECU 的 M+（19(B)）与 M- 引脚（脚号两处读数不一，疑为 18(B)，置信中等）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e5.  
+- **wired_to**: 节气门电机 M+/M- 两根线外包屏蔽层；屏蔽层引出线的去向未读清。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e3.  
+- **wired_to**: 加速踏板位置传感器 A17 的六根线（L、O、B、Y、G、R）分别接到发动机ECU 的 VCP2、EPA2、VCPA、EPA、VPA、VPA2 引脚（个别脚号如 58(A)、60(A) 小字可辨）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e5.  
+- **wired_to**: 1缸点火线圈 C11 的 IGT 端接到发动机ECU 的 IGT1 引脚（脚号未读清）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e5, book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e6.  
+- **wired_to**: 2缸点火线圈 C13 的 IGT 端接到发动机ECU 的 IGT2 引脚（脚号未读清）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e5, book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e6.  
+- **wired_to**: 3缸点火线圈 C12 的 IGT 端接到发动机ECU 的 IGT3 引脚（38(B)，小字）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e5, book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e6.  
+- **wired_to**: 4缸点火线圈 C14 的 IGT 端接到发动机ECU 的 IGT4 引脚（37(B)，小字）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e5, book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e6.  
+- **wired_to**: 5缸点火线圈 C38 的 IGT 端接到发动机ECU 的 IGT5 引脚（36(B)，小字）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e6.  
+- **wired_to**: 6缸点火线圈 C39 的 IGT 端接到发动机ECU 的 IGT6 引脚（脚号未读清）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e6.  
+- **wired_to**: 六只点火线圈的 IGF 引脚线在汇流点并接后接到发动机ECU 的 IGF1 引脚（106(B)，小字）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e5, book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e6.  
+- **wired_to**: 四个车轮速度传感器的信号对 FL+/FL-、FR+/FR-、RL+/RL-、RR+/RR- 以 LG/V、P/L、R/L、B/W 线进入 ABS ECU（A25(C)/A26(A)/A60(B)）的 (A)/(B)/(C) 三排引脚（(A) 排 18/4/3/17/20/6/5/19、(B) 排 5/6/10/9/7/27/29/8、(C) 排 5/6/10/9/7/17/19/8）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e6.  
+- **wired_to**: ABS ECU 的 CANH/CANL 引脚（11(A)/25(A)，标签与引脚的逐一对位未读清）接入 CAN 总线，经 E42(A)/E43(B)/E44(C)/E62(G) 与 A40(A)/E41(B) 等中继线连接器与发动机ECU 的 CANH/CANL（41(A)/49(A)，小字）相连。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e6.  
+- **wired_to**: ABS ECU 的 SP1 信号以点线连至带 (*2)/(*3)/(*4)/(*5) 配置注释的引脚（12(A)? 等小字）；注释图例 *3 带 VSC 系统（TMC Made）、*4 带 VSC 系统（TMMK Made）、*5 不带 VSC 系统在页内可读。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e4, book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e6.  
+- **wired_to**: 组合仪表 F1(A)/F2(B) 内画有发动机转速表、冷却液温度表、里程表、MULTI.LCD、蜂鸣器、微处理器、DRIVE.IC、CAN总线连接器与故障指示灯；其电源侧接 10A MPX-B、10A DOME、7.5A GAUGE NO.2 等保险丝，具体引脚小字未逐个读清。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e4, book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e6.  
+- **wired_to**: 动力转向油压开关 C17 以 B 线接到发动机ECU 的 PSW 引脚（70(B)）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e6.  
+- **wired_to**: 钥匙发射ECU E15 的 EFI0/ELI1 端经 AE5 转接（L/G 线，带 *1/*2 变体标注）接到发动机ECU 的 IMI/IMO 引脚（脚号未读清）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e5, book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e6.  
+- **wired_to**: 智能钥匙链相关：E50 ID代码盒、E15 钥匙发射ECU 与 C56 发射ECU 之间画有 1C 系列转接点、CAN+/CAN- 引脚及 L(*1)/G(*1)/L(*2)/G(*2) 变体线；逐段接线未读清。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e3, book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e4, book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e5.  
+- **wired_to**: 冷却风扇ECU 出现在组合仪表区附近，可见两根引出线（其中一根为 G 线）经转接外引；具体接线未读清。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e4, book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e6.  
+- **wired_to**: 车身ECU 的 CANL/CANH/TACH 一侧有 B(*1)/B/W/W-B/GR 横向线与 (A)(B)(C) 圈号标注向页右缘延伸；远端系统未读清。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e2.  
+- **wired_to**: A43 中继线连接器出现在喷油器线束中（可见 BR(*2)、Y(*1) 等线穿过）；具体穿线引脚未读清。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e3.  
+- **wired_to**: A58(A)/E40(B) 中继线连接器出现于点火/启动电路区（6(B) 等引脚可见）；具体穿线未读清。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e1.  
+- **wired_to**: A41(A)/A42(B) 中继线连接器在本页多处出现（含 8(A)/9(A) 穿接 BATT 馈电、10(CA3) 附近穿接等）；逐处穿线未读清。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e1, book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e2, book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e6.  
+- **wired_to**: A40(A)/E41(B) 中继线连接器画有 2/6/8（A 侧）与 4/10（B 侧）引脚及内部虚线；穿接线内容未读清。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e6.  
+- **wired_to**: E42(A)/E43(B)/E44(C)/E62(G) 中继线连接器画有 2(G)/6(G) 与 2(A)/1(A)/2(B)/10(B) 引脚，并有 14/13 与 FE3 相关转接；CAN 线经此穿接，逐段路由未读清。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e6.  
+- **wired_to**: C57 中继线连接器在本页两处出现：一处在 ECU 搭铁汇流区，另一处带 15(EAT) 引脚标注；具体穿线未读清。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e5, book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e6.  

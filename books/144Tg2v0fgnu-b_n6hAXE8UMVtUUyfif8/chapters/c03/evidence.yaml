@@ -52,3 +52,67 @@ evidence:
   observation_summary: 该瓦片（配合三处局部放大）支持 IGSW/TACH/TC/SPD/CANL/CANH 六个引脚的线色与 AE5 转接读出、驻车控制ECU（A25(C)/A26(A)/A60(B)）的四轮速度信号输入、CANH 引脚组与 SP1 的配置变体点线、E42(A)/E43(B)/E62(G) 中继线连接器及 FE3/EE3 相关转接、图右缘「见ABS系统电路图」指引，以及
     A26 黑色面板图。
   reader_model: glm-flash-free
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e1
+  source_book_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8
+  pdf_page_index: 9
+  printed_page_label: '6'
+  section_id: c03
+  asset_id: c03-F9-1
+  locator: tiles p0009_r0c0_300dpi.png
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 该瓦片支持供电树与启动链抽取——30A EFI MAIN/10A IGN/10A IG2/20A ST AM2/7.5A AM1/7.5A AM2/20A A/F 保险丝、EFI/空燃比/燃油泵/IG2/ST/启动切断继电器、E23 点火开关触点、E6-E9 车身ECU 左半引脚（AM1 6(B)、AM2 4(A)、IG2D 11(A)、STR2 6(D)、STR
+    8(B)）、N10 燃油泵、C1 空挡位置开关与 *1/*2 注释均在此读出。
+  reader_model: glm-flash-free
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e2
+  source_book_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8
+  pdf_page_index: 9
+  printed_page_label: '6'
+  section_id: c03
+  asset_id: c03-F9-1
+  locator: tiles p0009_r0c1_300dpi.png
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 该瓦片（配合中断前已生成的局部放大）支持车身ECU 右侧引脚标签、N17 燃油蒸发ECU 七脚与 ECU 侧 VPMP/EPPM/PPMP/VCPP/MPMP 对应、C2 空气流量传感器 E2G/VG 线色与 73(B)/72(B)、PRG(108(B))/ACIS(107(B))/ACM(42(B))/BATT(20(A))、C6 发罐清除电磁阀、10A
+    STOP 与 A19 制动灯开关、10A IGN 到 IGSW 链的读出。
+  reader_model: glm-flash-free
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e3
+  source_book_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8
+  pdf_page_index: 9
+  printed_page_label: '6'
+  section_id: c03
+  asset_id: c03-F9-1
+  locator: tiles p0009_r1c0_300dpi.png
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 该瓦片支持 FL MAIN 3.0W 保险丝与蓄电池、喷油器面板 C7/C8/C9/C10/C36/C37 灰色、A43 中继线连接器、下半区 C5 节气门体六脚与屏蔽、四只 VVT 传感器面板与四只凸轮轴正时机油控制电磁阀面板、E50 ID代码盒与 E15 钥匙发射ECU 面板的读出。
+  reader_model: glm-flash-free
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e4
+  source_book_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8
+  pdf_page_index: 9
+  printed_page_label: '6'
+  section_id: c03
+  asset_id: c03-F9-1
+  locator: tiles p0009_r1c1_300dpi.png
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 该瓦片（配合已有放大）支持六只喷油器线圈框脚1 汇入 W 母线、A53 VSV（进气管控制）、C50 曲轴位置传感器与 C51/C52 加热型氧传感器箱、*3-*5 注释（VSC 配置）、GAUGE NO.2/MPX-B/DOME 保险丝、组合仪表 F1(A)/F2(B)、E10 数据连接器、冷却风扇ECU、C56 发射ECU 与速度传感器面的读出。
+  reader_model: glm-flash-free
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e5
+  source_book_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8
+  pdf_page_index: 9
+  printed_page_label: '6'
+  section_id: c03
+  asset_id: c03-F9-1
+  locator: tiles p0009_r2c0_300dpi.png
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 该瓦片（配合已有放大）确认 A55(A)/C55(B) 发动机ECU 及其上排 THW 79(B)/ETHW 78(B)/VTA1 98(B)/VCTA 96(B)/VTA2 99(B)/ETA 97(B)/M+ 19(B)、VVT 与 OCV 引脚（69/92/115、67/90/113、68/91/114、66/89 等）、下排 A1A+/A2A+/KNK1
+    95(B)/EKNK 94(B)、C15/C35/V1/V2/C57、点火线圈 C11-C14 与 A55 面板。
+  reader_model: glm-flash-free
+- id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e6
+  source_book_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8
+  pdf_page_index: 9
+  printed_page_label: '6'
+  section_id: c03
+  asset_id: c03-F9-1
+  locator: tiles p0009_r2c1_300dpi.png
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 该瓦片（配合已有放大）支持 IGT3-IGT6/PSW 70(B)/SPD/CANL/CANH 引脚、六缸点火线圈 C11/C13/C12/C14/C38/C39、C17 动力转向油压开关、A25(C)/A26(A)/A60(B) ABS ECU（CANH/CANL 11(A)/25(A)、SP1、轮速三排引脚）、E42-E44-E62 中继线连接器与 FE3
+    相关 14/13、A40(A)/E41(B)、组合仪表内部（转速表/水温表/MIL 等）与 C55 黑色面板的读出。
+  reader_model: glm-flash-free

@@ -164,14 +164,29 @@ pages:
   - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e3
   - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e4
   - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p8:e5
-  note: engine control system circuit 1AZ-FE/2AZ-FE (300dpi tiles); extraction run
-    stalled and was stopped, page 8 output kept
+  note: engine control system circuits 1AZ-FE/2AZ-FE and 2GR-FE (300dpi tiles; about
+    23 zoom crops)
 - pdf_index: 9
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_VISION
+  section_ids:
+  - c03
+  assets:
+  - asset_id: c03-F9-1
+    asset_kind: CIRCUIT_DIAGRAM
+    asset_status: PARTIAL
+    bbox: 整页（3x2 瓦片全覆盖，另利用中断前已生成的 11 处局部放大图核对引脚号）
+    note: '喷油器 #10-#60 的 ECU 侧脚号（45(B)/44(B)/43(B)/42(A)/76(B)/77(B) 小字，且 76/77 与上半区
+      EPPM/PPMP 疑似重号）; IGT1/IGT2/IGT6 的脚号；IGT3 38(B)/IGT4 37(B)/IGT5 36(B) 为小字中等置信;
+      A17 加速踏板位置传感器六线与 ECU 引脚的逐一对位; C51/C52 加热型氧传感器三线的'
+  evidence_ids:
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e1
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e2
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e3
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e4
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e5
+  - book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p9:e6
+  note: engine control system circuits 1AZ-FE/2AZ-FE and 2GR-FE (300dpi tiles; about
+    23 zoom crops)
 - pdf_index: 10
   page_status: PENDING
   section_ids: []

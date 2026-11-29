@@ -27,13 +27,14 @@ pilot_scope:
   - '3'
   - '4'
 - chapter_id: c03
-  label: 三、发动机控制系统：2.0L 1AZ-FE / 2.4L 2AZ-FE 发动机控制系统电路图（printed 5）
+  label: 三、发动机控制系统：2.0L 1AZ-FE / 2.4L 2AZ-FE 发动机控制系统电路图（printed 5）+ 3.5L 2GR-FE 发动机（非大陆车型）控制系统电路图（printed
+    6）
   pdf_pages_range:
   - 8
-  - 8
+  - 9
   printed_pages:
   - '5'
-  - '5'
+  - '6'
 page_offset_printed_minus_pdfindex: -3
 historical_artifacts: null
 graph_revision: 2
@@ -43,7 +44,7 @@ rights_gate:
   gate: PASS
   threshold: 25
   flagged: 0
-  max_run: 12
+  max_run: 15
   corpus_source: markdown (OCR, approximate)
   applied_rewrites: 0
   skipped_rewrites: 0
