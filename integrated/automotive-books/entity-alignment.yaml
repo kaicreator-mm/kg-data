@@ -1,5 +1,5 @@
 policy: equal normalized label+kind across books -> SAME_AS_CANDIDATE only; no auto same_as_verified; vehicle/transmission-variant merging forbidden without review
-candidates_total: 80
+candidates_total: 81
 candidates:
 - label_normalized: 万向传动装置
   kind: assembly
@@ -80,6 +80,13 @@ candidates:
   candidate_entity_ids:
   - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k59
   - book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k23
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
+- label_normalized: 减振弹簧
+  kind: Component
+  candidate_entity_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0308
+  - book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ent:k0211
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: 凸轮

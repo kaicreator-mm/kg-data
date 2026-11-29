@@ -630,3 +630,245 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0071:e05.  
 - **function**: 借助于锁止离合器，泵轮与涡轮得以直接相连，换句话说，发动机与自动变速器之间形成了机械连接；如此，液力变矩器处于高速比时的能量损耗得以减少，传动效率得到提高，汽车正常行驶时的燃油经济性也得到了改善，同时自动变速器油液过热的现象得以避免。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0071:e05.  
+- **is_positioned_ahead_of**: 在带锁止离合器的综合式液力变矩器内，锁止离合器布置在涡轮的前端一侧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e1.  
+- **has_part**: 构成锁止离合器的元件之一为锁止活塞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e1.  
+- **has_part**: 构成锁止离合器的元件之一为减振盘。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e1.  
+- **has_part**: 构成锁止离合器的元件之一为涡轮传动板。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e1.  
+- **is_fastened_to**: 涡轮传动板借助铆钉被固定在涡轮壳的前端面上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e1.  
+- **is_fastened_to**: 减振盘经由减振弹簧安装到涡轮传动板上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e1.  
+- **is_equivalent_to**: 减振盘在构造与功能两方面均等同于手动变速器中离合器从动盘上所装的减振器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e1.  
+- **has_feature**: 锁止活塞的圆柱面上开有若干条轴向槽，借这些槽与减振盘外缘的凸起相嵌接；活塞随涡轮一同旋转，同时能够沿凸起作前后方向的移动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e1.  
+- **has_feature**: 锁止活塞前端面的外缘部位附着摩擦材料，其表面材质与离合器片、制动器片所用者相同，作用是实现锁止离合器的接合。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e1.  
+- **has_part**: 图3-18 分解图中把端盖壳体标注为该型变矩器的一个组成部件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e2.  
+- **has_part**: 图3-18 分解图中把锁止活塞标注为该型变矩器的一个组成部件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e2.  
+- **has_part**: 图3-18 分解图中把减振盘标注为该型变矩器的一个组成部件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e2.  
+- **has_part**: 图3-18 分解图中把涡轮标注为该型变矩器的一个组成部件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e2.  
+- **has_part**: 图3-18 分解图中把导轮标注为该型变矩器的一个组成部件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e2.  
+- **has_part**: 图3-18 分解图中把推力轴承标注为该型变矩器的一个组成部件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e2.  
+- **has_part**: 图3-18 分解图中把泵轮标注为该型变矩器的一个组成部件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e2.  
+- **is_controlled_by**: 锁止离合器的动作有锁止信号阀参与控制，两阀共同起作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e3.  
+- **is_controlled_by**: 锁止离合器的动作有锁止继动阀参与控制，两阀共同起作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e3.  
+- **has_feature**: 锁止信号阀的阀芯下端承受速控油压，阀芯上端连通的油路与超速档换档阀的油路相同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e3.  
+- **operates_by**: 锁止离合器共有两种工作状态，状态的切换依靠改变液压油在变矩器内的流动方向来完成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e3.  
+- **separates_when**: 车速较低时锁止离合器进入分离状态，此刻液压油的流向由阀体内的锁止继动阀决定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e4.  
+- **has_oil_flow_path**: 分离状态下加压油液先流到锁止活塞的前侧，再从活塞后侧排出并送往油冷却器；因变矩器内油液发热量大，排出的油须经冷却后才送回变速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e4.  
+- **remains_disengaged**: 分离状态下活塞前后两侧油压相等，锁止活塞因此保持脱开，不与变矩器壳体发生接触。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e4.  
+- **locks_when**: 车辆以中、高速行驶（通常约60km/h）时锁止离合器进入锁止状态，此时液压油流向同样由阀体内的锁止继动阀决定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e5.  
+- **has_oil_flow_path**: 锁止状态下加压油液改从锁止活塞的后侧进入，而活塞前侧处于泄压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e5.  
+- **is_pressed_against**: 锁止状态下活塞被油压推动而紧贴到变矩器壳体上，与壳体连成一体同步旋转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p72:e5.  
+- **results_in**: 锁止离合器接合后，由于活塞与涡轮相连且泵轮本与壳体一体，活塞贴靠壳体相当于把泵轮与涡轮连成整体，两者转速差变为零，油液不再出现涡流，变矩器内发热随之很小，流出的油无需冷却即直接流回变速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p73:e3.  
+- **locks_when**: 锁止离合器投入工作的时机与车速相关联；通常在变矩器进入耦合器工作区之后，车辆以中速到高速行驶期间实施锁止。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p73:e4.  
+- **has_fault_mode**: 锁止离合器是液力变矩器里最易损坏的零件；就 01M、01N 两款变速器的使用经验看，约 6～7 年、行驶 20 万 km 上下即出现锁止离合器磨损打滑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p73:e5.  
+- **has_symptom**: 锁止离合器磨损打滑的典型症状：车以 60～80km/h 行驶且节气门开度较小时车身出现窜动感；开度加大后窜动消失；松开节气门再踩下时窜动重新变得明显。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p73:e5.  
+- **labelled_as**: 图3-19 剖视示意图中标注出摩擦片的位置。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p73:e1.  
+- **labelled_as**: 图3-19 剖视示意图中标注出工作液流的流向。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p73:e1.  
+- **labelled_as**: 图3-19 剖视示意图中以“活塞”一词标注出锁止活塞。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p73:e1.  
+- **labelled_as**: 图3-19 剖视示意图中标注出缓冲装置的位置。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p73:e1.  
+- **labelled_as**: 图3-19 剖视示意图中以“壳体”一词标注出变矩器壳体。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p73:e1.  
+- **labelled_as**: 图3-19 剖视示意图中标注出涡轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p73:e1.  
+- **labelled_as**: 图3-19 剖视示意图中标注出泵轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p73:e1.  
+- **labelled_as**: 图3-19 剖视示意图中标注出导轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p73:e1.  
+- **depicts**: 图3-20 剖视示意图内没有任何文字标注，仅以箭头指示锁止工况下液体的流动方向。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p73:e2.  
+- **has_failure_cause**: 使用劣质油或油液脏污属于锁止离合器磨损的主要原因之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p74:e1.  
+- **has_mechanism**: 出自灰底提示段：变矩器内工作液冲击其内部元件，使一部分能量损耗并转化为摩擦热，能量损耗造成传动效率下降；工作液过热时传动效率会进一步降低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p74:e1.  
+- **requires**: 出自灰底提示段：为维持变矩器的传动效率，锁止离合器未接合时液压油必须作体外循环，也就是必须流经油冷却器冷却。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p74:e1.  
+- **has_feature**: 早期液控液力式自动变速器的变矩器装有结构简单的离心式锁止离合器：离合器组件以内孔花键与涡轮轴相连，组件外缘布置若干块蹄铁，每块蹄铁表面都贴有摩擦材料衬片。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p74:e2.  
+- **operates_by**: 离心式锁止离合器随涡轮转速与离心力增大，蹄铁向外甩出并与变矩器壳体内圆表面接触；发动机的一部分动力经外壳、摩擦蹄铁和离合器组件传到涡轮轴，涡轮转速很高时离合器完全锁止，液力变矩与耦合都不再起作用，变为直接机械传动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p74:e2.  
+- **implies**: 离心式锁止离合器给出的经验信息是：锁止动作应在汽车高速状态下生效，且涡轮转速越高锁止效果越好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p74:e2.  
+- **resolves_limitation_of**: 液力控制式锁止离合器的出现，彻底解决了离心式离合器锁止效果完全依赖涡轮转速的问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p74:e2.  
+- **has_failure_cause**: 车轮制动器作用时发动机转矩会骤然增大，导致锁止活塞的摩擦材料与壳体内端面严重打滑；打滑频发既缩短锁止离合器寿命，又因油温上升、磨粒增多而影响自动变速器液压油的使用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p74:e2.  
+- **releases_when**: 车轮制动器起作用时，处于锁止状态的锁止离合器必须迅速释放。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p74:e2.  
+- **couples_with**: 油冷却器设置在散热器上，液压油的热量很大一部分靠散热器中的冷却液带走，因此变矩器油温与发动机冷却液温度直接关联。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p74:e2.  
+- **results_in**: 锁止离合器起作用时液力变矩与耦合作用失效，叶轮间介质的剪切不复存在，油温迅速下降并连带发动机冷却液温度下降，而过低的冷却液温度会影响发动机正常使用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p74:e2.  
+- **requires**: 因此在锁止离合器动作之前，对发动机冷却液温度加以控制是必要的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p74:e2.  
+- **is_implemented_by**: 上述锁止作用条件只有在电控自动变速器上、借助电子传感器的控制方式才能实现；各轿车的作用条件虽有差异，但基本条件大体一致。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p74:e3.  
+- **requires**: 锁止基本条件之一：汽车的车轮制动器处于非制动状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p74:e3.  
+- **requires**: 锁止基本条件之二：多功能开关指示变速器处于行驶档位，P 位与 N 位下不能锁止。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p74:e3.  
+- **requires**: 锁止基本条件之三：发动机冷却液温度不得低于规定值，通常为 50～60℃，具体数值因车型而异。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p74:e3.  
+- **requires**: 锁止基本条件之四：发动机节气门开度不在怠速状态，且节气门位置传感器必须有最小的电压输出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p74:e3.  
+- **requires**: 锁止基本条件之五：车速必须高于 37～65km/h 的车型限值；多数自动变速器在 3 档进入锁止工况，少数则在所有档位都可进入。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p74:e3.  
+- **has_maintenance_method**: 变矩器内部加装锁止离合器后功能扩大，但故障率与维修费用相应提高；液力变矩器属不可拆装总成，单纯总成更换的做法须改进；国内已开展先切割焊缝、经维修保养后重新焊接并做动平衡的维修方法，用以降低用户维修费用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p74:e4.  
+- **has_fault_mode**: 出自课题导语灰底段：液力变矩器外部变形或磨损会引起漏油与运转跳动；内部单向离合器损坏或轴向间隙不良会使自动变速器运行性能变差，严重时无法运行。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p75:e1.  
+- **checked_by**: 目视检查是液力变矩器基本检查的第一项，察看外部有无损伤与裂纹、是否因油液高温而外表发蓝。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p75:e2.  
+- **has_rule**: 目视检查的处置规则：连接螺栓损坏则更换；油泵驱动轴套磨损时应仔细检查油泵并更换液力变矩器；轴套表面轻度擦痕或损伤可用细砂布磨光。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p75:e2.  
+- **is_failure_prone_part_of**: 导轮单向离合器是液力变矩器易发生故障的部位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p75:e3.  
+- **results_in**: 单向离合器在锁止方向打滑时，导轮的变矩增矩作用消失，汽车起步或低速时的加速性能变坏，表现为低速区域发动机发闷、车速迟钝。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p75:e3.  
+- **results_in**: 单向离合器卡住时，变矩器进入耦合区（涡轮转速接近泵轮转速、汽车中高速行驶）后导轮不能转动，从涡轮流出的工作液在导轮处受阻，使中高速动力性能变差。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p75:e3.  
+- **results_in**: 单向离合器在非锁止方向出现半卡滞时，既影响发动机动力输出，又因半卡滞摩擦生热而使变矩器油温升高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p75:e3.  
+- **has_check_method**: 检查时用图3-21 所示专用工具固定单向离合器的内座圈，在外座圈上施加可测量的转矩。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p75:e4.  
+- **has_limit**: 出自灰底强调段：单向离合器在旋转方向的转矩必须小于 2.5N·m；转矩若超过 2.5N·m，说明单向离合器已经卡滞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p75:e4.  
+- **measured_with**: 图3-21 操作示意图中画出用扭力扳手施加转矩，并另注有自由转动、与导轮花键毂配合、拧紧工具等说明文字。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p75:e5.  
+- **produces_indicator**: 单向离合器处于轻微卡滞阶段时导轮因摩擦而过热，在液力变矩器的驱动毂上能观察到蓝色的过热斑迹。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p75:e6.  
+- **requires**: 无论单向离合器是卡滞还是打滑，处置办法都是更换整个液力变矩器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p75:e6.  
+- **has_fault_mode**: 锁止离合器发生故障时会引发多种症状：超速档下车速提升不明显，或锁止离合器振动、有噪声；打滑时容易造成液力变矩器高温；锁止不开时紧急制动会导致发动机熄火。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p76:e1.  
+- **has_feature**: 变矩器内锁止离合器的摩擦片与变速器内其他离合器摩擦片一样，由钢片粘结摩擦材料制成；数量一般仅一块，多的也不过两三块。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p76:e1.  
+- **has_check_method**: 变矩器解体检查是把变矩器剖开解体后对其内部元件进行检查的方法，最为直观彻底，但必须配备专用仪器设备，因此只有专业维修组织才能实施。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p76:e2.  
+- **measured_with**: 方法2 锁止离合器转矩能力试验：模仿实际工作情况通入气压使锁止离合器进入锁止状态，再用扭力扳手测出不打滑的最大扭转力矩；该试验需专用工具，工具可以购买。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p76:e2.  
+- **has_check_method**: 经验分析判断法在没有专用设备及工具的情况下使用，依据一些基本现象与状况来分析锁止离合器是否存在故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p76:e2.  
+- **should_separate_when**: 汽车高速行驶中紧急制动时，锁止离合器应当分离，让泵轮与涡轮脱离硬性连接，从而避免紧急制动时发动机熄火。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p76:e3.  
+- **is_released_via**: 液控液力式自动变速器中，紧急制动车速降低使速控油压降低，进而令锁止继动阀动作、锁止离合器分离；若锁止继动阀或其他控制油压出问题，锁止离合器将不能及时打开。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p76:e3.  
+- **sends_signal_to**: 驾驶电控液力式自动变速器猛踩制动时，制动踏板会带动制动开关动作，该开关随即把制动信号送给自动变速器电脑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p76:e3.  
+- **controls**: 自动变速器电脑接收到制动信号后，向锁止电磁阀发出指令。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p76:e3.  
+- **results_in**: 锁止电磁阀接到指令后动作，其动作又驱动锁止阀动作，使锁止离合器分离。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p76:e3.  
+- **has_check_method**: 液力变矩器杂音可用踩下和放松制动踏板的办法判断：轻踩踏板后杂音立刻消失、放松后又立刻出现且反复测试依旧，即可断定锁止离合器有故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p76:e3.  
+- **has_failure_cause**: 杂音的成因包括：变矩器泄油使锁止压力不足，杂音由打滑引起；锁止活塞与变矩器壳体因变形接触不良而打滑；变矩器壳体端面摆动或失去动平衡，旋转时产生共振噪声。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p76:e3.  
+- **has_check_method**: 经验判断的第一条：查看自动变速器油里有没有过多的摩擦材料碎屑，或者其他金属屑与脏物。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p76:e3.  
+- **has_check_method**: 经验判断之一：察看变矩器是否出现因过热而发蓝的迹象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p76:e3.  
+- **has_disposition_rule**: 若不存在磨屑、发蓝等情形且变矩器内摩擦材料没有严重磨损，该变矩器可以继续使用；若存在上述现象，则应更换变矩器或送专修厂检修。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p76:e3.  
+- **has_check_method**: 检查变矩器壳体是否偏摆时，先拆下变速器，把千分表架固定在发动机上、表针指在壳体外端面上，转动壳体一周并观察千分表的摆动量。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p76:e4.  
+- **has_limit**: 变矩器壳体的摆动量若超过 0.20mm，应更换新的液力变矩器总成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p76:e4.  
+- **measured_with**: 图3-22 示出变矩器轴套偏摆量的检查：把千分表架固定在发动机上对轴套测量，图中标注有千分表与变矩器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p76:e5.  
+- **has_check_method**: 检查变矩器轴套是否偏摆时同样先拆下变速器，把千分表固定在发动机上，在飞轮转动一周的过程中读取千分表指针的偏摆。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p77:e1.  
+- **has_limit**: 转动飞轮一整圈，如果千分表指针的摆差超过 0.03mm，可换一个安装角度重新装一遍予以校正，并在校正后的位置做好标记，保证以后仍按此位置安装；若怎么校正都不行，就更换液力变矩器总成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p77:e1.  
+- **has_fault_mode**: 出自灰底强调段：所谓液力变矩器内部干涉，主要说的是导轮与涡轮之间、导轮与泵轮之间发生的干涉；一旦存在干涉，变矩器运转时就会产生噪声。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p77:e2.  
+- **has_check_method**: 检查导轮与涡轮间干涉时，把变矩器与飞轮连接侧朝下放在台架上，插入油泵总成并确保油泵驱动轴套与油泵主动齿轮接合；再把变速器输入轴插入涡轮花键，使油泵和变矩器不动，顺时针、逆时针反复转动涡轮轴；转动不顺畅或有噪声即更换液力变矩器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p77:e3.  
+- **has_check_method**: 检查导轮与泵轮间干涉时，把油泵放在台架上并将变矩器装到油泵上，旋转变矩器使油泵驱动轴套与油泵主动齿轮接合；然后固定油泵并逆时针转动变矩器，转动不顺畅或有噪声即更换液力变矩器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p77:e4.  
+- **depicts**: 图3-23 示意把变速器输入轴插入涡轮花键的操作，图中标注有变速器输入轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p77:e8.  
+- **depicts**: 图3-23 示意插入油泵总成的操作，图中同时标注有油泵与变矩器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p77:e8.  
+- **is_assembled_onto**: 图3-24 示意把液力变矩器安装到油泵上进行导轮与泵轮干涉检查，图中标注有变矩器与油泵。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p77:e9.  
+- **has_maintenance_method**: 清洗方法一（须在专业自动变速器维修厂完成）：把变矩器壳体切成两半后清洗部件，检查磨损情况并更换磨损或断裂的部件，再将壳体焊接复原并进行动平衡测试及相关测试。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p77:e5.  
+- **has_maintenance_method**: 清洗方法二：用专用清洗机清洗——变矩器装到清洗机固定架上，清洗机以加压清洗剂冲洗，其驱动装置在冲洗的同时还驱动变矩器涡轮；清洗约需 15min，可冲掉绝大多数金属颗粒。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p77:e5.  
+- **requires**: 出自灰底强调段：自动变速器发生摩擦片烧蚀、锁止离合器或单向离合器过度磨损等严重故障后，变矩器内往往沉积大量金属碎屑，浸泡清洗无法除净，因此须更换液力变矩器；碎屑大量存在时变速器工作会产生噪声。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p77:e6.  
+- **requires**: 如果是因为变速器里的离合器或制动器片磨损，才需要检修或更换变速器，那就要格外留意变矩器内部留存的脏物。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p77:e7.  
+- **has_consequence**: 变矩器内残留杂质若清洗不净，装车后杂质流出可能堵塞滤网并使变速器再次损坏，因此应彻底清洗液力变矩器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p78:e1.  
+- **requires**: 出自灰底注意事项：拆下变矩器时，宜先做装配标记，装回时按原来的位置安装，避免破坏动平衡。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p78:e2.  
+- **requires**: 出自灰底注意事项：更换新的液力变矩器时，一定要注意其型号与原件相同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p78:e2.  
+- **requires**: 出自灰底注意事项：变速器总成与变矩器组合时，油泵驱动轴套与油泵主动轮之间的配合键槽要对齐插好，否则紧固固定螺栓时必然造成变矩器或油泵损坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p78:e2.  
+- **depicts**: 图3-25 为液力变矩器型号示意，图中变矩器毂部印有 OCDV 代号，并有箭头指向该标记。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p78:e3.  
+- **is_defined_as**: 变矩器“无档”指动力在变矩器中的传递中断，其显著特征是在任何档位下都没有一点驱动反应。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p78:e4.  
+- **has_failure_cause**: 无档原因之一是变矩器内没有工作液：变矩器的输入元件泵轮与输出元件涡轮之间没有任何机械连接，动力靠工作液传递；没有自动变速器油液就没有传递介质，动力传递无法进行。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p78:e4.  
+- **has_failure_cause**: 无档原因之二是涡轮与涡轮轴的连接松脱：涡轮叶片与涡轮轴为机械刚性连接，叶片与涡轮花键毂之间靠焊接，花键毂与涡轮轴之间靠花键连接；焊接处裂开或连接花键损坏，动力都无法经涡轮轴输出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p78:e4.  
+- **has_failure_cause**: 无档原因之三是涡轮及涡轮轴被卡死：变矩器内出现轴承损坏等情况时，涡轮与涡轮轴容易卡死在导轮轴或其轮毂上，二者不能转动，动力也就无法输出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p78:e4.  
+- **has_check_method**: 诊断变矩器无工作液时，先做手动换档试验确认符合任何档都无驱动反应的特征，再检查变速器油位是否正常、档位机构有无故障，之后才把注意力转向变矩器；具体办法之一是拆开自动变速器的冷却油管，检查是否有压力油流过。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p78:e5.  
+- **has_check_method**: 冷却油管油压判据：有油压说明变矩器内有足够的工作油液，同时说明油泵在工作（一般变矩器油液流出后就到冷却器）；无油压则有两种可能——油泵及主油路系统工作不正常、不能建立正确的油路压力，或冷却器进油管无油压且变矩器内无工作油液，此时故障原因可能是油道堵塞或控制阀体有故障等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p78:e5.  
+- **has_check_method**: 诊断涡轮轴与涡轮叶片连接松脱时，先排除变矩器以外的故障，再检查换档机构和冷却油道油压；若变矩器内也有油液则进一步做油压测试。当主油路压力正常、进档时有相应正常变化、油质检查未见明显变质和损坏、冷态与热态均无任何反应且变速器内无异响时，才能判断故障原因可能是变矩器内涡轮轴与涡轮花键连接脱落。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p78:e5, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p79:e1.  
+- **has_check_method**: 涡轮轴卡死的故障现象与诊断方法不同于前两类：前两类是动力传递中断，此类是动力在传递过程中受阻。操纵变速杆换档时应能感觉到变速器接合工作时的振动感；发动机空加速正常，进档后再加速时发动机最高转速不超过失速试验时的转速；另一重要现象是挂入各行驶档后汽车像在 P 位一样被死死卡住，使劲推车既不能前进也不能后退，而进 N 位又很正常。出现这种情况应先排除自动变速器控制系统故障的可能，再对变速器解体检查；若未发现故障，则再对变矩器进行检查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p79:e2.  
+- **has_symptom**: 传动效率低、油温高的故障现象：发动机工作正常而油耗增加，变速器及变速器油液温度很高，油液很容易变质，严重时还会从加油口处冒白烟；该现象经常出现在一些老式汽车中。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p79:e3.  
+- **has_failure_cause**: 原因之一是涡轮、泵轮及导轮间的叶片间隙过大：推力轴承等磨损使叶片间隙变大，工作时一部分液流能量损失并转化为热能，使油液温度升高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p79:e3.  
+- **has_failure_cause**: 原因之二是导轮单向离合器故障：锁止方向打滑时导轮变矩增矩作用消失，起步或低速时加速性能变坏（低速区发动机发闷、车速迟钝）；单向离合器卡住时，变矩器进入耦合区后导轮不转、从涡轮流出的工作液受阻，使中高速动力性能变差。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p79:e3.  
+- **has_failure_cause**: 原因之三是锁止离合器不工作或工作不良：锁止离合器一旦工作，变矩器就相当于刚性机械传动，本身不再有损失；若该锁止时锁不住，就必有一部分能量白白消耗在变矩器里，表现为传动效率偏低、油温过高、变速器过热。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p79:e3.  
+- **has_failure_cause**: 原因之四是变矩器中的油液不足或冷却油管堵塞，可通过液压测试进行分析，利用压缩空气检查并清通管道。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p79:e3.  
+- **has_symptom**: 液力变矩器不能进入锁止工况时，变速器也无法升入 4 档，因而车速上不去。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p79:e4.  
+- **requires**: 发动机冷却液温度在 50～60℃以上、车速高于 37～65km/h，是变矩器进入锁止工况最重要的前提条件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p79:e4.  
+- **has_check_method**: 判断办法：先把车预热，在车速 80～90km/h 时轻轻踩一下制动（只需让踏板离开制动灯开关一点；这个制动开关同时也是让变矩器脱开锁止的信号开关）。锁止一旦解除，发动机负荷变小，转速应当略有上升；如果踩下后转速毫无变化，就说明变矩器并没有处于锁止状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p79:e4.  

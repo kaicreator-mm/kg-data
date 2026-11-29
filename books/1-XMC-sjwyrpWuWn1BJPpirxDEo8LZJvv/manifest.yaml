@@ -19,7 +19,7 @@ book_status: BOOK_IN_PROGRESS
 book_completed: false
 pilot_scope:
 - chapter_id: c03s2t4
-  label: 模块三 课题二液力变矩器～课题四带锁止离合器的综合式液力变矩器
+  label: 模块三 课题二 液力变矩器、课题三 综合式液力变矩器（工作特性）+ 课题四 带锁止离合器的综合式液力变矩器首页（pdf 60-71）
   pdf_pages_range:
   - 60
   - 71
@@ -34,10 +34,19 @@ pilot_scope:
   printed_pages:
   - '46'
   - '51'
+- chapter_id: c03s4
+  label: 模块三 课题四 带锁止离合器的综合式液力变矩器（结构、操作、锁止条件，pdf 72 至 75 上半）+ 课题五 液力变矩器的检修（基本检查、常见故障诊断，pdf
+    75-79，未完）
+  pdf_pages_range:
+  - 72
+  - 79
+  printed_pages:
+  - '64'
+  - '71'
 page_offset_printed_minus_pdfindex: 8
 historical_artifacts: '#60 lane-2 M01-M07 TOC-only candidates exist (MODEL_GENERATED_UNVERIFIED);
   preserved untouched, not reused as body evidence'
-graph_revision: 2
+graph_revision: 3
 review_status: GENERATED_REVIEW_PENDING
 markdown_layer: md-books/1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv.md (404p text layer, permanent)
 rights_gate:
@@ -46,6 +55,6 @@ rights_gate:
   flagged: 0
   max_run: 24
   corpus_source: pdf text-layer dump
-  applied_rewrites: 103
+  applied_rewrites: 111
   skipped_rewrites: 0
   note: null
