@@ -1,0 +1,2081 @@
+{
+ "book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+ "chapter_id": "c09e",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1501",
+   "label": "非独立悬架",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1502",
+   "label": "纵置板簧式非独立悬架",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1503",
+   "label": "螺旋弹簧非独立悬架",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1504",
+   "label": "空气弹簧非独立悬架",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1505",
+   "label": "独立悬架",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1506",
+   "label": "横臂式独立悬架",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1507",
+   "label": "纵臂式独立悬架",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1508",
+   "label": "烛式独立悬架",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1509",
+   "label": "麦弗逊式独立悬架",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1510",
+   "label": "多连杆式独立悬架",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1511",
+   "label": "钢板弹簧",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1512",
+   "label": "U形螺栓",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1514",
+   "label": "螺旋弹簧",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1516",
+   "label": "弹簧下座",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1517",
+   "label": "弹簧上座",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1518",
+   "label": "弹簧软垫",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1519",
+   "label": "橡胶隔振块",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1520",
+   "label": "后轴",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1521",
+   "label": "纵摆臂",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1522",
+   "label": "横向推力杆",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1523",
+   "label": "加强杆",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1524",
+   "label": "囊式空气弹簧",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1525",
+   "label": "压气机",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1526",
+   "label": "油水分离器",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1527",
+   "label": "压力调节器",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1528",
+   "label": "储气筒",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1529",
+   "label": "储气罐",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1530",
+   "label": "车身高度调节阀",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1531",
+   "label": "非簧载质量",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1532",
+   "label": "扭杆弹簧",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1533",
+   "label": "纵臂",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1534",
+   "label": "纵臂轴",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1536",
+   "label": "主销",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1537",
+   "label": "套筒",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1538",
+   "label": "横摆臂",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1539",
+   "label": "带轴承的隔振块总成",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1540",
+   "label": "双向作用筒式减振器",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1541",
+   "label": "主销轴线",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1542",
+   "label": "解放CA1091型汽车前悬架",
+   "kind": "System",
+   "applicability": "解放CA1091"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1543",
+   "label": "奥迪100型轿车后悬架",
+   "kind": "System",
+   "applicability": "奥迪100"
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0001",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1542",
+   "predicate": "has_type",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1502",
+   "value": null,
+   "statement": "解放CA1091型汽车的前悬架（图9-40）属于纵置板簧式非独立悬架。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p222:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 解放CA1091"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0002",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1501",
+   "predicate": "has_type",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1502",
+   "value": null,
+   "statement": "纵置板簧式是非独立悬架的一种结构形式，本节将其列为第一种。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p222:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0003",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1501",
+   "predicate": "has_type",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1503",
+   "value": null,
+   "statement": "螺旋弹簧非独立悬架是非独立悬架的另一种形式，书中以奥迪100型轿车后悬架为例。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p222:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0004",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1501",
+   "predicate": "has_type",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1504",
+   "value": null,
+   "statement": "空气弹簧非独立悬架是非独立悬架的又一种形式，以囊式空气弹簧为弹性元件（图9-42为示意图）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0005",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1502",
+   "predicate": "has_part",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1511",
+   "value": null,
+   "statement": "纵置板簧式非独立悬架的钢板弹簧，其两端卷耳孔中压入衬套。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p222:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 解放CA1091"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0006",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1502",
+   "predicate": "has_part",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1512",
+   "value": null,
+   "statement": "钢板弹簧的中部用两个U形螺栓固定在前桥上。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p222:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 解放CA1091"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0007",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1502",
+   "predicate": "has_feature",
+   "object_id": null,
+   "value": "前端固定铰链支点，后端吊耳可摆动",
+   "statement": "钢板弹簧前端卷耳用钢板弹簧销与前支架相连形成固定的铰链支点；后端卷耳经钢板弹簧吊耳销与吊耳相连，吊耳通过铰链挂在后支架上并可自由摆动，以适应弹簧变形时两卷耳中心线间距的改变。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p222:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 解放CA1091"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0008",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1502",
+   "predicate": "has_feature",
+   "object_id": null,
+   "value": "铰链加吊耳固定结构被广泛采用",
+   "statement": "这种用铰链和吊耳把钢板弹簧两端固定到车架上的结构，在纵置板簧式非独立悬架中被广泛采用。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p222:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0009",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1543",
+   "predicate": "has_type",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1503",
+   "value": null,
+   "statement": "奥迪100型轿车的后悬架（图9-41）是螺旋弹簧非独立悬架。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p222:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪100"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0010",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1503",
+   "predicate": "has_part",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1514",
+   "value": null,
+   "statement": "螺旋弹簧套装在减振器的外面。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p222:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪100"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0011",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1503",
+   "predicate": "has_feature",
+   "object_id": null,
+   "value": "减振器下连接环经螺栓与自锁螺母连后轴",
+   "statement": "减振器下端的连接环用螺栓和自锁螺母与后轴相连。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p222:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪100"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0012",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1503",
+   "predicate": "has_part",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1516",
+   "value": null,
+   "statement": "弹簧下座紧套在减振器缸筒外面，靠减振器外筒上沿圆周分布的三个凸台限位。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p222:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪100"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0013",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1503",
+   "predicate": "has_part",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1517",
+   "value": null,
+   "statement": "弹簧上座用螺栓固定到车身底板上。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p222:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪100"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0014",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1503",
+   "predicate": "has_part",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1518",
+   "value": null,
+   "statement": "弹簧与弹簧上座之间装有弹簧软垫，用来阻止车轮的高频振动传到车身。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p222:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪100"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0015",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1503",
+   "predicate": "has_part",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1519",
+   "value": null,
+   "statement": "弹簧上座与车身之间还装有橡胶隔振块，既起隔振作用，又保证减振器的上铰链点不发生运动干涉。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p222:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪100"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0016",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1503",
+   "predicate": "has_part",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1520",
+   "value": null,
+   "statement": "左右车轮由一根整体后轴相连。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p222:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪100"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0017",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1503",
+   "predicate": "has_part",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1521",
+   "value": null,
+   "statement": "纵摆臂的后端与车轴焊成一体，其前端头部孔内装橡胶衬套，连接螺栓穿过衬套与车身相连，形成橡胶铰链点。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p222:e2",
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p223:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪100"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0018",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1503",
+   "predicate": "has_principle",
+   "object_id": null,
+   "value": "后轴绕橡胶铰链中心连线摆动，两方向干涉由橡胶衬套消除",
+   "statement": "车轮跳动时，整个后轴在汽车纵向平面内绕左右两侧橡胶铰链的中心连线摆动，与此同时左右车轮还绕横向推力杆与车身的铰链点在横向平面内摆动；由于各铰接点都采用橡胶衬套，两个方向摆动的干涉得以消除。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p223:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "车",
+    "轮",
+    "跳",
+    "动",
+    "时",
+    "适用对象: 奥迪100"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0019",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1503",
+   "predicate": "has_application",
+   "object_id": null,
+   "value": "一般只用作轿车后悬架",
+   "statement": "螺旋弹簧非独立悬架通常只用于轿车的后悬架。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0020",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1503",
+   "predicate": "has_part",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1522",
+   "value": null,
+   "statement": "纵、横向推力杆是这种悬架的导向机构，用来承受和传递车轮与车身之间的纵向、横向作用力及其力矩。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0021",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1503",
+   "predicate": "has_part",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1523",
+   "value": null,
+   "statement": "加强杆的作用是增强横向推力杆的安装强度，并使车身受力均匀。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0022",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1504",
+   "predicate": "has_part",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1524",
+   "value": null,
+   "statement": "囊式空气弹簧的上下两端分别固定在车架和车桥上。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0023",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1504",
+   "predicate": "has_part",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1525",
+   "value": null,
+   "statement": "压气机产生压缩空气，是空气弹簧的气源。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0024",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1504",
+   "predicate": "has_part",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1526",
+   "value": null,
+   "statement": "压气机产生的压缩空气先经油水分离器，再经压力调节器进入储气筒。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0025",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1504",
+   "predicate": "has_part",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1527",
+   "value": null,
+   "statement": "压力调节器使储气筒内的压缩空气保持一定压力。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0026",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1504",
+   "predicate": "has_part",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1528",
+   "value": null,
+   "statement": "储气筒用于储存经压力调节后的压缩空气。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0027",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1504",
+   "predicate": "has_part",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1529",
+   "value": null,
+   "statement": "储气罐通过管路与空气弹簧相通。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0028",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1504",
+   "predicate": "has_part",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1530",
+   "value": null,
+   "statement": "车身高度调节阀控制储气罐和空气弹簧中的空气压力。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0029",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1504",
+   "predicate": "has_principle",
+   "object_id": null,
+   "value": "空气弹簧只传垂直力，纵横向力由推力杆传递",
+   "statement": "空气弹簧与螺旋弹簧一样只能传递垂直力，其纵向力、横向力及相应力矩由纵向推力杆和横向推力杆传递；这种悬架中同样要装减振器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0030",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1505",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "两侧车轮各自独立地与车架或车身弹性连接",
+   "statement": "独立悬架的结构特点是：两侧的车轮各自独立地与车架或车身作弹性连接。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0031",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1505",
+   "predicate": "has_advantage",
+   "object_id": null,
+   "value": "两侧车轮单独运动互不影响",
+   "statement": "优点之一：在弹性元件一定的变形范围内，两侧车轮可以单独运动、互不影响，在不平道路上行驶时可减少车架和车身的振动，并有助于消除转向轮不断偏摆的不良现象。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "悬",
+    "架",
+    "弹",
+    "性",
+    "元",
+    "件",
+    "一",
+    "定",
+    "的",
+    "变",
+    "形",
+    "范",
+    "围",
+    "内",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0032",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1531",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "不由弹簧支承的质量",
+   "statement": "非簧载质量指不由弹簧支承的质量；独立悬架能减小汽车的非簧载质量，使悬架受到的冲击载荷随之减小，可以提高汽车的平均行驶速度。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0033",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1505",
+   "predicate": "has_advantage",
+   "object_id": null,
+   "value": "断开式车桥使重心下降",
+   "statement": "优点之三：采用断开式车桥后，发动机总成的位置可以降低并前移，使汽车重心下降，行驶稳定性得到提高。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0034",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1505",
+   "predicate": "has_disadvantage",
+   "object_id": null,
+   "value": "结构复杂、成本高、维修不便、轮胎磨损重",
+   "statement": "独立悬架的缺点是构造复杂、制造成本高、维修不方便、轮胎磨损较严重。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0035",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1505",
+   "predicate": "has_application",
+   "object_id": null,
+   "value": "轿车转向轮和越野汽车",
+   "statement": "独立悬架在轿车的转向轮和越野汽车上得到广泛采用。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0036",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1505",
+   "predicate": "has_feature",
+   "object_id": null,
+   "value": "弹性元件多为螺旋弹簧和扭杆弹簧",
+   "statement": "独立悬架大多用螺旋弹簧或扭杆弹簧作弹性元件，其结构类型很多（图9-43）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0037",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1505",
+   "predicate": "has_type",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1506",
+   "value": null,
+   "statement": "车轮在汽车横向平面内摆动的悬架称为横臂式独立悬架。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0038",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1505",
+   "predicate": "has_type",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1507",
+   "value": null,
+   "statement": "车轮在汽车纵向平面内摆动的悬架称为纵臂式独立悬架。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0039",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1505",
+   "predicate": "has_type",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1508",
+   "value": null,
+   "statement": "车轮沿主销移动的悬架中包含烛式悬架。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0040",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1505",
+   "predicate": "has_type",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1509",
+   "value": null,
+   "statement": "车轮沿主销移动的悬架中包含麦弗逊式悬架。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0041",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1505",
+   "predicate": "has_type",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1510",
+   "value": null,
+   "statement": "现代轿车上还采用了多连杆独立悬架。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0042",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1506",
+   "predicate": "has_type",
+   "object_id": null,
+   "value": "单横臂式与双横臂式（等臂、不等臂）",
+   "statement": "横臂式独立悬架分单横臂式和双横臂式两种；单横臂式目前在前悬架中很少采用；双横臂式又分等臂与不等臂两种（图9-44）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0043",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1507",
+   "predicate": "has_part",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1533",
+   "value": null,
+   "statement": "图9-45所示前轮用双纵臂扭杆弹簧独立悬架中，两个等长的纵臂与转向节铰接。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0044",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1507",
+   "predicate": "has_part",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1532",
+   "value": null,
+   "statement": "扭杆弹簧由若干层矩形断面的薄弹簧钢片叠成，装在车架的两根管式横梁内；其内端用螺钉固定在横梁中部，外端插入纵臂轴的矩形孔。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0045",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1507",
+   "predicate": "has_part",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1534",
+   "value": null,
+   "statement": "纵臂轴用衬套支承在管式横梁内，并与纵臂刚性相连；另一侧车轮的悬架与之完全相同且对称。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0046",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1508",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "车轮沿固定不动的主销轴线移动",
+   "statement": "烛式独立悬架中，车轮沿固定不动的主销轴线移动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p226:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0047",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1509",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "车轮沿摆动的主销轴线移动",
+   "statement": "麦弗逊式独立悬架中，车轮沿摆动的主销轴线移动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p226:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0048",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1508",
+   "predicate": "has_part",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1536",
+   "value": null,
+   "statement": "烛式悬架（图9-46）的主销刚性固定在车架上，这种悬架的主销定位角不会变化，有利于汽车的转向操纵和行驶稳定性。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p226:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0049",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1508",
+   "predicate": "has_part",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1537",
+   "value": null,
+   "statement": "烛式悬架中转向轮与转向节装在套筒上；侧向力全部由套在主销上的套筒和主销承受，套筒与主销之间摩擦阻力大、磨损严重。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p226:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0050",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1509",
+   "predicate": "has_application",
+   "object_id": null,
+   "value": "前置前驱动轿车和某些轻型客车",
+   "statement": "目前麦弗逊式悬架广泛用于前置前驱动的轿车以及某些轻型客车，书中举例有高尔夫、奥迪100、富康等。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p226:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 前置前驱动轿车、某些轻型客车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0051",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1509",
+   "predicate": "has_part",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1538",
+   "value": null,
+   "statement": "捷达轿车的麦弗逊式悬架（图9-47）中，横摆臂的内端通过铰链与车身相连，外端通过球铰链与转向节相连。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p226:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 捷达"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0052",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1509",
+   "predicate": "has_part",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1539",
+   "value": null,
+   "statement": "减振器的上端通过带轴承的隔振块总成与车身相连，该总成可看作减振器的上铰链点；减振器下端与转向节相连。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p226:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 捷达"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0053",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1509",
+   "predicate": "has_feature",
+   "object_id": null,
+   "value": "筒式减振器兼作滑动立柱，侧向力大部分由横摆臂承受",
+   "statement": "筒式减振器兼作滑动立柱；车轮所受侧向力传到转向节后，大部分交给横摆臂承受，余下部分由减振器的活塞与活塞杆承担，故该结构较烛式悬架在一定程度上减少了滑动摩擦和磨损。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p226:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 捷达"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0054",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1541",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "减振器上铰链中心与横摆臂外端球铰链中心的连线",
+   "statement": "麦弗逊式悬架中，筒式减振器上铰链的中心与横摆臂外端球铰链中心两点的连线即主销轴线；这种结构也属于无主销结构。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p227:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0055",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1509",
+   "predicate": "has_principle",
+   "object_id": null,
+   "value": "车轮沿摆动的主销轴线运动，定位参数变化可调到极小",
+   "statement": "车轮上下跳动时，减振器的下支点随横摆臂摆动，主销轴线的角度随之变化，即车轮沿摆动的主销轴线运动；悬架变形时主销定位角和轮距会有些变化，但只要适当调整杆系布置，可使这些定位参数的变化极小。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p227:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "车",
+    "轮",
+    "上",
+    "下",
+    "跳",
+    "动",
+    "、",
+    "悬",
+    "架",
+    "变",
+    "形",
+    "时",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0056",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1509",
+   "predicate": "has_advantage",
+   "object_id": null,
+   "value": "增大两前轮内侧空间，便于布置",
+   "statement": "麦弗逊式悬架的突出优点在于两前轮内侧的空间得以增大，发动机等部件的布置更方便；其缺点是滑动立柱的摩擦和磨损较大——为减摩，通常把螺旋弹簧中心线与滑柱中心线错开布置，并把减振器导向座与活塞的摩擦表面改用减摩材料制造，也能减少磨损。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p227:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0057",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1510",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "由3～5根杆件组合控制车轮位置变化",
+   "statement": "多连杆式独立悬架系统由3～5根杆件组合起来控制车轮的位置变化，其结构见图9-48。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p227:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0058",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1510",
+   "predicate": "has_principle",
+   "object_id": null,
+   "value": "横臂式与纵臂式的折中方案",
+   "statement": "多连杆式独立悬架能使车轮绕着与汽车纵轴线成一定角度的轴线摆动，是横臂式与纵臂式的折中方案；适当选择摆臂轴线与汽车纵轴线的夹角，可不同程度地获得横臂式与纵臂式悬架的优点，满足不同使用性能要求。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p227:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0059",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1510",
+   "predicate": "has_advantage",
+   "object_id": null,
+   "value": "轮距和前束变化小，转向平稳",
+   "statement": "多连杆式独立悬架的主要优点是：车轮跳动时轮距和前束的变化很小，无论汽车处于驱动还是制动状态，都可以按驾驶人的意图进行平稳转向。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p227:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0060",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1540",
+   "predicate": "has_figure",
+   "object_id": null,
+   "value": "图9-39",
+   "statement": "图9-39给出双向作用筒式减振器的部件组成；本页文字层只有图题，图注零件表未随文字层出现，图面未目检。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p222:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "图9-39的图注零件表未出现在文字层，部件明细缺失，图面未目检。"
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0061",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1542",
+   "predicate": "has_figure",
+   "object_id": null,
+   "value": "图9-40",
+   "statement": "图9-40为解放CA1091型汽车的前悬架，图注按编号列出15个零件：钢板弹簧前支架、钢板弹簧、U形螺栓、前板簧盖板、缓冲块、限位块、减振器上支架、减振器、吊耳、吊耳支架、中心螺栓、减振器下支架、减振器连接销、前板簧吊耳销、钢板弹簧销。图面未目检。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p223:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 解放CA1091"
+   ],
+   "counterexamples": "",
+   "unknowns": "图面未目检，仅登记图题与图注。"
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0062",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1543",
+   "predicate": "has_figure",
+   "object_id": null,
+   "value": "图9-41",
+   "statement": "图9-41为奥迪100型轿车后悬架，图注按编号列出：纵摆臂、后悬架总成、后轴、加强杆、横向推力杆、螺栓、减振器、弹簧下座、螺旋弹簧、防尘罩、连接件、弹簧上座橡胶支承、弹簧上座、自锁螺母。图面未目检。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p223:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪100"
+   ],
+   "counterexamples": "",
+   "unknowns": "图面未目检，仅登记图题与图注。"
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0063",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1504",
+   "predicate": "has_figure",
+   "object_id": null,
+   "value": "图9-42",
+   "statement": "图9-42为空气弹簧非独立悬架示意图，图注按编号列出：压气机、滤清器、车身高度调节阀、控制杆、空气弹簧、储气罐、储气筒、压力调节器、油水分离器。图面未目检。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "图面未目检，仅登记图题与图注。"
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0064",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1505",
+   "predicate": "has_figure",
+   "object_id": null,
+   "value": "图9-43",
+   "statement": "图9-43为四种类型的独立悬架示意图：a）横臂式独立悬架、b）纵臂式独立悬架、c）烛式悬架、d）麦弗逊式悬架。图面未目检。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p225:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "图面未目检，仅登记图题与图注。"
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0065",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1506",
+   "predicate": "has_figure",
+   "object_id": null,
+   "value": "图9-44",
+   "statement": "图9-44为双横臂式独立悬架示意图：a）两摆臂等长的悬架、b）两摆臂不等长的悬架。图面未目检。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p225:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "图面未目检，仅登记图题与图注。"
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0066",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1507",
+   "predicate": "has_figure",
+   "object_id": null,
+   "value": "图9-45",
+   "statement": "图9-45为双纵臂式扭杆弹簧独立悬架，图注按编号列出6个零件：纵臂、纵臂轴、衬套、横梁、螺钉、扭杆弹簧。图面未目检。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p225:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "图面未目检，仅登记图题与图注。"
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0067",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1508",
+   "predicate": "has_figure",
+   "object_id": null,
+   "value": "图9-46",
+   "statement": "图9-46为烛式悬架，图注按编号列出：主销、防尘罩、减振器、通气管、套筒。图面未目检。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p226:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "图面未目检，仅登记图题与图注。"
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0068",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1509",
+   "predicate": "has_figure",
+   "object_id": null,
+   "value": "图9-47",
+   "statement": "图9-47为捷达轿车的麦弗逊式独立悬架，图注按编号列出15个零件：连接板总成、带轴承的隔振块总成、螺旋弹簧上托盘、前缓冲块、防尘罩、螺旋弹簧、筒式减振器、转向节、转向拉杆内铰链、横摆臂内铰链、横向稳定器、横摆臂、橡胶缓冲块、传动轴、横摆臂球铰链。图面未目检。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p227:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 捷达"
+   ],
+   "counterexamples": "",
+   "unknowns": "图面未目检，仅登记图题与图注。"
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0679",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1542",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1502",
+   "predicate": "has_type",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0001"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0680",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1501",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1502",
+   "predicate": "has_type",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0002"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0681",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1501",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1503",
+   "predicate": "has_type",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0003"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0682",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1501",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1504",
+   "predicate": "has_type",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0004"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0683",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1502",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1511",
+   "predicate": "has_part",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0005"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0684",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1502",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1512",
+   "predicate": "has_part",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0006"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0685",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1543",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1503",
+   "predicate": "has_type",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0009"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0686",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1503",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1514",
+   "predicate": "has_part",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0010"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0687",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1503",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1516",
+   "predicate": "has_part",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0012"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0688",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1503",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1517",
+   "predicate": "has_part",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0013"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0689",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1503",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1518",
+   "predicate": "has_part",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0014"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0690",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1503",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1519",
+   "predicate": "has_part",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0015"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0691",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1503",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1520",
+   "predicate": "has_part",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0016"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0692",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1503",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1521",
+   "predicate": "has_part",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0017"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0693",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1503",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1522",
+   "predicate": "has_part",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0020"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0694",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1503",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1523",
+   "predicate": "has_part",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0021"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0695",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1504",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1524",
+   "predicate": "has_part",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0022"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0696",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1504",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1525",
+   "predicate": "has_part",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0023"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0697",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1504",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1526",
+   "predicate": "has_part",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0024"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0698",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1504",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1527",
+   "predicate": "has_part",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0025"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0699",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1504",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1528",
+   "predicate": "has_part",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0026"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0700",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1504",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1529",
+   "predicate": "has_part",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0027"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0701",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1504",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1530",
+   "predicate": "has_part",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0028"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0702",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1505",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1506",
+   "predicate": "has_type",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0037"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0703",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1505",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1507",
+   "predicate": "has_type",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0038"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0704",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1505",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1508",
+   "predicate": "has_type",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0039"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0705",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1505",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1509",
+   "predicate": "has_type",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0040"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0706",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1505",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1510",
+   "predicate": "has_type",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0041"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0707",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1507",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1533",
+   "predicate": "has_part",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0043"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0708",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1507",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1532",
+   "predicate": "has_part",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0044"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0709",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1507",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1534",
+   "predicate": "has_part",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0045"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0710",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1508",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1536",
+   "predicate": "has_part",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0048"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0711",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1508",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1537",
+   "predicate": "has_part",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0049"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0712",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1509",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1538",
+   "predicate": "has_part",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0051"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0713",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1509",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1539",
+   "predicate": "has_part",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0052"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p222:e1",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 222,
+   "printed_page_label": "216",
+   "section_id": "c09e",
+   "asset_id": "c09e-222-b02",
+   "locator": "MD page:222 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持纵置板簧式非独立悬架（解放CA1091前悬架）的板簧固定、卷耳衬套、前后端铰链与吊耳连接结构",
+   "reader_model": "kimi-for-coding"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p222:e2",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 222,
+   "printed_page_label": "216",
+   "section_id": "c09e",
+   "asset_id": "c09e-222-b03",
+   "locator": "MD page:222 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持螺旋弹簧非独立悬架（奥迪100后悬架）前半构造：弹簧套减振器外、下座上座固定、软垫与隔振块、整体后轴与纵摆臂",
+   "reader_model": "kimi-for-coding"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p222:e3",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 222,
+   "printed_page_label": "216",
+   "section_id": "c09e",
+   "asset_id": "c09e-222-1",
+   "locator": "MD page:222 图9-39（文字层；reader 无图像输入）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "登记图9-39双向作用筒式减振器的部件组成图题；图注零件表未在文字层出现，图面未目检",
+   "reader_model": "kimi-for-coding"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p223:e1",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 223,
+   "printed_page_label": "217",
+   "section_id": "c09e",
+   "asset_id": "c09e-223-b01",
+   "locator": "MD page:223 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持螺旋弹簧非独立悬架收尾：橡胶铰链点形成、后轴纵横向摆动及橡胶衬套消除摆动干涉",
+   "reader_model": "kimi-for-coding"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p223:e2",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 223,
+   "printed_page_label": "217",
+   "section_id": "c09e",
+   "asset_id": "c09e-223-1",
+   "locator": "MD page:223 图9-40（文字层；reader 无图像输入）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "登记图9-40解放CA1091型汽车前悬架图题及15项图注零件名，图面未目检",
+   "reader_model": "kimi-for-coding"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p223:e3",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 223,
+   "printed_page_label": "217",
+   "section_id": "c09e",
+   "asset_id": "c09e-223-2",
+   "locator": "MD page:223 图9-41（文字层；reader 无图像输入）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "登记图9-41奥迪100型轿车后悬架图题及图注零件名（纵摆臂、后轴、横向推力杆等），图面未目检",
+   "reader_model": "kimi-for-coding"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e1",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 224,
+   "printed_page_label": "218",
+   "section_id": "c09e",
+   "asset_id": "c09e-224-b01",
+   "locator": "MD page:224 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持螺旋弹簧非独立悬架只用作轿车后悬架、纵横推力杆为导向机构、加强杆作用",
+   "reader_model": "kimi-for-coding"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e2",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 224,
+   "printed_page_label": "218",
+   "section_id": "c09e",
+   "asset_id": "c09e-224-b02",
+   "locator": "MD page:224 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持空气弹簧非独立悬架的组成与原理：囊式空气弹簧固定、压气机-油水分离器-压力调节器-储气筒气路、车身高度调节阀控压、只传垂直力",
+   "reader_model": "kimi-for-coding"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e3",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 224,
+   "printed_page_label": "218",
+   "section_id": "c09e",
+   "asset_id": "c09e-224-1",
+   "locator": "MD page:224 图9-42（文字层；reader 无图像输入）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "登记图9-42空气弹簧非独立悬架示意图题及图注零件名（压气机、滤清器、储气罐等），图面未目检",
+   "reader_model": "kimi-for-coding"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e4",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 224,
+   "printed_page_label": "218",
+   "section_id": "c09e",
+   "asset_id": "c09e-224-b04",
+   "locator": "MD page:224 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持独立悬架定义、三条优点（含非簧载质量）、缺点及在轿车转向轮与越野车上的应用",
+   "reader_model": "kimi-for-coding"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e5",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 224,
+   "printed_page_label": "218",
+   "section_id": "c09e",
+   "asset_id": "c09e-224-b05",
+   "locator": "MD page:224 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持独立悬架弹性元件与分类（横臂/纵臂/烛式/麦弗逊/多连杆）、横臂式细分及双纵臂扭杆弹簧悬架构造",
+   "reader_model": "kimi-for-coding"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p225:e1",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 225,
+   "printed_page_label": "219",
+   "section_id": "c09e",
+   "asset_id": "c09e-225-1",
+   "locator": "MD page:225 图9-43（文字层；reader 无图像输入）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "登记图9-43四种类型的独立悬架示意图题及a-d子图名，图面未目检",
+   "reader_model": "kimi-for-coding"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p225:e2",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 225,
+   "printed_page_label": "219",
+   "section_id": "c09e",
+   "asset_id": "c09e-225-2",
+   "locator": "MD page:225 图9-44（文字层；reader 无图像输入）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "登记图9-44双横臂式独立悬架示意图题及等臂/不等臂两子图名，图面未目检",
+   "reader_model": "kimi-for-coding"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p225:e3",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 225,
+   "printed_page_label": "219",
+   "section_id": "c09e",
+   "asset_id": "c09e-225-3",
+   "locator": "MD page:225 图9-45（文字层；reader 无图像输入）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "登记图9-45双纵臂式扭杆弹簧独立悬架图题及6项图注零件名，图面未目检",
+   "reader_model": "kimi-for-coding"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p226:e1",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 226,
+   "printed_page_label": "220",
+   "section_id": "c09e",
+   "asset_id": "c09e-226-b01",
+   "locator": "MD page:226 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持车轮沿主销移动悬架分烛式与麦弗逊式两类，及烛式悬架主销固定、套筒结构与其优缺点",
+   "reader_model": "kimi-for-coding"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p226:e2",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 226,
+   "printed_page_label": "220",
+   "section_id": "c09e",
+   "asset_id": "c09e-226-1",
+   "locator": "MD page:226 图9-46（文字层；reader 无图像输入）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "登记图9-46烛式悬架图题及图注零件名（主销、防尘罩、减振器、通气管、套筒），图面未目检",
+   "reader_model": "kimi-for-coding"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p226:e3",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 226,
+   "printed_page_label": "220",
+   "section_id": "c09e",
+   "asset_id": "c09e-226-b03",
+   "locator": "MD page:226 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持麦弗逊式悬架应用车型（高尔夫/奥迪100/富康等）与捷达车结构、侧向力分配及较烛式减少磨损",
+   "reader_model": "kimi-for-coding"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p227:e1",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 227,
+   "printed_page_label": "221",
+   "section_id": "c09e",
+   "asset_id": "c09e-227-1",
+   "locator": "MD page:227 图9-47（文字层；reader 无图像输入）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "登记图9-47捷达轿车麦弗逊式独立悬架图题及15项图注零件名，图面未目检",
+   "reader_model": "kimi-for-coding"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p227:e2",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 227,
+   "printed_page_label": "221",
+   "section_id": "c09e",
+   "asset_id": "c09e-227-b02",
+   "locator": "MD page:227 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持麦弗逊悬架主销轴线定义、无主销结构、车轮沿摆动主销轴线运动及定位参数变化可控",
+   "reader_model": "kimi-for-coding"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p227:e3",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 227,
+   "printed_page_label": "221",
+   "section_id": "c09e",
+   "asset_id": "c09e-227-b03",
+   "locator": "MD page:227 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持麦弗逊悬架优点（前轮内侧空间大）、缺点（滑动立柱磨损）与两条减摩措施",
+   "reader_model": "kimi-for-coding"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p227:e4",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 227,
+   "printed_page_label": "221",
+   "section_id": "c09e",
+   "asset_id": "c09e-227-b04",
+   "locator": "MD page:227 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持多连杆式独立悬架定义（3～5根杆件）、折中原理及轮距前束变化小的优点",
+   "reader_model": "kimi-for-coding"
+  }
+ ],
+ "open_questions": [
+  "本范围所有插图（图9-39至图9-47）均未目检（reader 无图像输入），仅按图题与图注文字层登记为 BOOK_FIGURE_DIRECT；各图零件的空间位置关系、剖面结构未抽取。",
+  "图9-39（双向作用筒式减振器的部件组成）的图注零件表未出现在本页文字层，部件明细缺失，需后续用图像或300dpi裁块补登。",
+  "图9-48（多连杆式独立悬架结构）位于 page:228，超出本范围，未登记；page:227 正文仅提及'其结构如图9-48所示'。",
+  "page:228 起的'五、电控悬架'不属于本章范围，未抽取。",
+  "c09d 已覆盖双向作用筒式减振器的结构与工作原理（至命名句），本范围从其部件组成图9-39起衔接，未重复抽取 c09d 的 claim。"
+ ]
+}

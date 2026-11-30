@@ -1,7 +1,7 @@
 book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
 schema_version: 1.0.0
 ontology_version: automotive-books-kg-ontology-1.0
-graph_revision: 13
+graph_revision: 14
 source:
   drive_file_id: 1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
   title: 新款本田车系维修案例精选（第2版）
@@ -3275,6 +3275,122 @@ entities:
 - id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1543
   label: 故障现象：液力变矩器离合器不能啮合
   kind: Symptom
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1601
+  label: 案例：行驶中偶尔感觉车辆抖动（实例6，本章续）
+  kind: Document
+  applicability: 2007年款广州本田雅阁2.4L，K24A4发动机
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1602
+  label: 案例：坡度逻辑判断出错造成升档迟钝
+  kind: Document
+  applicability: 2008年款广州本田雅阁2.4L，行驶1万km
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1603
+  label: 案例：第2轴端盖泄油导致1档升2档出现冲击故障
+  kind: Document
+  applicability: 2007年款广州本田雅阁2.4L，行驶4万km
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1604
+  label: 案例：变速器线束故障导致热车无倒档
+  kind: Document
+  applicability: 2009年款广州本田雅阁2.0L，行驶7000km
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1605
+  label: 案例：变速器滤清器堵塞导致制动停车时发动机熄火
+  kind: Document
+  applicability: 2009年款广州本田雅阁2.4L，行驶4万km
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1606
+  label: 锁止离合器
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1607
+  label: 换档电磁阀E
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1608
+  label: 三元催化转化器
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1609
+  label: 第2轴端部端盖
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1610
+  label: 自动变速器线束插头
+  kind: Connector
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1611
+  label: 变速器滤清器
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1612
+  label: HDS（本田故障诊断仪）
+  kind: Tool
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1613
+  label: PCM
+  kind: ECU
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1614
+  label: 坡度逻辑控制
+  kind: Concept
+  applicability: 广州本田生产的所有自动变速器
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1615
+  label: 图3-32 辅助轴进油口
+  kind: Document
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1616
+  label: 图3-33 自动变速器油压控制结构图
+  kind: Document
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1617
+  label: 图3-34 爬坡性能
+  kind: Document
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1618
+  label: 图3-35 上坡控制图
+  kind: Document
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1619
+  label: 图3-36 下坡控制图
+  kind: Document
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1620
+  label: 图3-37 自动变速器端盖
+  kind: Document
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1621
+  label: 图3-38 处理线束插头水蒸气
+  kind: Document
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1622
+  label: 图3-39 变速器相关数据
+  kind: Document
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1623
+  label: 图3-40 修复后变速器相关数据
+  kind: Document
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1624
+  label: 制动主缸
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1625
+  label: 制动软管
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1626
+  label: 制动卡钳
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1627
+  label: ABS或VSA调制器控制装置
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1628
+  label: 驻车制动器
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1629
+  label: 制动片
+  kind: Component
   applicability: ''
 claims:
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0001
@@ -30305,6 +30421,1091 @@ claims:
   - '适用对象: 2007年款广州本田雅阁2.4L，K24A4发动机'
   counterexamples: ''
   unknowns: 案例在pdf 97页末截断，最终处理结果未包含在本章页范围内
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0001
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1601
+  predicate: has_diagnosis_step
+  object_id: null
+  value: HDS动态数据：锁止离合器锁止期间打滑，打滑时发动机转速波动
+  statement: 第3步用HDS读取发动机与自动变速器的动态数据，发现锁止离合器在锁止期间存在打滑，打滑出现时发动机转速随之波动。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p98:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L，K24A4发动机'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0002
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1601
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 断开换档电磁阀E控制线路插头取消锁止后路试，故障消除
+  statement: 第4步按图3-33对锁止离合器做故障诊断：拔开换档电磁阀E的控制线路插头，使锁止离合器退出锁止状态，再次路试时故障现象反而消失，据此判定故障为锁止离合器工作不良。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p98:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 断
+  - 开
+  - 换
+  - 档
+  - 电
+  - 磁
+  - 阀
+  - E
+  - 控
+  - 制
+  - 线
+  - 路
+  - 插
+  - 头
+  - '适用对象: 2007年款广州本田雅阁2.4L，K24A4发动机'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0003
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1601
+  predicate: has_note
+  object_id: null
+  value: 断换档电磁阀E插头时故障灯点亮、失去倒档，检查后需清理故障码
+  statement: 书中注意事项提醒：拔开换档电磁阀E控制线路插头时故障灯会点亮，车辆同时失去倒档功能，检查完毕之后要清理故障码。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p98:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L，K24A4发动机'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0004
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1601
+  predicate: root_cause
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1606
+  value: 锁止离合器工作不良
+  statement: 本案例的故障点判定为锁止离合器工作不良（由断开换档电磁阀E插头后故障消失而断定）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p98:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L，K24A4发动机'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0005
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1601
+  predicate: has_fix
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1607
+  value: 清洗或更换换档电磁阀E
+  statement: 处理措施：对换档电磁阀E进行清洗或更换，之后继续路试，故障排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p98:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L，K24A4发动机'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0006
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1601
+  predicate: has_note
+  object_id: null
+  value: 维修小结：用故障诊断仪检测，借油压控制系统图理解液压原理
+  statement: 维修小结建议：维修自动变速器时要使用故障诊断仪做故障检测以达到事半功倍的效果，并可借助自动变速器油压控制系统图更直观地了解液压控制原理。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p99:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L，K24A4发动机'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0007
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1602
+  predicate: has_symptom
+  object_id: null
+  value: 换档迟钝，很难进入5档
+  statement: 该车行驶了1万km后出现换档迟钝，而且很难进入5档。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p99:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L，行驶1万km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0008
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1602
+  predicate: has_diagnosis_step
+  object_id: null
+  value: HDS读发动机与自动变速器系统：无DTC
+  statement: 第1步利用HDS读取发动机、自动变速器系统，没有DTC显示。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p99:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L，行驶1万km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0009
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1602
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 燃油/点火常规检查并做燃油系统免拆清洗，故障无好转
+  statement: 第2步先对发动机燃油供给系统与点火系统做常规检查，并给燃油系统做了一次免拆清洗，但故障现象毫无改观。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p99:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L，行驶1万km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0010
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1602
+  predicate: has_finding
+  object_id: null
+  value: 各档换档点较标准数据均推迟
+  statement: 第3步使用HDS检查行驶数据流，把各个换档点与标准数据对比，发现各档换档点都有所推迟。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p99:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L，行驶1万km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0011
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1602
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 更换节气门体试车，故障依旧
+  statement: 第4步曾怀疑自动变速器换档过迟是节气门体故障所致，于是更换节气门体后试车，故障仍然没有变化。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p99:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L，行驶1万km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0012
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1602
+  predicate: has_note
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1614
+  value: 坡度逻辑控制：上坡减少换档次数、扩大低档位范围；下坡用低档位提高发动机制动
+  statement: 第5步查广州本田维修资料得知：广州本田生产的所有自动变速器都有坡度逻辑控制，它能有效减少上坡时的换档次数并扩大低档位范围，从而提高爬坡性能；下坡时则利用低档位来提高发动机制动性能（图3-34）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p99:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 广州本田生产的所有自动变速器'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0013
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1602
+  predicate: has_note
+  object_id: null
+  value: PCM按坡度控制换档点：上坡、下坡均为坡度越陡低档位范围越大
+  statement: 第6步说明PCM会根据坡度的不同控制换档点变化，基本原则是：上坡时坡度越陡，低档位范围越大；下坡时坡度越陡，低档位范围也越大（图3-35、图3-36）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p99:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L，行驶1万km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0014
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1602
+  predicate: has_note
+  object_id: null
+  value: 坡度识别原理：TP/MAP/车速/发动机转速综合判断；动力不足会误判为爬坡；“变速杆位置图号”指示PCM判出的坡度
+  statement: 注意框“坡度识别原理”：PCM对坡度的识别是依据TP、MAP、车速、发动机转速等参数综合判断的，判断时带有一些默认条件，条件变化会造成误判，例如默认发动机动力良好时，若动力不足就会被误判为爬坡；自动变速器数据中的“变速杆位置图号”参数指示PCM判断出的坡度，在HDS中有显示。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p100:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L，行驶1万km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0015
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1602
+  predicate: has_finding
+  object_id: null
+  value: 未爬坡但PCM误判为坡度；TP/MAP/发动机转速/车速传感器正常
+  statement: 第7步路试确认该车并没有爬坡，但PCM判断为坡度出错；与坡度判断相关的参数有TP、MAP、发动机转速、车速等，经检查这些传感器均正常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p100:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L，行驶1万km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0016
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1602
+  predicate: has_finding
+  object_id: null
+  value: 失速转速1800r/min，明显低于正常值，发动机动力不足
+  statement: 第8步对自动变速器做失速试验，失速转速为1800r/min，明显低于正常值，并且发动机动力不足。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p100:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L，行驶1万km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0017
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1602
+  predicate: has_finding
+  object_id: null
+  value: 排气管前端被异物堵塞
+  statement: 第9步对与发动机动力不足有关的部件逐一检查均未发现异常，最后发现排气管前端被异物堵塞。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p100:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L，行驶1万km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0018
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1602
+  predicate: root_cause
+  object_id: null
+  value: 排气管前端异物堵塞致发动机动力不足，PCM按坡度逻辑误判为爬坡
+  statement: 本案例故障点：排气管前端被异物堵塞使发动机动力不足，PCM的坡度逻辑据此把车辆误判为爬坡，换档点被推迟，最终表现为升档迟钝、难进5档。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p100:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L，行驶1万km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0019
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1602
+  predicate: has_fix
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1608
+  value: 更换三元催化转化器
+  statement: 第10步更换三元催化转化器后，故障排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p100:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L，行驶1万km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0020
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1603
+  predicate: has_symptom
+  object_id: null
+  value: D位1档换2档时变速器严重冲击，其他档位工作正常
+  statement: 该车行驶了4万km后，在D位行驶时于1档换2档时变速器发生严重冲击，而其他档位工作正常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p100:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - 位
+  - 行
+  - 驶
+  - '适用对象: 2007年款广州本田雅阁2.4L，行驶4万km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0021
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1603
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 油液发黑、久未换油；换油后试车故障依旧
+  statement: 第1步检查自动变速器油，发现油液有点发黑；询问车主得知该车很久未更换自动变速器油，将油液更换后试车，故障依旧。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p100:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L，行驶4万km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0022
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1603
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 失速试验无异常
+  statement: 第2步对自动变速器进行失速试验，没有发现异常情况。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p100:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L，行驶4万km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0023
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1603
+  predicate: has_finding
+  object_id: null
+  value: 1档离合器压力850kPa、2档离合器压力980kPa在规定范围内；1升2时压力突降后很快恢复
+  statement: 第3步测得1档离合器压力为850kPa、2档离合器压力为980kPa，都在规定的技术范围内；但从1档升到2档时压力突然下降，又很快恢复正常，说明换档阀存在卡滞故障。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p100:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L，行驶4万km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0024
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1603
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 解体检查阀体、1/2档离合器与蓄压器均无异常
+  statement: 第4步解体检查所有阀体，没有发现任何故障；1、2档离合器和蓄压器也均未发现异常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p100:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L，行驶4万km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0025
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1603
+  predicate: has_finding
+  object_id: null
+  value: HDS行车记录：1升2时发动机转速升高，主轴与副轴转速存在差异，提示升档泄压
+  statement: 第5步使用HDS的行车记录功能记录故障出现时的数据：1档升2档时发动机转速升高，主轴与副轴转速存在差异，说明1档升2档时出现了油压泄压。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p100:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L，行驶4万km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0026
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1603
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 换档电磁阀、换档阀、离合器压力电磁阀A/B、蓄压器、离合器检查均无异常
+  statement: 第6步检查换档电磁阀、换档阀、离合器压力电磁阀A、离合器压力电磁阀B、1档蓄压器、2档蓄压器、1档离合器、2档离合器，没有任何异常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p100:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L，行驶4万km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0027
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1603
+  predicate: has_finding
+  object_id: null
+  value: 2轴端部端盖内部有两道深沟槽（图3-37箭头处），导致油压泄漏
+  statement: 第7步最后检查1档升2档的油路，发现2轴端部的端盖内部出现两道深深的沟槽（参见图3-37箭头所示），沟槽导致油压泄漏。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p101:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L，行驶4万km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0028
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1603
+  predicate: root_cause
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1609
+  value: 2轴端部端盖内两道沟槽导致油压泄漏
+  statement: 本案例故障点为2轴端部端盖内部的两道深沟槽：升2档时油压经沟槽泄漏，造成1档升2档严重冲击。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p101:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L，行驶4万km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0029
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1603
+  predicate: has_fix
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1609
+  value: 更换2轴端部的端盖
+  statement: 第8步更换2轴端部的端盖后，故障排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p101:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L，行驶4万km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0030
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1603
+  predicate: has_note
+  object_id: null
+  value: 维修小结：先失速试验、测各档油压并用诊断仪定位故障部位，然后再分解
+  statement: 维修小结强调：维修自动变速器之前，首先要做失速试验、测量各档油压并使用诊断仪找出故障部位，然后才进行分解，不能盲目检修。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p101:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L，行驶4万km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0031
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1604
+  predicate: has_symptom
+  object_id: null
+  value: 冷车倒档正常，热车挂倒档无法移动车辆，D位工作正常
+  statement: 该车行驶7000km后出现故障：冷车状态下挂倒档一切正常，热车后再挂倒档却无法让车辆移动，而D位工作正常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p101:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2009年款广州本田雅阁2.0L，行驶7000km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0032
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1604
+  predicate: has_diagnosis_step
+  object_id: null
+  value: HDS读故障码：无任何显示
+  statement: 第1步使用HDS读取故障码，无任何显示。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p101:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2009年款广州本田雅阁2.0L，行驶7000km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0033
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1604
+  predicate: has_diagnosis_step
+  object_id: null
+  value: HDS对各电磁阀做功能测试，未发现不良
+  statement: 第2步用HDS对自动变速器各个电磁阀逐一做功能测试，结果未发现任何不良。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p101:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2009年款广州本田雅阁2.0L，行驶7000km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0034
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1604
+  predicate: has_finding
+  object_id: null
+  value: 快摄数据流：CPCA指令与实际值异常（0.1A），倒档时CPCA不工作，倒档离合器无倒档油压
+  statement: 第3步对AT系统进行快摄，读取数据流发现CPCA指令和实际数值存在异常，为0.1A：说明CPCA在倒档时没有工作，只在半油压状态下才工作，全油压情况下又停止工作；PCM检测到CPCA的异常工作信号；在换档电磁阀A/B/E正常工作的情况下，倒档离合器仍然没有倒档油压。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p101:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2009年款广州本田雅阁2.0L，行驶7000km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0035
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1604
+  predicate: has_finding
+  object_id: null
+  value: 倒档无油压，其他档油压正常
+  statement: 第4步对油压进行测试：其他档位油压正常，倒档时没有油压。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p101:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2009年款广州本田雅阁2.0L，行驶7000km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0036
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1604
+  predicate: has_diagnosis_step
+  object_id: null
+  value: PCM插头端子无弯曲断裂，控制线路无短路或断路
+  statement: 第5步怀疑PCM控制线路有故障，检查PCM插接器插头，端子无弯曲、断裂；第6步检查控制线路，也没有发现短路或断路的故障。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p101:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2009年款广州本田雅阁2.0L，行驶7000km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0037
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1604
+  predicate: has_finding
+  object_id: null
+  value: 偶然触动AT线束插头，故障突然消失但不久复现
+  statement: 第7步维修中偶然碰到自动变速器的线束插头，故障竟突然消失，可惜没过多久又再次出现。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p101:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2009年款广州本田雅阁2.0L，行驶7000km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0038
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1604
+  predicate: root_cause
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1610
+  value: AT线束插头进水接触不良（高压水枪冲洗底盘所致）
+  statement: 本案例故障点判定为线束插头接触不良：拔下AT变速器线束插头后发现连接插头有水迹，询问车主得知洗车时曾用高压水枪冲洗底盘，据此断定故障为线束插头接触不良所致。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p101:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2009年款广州本田雅阁2.0L，行驶7000km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0039
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1604
+  predicate: has_fix
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1610
+  value: 电吹风和压缩空气吹干AT线束插头水蒸气
+  statement: 第9步如图3-38所示，使用电吹风和压缩空气将所有AT线束插头的水蒸气吹干，之后试车，故障排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p101:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2009年款广州本田雅阁2.0L，行驶7000km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0040
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1604
+  predicate: has_note
+  object_id: null
+  value: 维修小结：勿用高压水枪冲洗发动机室；热车时插头内水蒸气更易蒸发导致接触不良
+  statement: 维修小结提醒：冲洗车辆时切不可用高压水枪冲刷发动机室，水分一旦进入线束插头便会引发五花八门的偶发性故障；此车在热车时故障更明显，原因是温度高时插头内的水蒸气更容易蒸发，从而造成接触不良。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p101:e1
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p102:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2009年款广州本田雅阁2.0L，行驶7000km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0041
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1605
+  predicate: has_symptom
+  object_id: null
+  value: 由制动到车辆停止时发动机熄火，行驶中提速和动力性良好
+  statement: 该车行驶了4万km后，行驶过程中出现由制动到车辆停止时发动机熄火的现象，但行驶中车辆提速和动力性良好。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p102:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2009年款广州本田雅阁2.4L，行驶4万km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0042
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1605
+  predicate: has_finding
+  object_id: null
+  value: 无故障码；A/F 0.00mA、空燃比14.7、ST 0.98、HO2S(S2) 0.49V，各项正常
+  statement: 第1步先用HDS检查，无故障码；数据分析：空燃比A/F为0.00mA、空燃比为14.7、ST为0.98、HO2S(S2）为0.49V，各项数据正常；同等工况下进气系统检查也相对正常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p102:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2009年款广州本田雅阁2.4L，行驶4万km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0043
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1605
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 熄火时各传感器数据无异常，线路插头连接良好、电阻正常
+  statement: 第2步检查各传感器数据，在发动机熄火时未发现异常，线路插头连接良好、电阻正常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p102:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2009年款广州本田雅阁2.4L，行驶4万km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0044
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1605
+  predicate: has_finding
+  object_id: null
+  value: 换档电磁阀E：开=锁止结合、关=分离，熄火前关闭指示正常；离合器压力控制电磁阀A控制不锁止/部分锁止/完全锁止
+  statement: 第3步因怀疑锁止离合器分离不良，用HDS分析变速器相关数据（图3-39）：A/T换档电磁阀E打开时锁止离合器结合、关闭时分离，熄火以前其关闭指示正常；A/T离合器压力控制电磁阀A则负责锁止离合器的三种状态——不锁止、部分锁止、完全锁止，对应的输出电流曲线各不相同。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p102:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2009年款广州本田雅阁2.4L，行驶4万km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0045
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1605
+  predicate: has_finding
+  object_id: null
+  value: ETR：1档约8%并随档位车速上升；故障时突升至251%，主轴转速轻微波动致熄火
+  statement: 数据中的ETR根据发动机转速和主轴转速计算锁止离合器的结合情况：档位控制在1档时为8%左右，随档位、车速提高而上升，指示锁止离合器锁止状态；而此时该数据突然上升至251%，主轴转速有轻微波动，导致发动机熄火。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p102:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2009年款广州本田雅阁2.4L，行驶4万km'
+  counterexamples: ''
+  unknowns: ETR为书中数据流参数名（文字层作ETR），reader无图像输入，未目检图中拼写
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0046
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1605
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 换档电磁阀E、离合器压力控制电磁阀A功能测试与数据分析正常
+  statement: 第4步对A/T换档电磁阀E、A/T离合器压力控制电磁阀A进行功能测试和数据分析，结果正常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p102:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2009年款广州本田雅阁2.4L，行驶4万km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0047
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1605
+  predicate: has_finding
+  object_id: null
+  value: 清洗阀体后故障依旧；将熄火时变速器内“嗒、嗒”响，疑锁止离合器分离不良或润滑不良
+  statement: 第5步清洗阀体后试车，故障依旧；就在发动机快要熄火之际，听到变速器内部传出“嗒、嗒”异响，于是怀疑锁止离合器分离不良或润滑不良。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p102:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2009年款广州本田雅阁2.4L，行驶4万km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0048
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1605
+  predicate: root_cause
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1611
+  value: 变速器滤清器堵塞
+  statement: 本案例故障点为变速器滤清器堵塞（案例标题及最终处理结果均指向滤清器堵塞，导致锁止离合器结合状态异常、制动停车时发动机熄火）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p102:e1
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p103:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2009年款广州本田雅阁2.4L，行驶4万km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0049
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1605
+  predicate: has_fix
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1611
+  value: 更换自动变速器油及变速器滤清器
+  statement: 第6步重新更换自动变速器油及变速器滤清器后再测试（图3-40）：换上新滤清器后，换档控制降回1档时ETR数据也随之降到28%上下，主轴转速保持平稳无波动，发动机运行平顺，故障被彻底排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p102:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2009年款广州本田雅阁2.4L，行驶4万km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0050
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1605
+  predicate: has_note
+  object_id: null
+  value: 维修小结：HDS数据分析可缩小故障范围乃至找到故障点，避免无必要拆装
+  statement: 维修小结指出：使用HDS数据分析可以缩小故障范围、乃至找到故障点，从而避免无必要的拆装和更换，防止维修变得复杂、浪费时间却无法确定故障点。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p103:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2009年款广州本田雅阁2.4L，行驶4万km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0051
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1615
+  predicate: captioned_as
+  object_id: null
+  value: 辅助轴进油口
+  statement: 书中图3-32的图题为“辅助轴进油口”（属实例5端盖泄漏部位示意，位于本页）；reader无图像输入，图形内容未目检。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p98:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图未目检
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0052
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1616
+  predicate: captioned_as
+  object_id: null
+  value: 自动变速器油压控制结构图
+  statement: 书中图3-33的图题为“自动变速器油压控制结构图”，实例6第4步断开换档电磁阀E插头诊断时引用；reader无图像输入，图形内容未目检。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p98:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图未目检
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0053
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1617
+  predicate: captioned_as
+  object_id: null
+  value: 爬坡性能
+  statement: 书中图3-34的图题为“爬坡性能”，实例7说明坡度逻辑控制时引用；reader无图像输入，图形内容未目检。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p99:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图未目检
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0054
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1618
+  predicate: captioned_as
+  object_id: null
+  value: 上坡控制图
+  statement: 书中图3-35的图题为“上坡控制图”，实例7说明PCM按坡度控制换档点时引用；reader无图像输入，图形内容未目检。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p99:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图未目检
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0055
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1619
+  predicate: captioned_as
+  object_id: null
+  value: 下坡控制图
+  statement: 书中图3-36的图题为“下坡控制图”，与图3-35一起说明PCM按坡度控制换档点；reader无图像输入，图形内容未目检。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p100:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图未目检
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0056
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1620
+  predicate: captioned_as
+  object_id: null
+  value: 自动变速器端盖
+  statement: 书中图3-37的图题为“自动变速器端盖”，实例8第7步以图中箭头指示2轴端部端盖内的沟槽位置；reader无图像输入，图形内容未目检。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p101:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图未目检
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0057
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1621
+  predicate: captioned_as
+  object_id: null
+  value: 处理线束插头水蒸气
+  statement: 书中图3-38的图题为“处理线束插头水蒸气”，实例9第9步吹干插头水蒸气的操作示意；reader无图像输入，图形内容未目检。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p101:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图未目检
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0058
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1622
+  predicate: captioned_as
+  object_id: null
+  value: 变速器相关数据
+  statement: 书中图3-39的图题为“变速器相关数据”，实例10第3步用HDS分析变速器数据时引用；reader无图像输入，图形内容未目检。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p102:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图未目检
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0059
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1623
+  predicate: captioned_as
+  object_id: null
+  value: 修复后变速器相关数据
+  statement: 书中图3-40的图题为“修复后变速器相关数据”，实例10更换滤清器后测试数据的对照图；reader无图像输入，图形内容未目检。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p103:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图未目检
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0060
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1624
+  predicate: may_indicate
+  object_id: null
+  value: 储液箱、储液箱节头或制动主缸体损坏或漏油；管路、储液箱软管和橡胶护圈及其接头损坏或漏油；制动主缸与助力器之间损坏或漏油等
+  statement: 表3-3制动主缸一栏列出的可能原因：储液箱、储液箱节头或制动主缸体损坏或漏油；管路、储液箱软管和橡胶护圈及其接头损坏或漏油；制动主缸与助力器之间损坏或漏油等。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p103:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表中未指明适用车型
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0061
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1624
+  predicate: has_fix
+  object_id: null
+  value: 检查储液盖旁有无油迹并更换泄漏处；检查管路、软管、橡胶护圈及接头有无损坏或破裂并更换
+  statement: 表3-3制动主缸一栏的排除方法：先看储液盖旁是否出现油迹，如有则检查泄漏处并将其更换；再检查管路、储液箱软管和橡胶护圈及其接头有无损坏或破裂现象，如有则将其更换。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p103:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表中未指明适用车型
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0062
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1625
+  predicate: may_indicate
+  object_id: null
+  value: 管路接头和空心螺栓连接损坏或漏油；软管和管路扭结或损坏
+  statement: 表3-3制动软管一栏列出的可能原因：管路接头和空心螺栓连接损坏或漏油；软管和管路扭结或损坏（原文表述为“软管和管路，同时检查是否扭结或损坏”）。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p103:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表中未指明适用车型；第2条原因原文语句不通顺，按文字层照录
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0063
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1625
+  predicate: has_fix
+  object_id: null
+  value: 检查管路是否膨胀、扭曲或弯曲，若是将其更换
+  statement: 表3-3制动软管一栏的排除方法：检查管路是否膨胀、扭曲或弯曲，若是则将其更换。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p103:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表中未指明适用车型
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0064
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1626
+  predicate: may_indicate
+  object_id: null
+  value: 活塞密封损坏或漏油；空心螺栓连接损坏或漏油；排气螺钉损坏或漏油
+  statement: 表3-3卡钳一栏列出的可能原因：活塞密封损坏或漏油；空心螺栓连接损坏或漏油；排气螺钉损坏或漏油。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p103:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表中未指明适用车型
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0065
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1626
+  predicate: has_fix
+  object_id: null
+  value: 检查制动卡钳是否泄漏或卡滞，如是将其更换
+  statement: 表3-3卡钳一栏的排除方法：检查制动卡钳是否出现泄漏或卡滞的现象，如是则将其更换。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p103:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表中未指明适用车型
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0066
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1627
+  predicate: may_indicate
+  object_id: null
+  value: 管路接头漏油或密封圈损坏；调制器控制装置内部故障等
+  statement: 表3-3 ABS或VSA调制器控制装置一栏列出的可能原因：管路接头漏油或密封圈损坏；调制器控制装置内部故障等。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p103:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表中未指明适用车型
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0067
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1627
+  predicate: has_fix
+  object_id: null
+  value: 对ABS或VSA调制器控制装置进行测试，如有故障更换新零件
+  statement: 表3-3 ABS或VSA调制器控制装置一栏的排除方法：对该控制装置进行测试，如有故障则更换新零件。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p103:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表中未指明适用车型
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0068
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1628
+  predicate: may_indicate
+  object_id: null
+  value: 驻车制动器调整不当
+  statement: 表3-3驻车制动器一栏列出的可能原因：驻车制动器调整不当。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p103:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表中未指明适用车型
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0069
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1628
+  predicate: has_fix
+  object_id: null
+  value: 检查驻车制动是否正常，如有异常应进行调整
+  statement: 表3-3驻车制动器一栏的排除方法：检查驻车制动是否正常，如有异常应进行调整。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p103:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表中未指明适用车型
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0070
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1629
+  predicate: may_indicate
+  object_id: null
+  value: 制动片严重磨损；制动片质量差等
+  statement: 表3-3最后一栏（故障部位文字层作“制动皮”，按内容应为制动片）列出的可能原因：制动片严重磨损；制动片质量差等。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p103:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表中未指明适用车型；故障部位栏文字层作“制动皮”，疑为“制动片”
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0071
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1629
+  predicate: has_fix
+  object_id: null
+  value: 检查制动片是否为原厂件或已到极限，如有异常将其更换
+  statement: 表3-3最后一栏给出的排除方法：确认制动片是否为原厂件、是否已磨到极限，有异常就更换。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p103:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表中未指明适用车型
 edges:
 - id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0001
   from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k02
@@ -34211,6 +35412,56 @@ edges:
   to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1519
   predicate: has_finding
   claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases07:0064
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0808
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1601
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1606
+  predicate: root_cause
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0004
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0809
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1601
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1607
+  predicate: has_fix
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0005
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0810
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1602
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1614
+  predicate: has_note
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0012
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0811
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1602
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1608
+  predicate: has_fix
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0019
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0812
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1603
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1609
+  predicate: root_cause
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0028
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0813
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1603
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1609
+  predicate: has_fix
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0029
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0814
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1604
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1610
+  predicate: root_cause
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0038
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0815
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1604
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1610
+  predicate: has_fix
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0039
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0816
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1605
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1611
+  predicate: root_cause
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0048
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0817
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1605
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1611
+  predicate: has_fix
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases08:0049
 evidence:
 - id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p4:e1
   source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
@@ -36482,6 +37733,186 @@ evidence:
   source_kind: BOOK_BODY_DIRECT
   observation_summary: 支持实例6（2007款雅阁2.4L K24A4行驶中偶尔抖动）的现象、点火线圈破裂的发现与更换后好转但未完的经过（本页截断）
   reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p98:e1
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 98
+  printed_page_label: '94'
+  section_id: c03cases08
+  asset_id: c03cases08-98-b01
+  locator: MD page:98 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持实例6（2007款雅阁2.4L K24A4）第3至5步：HDS见锁止离合器锁止期间打滑、断换档电磁阀E插头后路试故障消除并判定锁止离合器工作不良、清洗或更换该电磁阀后排除；含断插头点亮故障灯且失去倒档、检查后需清故障码的注意事项
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p98:e2
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 98
+  printed_page_label: '94'
+  section_id: c03cases08
+  asset_id: c03cases08-98-1
+  locator: MD page:98 图3-32（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 支持图3-32图题“辅助轴进油口”的登记，图形内容未目检
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p98:e3
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 98
+  printed_page_label: '94'
+  section_id: c03cases08
+  asset_id: c03cases08-98-2
+  locator: MD page:98 图3-33（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 支持图3-33图题“自动变速器油压控制结构图”的登记，图形内容未目检
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p99:e1
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 99
+  printed_page_label: '95'
+  section_id: c03cases08
+  asset_id: c03cases08-99-b01
+  locator: MD page:99 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持实例6维修小结：修自动变速器应使用故障诊断仪检测，并借油压控制系统图直观了解液压控制原理
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p99:e2
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 99
+  printed_page_label: '95'
+  section_id: c03cases08
+  asset_id: c03cases08-99-b01
+  locator: MD page:99 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持实例7（2008款雅阁2.4L，1万km）故障现象（换档迟钝难进5档）与第1至6步：无DTC、常规检查与免拆清洗无效、各换档点推迟、换节气门体无效、坡度逻辑控制原理及PCM按坡度控制换档点的基本原则
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p99:e3
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 99
+  printed_page_label: '95'
+  section_id: c03cases08
+  asset_id: c03cases08-99-1
+  locator: MD page:99 图3-34（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 支持图3-34图题“爬坡性能”的登记，图形内容未目检
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p99:e4
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 99
+  printed_page_label: '95'
+  section_id: c03cases08
+  asset_id: c03cases08-99-2
+  locator: MD page:99 图3-35（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 支持图3-35图题“上坡控制图”的登记，图形内容未目检
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p100:e1
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 100
+  printed_page_label: '96'
+  section_id: c03cases08
+  asset_id: c03cases08-100-b01
+  locator: MD page:100 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持实例7第7至10步（PCM误判坡度但传感器正常、失速转速1800r/min偏低、排气管前端异物堵塞、换三元催化转化器排除）及注意框“坡度识别原理”（TP/MAP/车速/转速综合判断、动力不足会误判为爬坡、“变速杆位置图号”参数）
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p100:e2
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 100
+  printed_page_label: '96'
+  section_id: c03cases08
+  asset_id: c03cases08-100-1
+  locator: MD page:100 图3-36（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 支持图3-36图题“下坡控制图”的登记，图形内容未目检
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p100:e3
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 100
+  printed_page_label: '96'
+  section_id: c03cases08
+  asset_id: c03cases08-100-b03
+  locator: MD page:100 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持实例8（2007款雅阁2.4L，4万km）故障现象（D位1升2严重冲击）与第1至6步：换油无效、失速无异常、1档850kPa/2档980kPa在范围内但升档压力突降、解体查阀体无异常、HDS行车记录示升档泄压、各电磁阀与蓄压器离合器等检查无异常
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p101:e1
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 101
+  printed_page_label: '97'
+  section_id: c03cases08
+  asset_id: c03cases08-101-b01
+  locator: MD page:101 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持实例8第7至8步（2轴端部端盖内两道沟槽致泄漏、换端盖排除）与维修小结；支持实例9（2009款雅阁2.0L，7000km）故障现象（热车无倒档）与第1至9步（CPCA异常0.1A、倒档无油压、触动插头故障消失复现、插头水迹判定接触不良、吹干后排除）及维修小结起段
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p101:e2
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 101
+  printed_page_label: '97'
+  section_id: c03cases08
+  asset_id: c03cases08-101-1
+  locator: MD page:101 图3-37（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 支持图3-37图题“自动变速器端盖”的登记，图形内容未目检
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p101:e3
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 101
+  printed_page_label: '97'
+  section_id: c03cases08
+  asset_id: c03cases08-101-2
+  locator: MD page:101 图3-38（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 支持图3-38图题“处理线束插头水蒸气”的登记，图形内容未目检
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p102:e1
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 102
+  printed_page_label: '98'
+  section_id: c03cases08
+  asset_id: c03cases08-102-b01
+  locator: MD page:102 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持实例9维修小结收尾（热车时插头内水蒸气更易蒸发）；支持实例10（2009款雅阁2.4L，4万km）故障现象（制动停车时熄火）与第1至6步：A/F 0.00mA、空燃比14.7、ST 0.98、HO2S(S2) 0.49V正常、ETR 1档约8%而故障时突升251%、洗阀体无效且熄火前变速器内嗒嗒响、换油与滤清器后ETR降至28%左右故障排除
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p102:e2
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 102
+  printed_page_label: '98'
+  section_id: c03cases08
+  asset_id: c03cases08-102-1
+  locator: MD page:102 图3-39（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 支持图3-39图题“变速器相关数据”的登记，图形内容未目检
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p103:e1
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 103
+  printed_page_label: '99'
+  section_id: c03cases08
+  asset_id: c03cases08-103-b01
+  locator: MD page:103 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持实例10维修小结（HDS数据分析可缩小故障范围、找到故障点，避免无必要拆装）及第四节制动系统故障诊断实例开头
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p103:e2
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 103
+  printed_page_label: '99'
+  section_id: c03cases08
+  asset_id: c03cases08-103-1
+  locator: MD page:103 图3-40（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 支持图3-40图题“修复后变速器相关数据”的登记，图形内容未目检
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p103:e3
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 103
+  printed_page_label: '99'
+  section_id: c03cases08
+  asset_id: c03cases08-103-2
+  locator: MD page:103 表3-3 + PDF 文本层词坐标重建（reader 无图像输入）
+  source_kind: BOOK_TABLE_DIRECT
+  observation_summary: 支持表3-3常规制动系统故障表6行（制动主缸、制动软管、卡钳、ABS或VSA调制器控制装置、驻车制动器、制动皮）的可能原因与排除方法配对，配对经PyMuPDF按词坐标重建
+  reader_model: kimi-executor
 sections:
 - id: c01
   label: 第一章 新款本田车系概述与发动机故障诊断基础（printed 1-9）
@@ -36558,14 +37989,19 @@ sections:
   start_pdf_page: 92
   end_pdf_page: 97
   section_status: EXTRACTED
+- id: c03cases08
+  label: 第三章（续）实例6 收尾（锁止离合器打滑、换档电磁阀E）+ 实例7（2008款2.4L 换档迟钝难进5档、排气管异物堵塞）+ 实例8（2007款2.4L 1升2冲击、2轴端盖沟槽泄油）+ 实例9（2009款2.0L 热车无倒档、CPCA 插头水迹）+ 实例10（2009款2.4L 制动停车熄火、ETR 突升 251%）+ 第四节开头与表3-3 常规制动系统故障 6 行（词坐标重建）
+  start_pdf_page: 98
+  end_pdf_page: 103
+  section_status: EXTRACTED
 coverage_summary:
   pages_total: 299
-  pages_processed: 94
-  pages_blocked: 205
-  assets_total: 150
-  assets_processed: 113
-  sections_total: 15
-  sections_closed: 15
+  pages_processed: 100
+  pages_blocked: 199
+  assets_total: 167
+  assets_processed: 121
+  sections_total: 16
+  sections_closed: 16
 review_status: GENERATED_REVIEW_PENDING
 page_ledger_ref: page-ledger.yaml
 generation_receipt:
@@ -36576,7 +38012,7 @@ generation_receipt:
   - main-session (GLM-5.4)
   - main-session (evidence reconstruction; claims by kimi-executor)
   - main-session (k3.1-pro-highspeed)
-  generated_utc: '2026-11-30T11:57:57+00:00'
+  generated_utc: '2026-11-30T12:07:35+00:00'
   source_pdf_sha256: 9d5b28c5743157c7c0876668a27eb77df77919a9d6bc7720ae64f27b0c5de3fa
   chapters:
   - c01
@@ -36594,5 +38030,6 @@ generation_receipt:
   - c03cases05
   - c03cases06
   - c03cases07
+  - c03cases08
   observations: local-private (not committed); evidence observation_summary in graph
   rights_note: local processing only; no external API upload performed

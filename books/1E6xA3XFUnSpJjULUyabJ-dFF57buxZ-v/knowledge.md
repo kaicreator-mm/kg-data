@@ -1858,3 +1858,87 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p142:e1.  
 - **has_step**: 阀体解体步骤2：按图9-16所示将电控单元主板从阀体上拆下  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p142:e1.  
+- **has_step**: 阀体解体步骤3：在图9-17所示位置处，把阀体的两半沿着中间的隔板慢慢撬开  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p143:e1.  
+- **has_step**: 阀体解体步骤4：更换阀体隔板  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p143:e1.  
+- **has_part**: 这种阀体隔板上带有密封胶，而密封胶在阀体分解过程中会被破坏（图9-18为破损的阀体隔板）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p143:e1.  
+- **requires_replacement_when**: 拆开阀体之后，若发现隔板上的密封胶出现破损或脱落，就应当更换这块阀体隔板  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p143:e1.  
+- **has_constraint**: 阀体隔板有多种型号，其胶层图案与阀体油路相匹配；所以更换隔板时必须对照原厂隔板上的钢印数字以及原厂阀体代码（见图9-19、图9-20），而不能只凭变速器型号来决定  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p143:e1.  
+- **has_replacement**: A036/B036与A051/B051这两种阀体的隔板可以互换，都能用隔板95740-051直接替换，这是ZF原厂产品升级造成的  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p143:e1.  
+- **illustrated_by**: 图9-17以图示方式标出撬开阀板的位置（图未目检，仅按图题登记）  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p143:e2.  
+- **illustrated_by**: 图9-18展示了一块破损的阀体隔板（图未目检，仅按图题登记）  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p143:e3.  
+- **illustrated_by**: 图9-19展示隔板的型号识别方法（图未目检，仅按图题登记）  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p143:e4.  
+- **illustrated_by**: 图9-20展示隔板上原厂钢印数字的位置（图未目检，仅按图题登记）  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p143:e5.  
+- **has_procedure**: 阀体分解之后要彻底清洗，注意须把阀体吹干，然后才对各易损部位做真空测试；阀孔内若残留液体，会影响真空测试的准确性  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p144:e1.  
+- **has_repair_option**: 修复方式一：采用快速阀体修包（不用铰孔），主要面向里程数不大的阀体——把阀体常见失效点做直接替换式修复，并把油路里容易出现的内部泄漏点重新密封；此法简单易行、无需任何机加工，对磨损不严重的阀体效果很好  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p144:e1.  
+- **has_repair_option**: 修复方式二：若阀体的某些阀孔已严重磨损并泄漏，就要采用单独的阀或阀孔修复，这类修复往往涉及阀体铰孔  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p144:e1.  
+- **has_test_condition**: 对ZF6HP系列阀体做检测时，需要先分清阀体属于第一代还是第二代，因为这两代的油路并不相同  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p144:e1.  
+- **has_test_basis**: 图9-21与图9-22分别给出第一代6HP阀体（适用6HP19/26）的下阀板与上阀板，图中逐一列出各易损部位以及对应部位失效时出现的故障现象；把这些油路全部做一遍真空测试，就能掌握该阀体的基本状态，进而决定是否修复以及用哪种方法修复  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p144:e1.  
+- **has_tool**: 图9-23所示的阀体修包零件号为ZF6-6R60-ZIP，修包内带2个小测试工具，其中一个是测试弹簧  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p144:e1.  
+- **has_tool**: 图9-23所示的阀体修包零件号为ZF6-6R60-ZIP，修包内带2个小测试工具，其中一个是测试端塞  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p144:e1.  
+- **has_test_procedure**: 测电磁阀调压阀油路时，第一步让阀处于闲置位置（即阀装进阀体后的自然位置）做真空测试（图9-21的测试1），随后再把阀放到其工作位置测试；工作位置指该阀在调节电磁阀供油情况下所处的位置，也是油路（阀孔）最容易磨损的位置  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p144:e1.  
+- **has_test_procedure**: 让电磁阀调压阀处于工作位置的做法：把图9-23中的测试弹簧装到该阀与端塞之间，靠测试弹簧的作用力使阀从闲置位置移到工作位置，此时滑阀工作面恰好封住油路开口，便可做真空测试（图9-21的测试2）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p144:e1.  
+- **has_design_characteristic**: 表9-2：原厂阀体编码A035/B035对应的隔板，原厂隔板钢印数字为1068-327-141，索奈克斯零件号为95740-035  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p144:e2.  
+- **has_design_characteristic**: 表9-2：原厂阀体编码A036/B036对应的隔板，原厂隔板钢印数字为1068-327-145，索奈克斯零件号为95740-051  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p144:e2.  
+- **has_design_characteristic**: 表9-2：原厂阀体编码A046/B046对应的隔板，原厂隔板钢印数字一栏为N/A，索奈克斯零件号为95740-046  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p144:e2.  
+- **has_design_characteristic**: 表9-2：原厂阀体编码A047/B047对应的隔板，原厂隔板钢印数字为1068-327-163，索奈克斯零件号为95740-047  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p144:e2.  
+- **has_design_characteristic**: 表9-2：原厂阀体编码A051/B051对应的隔板，原厂隔板钢印数字为1068-327-179，索奈克斯零件号为95740-051  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p144:e2.  
+- **has_design_characteristic**: 表9-2：原厂阀体编码A052/B052对应的隔板，原厂隔板钢印数字为1068-327-180，索奈克斯零件号为95740-052  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p144:e2.  
+- **has_design_characteristic**: 表9-2：原厂阀体编码A053/B053对应的隔板，原厂隔板钢印数字为1068-327-189，索奈克斯零件号为95740-053  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p144:e2.  
+- **has_design_characteristic**: 表9-2：原厂阀体编码A063/B063对应的隔板，原厂隔板钢印数字为1068-327-210，索奈克斯零件号为95740-063  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p144:e2.  
+- **has_design_characteristic**: 表9-2：原厂阀体编码A063/B065对应的隔板，原厂隔板钢印数字为1068-327-224，索奈克斯零件号为95740-065  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p144:e2.  
+- **has_test_procedure**: 变矩器释放调压阀同样要分两个位置分别做真空测试：闲置位置（图9-21测试1）和工作位置（图9-21测试2）；测工作位置时把阀倒过来插入阀孔，再用图9-23中的测试端塞封住阀孔，此时滑阀工作面恰好堵在油路开口上，即可测试  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p145:e1.  
+- **requires_tool**: 变矩器释放调压阀的工作位置真空测试，需要借助测试端塞把倒置后的阀孔封住才能进行  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p145:e1.  
+- **has_test_procedure**: 第二代6HP阀体的测试方法与第一代的基本相同，差别在于一些具体的油路测试位置和失效零件分布位置不一样，测试工具也略有差异；详细情况已在图9-24和图9-25中列出  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p145:e1.  
+- **illustrated_by**: 图9-21给出第一代ZF6HP阀体的下阀板，图中标出常见失效部位与真空测试位置（图未目检，仅按图题登记）  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p145:e2.  
+- **illustrated_by**: 图9-22给出第一代ZF6HP阀体的上阀板（图未目检，仅按图题登记）  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p146:e1.  
+- **illustrated_by**: 图9-23展示第一代6HP阀体的快速修包ZF6-6R60-ZIP（图未目检，仅按图题登记）  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p146:e2.  
+- **equivalent_to**: 第二代6HP阀体中，A离合器油压调节阀与E离合器油压调节阀是相同的（原文注明二者相同）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p147:e1.  
+- **requires_tool**: 测第二代6HP阀体的A/E离合器油压调节阀油路时需要特殊技巧：把图9-26中的测试螺栓装到调压阀与相应柱塞阀之间，即可把阀调到工作位置，然后再做真空测试  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p147:e1.  
+- **has_test_procedure**: 第二代6HP阀体中变矩器释放调压阀的测试与上述第一代阀体相同：需要把阀倒置，再借助图9-26里的测试端塞来确定阀与弹簧的位置，之后做真空测试  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p147:e1.  
+- **has_tool**: 图9-26所示第二代6HP阀体快速修包ZF6-GEN2-ZIP中带有测试螺栓  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p147:e1.  
+- **has_tool**: 图9-26所示第二代6HP阀体快速修包ZF6-GEN2-ZIP中带有测试端塞  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p147:e1.  
+- **illustrated_by**: 图9-24给出第二代6HP阀体（6HP21/28）下阀板的常见失效部位以及真空测试位置（图未目检，仅按图题登记）  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p147:e2.  
+- **illustrated_by**: 图9-25给出第二代ZF6HP（6HP21/28）阀体的上阀板（图未目检，仅按图题登记）  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p148:e1.  
+- **illustrated_by**: 图9-26展示第二代6HP阀体的快速修包ZF6-GEN2-ZIP（图未目检，仅按图题登记）  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p148:e2.  

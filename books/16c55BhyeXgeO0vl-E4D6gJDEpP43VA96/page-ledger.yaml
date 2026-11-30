@@ -526,41 +526,89 @@ pages:
   - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p55:e2
   note: scanned page visual reading (markdown OCR layer + page image)
 - pdf_index: 56
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c03b
+  assets:
+  - asset_id: c03b-56-1
+    asset_kind: FIGURE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 整页
+    note: null
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p56:e1
+  note: scanned book; markdown OCR layer only by kimi-executor (no image input, no
+    PDF text layer)
 - pdf_index: 57
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c03b
+  assets:
+  - asset_id: c03b-57-1
+    asset_kind: FIGURE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 整页
+    note: null
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p57:e1
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p57:e2
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p57:e3
+  note: scanned book; markdown OCR layer only by kimi-executor (no image input, no
+    PDF text layer)
 - pdf_index: 58
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c03b
+  assets:
+  - asset_id: c03b-58-1
+    asset_kind: FIGURE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 整页
+    note: null
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p58:e1
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p58:e2
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p58:e3
+  note: scanned book; markdown OCR layer only by kimi-executor (no image input, no
+    PDF text layer)
 - pdf_index: 59
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c03b
+  assets:
+  - asset_id: c03b-59-1
+    asset_kind: FIGURE
+    asset_status: PARTIAL
+    bbox: 整页
+    note: 个别标注字形（如导气室/导气孔附近）OCR存疑
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p59:e1
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p59:e2
+  note: scanned book; markdown OCR layer only by kimi-executor (no image input, no
+    PDF text layer)
 - pdf_index: 60
-  page_status: PENDING
-  section_ids: []
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c03b
   assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p60:e1
+  note: scanned book; markdown OCR layer only by kimi-executor (no image input, no
+    PDF text layer)
 - pdf_index: 61
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c03b
+  assets:
+  - asset_id: c03b-61-1
+    asset_kind: CIRCUIT_DIAGRAM
+    asset_status: PARTIAL
+    bbox: 整页
+    note: 图内多处回路名称OCR残缺（输入/输出增幅回路附近）; 各模块间连线关系无法从文字层确认
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p61:e1
+  note: scanned book; markdown OCR layer only by kimi-executor (no image input, no
+    PDF text layer)
 - pdf_index: 62
   page_status: PENDING
   section_ids: []

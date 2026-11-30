@@ -996,41 +996,194 @@ pages:
   note: markdown text layer; extracted by the main session (page images opened for
     pdf 85, 86, 89, 91; recap on pdf 91 registered only)
 - pdf_index: 92
-  page_status: PENDING
-  section_ids: []
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - m05
   assets: []
   evidence_ids: []
-  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+  note: markdown text layer + 表5-1/5-2 源 PDF 词坐标重建 by kimi-executor (no image input);
+    pdf 92 exercises registered only
 - pdf_index: 93
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - m05
+  assets:
+  - asset_id: m05-93-b04
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e1
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e2
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e3
+  note: markdown text layer + 表5-1/5-2 源 PDF 词坐标重建 by kimi-executor (no image input);
+    pdf 92 exercises registered only
 - pdf_index: 94
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - m05
+  assets:
+  - asset_id: m05-94-1
+    asset_kind: FIGURE
+    asset_status: IDENTIFIED
+    bbox: 整页上部
+    note: 图5-1全部图形内容（reader无图像输入）
+  - asset_id: m05-94-2
+    asset_kind: FIGURE
+    asset_status: IDENTIFIED
+    bbox: 整页下部
+    note: 图5-2全部图形内容（reader无图像输入）
+  - asset_id: m05-94-b02
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  - asset_id: m05-94-b03
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e2
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e3
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e4
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e5
+  note: markdown text layer + 表5-1/5-2 源 PDF 词坐标重建 by kimi-executor (no image input);
+    pdf 92 exercises registered only
 - pdf_index: 95
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - m05
+  assets:
+  - asset_id: m05-95-1
+    asset_kind: FIGURE
+    asset_status: IDENTIFIED
+    bbox: 整页中部
+    note: 图5-3全部图形内容（reader无图像输入）
+  - asset_id: m05-95-2
+    asset_kind: FIGURE
+    asset_status: IDENTIFIED
+    bbox: 整页中部
+    note: 图5-4全部图形内容（reader无图像输入）
+  - asset_id: m05-95-3
+    asset_kind: FIGURE
+    asset_status: IDENTIFIED
+    bbox: 整页右下
+    note: 图5-5全部图形内容（reader无图像输入）
+  - asset_id: m05-95-b01
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  - asset_id: m05-95-b02
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  - asset_id: m05-95-b05
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  - asset_id: m05-95-b07
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e1
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e2
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e3
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e4
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e5
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e6
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e7
+  note: markdown text layer + 表5-1/5-2 源 PDF 词坐标重建 by kimi-executor (no image input);
+    pdf 92 exercises registered only
 - pdf_index: 96
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - m05
+  assets:
+  - asset_id: m05-96-1
+    asset_kind: FIGURE
+    asset_status: IDENTIFIED
+    bbox: 整页上部
+    note: 图5-6全部图形内容（reader无图像输入）
+  - asset_id: m05-96-2
+    asset_kind: FORMULA
+    asset_status: INTERPRETED_SCOPED
+    bbox: 正文4）5）6）
+    note: null
+  - asset_id: m05-96-b02
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  - asset_id: m05-96-b03
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e1
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e2
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e3
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e4
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e5
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e6
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e7
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e8
+  note: markdown text layer + 表5-1/5-2 源 PDF 词坐标重建 by kimi-executor (no image input);
+    pdf 92 exercises registered only
 - pdf_index: 97
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - m05
+  assets:
+  - asset_id: m05-97-1
+    asset_kind: TABLE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 整页上部
+    note: null
+  - asset_id: m05-97-2
+    asset_kind: TABLE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 整页中下部
+    note: null
+  - asset_id: m05-97-3
+    asset_kind: FORMULA
+    asset_status: INTERPRETED_SCOPED
+    bbox: 正文2）3）4）
+    note: null
+  - asset_id: m05-97-b01
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  - asset_id: m05-97-b02
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  - asset_id: m05-97-b06
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e1
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e2
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e3
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e4
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e5
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e6
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e7
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e8
+  note: markdown text layer + 表5-1/5-2 源 PDF 词坐标重建 by kimi-executor (no image input);
+    pdf 92 exercises registered only
 - pdf_index: 98
   page_status: PENDING
   section_ids: []

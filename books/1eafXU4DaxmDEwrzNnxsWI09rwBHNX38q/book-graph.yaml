@@ -1,7 +1,7 @@
 book_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q
 schema_version: 1.0.0
 ontology_version: automotive-books-kg-ontology-1.0
-graph_revision: 4
+graph_revision: 5
 source:
   drive_file_id: 1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q
   title: 汽车构造与维修（下）底盘与车身（李彦主编，职教项目式教材）
@@ -1723,6 +1723,150 @@ entities:
 - id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0483
   label: 啮合印迹
   kind: Concept
+  applicability: ''
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0501
+  label: 第一级主动锥齿轮
+  kind: Component
+  applicability: ''
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0502
+  label: 从动锥齿轮
+  kind: Component
+  applicability: ''
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0503
+  label: 中间轴轴承
+  kind: Component
+  applicability: ''
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0504
+  label: 轮边减速器
+  kind: Component
+  applicability: ''
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0505
+  label: 行星齿轮机构
+  kind: Component
+  applicability: ''
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0506
+  label: 双速主减速器
+  kind: Component
+  applicability: ''
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0507
+  label: 差速器
+  kind: Component
+  applicability: ''
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0508
+  label: 差速器壳
+  kind: Component
+  applicability: ''
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0509
+  label: 轮间差速器
+  kind: Component
+  applicability: ''
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0510
+  label: 普通齿轮式差速器
+  kind: Component
+  applicability: ''
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0511
+  label: 防滑差速器
+  kind: Component
+  applicability: ''
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0512
+  label: 对称式锥齿轮轮间差速器
+  kind: Component
+  applicability: ''
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0513
+  label: 行星齿轮轴（十字轴）
+  kind: Component
+  applicability: ''
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0514
+  label: 行星齿轮
+  kind: Component
+  applicability: ''
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0515
+  label: 半轴齿轮
+  kind: Component
+  applicability: ''
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0516
+  label: 推力垫片
+  kind: Component
+  applicability: ''
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0517
+  label: 运动特性方程式
+  kind: Formula
+  applicability: ''
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0518
+  label: 转矩分配特性
+  kind: Concept
+  applicability: ''
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0519
+  label: 锁紧系数
+  kind: Parameter
+  applicability: ''
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0520
+  label: 强制锁止式差速器
+  kind: Component
+  applicability: ''
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0521
+  label: 差速锁
+  kind: Component
+  applicability: ''
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0522
+  label: 牙嵌式接合器
+  kind: Component
+  applicability: ''
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0523
+  label: 自锁式差速器
+  kind: Component
+  applicability: ''
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0524
+  label: 摩擦片式自锁差速器
+  kind: Component
+  applicability: ''
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0525
+  label: 摩擦片组
+  kind: Component
+  applicability: ''
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0526
+  label: 托森式差速器
+  kind: Component
+  applicability: ''
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0527
+  label: 蜗轮蜗杆传动
+  kind: Component
+  applicability: ''
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0528
+  label: 图18-11 汽车轮边减速器结构示意
+  kind: Document
+  applicability: ''
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0529
+  label: 图18-12 行星齿轮式双速主减速器结构示意
+  kind: Document
+  applicability: ''
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0530
+  label: 图18-13 汽车转向时驱动轮运动示意
+  kind: Document
+  applicability: ''
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0531
+  label: 图18-14 对称式锥齿轮轮间差速器零件分解图
+  kind: Document
+  applicability: ''
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0532
+  label: 图18-15 差速器工作原理
+  kind: Document
+  applicability: ''
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0533
+  label: 图18-16 差速器转矩分配示意
+  kind: Document
+  applicability: ''
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0534
+  label: 图18-17 奔驰2026A型汽车强制锁止式差速器
+  kind: Document
+  applicability: ''
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0535
+  label: 图18-18 摩擦片式防滑差速器
+  kind: Document
+  applicability: ''
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0536
+  label: 图18-19 奥迪全轮驱动轿车变速器和托森差速器
+  kind: Document
   applicability: ''
 claims:
 - id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18:0001
@@ -16764,6 +16908,1131 @@ claims:
   - '适用对象: 解放CA1091型汽车'
   counterexamples: ''
   unknowns: 编号对应取自OCR文本层的图注，本续作未能打开页面图像核对
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0001
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0501
+  predicate: axial_position_adjusted_by
+  object_id: null
+  value: 调整垫片7（位于轴承座10与主减速器壳12之间）
+  statement: 调整垫片7位于轴承座10与主减速器壳12之间：增加该垫片厚度，第一级主动锥齿轮11沿轴向离开从动锥齿轮；反之则靠近。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p120:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 双
+  - 级
+  - 主
+  - 减
+  - 速
+  - 器
+  - 第
+  - 一
+  - 级
+  - 锥
+  - 齿
+  - 轮
+  - 副
+  - 调
+  - 整
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0002
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0502
+  predicate: lateral_position_adjusted_by
+  object_id: null
+  value: 左轴承盖4处调整垫片6与右轴承盖15处垫片的增减
+  statement: 把左轴承盖4处的调整垫片6减薄，并将卸下的垫片全部加到右轴承盖15处，从动锥齿轮16便右移；反之则左移。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p120:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 双
+  - 级
+  - 主
+  - 减
+  - 速
+  - 器
+  - 第
+  - 一
+  - 级
+  - 锥
+  - 齿
+  - 轮
+  - 副
+  - 调
+  - 整
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0003
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0503
+  predicate: preload_requirement
+  object_id: null
+  value: 两组垫片6和13总厚度的减量与增量必须相等
+  statement: 若两组垫片6和13总厚度的减量与增量不相等，会把已调整好的中间轴轴承预紧度破坏。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p120:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 调
+  - 整
+  - 从
+  - 动
+  - 锥
+  - 齿
+  - 轮
+  - 位
+  - 置
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0004
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0504
+  predicate: applied_when
+  object_id: null
+  value: 需要较大主传动比和较大离地间隙时，将双级主减速器第二级减速齿轮机构制成两套分装于两侧驱动车轮近旁
+  statement: 在重型载货车、越野汽车或大型客车上需要较大主传动比与较大离地间隙时，常把双级主减速器的第二级减速齿轮机构做成相同的两套，分装在两侧驱动车轮的近旁，该部分称为轮边减速器；其第一级即主减速器。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p120:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 要
+  - 求
+  - 较
+  - 大
+  - 主
+  - 传
+  - 动
+  - 比
+  - 和
+  - 较
+  - 大
+  - 离
+  - 地
+  - 间
+  - 隙
+  - '适用对象: 重型载货车、越野汽车、大型客车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0005
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0504
+  predicate: has_transmission_ratio
+  object_id: null
+  value: i02=1+z2/z1；i0=i01·i02=(41/11)×(1+z2/z1)=3.727×5=18.64
+  statement: 轮边减速器为行星齿轮机构：齿圈6与半轴套管1固连，半轴2的动力经太阳轮3、行星齿轮4、行星齿轮轴5和行星架7传给车轮；其传动比i02=1+z2/z1（z2为齿圈齿数，z1为太阳轮齿数），总传动比i0=i01·i02=(41/11)×(1+z2/z1)=3.727×5=18.64。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p120:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: OCR 将齿圈齿数记号 z2 误识为 22、加号误识为 十，按上下文重建
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0006
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0506
+  predicate: has_structure
+  object_id: null
+  value: 一对圆锥齿轮+一个行星齿轮机构；齿圈8与从动锥齿轮7一体；行星架9与差速器6壳体刚性连接；左半轴2上滑套接合套1（短齿接合齿圈A、长齿接合齿圈D即太阳轮）
+  statement: 双速主减速器由一对圆锥齿轮与一个行星齿轮机构组成：齿圈8与从动锥齿轮7连成一体，行星架9和差速器6的壳体刚性连接；动力经锥齿轮副、行星齿轮机构传给差速器，最后由半轴送往驱动车轮；左半轴2上滑套有接合套1，接合套上有短齿接合齿圈A与长齿接合齿圈D（即太阳轮）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p120:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0007
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0506
+  predicate: high_gear_behavior
+  object_id: null
+  value: 接合套1居左：A与B分离、D与行星齿轮4及行星架9齿圈C同时啮合，行星机构不减速，主传动比为i01
+  statement: 高速挡时拨叉3使接合套1保持左方位置：短齿接合齿圈A与主减速器壳上固定的接合齿圈B脱开，长齿接合齿圈D同时与行星齿轮4及行星架9的齿圈C啮合，行星齿轮因而不能自转，行星齿轮机构不起减速作用，减速器壳体与从动锥齿轮7同速运转；高速挡的主传动比就是从动锥齿轮与主动锥齿轮的齿数比i01。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p120:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 一
+  - 般
+  - 行
+  - 驶
+  - 条
+  - 件
+  - 用
+  - 高
+  - 速
+  - 挡
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0008
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0506
+  predicate: low_gear_behavior
+  object_id: null
+  value: 接合套1右移：A与B接合、D仅与行星齿轮4啮合，太阳轮固定，齿圈8主动、行星架9从动，i0=i01·i02
+  statement: 需要较大驱动力时，驾驶员通过气压或电动操纵系统转动拨叉3，把接合套1推向右方：短齿接合齿圈A与齿圈B接合，接合套随与主减速器壳连成一体；长齿接合齿圈D与行星架9的齿圈C分离、只与行星齿轮4啮合，太阳轮被固定；与从动锥齿轮7连成一体的齿圈8是主动件，与差速器壳连成一体的行星架9是从动件，行星齿轮机构起减速作用；整个主减速器的主传动比为锥齿轮副传动比i01与行星齿轮机构传动比i02的乘积，即i0=i01·i02。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p121:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 行
+  - 驶
+  - 条
+  - 件
+  - 要
+  - 求
+  - 较
+  - 大
+  - 驱
+  - 动
+  - 力
+  - 时
+  - 用
+  - 低
+  - 速
+  - 挡
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0009
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0507
+  predicate: has_function
+  object_id: null
+  value: 使同一驱动桥左右车轮或两驱动桥之间以不同角速度旋转并传递转矩
+  statement: 差速器使同一驱动桥左右两侧车轮（或两根驱动桥）之间能以不同角速度旋转并传递转矩；实现轮间差速作用的称轮间差速器，实现桥间差速作用的称桥间（轴间）差速器。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p121:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0010
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0509
+  predicate: has_function
+  object_id: null
+  value: 转弯或不平路面行驶时使左、右驱动车轮以不同转速滚动，保证纯滚动
+  statement: 轮间差速器的功用是：汽车转弯行驶或在不平路面行驶时，使左、右驱动车轮以不同转速滚动，保证两侧驱动车轮作纯滚动运动。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p121:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0011
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0509
+  predicate: needed_because
+  object_id: null
+  value: 转弯时外侧车轮移过距离大于内侧，刚性同轴则至少一轮不能纯滚动
+  statement: 汽车转弯时，内、外两侧车轮中心在相同时间内移过的曲线距离不同，外侧车轮移过的距离大于内侧车轮；若把两车轮固定在同一根刚性转轴上使角速度相等，则至少有一个车轮无法作纯滚动。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p121:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 汽
+  - 车
+  - 转
+  - 弯
+  - 行
+  - 驶
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0012
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0509
+  predicate: needed_because
+  object_id: null
+  value: 轮胎尺寸误差、磨损、载荷、气压差异使滚动半径不等，角速度相等则滑动必然存在
+  statement: 即便路面非常平直，轮胎的制造尺寸误差、磨损程度、承受载荷与充气压力的差异也使各轮胎滚动半径不可能相等；因此只要各车轮角速度相等，车轮相对路面的滑动就必然存在。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p121:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 直
+  - 线
+  - 行
+  - 驶
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0013
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0507
+  predicate: installed_because
+  object_id: null
+  value: 车轮滑动加速轮胎磨损、增加动力消耗、可能恶化转向与制动性能
+  statement: 车轮滑动会加速轮胎磨损、增加动力消耗，还可能使转向与制动性能恶化；因此正常行驶时应让车轮尽量不滑动，驱动车轮或驱动桥之间必须安装差速机构。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p121:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0014
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0507
+  predicate: classified_as
+  object_id: null
+  value: 按用途：轮间差速器、轴间差速器；按防滑功能：普通齿轮式差速器、防滑差速器
+  statement: 按用途差速器分为轮间差速器和轴间差速器；按防滑功能则分为普通齿轮式差速器与防滑差速器。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p121:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0015
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0510
+  predicate: classified_as
+  object_id: null
+  value: 圆锥齿轮式、圆柱齿轮式
+  statement: 普通齿轮式差速器分圆锥齿轮式与圆柱齿轮式两种。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p121:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0016
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0511
+  predicate: classified_as
+  object_id: null
+  value: 转矩感应式、转速感应式、主动控制式
+  statement: 防滑差速器（LSD）按限滑转矩的控制因素可分为转矩感应式、转速感应式与主动控制式。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p121:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0017
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0512
+  predicate: has_structure
+  object_id: null
+  value: 差速器壳由左壳1右壳5螺栓紧固；从动齿轮固定于左壳1凸缘；十字轴7四轴颈嵌于壳体凹槽孔；行星齿轮4浮套轴颈与两个半轴齿轮3啮合；半轴齿轮花键连半轴
+  statement: 对称式锥齿轮轮间差速器的左壳1与右壳5用螺栓紧固成差速器壳；主减速器从动齿轮以铆钉或螺栓固定在左壳1凸缘上；十字形行星齿轮轴7的四个轴颈嵌入壳体两半端面凹槽围成的孔中，剖分面穿过各轴颈中心线；每个轴颈上松套一个直齿圆锥行星齿轮4，均与两个直齿圆锥半轴齿轮3相啮合；半轴齿轮的轴颈支承于壳体左右座孔，通过花键连接半轴。转矩从主减速器从动齿轮依次经差速器壳、十字轴7、行星齿轮4与半轴齿轮3传至半轴，再输出给驱动车轮。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p121:e1
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p122:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0018
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0514
+  predicate: motion_behavior
+  object_id: null
+  value: 两侧车轮同速时只公转；阻力不同时公转加自转
+  statement: 两侧车轮以相同转速转动时，行星齿轮只绕半轴轴线公转；两侧车轮阻力不同时，行星齿轮在公转的同时还绕自身轴线自转，于是两半轴齿轮带动两侧车轮以不同转速转动。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p122:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0019
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0514
+  predicate: has_feature
+  object_id: null
+  value: 背面与差速器壳对应内表面做成球面
+  statement: 行星齿轮背面与差速器壳对应位置的内表面都做成球面，可使行星齿轮对正中心，从而与两个半轴齿轮正确啮合。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p122:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0020
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0516
+  predicate: installed_to
+  object_id: null
+  value: 半轴齿轮与差速器壳之间装垫片2；行星齿轮与差速器壳之间装垫片6；材料铜或聚甲醛塑料
+  statement: 行星齿轮与半轴齿轮为锥齿轮传动，传递转矩时沿两者轴线产生很大轴向力，且齿轮与差速器壳之间存在相对运动；为减小磨损，半轴齿轮与差速器壳之间装垫片2，行星齿轮与差速器壳之间装垫片6；行驶一定里程垫片磨损后可更换，能提高差速器寿命；垫片一般由铜或聚甲醛塑料制成。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p122:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0021
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0512
+  predicate: lubricated_by
+  object_id: null
+  value: 主减速器壳体中的润滑油；壳体窗口供油进出；十字轴轴颈铣平面存油，行星齿轮齿间钻油孔
+  statement: 差速器利用主减速器壳体内的润滑油润滑，壳体上开有窗口让润滑油进出；十字轴轴颈上铣有一段平面用于存油，有的还在行星齿轮齿间钻油孔，以保证行星齿轮与十字轴轴颈间润滑良好。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p122:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0022
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0512
+  predicate: has_variant
+  object_id: null
+  value: 两个行星齿轮+直销轴+整体式差速器壳（前后大窗孔），桑塔纳轿车差速器即此结构
+  statement: 多数轿车、微型车以及部分轻型载货汽车的车桥上，因主减速器输出转矩不大，只需两个行星齿轮，行星齿轮轴因此是一根直销轴；差速器壳不再分成左右两半而做成整体式，前后两侧开有大窗孔，方便拆装行星齿轮与半轴齿轮；桑塔纳轿车差速器就是这种结构。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p122:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 主
+  - 减
+  - 速
+  - 器
+  - 输
+  - 出
+  - 转
+  - 矩
+  - 不
+  - 大
+  - '适用对象: 轿车、微型车、部分轻型载货汽车（如桑塔纳轿车）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0023
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0517
+  predicate: model_setup
+  object_id: null
+  value: 差速器壳3与行星齿轮轴5为行星架（主动件ω0），半轴齿轮1、2为从动件（ω1、ω2），A、B、C到轴线距离均为r
+  statement: 对称式锥齿轮差速器属于行星齿轮机构：差速器壳3与行星齿轮轴5连成一体构成行星架，并和主减速器从动锥齿轮6固连，故为主动件，角速度记为ω0；半轴齿轮1、2为从动件，角速度分别记为ω1、ω2；A、B是行星齿轮4与两半轴齿轮的啮合点，C是行星齿轮中心，A、B、C三点到差速器旋转轴线的距离都为r。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p122:e1
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p123:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: OCR 角速度符号 ω 误识为 o/w，按标准记号重建
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0024
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0517
+  predicate: derived_from
+  object_id: null
+  value: 只公转时ω1=ω2=ω0；自转ω4时vA=ω1r=ω0r+ω4r4、vB=ω2r=ω0r−ω4r4，得ω1+ω2=2ω0
+  statement: 行星齿轮只随行星架绕差速器轴线公转时，同一半径上A、B、C三点圆周速度相等，均为ω0·r，故ω1=ω2=ω0，差速器不起差速作用；行星齿轮在公转同时以角速度ω4绕自身轴自转时，啮合点A的圆周速度vA=ω1·r=ω0·r+ω4·r4，啮合点B的圆周速度vB=ω2·r=ω0·r−ω4·r4，两式相加得ω1+ω2=2ω0。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p123:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: OCR 将 +/−/ω 误识为 十/一/w/o，公式符号按上下文重建，未目检
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0025
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0517
+  predicate: has_expression
+  object_id: null
+  value: n1+n2=2n0
+  statement: 对称式锥齿轮差速器的运动特性方程式：n1+n2=2n0（n1、n2为两半轴齿轮转速，n0为差速器壳转速），即两半轴齿轮转速之和等于差速器壳转速的两倍，与行星齿轮转速无关。
+  source_kind: BOOK_FORMULA_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p123:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 两
+  - 半
+  - 轴
+  - 齿
+  - 轮
+  - 直
+  - 径
+  - 相
+  - 等
+  - 的
+  - 对
+  - 称
+  - 式
+  - 锥
+  - 齿
+  - 轮
+  - 差
+  - 速
+  - 器
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: OCR 将 n0 误识为 no，按上下文重建
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0026
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0518
+  predicate: describes
+  object_id: null
+  value: M0经行星齿轮轴和行星齿轮传给两半轴齿轮M1、M2
+  statement: 设主减速器传到差速器壳的转矩为M0，它经行星齿轮轴与行星齿轮传给两半轴齿轮，两半轴齿轮所得转矩分别为M1、M2。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p123:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0027
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0518
+  predicate: no_differential_case
+  object_id: null
+  value: nT=0、MT=0时行星齿轮相当于等臂杠杆，M1=M2=M0/2
+  statement: 行星齿轮不自转（nT=0）时，其内孔与背面受到的总摩擦转矩MT=0，行星齿轮相当于等臂杠杆，均衡拨动两半轴齿轮，差速器便把转矩M0平均分给两半轴齿轮，即M1=M2=M0/2。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p123:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 行
+  - 星
+  - 齿
+  - 轮
+  - 不
+  - 自
+  - 转
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0028
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0518
+  predicate: differential_case
+  object_id: null
+  value: 自转时附加圆周力F1、F2，M1=(M0−MT)/2、M2=(M0+MT)/2
+  statement: 行星齿轮按图18-16所示nT方向自转（n1>n2）时，其所受摩擦转矩MT与nT方向相反，于是行星齿轮对半轴齿轮1、2分别附加大小相等、方向相反的圆周力F1、F2，使转速快的半轴齿轮转矩M1减小、转速慢的半轴齿轮转矩M2增加，减小值与增加值相等，都等于MT/2，即M1=(M0−MT)/2、M2=(M0+MT)/2。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p123:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 两
+  - 侧
+  - 驱
+  - 动
+  - 轮
+  - 存
+  - 在
+  - 转
+  - 速
+  - 差
+  - （
+  - n
+  - '1'
+  - '>'
+  - n
+  - '2'
+  - ）
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: OCR 将减号误识为 一/二，公式符号按上下文重建
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0029
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0518
+  predicate: approximation
+  object_id: null
+  value: MT很小，近似恒有M1=M2=M0/2
+  statement: 目前广泛使用的对称式行星齿轮差速器MT很小，可近似认为任何时候都有M1=M2=M0/2，即无论是否起差速作用转矩都等量分配；这有利于汽车在良好路面行驶，但会严重影响不良路面上的通过能力。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p123:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0030
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0519
+  predicate: defined_as
+  object_id: null
+  value: K=MT/M0
+  statement: 锁紧系数K等于内摩擦转矩MT与差速器传递转矩M0之比，即K=MT/M0；它是表征防滑差速器防滑能力的参数，数值一般在0~1之间。
+  source_kind: BOOK_FORMULA_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p123:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0031
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0520
+  predicate: has_structure
+  object_id: null
+  value: 普通行星锥齿轮差速器上加装差速锁（图18-17 奔驰2026A）
+  statement: 强制锁止式差速器是在普通行星锥齿轮差速器上加装差速锁而成；图18-17为奔驰2026A型汽车的强制锁止式差速器。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p124:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 奔驰2026A型汽车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0032
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0522
+  predicate: has_structure
+  object_id: null
+  value: 固定接合套24-差速器壳23（花键、弹性挡圈25限位）；滑动接合套26-半轴27（花键、可轴向滑动）；拨叉8-拨叉轴7-导向轴10
+  statement: 牙嵌式接合器中，固定接合套24以花键连接差速器壳23左端，由弹性挡圈25作轴向限位；滑动接合套26以花键连接半轴27并可轴向滑动；操纵机构的拨叉8装在拨叉轴7上、可沿导向轴10轴向滑动，拨叉的叉形部分插入滑动接合套环槽。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p124:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 奔驰2026A型汽车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0033
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0520
+  predicate: locking_operation
+  object_id: null
+  value: 压缩空气推活塞2右移，经调整螺钉4、拨叉轴7、拨叉8、弹簧9拨滑动接合套26与固定接合套接合，左半轴27与差速器壳23连成整体
+  statement: 良好路面不需要锁止时，固定接合套24与滑动接合套26不嵌合（分离状态），差速器即普通行星锥齿轮差速器；需要锁止时，压缩空气从进气管接头1充入气动活塞缸左腔，推活塞2右移，再经调整螺钉4与拨叉轴7带动拨叉8、压缩弹簧9右移，使滑动接合套26右移与固定接合套嵌合，左半轴27便与差速器壳23连成整体，左右两半轴连成一体转动，差速器被锁止、不起差速作用，转矩可全部分配给良好路面上的车轮。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p124:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 通
+  - 过
+  - 不
+  - 良
+  - 路
+  - 面
+  - 需
+  - 要
+  - 锁
+  - 止
+  - 时
+  - '适用对象: 奔驰2026A型汽车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0034
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0520
+  predicate: unlocking_operation
+  object_id: null
+  value: 放掉压缩空气，拨叉8与滑动接合套26在复位弹簧9作用下左移复位
+  statement: 解除锁止时，通过操纵机构放掉气缸内的压缩空气，拨叉8与滑动接合套26在复位弹簧9作用下向左移回，接合器分离，差速器恢复差速作用。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p124:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 奔驰2026A型汽车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0035
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0520
+  predicate: has_property
+  object_id: null
+  value: 结构简单、易于制造；操纵不便，一般停车时进行
+  statement: 强制锁止式差速器结构简单、易于制造，但操纵不便，一般需在停车时进行操纵。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p124:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0036
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0511
+  predicate: has_purpose
+  object_id: null
+  value: 一个驱动轮滑转时把大部分甚至全部转矩传给不滑转轮，利用附着力产生驱动力
+  statement: 防滑差速器用于提高汽车在不良路面的通过能力：当一个驱动轮发生滑转时，让大部分乃至全部转矩传给不滑转的驱动轮，充分利用这一侧车轮的附着力产生足够驱动力，使汽车得以继续行驶。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p124:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0037
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0523
+  predicate: classified_as
+  object_id: null
+  value: 摩擦片式、滑块凸轮式等；摩擦片式为转矩感应式中应用最广
+  statement: 自锁式差速器包括摩擦片式、滑块凸轮式等多种结构形式；其中摩擦片式自锁差速器在转矩感应式防滑差速器中应用最广泛。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p124:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0038
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0524
+  predicate: has_structure
+  object_id: null
+  value: 半轴齿轮背面与差速器壳1之间布置摩擦片组2；十字轴为两根相互垂直的行星齿轮轴，端部凸V形斜面6与壳孔凹V形斜面反向安装；半轴齿轮背面有推力压盘3
+  statement: 摩擦片式自锁差速器中，每个半轴齿轮背面与差速器壳1之间布置摩擦片组2；十字轴由两根相互垂直的行星齿轮轴组成，其端部切有凸V形斜面6，差速器壳孔上对应有凹V形斜面，两根轴的V形斜面反向安装；每个半轴齿轮背面还装有推力压盘3。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p124:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0039
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0525
+  predicate: has_structure
+  object_id: null
+  value: 弹簧钢片7+主动摩擦片8+从动摩擦片9间隔排列；摩擦片两面油槽；推力压盘内花键连半轴、外花键连从动摩擦片；主动摩擦片与差速器壳1键槽相配
+  statement: 主、从动摩擦片组2由弹簧钢片7以及间隔排列的主动摩擦片8、从动摩擦片9构成；摩擦片两面开有许多油槽，用于增大摩擦、减小噪声和改善润滑；推力压盘用内花键与半轴相连，轴颈处以花键连接从动摩擦片；主动摩擦片以花键与差速器壳1的内键槽配合；推力压盘与各摩擦片均可作微小轴向移动。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p125:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0040
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0524
+  predicate: straight_line_behavior
+  object_id: null
+  value: 无转速差时转矩平均分配；斜面轴向力使推力压盘压紧摩擦片；两条传力路线
+  statement: 汽车直线行驶、两半轴无转速差时，转矩平均分配；差速器壳经斜面压紧行星齿轮轴两端，斜面产生的轴向力使两根行星齿轮轴分别向外轻微移动，再经行星齿轮把推力压盘压向摩擦片；此时转矩分两路传到半轴：一路由差速器壳经行星齿轮轴、行星齿轮、半轴齿轮传递大部分转矩，另一路由差速器壳经主、从动摩擦片和推力压盘传递。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p125:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 汽
+  - 车
+  - 直
+  - 线
+  - 行
+  - 驶
+  - 、
+  - 两
+  - 半
+  - 轴
+  - 无
+  - 转
+  - 速
+  - 差
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0041
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0524
+  predicate: differential_behavior
+  object_id: null
+  value: 转弯或一侧滑转时摩擦片间产生摩擦力矩（与传递转矩和摩擦片数量成正比，与快转半轴转向相反），慢转半轴转矩增加
+  statement: 汽车转弯或一侧车轮滑转时，行星齿轮自转、起差速作用，左右半轴齿轮转速不等；在转速差与轴向力作用下，主、从动摩擦片边滑转边产生摩擦力矩，其大小与差速器传递的转矩及摩擦片数量成正比，方向与快转半轴转向相反、与慢转半轴转向相同；较大的内摩擦力矩使慢转半轴传递的转矩明显增加。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p125:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 转
+  - 弯
+  - 或
+  - 一
+  - 侧
+  - 车
+  - 轮
+  - 滑
+  - 转
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0042
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0524
+  predicate: has_property
+  object_id: null
+  value: 结构简单、工作平稳；锁紧系数K可达0.6~0.7或更高；常用于轿车和轻型汽车
+  statement: 摩擦片式差速器结构简单、工作平稳，锁紧系数K可达0.6~0.7甚至更高，常用于轿车和轻型汽车上。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p125:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 轿车和轻型汽车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0043
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0526
+  predicate: working_principle
+  object_id: null
+  value: 利用蜗轮蜗杆传动不可逆性与齿面高摩擦，按内部差动转矩大小自动锁死或松开
+  statement: 托森式差速器是一种新型中央轴间差速器，在四轮驱动轿车上应用日益广泛；它借助蜗轮蜗杆传动不可逆的原理及齿面高摩擦条件，按差速器内部差动转矩（内摩擦力矩）大小自动锁死或松开：差动转矩小时起差速作用，过大时自动锁死，能有效提高汽车通过性。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p125:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 四轮驱动轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0044
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0526
+  predicate: applied_in
+  object_id: null
+  value: 奥迪80/90全轮驱动轿车；转矩路线：输入轴1→变速器→空心轴6→托森差速器3外壳→前桥（差速器齿轮轴8）/后桥（驱动轴凸缘盘4）
+  statement: 奥迪80型和奥迪90型全轮驱动轿车采用托森差速器（图18-19）：发动机转矩经输入轴1进入变速器，经相应挡位变速后由空心轴（输出轴）6送入托森差速器3的外壳；经差速作用后，一部分转矩由差速器齿轮轴8传往前桥，另一部分经驱动轴凸缘盘4传往后桥，实现前、后轴同时驱动及前、后轴转矩的自动调节。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p125:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 奥迪80型、奥迪90型全轮驱动轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0045
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0528
+  predicate: shows
+  object_id: null
+  value: 1半轴套管、2半轴、3太阳轮、4行星齿轮、5行星齿轮轴、6齿圈、7行星架
+  statement: 图18-11为汽车轮边减速器结构示意；图中：1半轴套管、2半轴、3太阳轮、4行星齿轮、5行星齿轮轴、6齿圈、7行星架。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p120:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图未目检（reader 无图像输入），仅按图题与图注登记
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0046
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0529
+  predicate: shows
+  object_id: null
+  value: (a)高速挡单级传动/(b)低速挡双级传动；1接合套、2半轴、3拨叉、4行星齿轮、5主动锥齿轮、6差速器、7从动锥齿轮、8齿圈、9行星架；A、B、C、D接合齿圈
+  statement: 图18-12为行星齿轮式双速主减速器结构示意，包含（a）高速挡单级传动与（b）低速挡双级传动两种状态；图中零件：1接合套、2半轴、3拨叉、4行星齿轮、5主动锥齿轮、6差速器、7从动锥齿轮、8齿圈、9行星架；A、B、C、D为接合齿圈。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p120:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图未目检（reader 无图像输入），仅按图题与图注登记
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0047
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0530
+  predicate: shows
+  object_id: null
+  value: 汽车转向时驱动轮运动示意
+  statement: 图18-13为汽车转向时驱动轮运动示意，用于说明转弯行驶时内、外侧车轮移过距离不同（外侧大于内侧）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p121:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图未目检（reader 无图像输入），仅按图题登记
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0048
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0531
+  predicate: shows
+  object_id: null
+  value: 1差速器左壳、2半轴齿轮推力垫片、3半轴齿轮、4行星齿轮、5差速器右壳、6行星齿轮球面垫片、7行星齿轮轴（十字轴）
+  statement: 图18-14为对称式锥齿轮轮间差速器零件分解图；图中：1差速器左壳、2半轴齿轮推力垫片、3半轴齿轮、4行星齿轮、5差速器右壳、6行星齿轮球面垫片、7行星齿轮轴（十字轴）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p122:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图未目检（reader 无图像输入），仅按图题与图注登记
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0049
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0532
+  predicate: shows
+  object_id: null
+  value: (a)机构简图/(b)不起差速作用/(c)起差速作用；1、2半轴齿轮、3差速器壳、4行星齿轮、5行星齿轮轴、6从动锥齿轮
+  statement: 图18-15为差速器工作原理示意，含（a）差速器机构简图、（b）不起差速作用、（c）起差速作用三种状态；图中：1、2为半轴齿轮，3为差速器壳，4为行星齿轮，5为行星齿轮轴，6为从动锥齿轮。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p122:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图未目检（reader 无图像输入），仅按图题与图注登记
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0050
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0533
+  predicate: shows
+  object_id: null
+  value: 1、2半轴齿轮、3行星齿轮轴、4行星齿轮
+  statement: 图18-16为差速器转矩分配示意；图中：1、2为半轴齿轮，3为行星齿轮轴，4为行星齿轮。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p123:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图未目检（reader 无图像输入），仅按图题与图注登记
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0051
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0534
+  predicate: shows
+  object_id: null
+  value: 奔驰2026A强制锁止式差速器，图注零件1-27
+  statement: 图18-17为奔驰2026A型汽车强制锁止式差速器；图中：1进气管接头、2带密封圈的活塞、3差速锁指示灯开关、4调整螺钉及其锁紧螺母、5缸盖、6缸体、7拨叉轴、8拨叉、9弹簧、10导向轴、11传动凸缘、12调整隔圈、13主减速器主动锥齿轮轴、14调整垫片、15主减速器壳、16桥壳、17与27为半轴、18带挡油盘的调整垫片、19与23为差速器壳、20推力垫片、21半轴齿轮、22主减速器从动锥齿轮、24固定接合套、25弹性挡圈、26滑动接合套。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p124:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 奔驰2026A型汽车'
+  counterexamples: ''
+  unknowns: 图未目检（reader 无图像输入），仅按图题与图注登记；图注 OCR 噪声（弹赞→弹簧、主减整器→主减速器）已按上下文校正
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0052
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0535
+  predicate: shows
+  object_id: null
+  value: (a)结构剖面图/(b)摩擦片组；1差速器壳、2主从动摩擦片组、3推力压盘、4十字轴、5行星齿轮、6V形斜面、7弹簧钢片、8主动摩擦片、9从动摩擦片
+  statement: 图18-18为摩擦片式防滑差速器，分（a）结构剖面图与（b）摩擦片组两部分；图中：1差速器壳、2主从动摩擦片组、3推力压盘、4十字轴、5行星齿轮、6V形斜面、7弹簧钢片、8主动摩擦片、9从动摩擦片。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p124:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图未目检（reader 无图像输入），仅按图题与图注登记
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0053
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0536
+  predicate: shows
+  object_id: null
+  value: 1输入轴、2三、四挡传动齿轮副、3托森差速器、4驱动轴凸缘盘、5五挡和倒挡传动齿轮副、6空心轴、7一、二挡传动齿轮副、8差速器齿轮轴
+  statement: 图18-19为奥迪全轮驱动轿车变速器和托森差速器；图中：1输入轴、2三、四挡传动齿轮副、3托森差速器、4驱动轴凸缘盘、5五挡和倒挡传动齿轮副、6空心轴、7一、二挡传动齿轮副、8差速器齿轮轴。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p125:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 奥迪全轮驱动轿车'
+  counterexamples: ''
+  unknowns: 图未目检（reader 无图像输入），仅按图题与图注登记
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0054
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0504
+  predicate: is_a
+  object_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0505
+  value: null
+  statement: 轮边减速器为一行星齿轮机构。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p120:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0055
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0506
+  predicate: consists_of
+  object_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0505
+  value: null
+  statement: 双速主减速器由一对圆锥齿轮和一个行星齿轮机构组成。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p120:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0056
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0512
+  predicate: consists_of
+  object_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0508
+  value: null
+  statement: 对称式锥齿轮轮间差速器包含差速器壳（左壳1与右壳5）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p121:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0057
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0512
+  predicate: consists_of
+  object_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0513
+  value: null
+  statement: 对称式锥齿轮轮间差速器包含十字形的行星齿轮轴（十字轴）7。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p121:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0058
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0512
+  predicate: consists_of
+  object_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0514
+  value: null
+  statement: 对称式锥齿轮轮间差速器包含直齿圆锥行星齿轮4（每个轴颈一个）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p121:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0059
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0512
+  predicate: consists_of
+  object_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0515
+  value: null
+  statement: 对称式锥齿轮轮间差速器包含两个直齿圆锥半轴齿轮3。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p121:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0060
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0520
+  predicate: has_part
+  object_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0521
+  value: null
+  statement: 强制锁止式差速器在普通行星锥齿轮差速器上设计了差速锁。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p124:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0061
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0521
+  predicate: consists_of
+  object_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0522
+  value: null
+  statement: 差速锁由牙嵌式接合器及操纵机构两大部分组成。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p124:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0062
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0524
+  predicate: is_a
+  object_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0523
+  value: null
+  statement: 摩擦片式自锁差速器是自锁式差速器的一种结构形式。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p124:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0063
+  subject_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0526
+  predicate: uses
+  object_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0527
+  value: null
+  statement: 托森式差速器利用蜗轮蜗杆传动的不可逆性原理和齿面高摩擦条件实现自动锁死或松开。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p125:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
 edges:
 - id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0001
   from_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k02
@@ -18670,6 +19939,56 @@ edges:
   to_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0435
   predicate: labelled_as
   claim_id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18a:0158
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0382
+  from_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0504
+  to_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0505
+  predicate: is_a
+  claim_id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0054
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0383
+  from_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0506
+  to_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0505
+  predicate: consists_of
+  claim_id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0055
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0384
+  from_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0512
+  to_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0508
+  predicate: consists_of
+  claim_id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0056
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0385
+  from_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0512
+  to_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0513
+  predicate: consists_of
+  claim_id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0057
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0386
+  from_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0512
+  to_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0514
+  predicate: consists_of
+  claim_id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0058
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0387
+  from_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0512
+  to_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0515
+  predicate: consists_of
+  claim_id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0059
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0388
+  from_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0520
+  to_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0521
+  predicate: has_part
+  claim_id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0060
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0389
+  from_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0521
+  to_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0522
+  predicate: consists_of
+  claim_id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0061
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0390
+  from_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0524
+  to_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0523
+  predicate: is_a
+  claim_id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0062
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0391
+  from_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0526
+  to_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0527
+  predicate: uses
+  claim_id: claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18b:0063
 evidence:
 - id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e1
   source_book_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q
@@ -19951,6 +21270,176 @@ evidence:
   source_kind: BOOK_FIGURE_DIRECT
   observation_summary: 图18-10解放CA1091型汽车双级主减速器，图注编号1至17含第二级从动齿轮、差速器壳、调整螺母、轴承盖（4/15）、第二级主动齿轮、调整垫片（6/7/8/13）、第一级主动锥齿轮轴、轴承座、第一级主动锥齿轮、主减速器壳、中间轴、第一级从动锥齿轮、后盖
   reader_model: kimi-executor
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p120:e1
+  source_book_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q
+  pdf_page_index: 120
+  printed_page_label: '111'
+  section_id: p18b
+  asset_id: p18b-120-b02
+  locator: MD page:120（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 主减速器调整垫片7/6/13的调整方法、轮边减速器结构与传动比、双速主减速器结构及高速挡传动
+  reader_model: glm-flash-free
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p120:e2
+  source_book_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q
+  pdf_page_index: 120
+  printed_page_label: '111'
+  section_id: p18b
+  asset_id: p18b-120-1
+  locator: MD page:120 图18-11（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图18-11 轮边减速器结构示意及图注零件1-7（未目检图形）
+  reader_model: glm-flash-free
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p120:e3
+  source_book_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q
+  pdf_page_index: 120
+  printed_page_label: '111'
+  section_id: p18b
+  asset_id: p18b-120-2
+  locator: MD page:120 图18-12（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图18-12 行星齿轮式双速主减速器结构示意（高低速两状态）及图注零件1-9、接合齿圈A-D（未目检图形）
+  reader_model: glm-flash-free
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p121:e1
+  source_book_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q
+  pdf_page_index: 121
+  printed_page_label: '112'
+  section_id: p18b
+  asset_id: p18b-121-b02
+  locator: MD page:121（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 双速主减速器低速挡传动；差速器功用、车轮滑动分析、差速器分类；对称式锥齿轮差速器结构（起）
+  reader_model: glm-flash-free
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p121:e2
+  source_book_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q
+  pdf_page_index: 121
+  printed_page_label: '112'
+  section_id: p18b
+  asset_id: p18b-121-1
+  locator: MD page:121 图18-13（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图18-13 汽车转向时驱动轮运动示意（未目检图形）
+  reader_model: glm-flash-free
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p122:e1
+  source_book_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q
+  pdf_page_index: 122
+  printed_page_label: '113'
+  section_id: p18b
+  asset_id: p18b-122-b02
+  locator: MD page:122（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 行星齿轮公转/自转行为、球面配合、推力垫片2/6、差速器润滑、整体式差速器壳（桑塔纳）、运动特性方程式的机构设定
+  reader_model: glm-flash-free
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p122:e2
+  source_book_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q
+  pdf_page_index: 122
+  printed_page_label: '113'
+  section_id: p18b
+  asset_id: p18b-122-1
+  locator: MD page:122 图18-14（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图18-14 对称式锥齿轮轮间差速器零件分解图及图注零件1-7（未目检图形）
+  reader_model: glm-flash-free
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p122:e3
+  source_book_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q
+  pdf_page_index: 122
+  printed_page_label: '113'
+  section_id: p18b
+  asset_id: p18b-122-2
+  locator: MD page:122 图18-15（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图18-15 差速器工作原理（机构简图/不起差速/起差速三状态）及图注零件1-6（未目检图形）
+  reader_model: glm-flash-free
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p123:e1
+  source_book_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q
+  pdf_page_index: 123
+  printed_page_label: '114'
+  section_id: p18b
+  asset_id: p18b-123-b02
+  locator: MD page:123（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 差速器运动学推导（公转/自转时各点圆周速度）与转矩分配特性（等臂杠杆、附加圆周力、MT/2增减）
+  reader_model: glm-flash-free
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p123:e2
+  source_book_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q
+  pdf_page_index: 123
+  printed_page_label: '114'
+  section_id: p18b
+  asset_id: p18b-123-2
+  locator: MD page:123 图18-16（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图18-16 差速器转矩分配示意及图注零件1-4（未目检图形）
+  reader_model: glm-flash-free
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p123:e3
+  source_book_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q
+  pdf_page_index: 123
+  printed_page_label: '114'
+  section_id: p18b
+  asset_id: p18b-123-1
+  locator: MD page:123 公式 n1+n2=2n0（文字层；reader 无图像输入）
+  source_kind: BOOK_FORMULA_DIRECT
+  observation_summary: 运动特性方程式 n1+n2=2n0 及其推导式 vA、vB（OCR 符号噪声，按上下文重建）
+  reader_model: glm-flash-free
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p123:e4
+  source_book_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q
+  pdf_page_index: 123
+  printed_page_label: '114'
+  section_id: p18b
+  asset_id: p18b-123-1
+  locator: MD page:123 公式 K=MT/M0（文字层；reader 无图像输入）
+  source_kind: BOOK_FORMULA_DIRECT
+  observation_summary: 锁紧系数定义 K=MT/M0，取值一般 0~1
+  reader_model: glm-flash-free
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p124:e1
+  source_book_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q
+  pdf_page_index: 124
+  printed_page_label: '115'
+  section_id: p18b
+  asset_id: p18b-124-b02
+  locator: MD page:124（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 强制锁止式差速器结构（奔驰2026A）、锁止/解锁操作与特点；防滑差速器目的；自锁式差速器分类；摩擦片式结构（起）
+  reader_model: glm-flash-free
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p124:e2
+  source_book_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q
+  pdf_page_index: 124
+  printed_page_label: '115'
+  section_id: p18b
+  asset_id: p18b-124-1
+  locator: MD page:124 图18-17（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图18-17 奔驰2026A型汽车强制锁止式差速器及图注零件1-27（未目检图形）
+  reader_model: glm-flash-free
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p124:e3
+  source_book_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q
+  pdf_page_index: 124
+  printed_page_label: '115'
+  section_id: p18b
+  asset_id: p18b-124-2
+  locator: MD page:124 图18-18（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图18-18 摩擦片式防滑差速器（剖面+摩擦片组）及图注零件1-9（未目检图形）
+  reader_model: glm-flash-free
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p125:e1
+  source_book_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q
+  pdf_page_index: 125
+  printed_page_label: '116'
+  section_id: p18b
+  asset_id: p18b-125-b02
+  locator: MD page:125（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 摩擦片式差速器结构（续）、直线/转弯工况工作原理、锁紧系数0.6~0.7；托森式差速器原理与奥迪80/90应用
+  reader_model: glm-flash-free
+- id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p125:e2
+  source_book_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q
+  pdf_page_index: 125
+  printed_page_label: '116'
+  section_id: p18b
+  asset_id: p18b-125-1
+  locator: MD page:125 图18-19（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图18-19 奥迪全轮驱动轿车变速器和托森差速器及图注零件1-8（未目检图形）
+  reader_model: glm-flash-free
 sections:
 - id: p18
   label: 项目十八 驱动桥与维修：任务5 后半（全轮驱动）+ 任务6 驱动桥维修（pdf 132-138）
@@ -19972,14 +21461,19 @@ sections:
   start_pdf_page: 114
   end_pdf_page: 119
   section_status: EXTRACTED
+- id: p18b
+  label: 项目十八（续）主减速器调整垫片 7/6/13 与中间轴轴承预紧度 + 2.4 轮边减速器（i02=1+z2/z1，总传动比 18.64）+ 2.5 双速主减速器 + 任务3 差速器（功用、分类、对称式锥齿轮差速器、运动特性方程 n1+n2=2n0、转矩分配、锁紧系数 K、强制锁止式/摩擦片式自锁/托森式；图18-11~18-19）
+  start_pdf_page: 120
+  end_pdf_page: 125
+  section_status: EXTRACTED
 coverage_summary:
   pages_total: 366
-  pages_processed: 27
-  pages_blocked: 339
-  assets_total: 59
-  assets_processed: 49
-  sections_total: 4
-  sections_closed: 4
+  pages_processed: 33
+  pages_blocked: 333
+  assets_total: 75
+  assets_processed: 54
+  sections_total: 5
+  sections_closed: 5
 review_status: GENERATED_REVIEW_PENDING
 page_ledger_ref: page-ledger.yaml
 generation_receipt:
@@ -19988,12 +21482,13 @@ generation_receipt:
   - glm-flash-free
   - glm-flash-user
   - kimi-executor
-  generated_utc: '2026-11-30T03:24:39+00:00'
+  generated_utc: '2026-11-30T12:08:12+00:00'
   source_pdf_sha256: 09e2046b0fb8c918778e1a6bda78c43b0820cc4d8bef69e3b871ddb9d43afc41
   chapters:
   - p18
   - p17
   - p17b
   - p18a
+  - p18b
   observations: local-private (not committed); evidence observation_summary in graph
   rights_note: local processing only; no external API upload performed

@@ -1,7 +1,7 @@
 book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
 schema_version: 1.0.0
 ontology_version: automotive-books-kg-ontology-1.0
-graph_revision: 5
+graph_revision: 6
 source:
   drive_file_id: 1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
   title: 汽车自动变速器精品学习教程
@@ -688,6 +688,138 @@ entities:
   label: 自动变速器油泵的检修（以内啮合齿轮泵为例）
   kind: Method
   applicability: 内啮合齿轮泵
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0601
+  label: 液力变矩器
+  kind: Component
+  applicability: ''
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0602
+  label: 齿轮变速机构
+  kind: System
+  applicability: ''
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0603
+  label: 液力式自动变速器
+  kind: System
+  applicability: ''
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0604
+  label: 普通齿轮式变速机构
+  kind: System
+  applicability: ''
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0605
+  label: 行星齿轮式变速机构
+  kind: System
+  applicability: ''
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606
+  label: 行星齿轮机构
+  kind: System
+  applicability: ''
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0607
+  label: 换档执行元件
+  kind: Component
+  applicability: ''
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0608
+  label: 离合器
+  kind: Component
+  applicability: ''
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0609
+  label: 制动器
+  kind: Component
+  applicability: ''
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0610
+  label: 单向离合器
+  kind: Component
+  applicability: ''
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0611
+  label: 行星排
+  kind: Component
+  applicability: ''
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0612
+  label: 太阳轮
+  kind: Component
+  applicability: ''
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0613
+  label: 内齿圈
+  kind: Component
+  applicability: ''
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0614
+  label: 行星架
+  kind: Component
+  applicability: ''
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615
+  label: 行星齿轮
+  kind: Component
+  applicability: ''
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0616
+  label: 单排行星齿轮机构
+  kind: Component
+  applicability: ''
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0617
+  label: 多排行星齿轮机构
+  kind: Component
+  applicability: ''
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0618
+  label: 单级行星齿轮机构
+  kind: Component
+  applicability: ''
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0619
+  label: 双级行星齿轮机构
+  kind: Component
+  applicability: ''
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0620
+  label: P位
+  kind: Concept
+  applicability: ''
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0621
+  label: 单排单级行星齿轮机构齿数关系
+  kind: Formula
+  applicability: ''
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0622
+  label: 传动比系数α
+  kind: Parameter
+  applicability: ''
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0623
+  label: 单排单级行星齿轮机构运动方程
+  kind: Formula
+  applicability: ''
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0624
+  label: 单排双级行星齿轮机构齿数关系
+  kind: Formula
+  applicability: ''
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0625
+  label: 单排双级行星齿轮机构运动方程
+  kind: Formula
+  applicability: ''
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0626
+  label: 图5-1 齿轮变速机构透视图
+  kind: Document
+  applicability: ''
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0627
+  label: 图5-2 单个行星排结构图
+  kind: Document
+  applicability: ''
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0628
+  label: 图5-3 单排行星齿轮机构
+  kind: Document
+  applicability: ''
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0629
+  label: 图5-4 双排行星齿轮机构
+  kind: Document
+  applicability: ''
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0630
+  label: 图5-5 单级行星齿轮机构
+  kind: Document
+  applicability: ''
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0631
+  label: 图5-6 双级行星齿轮机构
+  kind: Document
+  applicability: ''
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0632
+  label: 单排单级行星齿轮机构
+  kind: Component
+  applicability: ''
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0633
+  label: 单排双级行星齿轮机构
+  kind: Component
+  applicability: ''
 claims:
 - subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k01
   predicate: operating_characteristic
@@ -8702,6 +8834,1328 @@ claims:
   - '适用对象: 内啮合齿轮泵'
   counterexamples: ''
   unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0001
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0601
+  predicate: has_limit
+  object_id: null
+  value: 增矩作用仅2～4倍
+  statement: 液力变矩器虽可在一定范围内无级改变转矩比和传动比，但其增矩作用只有2～4倍，难以很好地满足汽车的使用要求。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0002
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0603
+  predicate: has_component
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0601
+  value: null
+  statement: 汽车上广泛采用的液力式自动变速器由液力变矩器与齿轮变速机构两部分组成，液力变矩器是其中之一。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0003
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0603
+  predicate: has_component
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0602
+  value: null
+  statement: 汽车上广泛采用的液力式自动变速器由液力变矩器与齿轮变速机构两部分组成，齿轮变速机构是其中之一。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0004
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0601
+  predicate: has_function
+  object_id: null
+  value: 使起步平稳；换档时减缓传动系统冲击载荷
+  statement: 在自动变速器中，液力变矩器的作用是让汽车起步更平稳，并在换档过程中减缓传动系统受到的冲击载荷。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0005
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0602
+  predicate: has_capability
+  object_id: null
+  value: 转矩再增大2～4倍
+  statement: 汽车在使用过程中主要依靠齿轮变速机构完成变速，它可以把转矩再增大2～4倍。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0006
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0602
+  predicate: has_gear_config
+  object_id: null
+  value: 空档；4～9个不同传动比的前进档；倒档
+  statement: 自动变速器的齿轮变速机构设有空档、4～9个传动比各不相同的前进档以及倒档。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0007
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0620
+  predicate: has_purpose
+  object_id: null
+  value: 模拟手动变速器齿轮不在空档时车辆不溜车的功能
+  statement: 手动变速器没有P位，但其齿轮不在空档位置时，即使不用驻车制动器车辆也不溜车；自动变速器设置P位正是为了模拟这一功能。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0008
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0602
+  predicate: has_type
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0604
+  value: null
+  statement: 自动变速器中的齿轮变速机构分为普通齿轮式和行星齿轮式两类，普通齿轮式为其中一类。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0009
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0602
+  predicate: has_type
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0605
+  value: null
+  statement: 自动变速器中的齿轮变速机构分为普通齿轮式和行星齿轮式两类，行星齿轮式为其中一类。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0010
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0604
+  predicate: mainly_applied_in
+  object_id: null
+  value: 本田车系
+  statement: 采用普通齿轮式变速机构的主要是本田车系。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田车系'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0011
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0605
+  predicate: predominantly_adopted
+  object_id: null
+  value: 绝大多数汽车自动变速器采用行星齿轮式
+  statement: 目前绝大多数汽车自动变速器的齿轮变速机构都采用行星齿轮式。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0012
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0605
+  predicate: has_component
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606
+  value: null
+  statement: 行星齿轮式变速机构由行星齿轮机构和换档执行元件两部分组成，行星齿轮机构是其中之一。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0013
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0605
+  predicate: has_component
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0607
+  value: null
+  statement: 行星齿轮式变速机构由行星齿轮机构和换档执行元件两部分组成，换档执行元件是其中之一。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0014
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606
+  predicate: has_function
+  object_id: null
+  value: 提供可供选择的各档传动比
+  statement: 行星齿轮机构指变速器内多组相互串联的行星齿轮排，作用是提供可供选择的各档传动比。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0015
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0607
+  predicate: has_component
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0608
+  value: null
+  statement: 换档执行元件指变速器内的离合器、制动器和单向离合器，离合器是其中之一。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0016
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0607
+  predicate: has_component
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0609
+  value: null
+  statement: 换档执行元件指变速器内的离合器、制动器和单向离合器，制动器是其中之一。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0017
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0607
+  predicate: has_component
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0610
+  value: null
+  statement: 换档执行元件指变速器内的离合器、制动器和单向离合器，单向离合器是其中之一。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0018
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0607
+  predicate: has_function
+  object_id: null
+  value: 限制或约束行星齿轮机构各元件的运动状态以改变传动比，实现升、降档
+  statement: 换档执行元件的作用是限制或约束行星齿轮机构中各元件的运动状态，借此改变传动比，最终达到升档与降档的目的。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0019
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0611
+  predicate: consists_of
+  object_id: null
+  value: 1个太阳轮；1个内齿圈；1个行星架；支承在行星架上的3～4个行星齿轮
+  statement: 最简单的单排行星排由1个太阳轮、1个内齿圈、1个行星架以及支承在行星架上的3～4个行星齿轮组成。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0020
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0611
+  predicate: count_depends_on
+  object_id: null
+  value: 自动变速器所需档数的多少
+  statement: 自动变速器中行星排的个数由该变速器所需档数的多少来决定。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0021
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615
+  predicate: count_depends_on
+  object_id: null
+  value: 自动变速器的设计负荷；个数越多承担负荷越大
+  statement: 行星齿轮的个数由自动变速器的设计负荷决定，个数越多所能承担的负荷越大。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0022
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0611
+  predicate: has_layout
+  object_id: null
+  value: 太阳轮、内齿圈、行星架有共同固定轴线；太阳轮居中，内齿圈最外侧
+  statement: 行星齿轮机构中太阳轮、内齿圈与行星架三者有共同的固定轴线：太阳轮处在机构中心，内齿圈位于最外侧，行星齿轮支承在固定于行星架上的行星齿轮轴上。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0023
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615
+  predicate: meshes_with
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0612
+  value: null
+  statement: 行星排中行星齿轮同时与太阳轮和内齿圈啮合，太阳轮是其啮合对象之一。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0024
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615
+  predicate: meshes_with
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0613
+  value: null
+  statement: 行星排中行星齿轮同时与太阳轮和内齿圈啮合，内齿圈是其啮合对象之一。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0025
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615
+  predicate: has_motion
+  object_id: null
+  value: 绕行星齿轮轴自转，同时随行星架绕太阳轮公转
+  statement: 工作时行星齿轮一方面绕行星齿轮轴自转，另一方面随行星架一起绕太阳轮公转；这种运动与太阳系中行星的运动相似，行星齿轮机构因此得名。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0026
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0602
+  predicate: illustrated_in
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0626
+  value: null
+  statement: 图5-1为齿轮变速机构透视图（仅按图题登记，图形内容未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图形内容未目检（reader无图像输入）
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0027
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0611
+  predicate: illustrated_in
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0627
+  value: null
+  statement: 图5-2为单个行星排结构图（仅按图题登记，图形内容未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图形内容未目检（reader无图像输入）
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0028
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0611
+  predicate: has_basic_elements
+  object_id: null
+  value: 太阳轮；内齿圈；行星架
+  statement: 行星排中太阳轮、内齿圈与行星架三者具有共同的固定轴线，它们被称为行星排的三个基本元件。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0029
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615
+  predicate: excluded_from_basic_elements_because
+  object_id: null
+  value: 行星齿轮只起传力和换向作用，不改变传动比
+  statement: 行星排基本元件中不含行星齿轮：基本元件的确立条件是在换档执行元件限制或约束下能否实现不同传动比，而行星齿轮仅起传力与换向作用，并不改变传动比。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0030
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606
+  predicate: has_type
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0616
+  value: null
+  statement: 按排数不同，行星齿轮机构可分为单排与多排两种，单排为其中一种（图5-3）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 按
+  - 排
+  - 数
+  - 分
+  - 类
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0031
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606
+  predicate: has_type
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0617
+  value: null
+  statement: 按排数不同，行星齿轮机构可分为单排与多排两种，多排为其中一种（图5-4）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 按
+  - 排
+  - 数
+  - 分
+  - 类
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0032
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606
+  predicate: has_type
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0618
+  value: null
+  statement: 按太阳轮与内齿圈之间行星齿轮组数不同，行星齿轮机构可分为单级与双级两种，单级为其中一种（图5-5）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 按
+  - 太
+  - 阳
+  - 轮
+  - 与
+  - 内
+  - 齿
+  - 圈
+  - 之
+  - 间
+  - 行
+  - 星
+  - 齿
+  - 轮
+  - 组
+  - 数
+  - 分
+  - 类
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0033
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606
+  predicate: has_type
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0619
+  value: null
+  statement: 按太阳轮与内齿圈之间行星齿轮组数不同，行星齿轮机构可分为单级与双级两种，双级为其中一种（图5-6）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 按
+  - 太
+  - 阳
+  - 轮
+  - 与
+  - 内
+  - 齿
+  - 圈
+  - 之
+  - 间
+  - 行
+  - 星
+  - 齿
+  - 轮
+  - 组
+  - 数
+  - 分
+  - 类
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0034
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0618
+  predicate: has_structure
+  object_id: null
+  value: 太阳轮与内齿圈之间一组行星齿轮，同时与两者啮合
+  statement: 单级行星齿轮机构在太阳轮与内齿圈之间只有一组行星齿轮，各行星齿轮同时与太阳轮、内齿圈啮合。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0035
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0619
+  predicate: has_structure
+  object_id: null
+  value: 两组互相啮合的行星齿轮；外组与内齿圈啮合，内组与太阳轮啮合
+  statement: 双级行星齿轮机构在太阳轮与内齿圈之间设有两组互相啮合的行星齿轮：外面一组与内齿圈啮合，里面一组与太阳轮啮合。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0036
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606
+  predicate: has_advantage
+  object_id: null
+  value: 同功率下尺寸与重量大幅减小；可同向、同轴减速传动
+  statement: 行星齿轮机构作变速机构时多个行星齿轮同时传递动力，且常采用内啮合以充分利用内齿圈内部空间，故与普通齿轮变速机构相比，传递同样功率时尺寸和重量可大大减小，并可实现同向、同轴减速传动。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0037
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606
+  predicate: has_advantage
+  object_id: null
+  value: 常啮合传动动力不间断，加速性好，工作可靠
+  statement: 行星齿轮机构采用常啮合传动，动力在传递过程中不中断，因而加速性好、工作更可靠。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0038
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606
+  predicate: has_schematic_convention
+  object_id: null
+  value: 图5-3至图5-6右侧部分为行星齿轮机构示意画法
+  statement: 图5-3、图5-4、图5-5和图5-6的右侧部分是行星齿轮机构的示意画法；掌握示意画法后，可用简单线条在很短时间内说明整个变速器的内部结构和各档位动力传递原理。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0039
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0616
+  predicate: illustrated_in
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0628
+  value: null
+  statement: 图5-3为单排行星齿轮机构图（仅按图题登记，图形内容未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e6
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图形内容未目检（reader无图像输入）
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0040
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0617
+  predicate: illustrated_in
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0629
+  value: null
+  statement: 图5-4对应正文多排行星齿轮机构分类，其图题标注为双排行星齿轮机构（仅按图题登记，图形内容未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e6
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图形内容未目检（reader无图像输入）
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0041
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0618
+  predicate: illustrated_in
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0630
+  value: null
+  statement: 图5-5为单级行星齿轮机构图（仅按图题登记，图形内容未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e7
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图形内容未目检（reader无图像输入）
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0042
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0630
+  predicate: labelled_as
+  object_id: null
+  value: 1—太阳轮
+  statement: 图5-5图注中编号1标注为太阳轮。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e7
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 编号与图形的对应关系未目检
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0043
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0630
+  predicate: labelled_as
+  object_id: null
+  value: 2—行星齿轮
+  statement: 图5-5图注中编号2标注为行星齿轮。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e7
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 编号与图形的对应关系未目检
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0044
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0630
+  predicate: labelled_as
+  object_id: null
+  value: 3—内齿圈
+  statement: 图5-5图注中编号3标注为内齿圈。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e7
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 编号与图形的对应关系未目检
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0045
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0630
+  predicate: labelled_as
+  object_id: null
+  value: 4—行星架
+  statement: 图5-5图注中编号4标注为行星架。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e7
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 编号与图形的对应关系未目检
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0046
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0619
+  predicate: illustrated_in
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0631
+  value: null
+  statement: 图5-6为双级行星齿轮机构图（仅按图题登记，图形内容未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图形内容未目检（reader无图像输入）
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0047
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0631
+  predicate: labelled_as
+  object_id: null
+  value: 1—内齿圈
+  statement: 图5-6图注中编号1标注为内齿圈。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 编号与图形的对应关系未目检
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0048
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0631
+  predicate: labelled_as
+  object_id: null
+  value: 2—太阳轮
+  statement: 图5-6图注中编号2标注为太阳轮。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 编号与图形的对应关系未目检
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0049
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0631
+  predicate: labelled_as
+  object_id: null
+  value: 3—内行星齿轮
+  statement: 图5-6图注中编号3标注为内行星齿轮。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 编号与图形的对应关系未目检
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0050
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0631
+  predicate: labelled_as
+  object_id: null
+  value: 4—外行星齿轮
+  statement: 图5-6图注中编号4标注为外行星齿轮。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 编号与图形的对应关系未目检
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0051
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0631
+  predicate: labelled_as
+  object_id: null
+  value: 5—行星架
+  statement: 图5-6图注中编号5标注为行星架。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 编号与图形的对应关系未目检
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0052
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606
+  predicate: can_provide
+  object_id: null
+  value: 空档；倒档；直接档；超速档；减速档
+  statement: 行星齿轮机构能够提供空档、倒档、直接档、超速档和减速档；其工作变化依靠换档执行元件限制或约束机构的不同元件、改变传动方向和传动比来实现。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0053
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0612
+  predicate: externally_meshes_with
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615
+  value: null
+  statement: 行星齿轮机构中太阳轮与行星齿轮之间为外啮合，外啮合的两齿轮旋转方向相反。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0054
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615
+  predicate: internally_meshes_with
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0613
+  value: null
+  statement: 行星齿轮机构中行星齿轮与内齿圈之间为内啮合，内啮合的两齿轮旋转方向相同。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0055
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0621
+  predicate: defines
+  object_id: null
+  value: Z1<Z2<Z3 且 Z1+Z2=Z3
+  statement: 单排单级行星齿轮机构三个基本元件间的齿数关系为 Z1<Z2<Z3 且 Z1+Z2=Z3；式中 Z1 为太阳轮齿数、Z2 为内齿圈齿数、Z3 为行星架虚拟齿数。
+  source_kind: BOOK_FORMULA_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0056
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0622
+  predicate: defines
+  object_id: null
+  value: α=Z2/Z1，α>1
+  statement: 单排单级行星齿轮机构中规定 α=Z2/Z1，显然 α>1。
+  source_kind: BOOK_FORMULA_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0057
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0623
+  predicate: defines
+  object_id: null
+  value: n1+αn2-(1+α)n3=0
+  statement: 单排单级行星齿轮机构三个基本元件间的运动方程为 n1+αn2-(1+α)n3=0；式中 n1 为太阳轮转速、n2 为内齿圈转速、n3 为行星架转速。
+  source_kind: BOOK_FORMULA_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e6
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0058
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0616
+  predicate: has_degree_of_freedom
+  object_id: null
+  value: '2'
+  statement: 单排行星齿轮机构具有2个自由度。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e7
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0059
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0616
+  predicate: freedom_constrained_by
+  object_id: null
+  value: 固定三个基本元件中除输入、输出外的第三元件
+  statement: 把单排行星齿轮机构自由度限制为1的方法之一：在三个基本元件中去掉输入元件和输出元件，将剩下的第三元件固定，例如变速器的高速档、低速档和倒档。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e7
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0060
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0616
+  predicate: freedom_constrained_by
+  object_id: null
+  value: 使任意两元件转速相同
+  statement: 把单排行星齿轮机构自由度限制为1的方法之二：使三个基本元件中任意两元件转速相同，则第三元件转速也与它们相同，例如变速器的直接档。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e7
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0061
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0616
+  predicate: freedom_constrained_by
+  object_id: null
+  value: 输入、输出、固定元件均确定，输出元件以不可抗转矩转动
+  statement: 把单排行星齿轮机构自由度限制为1的方法之三：输入元件、输出元件和固定元件都已确定，输出元件便以不可抗转矩转动，例如滑行时的发动机制动，即驱动轮动力可经变速器反传回发动机。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e7
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 滑
+  - 行
+  - 工
+  - 况
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0062
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615
+  predicate: rotation_relation_with_carrier
+  object_id: null
+  value: 与行星架旋转方向相同
+  statement: 在单级单排行星齿轮机构中，当太阳轮被固定时，行星轮与行星架的转向相同。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e8
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 太
+  - 阳
+  - 轮
+  - 固
+  - 定
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0063
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615
+  predicate: rotation_relation_with_carrier
+  object_id: null
+  value: 与行星架旋转方向相反
+  statement: 在单级单排行星齿轮机构中，当内齿圈被固定时，行星轮与行星架的转向相反。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e8
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 内
+  - 齿
+  - 圈
+  - 固
+  - 定
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0064
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0632
+  predicate: has_scheme_count
+  object_id: null
+  value: 8种传动方案（6种组合加直接档和空档）
+  statement: 单排单级行星齿轮机构中，三个基本元件的不同组合可得到6种方案，再加上直接档和空档共8种组合，即8种传动方案（见表5-1）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0065
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0632
+  predicate: has_transmission_scheme
+  object_id: null
+  value: 方案1：固定件=太阳轮；主动件=内齿圈；从动件=行星架；传动效果=减速；旋转方向=同向
+  statement: 表5-1方案1：固定太阳轮，内齿圈为主动件、行星架为从动件，传动效果为减速，主从动件旋向相同。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0066
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0632
+  predicate: has_transmission_scheme
+  object_id: null
+  value: 方案2：固定件=太阳轮；主动件=行星架；从动件=内齿圈；传动效果=增速；旋转方向=同向
+  statement: 表5-1方案2：固定太阳轮，行星架为主动件、内齿圈为从动件，传动效果为增速，主从动件旋向相同。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0067
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0632
+  predicate: has_transmission_scheme
+  object_id: null
+  value: 方案3：固定件=内齿圈；主动件=太阳轮；从动件=行星架；传动效果=减速；旋转方向=同向
+  statement: 表5-1方案3：固定内齿圈，太阳轮为主动件、行星架为从动件，传动效果为减速，主从动件旋向相同。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0068
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0632
+  predicate: has_transmission_scheme
+  object_id: null
+  value: 方案4：固定件=内齿圈；主动件=行星架；从动件=太阳轮；传动效果=增速；旋转方向=同向
+  statement: 表5-1方案4：固定内齿圈，行星架为主动件、太阳轮为从动件，传动效果为增速，主从动件旋向相同。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0069
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0632
+  predicate: has_transmission_scheme
+  object_id: null
+  value: 方案5：固定件=行星架；主动件=太阳轮；从动件=内齿圈；传动效果=减速；旋转方向=反向
+  statement: 表5-1方案5：固定行星架，太阳轮为主动件、内齿圈为从动件，传动效果为减速，主从动件旋向相反。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0070
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0632
+  predicate: has_transmission_scheme
+  object_id: null
+  value: 方案6：固定件=行星架；主动件=内齿圈；从动件=太阳轮；传动效果=增速；旋转方向=反向
+  statement: 表5-1方案6：固定行星架，内齿圈为主动件、太阳轮为从动件，传动效果为增速，主从动件旋向相反。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0071
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0632
+  predicate: has_transmission_scheme
+  object_id: null
+  value: 方案7：任意两个元件连成一体（直接档）；传动效果=同速；旋转方向=同向
+  statement: 表5-1方案7：任意两个元件连成一体即为直接档，传动效果为同速，旋向相同。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0072
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0632
+  predicate: has_transmission_scheme
+  object_id: null
+  value: 方案8：既无任一元件固定，又无任二元件连成一体；空档（不传递动力）
+  statement: 表5-1方案8：既无任一元件被固定、又无任二元件连成一体时为空档，不传递动力。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0073
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0624
+  predicate: defines
+  object_id: null
+  value: Z3=Z2-Z1
+  statement: 单排双级行星齿轮机构三个基本元件间的齿数关系为 Z3=Z2-Z1；式中 Z1 为太阳轮齿数、Z2 为内齿圈齿数、Z3 为行星架虚拟齿数。
+  source_kind: BOOK_FORMULA_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0074
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0622
+  predicate: defines
+  object_id: null
+  value: α=Z2/Z1，α>1
+  statement: 单排双级行星齿轮机构中同样规定 α=Z2/Z1，显然 α>1。
+  source_kind: BOOK_FORMULA_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0075
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0625
+  predicate: defines
+  object_id: null
+  value: n1-αn2-(1-α)n3=0
+  statement: 单排双级行星齿轮机构三个基本元件间的运动方程为 n1-αn2-(1-α)n3=0；式中 n1 为太阳轮转速、n2 为内齿圈转速、n3 为行星架转速。
+  source_kind: BOOK_FORMULA_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e6
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0076
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0633
+  predicate: has_transmission_scheme
+  object_id: null
+  value: 固定件=太阳轮；主动件=行星架；从动件=内齿圈；传动效果=减速；旋转方向=同向
+  statement: 表5-2第1行：固定太阳轮，行星架为主动件、内齿圈为从动件，传动效果为减速，主从动件旋向相同。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e7
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0077
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0633
+  predicate: has_transmission_scheme
+  object_id: null
+  value: 固定件=太阳轮；主动件=内齿圈；从动件=行星架；传动效果=增速；旋转方向=同向
+  statement: 表5-2第2行：固定太阳轮，内齿圈为主动件、行星架为从动件，传动效果为增速，主从动件旋向相同。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e7
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0078
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0633
+  predicate: has_transmission_scheme
+  object_id: null
+  value: 固定件=内齿圈；主动件=行星架；从动件=太阳轮；传动效果=不确定；旋转方向=反向
+  statement: 表5-2第3行：固定内齿圈，行星架为主动件、太阳轮为从动件，传动效果不确定，主从动件旋向相反。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e7
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0079
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0633
+  predicate: has_transmission_scheme
+  object_id: null
+  value: 固定件=内齿圈；主动件=太阳轮；从动件=行星架；传动效果=不确定；旋转方向=反向
+  statement: 表5-2第4行：固定内齿圈，太阳轮为主动件、行星架为从动件，传动效果不确定，主从动件旋向相反。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e7
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0080
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0633
+  predicate: has_transmission_scheme
+  object_id: null
+  value: 固定件=行星架；主动件=内齿圈；从动件=太阳轮；传动效果=增速；旋转方向=同向
+  statement: 表5-2第5行：固定行星架，内齿圈为主动件、太阳轮为从动件，传动效果为增速，主从动件旋向相同。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e7
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0081
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0633
+  predicate: has_transmission_scheme
+  object_id: null
+  value: 固定件=行星架；主动件=太阳轮；从动件=内齿圈；传动效果=减速；旋转方向=同向
+  statement: 表5-2第6行：固定行星架，太阳轮为主动件、内齿圈为从动件，传动效果为减速，主从动件旋向相同。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e7
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0082
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606
+  predicate: practically_composed_of
+  object_id: null
+  value: 通常由2～4个单排行星齿轮机构组成，具有2个以上自由度
+  statement: 仅靠单排行星齿轮机构无法满足汽车不同运行工况对传动比的要求，汽车自动变速器所用的行星齿轮机构通常由2～4个单排行星齿轮机构组成，具有2个以上自由度。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e8
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0083
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606
+  predicate: gear_formation_principle
+  object_id: null
+  value: 约束某些基本元件使其只剩1个自由度；约束对象与方式不同则传动比不同，形成不同档位
+  statement: 为使多排行星齿轮机构具有确定的传动比，需要对其某些基本元件的运动加以限制或约束，使机构只剩1个自由度；被约束的基本元件及约束方式不同时传动比随之不同，从而形成不同的档位。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e8
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0084
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606
+  predicate: has_gear_config
+  object_id: null
+  value: 4～9个不同传动比的前进档；1个或2个传动比的倒档
+  statement: 汽车自动变速器的行星齿轮机构通常能形成4～9个传动比各不相同的前进档，以及1个或2个传动比的倒档。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e8
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
 edges:
 - predicate: occurs_in
   claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s2t4:0002
@@ -9698,6 +11152,121 @@ edges:
   to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0524
   predicate: has_part
   claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0057
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0200
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0603
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0601
+  predicate: has_component
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0002
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0201
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0603
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0602
+  predicate: has_component
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0003
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0202
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0602
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0604
+  predicate: has_type
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0008
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0203
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0602
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0605
+  predicate: has_type
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0009
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0204
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0605
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606
+  predicate: has_component
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0012
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0205
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0605
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0607
+  predicate: has_component
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0013
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0206
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0607
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0608
+  predicate: has_component
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0015
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0207
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0607
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0609
+  predicate: has_component
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0016
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0208
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0607
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0610
+  predicate: has_component
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0017
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0209
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0612
+  predicate: meshes_with
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0023
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0210
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0613
+  predicate: meshes_with
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0024
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0211
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0602
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0626
+  predicate: illustrated_in
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0026
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0212
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0611
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0627
+  predicate: illustrated_in
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0027
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0213
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0616
+  predicate: has_type
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0030
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0214
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0617
+  predicate: has_type
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0031
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0215
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0618
+  predicate: has_type
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0032
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0216
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0619
+  predicate: has_type
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0033
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0217
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0616
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0628
+  predicate: illustrated_in
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0039
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0218
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0617
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0629
+  predicate: illustrated_in
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0040
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0219
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0618
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0630
+  predicate: illustrated_in
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0041
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0220
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0619
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0631
+  predicate: illustrated_in
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0046
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0221
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0612
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615
+  predicate: externally_meshes_with
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0053
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0222
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0613
+  predicate: internally_meshes_with
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0054
 evidence:
 - id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0060:e01
   source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
@@ -11589,6 +13158,316 @@ evidence:
   source_kind: BOOK_BODY_DIRECT
   observation_summary: 本页「3. 油泵的组装」：清洗与六步组装；回顾与总结 9 条（仅登记）
   reader_model: main-session (GLM-5.4)
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e1
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 93
+  printed_page_label: '85'
+  section_id: m05
+  asset_id: m05-93-b04
+  locator: MD page:93（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 模块五引言段：变矩器增矩仅2～4倍不够用，故与齿轮变速机构组成液力式自动变速器；变矩器管起步平稳与换档缓冲，齿轮机构在使用中再增矩2～4倍
+  reader_model: glm-flash-free
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e2
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 93
+  printed_page_label: '85'
+  section_id: m05
+  asset_id: m05-93-b04
+  locator: MD page:93（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 引言段：变速机构设空档、4～9个前进档与倒档；P位用于模拟手动变速器齿轮不在空档时车辆不溜车的效果
+  reader_model: glm-flash-free
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e3
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 93
+  printed_page_label: '85'
+  section_id: m05
+  asset_id: m05-93-b04
+  locator: MD page:93（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 引言段末：自动变速器齿轮变速机构分普通齿轮式与行星齿轮式两类
+  reader_model: glm-flash-free
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 94
+  printed_page_label: '86'
+  section_id: m05
+  asset_id: m05-94-b02
+  locator: MD page:94（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 普通齿轮式主要见于本田车系，绝大多数车采用行星齿轮式；行星齿轮式变速机构由行星齿轮机构与换档执行元件组成，前者提供传动比、后者约束元件运动以换档
+  reader_model: glm-flash-free
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e2
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 94
+  printed_page_label: '86'
+  section_id: m05
+  asset_id: m05-94-b03
+  locator: MD page:94（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 单排行星排由1太阳轮、1内齿圈、1行星架和3～4个行星齿轮组成；行星排个数取决于档数，行星齿轮个数取决于设计负荷
+  reader_model: glm-flash-free
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e3
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 94
+  printed_page_label: '86'
+  section_id: m05
+  asset_id: m05-94-b03
+  locator: MD page:94（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 三元件共固定轴线，太阳轮居中、内齿圈在最外；行星齿轮与两者同时啮合，既自转又随行星架公转，机构因此得名
+  reader_model: glm-flash-free
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e4
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 94
+  printed_page_label: '86'
+  section_id: m05
+  asset_id: m05-94-1
+  locator: MD page:94 图5-1（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图5-1图题为齿轮变速机构透视图，仅登记图题，图形未目检
+  reader_model: glm-flash-free
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e5
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 94
+  printed_page_label: '86'
+  section_id: m05
+  asset_id: m05-94-2
+  locator: MD page:94 图5-2（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图5-2图题为单个行星排结构图，仅登记图题，图形未目检
+  reader_model: glm-flash-free
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e1
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 95
+  printed_page_label: '87'
+  section_id: m05
+  asset_id: m05-95-b01
+  locator: MD page:95（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 太阳轮、内齿圈、行星架为行星排三个基本元件；行星齿轮只传力换向、不改变传动比，故不算基本元件
+  reader_model: glm-flash-free
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e2
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 95
+  printed_page_label: '87'
+  section_id: m05
+  asset_id: m05-95-b02
+  locator: MD page:95（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 分类：按排数分单排与多排（图5-3、5-4），按太阳轮与内齿圈间行星齿轮组数分单级与双级（图5-5、5-6）
+  reader_model: glm-flash-free
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e3
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 95
+  printed_page_label: '87'
+  section_id: m05
+  asset_id: m05-95-b05
+  locator: MD page:95（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 单级为一组行星齿轮同时啮合太阳轮与内齿圈；双级为两组互相啮合的行星齿轮，外组配内齿圈、内组配太阳轮
+  reader_model: glm-flash-free
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e4
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 95
+  printed_page_label: '87'
+  section_id: m05
+  asset_id: m05-95-b05
+  locator: MD page:95（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 行星齿轮机构优点：多齿轮同时传力加内啮合省空间，同功率下更小更轻，可同向同轴减速；常啮合传动不间断、加速好、可靠
+  reader_model: glm-flash-free
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e5
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 95
+  printed_page_label: '87'
+  section_id: m05
+  asset_id: m05-95-b07
+  locator: MD page:95（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 注意栏目：图5-3至5-6右侧为示意画法，掌握后可用简单线条表达变速器内部结构与各档动力传递原理
+  reader_model: glm-flash-free
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e6
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 95
+  printed_page_label: '87'
+  section_id: m05
+  asset_id: m05-95-1
+  locator: MD page:95 图5-3、图5-4（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图5-3图题为单排行星齿轮机构、图5-4图题为双排行星齿轮机构，仅登记图题，图形未目检
+  reader_model: glm-flash-free
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e7
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 95
+  printed_page_label: '87'
+  section_id: m05
+  asset_id: m05-95-3
+  locator: MD page:95 图5-5（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图5-5图题为单级行星齿轮机构，图注标注1太阳轮、2行星齿轮、3内齿圈、4行星架；图形未目检
+  reader_model: glm-flash-free
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e1
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 96
+  printed_page_label: '88'
+  section_id: m05
+  asset_id: m05-96-1
+  locator: MD page:96 图5-6（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图5-6图题为双级行星齿轮机构，图注标注1内齿圈、2太阳轮、3内行星齿轮、4外行星齿轮、5行星架；图形未目检
+  reader_model: glm-flash-free
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e2
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 96
+  printed_page_label: '88'
+  section_id: m05
+  asset_id: m05-96-b02
+  locator: MD page:96（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 行星齿轮机构可提供空档、倒档、直接档、超速档、减速档；靠执行元件约束不同元件改变传动方向与传动比
+  reader_model: glm-flash-free
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e3
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 96
+  printed_page_label: '88'
+  section_id: m05
+  asset_id: m05-96-b02
+  locator: MD page:96（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 外啮合两齿轮旋向相反（太阳轮与行星齿轮），内啮合旋向相同（行星齿轮与内齿圈）；三个基本元件为太阳轮、内齿圈、行星架
+  reader_model: glm-flash-free
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e4
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 96
+  printed_page_label: '88'
+  section_id: m05
+  asset_id: m05-96-2
+  locator: MD page:96（文字层；reader 无图像输入）
+  source_kind: BOOK_FORMULA_DIRECT
+  observation_summary: 单排单级齿数关系 Z1<Z2<Z3 且 Z1+Z2=Z3，Z1太阳轮、Z2内齿圈、Z3行星架虚拟齿数
+  reader_model: glm-flash-free
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e5
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 96
+  printed_page_label: '88'
+  section_id: m05
+  asset_id: m05-96-2
+  locator: MD page:96（文字层；reader 无图像输入）
+  source_kind: BOOK_FORMULA_DIRECT
+  observation_summary: 规定 α=Z2/Z1，α大于1
+  reader_model: glm-flash-free
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e6
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 96
+  printed_page_label: '88'
+  section_id: m05
+  asset_id: m05-96-2
+  locator: MD page:96（文字层；reader 无图像输入）
+  source_kind: BOOK_FORMULA_DIRECT
+  observation_summary: 单排单级运动方程 n1+αn2-(1+α)n3=0，n1太阳轮、n2内齿圈、n3行星架转速
+  reader_model: glm-flash-free
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e7
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 96
+  printed_page_label: '88'
+  section_id: m05
+  asset_id: m05-96-b02
+  locator: MD page:96（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 单排机构有2个自由度；限制为1的三法：固定第三元件（高低倒档）、两元件同速（直接档）、三元件全定（滑行发动机制动）
+  reader_model: glm-flash-free
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e8
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 96
+  printed_page_label: '88'
+  section_id: m05
+  asset_id: m05-96-b03
+  locator: MD page:96（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 自行车行驶原理类比：地心比太阳轮、车轮比行星轮、车轴比行星架，由此推单级单排机构固定太阳轮或内齿圈时的旋向
+  reader_model: glm-flash-free
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e1
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 97
+  printed_page_label: '89'
+  section_id: m05
+  asset_id: m05-97-b01
+  locator: MD page:97（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 马拉车原理类比及结论：太阳轮固定时行星轮与行星架同向，内齿圈固定时两者反向
+  reader_model: glm-flash-free
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e2
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 97
+  printed_page_label: '89'
+  section_id: m05
+  asset_id: m05-97-b02
+  locator: MD page:97（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 单排单级机构三基本元件6种组合加直接档与空档共8种传动方案，引出表5-1
+  reader_model: glm-flash-free
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e3
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 97
+  printed_page_label: '89'
+  section_id: m05
+  asset_id: m05-97-1
+  locator: MD page:97 表5-1（文字层；reader 无图像输入）+ 源PDF词坐标重建
+  source_kind: BOOK_TABLE_DIRECT
+  observation_summary: 表5-1单排单级8行方案：固定太阳轮2行同向、固定内齿圈2行同向、固定行星架2行反向，另有直接档同速与空档不传递动力；列归属经PDF词坐标重建
+  reader_model: glm-flash-free
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e4
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 97
+  printed_page_label: '89'
+  section_id: m05
+  asset_id: m05-97-3
+  locator: MD page:97（文字层；reader 无图像输入）
+  source_kind: BOOK_FORMULA_DIRECT
+  observation_summary: 单排双级齿数关系 Z3=Z2-Z1，Z1太阳轮、Z2内齿圈、Z3行星架虚拟齿数
+  reader_model: glm-flash-free
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e5
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 97
+  printed_page_label: '89'
+  section_id: m05
+  asset_id: m05-97-3
+  locator: MD page:97（文字层；reader 无图像输入）
+  source_kind: BOOK_FORMULA_DIRECT
+  observation_summary: 单排双级同样规定 α=Z2/Z1，α大于1
+  reader_model: glm-flash-free
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e6
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 97
+  printed_page_label: '89'
+  section_id: m05
+  asset_id: m05-97-3
+  locator: MD page:97（文字层；reader 无图像输入）
+  source_kind: BOOK_FORMULA_DIRECT
+  observation_summary: 单排双级运动方程 n1-αn2-(1-α)n3=0，n1太阳轮、n2内齿圈、n3行星架转速
+  reader_model: glm-flash-free
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e7
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 97
+  printed_page_label: '89'
+  section_id: m05
+  asset_id: m05-97-2
+  locator: MD page:97 表5-2（文字层；reader 无图像输入）+ 源PDF词坐标重建
+  source_kind: BOOK_TABLE_DIRECT
+  observation_summary: 表5-2单排双级6行方案：固定太阳轮减速/增速同向、固定内齿圈两行不确定反向、固定行星架增速/减速同向；列归属经PDF词坐标重建
+  reader_model: glm-flash-free
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e8
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 97
+  printed_page_label: '89'
+  section_id: m05
+  asset_id: m05-97-b06
+  locator: MD page:97（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 实际应用：车用行星齿轮机构常由2～4个单排组成、有2个以上自由度，须约束基本元件至1个自由度；可形成4～9个前进档与1或2个倒档
+  reader_model: glm-flash-free
 sections:
 - id: c03s2t4
   label: 模块三 课题二 液力变矩器、课题三 综合式液力变矩器（工作特性）+ 课题四 带锁止离合器的综合式液力变矩器首页（pdf 60-71）
@@ -11615,14 +13494,19 @@ sections:
   start_pdf_page: 84
   end_pdf_page: 91
   section_status: EXTRACTED
+- id: m05
+  label: 模块五 齿轮变速机构：模块引言 + 课题一 行星齿轮机构（结构、类型、运动规律、实际应用；表5-1/5-2 经源 PDF 词坐标重建；图5-1~5-6）——pdf 92 为模块四思考与练习，仅登记
+  start_pdf_page: 92
+  end_pdf_page: 97
+  section_status: EXTRACTED
 coverage_summary:
   pages_total: 404
-  pages_processed: 42
-  pages_blocked: 362
-  assets_total: 35
-  assets_processed: 35
-  sections_total: 5
-  sections_closed: 5
+  pages_processed: 48
+  pages_blocked: 356
+  assets_total: 57
+  assets_processed: 51
+  sections_total: 6
+  sections_closed: 6
 review_status: GENERATED_REVIEW_PENDING
 page_ledger_ref: page-ledger.yaml
 generation_receipt:
@@ -11631,7 +13515,7 @@ generation_receipt:
   - glm-flash-free
   - glm-flash-user
   - main-session (GLM-5.4)
-  generated_utc: '2026-11-30T01:56:09+00:00'
+  generated_utc: '2026-11-30T12:07:11+00:00'
   source_pdf_sha256: ae8b6048e6b8b7a2adc001bc0fca19826e895c4f74f8a26d9cf616b1b6ed1f69
   chapters:
   - c03s2t4
@@ -11639,5 +13523,6 @@ generation_receipt:
   - c03s4
   - c03s5e
   - m04
+  - m05
   observations: local-private (not committed); evidence observation_summary in graph
   rights_note: local processing only; no external API upload performed

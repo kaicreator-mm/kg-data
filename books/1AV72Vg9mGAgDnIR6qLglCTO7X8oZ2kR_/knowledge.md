@@ -3218,6 +3218,148 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p97:e2.  
 - **has_outcome**: 更换原厂点火线圈后对车辆路试，发现情况有所好转，但是偶尔还会出现异常；该案例在本页（pdf 97）末尾被截断，后续诊断与最终处理结果在下一页（属下一章范围）。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p97:e2.  
+- **has_diagnosis_step**: 第3步用HDS读取发动机与自动变速器的动态数据，发现锁止离合器在锁止期间存在打滑，打滑出现时发动机转速随之波动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p98:e1.  
+- **has_diagnosis_step**: 第4步按图3-33对锁止离合器做故障诊断：拔开换档电磁阀E的控制线路插头，使锁止离合器退出锁止状态，再次路试时故障现象反而消失，据此判定故障为锁止离合器工作不良。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p98:e1.  
+- **has_note**: 书中注意事项提醒：拔开换档电磁阀E控制线路插头时故障灯会点亮，车辆同时失去倒档功能，检查完毕之后要清理故障码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p98:e1.  
+- **root_cause**: 本案例的故障点判定为锁止离合器工作不良（由断开换档电磁阀E插头后故障消失而断定）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p98:e1.  
+- **has_fix**: 处理措施：对换档电磁阀E进行清洗或更换，之后继续路试，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p98:e1.  
+- **has_note**: 维修小结建议：维修自动变速器时要使用故障诊断仪做故障检测以达到事半功倍的效果，并可借助自动变速器油压控制系统图更直观地了解液压控制原理。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p99:e1.  
+- **has_symptom**: 该车行驶了1万km后出现换档迟钝，而且很难进入5档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p99:e2.  
+- **has_diagnosis_step**: 第1步利用HDS读取发动机、自动变速器系统，没有DTC显示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p99:e2.  
+- **has_diagnosis_step**: 第2步先对发动机燃油供给系统与点火系统做常规检查，并给燃油系统做了一次免拆清洗，但故障现象毫无改观。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p99:e2.  
+- **has_finding**: 第3步使用HDS检查行驶数据流，把各个换档点与标准数据对比，发现各档换档点都有所推迟。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p99:e2.  
+- **has_diagnosis_step**: 第4步曾怀疑自动变速器换档过迟是节气门体故障所致，于是更换节气门体后试车，故障仍然没有变化。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p99:e2.  
+- **has_note**: 第5步查广州本田维修资料得知：广州本田生产的所有自动变速器都有坡度逻辑控制，它能有效减少上坡时的换档次数并扩大低档位范围，从而提高爬坡性能；下坡时则利用低档位来提高发动机制动性能（图3-34）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p99:e2.  
+- **has_note**: 第6步说明PCM会根据坡度的不同控制换档点变化，基本原则是：上坡时坡度越陡，低档位范围越大；下坡时坡度越陡，低档位范围也越大（图3-35、图3-36）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p99:e2.  
+- **has_note**: 注意框“坡度识别原理”：PCM对坡度的识别是依据TP、MAP、车速、发动机转速等参数综合判断的，判断时带有一些默认条件，条件变化会造成误判，例如默认发动机动力良好时，若动力不足就会被误判为爬坡；自动变速器数据中的“变速杆位置图号”参数指示PCM判断出的坡度，在HDS中有显示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p100:e1.  
+- **has_finding**: 第7步路试确认该车并没有爬坡，但PCM判断为坡度出错；与坡度判断相关的参数有TP、MAP、发动机转速、车速等，经检查这些传感器均正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p100:e1.  
+- **has_finding**: 第8步对自动变速器做失速试验，失速转速为1800r/min，明显低于正常值，并且发动机动力不足。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p100:e1.  
+- **has_finding**: 第9步对与发动机动力不足有关的部件逐一检查均未发现异常，最后发现排气管前端被异物堵塞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p100:e1.  
+- **root_cause**: 本案例故障点：排气管前端被异物堵塞使发动机动力不足，PCM的坡度逻辑据此把车辆误判为爬坡，换档点被推迟，最终表现为升档迟钝、难进5档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p100:e1.  
+- **has_fix**: 第10步更换三元催化转化器后，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p100:e1.  
+- **has_symptom**: 该车行驶了4万km后，在D位行驶时于1档换2档时变速器发生严重冲击，而其他档位工作正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p100:e3.  
+- **has_diagnosis_step**: 第1步检查自动变速器油，发现油液有点发黑；询问车主得知该车很久未更换自动变速器油，将油液更换后试车，故障依旧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p100:e3.  
+- **has_diagnosis_step**: 第2步对自动变速器进行失速试验，没有发现异常情况。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p100:e3.  
+- **has_finding**: 第3步测得1档离合器压力为850kPa、2档离合器压力为980kPa，都在规定的技术范围内；但从1档升到2档时压力突然下降，又很快恢复正常，说明换档阀存在卡滞故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p100:e3.  
+- **has_diagnosis_step**: 第4步解体检查所有阀体，没有发现任何故障；1、2档离合器和蓄压器也均未发现异常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p100:e3.  
+- **has_finding**: 第5步使用HDS的行车记录功能记录故障出现时的数据：1档升2档时发动机转速升高，主轴与副轴转速存在差异，说明1档升2档时出现了油压泄压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p100:e3.  
+- **has_diagnosis_step**: 第6步检查换档电磁阀、换档阀、离合器压力电磁阀A、离合器压力电磁阀B、1档蓄压器、2档蓄压器、1档离合器、2档离合器，没有任何异常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p100:e3.  
+- **has_finding**: 第7步最后检查1档升2档的油路，发现2轴端部的端盖内部出现两道深深的沟槽（参见图3-37箭头所示），沟槽导致油压泄漏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p101:e1.  
+- **root_cause**: 本案例故障点为2轴端部端盖内部的两道深沟槽：升2档时油压经沟槽泄漏，造成1档升2档严重冲击。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p101:e1.  
+- **has_fix**: 第8步更换2轴端部的端盖后，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p101:e1.  
+- **has_note**: 维修小结强调：维修自动变速器之前，首先要做失速试验、测量各档油压并使用诊断仪找出故障部位，然后才进行分解，不能盲目检修。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p101:e1.  
+- **has_symptom**: 该车行驶7000km后出现故障：冷车状态下挂倒档一切正常，热车后再挂倒档却无法让车辆移动，而D位工作正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p101:e1.  
+- **has_diagnosis_step**: 第1步使用HDS读取故障码，无任何显示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p101:e1.  
+- **has_diagnosis_step**: 第2步用HDS对自动变速器各个电磁阀逐一做功能测试，结果未发现任何不良。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p101:e1.  
+- **has_finding**: 第3步对AT系统进行快摄，读取数据流发现CPCA指令和实际数值存在异常，为0.1A：说明CPCA在倒档时没有工作，只在半油压状态下才工作，全油压情况下又停止工作；PCM检测到CPCA的异常工作信号；在换档电磁阀A/B/E正常工作的情况下，倒档离合器仍然没有倒档油压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p101:e1.  
+- **has_finding**: 第4步对油压进行测试：其他档位油压正常，倒档时没有油压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p101:e1.  
+- **has_diagnosis_step**: 第5步怀疑PCM控制线路有故障，检查PCM插接器插头，端子无弯曲、断裂；第6步检查控制线路，也没有发现短路或断路的故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p101:e1.  
+- **has_finding**: 第7步维修中偶然碰到自动变速器的线束插头，故障竟突然消失，可惜没过多久又再次出现。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p101:e1.  
+- **root_cause**: 本案例故障点判定为线束插头接触不良：拔下AT变速器线束插头后发现连接插头有水迹，询问车主得知洗车时曾用高压水枪冲洗底盘，据此断定故障为线束插头接触不良所致。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p101:e1.  
+- **has_fix**: 第9步如图3-38所示，使用电吹风和压缩空气将所有AT线束插头的水蒸气吹干，之后试车，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p101:e1.  
+- **has_note**: 维修小结提醒：冲洗车辆时切不可用高压水枪冲刷发动机室，水分一旦进入线束插头便会引发五花八门的偶发性故障；此车在热车时故障更明显，原因是温度高时插头内的水蒸气更容易蒸发，从而造成接触不良。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p101:e1, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p102:e1.  
+- **has_symptom**: 该车行驶了4万km后，行驶过程中出现由制动到车辆停止时发动机熄火的现象，但行驶中车辆提速和动力性良好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p102:e1.  
+- **has_finding**: 第1步先用HDS检查，无故障码；数据分析：空燃比A/F为0.00mA、空燃比为14.7、ST为0.98、HO2S(S2）为0.49V，各项数据正常；同等工况下进气系统检查也相对正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p102:e1.  
+- **has_diagnosis_step**: 第2步检查各传感器数据，在发动机熄火时未发现异常，线路插头连接良好、电阻正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p102:e1.  
+- **has_finding**: 第3步因怀疑锁止离合器分离不良，用HDS分析变速器相关数据（图3-39）：A/T换档电磁阀E打开时锁止离合器结合、关闭时分离，熄火以前其关闭指示正常；A/T离合器压力控制电磁阀A则负责锁止离合器的三种状态——不锁止、部分锁止、完全锁止，对应的输出电流曲线各不相同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p102:e1.  
+- **has_finding**: 数据中的ETR根据发动机转速和主轴转速计算锁止离合器的结合情况：档位控制在1档时为8%左右，随档位、车速提高而上升，指示锁止离合器锁止状态；而此时该数据突然上升至251%，主轴转速有轻微波动，导致发动机熄火。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p102:e1.  
+- **has_diagnosis_step**: 第4步对A/T换档电磁阀E、A/T离合器压力控制电磁阀A进行功能测试和数据分析，结果正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p102:e1.  
+- **has_finding**: 第5步清洗阀体后试车，故障依旧；就在发动机快要熄火之际，听到变速器内部传出“嗒、嗒”异响，于是怀疑锁止离合器分离不良或润滑不良。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p102:e1.  
+- **root_cause**: 本案例故障点为变速器滤清器堵塞（案例标题及最终处理结果均指向滤清器堵塞，导致锁止离合器结合状态异常、制动停车时发动机熄火）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p102:e1, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p103:e1.  
+- **has_fix**: 第6步重新更换自动变速器油及变速器滤清器后再测试（图3-40）：换上新滤清器后，换档控制降回1档时ETR数据也随之降到28%上下，主轴转速保持平稳无波动，发动机运行平顺，故障被彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p102:e1.  
+- **has_note**: 维修小结指出：使用HDS数据分析可以缩小故障范围、乃至找到故障点，从而避免无必要的拆装和更换，防止维修变得复杂、浪费时间却无法确定故障点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p103:e1.  
+- **captioned_as**: 书中图3-32的图题为“辅助轴进油口”（属实例5端盖泄漏部位示意，位于本页）；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p98:e2.  
+- **captioned_as**: 书中图3-33的图题为“自动变速器油压控制结构图”，实例6第4步断开换档电磁阀E插头诊断时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p98:e3.  
+- **captioned_as**: 书中图3-34的图题为“爬坡性能”，实例7说明坡度逻辑控制时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p99:e3.  
+- **captioned_as**: 书中图3-35的图题为“上坡控制图”，实例7说明PCM按坡度控制换档点时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p99:e4.  
+- **captioned_as**: 书中图3-36的图题为“下坡控制图”，与图3-35一起说明PCM按坡度控制换档点；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p100:e2.  
+- **captioned_as**: 书中图3-37的图题为“自动变速器端盖”，实例8第7步以图中箭头指示2轴端部端盖内的沟槽位置；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p101:e2.  
+- **captioned_as**: 书中图3-38的图题为“处理线束插头水蒸气”，实例9第9步吹干插头水蒸气的操作示意；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p101:e3.  
+- **captioned_as**: 书中图3-39的图题为“变速器相关数据”，实例10第3步用HDS分析变速器数据时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p102:e2.  
+- **captioned_as**: 书中图3-40的图题为“修复后变速器相关数据”，实例10更换滤清器后测试数据的对照图；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p103:e2.  
+- **may_indicate**: 表3-3制动主缸一栏列出的可能原因：储液箱、储液箱节头或制动主缸体损坏或漏油；管路、储液箱软管和橡胶护圈及其接头损坏或漏油；制动主缸与助力器之间损坏或漏油等。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p103:e3.  
+- **has_fix**: 表3-3制动主缸一栏的排除方法：先看储液盖旁是否出现油迹，如有则检查泄漏处并将其更换；再检查管路、储液箱软管和橡胶护圈及其接头有无损坏或破裂现象，如有则将其更换。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p103:e3.  
+- **may_indicate**: 表3-3制动软管一栏列出的可能原因：管路接头和空心螺栓连接损坏或漏油；软管和管路扭结或损坏（原文表述为“软管和管路，同时检查是否扭结或损坏”）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p103:e3.  
+- **has_fix**: 表3-3制动软管一栏的排除方法：检查管路是否膨胀、扭曲或弯曲，若是则将其更换。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p103:e3.  
+- **may_indicate**: 表3-3卡钳一栏列出的可能原因：活塞密封损坏或漏油；空心螺栓连接损坏或漏油；排气螺钉损坏或漏油。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p103:e3.  
+- **has_fix**: 表3-3卡钳一栏的排除方法：检查制动卡钳是否出现泄漏或卡滞的现象，如是则将其更换。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p103:e3.  
+- **may_indicate**: 表3-3 ABS或VSA调制器控制装置一栏列出的可能原因：管路接头漏油或密封圈损坏；调制器控制装置内部故障等。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p103:e3.  
+- **has_fix**: 表3-3 ABS或VSA调制器控制装置一栏的排除方法：对该控制装置进行测试，如有故障则更换新零件。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p103:e3.  
+- **may_indicate**: 表3-3驻车制动器一栏列出的可能原因：驻车制动器调整不当。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p103:e3.  
+- **has_fix**: 表3-3驻车制动器一栏的排除方法：检查驻车制动是否正常，如有异常应进行调整。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p103:e3.  
+- **may_indicate**: 表3-3最后一栏（故障部位文字层作“制动皮”，按内容应为制动片）列出的可能原因：制动片严重磨损；制动片质量差等。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p103:e3.  
+- **has_fix**: 表3-3最后一栏给出的排除方法：确认制动片是否为原厂件、是否已磨到极限，有异常就更换。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p103:e3.  
 - **lists_dtc**: 表 1-2 中故障码 P0301 对应的检测项目是「检测到1号气缸缺火」，MIL 状态为点亮。  
   Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
 - **lists_dtc**: 表 1-2 中故障码 P0302 对应的检测项目是「检测到2号气缸缺火」，MIL 状态为点亮。  

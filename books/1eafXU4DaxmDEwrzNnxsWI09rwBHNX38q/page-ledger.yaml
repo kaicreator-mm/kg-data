@@ -1147,41 +1147,150 @@ pages:
   note: 'kimi-executor: pdf 114-115 reuse previous visual observations; pdf 116-119
     OCR text only, no image input'
 - pdf_index: 120
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - p18b
+  assets:
+  - asset_id: p18b-120-1
+    asset_kind: FIGURE
+    asset_status: IDENTIFIED
+    bbox: 整页（文字层）
+    note: 图内细节未目检（reader 无图像输入）
+  - asset_id: p18b-120-2
+    asset_kind: FIGURE
+    asset_status: IDENTIFIED
+    bbox: 整页（文字层）
+    note: 图内细节未目检（reader 无图像输入）
+  - asset_id: p18b-120-b02
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p120:e1
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p120:e2
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p120:e3
+  note: 'kimi-executor: markdown OCR layer only, no image input; OCR symbol noise
+    reconstructed with unknowns'
 - pdf_index: 121
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - p18b
+  assets:
+  - asset_id: p18b-121-1
+    asset_kind: FIGURE
+    asset_status: IDENTIFIED
+    bbox: 整页（文字层）
+    note: 图内细节未目检（reader 无图像输入）
+  - asset_id: p18b-121-b02
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p121:e1
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p121:e2
+  note: 'kimi-executor: markdown OCR layer only, no image input; OCR symbol noise
+    reconstructed with unknowns'
 - pdf_index: 122
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - p18b
+  assets:
+  - asset_id: p18b-122-1
+    asset_kind: FIGURE
+    asset_status: IDENTIFIED
+    bbox: 整页（文字层）
+    note: 图内细节未目检（reader 无图像输入）
+  - asset_id: p18b-122-2
+    asset_kind: FIGURE
+    asset_status: IDENTIFIED
+    bbox: 整页（文字层）
+    note: 图内细节未目检（reader 无图像输入）
+  - asset_id: p18b-122-b02
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p122:e1
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p122:e2
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p122:e3
+  note: 'kimi-executor: markdown OCR layer only, no image input; OCR symbol noise
+    reconstructed with unknowns'
 - pdf_index: 123
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - p18b
+  assets:
+  - asset_id: p18b-123-1
+    asset_kind: FORMULA
+    asset_status: PARTIAL
+    bbox: 整页（文字层）
+    note: OCR 将 +/−/ω 误识为 十/一/w/o，公式按上下文重建，符号未目检
+  - asset_id: p18b-123-2
+    asset_kind: FIGURE
+    asset_status: IDENTIFIED
+    bbox: 整页（文字层）
+    note: 图内细节未目检（reader 无图像输入）
+  - asset_id: p18b-123-b02
+    asset_kind: TEXT
+    asset_status: PARTIAL
+    bbox: reading-order block
+    note: null
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p123:e1
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p123:e2
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p123:e3
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p123:e4
+  note: 'kimi-executor: markdown OCR layer only, no image input; OCR symbol noise
+    reconstructed with unknowns'
 - pdf_index: 124
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - p18b
+  assets:
+  - asset_id: p18b-124-1
+    asset_kind: FIGURE
+    asset_status: IDENTIFIED
+    bbox: 整页（文字层）
+    note: 图内细节未目检（reader 无图像输入）
+  - asset_id: p18b-124-2
+    asset_kind: FIGURE
+    asset_status: IDENTIFIED
+    bbox: 整页（文字层）
+    note: 图内细节未目检（reader 无图像输入）
+  - asset_id: p18b-124-b02
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p124:e1
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p124:e2
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p124:e3
+  note: 'kimi-executor: markdown OCR layer only, no image input; OCR symbol noise
+    reconstructed with unknowns'
 - pdf_index: 125
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - p18b
+  assets:
+  - asset_id: p18b-125-1
+    asset_kind: FIGURE
+    asset_status: IDENTIFIED
+    bbox: 整页（文字层）
+    note: 图内细节未目检（reader 无图像输入）
+  - asset_id: p18b-125-b02
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p125:e1
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p125:e2
+  note: 'kimi-executor: markdown OCR layer only, no image input; OCR symbol noise
+    reconstructed with unknowns'
 - pdf_index: 126
   page_status: PENDING
   section_ids: []

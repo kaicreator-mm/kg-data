@@ -520,3 +520,92 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p55:e2.  
 - **drive_path_partial**: 直流电动机受ECU控制转动时，其轴通过轴上的小齿轮带动后续传动件；句子在本页末被截断，完整传动路径见下一页。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p55:e2.  
+- **composed_of**: 图2-17的图注列出压力调节器的九种组成件：直流电动机总成、调压缸总成、传动螺杆及驱动齿轮、齿轮盖板、截止阀、电磁阀、调压柱塞、调压缸体以及电动机轴端驱动齿轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p56:e1.  
+- **connected_to**: 图2-17(a)中压力调节器上标注有通往制动主缸的接口。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p56:e1.  
+- **connected_to**: 图2-17(a)中压力调节器上标注有通往制动轮缸的接口。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p56:e1.  
+- **connected_to**: 图2-17(a)中压力调节器上标注有两处通往平衡阀的接口。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p56:e1.  
+- **has_variant**: 图2-17分为三个视图，除(a)压力调节器整机外，(b)为前轮制动调压缸、(c)为后轮制动调压缸，即调压缸按前轮与后轮分别示出。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p56:e1.  
+- **drives**: 直流电动机输出的转动经减速后的大齿轮传给传动螺杆，由传动螺杆带动调压柱塞作上下运动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p57:e1.  
+- **has_part**: 图2-18（压力调节器对前轮制动压力的调节）的图注给出该调节回路的组成：传动螺杆、柱塞、前轮盘式制动器、电磁阀、制动总泵、真空助力器、单向球阀、电磁制动器（EMB）、直流电动机，以及通向后轮制动器的通道。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p57:e2.  
+- **has_operating_state**: 常规制动时电磁制动器（EMB）中没有电流，处于保持制动状态，直流电动机无法转动，柱塞停留在上方位置；此时电磁阀和单向球阀都打开，制动总泵内的制动液经过电磁阀与单向球阀流向制动轮缸一侧实施制动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p57:e3.  
+- **has_operating_state**: ABS系统投入工作时，电子控制器（ECU）使电磁阀与电磁制动器（EMB）都通入电流：电磁阀动作把关断液压通路，电磁制动器则解除对电动机的制动使其能够转动，柱塞随之略微下移，单向球阀关闭，柱塞与球阀之间让出一个小空间。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p57:e3.  
+- **controls**: ABS的电子控制器（ECU）依据车轮速度传感器送来的速度信号判断制动车轮是否已经抱死，并据此控制直流电动机转动，转动经减速驱动齿轮减速后传给传动螺杆，驱动柱塞上下移动进行调整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p58:e1.  
+- **produces_pressure_state**: 柱塞向上移动时，柱塞与球阀之间的空间缩小，液压随之升高，车轮制动力增大，即增压状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p58:e1.  
+- **produces_pressure_state**: 柱塞保持不动时液压维持不变，车轮制动状态保持不变，即保压状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p58:e1.  
+- **produces_pressure_state**: 柱塞向下移动时，柱塞与球阀之间的空间变大，液压随之降低，制动进入减压状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p58:e1.  
+- **operates_in_cycles**: 在电子控制器（ECU）的控制下，减压、保压与增压三个过程反复循环，使车轮制动始终维持在最佳状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p58:e1.  
+- **regulates**: 后轮压力调节器中由电动机驱动传动螺杆，再经一块平板同时带动两个柱塞上下移动，使两个单向阀与柱塞之间的空间发生变化，以此对两个后轮的制动压力进行保压、减压与增压的调节。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p58:e1.  
+- **has_control_process**: 后轮制动压力的调节在控制过程上与前轮的调节基本相同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p58:e1.  
+- **has_part**: 图2-19（后轮压力调节器）的图注列出传动螺杆、柱塞、后轮鼓式制动器以及通向前轮制动器的通道。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p58:e2.  
+- **applied_in**: 西欧、日本、美国等国生产的大型客车与牵引车等汽车，其气压制动系统中装用了ABS。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p58:e3.  
+- **has_type**: 气压制动系统中采用的压力调节器存在直接控制式与引导控制式等多种型式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p58:e3.  
+- **composed_of**: 图2-20所示的直接控制式压力调节器由膜片进气阀、膜片排气阀以及驱动这两个进排气阀的电磁阀构成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p58:e3.  
+- **has_function**: 直接控制式压力调节器中，进气膜片阀的作用是控制从继动阀进入的压缩空气。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p58:e3.  
+- **has_function**: 直接控制式压力调节器中，排气膜片阀的作用是把制动气室内的压缩空气排泄出去。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p58:e3, book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p59:e2.  
+- **installed_between**: 气压制动压力调节器一般安装在制动气室同继动阀或快放阀之间的位置，直接对制动气室气压的升高与降低进行控制。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p59:e2.  
+- **has_operating_state**: 增压制动时电子控制器（ECU）不给电磁阀供电，此时膜片隔离进气阀和膜片排气阀都处于关闭状态，储气筒内的高压制动空气可以不受阻碍地到达车轮制动气室，制动压力随之增大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p59:e2.  
+- **has_operating_state**: 保压制动时进气一侧的电磁膜片隔离阀打开，而排气膜片阀保持关闭。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p59:e2.  
+- **has_operating_state**: 减压制动时电磁膜片隔离进气阀与排气膜片阀两者都打开。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p59:e2.  
+- **has_part**: 图2-20（气压制动系统直接控制式压力调节器的结构）中可辨认的标注包括：制动总阀、继动阀、储气筒、导气室、膜片、进气阀、导气孔、进气口、出气口、驱动进气阀用的电磁阀及其线圈、驱动排气阀用的电磁阀及其线圈、排气阀、出口和制动室。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p59:e1.  
+- **functions_as**: 电子控制器（ECU）在防抱死制动系统（ABS）中承担控制中心的角色，其本质是一台微型计算机（俗称电脑）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p60:e1.  
+- **receives_signal_from**: 电子控制器（ECU）接收由车轮速度传感器以及其他传感器、开关等送来的信号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p60:e1.  
+- **sends_signal_to**: 电子控制器（ECU）按照设定的控制程序对收到的信号进行运算和对比，据此形成控制指令并发往制动压力调节器等执行器，指令内容与车轮速度相对应。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p60:e1.  
+- **has_function**: 电子控制器（ECU）同时具备监控和保护功能：一旦系统发生故障，能及时把制动切换回常规制动方式，并通过点亮故障灯的方式提醒驾驶员。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p60:e1.  
+  Counterexamples: 故；障；状；态；下；A；B；S；调；节；功；能；退；出；，；转；为；常；规；制；动
+- **composed_of**: 电子控制器（ECU）一般由两个中央处理器（CPU）、输入电路、输出电路以及电源控制电路等部分构成，其内部关系如图2-21所示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p60:e1.  
+- **is_packaged_as**: ECU的上述各部分被封装在金属壳体之内，构成一个无法分解和修理的整体部件，如图2-22所示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p60:e1.  
+- **has_property**: 书中的ECU采用计算精度极高的集成电路和混合集成电路，因而元件数量少、质量和体积都大为缩小、成本也明显下降，其中最小的一款只有0.25kg、40个元件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p60:e1.  
+- **composed_of**: ECU的输入电路主要由低通滤波器和车轮速度信号放大器构成，该放大器同时兼有抑制干扰的作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p60:e1.  
+- **converts_to**: 输入电路把车轮速度传感器送来的正弦交流电压变换成方波。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p60:e1.  
+- **sends_signal_to**: 输入电路把转换得到的方波输送给两个数字中央处理器（微型计算机）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p60:e1.  
+- **composed_of**: 数字中央处理器部分由两个彼此独立而结构相似的数字电路构成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p60:e1.  
+- **has_part**: 图2-21（四通道四传感器ABS电子控制器内部电路示意图）中可辨认出输入（增幅）回路、输出（增幅）回路、继电器驱动回路、电源监控回路、故障存储回路以及两个ABS控制CPU等内部环节。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p61:e1.  
+- **has_channel_config**: 图2-21的图题表明该电子控制器（ECU）对应四通道、四传感器的ABS配置。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p61:e1.  
+- **connected_to**: 图2-21中电子控制器（ECU）与泵电动机继电器相连。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p61:e1.  
+- **connected_to**: 图2-21中电子控制器（ECU）与电磁阀继电器相连，图中另标有电磁阀继电器控制线路。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p61:e1.  
+- **connected_to**: 图2-21中电子控制器（ECU）与ABS故障警告灯相连。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p61:e1.  
+- **receives_signal_from**: 图2-21中电子控制器（ECU）的输入侧标注有左前轮、右前轮、左后轮、右后轮共四个车轮速度传感器，并标有蓄电池电压、交流发电机输出、泵电动机监控线路、内开关、制动等外围信号。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p61:e1.  

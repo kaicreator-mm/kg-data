@@ -2921,3 +2921,139 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p221:e4.  
 - **has_value**: 由于压缩行程和伸张行程它都能发挥减振作用，所以被叫作双向作用减振器。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p221:e4.  
+- **has_type**: 解放CA1091型汽车的前悬架（图9-40）属于纵置板簧式非独立悬架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p222:e1.  
+- **has_type**: 纵置板簧式是非独立悬架的一种结构形式，本节将其列为第一种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p222:e1.  
+- **has_type**: 螺旋弹簧非独立悬架是非独立悬架的另一种形式，书中以奥迪100型轿车后悬架为例。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p222:e2.  
+- **has_type**: 空气弹簧非独立悬架是非独立悬架的又一种形式，以囊式空气弹簧为弹性元件（图9-42为示意图）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e2.  
+- **has_part**: 纵置板簧式非独立悬架的钢板弹簧，其两端卷耳孔中压入衬套。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p222:e1.  
+- **has_part**: 钢板弹簧的中部用两个U形螺栓固定在前桥上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p222:e1.  
+- **has_feature**: 钢板弹簧前端卷耳用钢板弹簧销与前支架相连形成固定的铰链支点；后端卷耳经钢板弹簧吊耳销与吊耳相连，吊耳通过铰链挂在后支架上并可自由摆动，以适应弹簧变形时两卷耳中心线间距的改变。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p222:e1.  
+- **has_feature**: 这种用铰链和吊耳把钢板弹簧两端固定到车架上的结构，在纵置板簧式非独立悬架中被广泛采用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p222:e1.  
+- **has_type**: 奥迪100型轿车的后悬架（图9-41）是螺旋弹簧非独立悬架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p222:e2.  
+- **has_part**: 螺旋弹簧套装在减振器的外面。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p222:e2.  
+- **has_feature**: 减振器下端的连接环用螺栓和自锁螺母与后轴相连。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p222:e2.  
+- **has_part**: 弹簧下座紧套在减振器缸筒外面，靠减振器外筒上沿圆周分布的三个凸台限位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p222:e2.  
+- **has_part**: 弹簧上座用螺栓固定到车身底板上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p222:e2.  
+- **has_part**: 弹簧与弹簧上座之间装有弹簧软垫，用来阻止车轮的高频振动传到车身。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p222:e2.  
+- **has_part**: 弹簧上座与车身之间还装有橡胶隔振块，既起隔振作用，又保证减振器的上铰链点不发生运动干涉。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p222:e2.  
+- **has_part**: 左右车轮由一根整体后轴相连。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p222:e2.  
+- **has_part**: 纵摆臂的后端与车轴焊成一体，其前端头部孔内装橡胶衬套，连接螺栓穿过衬套与车身相连，形成橡胶铰链点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p222:e2, book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p223:e1.  
+- **has_principle**: 车轮跳动时，整个后轴在汽车纵向平面内绕左右两侧橡胶铰链的中心连线摆动，与此同时左右车轮还绕横向推力杆与车身的铰链点在横向平面内摆动；由于各铰接点都采用橡胶衬套，两个方向摆动的干涉得以消除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p223:e1.  
+- **has_application**: 螺旋弹簧非独立悬架通常只用于轿车的后悬架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e1.  
+- **has_part**: 纵、横向推力杆是这种悬架的导向机构，用来承受和传递车轮与车身之间的纵向、横向作用力及其力矩。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e1.  
+- **has_part**: 加强杆的作用是增强横向推力杆的安装强度，并使车身受力均匀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e1.  
+- **has_part**: 囊式空气弹簧的上下两端分别固定在车架和车桥上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e2.  
+- **has_part**: 压气机产生压缩空气，是空气弹簧的气源。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e2.  
+- **has_part**: 压气机产生的压缩空气先经油水分离器，再经压力调节器进入储气筒。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e2.  
+- **has_part**: 压力调节器使储气筒内的压缩空气保持一定压力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e2.  
+- **has_part**: 储气筒用于储存经压力调节后的压缩空气。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e2.  
+- **has_part**: 储气罐通过管路与空气弹簧相通。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e2.  
+- **has_part**: 车身高度调节阀控制储气罐和空气弹簧中的空气压力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e2.  
+- **has_principle**: 空气弹簧与螺旋弹簧一样只能传递垂直力，其纵向力、横向力及相应力矩由纵向推力杆和横向推力杆传递；这种悬架中同样要装减振器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e2.  
+- **has_definition**: 独立悬架的结构特点是：两侧的车轮各自独立地与车架或车身作弹性连接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e4.  
+- **has_advantage**: 优点之一：在弹性元件一定的变形范围内，两侧车轮可以单独运动、互不影响，在不平道路上行驶时可减少车架和车身的振动，并有助于消除转向轮不断偏摆的不良现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e4.  
+- **has_definition**: 非簧载质量指不由弹簧支承的质量；独立悬架能减小汽车的非簧载质量，使悬架受到的冲击载荷随之减小，可以提高汽车的平均行驶速度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e4.  
+- **has_advantage**: 优点之三：采用断开式车桥后，发动机总成的位置可以降低并前移，使汽车重心下降，行驶稳定性得到提高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e4.  
+- **has_disadvantage**: 独立悬架的缺点是构造复杂、制造成本高、维修不方便、轮胎磨损较严重。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e4.  
+- **has_application**: 独立悬架在轿车的转向轮和越野汽车上得到广泛采用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e4.  
+- **has_feature**: 独立悬架大多用螺旋弹簧或扭杆弹簧作弹性元件，其结构类型很多（图9-43）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e5.  
+- **has_type**: 车轮在汽车横向平面内摆动的悬架称为横臂式独立悬架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e5.  
+- **has_type**: 车轮在汽车纵向平面内摆动的悬架称为纵臂式独立悬架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e5.  
+- **has_type**: 车轮沿主销移动的悬架中包含烛式悬架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e5.  
+- **has_type**: 车轮沿主销移动的悬架中包含麦弗逊式悬架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e5.  
+- **has_type**: 现代轿车上还采用了多连杆独立悬架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e5.  
+- **has_type**: 横臂式独立悬架分单横臂式和双横臂式两种；单横臂式目前在前悬架中很少采用；双横臂式又分等臂与不等臂两种（图9-44）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e5.  
+- **has_part**: 图9-45所示前轮用双纵臂扭杆弹簧独立悬架中，两个等长的纵臂与转向节铰接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e5.  
+- **has_part**: 扭杆弹簧由若干层矩形断面的薄弹簧钢片叠成，装在车架的两根管式横梁内；其内端用螺钉固定在横梁中部，外端插入纵臂轴的矩形孔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e5.  
+- **has_part**: 纵臂轴用衬套支承在管式横梁内，并与纵臂刚性相连；另一侧车轮的悬架与之完全相同且对称。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e5.  
+- **has_definition**: 烛式独立悬架中，车轮沿固定不动的主销轴线移动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p226:e1.  
+- **has_definition**: 麦弗逊式独立悬架中，车轮沿摆动的主销轴线移动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p226:e1.  
+- **has_part**: 烛式悬架（图9-46）的主销刚性固定在车架上，这种悬架的主销定位角不会变化，有利于汽车的转向操纵和行驶稳定性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p226:e1.  
+- **has_part**: 烛式悬架中转向轮与转向节装在套筒上；侧向力全部由套在主销上的套筒和主销承受，套筒与主销之间摩擦阻力大、磨损严重。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p226:e1.  
+- **has_application**: 目前麦弗逊式悬架广泛用于前置前驱动的轿车以及某些轻型客车，书中举例有高尔夫、奥迪100、富康等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p226:e3.  
+- **has_part**: 捷达轿车的麦弗逊式悬架（图9-47）中，横摆臂的内端通过铰链与车身相连，外端通过球铰链与转向节相连。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p226:e3.  
+- **has_part**: 减振器的上端通过带轴承的隔振块总成与车身相连，该总成可看作减振器的上铰链点；减振器下端与转向节相连。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p226:e3.  
+- **has_feature**: 筒式减振器兼作滑动立柱；车轮所受侧向力传到转向节后，大部分交给横摆臂承受，余下部分由减振器的活塞与活塞杆承担，故该结构较烛式悬架在一定程度上减少了滑动摩擦和磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p226:e3.  
+- **has_definition**: 麦弗逊式悬架中，筒式减振器上铰链的中心与横摆臂外端球铰链中心两点的连线即主销轴线；这种结构也属于无主销结构。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p227:e2.  
+- **has_principle**: 车轮上下跳动时，减振器的下支点随横摆臂摆动，主销轴线的角度随之变化，即车轮沿摆动的主销轴线运动；悬架变形时主销定位角和轮距会有些变化，但只要适当调整杆系布置，可使这些定位参数的变化极小。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p227:e2.  
+- **has_advantage**: 麦弗逊式悬架的突出优点在于两前轮内侧的空间得以增大，发动机等部件的布置更方便；其缺点是滑动立柱的摩擦和磨损较大——为减摩，通常把螺旋弹簧中心线与滑柱中心线错开布置，并把减振器导向座与活塞的摩擦表面改用减摩材料制造，也能减少磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p227:e3.  
+- **has_definition**: 多连杆式独立悬架系统由3～5根杆件组合起来控制车轮的位置变化，其结构见图9-48。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p227:e4.  
+- **has_principle**: 多连杆式独立悬架能使车轮绕着与汽车纵轴线成一定角度的轴线摆动，是横臂式与纵臂式的折中方案；适当选择摆臂轴线与汽车纵轴线的夹角，可不同程度地获得横臂式与纵臂式悬架的优点，满足不同使用性能要求。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p227:e4.  
+- **has_advantage**: 多连杆式独立悬架的主要优点是：车轮跳动时轮距和前束的变化很小，无论汽车处于驱动还是制动状态，都可以按驾驶人的意图进行平稳转向。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p227:e4.  
+- **has_figure**: 图9-39给出双向作用筒式减振器的部件组成；本页文字层只有图题，图注零件表未随文字层出现，图面未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p222:e3.  
+- **has_figure**: 图9-40为解放CA1091型汽车的前悬架，图注按编号列出15个零件：钢板弹簧前支架、钢板弹簧、U形螺栓、前板簧盖板、缓冲块、限位块、减振器上支架、减振器、吊耳、吊耳支架、中心螺栓、减振器下支架、减振器连接销、前板簧吊耳销、钢板弹簧销。图面未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p223:e2.  
+- **has_figure**: 图9-41为奥迪100型轿车后悬架，图注按编号列出：纵摆臂、后悬架总成、后轴、加强杆、横向推力杆、螺栓、减振器、弹簧下座、螺旋弹簧、防尘罩、连接件、弹簧上座橡胶支承、弹簧上座、自锁螺母。图面未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p223:e3.  
+- **has_figure**: 图9-42为空气弹簧非独立悬架示意图，图注按编号列出：压气机、滤清器、车身高度调节阀、控制杆、空气弹簧、储气罐、储气筒、压力调节器、油水分离器。图面未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p224:e3.  
+- **has_figure**: 图9-43为四种类型的独立悬架示意图：a）横臂式独立悬架、b）纵臂式独立悬架、c）烛式悬架、d）麦弗逊式悬架。图面未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p225:e1.  
+- **has_figure**: 图9-44为双横臂式独立悬架示意图：a）两摆臂等长的悬架、b）两摆臂不等长的悬架。图面未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p225:e2.  
+- **has_figure**: 图9-45为双纵臂式扭杆弹簧独立悬架，图注按编号列出6个零件：纵臂、纵臂轴、衬套、横梁、螺钉、扭杆弹簧。图面未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p225:e3.  
+- **has_figure**: 图9-46为烛式悬架，图注按编号列出：主销、防尘罩、减振器、通气管、套筒。图面未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p226:e2.  
+- **has_figure**: 图9-47为捷达轿车的麦弗逊式独立悬架，图注按编号列出15个零件：连接板总成、带轴承的隔振块总成、螺旋弹簧上托盘、前缓冲块、防尘罩、螺旋弹簧、筒式减振器、转向节、转向拉杆内铰链、横摆臂内铰链、横向稳定器、横摆臂、橡胶缓冲块、传动轴、横摆臂球铰链。图面未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p227:e1.  

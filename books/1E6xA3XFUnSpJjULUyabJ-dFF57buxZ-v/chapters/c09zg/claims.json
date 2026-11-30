@@ -1,0 +1,1271 @@
+{
+ "book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+ "chapter_id": "c09zg",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1801",
+   "label": "ZF6HP阀体",
+   "kind": "Component",
+   "applicability": "宝马ZF6HP系列"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1802",
+   "label": "阀体隔板",
+   "kind": "Component",
+   "applicability": "ZF6HP"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1803",
+   "label": "隔板密封胶",
+   "kind": "Material",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1804",
+   "label": "原厂隔板钢印数字",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1805",
+   "label": "阀体隔板95740-051",
+   "kind": "Component",
+   "applicability": "ZF6HP"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1810",
+   "label": "第一代ZF6HP阀体",
+   "kind": "Component",
+   "applicability": "6HP19/26"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1811",
+   "label": "第二代6HP阀体",
+   "kind": "Component",
+   "applicability": "6HP21/28"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1812",
+   "label": "电磁阀调压阀",
+   "kind": "Component",
+   "applicability": "ZF6HP"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1813",
+   "label": "变矩器释放调压阀",
+   "kind": "Component",
+   "applicability": "ZF6HP"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1814",
+   "label": "测试弹簧",
+   "kind": "Tool",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1815",
+   "label": "测试端塞",
+   "kind": "Tool",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1816",
+   "label": "测试螺栓",
+   "kind": "Tool",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1818",
+   "label": "A离合器油压调节阀",
+   "kind": "Component",
+   "applicability": "第二代6HP阀体"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1819",
+   "label": "E离合器油压调节阀",
+   "kind": "Component",
+   "applicability": "第二代6HP阀体"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1820",
+   "label": "阀体修包ZF6-6R60-ZIP",
+   "kind": "Component",
+   "applicability": "第一代6HP阀体"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1821",
+   "label": "阀体修包ZF6-GEN2-ZIP",
+   "kind": "Component",
+   "applicability": "第二代6HP阀体"
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0001",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1801",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "解体步骤3：在图9-17所示位置把阀体两半从中间隔板上慢慢撬开",
+   "statement": "阀体解体步骤3：在图9-17所示位置处，把阀体的两半沿着中间的隔板慢慢撬开",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p143:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0002",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1801",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "解体步骤4：更换阀体隔板",
+   "statement": "阀体解体步骤4：更换阀体隔板",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p143:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0003",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1802",
+   "predicate": "has_part",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1803",
+   "value": null,
+   "statement": "这种阀体隔板上带有密封胶，而密封胶在阀体分解过程中会被破坏（图9-18为破损的阀体隔板）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p143:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "分",
+    "解",
+    "阀",
+    "体",
+    "时",
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": "原文此处印作「ZH6HP 的阀体隔板」，疑为ZF6HP的排版讹误，reader无图像输入未能核对页面图像"
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0004",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1802",
+   "predicate": "requires_replacement_when",
+   "object_id": null,
+   "value": "拆开阀体后发现隔板密封胶破损或脱落即应更换隔板",
+   "statement": "拆开阀体之后，若发现隔板上的密封胶出现破损或脱落，就应当更换这块阀体隔板",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p143:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "拆",
+    "开",
+    "阀",
+    "体",
+    "后",
+    "发",
+    "现",
+    "隔",
+    "板",
+    "密",
+    "封",
+    "胶",
+    "破",
+    "损",
+    "或",
+    "脱",
+    "落",
+    "时",
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0005",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1802",
+   "predicate": "has_constraint",
+   "object_id": null,
+   "value": "隔板型号多样、胶层图案与阀体油路匹配；更换须对照原厂隔板钢印数字和原厂阀体代码，不能只按变速器型号决定",
+   "statement": "阀体隔板有多种型号，其胶层图案与阀体油路相匹配；所以更换隔板时必须对照原厂隔板上的钢印数字以及原厂阀体代码（见图9-19、图9-20），而不能只凭变速器型号来决定",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p143:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "更",
+    "换",
+    "阀",
+    "体",
+    "隔",
+    "板",
+    "时",
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0006",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1802",
+   "predicate": "has_replacement",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1805",
+   "value": null,
+   "statement": "A036/B036与A051/B051这两种阀体的隔板可以互换，都能用隔板95740-051直接替换，这是ZF原厂产品升级造成的",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p143:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 阀体编码A036/B036与A051/B051"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0007",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1801",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图9-17",
+   "statement": "图9-17以图示方式标出撬开阀板的位置（图未目检，仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p143:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": "图9-17图形内容未目检（reader无图像输入）"
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0008",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1802",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图9-18",
+   "statement": "图9-18展示了一块破损的阀体隔板（图未目检，仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p143:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": "图9-18图形内容未目检（reader无图像输入）"
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0009",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1804",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图9-19",
+   "statement": "图9-19展示隔板的型号识别方法（图未目检，仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p143:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": "图9-19图形内容未目检（reader无图像输入）"
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0010",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1804",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图9-20",
+   "statement": "图9-20展示隔板上原厂钢印数字的位置（图未目检，仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p143:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": "图9-20图形内容未目检（reader无图像输入）"
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0011",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1801",
+   "predicate": "has_procedure",
+   "object_id": null,
+   "value": "分解后彻底清洗并吹干阀体，再对易损部位真空测试；阀孔残留液体影响测试准确性",
+   "statement": "阀体分解之后要彻底清洗，注意须把阀体吹干，然后才对各易损部位做真空测试；阀孔内若残留液体，会影响真空测试的准确性",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p144:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "阀",
+    "体",
+    "分",
+    "解",
+    "后",
+    "、",
+    "真",
+    "空",
+    "测",
+    "试",
+    "前",
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0012",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1801",
+   "predicate": "has_repair_option",
+   "object_id": null,
+   "value": "方式一：快速阀体修包（无需铰孔），用于里程数不大的阀体，直接替换常见失效点并重新密封内漏点",
+   "statement": "修复方式一：采用快速阀体修包（不用铰孔），主要面向里程数不大的阀体——把阀体常见失效点做直接替换式修复，并把油路里容易出现的内部泄漏点重新密封；此法简单易行、无需任何机加工，对磨损不严重的阀体效果很好",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p144:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "里",
+    "程",
+    "数",
+    "不",
+    "大",
+    "、",
+    "磨",
+    "损",
+    "不",
+    "严",
+    "重",
+    "的",
+    "阀",
+    "体",
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0013",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1801",
+   "predicate": "has_repair_option",
+   "object_id": null,
+   "value": "方式二：阀孔严重磨损泄漏时采用单独的阀或阀孔修复，往往涉及铰孔修复",
+   "statement": "修复方式二：若阀体的某些阀孔已严重磨损并泄漏，就要采用单独的阀或阀孔修复，这类修复往往涉及阀体铰孔",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p144:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "某",
+    "些",
+    "阀",
+    "孔",
+    "已",
+    "出",
+    "现",
+    "严",
+    "重",
+    "磨",
+    "损",
+    "和",
+    "泄",
+    "漏",
+    "时",
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0014",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1801",
+   "predicate": "has_test_condition",
+   "object_id": null,
+   "value": "检测前须区分第一代还是第二代，两代油路不同",
+   "statement": "对ZF6HP系列阀体做检测时，需要先分清阀体属于第一代还是第二代，因为这两代的油路并不相同",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p144:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "阀",
+    "体",
+    "检",
+    "测",
+    "前",
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0015",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1810",
+   "predicate": "has_test_basis",
+   "object_id": null,
+   "value": "图9-21/9-22列出各易损部位及失效故障现象；对油路做一遍真空测试可知阀体基本状态并决定修复方法",
+   "statement": "图9-21与图9-22分别给出第一代6HP阀体（适用6HP19/26）的下阀板与上阀板，图中逐一列出各易损部位以及对应部位失效时出现的故障现象；把这些油路全部做一遍真空测试，就能掌握该阀体的基本状态，进而决定是否修复以及用哪种方法修复",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p144:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 6HP19/26"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0016",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1820",
+   "predicate": "has_tool",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1814",
+   "value": null,
+   "statement": "图9-23所示的阀体修包零件号为ZF6-6R60-ZIP，修包内带2个小测试工具，其中一个是测试弹簧",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p144:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 6HP19/26"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0017",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1820",
+   "predicate": "has_tool",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1815",
+   "value": null,
+   "statement": "图9-23所示的阀体修包零件号为ZF6-6R60-ZIP，修包内带2个小测试工具，其中一个是测试端塞",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p144:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 6HP19/26"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0018",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1812",
+   "predicate": "has_test_procedure",
+   "object_id": null,
+   "value": "先在闲置位置（阀装入阀体后的自然位置）测（图9-21测试1），再在工作位置测；工作位置即调节电磁阀供油时阀所处位置，也是油路最易磨损处",
+   "statement": "测电磁阀调压阀油路时，第一步让阀处于闲置位置（即阀装进阀体后的自然位置）做真空测试（图9-21的测试1），随后再把阀放到其工作位置测试；工作位置指该阀在调节电磁阀供油情况下所处的位置，也是油路（阀孔）最容易磨损的位置",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p144:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 6HP19/26"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0019",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1812",
+   "predicate": "has_test_procedure",
+   "object_id": null,
+   "value": "把图9-23的测试弹簧装在阀与端塞之间，弹簧力把阀从闲置位置推到工作位置，滑阀工作面正好堵上油路开口后做真空测试（图9-21测试2）",
+   "statement": "让电磁阀调压阀处于工作位置的做法：把图9-23中的测试弹簧装到该阀与端塞之间，靠测试弹簧的作用力使阀从闲置位置移到工作位置，此时滑阀工作面恰好封住油路开口，便可做真空测试（图9-21的测试2）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p144:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 6HP19/26"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0020",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1802",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "阀体编码A035/B035；原厂隔板钢印数字1068-327-141；索奈克斯零件号95740-035",
+   "statement": "表9-2：原厂阀体编码A035/B035对应的隔板，原厂隔板钢印数字为1068-327-141，索奈克斯零件号为95740-035",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p144:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "表中未指明适用车型，行键为原厂阀体编码"
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0021",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1802",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "阀体编码A036/B036；原厂隔板钢印数字1068-327-145；索奈克斯零件号95740-051",
+   "statement": "表9-2：原厂阀体编码A036/B036对应的隔板，原厂隔板钢印数字为1068-327-145，索奈克斯零件号为95740-051",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p144:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "表中未指明适用车型，行键为原厂阀体编码"
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0022",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1802",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "阀体编码A046/B046；原厂隔板钢印数字N/A；索奈克斯零件号95740-046",
+   "statement": "表9-2：原厂阀体编码A046/B046对应的隔板，原厂隔板钢印数字一栏为N/A，索奈克斯零件号为95740-046",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p144:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "表中未指明适用车型，行键为原厂阀体编码"
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0023",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1802",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "阀体编码A047/B047；原厂隔板钢印数字1068-327-163；索奈克斯零件号95740-047",
+   "statement": "表9-2：原厂阀体编码A047/B047对应的隔板，原厂隔板钢印数字为1068-327-163，索奈克斯零件号为95740-047",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p144:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "表中未指明适用车型，行键为原厂阀体编码"
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0024",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1802",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "阀体编码A051/B051；原厂隔板钢印数字1068-327-179；索奈克斯零件号95740-051",
+   "statement": "表9-2：原厂阀体编码A051/B051对应的隔板，原厂隔板钢印数字为1068-327-179，索奈克斯零件号为95740-051",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p144:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "表中未指明适用车型，行键为原厂阀体编码"
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0025",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1802",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "阀体编码A052/B052；原厂隔板钢印数字1068-327-180；索奈克斯零件号95740-052",
+   "statement": "表9-2：原厂阀体编码A052/B052对应的隔板，原厂隔板钢印数字为1068-327-180，索奈克斯零件号为95740-052",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p144:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "表中未指明适用车型，行键为原厂阀体编码"
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0026",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1802",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "阀体编码A053/B053；原厂隔板钢印数字1068-327-189；索奈克斯零件号95740-053",
+   "statement": "表9-2：原厂阀体编码A053/B053对应的隔板，原厂隔板钢印数字为1068-327-189，索奈克斯零件号为95740-053",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p144:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "表中未指明适用车型，行键为原厂阀体编码"
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0027",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1802",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "阀体编码A063/B063；原厂隔板钢印数字1068-327-210；索奈克斯零件号95740-063",
+   "statement": "表9-2：原厂阀体编码A063/B063对应的隔板，原厂隔板钢印数字为1068-327-210，索奈克斯零件号为95740-063",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p144:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "表中未指明适用车型，行键为原厂阀体编码"
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0028",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1802",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "阀体编码A063/B065；原厂隔板钢印数字1068-327-224；索奈克斯零件号95740-065",
+   "statement": "表9-2：原厂阀体编码A063/B065对应的隔板，原厂隔板钢印数字为1068-327-224，索奈克斯零件号为95740-065",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p144:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "表中未指明适用车型，行键为原厂阀体编码；末行编码原文印作A063/B065，其A侧与上一行A063/B063重复，疑为A065/B065的排版讹误，reader无图像输入未能核对页面图像"
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0029",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1813",
+   "predicate": "has_test_procedure",
+   "object_id": null,
+   "value": "闲置位置（测试1）与工作位置（测试2）分别真空测试；工作位置测试：阀倒置插入阀孔，用图9-23测试端塞封住阀孔",
+   "statement": "变矩器释放调压阀同样要分两个位置分别做真空测试：闲置位置（图9-21测试1）和工作位置（图9-21测试2）；测工作位置时把阀倒过来插入阀孔，再用图9-23中的测试端塞封住阀孔，此时滑阀工作面恰好堵在油路开口上，即可测试",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p145:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 6HP19/26"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0030",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1813",
+   "predicate": "requires_tool",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1815",
+   "value": null,
+   "statement": "变矩器释放调压阀的工作位置真空测试，需要借助测试端塞把倒置后的阀孔封住才能进行",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p145:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "变",
+    "矩",
+    "器",
+    "释",
+    "放",
+    "调",
+    "压",
+    "阀",
+    "工",
+    "作",
+    "位",
+    "置",
+    "测",
+    "试",
+    "时",
+    "适用对象: 6HP19/26"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0031",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1811",
+   "predicate": "has_test_procedure",
+   "object_id": null,
+   "value": "测试方法与第一代基本相同，仅油路测试位置、失效零件分布不同，测试工具略有不同，详见图9-24/9-25",
+   "statement": "第二代6HP阀体的测试方法与第一代的基本相同，差别在于一些具体的油路测试位置和失效零件分布位置不一样，测试工具也略有差异；详细情况已在图9-24和图9-25中列出",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p145:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 6HP21/28"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0032",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1810",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图9-21",
+   "statement": "图9-21给出第一代ZF6HP阀体的下阀板，图中标出常见失效部位与真空测试位置（图未目检，仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p145:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 6HP19/26"
+   ],
+   "counterexamples": "",
+   "unknowns": "图9-21图形内容未目检（reader无图像输入）"
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0033",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1810",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图9-22",
+   "statement": "图9-22给出第一代ZF6HP阀体的上阀板（图未目检，仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p146:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 6HP19/26"
+   ],
+   "counterexamples": "",
+   "unknowns": "图9-22图形内容未目检（reader无图像输入）"
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0034",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1820",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图9-23",
+   "statement": "图9-23展示第一代6HP阀体的快速修包ZF6-6R60-ZIP（图未目检，仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p146:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 6HP19/26"
+   ],
+   "counterexamples": "",
+   "unknowns": "图9-23图形内容未目检（reader无图像输入）"
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0035",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1818",
+   "predicate": "equivalent_to",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1819",
+   "value": null,
+   "statement": "第二代6HP阀体中，A离合器油压调节阀与E离合器油压调节阀是相同的（原文注明二者相同）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p147:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 6HP21/28"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0036",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1818",
+   "predicate": "requires_tool",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1816",
+   "value": null,
+   "statement": "测第二代6HP阀体的A/E离合器油压调节阀油路时需要特殊技巧：把图9-26中的测试螺栓装到调压阀与相应柱塞阀之间，即可把阀调到工作位置，然后再做真空测试",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p147:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "A",
+    "离",
+    "合",
+    "器",
+    "油",
+    "压",
+    "调",
+    "节",
+    "阀",
+    "和",
+    "E",
+    "离",
+    "合",
+    "器",
+    "油",
+    "压",
+    "调",
+    "节",
+    "阀",
+    "的",
+    "油",
+    "路",
+    "测",
+    "试",
+    "时",
+    "适用对象: 6HP21/28"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0037",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1813",
+   "predicate": "has_test_procedure",
+   "object_id": null,
+   "value": "第二代变矩器释放调压阀测试与第一代相同：倒置并用图9-26测试端塞定位阀和弹簧后真空测试",
+   "statement": "第二代6HP阀体中变矩器释放调压阀的测试与上述第一代阀体相同：需要把阀倒置，再借助图9-26里的测试端塞来确定阀与弹簧的位置，之后做真空测试",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p147:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 6HP21/28"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0038",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1821",
+   "predicate": "has_tool",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1816",
+   "value": null,
+   "statement": "图9-26所示第二代6HP阀体快速修包ZF6-GEN2-ZIP中带有测试螺栓",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p147:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 6HP21/28"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0039",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1821",
+   "predicate": "has_tool",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1815",
+   "value": null,
+   "statement": "图9-26所示第二代6HP阀体快速修包ZF6-GEN2-ZIP中带有测试端塞",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p147:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 6HP21/28"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0040",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1811",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图9-24",
+   "statement": "图9-24给出第二代6HP阀体（6HP21/28）下阀板的常见失效部位以及真空测试位置（图未目检，仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p147:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 6HP21/28"
+   ],
+   "counterexamples": "",
+   "unknowns": "图9-24图形内容未目检（reader无图像输入）"
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0041",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1811",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图9-25",
+   "statement": "图9-25给出第二代ZF6HP（6HP21/28）阀体的上阀板（图未目检，仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p148:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 6HP21/28"
+   ],
+   "counterexamples": "",
+   "unknowns": "图9-25图形内容未目检（reader无图像输入）"
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0042",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1821",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图9-26",
+   "statement": "图9-26展示第二代6HP阀体的快速修包ZF6-GEN2-ZIP（图未目检，仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p148:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 6HP21/28"
+   ],
+   "counterexamples": "",
+   "unknowns": "图9-26图形内容未目检（reader无图像输入）"
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0179",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1802",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1803",
+   "predicate": "has_part",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0003"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0180",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1802",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1805",
+   "predicate": "has_replacement",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0006"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0181",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1820",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1814",
+   "predicate": "has_tool",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0016"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0182",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1820",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1815",
+   "predicate": "has_tool",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0017"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0183",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1813",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1815",
+   "predicate": "requires_tool",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0030"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0184",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1818",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1819",
+   "predicate": "equivalent_to",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0035"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0185",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1818",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1816",
+   "predicate": "requires_tool",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0036"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0186",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1821",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1816",
+   "predicate": "has_tool",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0038"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0187",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1821",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1815",
+   "predicate": "has_tool",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zg:0039"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p143:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 143,
+   "printed_page_label": "135",
+   "section_id": "c09zg",
+   "asset_id": "",
+   "locator": "MD page:143 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持：解体步骤3在图9-17位置把阀体两半从中间隔板撬开；步骤4更换阀体隔板；隔板带密封胶且分解时会被破坏，密封胶破损或脱落即应更换；隔板型号多样、胶层图案与油路匹配，更换须对照原厂钢印数字与原厂阀体代码而不能只按变速器型号；A036/B036与A051/B051隔板可互换、均可用95740-051直接替换（ZF原厂产品升级）",
+   "reader_model": "kimi-for-coding"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p143:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 143,
+   "printed_page_label": "135",
+   "section_id": "c09zg",
+   "asset_id": "c09zg-143-1",
+   "locator": "MD page:143 图9-17（文字层；reader 无图像输入）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "支持：图9-17图题为在图示位置撬开阀板（仅登记图题，图未目检）",
+   "reader_model": "kimi-for-coding"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p143:e3",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 143,
+   "printed_page_label": "135",
+   "section_id": "c09zg",
+   "asset_id": "c09zg-143-2",
+   "locator": "MD page:143 图9-18（文字层；reader 无图像输入）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "支持：图9-18图题为破损的阀体隔板（仅登记图题，图未目检）",
+   "reader_model": "kimi-for-coding"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p143:e4",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 143,
+   "printed_page_label": "135",
+   "section_id": "c09zg",
+   "asset_id": "c09zg-143-3",
+   "locator": "MD page:143 图9-19（文字层；reader 无图像输入）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "支持：图9-19图题为隔板的型号识别（仅登记图题，图未目检）",
+   "reader_model": "kimi-for-coding"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p143:e5",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 143,
+   "printed_page_label": "135",
+   "section_id": "c09zg",
+   "asset_id": "c09zg-143-4",
+   "locator": "MD page:143 图9-20（文字层；reader 无图像输入）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "支持：图9-20图题为隔板上的原厂钢印数字（仅登记图题，图未目检）",
+   "reader_model": "kimi-for-coding"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p144:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 144,
+   "printed_page_label": "136",
+   "section_id": "c09zg",
+   "asset_id": "",
+   "locator": "MD page:144 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持：分解后彻底清洗并吹干阀体再做真空测试，阀孔残留液体影响测试准确性；两种修复方式——快速阀体修包（无需铰孔，适合里程数不大、磨损不严重的阀体）与单独阀/阀孔修复（严重磨损泄漏时，常涉及铰孔）；检测须区分第一/二代（油路不同）；图9-21/9-22列出第一代6HP阀体（6HP19/26）易损部位及失效故障现象，真空测试可判断阀体状态；电磁阀调压阀与变矩器释放调压阀测试需用图9-23修包（ZF6-6R60-ZIP）中的测试弹簧与测试端塞；电磁阀调压阀分闲置位置（测试1）与工作位置（测试2）测试，工作位置靠测试弹簧装在阀与端塞之间推阀到位、滑阀工作面堵上油路开口",
+   "reader_model": "kimi-for-coding"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p144:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 144,
+   "printed_page_label": "136",
+   "section_id": "c09zg",
+   "asset_id": "c09zg-144-1",
+   "locator": "MD page:144 表9-2 + PDF 文本层词坐标重建（reader 无图像输入）",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "observation_summary": "支持表9-2共9行：ZF6HP各原厂阀体编码（A035/B035至A063/B065）对应的原厂隔板钢印数字（1068-327-141至-224，A046/B046为N/A）与索奈克斯零件号（95740-035至-065，其中95740-051同时对应A036/B036与A051/B051）",
+   "reader_model": "kimi-for-coding"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p145:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 145,
+   "printed_page_label": "137",
+   "section_id": "c09zg",
+   "asset_id": "",
+   "locator": "MD page:145 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持：变矩器释放调压阀需在闲置位置（测试1）与工作位置（测试2）分别真空测试，工作位置测试将阀倒置插入阀孔并用图9-23测试端塞封住阀孔；第二代6HP阀体测试方法与第一代基本相同，仅油路测试位置、失效零件分布与测试工具略有差异，详见图9-24/9-25",
+   "reader_model": "kimi-for-coding"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p145:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 145,
+   "printed_page_label": "137",
+   "section_id": "c09zg",
+   "asset_id": "c09zg-145-1",
+   "locator": "MD page:145 图9-21（文字层；reader 无图像输入）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "支持：图9-21图题给出第一代ZF6HP阀体下阀板，标有常见失效部位与真空测试位置（仅登记图题，图未目检）",
+   "reader_model": "kimi-for-coding"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p146:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 146,
+   "printed_page_label": "138",
+   "section_id": "c09zg",
+   "asset_id": "c09zg-146-1",
+   "locator": "MD page:146 图9-22（文字层；reader 无图像输入）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "支持：图9-22图题为第一代ZF6HP阀体的上阀板（仅登记图题，图未目检）",
+   "reader_model": "kimi-for-coding"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p146:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 146,
+   "printed_page_label": "138",
+   "section_id": "c09zg",
+   "asset_id": "c09zg-146-2",
+   "locator": "MD page:146 图9-23（文字层；reader 无图像输入）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "支持：图9-23图题展示第一代6HP阀体用快速修包，零件号ZF6-6R60-ZIP（仅登记图题，图未目检）",
+   "reader_model": "kimi-for-coding"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p147:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 147,
+   "printed_page_label": "139",
+   "section_id": "c09zg",
+   "asset_id": "",
+   "locator": "MD page:147 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持：第二代6HP阀体的A离合器油压调节阀与E离合器油压调节阀二者相同，测试时把图9-26中的测试螺栓装在调压阀与相应柱塞阀之间将阀调至工作位置再真空测试；变矩器释放调压阀测试与第一代相同，倒置并用图9-26测试端塞定位阀和弹簧后真空测试",
+   "reader_model": "kimi-for-coding"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p147:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 147,
+   "printed_page_label": "139",
+   "section_id": "c09zg",
+   "asset_id": "c09zg-147-1",
+   "locator": "MD page:147 图9-24（文字层；reader 无图像输入）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "支持：图9-24图题展示第二代6HP阀体（6HP21/28）的下阀板，标有常见失效部位与真空测试位置（仅登记图题，图未目检）",
+   "reader_model": "kimi-for-coding"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p148:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 148,
+   "printed_page_label": "140",
+   "section_id": "c09zg",
+   "asset_id": "c09zg-148-1",
+   "locator": "MD page:148 图9-25（文字层；reader 无图像输入）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "支持：图9-25图题为第二代ZF6HP（6HP21/28）阀体的上阀板（仅登记图题，图未目检）",
+   "reader_model": "kimi-for-coding"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p148:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 148,
+   "printed_page_label": "140",
+   "section_id": "c09zg",
+   "asset_id": "c09zg-148-2",
+   "locator": "MD page:148 图9-26（文字层；reader 无图像输入）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "支持：图9-26图题展示第二代6HP阀体用快速修包，型号ZF6-GEN2-ZIP（仅登记图题，图未目检）",
+   "reader_model": "kimi-for-coding"
+  }
+ ],
+ "open_questions": [
+  "图9-17至图9-26共10幅图因reader无图像输入均未目检，仅按图题登记；图9-21/9-22/9-24/9-25中各易损部位的具体位置与对应故障现象、图9-17的撬开位置细节无法从文字层获得",
+  "表9-2末行阀体编码原文印作A063/B065，其A侧与上一行A063/B063重复，疑为A065/B065的排版讹误，未能核对页面图像",
+  "pdf 143页正文「ZH6HP 的阀体隔板」疑为ZF6HP排版讹误，未能核对页面图像",
+  "「七、阀体检测」小节在本范围末（pdf 148）仅到图9-26，147页末预告的「最常见磨损位置」正文在下一页范围，待下一chunk接续"
+ ]
+}

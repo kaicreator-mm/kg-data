@@ -1066,3 +1066,171 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p91:e3.  
 - **has_step**: 组装第 6 步：检查油泵的运转性能——把组装后的油泵插入变矩器中并转动油泵，油泵齿轮的转动应平顺、无异响。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p91:e3.  
+- **has_limit**: 液力变矩器虽可在一定范围内无级改变转矩比和传动比，但其增矩作用只有2～4倍，难以很好地满足汽车的使用要求。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e1.  
+- **has_component**: 汽车上广泛采用的液力式自动变速器由液力变矩器与齿轮变速机构两部分组成，液力变矩器是其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e1.  
+- **has_component**: 汽车上广泛采用的液力式自动变速器由液力变矩器与齿轮变速机构两部分组成，齿轮变速机构是其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e1.  
+- **has_function**: 在自动变速器中，液力变矩器的作用是让汽车起步更平稳，并在换档过程中减缓传动系统受到的冲击载荷。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e1.  
+- **has_capability**: 汽车在使用过程中主要依靠齿轮变速机构完成变速，它可以把转矩再增大2～4倍。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e1.  
+- **has_gear_config**: 自动变速器的齿轮变速机构设有空档、4～9个传动比各不相同的前进档以及倒档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e2.  
+- **has_purpose**: 手动变速器没有P位，但其齿轮不在空档位置时，即使不用驻车制动器车辆也不溜车；自动变速器设置P位正是为了模拟这一功能。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e2.  
+- **has_type**: 自动变速器中的齿轮变速机构分为普通齿轮式和行星齿轮式两类，普通齿轮式为其中一类。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e3.  
+- **has_type**: 自动变速器中的齿轮变速机构分为普通齿轮式和行星齿轮式两类，行星齿轮式为其中一类。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e3.  
+- **mainly_applied_in**: 采用普通齿轮式变速机构的主要是本田车系。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1.  
+- **predominantly_adopted**: 目前绝大多数汽车自动变速器的齿轮变速机构都采用行星齿轮式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1.  
+- **has_component**: 行星齿轮式变速机构由行星齿轮机构和换档执行元件两部分组成，行星齿轮机构是其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1.  
+- **has_component**: 行星齿轮式变速机构由行星齿轮机构和换档执行元件两部分组成，换档执行元件是其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1.  
+- **has_function**: 行星齿轮机构指变速器内多组相互串联的行星齿轮排，作用是提供可供选择的各档传动比。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1.  
+- **has_component**: 换档执行元件指变速器内的离合器、制动器和单向离合器，离合器是其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1.  
+- **has_component**: 换档执行元件指变速器内的离合器、制动器和单向离合器，制动器是其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1.  
+- **has_component**: 换档执行元件指变速器内的离合器、制动器和单向离合器，单向离合器是其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1.  
+- **has_function**: 换档执行元件的作用是限制或约束行星齿轮机构中各元件的运动状态，借此改变传动比，最终达到升档与降档的目的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1.  
+- **consists_of**: 最简单的单排行星排由1个太阳轮、1个内齿圈、1个行星架以及支承在行星架上的3～4个行星齿轮组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e2.  
+- **count_depends_on**: 自动变速器中行星排的个数由该变速器所需档数的多少来决定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e2.  
+- **count_depends_on**: 行星齿轮的个数由自动变速器的设计负荷决定，个数越多所能承担的负荷越大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e2.  
+- **has_layout**: 行星齿轮机构中太阳轮、内齿圈与行星架三者有共同的固定轴线：太阳轮处在机构中心，内齿圈位于最外侧，行星齿轮支承在固定于行星架上的行星齿轮轴上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e3.  
+- **meshes_with**: 行星排中行星齿轮同时与太阳轮和内齿圈啮合，太阳轮是其啮合对象之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e3.  
+- **meshes_with**: 行星排中行星齿轮同时与太阳轮和内齿圈啮合，内齿圈是其啮合对象之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e3.  
+- **has_motion**: 工作时行星齿轮一方面绕行星齿轮轴自转，另一方面随行星架一起绕太阳轮公转；这种运动与太阳系中行星的运动相似，行星齿轮机构因此得名。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e3.  
+- **illustrated_in**: 图5-1为齿轮变速机构透视图（仅按图题登记，图形内容未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e4.  
+- **illustrated_in**: 图5-2为单个行星排结构图（仅按图题登记，图形内容未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e5.  
+- **has_basic_elements**: 行星排中太阳轮、内齿圈与行星架三者具有共同的固定轴线，它们被称为行星排的三个基本元件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e1.  
+- **excluded_from_basic_elements_because**: 行星排基本元件中不含行星齿轮：基本元件的确立条件是在换档执行元件限制或约束下能否实现不同传动比，而行星齿轮仅起传力与换向作用，并不改变传动比。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e1.  
+- **has_type**: 按排数不同，行星齿轮机构可分为单排与多排两种，单排为其中一种（图5-3）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e2.  
+- **has_type**: 按排数不同，行星齿轮机构可分为单排与多排两种，多排为其中一种（图5-4）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e2.  
+- **has_type**: 按太阳轮与内齿圈之间行星齿轮组数不同，行星齿轮机构可分为单级与双级两种，单级为其中一种（图5-5）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e2.  
+- **has_type**: 按太阳轮与内齿圈之间行星齿轮组数不同，行星齿轮机构可分为单级与双级两种，双级为其中一种（图5-6）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e2.  
+- **has_structure**: 单级行星齿轮机构在太阳轮与内齿圈之间只有一组行星齿轮，各行星齿轮同时与太阳轮、内齿圈啮合。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e3.  
+- **has_structure**: 双级行星齿轮机构在太阳轮与内齿圈之间设有两组互相啮合的行星齿轮：外面一组与内齿圈啮合，里面一组与太阳轮啮合。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e3.  
+- **has_advantage**: 行星齿轮机构作变速机构时多个行星齿轮同时传递动力，且常采用内啮合以充分利用内齿圈内部空间，故与普通齿轮变速机构相比，传递同样功率时尺寸和重量可大大减小，并可实现同向、同轴减速传动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e4.  
+- **has_advantage**: 行星齿轮机构采用常啮合传动，动力在传递过程中不中断，因而加速性好、工作更可靠。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e4.  
+- **has_schematic_convention**: 图5-3、图5-4、图5-5和图5-6的右侧部分是行星齿轮机构的示意画法；掌握示意画法后，可用简单线条在很短时间内说明整个变速器的内部结构和各档位动力传递原理。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e5.  
+- **illustrated_in**: 图5-3为单排行星齿轮机构图（仅按图题登记，图形内容未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e6.  
+- **illustrated_in**: 图5-4对应正文多排行星齿轮机构分类，其图题标注为双排行星齿轮机构（仅按图题登记，图形内容未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e6.  
+- **illustrated_in**: 图5-5为单级行星齿轮机构图（仅按图题登记，图形内容未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e7.  
+- **labelled_as**: 图5-5图注中编号1标注为太阳轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e7.  
+- **labelled_as**: 图5-5图注中编号2标注为行星齿轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e7.  
+- **labelled_as**: 图5-5图注中编号3标注为内齿圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e7.  
+- **labelled_as**: 图5-5图注中编号4标注为行星架。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e7.  
+- **illustrated_in**: 图5-6为双级行星齿轮机构图（仅按图题登记，图形内容未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e1.  
+- **labelled_as**: 图5-6图注中编号1标注为内齿圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e1.  
+- **labelled_as**: 图5-6图注中编号2标注为太阳轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e1.  
+- **labelled_as**: 图5-6图注中编号3标注为内行星齿轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e1.  
+- **labelled_as**: 图5-6图注中编号4标注为外行星齿轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e1.  
+- **labelled_as**: 图5-6图注中编号5标注为行星架。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e1.  
+- **can_provide**: 行星齿轮机构能够提供空档、倒档、直接档、超速档和减速档；其工作变化依靠换档执行元件限制或约束机构的不同元件、改变传动方向和传动比来实现。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e2.  
+- **externally_meshes_with**: 行星齿轮机构中太阳轮与行星齿轮之间为外啮合，外啮合的两齿轮旋转方向相反。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e3.  
+- **internally_meshes_with**: 行星齿轮机构中行星齿轮与内齿圈之间为内啮合，内啮合的两齿轮旋转方向相同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e3.  
+- **defines**: 单排单级行星齿轮机构三个基本元件间的齿数关系为 Z1<Z2<Z3 且 Z1+Z2=Z3；式中 Z1 为太阳轮齿数、Z2 为内齿圈齿数、Z3 为行星架虚拟齿数。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e4.  
+- **defines**: 单排单级行星齿轮机构中规定 α=Z2/Z1，显然 α>1。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e5.  
+- **defines**: 单排单级行星齿轮机构三个基本元件间的运动方程为 n1+αn2-(1+α)n3=0；式中 n1 为太阳轮转速、n2 为内齿圈转速、n3 为行星架转速。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e6.  
+- **has_degree_of_freedom**: 单排行星齿轮机构具有2个自由度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e7.  
+- **freedom_constrained_by**: 把单排行星齿轮机构自由度限制为1的方法之一：在三个基本元件中去掉输入元件和输出元件，将剩下的第三元件固定，例如变速器的高速档、低速档和倒档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e7.  
+- **freedom_constrained_by**: 把单排行星齿轮机构自由度限制为1的方法之二：使三个基本元件中任意两元件转速相同，则第三元件转速也与它们相同，例如变速器的直接档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e7.  
+- **freedom_constrained_by**: 把单排行星齿轮机构自由度限制为1的方法之三：输入元件、输出元件和固定元件都已确定，输出元件便以不可抗转矩转动，例如滑行时的发动机制动，即驱动轮动力可经变速器反传回发动机。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e7.  
+- **rotation_relation_with_carrier**: 在单级单排行星齿轮机构中，当太阳轮被固定时，行星轮与行星架的转向相同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e8, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e1.  
+- **rotation_relation_with_carrier**: 在单级单排行星齿轮机构中，当内齿圈被固定时，行星轮与行星架的转向相反。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e8, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e1.  
+- **has_scheme_count**: 单排单级行星齿轮机构中，三个基本元件的不同组合可得到6种方案，再加上直接档和空档共8种组合，即8种传动方案（见表5-1）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e2.  
+- **has_transmission_scheme**: 表5-1方案1：固定太阳轮，内齿圈为主动件、行星架为从动件，传动效果为减速，主从动件旋向相同。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e3.  
+- **has_transmission_scheme**: 表5-1方案2：固定太阳轮，行星架为主动件、内齿圈为从动件，传动效果为增速，主从动件旋向相同。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e3.  
+- **has_transmission_scheme**: 表5-1方案3：固定内齿圈，太阳轮为主动件、行星架为从动件，传动效果为减速，主从动件旋向相同。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e3.  
+- **has_transmission_scheme**: 表5-1方案4：固定内齿圈，行星架为主动件、太阳轮为从动件，传动效果为增速，主从动件旋向相同。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e3.  
+- **has_transmission_scheme**: 表5-1方案5：固定行星架，太阳轮为主动件、内齿圈为从动件，传动效果为减速，主从动件旋向相反。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e3.  
+- **has_transmission_scheme**: 表5-1方案6：固定行星架，内齿圈为主动件、太阳轮为从动件，传动效果为增速，主从动件旋向相反。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e3.  
+- **has_transmission_scheme**: 表5-1方案7：任意两个元件连成一体即为直接档，传动效果为同速，旋向相同。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e3.  
+- **has_transmission_scheme**: 表5-1方案8：既无任一元件被固定、又无任二元件连成一体时为空档，不传递动力。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e3.  
+- **defines**: 单排双级行星齿轮机构三个基本元件间的齿数关系为 Z3=Z2-Z1；式中 Z1 为太阳轮齿数、Z2 为内齿圈齿数、Z3 为行星架虚拟齿数。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e4.  
+- **defines**: 单排双级行星齿轮机构中同样规定 α=Z2/Z1，显然 α>1。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e5.  
+- **defines**: 单排双级行星齿轮机构三个基本元件间的运动方程为 n1-αn2-(1-α)n3=0；式中 n1 为太阳轮转速、n2 为内齿圈转速、n3 为行星架转速。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e6.  
+- **has_transmission_scheme**: 表5-2第1行：固定太阳轮，行星架为主动件、内齿圈为从动件，传动效果为减速，主从动件旋向相同。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e7.  
+- **has_transmission_scheme**: 表5-2第2行：固定太阳轮，内齿圈为主动件、行星架为从动件，传动效果为增速，主从动件旋向相同。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e7.  
+- **has_transmission_scheme**: 表5-2第3行：固定内齿圈，行星架为主动件、太阳轮为从动件，传动效果不确定，主从动件旋向相反。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e7.  
+- **has_transmission_scheme**: 表5-2第4行：固定内齿圈，太阳轮为主动件、行星架为从动件，传动效果不确定，主从动件旋向相反。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e7.  
+- **has_transmission_scheme**: 表5-2第5行：固定行星架，内齿圈为主动件、太阳轮为从动件，传动效果为增速，主从动件旋向相同。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e7.  
+- **has_transmission_scheme**: 表5-2第6行：固定行星架，太阳轮为主动件、内齿圈为从动件，传动效果为减速，主从动件旋向相同。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e7.  
+- **practically_composed_of**: 仅靠单排行星齿轮机构无法满足汽车不同运行工况对传动比的要求，汽车自动变速器所用的行星齿轮机构通常由2～4个单排行星齿轮机构组成，具有2个以上自由度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e8.  
+- **gear_formation_principle**: 为使多排行星齿轮机构具有确定的传动比，需要对其某些基本元件的运动加以限制或约束，使机构只剩1个自由度；被约束的基本元件及约束方式不同时传动比随之不同，从而形成不同的档位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e8.  
+- **has_gear_config**: 汽车自动变速器的行星齿轮机构通常能形成4～9个传动比各不相同的前进档，以及1个或2个传动比的倒档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e8.  

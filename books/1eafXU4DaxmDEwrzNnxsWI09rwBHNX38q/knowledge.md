@@ -1896,3 +1896,129 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e4.  
 - **labelled_as**: 图18-10解放CA1091型汽车双级主减速器图中，编号17对应后盖。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e4.  
+- **axial_position_adjusted_by**: 调整垫片7位于轴承座10与主减速器壳12之间：增加该垫片厚度，第一级主动锥齿轮11沿轴向离开从动锥齿轮；反之则靠近。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p120:e1.  
+- **lateral_position_adjusted_by**: 把左轴承盖4处的调整垫片6减薄，并将卸下的垫片全部加到右轴承盖15处，从动锥齿轮16便右移；反之则左移。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p120:e1.  
+- **preload_requirement**: 若两组垫片6和13总厚度的减量与增量不相等，会把已调整好的中间轴轴承预紧度破坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p120:e1.  
+- **applied_when**: 在重型载货车、越野汽车或大型客车上需要较大主传动比与较大离地间隙时，常把双级主减速器的第二级减速齿轮机构做成相同的两套，分装在两侧驱动车轮的近旁，该部分称为轮边减速器；其第一级即主减速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p120:e1.  
+- **has_transmission_ratio**: 轮边减速器为行星齿轮机构：齿圈6与半轴套管1固连，半轴2的动力经太阳轮3、行星齿轮4、行星齿轮轴5和行星架7传给车轮；其传动比i02=1+z2/z1（z2为齿圈齿数，z1为太阳轮齿数），总传动比i0=i01·i02=(41/11)×(1+z2/z1)=3.727×5=18.64。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p120:e1.  
+- **has_structure**: 双速主减速器由一对圆锥齿轮与一个行星齿轮机构组成：齿圈8与从动锥齿轮7连成一体，行星架9和差速器6的壳体刚性连接；动力经锥齿轮副、行星齿轮机构传给差速器，最后由半轴送往驱动车轮；左半轴2上滑套有接合套1，接合套上有短齿接合齿圈A与长齿接合齿圈D（即太阳轮）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p120:e1.  
+- **high_gear_behavior**: 高速挡时拨叉3使接合套1保持左方位置：短齿接合齿圈A与主减速器壳上固定的接合齿圈B脱开，长齿接合齿圈D同时与行星齿轮4及行星架9的齿圈C啮合，行星齿轮因而不能自转，行星齿轮机构不起减速作用，减速器壳体与从动锥齿轮7同速运转；高速挡的主传动比就是从动锥齿轮与主动锥齿轮的齿数比i01。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p120:e1.  
+- **low_gear_behavior**: 需要较大驱动力时，驾驶员通过气压或电动操纵系统转动拨叉3，把接合套1推向右方：短齿接合齿圈A与齿圈B接合，接合套随与主减速器壳连成一体；长齿接合齿圈D与行星架9的齿圈C分离、只与行星齿轮4啮合，太阳轮被固定；与从动锥齿轮7连成一体的齿圈8是主动件，与差速器壳连成一体的行星架9是从动件，行星齿轮机构起减速作用；整个主减速器的主传动比为锥齿轮副传动比i01与行星齿轮机构传动比i02的乘积，即i0=i01·i02。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p121:e1.  
+- **has_function**: 差速器使同一驱动桥左右两侧车轮（或两根驱动桥）之间能以不同角速度旋转并传递转矩；实现轮间差速作用的称轮间差速器，实现桥间差速作用的称桥间（轴间）差速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p121:e1.  
+- **has_function**: 轮间差速器的功用是：汽车转弯行驶或在不平路面行驶时，使左、右驱动车轮以不同转速滚动，保证两侧驱动车轮作纯滚动运动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p121:e1.  
+- **needed_because**: 汽车转弯时，内、外两侧车轮中心在相同时间内移过的曲线距离不同，外侧车轮移过的距离大于内侧车轮；若把两车轮固定在同一根刚性转轴上使角速度相等，则至少有一个车轮无法作纯滚动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p121:e1.  
+- **needed_because**: 即便路面非常平直，轮胎的制造尺寸误差、磨损程度、承受载荷与充气压力的差异也使各轮胎滚动半径不可能相等；因此只要各车轮角速度相等，车轮相对路面的滑动就必然存在。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p121:e1.  
+- **installed_because**: 车轮滑动会加速轮胎磨损、增加动力消耗，还可能使转向与制动性能恶化；因此正常行驶时应让车轮尽量不滑动，驱动车轮或驱动桥之间必须安装差速机构。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p121:e1.  
+- **classified_as**: 按用途差速器分为轮间差速器和轴间差速器；按防滑功能则分为普通齿轮式差速器与防滑差速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p121:e1.  
+- **classified_as**: 普通齿轮式差速器分圆锥齿轮式与圆柱齿轮式两种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p121:e1.  
+- **classified_as**: 防滑差速器（LSD）按限滑转矩的控制因素可分为转矩感应式、转速感应式与主动控制式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p121:e1.  
+- **has_structure**: 对称式锥齿轮轮间差速器的左壳1与右壳5用螺栓紧固成差速器壳；主减速器从动齿轮以铆钉或螺栓固定在左壳1凸缘上；十字形行星齿轮轴7的四个轴颈嵌入壳体两半端面凹槽围成的孔中，剖分面穿过各轴颈中心线；每个轴颈上松套一个直齿圆锥行星齿轮4，均与两个直齿圆锥半轴齿轮3相啮合；半轴齿轮的轴颈支承于壳体左右座孔，通过花键连接半轴。转矩从主减速器从动齿轮依次经差速器壳、十字轴7、行星齿轮4与半轴齿轮3传至半轴，再输出给驱动车轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p121:e1, book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p122:e1.  
+- **motion_behavior**: 两侧车轮以相同转速转动时，行星齿轮只绕半轴轴线公转；两侧车轮阻力不同时，行星齿轮在公转的同时还绕自身轴线自转，于是两半轴齿轮带动两侧车轮以不同转速转动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p122:e1.  
+- **has_feature**: 行星齿轮背面与差速器壳对应位置的内表面都做成球面，可使行星齿轮对正中心，从而与两个半轴齿轮正确啮合。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p122:e1.  
+- **installed_to**: 行星齿轮与半轴齿轮为锥齿轮传动，传递转矩时沿两者轴线产生很大轴向力，且齿轮与差速器壳之间存在相对运动；为减小磨损，半轴齿轮与差速器壳之间装垫片2，行星齿轮与差速器壳之间装垫片6；行驶一定里程垫片磨损后可更换，能提高差速器寿命；垫片一般由铜或聚甲醛塑料制成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p122:e1.  
+- **lubricated_by**: 差速器利用主减速器壳体内的润滑油润滑，壳体上开有窗口让润滑油进出；十字轴轴颈上铣有一段平面用于存油，有的还在行星齿轮齿间钻油孔，以保证行星齿轮与十字轴轴颈间润滑良好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p122:e1.  
+- **has_variant**: 多数轿车、微型车以及部分轻型载货汽车的车桥上，因主减速器输出转矩不大，只需两个行星齿轮，行星齿轮轴因此是一根直销轴；差速器壳不再分成左右两半而做成整体式，前后两侧开有大窗孔，方便拆装行星齿轮与半轴齿轮；桑塔纳轿车差速器就是这种结构。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p122:e1.  
+- **model_setup**: 对称式锥齿轮差速器属于行星齿轮机构：差速器壳3与行星齿轮轴5连成一体构成行星架，并和主减速器从动锥齿轮6固连，故为主动件，角速度记为ω0；半轴齿轮1、2为从动件，角速度分别记为ω1、ω2；A、B是行星齿轮4与两半轴齿轮的啮合点，C是行星齿轮中心，A、B、C三点到差速器旋转轴线的距离都为r。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p122:e1, book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p123:e1.  
+- **derived_from**: 行星齿轮只随行星架绕差速器轴线公转时，同一半径上A、B、C三点圆周速度相等，均为ω0·r，故ω1=ω2=ω0，差速器不起差速作用；行星齿轮在公转同时以角速度ω4绕自身轴自转时，啮合点A的圆周速度vA=ω1·r=ω0·r+ω4·r4，啮合点B的圆周速度vB=ω2·r=ω0·r−ω4·r4，两式相加得ω1+ω2=2ω0。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p123:e1.  
+- **has_expression**: 对称式锥齿轮差速器的运动特性方程式：n1+n2=2n0（n1、n2为两半轴齿轮转速，n0为差速器壳转速），即两半轴齿轮转速之和等于差速器壳转速的两倍，与行星齿轮转速无关。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p123:e3.  
+- **describes**: 设主减速器传到差速器壳的转矩为M0，它经行星齿轮轴与行星齿轮传给两半轴齿轮，两半轴齿轮所得转矩分别为M1、M2。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p123:e1.  
+- **no_differential_case**: 行星齿轮不自转（nT=0）时，其内孔与背面受到的总摩擦转矩MT=0，行星齿轮相当于等臂杠杆，均衡拨动两半轴齿轮，差速器便把转矩M0平均分给两半轴齿轮，即M1=M2=M0/2。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p123:e1.  
+- **differential_case**: 行星齿轮按图18-16所示nT方向自转（n1>n2）时，其所受摩擦转矩MT与nT方向相反，于是行星齿轮对半轴齿轮1、2分别附加大小相等、方向相反的圆周力F1、F2，使转速快的半轴齿轮转矩M1减小、转速慢的半轴齿轮转矩M2增加，减小值与增加值相等，都等于MT/2，即M1=(M0−MT)/2、M2=(M0+MT)/2。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p123:e1.  
+- **approximation**: 目前广泛使用的对称式行星齿轮差速器MT很小，可近似认为任何时候都有M1=M2=M0/2，即无论是否起差速作用转矩都等量分配；这有利于汽车在良好路面行驶，但会严重影响不良路面上的通过能力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p123:e1.  
+- **defined_as**: 锁紧系数K等于内摩擦转矩MT与差速器传递转矩M0之比，即K=MT/M0；它是表征防滑差速器防滑能力的参数，数值一般在0~1之间。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p123:e4.  
+- **has_structure**: 强制锁止式差速器是在普通行星锥齿轮差速器上加装差速锁而成；图18-17为奔驰2026A型汽车的强制锁止式差速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p124:e1.  
+- **has_structure**: 牙嵌式接合器中，固定接合套24以花键连接差速器壳23左端，由弹性挡圈25作轴向限位；滑动接合套26以花键连接半轴27并可轴向滑动；操纵机构的拨叉8装在拨叉轴7上、可沿导向轴10轴向滑动，拨叉的叉形部分插入滑动接合套环槽。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p124:e1.  
+- **locking_operation**: 良好路面不需要锁止时，固定接合套24与滑动接合套26不嵌合（分离状态），差速器即普通行星锥齿轮差速器；需要锁止时，压缩空气从进气管接头1充入气动活塞缸左腔，推活塞2右移，再经调整螺钉4与拨叉轴7带动拨叉8、压缩弹簧9右移，使滑动接合套26右移与固定接合套嵌合，左半轴27便与差速器壳23连成整体，左右两半轴连成一体转动，差速器被锁止、不起差速作用，转矩可全部分配给良好路面上的车轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p124:e1.  
+- **unlocking_operation**: 解除锁止时，通过操纵机构放掉气缸内的压缩空气，拨叉8与滑动接合套26在复位弹簧9作用下向左移回，接合器分离，差速器恢复差速作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p124:e1.  
+- **has_property**: 强制锁止式差速器结构简单、易于制造，但操纵不便，一般需在停车时进行操纵。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p124:e1.  
+- **has_purpose**: 防滑差速器用于提高汽车在不良路面的通过能力：当一个驱动轮发生滑转时，让大部分乃至全部转矩传给不滑转的驱动轮，充分利用这一侧车轮的附着力产生足够驱动力，使汽车得以继续行驶。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p124:e1.  
+- **classified_as**: 自锁式差速器包括摩擦片式、滑块凸轮式等多种结构形式；其中摩擦片式自锁差速器在转矩感应式防滑差速器中应用最广泛。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p124:e1.  
+- **has_structure**: 摩擦片式自锁差速器中，每个半轴齿轮背面与差速器壳1之间布置摩擦片组2；十字轴由两根相互垂直的行星齿轮轴组成，其端部切有凸V形斜面6，差速器壳孔上对应有凹V形斜面，两根轴的V形斜面反向安装；每个半轴齿轮背面还装有推力压盘3。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p124:e1.  
+- **has_structure**: 主、从动摩擦片组2由弹簧钢片7以及间隔排列的主动摩擦片8、从动摩擦片9构成；摩擦片两面开有许多油槽，用于增大摩擦、减小噪声和改善润滑；推力压盘用内花键与半轴相连，轴颈处以花键连接从动摩擦片；主动摩擦片以花键与差速器壳1的内键槽配合；推力压盘与各摩擦片均可作微小轴向移动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p125:e1.  
+- **straight_line_behavior**: 汽车直线行驶、两半轴无转速差时，转矩平均分配；差速器壳经斜面压紧行星齿轮轴两端，斜面产生的轴向力使两根行星齿轮轴分别向外轻微移动，再经行星齿轮把推力压盘压向摩擦片；此时转矩分两路传到半轴：一路由差速器壳经行星齿轮轴、行星齿轮、半轴齿轮传递大部分转矩，另一路由差速器壳经主、从动摩擦片和推力压盘传递。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p125:e1.  
+- **differential_behavior**: 汽车转弯或一侧车轮滑转时，行星齿轮自转、起差速作用，左右半轴齿轮转速不等；在转速差与轴向力作用下，主、从动摩擦片边滑转边产生摩擦力矩，其大小与差速器传递的转矩及摩擦片数量成正比，方向与快转半轴转向相反、与慢转半轴转向相同；较大的内摩擦力矩使慢转半轴传递的转矩明显增加。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p125:e1.  
+- **has_property**: 摩擦片式差速器结构简单、工作平稳，锁紧系数K可达0.6~0.7甚至更高，常用于轿车和轻型汽车上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p125:e1.  
+- **working_principle**: 托森式差速器是一种新型中央轴间差速器，在四轮驱动轿车上应用日益广泛；它借助蜗轮蜗杆传动不可逆的原理及齿面高摩擦条件，按差速器内部差动转矩（内摩擦力矩）大小自动锁死或松开：差动转矩小时起差速作用，过大时自动锁死，能有效提高汽车通过性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p125:e1.  
+- **applied_in**: 奥迪80型和奥迪90型全轮驱动轿车采用托森差速器（图18-19）：发动机转矩经输入轴1进入变速器，经相应挡位变速后由空心轴（输出轴）6送入托森差速器3的外壳；经差速作用后，一部分转矩由差速器齿轮轴8传往前桥，另一部分经驱动轴凸缘盘4传往后桥，实现前、后轴同时驱动及前、后轴转矩的自动调节。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p125:e1.  
+- **shows**: 图18-11为汽车轮边减速器结构示意；图中：1半轴套管、2半轴、3太阳轮、4行星齿轮、5行星齿轮轴、6齿圈、7行星架。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p120:e2.  
+- **shows**: 图18-12为行星齿轮式双速主减速器结构示意，包含（a）高速挡单级传动与（b）低速挡双级传动两种状态；图中零件：1接合套、2半轴、3拨叉、4行星齿轮、5主动锥齿轮、6差速器、7从动锥齿轮、8齿圈、9行星架；A、B、C、D为接合齿圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p120:e3.  
+- **shows**: 图18-13为汽车转向时驱动轮运动示意，用于说明转弯行驶时内、外侧车轮移过距离不同（外侧大于内侧）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p121:e2.  
+- **shows**: 图18-14为对称式锥齿轮轮间差速器零件分解图；图中：1差速器左壳、2半轴齿轮推力垫片、3半轴齿轮、4行星齿轮、5差速器右壳、6行星齿轮球面垫片、7行星齿轮轴（十字轴）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p122:e2.  
+- **shows**: 图18-15为差速器工作原理示意，含（a）差速器机构简图、（b）不起差速作用、（c）起差速作用三种状态；图中：1、2为半轴齿轮，3为差速器壳，4为行星齿轮，5为行星齿轮轴，6为从动锥齿轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p122:e3.  
+- **shows**: 图18-16为差速器转矩分配示意；图中：1、2为半轴齿轮，3为行星齿轮轴，4为行星齿轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p123:e2.  
+- **shows**: 图18-17为奔驰2026A型汽车强制锁止式差速器；图中：1进气管接头、2带密封圈的活塞、3差速锁指示灯开关、4调整螺钉及其锁紧螺母、5缸盖、6缸体、7拨叉轴、8拨叉、9弹簧、10导向轴、11传动凸缘、12调整隔圈、13主减速器主动锥齿轮轴、14调整垫片、15主减速器壳、16桥壳、17与27为半轴、18带挡油盘的调整垫片、19与23为差速器壳、20推力垫片、21半轴齿轮、22主减速器从动锥齿轮、24固定接合套、25弹性挡圈、26滑动接合套。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p124:e2.  
+- **shows**: 图18-18为摩擦片式防滑差速器，分（a）结构剖面图与（b）摩擦片组两部分；图中：1差速器壳、2主从动摩擦片组、3推力压盘、4十字轴、5行星齿轮、6V形斜面、7弹簧钢片、8主动摩擦片、9从动摩擦片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p124:e3.  
+- **shows**: 图18-19为奥迪全轮驱动轿车变速器和托森差速器；图中：1输入轴、2三、四挡传动齿轮副、3托森差速器、4驱动轴凸缘盘、5五挡和倒挡传动齿轮副、6空心轴、7一、二挡传动齿轮副、8差速器齿轮轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p125:e2.  
+- **is_a**: 轮边减速器为一行星齿轮机构。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p120:e1.  
+- **consists_of**: 双速主减速器由一对圆锥齿轮和一个行星齿轮机构组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p120:e1.  
+- **consists_of**: 对称式锥齿轮轮间差速器包含差速器壳（左壳1与右壳5）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p121:e1.  
+- **consists_of**: 对称式锥齿轮轮间差速器包含十字形的行星齿轮轴（十字轴）7。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p121:e1.  
+- **consists_of**: 对称式锥齿轮轮间差速器包含直齿圆锥行星齿轮4（每个轴颈一个）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p121:e1.  
+- **consists_of**: 对称式锥齿轮轮间差速器包含两个直齿圆锥半轴齿轮3。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p121:e1.  
+- **has_part**: 强制锁止式差速器在普通行星锥齿轮差速器上设计了差速锁。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p124:e1.  
+- **consists_of**: 差速锁由牙嵌式接合器及操纵机构两大部分组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p124:e1.  
+- **is_a**: 摩擦片式自锁差速器是自锁式差速器的一种结构形式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p124:e1.  
+- **uses**: 托森式差速器利用蜗轮蜗杆传动的不可逆性原理和齿面高摩擦条件实现自动锁死或松开。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p125:e1.  

@@ -35,7 +35,7 @@
     {
       "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
       "@type": "auto:KnowledgeGraph",
-      "canonicalJson": "{\"book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"coverage_summary\":{\"assets_processed\":35,\"assets_total\":35,\"pages_blocked\":362,\"pages_processed\":42,\"pages_total\":404,\"sections_closed\":5,\"sections_total\":5},\"generation_receipt\":{\"chapters\":[\"c03s2t4\",\"c03s1\",\"c03s4\",\"c03s5e\",\"m04\"],\"extractors\":[\"glm-flash-free\",\"glm-flash-user\",\"main-session (GLM-5.4)\"],\"generated_utc\":\"2026-11-30T01:56:09+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"ae8b6048e6b8b7a2adc001bc0fca19826e895c4f74f8a26d9cf616b1b6ed1f69\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":5,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":71,\"id\":\"c03s2t4\",\"label\":\"模块三 课题二 液力变矩器、课题三 综合式液力变矩器（工作特性）+ 课题四 带锁止离合器的综合式液力变矩器首页（pdf 60-71）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":60},{\"end_pdf_page\":59,\"id\":\"c03s1\",\"label\":\"模块三 液力变矩器：模块导言（功能、发展历史）+ 课题一 液力耦合器（结构、工作原理、工作过程、液体流动、工作特性）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":54},{\"end_pdf_page\":79,\"id\":\"c03s4\",\"label\":\"模块三 课题四 带锁止离合器的综合式液力变矩器（结构、操作、锁止条件，pdf 72 至 75 上半）+ 课题五 液力变矩器的检修（基本检查、常见故障诊断，pdf 75-79，未完）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":72},{\"end_pdf_page\":83,\"id\":\"c03s5e\",\"label\":\"模块三 课题五（续）常见故障诊断与分析：不能进入锁止工况的原因分析与液控油路说明、锁止力矩不足（pdf 80-81 上半）；回顾与总结（pdf 81-82）与思考与练习（pdf 82-83）仅登记\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":80},{\"end_pdf_page\":91,\"id\":\"m04\",\"label\":\"模块四 自动变速器油泵：油泵的形式（内啮合齿轮泵、转子泵、定量叶片泵、变量叶片泵；图4-1~4-13）、使用注意事项、油泵的检修（图4-15~4-19，表4-1）——模块四正文完整\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":84}],\"source\":{\"drive_file_id\":\"1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"edition\":null,\"isbn\":null,\"pdf_page_count\":404,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"ae8b6048e6b8b7a2adc001bc0fca19826e895c4f74f8a26d9cf616b1b6ed1f69\",\"title\":\"汽车自动变速器精品学习教程\"}}",
+      "canonicalJson": "{\"book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"coverage_summary\":{\"assets_processed\":51,\"assets_total\":57,\"pages_blocked\":356,\"pages_processed\":48,\"pages_total\":404,\"sections_closed\":6,\"sections_total\":6},\"generation_receipt\":{\"chapters\":[\"c03s2t4\",\"c03s1\",\"c03s4\",\"c03s5e\",\"m04\",\"m05\"],\"extractors\":[\"glm-flash-free\",\"glm-flash-user\",\"main-session (GLM-5.4)\"],\"generated_utc\":\"2026-11-30T12:07:11+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"ae8b6048e6b8b7a2adc001bc0fca19826e895c4f74f8a26d9cf616b1b6ed1f69\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":6,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":71,\"id\":\"c03s2t4\",\"label\":\"模块三 课题二 液力变矩器、课题三 综合式液力变矩器（工作特性）+ 课题四 带锁止离合器的综合式液力变矩器首页（pdf 60-71）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":60},{\"end_pdf_page\":59,\"id\":\"c03s1\",\"label\":\"模块三 液力变矩器：模块导言（功能、发展历史）+ 课题一 液力耦合器（结构、工作原理、工作过程、液体流动、工作特性）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":54},{\"end_pdf_page\":79,\"id\":\"c03s4\",\"label\":\"模块三 课题四 带锁止离合器的综合式液力变矩器（结构、操作、锁止条件，pdf 72 至 75 上半）+ 课题五 液力变矩器的检修（基本检查、常见故障诊断，pdf 75-79，未完）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":72},{\"end_pdf_page\":83,\"id\":\"c03s5e\",\"label\":\"模块三 课题五（续）常见故障诊断与分析：不能进入锁止工况的原因分析与液控油路说明、锁止力矩不足（pdf 80-81 上半）；回顾与总结（pdf 81-82）与思考与练习（pdf 82-83）仅登记\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":80},{\"end_pdf_page\":91,\"id\":\"m04\",\"label\":\"模块四 自动变速器油泵：油泵的形式（内啮合齿轮泵、转子泵、定量叶片泵、变量叶片泵；图4-1~4-13）、使用注意事项、油泵的检修（图4-15~4-19，表4-1）——模块四正文完整\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":84},{\"end_pdf_page\":97,\"id\":\"m05\",\"label\":\"模块五 齿轮变速机构：模块引言 + 课题一 行星齿轮机构（结构、类型、运动规律、实际应用；表5-1/5-2 经源 PDF 词坐标重建；图5-1~5-6）——pdf 92 为模块四思考与练习，仅登记\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":92}],\"source\":{\"drive_file_id\":\"1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"edition\":null,\"isbn\":null,\"pdf_page_count\":404,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"ae8b6048e6b8b7a2adc001bc0fca19826e895c4f74f8a26d9cf616b1b6ed1f69\",\"title\":\"汽车自动变速器精品学习教程\"}}",
       "ontologyVersion": "automotive-books-kg-ontology-1.0",
       "reviewStatus": "GENERATED_REVIEW_PENDING",
       "schemaVersion": "1.0.0"
@@ -1171,6 +1171,336 @@
       "domain": "",
       "kind": "component",
       "label": "涡轮"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0601",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0601\",\"kind\":\"Component\",\"label\":\"液力变矩器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "液力变矩器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0602",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0602\",\"kind\":\"System\",\"label\":\"齿轮变速机构\"}",
+      "domain": "",
+      "kind": "System",
+      "label": "齿轮变速机构"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0603",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0603\",\"kind\":\"System\",\"label\":\"液力式自动变速器\"}",
+      "domain": "",
+      "kind": "System",
+      "label": "液力式自动变速器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0604",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0604\",\"kind\":\"System\",\"label\":\"普通齿轮式变速机构\"}",
+      "domain": "",
+      "kind": "System",
+      "label": "普通齿轮式变速机构"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0605",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0605\",\"kind\":\"System\",\"label\":\"行星齿轮式变速机构\"}",
+      "domain": "",
+      "kind": "System",
+      "label": "行星齿轮式变速机构"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606\",\"kind\":\"System\",\"label\":\"行星齿轮机构\"}",
+      "domain": "",
+      "kind": "System",
+      "label": "行星齿轮机构"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0607",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0607\",\"kind\":\"Component\",\"label\":\"换档执行元件\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "换档执行元件"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0608",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0608\",\"kind\":\"Component\",\"label\":\"离合器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "离合器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0609",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0609\",\"kind\":\"Component\",\"label\":\"制动器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "制动器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0610",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0610\",\"kind\":\"Component\",\"label\":\"单向离合器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "单向离合器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0611",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0611\",\"kind\":\"Component\",\"label\":\"行星排\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "行星排"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0612",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0612\",\"kind\":\"Component\",\"label\":\"太阳轮\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "太阳轮"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0613",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0613\",\"kind\":\"Component\",\"label\":\"内齿圈\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "内齿圈"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0614",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0614\",\"kind\":\"Component\",\"label\":\"行星架\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "行星架"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615\",\"kind\":\"Component\",\"label\":\"行星齿轮\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "行星齿轮"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0616",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0616\",\"kind\":\"Component\",\"label\":\"单排行星齿轮机构\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "单排行星齿轮机构"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0617",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0617\",\"kind\":\"Component\",\"label\":\"多排行星齿轮机构\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "多排行星齿轮机构"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0618",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0618\",\"kind\":\"Component\",\"label\":\"单级行星齿轮机构\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "单级行星齿轮机构"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0619",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0619\",\"kind\":\"Component\",\"label\":\"双级行星齿轮机构\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "双级行星齿轮机构"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0620",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0620\",\"kind\":\"Concept\",\"label\":\"P位\"}",
+      "domain": "",
+      "kind": "Concept",
+      "label": "P位"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0621",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0621\",\"kind\":\"Formula\",\"label\":\"单排单级行星齿轮机构齿数关系\"}",
+      "domain": "",
+      "kind": "Formula",
+      "label": "单排单级行星齿轮机构齿数关系"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0622",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0622\",\"kind\":\"Parameter\",\"label\":\"传动比系数α\"}",
+      "domain": "",
+      "kind": "Parameter",
+      "label": "传动比系数α"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0623",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0623\",\"kind\":\"Formula\",\"label\":\"单排单级行星齿轮机构运动方程\"}",
+      "domain": "",
+      "kind": "Formula",
+      "label": "单排单级行星齿轮机构运动方程"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0624",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0624\",\"kind\":\"Formula\",\"label\":\"单排双级行星齿轮机构齿数关系\"}",
+      "domain": "",
+      "kind": "Formula",
+      "label": "单排双级行星齿轮机构齿数关系"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0625",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0625\",\"kind\":\"Formula\",\"label\":\"单排双级行星齿轮机构运动方程\"}",
+      "domain": "",
+      "kind": "Formula",
+      "label": "单排双级行星齿轮机构运动方程"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0626",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0626\",\"kind\":\"Document\",\"label\":\"图5-1 齿轮变速机构透视图\"}",
+      "domain": "",
+      "kind": "Document",
+      "label": "图5-1 齿轮变速机构透视图"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0627",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0627\",\"kind\":\"Document\",\"label\":\"图5-2 单个行星排结构图\"}",
+      "domain": "",
+      "kind": "Document",
+      "label": "图5-2 单个行星排结构图"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0628",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0628\",\"kind\":\"Document\",\"label\":\"图5-3 单排行星齿轮机构\"}",
+      "domain": "",
+      "kind": "Document",
+      "label": "图5-3 单排行星齿轮机构"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0629",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0629\",\"kind\":\"Document\",\"label\":\"图5-4 双排行星齿轮机构\"}",
+      "domain": "",
+      "kind": "Document",
+      "label": "图5-4 双排行星齿轮机构"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0630",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0630\",\"kind\":\"Document\",\"label\":\"图5-5 单级行星齿轮机构\"}",
+      "domain": "",
+      "kind": "Document",
+      "label": "图5-5 单级行星齿轮机构"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0631",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0631\",\"kind\":\"Document\",\"label\":\"图5-6 双级行星齿轮机构\"}",
+      "domain": "",
+      "kind": "Document",
+      "label": "图5-6 双级行星齿轮机构"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0632",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0632\",\"kind\":\"Component\",\"label\":\"单排单级行星齿轮机构\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "单排单级行星齿轮机构"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0633",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0633\",\"kind\":\"Component\",\"label\":\"单排双级行星齿轮机构\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "单排双级行星齿轮机构"
     },
     {
       "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k07",
@@ -14197,6 +14527,2000 @@
       "value": "组装第 6 步：检查油泵的运转性能——把组装后的油泵插入变矩器中并转动油泵，油泵齿轮的转动应平顺、无异响。"
     },
     {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0001",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0001\",\"object_id\":null,\"predicate\":\"has_limit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"液力变矩器虽可在一定范围内无级改变转矩比和传动比，但其增矩作用只有2～4倍，难以很好地满足汽车的使用要求。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0601\",\"unknowns\":\"\",\"value\":\"增矩作用仅2～4倍\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_limit",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "液力变矩器虽可在一定范围内无级改变转矩比和传动比，但其增矩作用只有2～4倍，难以很好地满足汽车的使用要求。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0601",
+      "unknowns": "",
+      "value": "增矩作用仅2～4倍"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0002",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0002\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0601\",\"predicate\":\"has_component\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"汽车上广泛采用的液力式自动变速器由液力变矩器与齿轮变速机构两部分组成，液力变矩器是其中之一。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0603\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0601",
+      "predicate": "has_component",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "汽车上广泛采用的液力式自动变速器由液力变矩器与齿轮变速机构两部分组成，液力变矩器是其中之一。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0603",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0003",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0003\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0602\",\"predicate\":\"has_component\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"汽车上广泛采用的液力式自动变速器由液力变矩器与齿轮变速机构两部分组成，齿轮变速机构是其中之一。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0603\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0602",
+      "predicate": "has_component",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "汽车上广泛采用的液力式自动变速器由液力变矩器与齿轮变速机构两部分组成，齿轮变速机构是其中之一。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0603",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0004",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0004\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"在自动变速器中，液力变矩器的作用是让汽车起步更平稳，并在换档过程中减缓传动系统受到的冲击载荷。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0601\",\"unknowns\":\"\",\"value\":\"使起步平稳；换档时减缓传动系统冲击载荷\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "在自动变速器中，液力变矩器的作用是让汽车起步更平稳，并在换档过程中减缓传动系统受到的冲击载荷。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0601",
+      "unknowns": "",
+      "value": "使起步平稳；换档时减缓传动系统冲击载荷"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0005",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0005\",\"object_id\":null,\"predicate\":\"has_capability\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"汽车在使用过程中主要依靠齿轮变速机构完成变速，它可以把转矩再增大2～4倍。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0602\",\"unknowns\":\"\",\"value\":\"转矩再增大2～4倍\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_capability",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "汽车在使用过程中主要依靠齿轮变速机构完成变速，它可以把转矩再增大2～4倍。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0602",
+      "unknowns": "",
+      "value": "转矩再增大2～4倍"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0006",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e2\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0006\",\"object_id\":null,\"predicate\":\"has_gear_config\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"自动变速器的齿轮变速机构设有空档、4～9个传动比各不相同的前进档以及倒档。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0602\",\"unknowns\":\"\",\"value\":\"空档；4～9个不同传动比的前进档；倒档\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_gear_config",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "自动变速器的齿轮变速机构设有空档、4～9个传动比各不相同的前进档以及倒档。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0602",
+      "unknowns": "",
+      "value": "空档；4～9个不同传动比的前进档；倒档"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0007",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e2\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0007\",\"object_id\":null,\"predicate\":\"has_purpose\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"手动变速器没有P位，但其齿轮不在空档位置时，即使不用驻车制动器车辆也不溜车；自动变速器设置P位正是为了模拟这一功能。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0620\",\"unknowns\":\"\",\"value\":\"模拟手动变速器齿轮不在空档时车辆不溜车的功能\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_purpose",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "手动变速器没有P位，但其齿轮不在空档位置时，即使不用驻车制动器车辆也不溜车；自动变速器设置P位正是为了模拟这一功能。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0620",
+      "unknowns": "",
+      "value": "模拟手动变速器齿轮不在空档时车辆不溜车的功能"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0008",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e3\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0008\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0604\",\"predicate\":\"has_type\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"自动变速器中的齿轮变速机构分为普通齿轮式和行星齿轮式两类，普通齿轮式为其中一类。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0602\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0604",
+      "predicate": "has_type",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "自动变速器中的齿轮变速机构分为普通齿轮式和行星齿轮式两类，普通齿轮式为其中一类。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0602",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0009",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e3\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0009\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0605\",\"predicate\":\"has_type\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"自动变速器中的齿轮变速机构分为普通齿轮式和行星齿轮式两类，行星齿轮式为其中一类。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0602\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0605",
+      "predicate": "has_type",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "自动变速器中的齿轮变速机构分为普通齿轮式和行星齿轮式两类，行星齿轮式为其中一类。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0602",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0010",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 本田车系\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0010\",\"object_id\":null,\"predicate\":\"mainly_applied_in\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"采用普通齿轮式变速机构的主要是本田车系。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0604\",\"unknowns\":\"\",\"value\":\"本田车系\"}",
+      "conditions": [
+        "适用对象: 本田车系"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1"
+      ],
+      "measurement": null,
+      "predicate": "mainly_applied_in",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "采用普通齿轮式变速机构的主要是本田车系。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0604",
+      "unknowns": "",
+      "value": "本田车系"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0011",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0011\",\"object_id\":null,\"predicate\":\"predominantly_adopted\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"目前绝大多数汽车自动变速器的齿轮变速机构都采用行星齿轮式。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0605\",\"unknowns\":\"\",\"value\":\"绝大多数汽车自动变速器采用行星齿轮式\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1"
+      ],
+      "measurement": null,
+      "predicate": "predominantly_adopted",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "目前绝大多数汽车自动变速器的齿轮变速机构都采用行星齿轮式。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0605",
+      "unknowns": "",
+      "value": "绝大多数汽车自动变速器采用行星齿轮式"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0012",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0012\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606\",\"predicate\":\"has_component\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"行星齿轮式变速机构由行星齿轮机构和换档执行元件两部分组成，行星齿轮机构是其中之一。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0605\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606",
+      "predicate": "has_component",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "行星齿轮式变速机构由行星齿轮机构和换档执行元件两部分组成，行星齿轮机构是其中之一。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0605",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0013",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0013\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0607\",\"predicate\":\"has_component\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"行星齿轮式变速机构由行星齿轮机构和换档执行元件两部分组成，换档执行元件是其中之一。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0605\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0607",
+      "predicate": "has_component",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "行星齿轮式变速机构由行星齿轮机构和换档执行元件两部分组成，换档执行元件是其中之一。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0605",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0014",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0014\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"行星齿轮机构指变速器内多组相互串联的行星齿轮排，作用是提供可供选择的各档传动比。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606\",\"unknowns\":\"\",\"value\":\"提供可供选择的各档传动比\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "行星齿轮机构指变速器内多组相互串联的行星齿轮排，作用是提供可供选择的各档传动比。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606",
+      "unknowns": "",
+      "value": "提供可供选择的各档传动比"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0015",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0015\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0608\",\"predicate\":\"has_component\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"换档执行元件指变速器内的离合器、制动器和单向离合器，离合器是其中之一。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0607\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0608",
+      "predicate": "has_component",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "换档执行元件指变速器内的离合器、制动器和单向离合器，离合器是其中之一。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0607",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0016",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0016\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0609\",\"predicate\":\"has_component\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"换档执行元件指变速器内的离合器、制动器和单向离合器，制动器是其中之一。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0607\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0609",
+      "predicate": "has_component",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "换档执行元件指变速器内的离合器、制动器和单向离合器，制动器是其中之一。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0607",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0017",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0017\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0610\",\"predicate\":\"has_component\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"换档执行元件指变速器内的离合器、制动器和单向离合器，单向离合器是其中之一。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0607\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0610",
+      "predicate": "has_component",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "换档执行元件指变速器内的离合器、制动器和单向离合器，单向离合器是其中之一。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0607",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0018",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0018\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"换档执行元件的作用是限制或约束行星齿轮机构中各元件的运动状态，借此改变传动比，最终达到升档与降档的目的。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0607\",\"unknowns\":\"\",\"value\":\"限制或约束行星齿轮机构各元件的运动状态以改变传动比，实现升、降档\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "换档执行元件的作用是限制或约束行星齿轮机构中各元件的运动状态，借此改变传动比，最终达到升档与降档的目的。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0607",
+      "unknowns": "",
+      "value": "限制或约束行星齿轮机构各元件的运动状态以改变传动比，实现升、降档"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0019",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e2\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0019\",\"object_id\":null,\"predicate\":\"consists_of\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"最简单的单排行星排由1个太阳轮、1个内齿圈、1个行星架以及支承在行星架上的3～4个行星齿轮组成。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0611\",\"unknowns\":\"\",\"value\":\"1个太阳轮；1个内齿圈；1个行星架；支承在行星架上的3～4个行星齿轮\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e2"
+      ],
+      "measurement": null,
+      "predicate": "consists_of",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "最简单的单排行星排由1个太阳轮、1个内齿圈、1个行星架以及支承在行星架上的3～4个行星齿轮组成。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0611",
+      "unknowns": "",
+      "value": "1个太阳轮；1个内齿圈；1个行星架；支承在行星架上的3～4个行星齿轮"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0020",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e2\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0020\",\"object_id\":null,\"predicate\":\"count_depends_on\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"自动变速器中行星排的个数由该变速器所需档数的多少来决定。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0611\",\"unknowns\":\"\",\"value\":\"自动变速器所需档数的多少\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e2"
+      ],
+      "measurement": null,
+      "predicate": "count_depends_on",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "自动变速器中行星排的个数由该变速器所需档数的多少来决定。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0611",
+      "unknowns": "",
+      "value": "自动变速器所需档数的多少"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0021",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e2\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0021\",\"object_id\":null,\"predicate\":\"count_depends_on\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"行星齿轮的个数由自动变速器的设计负荷决定，个数越多所能承担的负荷越大。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615\",\"unknowns\":\"\",\"value\":\"自动变速器的设计负荷；个数越多承担负荷越大\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e2"
+      ],
+      "measurement": null,
+      "predicate": "count_depends_on",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "行星齿轮的个数由自动变速器的设计负荷决定，个数越多所能承担的负荷越大。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615",
+      "unknowns": "",
+      "value": "自动变速器的设计负荷；个数越多承担负荷越大"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0022",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e3\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0022\",\"object_id\":null,\"predicate\":\"has_layout\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"行星齿轮机构中太阳轮、内齿圈与行星架三者有共同的固定轴线：太阳轮处在机构中心，内齿圈位于最外侧，行星齿轮支承在固定于行星架上的行星齿轮轴上。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0611\",\"unknowns\":\"\",\"value\":\"太阳轮、内齿圈、行星架有共同固定轴线；太阳轮居中，内齿圈最外侧\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_layout",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "行星齿轮机构中太阳轮、内齿圈与行星架三者有共同的固定轴线：太阳轮处在机构中心，内齿圈位于最外侧，行星齿轮支承在固定于行星架上的行星齿轮轴上。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0611",
+      "unknowns": "",
+      "value": "太阳轮、内齿圈、行星架有共同固定轴线；太阳轮居中，内齿圈最外侧"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0023",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e3\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0023\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0612\",\"predicate\":\"meshes_with\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"行星排中行星齿轮同时与太阳轮和内齿圈啮合，太阳轮是其啮合对象之一。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0612",
+      "predicate": "meshes_with",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "行星排中行星齿轮同时与太阳轮和内齿圈啮合，太阳轮是其啮合对象之一。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0024",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e3\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0024\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0613\",\"predicate\":\"meshes_with\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"行星排中行星齿轮同时与太阳轮和内齿圈啮合，内齿圈是其啮合对象之一。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0613",
+      "predicate": "meshes_with",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "行星排中行星齿轮同时与太阳轮和内齿圈啮合，内齿圈是其啮合对象之一。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0025",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e3\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0025\",\"object_id\":null,\"predicate\":\"has_motion\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"工作时行星齿轮一方面绕行星齿轮轴自转，另一方面随行星架一起绕太阳轮公转；这种运动与太阳系中行星的运动相似，行星齿轮机构因此得名。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615\",\"unknowns\":\"\",\"value\":\"绕行星齿轮轴自转，同时随行星架绕太阳轮公转\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_motion",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "工作时行星齿轮一方面绕行星齿轮轴自转，另一方面随行星架一起绕太阳轮公转；这种运动与太阳系中行星的运动相似，行星齿轮机构因此得名。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615",
+      "unknowns": "",
+      "value": "绕行星齿轮轴自转，同时随行星架绕太阳轮公转"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0026",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e4\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0026\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0626\",\"predicate\":\"illustrated_in\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图5-1为齿轮变速机构透视图（仅按图题登记，图形内容未目检）。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0602\",\"unknowns\":\"图形内容未目检（reader无图像输入）\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e4"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0626",
+      "predicate": "illustrated_in",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图5-1为齿轮变速机构透视图（仅按图题登记，图形内容未目检）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0602",
+      "unknowns": "图形内容未目检（reader无图像输入）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0027",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e5\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0027\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0627\",\"predicate\":\"illustrated_in\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图5-2为单个行星排结构图（仅按图题登记，图形内容未目检）。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0611\",\"unknowns\":\"图形内容未目检（reader无图像输入）\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e5"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0627",
+      "predicate": "illustrated_in",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图5-2为单个行星排结构图（仅按图题登记，图形内容未目检）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0611",
+      "unknowns": "图形内容未目检（reader无图像输入）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0028",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0028\",\"object_id\":null,\"predicate\":\"has_basic_elements\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"行星排中太阳轮、内齿圈与行星架三者具有共同的固定轴线，它们被称为行星排的三个基本元件。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0611\",\"unknowns\":\"\",\"value\":\"太阳轮；内齿圈；行星架\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_basic_elements",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "行星排中太阳轮、内齿圈与行星架三者具有共同的固定轴线，它们被称为行星排的三个基本元件。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0611",
+      "unknowns": "",
+      "value": "太阳轮；内齿圈；行星架"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0029",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0029\",\"object_id\":null,\"predicate\":\"excluded_from_basic_elements_because\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"行星排基本元件中不含行星齿轮：基本元件的确立条件是在换档执行元件限制或约束下能否实现不同传动比，而行星齿轮仅起传力与换向作用，并不改变传动比。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615\",\"unknowns\":\"\",\"value\":\"行星齿轮只起传力和换向作用，不改变传动比\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e1"
+      ],
+      "measurement": null,
+      "predicate": "excluded_from_basic_elements_because",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "行星排基本元件中不含行星齿轮：基本元件的确立条件是在换档执行元件限制或约束下能否实现不同传动比，而行星齿轮仅起传力与换向作用，并不改变传动比。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615",
+      "unknowns": "",
+      "value": "行星齿轮只起传力和换向作用，不改变传动比"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0030",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"按\",\"排\",\"数\",\"分\",\"类\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e2\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0030\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0616\",\"predicate\":\"has_type\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"按排数不同，行星齿轮机构可分为单排与多排两种，单排为其中一种（图5-3）。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "按",
+        "排",
+        "数",
+        "分",
+        "类",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0616",
+      "predicate": "has_type",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "按排数不同，行星齿轮机构可分为单排与多排两种，单排为其中一种（图5-3）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0031",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"按\",\"排\",\"数\",\"分\",\"类\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e2\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0031\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0617\",\"predicate\":\"has_type\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"按排数不同，行星齿轮机构可分为单排与多排两种，多排为其中一种（图5-4）。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "按",
+        "排",
+        "数",
+        "分",
+        "类",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0617",
+      "predicate": "has_type",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "按排数不同，行星齿轮机构可分为单排与多排两种，多排为其中一种（图5-4）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0032",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"按\",\"太\",\"阳\",\"轮\",\"与\",\"内\",\"齿\",\"圈\",\"之\",\"间\",\"行\",\"星\",\"齿\",\"轮\",\"组\",\"数\",\"分\",\"类\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e2\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0032\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0618\",\"predicate\":\"has_type\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"按太阳轮与内齿圈之间行星齿轮组数不同，行星齿轮机构可分为单级与双级两种，单级为其中一种（图5-5）。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "按",
+        "太",
+        "阳",
+        "轮",
+        "与",
+        "内",
+        "齿",
+        "圈",
+        "之",
+        "间",
+        "行",
+        "星",
+        "齿",
+        "轮",
+        "组",
+        "数",
+        "分",
+        "类",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0618",
+      "predicate": "has_type",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "按太阳轮与内齿圈之间行星齿轮组数不同，行星齿轮机构可分为单级与双级两种，单级为其中一种（图5-5）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0033",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"按\",\"太\",\"阳\",\"轮\",\"与\",\"内\",\"齿\",\"圈\",\"之\",\"间\",\"行\",\"星\",\"齿\",\"轮\",\"组\",\"数\",\"分\",\"类\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e2\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0033\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0619\",\"predicate\":\"has_type\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"按太阳轮与内齿圈之间行星齿轮组数不同，行星齿轮机构可分为单级与双级两种，双级为其中一种（图5-6）。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "按",
+        "太",
+        "阳",
+        "轮",
+        "与",
+        "内",
+        "齿",
+        "圈",
+        "之",
+        "间",
+        "行",
+        "星",
+        "齿",
+        "轮",
+        "组",
+        "数",
+        "分",
+        "类",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0619",
+      "predicate": "has_type",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "按太阳轮与内齿圈之间行星齿轮组数不同，行星齿轮机构可分为单级与双级两种，双级为其中一种（图5-6）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0034",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e3\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0034\",\"object_id\":null,\"predicate\":\"has_structure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"单级行星齿轮机构在太阳轮与内齿圈之间只有一组行星齿轮，各行星齿轮同时与太阳轮、内齿圈啮合。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0618\",\"unknowns\":\"\",\"value\":\"太阳轮与内齿圈之间一组行星齿轮，同时与两者啮合\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_structure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "单级行星齿轮机构在太阳轮与内齿圈之间只有一组行星齿轮，各行星齿轮同时与太阳轮、内齿圈啮合。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0618",
+      "unknowns": "",
+      "value": "太阳轮与内齿圈之间一组行星齿轮，同时与两者啮合"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0035",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e3\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0035\",\"object_id\":null,\"predicate\":\"has_structure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"双级行星齿轮机构在太阳轮与内齿圈之间设有两组互相啮合的行星齿轮：外面一组与内齿圈啮合，里面一组与太阳轮啮合。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0619\",\"unknowns\":\"\",\"value\":\"两组互相啮合的行星齿轮；外组与内齿圈啮合，内组与太阳轮啮合\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_structure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "双级行星齿轮机构在太阳轮与内齿圈之间设有两组互相啮合的行星齿轮：外面一组与内齿圈啮合，里面一组与太阳轮啮合。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0619",
+      "unknowns": "",
+      "value": "两组互相啮合的行星齿轮；外组与内齿圈啮合，内组与太阳轮啮合"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0036",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e4\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0036\",\"object_id\":null,\"predicate\":\"has_advantage\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"行星齿轮机构作变速机构时多个行星齿轮同时传递动力，且常采用内啮合以充分利用内齿圈内部空间，故与普通齿轮变速机构相比，传递同样功率时尺寸和重量可大大减小，并可实现同向、同轴减速传动。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606\",\"unknowns\":\"\",\"value\":\"同功率下尺寸与重量大幅减小；可同向、同轴减速传动\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_advantage",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "行星齿轮机构作变速机构时多个行星齿轮同时传递动力，且常采用内啮合以充分利用内齿圈内部空间，故与普通齿轮变速机构相比，传递同样功率时尺寸和重量可大大减小，并可实现同向、同轴减速传动。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606",
+      "unknowns": "",
+      "value": "同功率下尺寸与重量大幅减小；可同向、同轴减速传动"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0037",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e4\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0037\",\"object_id\":null,\"predicate\":\"has_advantage\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"行星齿轮机构采用常啮合传动，动力在传递过程中不中断，因而加速性好、工作更可靠。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606\",\"unknowns\":\"\",\"value\":\"常啮合传动动力不间断，加速性好，工作可靠\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_advantage",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "行星齿轮机构采用常啮合传动，动力在传递过程中不中断，因而加速性好、工作更可靠。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606",
+      "unknowns": "",
+      "value": "常啮合传动动力不间断，加速性好，工作可靠"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0038",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e5\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0038\",\"object_id\":null,\"predicate\":\"has_schematic_convention\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"图5-3、图5-4、图5-5和图5-6的右侧部分是行星齿轮机构的示意画法；掌握示意画法后，可用简单线条在很短时间内说明整个变速器的内部结构和各档位动力传递原理。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606\",\"unknowns\":\"\",\"value\":\"图5-3至图5-6右侧部分为行星齿轮机构示意画法\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e5"
+      ],
+      "measurement": null,
+      "predicate": "has_schematic_convention",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "图5-3、图5-4、图5-5和图5-6的右侧部分是行星齿轮机构的示意画法；掌握示意画法后，可用简单线条在很短时间内说明整个变速器的内部结构和各档位动力传递原理。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606",
+      "unknowns": "",
+      "value": "图5-3至图5-6右侧部分为行星齿轮机构示意画法"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0039",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e6\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0039\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0628\",\"predicate\":\"illustrated_in\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图5-3为单排行星齿轮机构图（仅按图题登记，图形内容未目检）。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0616\",\"unknowns\":\"图形内容未目检（reader无图像输入）\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e6"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0628",
+      "predicate": "illustrated_in",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图5-3为单排行星齿轮机构图（仅按图题登记，图形内容未目检）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0616",
+      "unknowns": "图形内容未目检（reader无图像输入）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0040",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e6\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0040\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0629\",\"predicate\":\"illustrated_in\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图5-4对应正文多排行星齿轮机构分类，其图题标注为双排行星齿轮机构（仅按图题登记，图形内容未目检）。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0617\",\"unknowns\":\"图形内容未目检（reader无图像输入）\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e6"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0629",
+      "predicate": "illustrated_in",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图5-4对应正文多排行星齿轮机构分类，其图题标注为双排行星齿轮机构（仅按图题登记，图形内容未目检）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0617",
+      "unknowns": "图形内容未目检（reader无图像输入）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0041",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e7\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0041\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0630\",\"predicate\":\"illustrated_in\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图5-5为单级行星齿轮机构图（仅按图题登记，图形内容未目检）。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0618\",\"unknowns\":\"图形内容未目检（reader无图像输入）\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e7"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0630",
+      "predicate": "illustrated_in",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图5-5为单级行星齿轮机构图（仅按图题登记，图形内容未目检）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0618",
+      "unknowns": "图形内容未目检（reader无图像输入）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0042",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e7\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0042\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图5-5图注中编号1标注为太阳轮。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0630\",\"unknowns\":\"编号与图形的对应关系未目检\",\"value\":\"1—太阳轮\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e7"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图5-5图注中编号1标注为太阳轮。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0630",
+      "unknowns": "编号与图形的对应关系未目检",
+      "value": "1—太阳轮"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0043",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e7\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0043\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图5-5图注中编号2标注为行星齿轮。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0630\",\"unknowns\":\"编号与图形的对应关系未目检\",\"value\":\"2—行星齿轮\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e7"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图5-5图注中编号2标注为行星齿轮。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0630",
+      "unknowns": "编号与图形的对应关系未目检",
+      "value": "2—行星齿轮"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0044",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e7\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0044\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图5-5图注中编号3标注为内齿圈。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0630\",\"unknowns\":\"编号与图形的对应关系未目检\",\"value\":\"3—内齿圈\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e7"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图5-5图注中编号3标注为内齿圈。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0630",
+      "unknowns": "编号与图形的对应关系未目检",
+      "value": "3—内齿圈"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0045",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e7\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0045\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图5-5图注中编号4标注为行星架。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0630\",\"unknowns\":\"编号与图形的对应关系未目检\",\"value\":\"4—行星架\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e7"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图5-5图注中编号4标注为行星架。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0630",
+      "unknowns": "编号与图形的对应关系未目检",
+      "value": "4—行星架"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0046",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0046\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0631\",\"predicate\":\"illustrated_in\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图5-6为双级行星齿轮机构图（仅按图题登记，图形内容未目检）。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0619\",\"unknowns\":\"图形内容未目检（reader无图像输入）\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0631",
+      "predicate": "illustrated_in",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图5-6为双级行星齿轮机构图（仅按图题登记，图形内容未目检）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0619",
+      "unknowns": "图形内容未目检（reader无图像输入）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0047",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0047\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图5-6图注中编号1标注为内齿圈。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0631\",\"unknowns\":\"编号与图形的对应关系未目检\",\"value\":\"1—内齿圈\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e1"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图5-6图注中编号1标注为内齿圈。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0631",
+      "unknowns": "编号与图形的对应关系未目检",
+      "value": "1—内齿圈"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0048",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0048\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图5-6图注中编号2标注为太阳轮。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0631\",\"unknowns\":\"编号与图形的对应关系未目检\",\"value\":\"2—太阳轮\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e1"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图5-6图注中编号2标注为太阳轮。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0631",
+      "unknowns": "编号与图形的对应关系未目检",
+      "value": "2—太阳轮"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0049",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0049\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图5-6图注中编号3标注为内行星齿轮。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0631\",\"unknowns\":\"编号与图形的对应关系未目检\",\"value\":\"3—内行星齿轮\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e1"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图5-6图注中编号3标注为内行星齿轮。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0631",
+      "unknowns": "编号与图形的对应关系未目检",
+      "value": "3—内行星齿轮"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0050",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0050\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图5-6图注中编号4标注为外行星齿轮。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0631\",\"unknowns\":\"编号与图形的对应关系未目检\",\"value\":\"4—外行星齿轮\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e1"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图5-6图注中编号4标注为外行星齿轮。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0631",
+      "unknowns": "编号与图形的对应关系未目检",
+      "value": "4—外行星齿轮"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0051",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0051\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图5-6图注中编号5标注为行星架。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0631\",\"unknowns\":\"编号与图形的对应关系未目检\",\"value\":\"5—行星架\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e1"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图5-6图注中编号5标注为行星架。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0631",
+      "unknowns": "编号与图形的对应关系未目检",
+      "value": "5—行星架"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0052",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e2\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0052\",\"object_id\":null,\"predicate\":\"can_provide\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"行星齿轮机构能够提供空档、倒档、直接档、超速档和减速档；其工作变化依靠换档执行元件限制或约束机构的不同元件、改变传动方向和传动比来实现。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606\",\"unknowns\":\"\",\"value\":\"空档；倒档；直接档；超速档；减速档\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e2"
+      ],
+      "measurement": null,
+      "predicate": "can_provide",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "行星齿轮机构能够提供空档、倒档、直接档、超速档和减速档；其工作变化依靠换档执行元件限制或约束机构的不同元件、改变传动方向和传动比来实现。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606",
+      "unknowns": "",
+      "value": "空档；倒档；直接档；超速档；减速档"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0053",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e3\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0053\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615\",\"predicate\":\"externally_meshes_with\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"行星齿轮机构中太阳轮与行星齿轮之间为外啮合，外啮合的两齿轮旋转方向相反。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0612\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615",
+      "predicate": "externally_meshes_with",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "行星齿轮机构中太阳轮与行星齿轮之间为外啮合，外啮合的两齿轮旋转方向相反。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0612",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0054",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e3\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0054\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0613\",\"predicate\":\"internally_meshes_with\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"行星齿轮机构中行星齿轮与内齿圈之间为内啮合，内啮合的两齿轮旋转方向相同。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0613",
+      "predicate": "internally_meshes_with",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "行星齿轮机构中行星齿轮与内齿圈之间为内啮合，内啮合的两齿轮旋转方向相同。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0055",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e4\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0055\",\"object_id\":null,\"predicate\":\"defines\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FORMULA_DIRECT\",\"statement\":\"单排单级行星齿轮机构三个基本元件间的齿数关系为 Z1<Z2<Z3 且 Z1+Z2=Z3；式中 Z1 为太阳轮齿数、Z2 为内齿圈齿数、Z3 为行星架虚拟齿数。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0621\",\"unknowns\":\"\",\"value\":\"Z1<Z2<Z3 且 Z1+Z2=Z3\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e4"
+      ],
+      "measurement": null,
+      "predicate": "defines",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FORMULA_DIRECT",
+      "statement": "单排单级行星齿轮机构三个基本元件间的齿数关系为 Z1<Z2<Z3 且 Z1+Z2=Z3；式中 Z1 为太阳轮齿数、Z2 为内齿圈齿数、Z3 为行星架虚拟齿数。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0621",
+      "unknowns": "",
+      "value": "Z1<Z2<Z3 且 Z1+Z2=Z3"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0056",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e5\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0056\",\"object_id\":null,\"predicate\":\"defines\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FORMULA_DIRECT\",\"statement\":\"单排单级行星齿轮机构中规定 α=Z2/Z1，显然 α>1。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0622\",\"unknowns\":\"\",\"value\":\"α=Z2/Z1，α>1\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e5"
+      ],
+      "measurement": null,
+      "predicate": "defines",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FORMULA_DIRECT",
+      "statement": "单排单级行星齿轮机构中规定 α=Z2/Z1，显然 α>1。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0622",
+      "unknowns": "",
+      "value": "α=Z2/Z1，α>1"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0057",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e6\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0057\",\"object_id\":null,\"predicate\":\"defines\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FORMULA_DIRECT\",\"statement\":\"单排单级行星齿轮机构三个基本元件间的运动方程为 n1+αn2-(1+α)n3=0；式中 n1 为太阳轮转速、n2 为内齿圈转速、n3 为行星架转速。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0623\",\"unknowns\":\"\",\"value\":\"n1+αn2-(1+α)n3=0\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e6"
+      ],
+      "measurement": null,
+      "predicate": "defines",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FORMULA_DIRECT",
+      "statement": "单排单级行星齿轮机构三个基本元件间的运动方程为 n1+αn2-(1+α)n3=0；式中 n1 为太阳轮转速、n2 为内齿圈转速、n3 为行星架转速。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0623",
+      "unknowns": "",
+      "value": "n1+αn2-(1+α)n3=0"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0058",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e7\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0058\",\"object_id\":null,\"predicate\":\"has_degree_of_freedom\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"单排行星齿轮机构具有2个自由度。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0616\",\"unknowns\":\"\",\"value\":\"2\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e7"
+      ],
+      "measurement": null,
+      "predicate": "has_degree_of_freedom",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "单排行星齿轮机构具有2个自由度。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0616",
+      "unknowns": "",
+      "value": "2"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0059",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e7\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0059\",\"object_id\":null,\"predicate\":\"freedom_constrained_by\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"把单排行星齿轮机构自由度限制为1的方法之一：在三个基本元件中去掉输入元件和输出元件，将剩下的第三元件固定，例如变速器的高速档、低速档和倒档。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0616\",\"unknowns\":\"\",\"value\":\"固定三个基本元件中除输入、输出外的第三元件\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e7"
+      ],
+      "measurement": null,
+      "predicate": "freedom_constrained_by",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "把单排行星齿轮机构自由度限制为1的方法之一：在三个基本元件中去掉输入元件和输出元件，将剩下的第三元件固定，例如变速器的高速档、低速档和倒档。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0616",
+      "unknowns": "",
+      "value": "固定三个基本元件中除输入、输出外的第三元件"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0060",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e7\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0060\",\"object_id\":null,\"predicate\":\"freedom_constrained_by\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"把单排行星齿轮机构自由度限制为1的方法之二：使三个基本元件中任意两元件转速相同，则第三元件转速也与它们相同，例如变速器的直接档。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0616\",\"unknowns\":\"\",\"value\":\"使任意两元件转速相同\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e7"
+      ],
+      "measurement": null,
+      "predicate": "freedom_constrained_by",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "把单排行星齿轮机构自由度限制为1的方法之二：使三个基本元件中任意两元件转速相同，则第三元件转速也与它们相同，例如变速器的直接档。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0616",
+      "unknowns": "",
+      "value": "使任意两元件转速相同"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0061",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"滑\",\"行\",\"工\",\"况\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e7\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0061\",\"object_id\":null,\"predicate\":\"freedom_constrained_by\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"把单排行星齿轮机构自由度限制为1的方法之三：输入元件、输出元件和固定元件都已确定，输出元件便以不可抗转矩转动，例如滑行时的发动机制动，即驱动轮动力可经变速器反传回发动机。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0616\",\"unknowns\":\"\",\"value\":\"输入、输出、固定元件均确定，输出元件以不可抗转矩转动\"}",
+      "conditions": [
+        "滑",
+        "行",
+        "工",
+        "况",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e7"
+      ],
+      "measurement": null,
+      "predicate": "freedom_constrained_by",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "把单排行星齿轮机构自由度限制为1的方法之三：输入元件、输出元件和固定元件都已确定，输出元件便以不可抗转矩转动，例如滑行时的发动机制动，即驱动轮动力可经变速器反传回发动机。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0616",
+      "unknowns": "",
+      "value": "输入、输出、固定元件均确定，输出元件以不可抗转矩转动"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0062",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"太\",\"阳\",\"轮\",\"固\",\"定\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e8\",\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0062\",\"object_id\":null,\"predicate\":\"rotation_relation_with_carrier\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"在单级单排行星齿轮机构中，当太阳轮被固定时，行星轮与行星架的转向相同。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615\",\"unknowns\":\"\",\"value\":\"与行星架旋转方向相同\"}",
+      "conditions": [
+        "太",
+        "阳",
+        "轮",
+        "固",
+        "定",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e8",
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e1"
+      ],
+      "measurement": null,
+      "predicate": "rotation_relation_with_carrier",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "在单级单排行星齿轮机构中，当太阳轮被固定时，行星轮与行星架的转向相同。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615",
+      "unknowns": "",
+      "value": "与行星架旋转方向相同"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0063",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"内\",\"齿\",\"圈\",\"固\",\"定\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e8\",\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0063\",\"object_id\":null,\"predicate\":\"rotation_relation_with_carrier\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"在单级单排行星齿轮机构中，当内齿圈被固定时，行星轮与行星架的转向相反。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615\",\"unknowns\":\"\",\"value\":\"与行星架旋转方向相反\"}",
+      "conditions": [
+        "内",
+        "齿",
+        "圈",
+        "固",
+        "定",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e8",
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e1"
+      ],
+      "measurement": null,
+      "predicate": "rotation_relation_with_carrier",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "在单级单排行星齿轮机构中，当内齿圈被固定时，行星轮与行星架的转向相反。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615",
+      "unknowns": "",
+      "value": "与行星架旋转方向相反"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0064",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e2\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0064\",\"object_id\":null,\"predicate\":\"has_scheme_count\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"单排单级行星齿轮机构中，三个基本元件的不同组合可得到6种方案，再加上直接档和空档共8种组合，即8种传动方案（见表5-1）。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0632\",\"unknowns\":\"\",\"value\":\"8种传动方案（6种组合加直接档和空档）\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_scheme_count",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "单排单级行星齿轮机构中，三个基本元件的不同组合可得到6种方案，再加上直接档和空档共8种组合，即8种传动方案（见表5-1）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0632",
+      "unknowns": "",
+      "value": "8种传动方案（6种组合加直接档和空档）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0065",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e3\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0065\",\"object_id\":null,\"predicate\":\"has_transmission_scheme\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-1方案1：固定太阳轮，内齿圈为主动件、行星架为从动件，传动效果为减速，主从动件旋向相同。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0632\",\"unknowns\":\"\",\"value\":\"方案1：固定件=太阳轮；主动件=内齿圈；从动件=行星架；传动效果=减速；旋转方向=同向\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_transmission_scheme",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-1方案1：固定太阳轮，内齿圈为主动件、行星架为从动件，传动效果为减速，主从动件旋向相同。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0632",
+      "unknowns": "",
+      "value": "方案1：固定件=太阳轮；主动件=内齿圈；从动件=行星架；传动效果=减速；旋转方向=同向"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0066",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e3\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0066\",\"object_id\":null,\"predicate\":\"has_transmission_scheme\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-1方案2：固定太阳轮，行星架为主动件、内齿圈为从动件，传动效果为增速，主从动件旋向相同。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0632\",\"unknowns\":\"\",\"value\":\"方案2：固定件=太阳轮；主动件=行星架；从动件=内齿圈；传动效果=增速；旋转方向=同向\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_transmission_scheme",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-1方案2：固定太阳轮，行星架为主动件、内齿圈为从动件，传动效果为增速，主从动件旋向相同。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0632",
+      "unknowns": "",
+      "value": "方案2：固定件=太阳轮；主动件=行星架；从动件=内齿圈；传动效果=增速；旋转方向=同向"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0067",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e3\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0067\",\"object_id\":null,\"predicate\":\"has_transmission_scheme\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-1方案3：固定内齿圈，太阳轮为主动件、行星架为从动件，传动效果为减速，主从动件旋向相同。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0632\",\"unknowns\":\"\",\"value\":\"方案3：固定件=内齿圈；主动件=太阳轮；从动件=行星架；传动效果=减速；旋转方向=同向\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_transmission_scheme",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-1方案3：固定内齿圈，太阳轮为主动件、行星架为从动件，传动效果为减速，主从动件旋向相同。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0632",
+      "unknowns": "",
+      "value": "方案3：固定件=内齿圈；主动件=太阳轮；从动件=行星架；传动效果=减速；旋转方向=同向"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0068",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e3\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0068\",\"object_id\":null,\"predicate\":\"has_transmission_scheme\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-1方案4：固定内齿圈，行星架为主动件、太阳轮为从动件，传动效果为增速，主从动件旋向相同。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0632\",\"unknowns\":\"\",\"value\":\"方案4：固定件=内齿圈；主动件=行星架；从动件=太阳轮；传动效果=增速；旋转方向=同向\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_transmission_scheme",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-1方案4：固定内齿圈，行星架为主动件、太阳轮为从动件，传动效果为增速，主从动件旋向相同。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0632",
+      "unknowns": "",
+      "value": "方案4：固定件=内齿圈；主动件=行星架；从动件=太阳轮；传动效果=增速；旋转方向=同向"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0069",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e3\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0069\",\"object_id\":null,\"predicate\":\"has_transmission_scheme\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-1方案5：固定行星架，太阳轮为主动件、内齿圈为从动件，传动效果为减速，主从动件旋向相反。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0632\",\"unknowns\":\"\",\"value\":\"方案5：固定件=行星架；主动件=太阳轮；从动件=内齿圈；传动效果=减速；旋转方向=反向\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_transmission_scheme",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-1方案5：固定行星架，太阳轮为主动件、内齿圈为从动件，传动效果为减速，主从动件旋向相反。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0632",
+      "unknowns": "",
+      "value": "方案5：固定件=行星架；主动件=太阳轮；从动件=内齿圈；传动效果=减速；旋转方向=反向"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0070",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e3\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0070\",\"object_id\":null,\"predicate\":\"has_transmission_scheme\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-1方案6：固定行星架，内齿圈为主动件、太阳轮为从动件，传动效果为增速，主从动件旋向相反。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0632\",\"unknowns\":\"\",\"value\":\"方案6：固定件=行星架；主动件=内齿圈；从动件=太阳轮；传动效果=增速；旋转方向=反向\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_transmission_scheme",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-1方案6：固定行星架，内齿圈为主动件、太阳轮为从动件，传动效果为增速，主从动件旋向相反。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0632",
+      "unknowns": "",
+      "value": "方案6：固定件=行星架；主动件=内齿圈；从动件=太阳轮；传动效果=增速；旋转方向=反向"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0071",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e3\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0071\",\"object_id\":null,\"predicate\":\"has_transmission_scheme\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-1方案7：任意两个元件连成一体即为直接档，传动效果为同速，旋向相同。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0632\",\"unknowns\":\"\",\"value\":\"方案7：任意两个元件连成一体（直接档）；传动效果=同速；旋转方向=同向\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_transmission_scheme",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-1方案7：任意两个元件连成一体即为直接档，传动效果为同速，旋向相同。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0632",
+      "unknowns": "",
+      "value": "方案7：任意两个元件连成一体（直接档）；传动效果=同速；旋转方向=同向"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0072",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e3\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0072\",\"object_id\":null,\"predicate\":\"has_transmission_scheme\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-1方案8：既无任一元件被固定、又无任二元件连成一体时为空档，不传递动力。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0632\",\"unknowns\":\"\",\"value\":\"方案8：既无任一元件固定，又无任二元件连成一体；空档（不传递动力）\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_transmission_scheme",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-1方案8：既无任一元件被固定、又无任二元件连成一体时为空档，不传递动力。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0632",
+      "unknowns": "",
+      "value": "方案8：既无任一元件固定，又无任二元件连成一体；空档（不传递动力）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0073",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e4\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0073\",\"object_id\":null,\"predicate\":\"defines\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FORMULA_DIRECT\",\"statement\":\"单排双级行星齿轮机构三个基本元件间的齿数关系为 Z3=Z2-Z1；式中 Z1 为太阳轮齿数、Z2 为内齿圈齿数、Z3 为行星架虚拟齿数。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0624\",\"unknowns\":\"\",\"value\":\"Z3=Z2-Z1\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e4"
+      ],
+      "measurement": null,
+      "predicate": "defines",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FORMULA_DIRECT",
+      "statement": "单排双级行星齿轮机构三个基本元件间的齿数关系为 Z3=Z2-Z1；式中 Z1 为太阳轮齿数、Z2 为内齿圈齿数、Z3 为行星架虚拟齿数。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0624",
+      "unknowns": "",
+      "value": "Z3=Z2-Z1"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0074",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e5\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0074\",\"object_id\":null,\"predicate\":\"defines\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FORMULA_DIRECT\",\"statement\":\"单排双级行星齿轮机构中同样规定 α=Z2/Z1，显然 α>1。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0622\",\"unknowns\":\"\",\"value\":\"α=Z2/Z1，α>1\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e5"
+      ],
+      "measurement": null,
+      "predicate": "defines",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FORMULA_DIRECT",
+      "statement": "单排双级行星齿轮机构中同样规定 α=Z2/Z1，显然 α>1。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0622",
+      "unknowns": "",
+      "value": "α=Z2/Z1，α>1"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0075",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e6\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0075\",\"object_id\":null,\"predicate\":\"defines\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FORMULA_DIRECT\",\"statement\":\"单排双级行星齿轮机构三个基本元件间的运动方程为 n1-αn2-(1-α)n3=0；式中 n1 为太阳轮转速、n2 为内齿圈转速、n3 为行星架转速。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0625\",\"unknowns\":\"\",\"value\":\"n1-αn2-(1-α)n3=0\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e6"
+      ],
+      "measurement": null,
+      "predicate": "defines",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FORMULA_DIRECT",
+      "statement": "单排双级行星齿轮机构三个基本元件间的运动方程为 n1-αn2-(1-α)n3=0；式中 n1 为太阳轮转速、n2 为内齿圈转速、n3 为行星架转速。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0625",
+      "unknowns": "",
+      "value": "n1-αn2-(1-α)n3=0"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0076",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e7\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0076\",\"object_id\":null,\"predicate\":\"has_transmission_scheme\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-2第1行：固定太阳轮，行星架为主动件、内齿圈为从动件，传动效果为减速，主从动件旋向相同。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0633\",\"unknowns\":\"\",\"value\":\"固定件=太阳轮；主动件=行星架；从动件=内齿圈；传动效果=减速；旋转方向=同向\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e7"
+      ],
+      "measurement": null,
+      "predicate": "has_transmission_scheme",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-2第1行：固定太阳轮，行星架为主动件、内齿圈为从动件，传动效果为减速，主从动件旋向相同。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0633",
+      "unknowns": "",
+      "value": "固定件=太阳轮；主动件=行星架；从动件=内齿圈；传动效果=减速；旋转方向=同向"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0077",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e7\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0077\",\"object_id\":null,\"predicate\":\"has_transmission_scheme\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-2第2行：固定太阳轮，内齿圈为主动件、行星架为从动件，传动效果为增速，主从动件旋向相同。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0633\",\"unknowns\":\"\",\"value\":\"固定件=太阳轮；主动件=内齿圈；从动件=行星架；传动效果=增速；旋转方向=同向\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e7"
+      ],
+      "measurement": null,
+      "predicate": "has_transmission_scheme",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-2第2行：固定太阳轮，内齿圈为主动件、行星架为从动件，传动效果为增速，主从动件旋向相同。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0633",
+      "unknowns": "",
+      "value": "固定件=太阳轮；主动件=内齿圈；从动件=行星架；传动效果=增速；旋转方向=同向"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0078",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e7\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0078\",\"object_id\":null,\"predicate\":\"has_transmission_scheme\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-2第3行：固定内齿圈，行星架为主动件、太阳轮为从动件，传动效果不确定，主从动件旋向相反。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0633\",\"unknowns\":\"\",\"value\":\"固定件=内齿圈；主动件=行星架；从动件=太阳轮；传动效果=不确定；旋转方向=反向\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e7"
+      ],
+      "measurement": null,
+      "predicate": "has_transmission_scheme",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-2第3行：固定内齿圈，行星架为主动件、太阳轮为从动件，传动效果不确定，主从动件旋向相反。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0633",
+      "unknowns": "",
+      "value": "固定件=内齿圈；主动件=行星架；从动件=太阳轮；传动效果=不确定；旋转方向=反向"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0079",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e7\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0079\",\"object_id\":null,\"predicate\":\"has_transmission_scheme\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-2第4行：固定内齿圈，太阳轮为主动件、行星架为从动件，传动效果不确定，主从动件旋向相反。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0633\",\"unknowns\":\"\",\"value\":\"固定件=内齿圈；主动件=太阳轮；从动件=行星架；传动效果=不确定；旋转方向=反向\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e7"
+      ],
+      "measurement": null,
+      "predicate": "has_transmission_scheme",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-2第4行：固定内齿圈，太阳轮为主动件、行星架为从动件，传动效果不确定，主从动件旋向相反。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0633",
+      "unknowns": "",
+      "value": "固定件=内齿圈；主动件=太阳轮；从动件=行星架；传动效果=不确定；旋转方向=反向"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0080",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e7\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0080\",\"object_id\":null,\"predicate\":\"has_transmission_scheme\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-2第5行：固定行星架，内齿圈为主动件、太阳轮为从动件，传动效果为增速，主从动件旋向相同。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0633\",\"unknowns\":\"\",\"value\":\"固定件=行星架；主动件=内齿圈；从动件=太阳轮；传动效果=增速；旋转方向=同向\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e7"
+      ],
+      "measurement": null,
+      "predicate": "has_transmission_scheme",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-2第5行：固定行星架，内齿圈为主动件、太阳轮为从动件，传动效果为增速，主从动件旋向相同。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0633",
+      "unknowns": "",
+      "value": "固定件=行星架；主动件=内齿圈；从动件=太阳轮；传动效果=增速；旋转方向=同向"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0081",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e7\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0081\",\"object_id\":null,\"predicate\":\"has_transmission_scheme\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-2第6行：固定行星架，太阳轮为主动件、内齿圈为从动件，传动效果为减速，主从动件旋向相同。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0633\",\"unknowns\":\"\",\"value\":\"固定件=行星架；主动件=太阳轮；从动件=内齿圈；传动效果=减速；旋转方向=同向\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e7"
+      ],
+      "measurement": null,
+      "predicate": "has_transmission_scheme",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-2第6行：固定行星架，太阳轮为主动件、内齿圈为从动件，传动效果为减速，主从动件旋向相同。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0633",
+      "unknowns": "",
+      "value": "固定件=行星架；主动件=太阳轮；从动件=内齿圈；传动效果=减速；旋转方向=同向"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0082",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e8\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0082\",\"object_id\":null,\"predicate\":\"practically_composed_of\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"仅靠单排行星齿轮机构无法满足汽车不同运行工况对传动比的要求，汽车自动变速器所用的行星齿轮机构通常由2～4个单排行星齿轮机构组成，具有2个以上自由度。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606\",\"unknowns\":\"\",\"value\":\"通常由2～4个单排行星齿轮机构组成，具有2个以上自由度\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e8"
+      ],
+      "measurement": null,
+      "predicate": "practically_composed_of",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "仅靠单排行星齿轮机构无法满足汽车不同运行工况对传动比的要求，汽车自动变速器所用的行星齿轮机构通常由2～4个单排行星齿轮机构组成，具有2个以上自由度。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606",
+      "unknowns": "",
+      "value": "通常由2～4个单排行星齿轮机构组成，具有2个以上自由度"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0083",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e8\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0083\",\"object_id\":null,\"predicate\":\"gear_formation_principle\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"为使多排行星齿轮机构具有确定的传动比，需要对其某些基本元件的运动加以限制或约束，使机构只剩1个自由度；被约束的基本元件及约束方式不同时传动比随之不同，从而形成不同的档位。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606\",\"unknowns\":\"\",\"value\":\"约束某些基本元件使其只剩1个自由度；约束对象与方式不同则传动比不同，形成不同档位\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e8"
+      ],
+      "measurement": null,
+      "predicate": "gear_formation_principle",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "为使多排行星齿轮机构具有确定的传动比，需要对其某些基本元件的运动加以限制或约束，使机构只剩1个自由度；被约束的基本元件及约束方式不同时传动比随之不同，从而形成不同的档位。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606",
+      "unknowns": "",
+      "value": "约束某些基本元件使其只剩1个自由度；约束对象与方式不同则传动比不同，形成不同档位"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0084",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e8\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0084\",\"object_id\":null,\"predicate\":\"has_gear_config\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"汽车自动变速器的行星齿轮机构通常能形成4～9个传动比各不相同的前进档，以及1个或2个传动比的倒档。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606\",\"unknowns\":\"\",\"value\":\"4～9个不同传动比的前进档；1个或2个传动比的倒档\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e8"
+      ],
+      "measurement": null,
+      "predicate": "has_gear_config",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "汽车自动变速器的行星齿轮机构通常能形成4～9个传动比各不相同的前进档，以及1个或2个传动比的倒档。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606",
+      "unknowns": "",
+      "value": "4～9个不同传动比的前进档；1个或2个传动比的倒档"
+    },
+    {
       "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0060:e01",
       "@type": "auto:Evidence",
       "assetId": null,
@@ -17032,6 +19356,471 @@
       "sourceKind": "BOOK_BODY_DIRECT"
     },
     {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e1",
+      "@type": "auto:Evidence",
+      "assetId": "m05-93-b04",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05-93-b04\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e1\",\"locator\":\"MD page:93（文字层；reader 无图像输入）\",\"observation_summary\":\"模块五引言段：变矩器增矩仅2～4倍不够用，故与齿轮变速机构组成液力式自动变速器；变矩器管起步平稳与换档缓冲，齿轮机构在使用中再增矩2～4倍\",\"pdf_page_index\":93,\"printed_page_label\":\"85\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"m05\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:93（文字层；reader 无图像输入）",
+      "observationSummary": "模块五引言段：变矩器增矩仅2～4倍不够用，故与齿轮变速机构组成液力式自动变速器；变矩器管起步平稳与换档缓冲，齿轮机构在使用中再增矩2～4倍",
+      "pdfPageIndex": 93,
+      "printedPageLabel": "85",
+      "sectionId": "m05",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e2",
+      "@type": "auto:Evidence",
+      "assetId": "m05-93-b04",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05-93-b04\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e2\",\"locator\":\"MD page:93（文字层；reader 无图像输入）\",\"observation_summary\":\"引言段：变速机构设空档、4～9个前进档与倒档；P位用于模拟手动变速器齿轮不在空档时车辆不溜车的效果\",\"pdf_page_index\":93,\"printed_page_label\":\"85\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"m05\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:93（文字层；reader 无图像输入）",
+      "observationSummary": "引言段：变速机构设空档、4～9个前进档与倒档；P位用于模拟手动变速器齿轮不在空档时车辆不溜车的效果",
+      "pdfPageIndex": 93,
+      "printedPageLabel": "85",
+      "sectionId": "m05",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e3",
+      "@type": "auto:Evidence",
+      "assetId": "m05-93-b04",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05-93-b04\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e3\",\"locator\":\"MD page:93（文字层；reader 无图像输入）\",\"observation_summary\":\"引言段末：自动变速器齿轮变速机构分普通齿轮式与行星齿轮式两类\",\"pdf_page_index\":93,\"printed_page_label\":\"85\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"m05\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:93（文字层；reader 无图像输入）",
+      "observationSummary": "引言段末：自动变速器齿轮变速机构分普通齿轮式与行星齿轮式两类",
+      "pdfPageIndex": 93,
+      "printedPageLabel": "85",
+      "sectionId": "m05",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1",
+      "@type": "auto:Evidence",
+      "assetId": "m05-94-b02",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05-94-b02\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1\",\"locator\":\"MD page:94（文字层；reader 无图像输入）\",\"observation_summary\":\"普通齿轮式主要见于本田车系，绝大多数车采用行星齿轮式；行星齿轮式变速机构由行星齿轮机构与换档执行元件组成，前者提供传动比、后者约束元件运动以换档\",\"pdf_page_index\":94,\"printed_page_label\":\"86\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"m05\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:94（文字层；reader 无图像输入）",
+      "observationSummary": "普通齿轮式主要见于本田车系，绝大多数车采用行星齿轮式；行星齿轮式变速机构由行星齿轮机构与换档执行元件组成，前者提供传动比、后者约束元件运动以换档",
+      "pdfPageIndex": 94,
+      "printedPageLabel": "86",
+      "sectionId": "m05",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e2",
+      "@type": "auto:Evidence",
+      "assetId": "m05-94-b03",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05-94-b03\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e2\",\"locator\":\"MD page:94（文字层；reader 无图像输入）\",\"observation_summary\":\"单排行星排由1太阳轮、1内齿圈、1行星架和3～4个行星齿轮组成；行星排个数取决于档数，行星齿轮个数取决于设计负荷\",\"pdf_page_index\":94,\"printed_page_label\":\"86\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"m05\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:94（文字层；reader 无图像输入）",
+      "observationSummary": "单排行星排由1太阳轮、1内齿圈、1行星架和3～4个行星齿轮组成；行星排个数取决于档数，行星齿轮个数取决于设计负荷",
+      "pdfPageIndex": 94,
+      "printedPageLabel": "86",
+      "sectionId": "m05",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e3",
+      "@type": "auto:Evidence",
+      "assetId": "m05-94-b03",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05-94-b03\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e3\",\"locator\":\"MD page:94（文字层；reader 无图像输入）\",\"observation_summary\":\"三元件共固定轴线，太阳轮居中、内齿圈在最外；行星齿轮与两者同时啮合，既自转又随行星架公转，机构因此得名\",\"pdf_page_index\":94,\"printed_page_label\":\"86\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"m05\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:94（文字层；reader 无图像输入）",
+      "observationSummary": "三元件共固定轴线，太阳轮居中、内齿圈在最外；行星齿轮与两者同时啮合，既自转又随行星架公转，机构因此得名",
+      "pdfPageIndex": 94,
+      "printedPageLabel": "86",
+      "sectionId": "m05",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e4",
+      "@type": "auto:Evidence",
+      "assetId": "m05-94-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05-94-1\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e4\",\"locator\":\"MD page:94 图5-1（文字层；reader 无图像输入）\",\"observation_summary\":\"图5-1图题为齿轮变速机构透视图，仅登记图题，图形未目检\",\"pdf_page_index\":94,\"printed_page_label\":\"86\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"m05\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:94 图5-1（文字层；reader 无图像输入）",
+      "observationSummary": "图5-1图题为齿轮变速机构透视图，仅登记图题，图形未目检",
+      "pdfPageIndex": 94,
+      "printedPageLabel": "86",
+      "sectionId": "m05",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e5",
+      "@type": "auto:Evidence",
+      "assetId": "m05-94-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05-94-2\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e5\",\"locator\":\"MD page:94 图5-2（文字层；reader 无图像输入）\",\"observation_summary\":\"图5-2图题为单个行星排结构图，仅登记图题，图形未目检\",\"pdf_page_index\":94,\"printed_page_label\":\"86\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"m05\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:94 图5-2（文字层；reader 无图像输入）",
+      "observationSummary": "图5-2图题为单个行星排结构图，仅登记图题，图形未目检",
+      "pdfPageIndex": 94,
+      "printedPageLabel": "86",
+      "sectionId": "m05",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e1",
+      "@type": "auto:Evidence",
+      "assetId": "m05-95-b01",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05-95-b01\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e1\",\"locator\":\"MD page:95（文字层；reader 无图像输入）\",\"observation_summary\":\"太阳轮、内齿圈、行星架为行星排三个基本元件；行星齿轮只传力换向、不改变传动比，故不算基本元件\",\"pdf_page_index\":95,\"printed_page_label\":\"87\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"m05\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:95（文字层；reader 无图像输入）",
+      "observationSummary": "太阳轮、内齿圈、行星架为行星排三个基本元件；行星齿轮只传力换向、不改变传动比，故不算基本元件",
+      "pdfPageIndex": 95,
+      "printedPageLabel": "87",
+      "sectionId": "m05",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e2",
+      "@type": "auto:Evidence",
+      "assetId": "m05-95-b02",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05-95-b02\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e2\",\"locator\":\"MD page:95（文字层；reader 无图像输入）\",\"observation_summary\":\"分类：按排数分单排与多排（图5-3、5-4），按太阳轮与内齿圈间行星齿轮组数分单级与双级（图5-5、5-6）\",\"pdf_page_index\":95,\"printed_page_label\":\"87\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"m05\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:95（文字层；reader 无图像输入）",
+      "observationSummary": "分类：按排数分单排与多排（图5-3、5-4），按太阳轮与内齿圈间行星齿轮组数分单级与双级（图5-5、5-6）",
+      "pdfPageIndex": 95,
+      "printedPageLabel": "87",
+      "sectionId": "m05",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e3",
+      "@type": "auto:Evidence",
+      "assetId": "m05-95-b05",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05-95-b05\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e3\",\"locator\":\"MD page:95（文字层；reader 无图像输入）\",\"observation_summary\":\"单级为一组行星齿轮同时啮合太阳轮与内齿圈；双级为两组互相啮合的行星齿轮，外组配内齿圈、内组配太阳轮\",\"pdf_page_index\":95,\"printed_page_label\":\"87\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"m05\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:95（文字层；reader 无图像输入）",
+      "observationSummary": "单级为一组行星齿轮同时啮合太阳轮与内齿圈；双级为两组互相啮合的行星齿轮，外组配内齿圈、内组配太阳轮",
+      "pdfPageIndex": 95,
+      "printedPageLabel": "87",
+      "sectionId": "m05",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e4",
+      "@type": "auto:Evidence",
+      "assetId": "m05-95-b05",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05-95-b05\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e4\",\"locator\":\"MD page:95（文字层；reader 无图像输入）\",\"observation_summary\":\"行星齿轮机构优点：多齿轮同时传力加内啮合省空间，同功率下更小更轻，可同向同轴减速；常啮合传动不间断、加速好、可靠\",\"pdf_page_index\":95,\"printed_page_label\":\"87\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"m05\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:95（文字层；reader 无图像输入）",
+      "observationSummary": "行星齿轮机构优点：多齿轮同时传力加内啮合省空间，同功率下更小更轻，可同向同轴减速；常啮合传动不间断、加速好、可靠",
+      "pdfPageIndex": 95,
+      "printedPageLabel": "87",
+      "sectionId": "m05",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e5",
+      "@type": "auto:Evidence",
+      "assetId": "m05-95-b07",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05-95-b07\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e5\",\"locator\":\"MD page:95（文字层；reader 无图像输入）\",\"observation_summary\":\"注意栏目：图5-3至5-6右侧为示意画法，掌握后可用简单线条表达变速器内部结构与各档动力传递原理\",\"pdf_page_index\":95,\"printed_page_label\":\"87\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"m05\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:95（文字层；reader 无图像输入）",
+      "observationSummary": "注意栏目：图5-3至5-6右侧为示意画法，掌握后可用简单线条表达变速器内部结构与各档动力传递原理",
+      "pdfPageIndex": 95,
+      "printedPageLabel": "87",
+      "sectionId": "m05",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e6",
+      "@type": "auto:Evidence",
+      "assetId": "m05-95-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05-95-1\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e6\",\"locator\":\"MD page:95 图5-3、图5-4（文字层；reader 无图像输入）\",\"observation_summary\":\"图5-3图题为单排行星齿轮机构、图5-4图题为双排行星齿轮机构，仅登记图题，图形未目检\",\"pdf_page_index\":95,\"printed_page_label\":\"87\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"m05\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:95 图5-3、图5-4（文字层；reader 无图像输入）",
+      "observationSummary": "图5-3图题为单排行星齿轮机构、图5-4图题为双排行星齿轮机构，仅登记图题，图形未目检",
+      "pdfPageIndex": 95,
+      "printedPageLabel": "87",
+      "sectionId": "m05",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e7",
+      "@type": "auto:Evidence",
+      "assetId": "m05-95-3",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05-95-3\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p95:e7\",\"locator\":\"MD page:95 图5-5（文字层；reader 无图像输入）\",\"observation_summary\":\"图5-5图题为单级行星齿轮机构，图注标注1太阳轮、2行星齿轮、3内齿圈、4行星架；图形未目检\",\"pdf_page_index\":95,\"printed_page_label\":\"87\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"m05\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:95 图5-5（文字层；reader 无图像输入）",
+      "observationSummary": "图5-5图题为单级行星齿轮机构，图注标注1太阳轮、2行星齿轮、3内齿圈、4行星架；图形未目检",
+      "pdfPageIndex": 95,
+      "printedPageLabel": "87",
+      "sectionId": "m05",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e1",
+      "@type": "auto:Evidence",
+      "assetId": "m05-96-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05-96-1\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e1\",\"locator\":\"MD page:96 图5-6（文字层；reader 无图像输入）\",\"observation_summary\":\"图5-6图题为双级行星齿轮机构，图注标注1内齿圈、2太阳轮、3内行星齿轮、4外行星齿轮、5行星架；图形未目检\",\"pdf_page_index\":96,\"printed_page_label\":\"88\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"m05\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:96 图5-6（文字层；reader 无图像输入）",
+      "observationSummary": "图5-6图题为双级行星齿轮机构，图注标注1内齿圈、2太阳轮、3内行星齿轮、4外行星齿轮、5行星架；图形未目检",
+      "pdfPageIndex": 96,
+      "printedPageLabel": "88",
+      "sectionId": "m05",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e2",
+      "@type": "auto:Evidence",
+      "assetId": "m05-96-b02",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05-96-b02\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e2\",\"locator\":\"MD page:96（文字层；reader 无图像输入）\",\"observation_summary\":\"行星齿轮机构可提供空档、倒档、直接档、超速档、减速档；靠执行元件约束不同元件改变传动方向与传动比\",\"pdf_page_index\":96,\"printed_page_label\":\"88\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"m05\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:96（文字层；reader 无图像输入）",
+      "observationSummary": "行星齿轮机构可提供空档、倒档、直接档、超速档、减速档；靠执行元件约束不同元件改变传动方向与传动比",
+      "pdfPageIndex": 96,
+      "printedPageLabel": "88",
+      "sectionId": "m05",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e3",
+      "@type": "auto:Evidence",
+      "assetId": "m05-96-b02",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05-96-b02\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e3\",\"locator\":\"MD page:96（文字层；reader 无图像输入）\",\"observation_summary\":\"外啮合两齿轮旋向相反（太阳轮与行星齿轮），内啮合旋向相同（行星齿轮与内齿圈）；三个基本元件为太阳轮、内齿圈、行星架\",\"pdf_page_index\":96,\"printed_page_label\":\"88\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"m05\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:96（文字层；reader 无图像输入）",
+      "observationSummary": "外啮合两齿轮旋向相反（太阳轮与行星齿轮），内啮合旋向相同（行星齿轮与内齿圈）；三个基本元件为太阳轮、内齿圈、行星架",
+      "pdfPageIndex": 96,
+      "printedPageLabel": "88",
+      "sectionId": "m05",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e4",
+      "@type": "auto:Evidence",
+      "assetId": "m05-96-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05-96-2\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e4\",\"locator\":\"MD page:96（文字层；reader 无图像输入）\",\"observation_summary\":\"单排单级齿数关系 Z1<Z2<Z3 且 Z1+Z2=Z3，Z1太阳轮、Z2内齿圈、Z3行星架虚拟齿数\",\"pdf_page_index\":96,\"printed_page_label\":\"88\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"m05\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_FORMULA_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:96（文字层；reader 无图像输入）",
+      "observationSummary": "单排单级齿数关系 Z1<Z2<Z3 且 Z1+Z2=Z3，Z1太阳轮、Z2内齿圈、Z3行星架虚拟齿数",
+      "pdfPageIndex": 96,
+      "printedPageLabel": "88",
+      "sectionId": "m05",
+      "sourceKind": "BOOK_FORMULA_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e5",
+      "@type": "auto:Evidence",
+      "assetId": "m05-96-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05-96-2\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e5\",\"locator\":\"MD page:96（文字层；reader 无图像输入）\",\"observation_summary\":\"规定 α=Z2/Z1，α大于1\",\"pdf_page_index\":96,\"printed_page_label\":\"88\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"m05\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_FORMULA_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:96（文字层；reader 无图像输入）",
+      "observationSummary": "规定 α=Z2/Z1，α大于1",
+      "pdfPageIndex": 96,
+      "printedPageLabel": "88",
+      "sectionId": "m05",
+      "sourceKind": "BOOK_FORMULA_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e6",
+      "@type": "auto:Evidence",
+      "assetId": "m05-96-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05-96-2\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e6\",\"locator\":\"MD page:96（文字层；reader 无图像输入）\",\"observation_summary\":\"单排单级运动方程 n1+αn2-(1+α)n3=0，n1太阳轮、n2内齿圈、n3行星架转速\",\"pdf_page_index\":96,\"printed_page_label\":\"88\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"m05\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_FORMULA_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:96（文字层；reader 无图像输入）",
+      "observationSummary": "单排单级运动方程 n1+αn2-(1+α)n3=0，n1太阳轮、n2内齿圈、n3行星架转速",
+      "pdfPageIndex": 96,
+      "printedPageLabel": "88",
+      "sectionId": "m05",
+      "sourceKind": "BOOK_FORMULA_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e7",
+      "@type": "auto:Evidence",
+      "assetId": "m05-96-b02",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05-96-b02\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e7\",\"locator\":\"MD page:96（文字层；reader 无图像输入）\",\"observation_summary\":\"单排机构有2个自由度；限制为1的三法：固定第三元件（高低倒档）、两元件同速（直接档）、三元件全定（滑行发动机制动）\",\"pdf_page_index\":96,\"printed_page_label\":\"88\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"m05\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:96（文字层；reader 无图像输入）",
+      "observationSummary": "单排机构有2个自由度；限制为1的三法：固定第三元件（高低倒档）、两元件同速（直接档）、三元件全定（滑行发动机制动）",
+      "pdfPageIndex": 96,
+      "printedPageLabel": "88",
+      "sectionId": "m05",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e8",
+      "@type": "auto:Evidence",
+      "assetId": "m05-96-b03",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05-96-b03\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p96:e8\",\"locator\":\"MD page:96（文字层；reader 无图像输入）\",\"observation_summary\":\"自行车行驶原理类比：地心比太阳轮、车轮比行星轮、车轴比行星架，由此推单级单排机构固定太阳轮或内齿圈时的旋向\",\"pdf_page_index\":96,\"printed_page_label\":\"88\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"m05\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:96（文字层；reader 无图像输入）",
+      "observationSummary": "自行车行驶原理类比：地心比太阳轮、车轮比行星轮、车轴比行星架，由此推单级单排机构固定太阳轮或内齿圈时的旋向",
+      "pdfPageIndex": 96,
+      "printedPageLabel": "88",
+      "sectionId": "m05",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e1",
+      "@type": "auto:Evidence",
+      "assetId": "m05-97-b01",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05-97-b01\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e1\",\"locator\":\"MD page:97（文字层；reader 无图像输入）\",\"observation_summary\":\"马拉车原理类比及结论：太阳轮固定时行星轮与行星架同向，内齿圈固定时两者反向\",\"pdf_page_index\":97,\"printed_page_label\":\"89\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"m05\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:97（文字层；reader 无图像输入）",
+      "observationSummary": "马拉车原理类比及结论：太阳轮固定时行星轮与行星架同向，内齿圈固定时两者反向",
+      "pdfPageIndex": 97,
+      "printedPageLabel": "89",
+      "sectionId": "m05",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e2",
+      "@type": "auto:Evidence",
+      "assetId": "m05-97-b02",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05-97-b02\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e2\",\"locator\":\"MD page:97（文字层；reader 无图像输入）\",\"observation_summary\":\"单排单级机构三基本元件6种组合加直接档与空档共8种传动方案，引出表5-1\",\"pdf_page_index\":97,\"printed_page_label\":\"89\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"m05\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:97（文字层；reader 无图像输入）",
+      "observationSummary": "单排单级机构三基本元件6种组合加直接档与空档共8种传动方案，引出表5-1",
+      "pdfPageIndex": 97,
+      "printedPageLabel": "89",
+      "sectionId": "m05",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e3",
+      "@type": "auto:Evidence",
+      "assetId": "m05-97-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05-97-1\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e3\",\"locator\":\"MD page:97 表5-1（文字层；reader 无图像输入）+ 源PDF词坐标重建\",\"observation_summary\":\"表5-1单排单级8行方案：固定太阳轮2行同向、固定内齿圈2行同向、固定行星架2行反向，另有直接档同速与空档不传递动力；列归属经PDF词坐标重建\",\"pdf_page_index\":97,\"printed_page_label\":\"89\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"m05\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_TABLE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:97 表5-1（文字层；reader 无图像输入）+ 源PDF词坐标重建",
+      "observationSummary": "表5-1单排单级8行方案：固定太阳轮2行同向、固定内齿圈2行同向、固定行星架2行反向，另有直接档同速与空档不传递动力；列归属经PDF词坐标重建",
+      "pdfPageIndex": 97,
+      "printedPageLabel": "89",
+      "sectionId": "m05",
+      "sourceKind": "BOOK_TABLE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e4",
+      "@type": "auto:Evidence",
+      "assetId": "m05-97-3",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05-97-3\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e4\",\"locator\":\"MD page:97（文字层；reader 无图像输入）\",\"observation_summary\":\"单排双级齿数关系 Z3=Z2-Z1，Z1太阳轮、Z2内齿圈、Z3行星架虚拟齿数\",\"pdf_page_index\":97,\"printed_page_label\":\"89\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"m05\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_FORMULA_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:97（文字层；reader 无图像输入）",
+      "observationSummary": "单排双级齿数关系 Z3=Z2-Z1，Z1太阳轮、Z2内齿圈、Z3行星架虚拟齿数",
+      "pdfPageIndex": 97,
+      "printedPageLabel": "89",
+      "sectionId": "m05",
+      "sourceKind": "BOOK_FORMULA_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e5",
+      "@type": "auto:Evidence",
+      "assetId": "m05-97-3",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05-97-3\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e5\",\"locator\":\"MD page:97（文字层；reader 无图像输入）\",\"observation_summary\":\"单排双级同样规定 α=Z2/Z1，α大于1\",\"pdf_page_index\":97,\"printed_page_label\":\"89\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"m05\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_FORMULA_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:97（文字层；reader 无图像输入）",
+      "observationSummary": "单排双级同样规定 α=Z2/Z1，α大于1",
+      "pdfPageIndex": 97,
+      "printedPageLabel": "89",
+      "sectionId": "m05",
+      "sourceKind": "BOOK_FORMULA_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e6",
+      "@type": "auto:Evidence",
+      "assetId": "m05-97-3",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05-97-3\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e6\",\"locator\":\"MD page:97（文字层；reader 无图像输入）\",\"observation_summary\":\"单排双级运动方程 n1-αn2-(1-α)n3=0，n1太阳轮、n2内齿圈、n3行星架转速\",\"pdf_page_index\":97,\"printed_page_label\":\"89\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"m05\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_FORMULA_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:97（文字层；reader 无图像输入）",
+      "observationSummary": "单排双级运动方程 n1-αn2-(1-α)n3=0，n1太阳轮、n2内齿圈、n3行星架转速",
+      "pdfPageIndex": 97,
+      "printedPageLabel": "89",
+      "sectionId": "m05",
+      "sourceKind": "BOOK_FORMULA_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e7",
+      "@type": "auto:Evidence",
+      "assetId": "m05-97-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05-97-2\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e7\",\"locator\":\"MD page:97 表5-2（文字层；reader 无图像输入）+ 源PDF词坐标重建\",\"observation_summary\":\"表5-2单排双级6行方案：固定太阳轮减速/增速同向、固定内齿圈两行不确定反向、固定行星架增速/减速同向；列归属经PDF词坐标重建\",\"pdf_page_index\":97,\"printed_page_label\":\"89\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"m05\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_TABLE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:97 表5-2（文字层；reader 无图像输入）+ 源PDF词坐标重建",
+      "observationSummary": "表5-2单排双级6行方案：固定太阳轮减速/增速同向、固定内齿圈两行不确定反向、固定行星架增速/减速同向；列归属经PDF词坐标重建",
+      "pdfPageIndex": 97,
+      "printedPageLabel": "89",
+      "sectionId": "m05",
+      "sourceKind": "BOOK_TABLE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e8",
+      "@type": "auto:Evidence",
+      "assetId": "m05-97-b06",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05-97-b06\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e8\",\"locator\":\"MD page:97（文字层；reader 无图像输入）\",\"observation_summary\":\"实际应用：车用行星齿轮机构常由2～4个单排组成、有2个以上自由度，须约束基本元件至1个自由度；可形成4～9个前进档与1或2个倒档\",\"pdf_page_index\":97,\"printed_page_label\":\"89\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"m05\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:97（文字层；reader 无图像输入）",
+      "observationSummary": "实际应用：车用行星齿轮机构常由2～4个单排组成、有2个以上自由度，须约束基本元件至1个自由度；可形成4～9个前进档与1或2个倒档",
+      "pdfPageIndex": 97,
+      "printedPageLabel": "89",
+      "sectionId": "m05",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
       "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0001",
       "@type": "auto:Relation",
       "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s2t4:0002\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k23\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0001\",\"predicate\":\"occurs_in\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k01\"}",
@@ -18998,6 +21787,236 @@
       "predicate": "has_part",
       "status": null,
       "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0524"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0200",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0002\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0603\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0200\",\"predicate\":\"has_component\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0601\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0002",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0603",
+      "predicate": "has_component",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0601"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0201",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0003\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0603\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0201\",\"predicate\":\"has_component\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0602\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0003",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0603",
+      "predicate": "has_component",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0602"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0202",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0008\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0602\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0202\",\"predicate\":\"has_type\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0604\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0008",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0602",
+      "predicate": "has_type",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0604"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0203",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0009\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0602\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0203\",\"predicate\":\"has_type\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0605\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0009",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0602",
+      "predicate": "has_type",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0605"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0204",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0012\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0605\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0204\",\"predicate\":\"has_component\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0012",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0605",
+      "predicate": "has_component",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0205",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0013\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0605\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0205\",\"predicate\":\"has_component\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0607\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0013",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0605",
+      "predicate": "has_component",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0607"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0206",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0015\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0607\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0206\",\"predicate\":\"has_component\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0608\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0015",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0607",
+      "predicate": "has_component",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0608"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0207",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0016\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0607\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0207\",\"predicate\":\"has_component\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0609\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0016",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0607",
+      "predicate": "has_component",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0609"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0208",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0017\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0607\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0208\",\"predicate\":\"has_component\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0610\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0017",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0607",
+      "predicate": "has_component",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0610"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0209",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0023\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0209\",\"predicate\":\"meshes_with\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0612\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0023",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615",
+      "predicate": "meshes_with",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0612"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0210",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0024\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0210\",\"predicate\":\"meshes_with\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0613\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0024",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615",
+      "predicate": "meshes_with",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0613"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0211",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0026\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0602\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0211\",\"predicate\":\"illustrated_in\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0626\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0026",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0602",
+      "predicate": "illustrated_in",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0626"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0212",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0027\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0611\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0212\",\"predicate\":\"illustrated_in\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0627\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0027",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0611",
+      "predicate": "illustrated_in",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0627"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0213",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0030\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0213\",\"predicate\":\"has_type\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0616\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0030",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606",
+      "predicate": "has_type",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0616"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0214",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0031\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0214\",\"predicate\":\"has_type\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0617\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0031",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606",
+      "predicate": "has_type",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0617"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0215",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0032\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0215\",\"predicate\":\"has_type\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0618\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0032",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606",
+      "predicate": "has_type",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0618"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0216",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0033\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0216\",\"predicate\":\"has_type\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0619\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0033",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0606",
+      "predicate": "has_type",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0619"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0217",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0039\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0616\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0217\",\"predicate\":\"illustrated_in\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0628\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0039",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0616",
+      "predicate": "illustrated_in",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0628"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0218",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0040\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0617\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0218\",\"predicate\":\"illustrated_in\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0629\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0040",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0617",
+      "predicate": "illustrated_in",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0629"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0219",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0041\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0618\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0219\",\"predicate\":\"illustrated_in\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0630\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0041",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0618",
+      "predicate": "illustrated_in",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0630"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0220",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0046\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0619\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0220\",\"predicate\":\"illustrated_in\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0631\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0046",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0619",
+      "predicate": "illustrated_in",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0631"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0221",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0053\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0612\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0221\",\"predicate\":\"externally_meshes_with\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0053",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0612",
+      "predicate": "externally_meshes_with",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0222",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0054\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0222\",\"predicate\":\"internally_meshes_with\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0613\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05:0054",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0615",
+      "predicate": "internally_meshes_with",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0613"
     }
   ]
 }
