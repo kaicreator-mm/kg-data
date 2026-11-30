@@ -9112,6 +9112,182 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e4.  
 - **has_usage_decline**: 书中观察到的现状：油压表被很多修理人员冷落，有人工具箱里压根没有一个油压表，诊断不靠油压值，只顾一个劲换零件。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p52:e4.  
+- **has_limitation**: 解码器上显示的压力值并不总是实际的油压值。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e1.  
+- **has_reference**: 克莱斯勒的 45RFE、545RFE 和 42-48RE 系列变速器采用闭路控制，装有把油压值传给电脑的传感器；而很多其他型号的变速器没有这种传感器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e1.  
+- **has_meaning**: 在没有油压传感器的变速器上，解码器上看到的压力数据其实是电控单元发给 EPC 电磁阀的命令值。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e1.  
+- **has_meaning**: 这个命令值本应与油压表实测的压力相同；若两者一致，说明 EPC 电磁阀、油压调节阀和油泵都工作正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e1.  
+- **has_limitation**: 如果不用油压表实际测量，就无法断定实际油压是否正常——要记住解码器上的油压值不总是等于实际油压值。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e1.  
+- **has_variation**: 只有个别变速器（例如奔驰 722.6）没有任何油压测试口；好在很多变速器为每一条油路都提供了测试口，这是最能充分发挥油压表作用的情形。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e2.  
+- **has_use**: 利用各油路的测试口可以单独检测每个离合器油路的压力，再与主油压比较，判断该离合器油路有没有泄压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e2.  
+- **applies_when**: 需要使用油压表的情形之一：挂入 D 档时或换档时感觉到打滑或空转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e3.  
+- **applies_when**: 需要使用油压表的情形之二：挂入 D 档时感觉到滞后。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e3.  
+- **applies_when**: 需要使用油压表的情形之三：挂入 D 档或换档时有冲击、不连续的感觉。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e3.  
+- **applies_when**: 需要使用油压表的情形之四：遇到变矩器锁止打滑，而变速器上设有变矩器进油和锁止离合器释放油压的检测口。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e3.  
+- **applies_when**: 需要使用油压表的情形之五：想了解正常的变速器在工作、换档或加速时油压如何变化——不了解正常油压的变化，就很难判断不正常的油压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e3.  
+- **has_rule**: 油压需要通过汽车路试来检测。有效使用油压表诊断的基本规则之一：所用油压表的量程要比预想的最大油压再大一些。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e4.  
+- **has_rule**: 规则之二：油压要在车辆路试时测量，不要把车放在举升机上测，因为举升机上变速器的载荷与实际行驶时完全不同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e4.  
+- **has_rule**: 规则之三：避免把油压表接进车里——可以把表贴在刮水器上，或请助手在路试时举在车外；油压表破裂把油漏在车内会非常难清洗。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e4.  
+- **has_rule**: 规则之四：确保连接油压表的油管远离热源和一切运动的零件（如驱动轴、风扇叶片和连接杆），以免油管损坏并影响读数。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e4.  
+- **has_rule**: 规则之五：如果接了压力表导致路试时机舱盖不能完全关闭，要采取保护措施，防止路试中机舱盖突然弹开。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e4.  
+- **has_design_characteristic**: 大多数主油压检测口对油压没有任何限流，油压直接来自油泵或主调压阀；检测口前没有节流，所以即使某个离合器或制动带油路有泄漏，也仍能较准确地测得主油压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e5.  
+- **located_at**: 制动带与离合器油路的检测口，大多设在供油节流孔之后、被执行元件之前；这个节流孔通常较小，进入该油路的流量很有限，所以即便离合器油路有泄漏，也不太影响主油压的读数。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e5.  
+- **has_example**: 例子：某离合器油路经一个直径 1.65mm 的节流孔供油，安装离合器时活塞上的唇形油封被切坏；供油时不论油压多大，该离合器的油压表都只显示 0 或接近 0，因为泄漏量远大于进油量；而主油压表只显示很小的压降，因为主油压的供油量比经这个 1.65mm 节流孔的供油量大得多。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p53:e5.  
+- **has_limit**: 如果某个离合器油路的油压与主油压相差超过 10%，说明该离合器油路有不正常的泄漏；相差小于 10% 属于正常，因为离合器上的密封环并不能完全密封。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p54:e1.  
+- **has_reference**: 安装阀体前对各液压执行元件做气压测试时，常能听到一点空气漏出的声音，那就是小于 10% 的正常泄漏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p54:e1.  
+- **measured_by**: 油泵的状态可以用油压表检查：测量怠速时的最低主油压和最高主油压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p54:e2.  
+- **has_test_condition**: 电控变速器只要断开 EPC 电磁阀就能得到最高主油压；老式的靠连接杆或连接线控制主油压增压的液控变速器，把机构移到最高油压位置；有些变速器的增压由真空管控制，则断开真空管。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p54:e2.  
+- **has_limit**: 不论哪种变速器，一旦创造了产生最高主油压的条件，就应看到怠速时出现最高主油压，否则意味着油泵的容量有问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p54:e2.  
+- **may_indicate**: 出现换档冲击时观察主油压的变化：如果主油压在换档前正常而在换档执行后不再正常，说明被执行的那个离合器有泄漏，或者错误的（非原厂的）摩擦片或 ATF 是问题的原因。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p54:e3.  
+- **has_reference**: 不同品牌的摩擦片和 ATF 会使离合器起作用的快慢不同；使用原厂的离合器摩擦片和正确的 ATF 总是最好的做法。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p54:e3.  
+- **has_function**: 许多新款车辆由电脑监测换档过程中传动比的变化时间；如果在预期时间内传动比没有变化，电控单元会升高主油压，使离合器或制动带动作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p54:e4.  
+- **has_rule**: 如果换档进行前油压已经过高，就要怀疑油压控制系统或输入电控单元的信号出了问题；关键在于查看电控单元的命令：电脑命令油压增高，就应检查变速器以外的地方；电脑命令主油压正常，就要查看变速器内部。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p54:e4.  
+- **may_indicate**: 油压表读数不断波动的原因之一：滤网有裂缝或油泵吸入端漏气。空气可以被压缩而 ATF 不能，空气被油泵压缩时油压下降，进入油泵的 ATF 突然增多时油压升高；这一过程剧烈发生时指针就会来回摆动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p54:e5.  
+- **may_indicate**: 原因之二：油泵内的叶片定位圈断裂，使叶片在大载荷时发生位置移动。这两种情况通常都伴有异响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p54:e5.  
+- **has_reference**: 一些变速器外接油压表时要用转换接头，使用起来有时麻烦；但它能快速、低成本地诊断出故障原因，节省时间和金钱，应当把它作为诊断变速器故障的常规方法。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p54:e6.  
+- **has_reference**: 分解阀体时阀套或端塞常会卡死在阀孔里拔不出来，这是经常遇到的问题，可以用一些小工具解决；方法有很多，有时需要先在端塞上打个孔，有时不需要，主要目的是牢固地抓牢被卡死的零件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p55:e1.  
+- **shown_in_figure**: 图 4-1 展示的是经过改装的拆卸工具：几根长短不一的螺栓、一根长柄且头部带螺纹的旋杆，以及滑动锤等。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p55:e2.  
+- **has_step**: 长短不一的螺栓或长柄带螺纹的旋杆都可以旋入卡死的阀套内，再连上一个螺母，配合滑动锤把阀套敲出来。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p56:e1.  
+- **has_step**: 如果零件还是出不来，可以在卡死零件的周围（而不是在零件本身上）加一点热，阀孔受热膨胀后就能把零件取出；这些小工具都能从五金店买到，稍加改装即可，非常管用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p56:e1.  
+- **has_step**: 阀套没有开孔、无法使用旋杆时，可从旁边的螺栓孔斜着用钻头打一个通向该阀套的孔，然后取出卡死的阀套或滑阀（图 4-2）；这个孔可以用螺栓头加一个铜垫圈封堵（图 4-3）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p56:e2.  
+- **has_step**: 被卡死的滑阀处在底部封闭的盲孔内时，可以在阀体上钻一个与铝铆钉配合的开口，从开口把卡死的滑阀推出，再把铝铆钉敲入孔内并敲平，使之牢牢固定在开口中把孔堵住。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p56:e4.  
+- **has_example**: 具体例子：CD4E 阀体内的蓄能器活塞有时会死死卡在阀孔内拿不出来，在图 4-4 箭头所指处钻孔即可取出；索奈克斯的 CD4E 蓄能器修包里除了改良的替换活塞外还带一个铆钉，它的作用就是封堵拆卸时开的孔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p56:e4.  
+- **shown_in_figure**: 图 4-4 的图内文字写明：为拆下卡死的蓄能器活塞，可用直径 1/4m 的钻头在中间的阀体上开孔（其中一个活塞必须先拆下），拆 2-4 档蓄能器活塞则在另一处开孔。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p56:e5.  
+- **has_reference**: 很多小工具在维修阀体时特别实用，关键在于操作者能否发挥各工具的作用，这需要经验和创造力；图 4-5 展示了应放在阀体修理台上的工具，并从正上方 12 点位置起按顺时针方向依次说明。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e1.  
+- **has_tool**: 图 4-5 清单第 1 项是「一字旋具」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_use**: 在拆卸或测试滑阀时可以当小撬棒来推动滑阀；只能在阀的侧面上使用，不能在阀的边角附近或滑阀工作面上使用，否则会损坏滑阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_tool**: 图 4-5 清单第 2 项是「钩子（镐）或划线针」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_use**: 拆卸滑阀时使用；禁止在铝阀的边角处使用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_tool**: 图 4-5 清单第 3 项是「牙医用的钩子」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_use**: 也在拆卸滑阀时使用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_tool**: 图 4-5 清单第 4 项是「钢丝」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_use**: 非常硬，能方便地伸到物体（比如阀孔）的底部。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_tool**: 图 4-5 清单第 5 项是「各种不同的细棍」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_use**: 可用来把物体插入阀孔，或用来堵住某些节流孔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_tool**: 图 4-5 清单第 6 项是「凿子」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_use**: 可用来平整阀体表面：阀体表面因碰撞等产生凹陷或划痕会造成阀体与密封垫之间的密封问题，可用这种凿子把阀体平面上划开的材质推回划痕里，再放在平板上用砂纸或锉刀打磨平面。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_tool**: 图 4-5 清单第 7 项是「手电筒」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_use**: 小型高强度笔形手电筒在检验孔磨损时最有用：既可观察阀孔内壁的磨损，也可用光照法检查滑阀与阀孔之间的间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_tool**: 图 4-5 清单第 8 项是「湿气测试片」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_use**: 真空测试和湿气测试都要用到，小巧实用、成本极低；透明特性使被盖住的油路对测试者清晰可见。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_tool**: 图 4-5 清单第 9 项是「衬垫刮刀」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_use**: 只有一边被磨得很锋利，更换阀体密封垫时使用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_tool**: 图 4-5 清单第 10 项是「可控的空气喷嘴和各种专业接头」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_use**: 可控流量的喷嘴在国内比较少见；对阀体油路做空气测试时很有用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_tool**: 图 4-5 清单第 11 项是「各种钳子」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_use**: 拆卸阀体零件时使用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_tool**: 图 4-5 清单第 12 项是「金属修整工具」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_use**: 零件去毛刺用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_tool**: 图 4-5 清单第 13 项是「磁铁」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_use**: 用来吸住细小的铁制零件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_tool**: 图 4-5 清单第 14 项是「检验硬度用的锉刀」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2.  
+- **has_use**: 用来检查滑阀表面镀膜的硬度（图 4-6）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e1.  
+- **has_tool**: 图 4-5 清单第 15 项是「带螺纹的端塞拔具」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e1.  
+- **has_use**: 用来拆下卡住的阀体端塞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e1.  
+- **has_tool**: 图 4-5 清单第 16 项是「孔整形工具」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e1.  
+- **has_use**: 阀孔磨损不严重、只是内壁略有失圆或表面不平整时，可用它整形阀孔；磨损严重时则需要铰孔才能彻底修复。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e1.  
+- **has_tool**: 图 4-5 清单第 17 项是「定位销」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e1.  
+- **has_use**: 正确组装所需。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e1.  
+- **has_tool**: 图 4-5 清单第 18 项是「卡管器」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e1.  
+- **has_use**: 阀套装入阀孔内过松时，可用它的小砂轮在阀套外圆上走一圈，使阀套与阀孔配合紧密不松动；普通五金店都能买到。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e1.  
+- **has_purpose**: 很多滑阀表面都有阳极电镀膜，用来让滑阀更耐磨；原厂对不同的阀采用不同硬度级别的镀膜。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p57:e2, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e1.  
+- **has_type**: Ⅰ型和Ⅱ型膜都是软磨，只有Ⅲ型膜才是硬磨，其硬度是钢的 2 倍；检验硬度用的锉刀就是用来检查滑阀表面镀膜硬度的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e1.  
+- **shown_in_figure**: 图 4-6 是用锉刀在滑阀上检验镀膜硬度的操作照片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e2.  
+- **has_reference**: 很多人喜欢用细砂纸清洗阀孔内部，这在国内行业里已成习惯，但缺点是砂纸会损伤阀孔表面。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e3.  
+- **has_use**: 图 4-7 中的毛刷是清洗阀孔的好办法，不会损伤阀孔内壁；阀孔边缘有毛刺时，可以把它固定在电钻上高速旋转，轻松去除毛刺。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e3.  
+- **has_use**: 图 4-7 下方的百洁布也是清洗阀体的常用工具：把它绑在电钻上高速旋转，能深入阀孔内部清洁，同时又不损伤阀体表面。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e3.  
+- **shown_in_figure**: 图 4-7 展示了毛刷、百洁布等常用工具。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e4.  
+- **has_warning**: 用砂纸清洗阀孔最大的坏处是会破坏阀孔边缘的直角：砂纸打磨到这些直角处会产生倒角，破坏滑阀的自清洁作用，杂质因此更容易进入滑阀与阀孔之间的间隙，损坏滑阀和阀体；这类细节在日常操作中普遍被忽略，导致很多不必要的返工。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e3.  
+- **has_step**: 用上述工具清洗阀孔后，吹干阀体并进行真空测试；如果磨损量已经低于临界值，就必须用铰孔来修复磨损的阀孔——用砂纸打磨只会让滑阀间隙越来越大、更容易卡滞并导致过量泄压；铰孔修复工具和操作台另行介绍。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e3.  
+- **has_reference**: 很多阀体端塞或改良的滑阀及阀套带有密封圈的设计，例如宝马 6HP 系列阀体（见图 4-8）里就有不少这种端塞，其中一些带 1 个胶圈，另一些带 2 个。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e5.  
+- **has_warning**: 把旧端塞原样装回去虽然容易，但旧端塞上的胶圈往往已经老化，端塞本身也可能在滑阀和弹簧的长时间撞击下变形，由此造成的泄压会引起各种换档故障，而且难以找到故障根源；因此维修阀体时往往需要更换这些端塞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p58:e5.  
 - **part_of**: 冷却系统（冷却系）是发动机的组成系统；本书第四章研究对象为『发动机冷却系统的构造与维修』。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p37:e1.  
 - **has_component**: 冷却系统的组成包括冷却装置（知识网络『组成』分支之一）。  
