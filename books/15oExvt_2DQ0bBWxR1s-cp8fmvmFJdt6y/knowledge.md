@@ -1224,3 +1224,93 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e3.  
 - **labelled_as**: 图1-29图注编号23为连接头。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p40:e3.  
+- **supplies_power_to**: 图1-30中蓄电池引出的供电母线分成两路，其中上面一路串接300A熔丝后形成上部供电轨。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e2.  
+- **supplies_power_to**: 图1-30中蓄电池供电母线的下面一路串接200A熔丝后形成下部供电轨。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e2.  
+- **wired_to**: 图1-30中蓄电池的一端与电源总开关串接，该开关画在蓄电池与底部搭铁线之间。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e2.  
+- **is_grounded_at**: 电源总开关的下端接到图1-30底部的搭铁线，左下角画有搭铁符号。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e2.  
+- **supplies_power_to**: 点火钥匙开关从200A熔丝之后的下部供电轨取电。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e2.  
+- **wired_to**: 点火钥匙开关的出线接点火继电器的线圈侧。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e2.  
+- **is_grounded_at**: 点火继电器线圈的另一端沿竖线下接到图1-30底部的搭铁线。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e2.  
+- **supplies_power_to**: 上部供电轨（300A熔丝之后）接点火继电器的触点侧，为继电器输出供电。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e2.  
+- **supplies_power_to**: 点火继电器触点的输出向下串接10A熔丝。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e2.  
+- **supplies_power_to**: 10A熔丝的出线串接离合器开关。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e2.  
+- **supplies_power_to**: 离合器开关的出线串接排气制动开关。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e2.  
+- **supplies_power_to**: 排气制动开关的出线向下接排气制动电磁阀，图中该阀画成线圈与阀一体的组合件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e2.  
+- **supplies_power_to**: 排气制动开关的出线在电磁阀之前分出一条并联支路接排气制动指示灯。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e2.  
+- **wired_to**: 排气制动电磁阀线圈的出线向下串接油门开关。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e2.  
+- **is_grounded_at**: 油门开关的下端接到图1-30底部的搭铁线。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e2.  
+- **is_grounded_at**: 排气制动指示灯的另一端接到图1-30底部的搭铁线。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e2.  
+- **has_answer**: 问22问的是五菱微型车ABS的构成与各部件功能，答案核心即ABS系统本身及其主要零部件的功能清单。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e1.  
+- **has_component**: 书中给出的ABS构成清单为：电子液压控制单元（即ECU）、轮速传感器、液压装置等，ECU是其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e1.  
+- **has_component**: ABS的组成清单中包含轮速传感器；文中提到ECU接收4个轮速传感器送来的信号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e1.  
+- **has_component**: ABS组成清单中的液压装置，与功能条目3及图1-31图注编号12所写的ABS液压单元按同一部件归并。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e1.  
+- **has_function**: ECU接收4个轮速传感器送来的信号，算出每个车轮的速度与加减速度，据此判断车轮的滑移状态，再驱动电磁阀及电动机，使液压制动管路实现增压、减压与维持三种状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e1.  
+- **has_function**: 轮速传感器的功用是感知每个车轮的转速，并把信号送到ABS电控单元。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e1.  
+- **has_function**: ABS电控单元依据各轮速传感器的信号形成操作信号并输出，同时对每个车轮的制动轮缸进行液压控制，从而防止车轮抱死。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e1.  
+- **has_function**: ABS液压单元按照ABS电控单元的指令进行操作，控制每一个车轮轮缸的液压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e1.  
+- **has_function**: 电磁阀继电器装在ABS电控单元内，其作用是向电磁阀提供动力（供电）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p41:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p42:e1.  
+- **has_function**: ABS泵电动机继电器装在ABS电控单元内，负责向ABS泵电动机供电。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p42:e1.  
+- **has_function**: 当系统运行出现错误时，ABS警告灯闪亮提示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p42:e1.  
+- **labelled_as**: 图1-31图注中编号1、4、5、11对应的部件是轮速传感器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p42:e2.  
+- **labelled_as**: 图1-31图注中编号2对应的部件是制动灯开关。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p42:e2.  
+- **labelled_as**: 图1-31图注中编号3对应的部件是组合仪表上的ABS警告灯。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p42:e2.  
+- **labelled_as**: 图1-31图注中编号6对应的部件是二极管。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p42:e2.  
+- **labelled_as**: 图1-31图注中编号7对应的部件是ABS电控单元。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p42:e2.  
+- **labelled_as**: 图1-31图注中编号8对应的部件是ABS电磁阀继电器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p42:e2.  
+- **labelled_as**: 图1-31图注中编号9对应的部件是故障诊断座。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p42:e2.  
+- **labelled_as**: 图1-31图注中编号10对应的部件是ABS泵电动机继电器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p42:e2.  
+- **labelled_as**: 图1-31图注中编号12对应的部件是ABS液压单元。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p42:e2.  
+- **labelled_as**: 图1-31图注中编号13对应的部件是轮速传感器转子（齿圈）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p42:e2.  
+- **has_answer**: 问23问蓄电池的组成及功用，答案核心是蓄电池的单格串联结构、内部组成部件以及免维护蓄电池的状态判断方法。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p42:e1.  
+- **has_composition**: 蓄电池由3个或6个单格电池串联构成，每个单格的电压约2V，串联后得到6V或12V两种规格供汽车选用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p42:e1.  
+- **has_composition**: 普通铅酸蓄电池的主要组成部件为极板、隔板、电解液、外壳和极桩等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p43:e1.  
+- **has_component**: 现代汽车一般装用免维护蓄电池，除两个极桩外不再设加液塞与通气孔，但一般都布置蓄电池性能观察孔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p43:e1.  
+- **indicates**: 观察孔显示绿色时，表示蓄电池工作状态良好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p43:e1.  
+- **indicates**: 充电量低于额定容量的65%时，内部小球会沉到笼底，电量指示器的显示变模糊；呈淡绿色或黑色说明蓄电池充电不足，需要充电。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p43:e1.  
+- **indicates**: 电解液少于极限值时，密度计顶端的指示窗会变成透明无色或淡黄色，意味着电解液已降到极限或电池内部受损，即蓄电池已达寿命，应予更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p43:e1.  
+- **located_at**: 性能观察孔布置在蓄电池顶部。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p43:e1.  
