@@ -35,7 +35,7 @@
     {
       "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
       "@type": "auto:KnowledgeGraph",
-      "canonicalJson": "{\"book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"coverage_summary\":{\"assets_processed\":29,\"assets_total\":31,\"pages_blocked\":182,\"pages_processed\":16,\"pages_total\":198,\"sections_closed\":3,\"sections_total\":3},\"generation_receipt\":{\"chapters\":[\"c02s1s2\",\"c02c\",\"c03\"],\"extractors\":[\"glm-flash-free\",\"glm-flash-user\"],\"generated_utc\":\"2026-11-30T01:00:05+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"0364927be1800863eee177829f5b8c2b2df629de83b14e1502129547548bfb52\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":3,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":23,\"id\":\"c02s1s2\",\"label\":\"学习情境二 停车制动失效故障的诊断与修复：一、驻车制动器的概述；二、中央制动器（pdf 20-23）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":20},{\"end_pdf_page\":29,\"id\":\"c02c\",\"label\":\"学习情境二末尾（带驻车制动机构的盘式制动器，图 2.7）+ 学习情境三 ABS 失效故障的诊断与修复：一、概述（理论基础、制动力与滑移率公式、ABS 功用与分类、控制过程）；二、结构与工作原理（传感器：轮速传感器、G 传感器，图 3.1~3.4）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":24},{\"end_pdf_page\":35,\"id\":\"c03\",\"label\":\"学习情境三（续）ABS ECU（图 3.5）、执行元件的液压控制装置（电动泵、蓄压器、主控制阀、电磁阀、三类开关，图 3.6~3.9）、液压控制装置分类（循环式四过程；可变容积式常规/减压/保压起段，图 3.10~3.15，未完）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":30}],\"source\":{\"drive_file_id\":\"1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"edition\":null,\"isbn\":null,\"pdf_page_count\":198,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"0364927be1800863eee177829f5b8c2b2df629de83b14e1502129547548bfb52\",\"title\":\"汽车行驶转向制动系统的故障诊断与修复（褚红宽主编）\"}}",
+      "canonicalJson": "{\"book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"coverage_summary\":{\"assets_processed\":35,\"assets_total\":38,\"pages_blocked\":176,\"pages_processed\":22,\"pages_total\":198,\"sections_closed\":4,\"sections_total\":4},\"generation_receipt\":{\"chapters\":[\"c02s1s2\",\"c02c\",\"c03\",\"c03b\"],\"extractors\":[\"glm-flash-free\",\"glm-flash-user\",\"kimi-executor\"],\"generated_utc\":\"2026-11-30T03:28:51+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"0364927be1800863eee177829f5b8c2b2df629de83b14e1502129547548bfb52\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":4,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":23,\"id\":\"c02s1s2\",\"label\":\"学习情境二 停车制动失效故障的诊断与修复：一、驻车制动器的概述；二、中央制动器（pdf 20-23）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":20},{\"end_pdf_page\":29,\"id\":\"c02c\",\"label\":\"学习情境二末尾（带驻车制动机构的盘式制动器，图 2.7）+ 学习情境三 ABS 失效故障的诊断与修复：一、概述（理论基础、制动力与滑移率公式、ABS 功用与分类、控制过程）；二、结构与工作原理（传感器：轮速传感器、G 传感器，图 3.1~3.4）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":24},{\"end_pdf_page\":35,\"id\":\"c03\",\"label\":\"学习情境三（续）ABS ECU（图 3.5）、执行元件的液压控制装置（电动泵、蓄压器、主控制阀、电磁阀、三类开关，图 3.6~3.9）、液压控制装置分类（循环式四过程；可变容积式常规/减压/保压起段，图 3.10~3.15，未完）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":30},{\"end_pdf_page\":41,\"id\":\"c03b\",\"label\":\"学习情境三（续）可变容积式增压/特点、故障指示灯、典型 ABS／MK20-I 特点与 ECU 自检、液压控制单元四阶段阀态（图3.16~3.24）、故障安全态、K47/K118 警告灯、ABS 系统检修（诊断 4 步、修理 3 步与注意事项，末句截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":36}],\"source\":{\"drive_file_id\":\"1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"edition\":null,\"isbn\":null,\"pdf_page_count\":198,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"0364927be1800863eee177829f5b8c2b2df629de83b14e1502129547548bfb52\",\"title\":\"汽车行驶转向制动系统的故障诊断与修复（褚红宽主编）\"}}",
       "ontologyVersion": "automotive-books-kg-ontology-1.0",
       "reviewStatus": "GENERATED_REVIEW_PENDING",
       "schemaVersion": "1.0.0"
@@ -989,6 +989,366 @@
       "domain": "",
       "kind": "component",
       "label": "传动轴"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0401",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0401\",\"kind\":\"System\",\"label\":\"可变容积式ABS系统\"}",
+      "domain": "",
+      "kind": "System",
+      "label": "可变容积式ABS系统"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0402",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0402\",\"kind\":\"Component\",\"label\":\"液压部件（ABS液压调节装置）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "液压部件（ABS液压调节装置）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0403",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0403\",\"kind\":\"Component\",\"label\":\"制动主缸\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "制动主缸"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0404",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0404\",\"kind\":\"Component\",\"label\":\"制动踏板\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "制动踏板"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0405",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0405\",\"kind\":\"Component\",\"label\":\"单向阀\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "单向阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0406",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0406\",\"kind\":\"Component\",\"label\":\"储能器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "储能器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0407",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0407\",\"kind\":\"Component\",\"label\":\"电磁阀\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "电磁阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0408",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0408\",\"kind\":\"Component\",\"label\":\"柱塞\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "柱塞"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0409",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0409\",\"kind\":\"Component\",\"label\":\"车轮\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "车轮"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0410",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0410\",\"kind\":\"Component\",\"label\":\"线圈\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "线圈"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0411",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0411\",\"kind\":\"Sensor\",\"label\":\"车轮转速传感器\"}",
+      "domain": "",
+      "kind": "Sensor",
+      "label": "车轮转速传感器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0412",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0412\",\"kind\":\"Component\",\"label\":\"制动轮缸\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "制动轮缸"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0413",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0413\",\"kind\":\"Component\",\"label\":\"储液缸\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "储液缸"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0414",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0414\",\"kind\":\"ECU\",\"label\":\"电控单元\"}",
+      "domain": "",
+      "kind": "ECU",
+      "label": "电控单元"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0415",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0415\",\"kind\":\"Component\",\"label\":\"动力活塞\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "动力活塞"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0416",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0416\",\"kind\":\"Component\",\"label\":\"红色制动故障指示灯\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "红色制动故障指示灯"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0417",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0417\",\"kind\":\"Component\",\"label\":\"琥珀色ABS故障指示灯\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "琥珀色ABS故障指示灯"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "桑塔纳2000GSi轿车、捷达系列轿车",
+      "canonicalJson": "{\"applicability\":\"桑塔纳2000GSi轿车、捷达系列轿车\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"kind\":\"System\",\"label\":\"MK20-I型ABS系统\"}",
+      "domain": "",
+      "kind": "System",
+      "label": "MK20-I型ABS系统"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0419",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0419\",\"kind\":\"Component\",\"label\":\"ABS控制器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "ABS控制器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0420",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0420\",\"kind\":\"Component\",\"label\":\"制动主缸和真空助力器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "制动主缸和真空助力器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0421",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0421\",\"kind\":\"Connector\",\"label\":\"自诊断插口\"}",
+      "domain": "",
+      "kind": "Connector",
+      "label": "自诊断插口"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0422",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0422\",\"kind\":\"Component\",\"label\":\"ABS故障警告灯（K47）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "ABS故障警告灯（K47）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0423",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0423\",\"kind\":\"Component\",\"label\":\"制动警告灯（K118）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "制动警告灯（K118）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0424",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0424\",\"kind\":\"Sensor\",\"label\":\"后轮转速传感器（G44/G46）\"}",
+      "domain": "",
+      "kind": "Sensor",
+      "label": "后轮转速传感器（G44/G46）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0425",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0425\",\"kind\":\"Component\",\"label\":\"制动灯开关（F）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "制动灯开关（F）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0426",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0426\",\"kind\":\"Sensor\",\"label\":\"前轮转速传感器（G45/G47）\"}",
+      "domain": "",
+      "kind": "Sensor",
+      "label": "前轮转速传感器（G45/G47）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0427",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0427\",\"kind\":\"Sensor\",\"label\":\"后轮轮速传感器（图3.19）\"}",
+      "domain": "",
+      "kind": "Sensor",
+      "label": "后轮轮速传感器（图3.19）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0428",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0428\",\"kind\":\"Component\",\"label\":\"鼓式制动器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "鼓式制动器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429\",\"kind\":\"Component\",\"label\":\"液压控制单元\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "液压控制单元"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0430",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0430\",\"kind\":\"Sensor\",\"label\":\"前轮转速传感器（图3.19）\"}",
+      "domain": "",
+      "kind": "Sensor",
+      "label": "前轮转速传感器（图3.19）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0431",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0431\",\"kind\":\"Component\",\"label\":\"盘式制动器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "盘式制动器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0432",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0432\",\"kind\":\"Component\",\"label\":\"真空助力器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "真空助力器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0433",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0433\",\"kind\":\"Component\",\"label\":\"低压储液罐\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "低压储液罐"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0434",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0434\",\"kind\":\"Component\",\"label\":\"电动液压泵\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "电动液压泵"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0435",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0435\",\"kind\":\"Component\",\"label\":\"液压单元\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "液压单元"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0436",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0436\",\"kind\":\"Method\",\"label\":\"ABS系统检修\"}",
+      "domain": "",
+      "kind": "Method",
+      "label": "ABS系统检修"
     },
     {
       "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k05",
@@ -6625,6 +6985,1958 @@
       "value": "小电流使电磁阀柱塞左移，活塞左侧液压进入保持状态；动力活塞两端受力相等而静止，管路容积不再变化……（本页截断）"
     },
     {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0001",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"电\",\"磁\",\"阀\",\"断\",\"磁\",\"、\",\"动\",\"力\",\"活\",\"塞\",\"准\",\"备\",\"左\",\"移\",\"返\",\"回\",\"初\",\"始\",\"位\",\"置\",\"时\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0001\",\"object_id\":null,\"predicate\":\"has_boost_process\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"可变容积式ABS的增压过程：电磁阀线圈断电使柱塞退回左端初始位置，动力活塞左侧所受高压被解除，活塞受力失去平衡而左移，制动液泄入液压油箱，此期间轮缸侧容积增加量V2减小，制动压力回升到初始值p1。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0401\",\"unknowns\":\"\",\"value\":\"增压过程中电磁阀断电，柱塞退回左端原位，动力活塞左侧高压随之解除，活塞受力失衡后左移复位，制动液流入液压油箱，轮缸侧容积增量V2减小，制动压力回升至初始值p1\"}",
+      "conditions": [
+        "电",
+        "磁",
+        "阀",
+        "断",
+        "磁",
+        "、",
+        "动",
+        "力",
+        "活",
+        "塞",
+        "准",
+        "备",
+        "左",
+        "移",
+        "返",
+        "回",
+        "初",
+        "始",
+        "位",
+        "置",
+        "时",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_boost_process",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "可变容积式ABS的增压过程：电磁阀线圈断电使柱塞退回左端初始位置，动力活塞左侧所受高压被解除，活塞受力失去平衡而左移，制动液泄入液压油箱，此期间轮缸侧容积增加量V2减小，制动压力回升到初始值p1。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0401",
+      "unknowns": "",
+      "value": "增压过程中电磁阀断电，柱塞退回左端原位，动力活塞左侧高压随之解除，活塞受力失衡后左移复位，制动液流入液压油箱，轮缸侧容积增量V2减小，制动压力回升至初始值p1"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0002",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2\",\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0002\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0405\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3.16与图3.17的液压部件框内均标注有单向阀。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0402\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2",
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0405",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3.16与图3.17的液压部件框内均标注有单向阀。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0402",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0003",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2\",\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0003\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0406\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3.16与图3.17的液压部件框内均标注有储能器。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0402\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2",
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0406",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3.16与图3.17的液压部件框内均标注有储能器。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0402",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0004",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2\",\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0004\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0407\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3.16与图3.17的液压部件框内均标注有电磁阀。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0402\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2",
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0407",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3.16与图3.17的液压部件框内均标注有电磁阀。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0402",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0005",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0005\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0408\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3.16的液压部件框内标注有柱塞。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0402\",\"unknowns\":\"图3.17中是否单独标注柱塞在150dpi下未确认\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0408",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3.16的液压部件框内标注有柱塞。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0402",
+      "unknowns": "图3.17中是否单独标注柱塞在150dpi下未确认"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0006",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2\",\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0006\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0410\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3.16与图3.17的液压部件框内均标注有线圈。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0402\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2",
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0410",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3.16与图3.17的液压部件框内均标注有线圈。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0402",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0007",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2\",\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0007\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0413\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3.16与图3.17的液压部件框内均标注有储液缸。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0402\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2",
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0413",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3.16与图3.17的液压部件框内均标注有储液缸。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0402",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0008",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2\",\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0008\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0403\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3.16与图3.17中均标注有主缸。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0401\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2",
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0403",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3.16与图3.17中均标注有主缸。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0401",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0009",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2\",\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0009\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0404\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3.16与图3.17中均标注有踏板。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0401\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2",
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0404",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3.16与图3.17中均标注有踏板。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0401",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0010",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2\",\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0010\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0412\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3.16与图3.17中均标注有轮缸。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0401\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2",
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0412",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3.16与图3.17中均标注有轮缸。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0401",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0011",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2\",\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0011\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0411\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3.16与图3.17中均标注有传感器。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0401\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2",
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0411",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3.16与图3.17中均标注有传感器。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0401",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0012",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2\",\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0012\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0414\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3.16与图3.17中均标注有电控单元。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0401\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2",
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0414",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3.16与图3.17中均标注有电控单元。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0401",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0013",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2\",\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0013\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0409\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3.16与图3.17中均标注有车轮。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0401\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2",
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0409",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3.16与图3.17中均标注有车轮。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0401",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0014",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0014\",\"object_id\":null,\"predicate\":\"has_feature\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"可变容积式调压方式的特点：通过改变电磁阀柱塞的位置来支配动力活塞的移动，以此改变轮缸侧管路的容积，间接地实现制动压力的增减控制，压力增减的快慢取决于动力活塞的移动速度。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0401\",\"unknowns\":\"\",\"value\":\"借助电磁阀柱塞位置变化支配动力活塞移动，改变轮缸侧管路容积，间接控制制动压力增减，增减速度取决于动力活塞移动速度\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_feature",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "可变容积式调压方式的特点：通过改变电磁阀柱塞的位置来支配动力活塞的移动，以此改变轮缸侧管路的容积，间接地实现制动压力的增减控制，压力增减的快慢取决于动力活塞的移动速度。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0401",
+      "unknowns": "",
+      "value": "借助电磁阀柱塞位置变化支配动力活塞移动，改变轮缸侧管路容积，间接控制制动压力增减，增减速度取决于动力活塞移动速度"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0015",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0015\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0416\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"ABS系统带有两只故障指示灯，其中一只是红色制动故障指示灯。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0401\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0416",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "ABS系统带有两只故障指示灯，其中一只是红色制动故障指示灯。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0401",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0016",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0016\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0417\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"ABS系统带有两只故障指示灯，另一只是琥珀色（黄色）ABS故障指示灯。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0401\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0417",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "ABS系统带有两只故障指示灯，另一只是琥珀色（黄色）ABS故障指示灯。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0401",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0017",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"红\",\"色\",\"制\",\"动\",\"故\",\"障\",\"指\",\"示\",\"灯\",\"常\",\"亮\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0017\",\"object_id\":null,\"predicate\":\"steady_light_indicates\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"红色制动故障指示灯常亮时，表明制动液不足或蓄压器内压力降到规定值以下，此时普通制动系统和ABS都不能正常工作，应查明故障原因并排除。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0416\",\"unknowns\":\"\",\"value\":\"制动液不足或蓄压器压力低于规定值，普通制动系统与ABS均不能正常工作\"}",
+      "conditions": [
+        "红",
+        "色",
+        "制",
+        "动",
+        "故",
+        "障",
+        "指",
+        "示",
+        "灯",
+        "常",
+        "亮",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e1"
+      ],
+      "measurement": null,
+      "predicate": "steady_light_indicates",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "红色制动故障指示灯常亮时，表明制动液不足或蓄压器内压力降到规定值以下，此时普通制动系统和ABS都不能正常工作，应查明故障原因并排除。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0416",
+      "unknowns": "",
+      "value": "制动液不足或蓄压器压力低于规定值，普通制动系统与ABS均不能正常工作"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0018",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"琥\",\"珀\",\"色\",\"A\",\"B\",\"S\",\"故\",\"障\",\"指\",\"示\",\"灯\",\"常\",\"亮\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0018\",\"object_id\":null,\"predicate\":\"steady_light_indicates\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"琥珀色ABS故障指示灯常亮时，表明电控单元检测到ABS系统中存在问题，应及时检修。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0417\",\"unknowns\":\"\",\"value\":\"电控单元发现ABS系统中存在问题\"}",
+      "conditions": [
+        "琥",
+        "珀",
+        "色",
+        "A",
+        "B",
+        "S",
+        "故",
+        "障",
+        "指",
+        "示",
+        "灯",
+        "常",
+        "亮",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e1"
+      ],
+      "measurement": null,
+      "predicate": "steady_light_indicates",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "琥珀色ABS故障指示灯常亮时，表明电控单元检测到ABS系统中存在问题，应及时检修。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0417",
+      "unknowns": "",
+      "value": "电控单元发现ABS系统中存在问题"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0019",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 桑塔纳2000GSi轿车、捷达系列轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e2\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0019\",\"object_id\":null,\"predicate\":\"consists_of\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"MK20-I 型 ABS 的主要组成包括：ABS 控制器（电子控制单元、液压单元和液压泵等都装在其中）、分布在四个车轮上的转速传感器，以及 ABS 故障警告灯和制动警告灯。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"unknowns\":\"\",\"value\":\"ABS控制器（含电子控制单元、液压单元、液压泵等）、四只车轮转速传感器、ABS故障警告灯、制动警告灯\"}",
+      "conditions": [
+        "适用对象: 桑塔纳2000GSi轿车、捷达系列轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e2"
+      ],
+      "measurement": null,
+      "predicate": "consists_of",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "MK20-I 型 ABS 的主要组成包括：ABS 控制器（电子控制单元、液压单元和液压泵等都装在其中）、分布在四个车轮上的转速传感器，以及 ABS 故障警告灯和制动警告灯。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "unknowns": "",
+      "value": "ABS控制器（含电子控制单元、液压单元、液压泵等）、四只车轮转速传感器、ABS故障警告灯、制动警告灯"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0020",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 桑塔纳2000GSi轿车、捷达系列轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e2\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0020\",\"object_id\":null,\"predicate\":\"applied_on\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"桑塔纳2000GSi轿车和捷达系列轿车上装用MK20-I型ABS系统。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"unknowns\":\"\",\"value\":\"桑塔纳2000GSi轿车、捷达系列轿车\"}",
+      "conditions": [
+        "适用对象: 桑塔纳2000GSi轿车、捷达系列轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e2"
+      ],
+      "measurement": null,
+      "predicate": "applied_on",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "桑塔纳2000GSi轿车和捷达系列轿车上装用MK20-I型ABS系统。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "unknowns": "",
+      "value": "桑塔纳2000GSi轿车、捷达系列轿车"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0021",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e2\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0021\",\"object_id\":null,\"predicate\":\"developed_by\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"MK20-I型ABS系统由美国ITT汽车公司开发。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"unknowns\":\"\",\"value\":\"美国ITT汽车公司\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e2"
+      ],
+      "measurement": null,
+      "predicate": "developed_by",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "MK20-I型ABS系统由美国ITT汽车公司开发。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "unknowns": "",
+      "value": "美国ITT汽车公司"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0022",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 桑塔纳2000GSi轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0022\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0419\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"在图 3.18「桑塔纳2000GSi 轿车 MK20-I 型 ABS 系统布置图（一）」中，编号 1 所指的部件是 ABS 控制器。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 桑塔纳2000GSi轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0419",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "在图 3.18「桑塔纳2000GSi 轿车 MK20-I 型 ABS 系统布置图（一）」中，编号 1 所指的部件是 ABS 控制器。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0023",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 桑塔纳2000GSi轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0023\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0420\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3.18中编号2标注为制动主缸和真空助力器。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 桑塔纳2000GSi轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0420",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3.18中编号2标注为制动主缸和真空助力器。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0024",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 桑塔纳2000GSi轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0024\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0421\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3.18中编号3标注为自诊断插口。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 桑塔纳2000GSi轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0421",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3.18中编号3标注为自诊断插口。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0025",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 桑塔纳2000GSi轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0025\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0422\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3.18中编号4标注为ABS故障警告灯（K47）。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 桑塔纳2000GSi轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0422",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3.18中编号4标注为ABS故障警告灯（K47）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0026",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 桑塔纳2000GSi轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0026\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0423\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3.18中编号5标注为制动警告灯（K118）。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 桑塔纳2000GSi轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0423",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3.18中编号5标注为制动警告灯（K118）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0027",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 桑塔纳2000GSi轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0027\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0424\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3.18中编号6标注为后轮转速传感器（G44/G46）。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 桑塔纳2000GSi轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0424",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3.18中编号6标注为后轮转速传感器（G44/G46）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0028",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 桑塔纳2000GSi轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0028\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0425\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3.18中编号7标注为制动灯开关（F）。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 桑塔纳2000GSi轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0425",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3.18中编号7标注为制动灯开关（F）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0029",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 桑塔纳2000GSi轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0029\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0426\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3.18中编号8标注为前轮转速传感器（G45/G47）。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 桑塔纳2000GSi轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0426",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3.18中编号8标注为前轮转速传感器（G45/G47）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0030",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 桑塔纳2000GSi轿车、捷达系列轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0030\",\"object_id\":null,\"predicate\":\"has_feature\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"MK20-I型ABS采用模块式结构设计，把储液室、电动回液泵、电磁阀与ECU集成在一个整体内，使结构更加紧凑。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"unknowns\":\"\",\"value\":\"模块式结构：储液室、电动回液泵、电磁阀与ECU集成于一体\"}",
+      "conditions": [
+        "适用对象: 桑塔纳2000GSi轿车、捷达系列轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_feature",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "MK20-I型ABS采用模块式结构设计，把储液室、电动回液泵、电磁阀与ECU集成在一个整体内，使结构更加紧凑。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "unknowns": "",
+      "value": "模块式结构：储液室、电动回液泵、电磁阀与ECU集成于一体"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0031",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 桑塔纳2000GSi轿车、捷达系列轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0031\",\"object_id\":null,\"predicate\":\"has_feature\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"MK20-I型ABS的电磁阀线圈集成在ECU内部以节省连接导线，并用大功率集成电路直接驱动电磁阀和回液泵电动机，因而省去了电磁阀继电器。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"unknowns\":\"\",\"value\":\"电磁阀线圈集成于ECU内部；大功率集成电路直接驱动电磁阀及回液泵电动机，省去电磁阀继电器\"}",
+      "conditions": [
+        "适用对象: 桑塔纳2000GSi轿车、捷达系列轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_feature",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "MK20-I型ABS的电磁阀线圈集成在ECU内部以节省连接导线，并用大功率集成电路直接驱动电磁阀和回液泵电动机，因而省去了电磁阀继电器。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "unknowns": "",
+      "value": "电磁阀线圈集成于ECU内部；大功率集成电路直接驱动电磁阀及回液泵电动机，省去电磁阀继电器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0032",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 桑塔纳2000GSi轿车、捷达系列轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0032\",\"object_id\":null,\"predicate\":\"has_feature\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"MK20-I型ABS的ECU内部设有故障存储器，并且随车带有故障诊断接口。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"unknowns\":\"\",\"value\":\"ECU内部设有故障存储器，随车带有故障诊断接口\"}",
+      "conditions": [
+        "适用对象: 桑塔纳2000GSi轿车、捷达系列轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_feature",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "MK20-I型ABS的ECU内部设有故障存储器，并且随车带有故障诊断接口。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "unknowns": "",
+      "value": "ECU内部设有故障存储器，随车带有故障诊断接口"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0033",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 桑塔纳2000GSi轿车、捷达系列轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0033\",\"object_id\":null,\"predicate\":\"has_feature\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"MK20-I型ABS采用三通道调节回路：两个前轮各自独立控制，两个后轮按滑移率低选原则采用同时控制方式。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"unknowns\":\"\",\"value\":\"三通道ABS调节回路：两前轮独立控制，两后轮按滑移率低选原则同时控制\"}",
+      "conditions": [
+        "适用对象: 桑塔纳2000GSi轿车、捷达系列轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_feature",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "MK20-I型ABS采用三通道调节回路：两个前轮各自独立控制，两个后轮按滑移率低选原则采用同时控制方式。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "unknowns": "",
+      "value": "三通道ABS调节回路：两前轮独立控制，两后轮按滑移率低选原则同时控制"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0034",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 桑塔纳2000GSi轿车、捷达系列轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0034\",\"object_id\":null,\"predicate\":\"has_feature\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"MK20-I型ABS采用真空助力。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"unknowns\":\"\",\"value\":\"真空助力\"}",
+      "conditions": [
+        "适用对象: 桑塔纳2000GSi轿车、捷达系列轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_feature",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "MK20-I型ABS采用真空助力。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "unknowns": "",
+      "value": "真空助力"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0035",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"车\",\"轮\",\"没\",\"有\",\"抱\",\"死\",\"趋\",\"势\",\"适用对象: 桑塔纳2000GSi轿车、捷达系列轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0035\",\"object_id\":null,\"predicate\":\"control_logic\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"若制动时车轮并未表现出抱死倾向，MK20-I 型 ABS 就不介入压力调节，整个制动过程与普通制动系统完全一样。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"unknowns\":\"\",\"value\":\"车轮无抱死趋势时ABS不参与制动压力控制，制动过程与常规制动系统相同\"}",
+      "conditions": [
+        "车",
+        "轮",
+        "没",
+        "有",
+        "抱",
+        "死",
+        "趋",
+        "势",
+        "适用对象: 桑塔纳2000GSi轿车、捷达系列轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e3"
+      ],
+      "measurement": null,
+      "predicate": "control_logic",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "若制动时车轮并未表现出抱死倾向，MK20-I 型 ABS 就不介入压力调节，整个制动过程与普通制动系统完全一样。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "unknowns": "",
+      "value": "车轮无抱死趋势时ABS不参与制动压力控制，制动过程与常规制动系统相同"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0036",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"A\",\"B\",\"S\",\"系\",\"统\",\"出\",\"现\",\"故\",\"障\",\"适用对象: 桑塔纳2000GSi轿车、捷达系列轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0036\",\"object_id\":null,\"predicate\":\"fault_behavior\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"MK20-I型ABS出现故障时，电子控制单元不再对液压单元进行控制，并点亮仪表板上的ABS故障警告灯向驾驶员发出警告，此时ABS不起作用，制动过程与没有ABS的常规制动系统相同。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"unknowns\":\"\",\"value\":\"ABS故障时ECU不再控制液压单元，点亮ABS故障警告灯，ABS不起作用，制动过程与无ABS的常规制动相同\"}",
+      "conditions": [
+        "A",
+        "B",
+        "S",
+        "系",
+        "统",
+        "出",
+        "现",
+        "故",
+        "障",
+        "适用对象: 桑塔纳2000GSi轿车、捷达系列轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e3"
+      ],
+      "measurement": null,
+      "predicate": "fault_behavior",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "MK20-I型ABS出现故障时，电子控制单元不再对液压单元进行控制，并点亮仪表板上的ABS故障警告灯向驾驶员发出警告，此时ABS不起作用，制动过程与没有ABS的常规制动系统相同。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "unknowns": "",
+      "value": "ABS故障时ECU不再控制液压单元，点亮ABS故障警告灯，ABS不起作用，制动过程与无ABS的常规制动相同"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0037",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 桑塔纳2000GSi轿车、捷达系列轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0037\",\"object_id\":null,\"predicate\":\"has_self_check\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"MK20-I的ABS ECU不断监控自身工作：内部两个完全相同的微处理器按同样的程序处理输入信号，并比较各自产生的中间结果与最终结果，一旦发现不一致即判定自身存在故障，自动关闭ABS系统。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0414\",\"unknowns\":\"\",\"value\":\"两个完全相同的微处理器按同样程序处理输入信号，比较中间结果与最终结果，不一致即判定自身故障并自动关闭ABS\"}",
+      "conditions": [
+        "适用对象: 桑塔纳2000GSi轿车、捷达系列轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_self_check",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "MK20-I的ABS ECU不断监控自身工作：内部两个完全相同的微处理器按同样的程序处理输入信号，并比较各自产生的中间结果与最终结果，一旦发现不一致即判定自身存在故障，自动关闭ABS系统。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0414",
+      "unknowns": "",
+      "value": "两个完全相同的微处理器按同样程序处理输入信号，比较中间结果与最终结果，不一致即判定自身故障并自动关闭ABS"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0038",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"A\",\"B\",\"S\",\"系\",\"统\",\"出\",\"现\",\"车\",\"轮\",\"速\",\"度\",\"信\",\"号\",\"消\",\"失\",\"、\",\"液\",\"压\",\"压\",\"力\",\"降\",\"低\",\"等\",\"故\",\"障\",\"适用对象: 桑塔纳2000GSi轿车、捷达系列轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0038\",\"object_id\":null,\"predicate\":\"monitors\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"ABS ECU还持续监视ABS系统中其他部件的工作情况，一旦出现车轮速度信号消失、液压压力降低等故障，便发出指令关闭ABS系统并使常规制动系统工作，同时存储故障信息、点亮仪表板上的ABS故障灯向驾驶员示警，此时应及时检查修理。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0414\",\"unknowns\":\"\",\"value\":\"持续监视ABS其他部件；出现车轮速度信号消失、液压压力降低等故障时关闭ABS、恢复常规制动、存储故障信息并点亮ABS故障灯\"}",
+      "conditions": [
+        "A",
+        "B",
+        "S",
+        "系",
+        "统",
+        "出",
+        "现",
+        "车",
+        "轮",
+        "速",
+        "度",
+        "信",
+        "号",
+        "消",
+        "失",
+        "、",
+        "液",
+        "压",
+        "压",
+        "力",
+        "降",
+        "低",
+        "等",
+        "故",
+        "障",
+        "适用对象: 桑塔纳2000GSi轿车、捷达系列轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e3"
+      ],
+      "measurement": null,
+      "predicate": "monitors",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "ABS ECU还持续监视ABS系统中其他部件的工作情况，一旦出现车轮速度信号消失、液压压力降低等故障，便发出指令关闭ABS系统并使常规制动系统工作，同时存储故障信息、点亮仪表板上的ABS故障灯向驾驶员示警，此时应及时检查修理。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0414",
+      "unknowns": "",
+      "value": "持续监视ABS其他部件；出现车轮速度信号消失、液压压力降低等故障时关闭ABS、恢复常规制动、存储故障信息并点亮ABS故障灯"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0039",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 桑塔纳2000GSi轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e2\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0039\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0427\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3.19中编号1标注为后轮轮速传感器。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 桑塔纳2000GSi轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0427",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3.19中编号1标注为后轮轮速传感器。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0040",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 桑塔纳2000GSi轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e2\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0040\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0428\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3.19中编号2标注为鼓式制动器。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 桑塔纳2000GSi轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0428",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3.19中编号2标注为鼓式制动器。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0041",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 桑塔纳2000GSi轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e2\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0041\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0409\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3.19中编号3标注为车轮。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 桑塔纳2000GSi轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0409",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3.19中编号3标注为车轮。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0042",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 桑塔纳2000GSi轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e2\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0042\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3.19中编号4标注为液压控制单元。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 桑塔纳2000GSi轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3.19中编号4标注为液压控制单元。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0043",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 桑塔纳2000GSi轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e2\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0043\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0430\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3.19中编号5标注为前轮转速传感器。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 桑塔纳2000GSi轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0430",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3.19中编号5标注为前轮转速传感器。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0044",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 桑塔纳2000GSi轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e2\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0044\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0431\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3.19中编号6标注为盘式制动器。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 桑塔纳2000GSi轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0431",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3.19中编号6标注为盘式制动器。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0045",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 桑塔纳2000GSi轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e2\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0045\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0432\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3.19中编号7标注为真空助力器。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 桑塔纳2000GSi轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0432",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3.19中编号7标注为真空助力器。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0046",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"点\",\"火\",\"开\",\"关\",\"接\",\"通\",\"适用对象: 桑塔纳2000GSi轿车、捷达系列轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0046\",\"object_id\":null,\"predicate\":\"has_self_check\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"点火开关接通时，ABS ECU即开始运行自检程序对系统自检，此时ABS故障灯点亮；自检过程大约需要2s，正常情况下灯亮2s后自动熄灭表明系统工作正常。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0414\",\"unknowns\":\"\",\"value\":\"点火开关接通时ECU运行自检程序，ABS故障灯点亮；自检约需2s，正常时灯亮2s后自动熄灭\"}",
+      "conditions": [
+        "点",
+        "火",
+        "开",
+        "关",
+        "接",
+        "通",
+        "适用对象: 桑塔纳2000GSi轿车、捷达系列轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_self_check",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "点火开关接通时，ABS ECU即开始运行自检程序对系统自检，此时ABS故障灯点亮；自检过程大约需要2s，正常情况下灯亮2s后自动熄灭表明系统工作正常。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0414",
+      "unknowns": "",
+      "value": "点火开关接通时ECU运行自检程序，ABS故障灯点亮；自检约需2s，正常时灯亮2s后自动熄灭"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0047",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"自\",\"检\",\"发\",\"现\",\"影\",\"响\",\"正\",\"常\",\"工\",\"作\",\"的\",\"故\",\"障\",\"适用对象: 桑塔纳2000GSi轿车、捷达系列轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0047\",\"object_id\":null,\"predicate\":\"fault_behavior\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"若自检后发现ABS系统存在影响其正常工作的故障，ECU将关闭ABS系统、恢复常规制动系统，仪表板上的ABS故障灯一直点亮，以警告驾驶员ABS系统存在故障。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0414\",\"unknowns\":\"\",\"value\":\"自检发现影响正常工作的故障时关闭ABS、恢复常规制动，ABS故障灯一直点亮\"}",
+      "conditions": [
+        "自",
+        "检",
+        "发",
+        "现",
+        "影",
+        "响",
+        "正",
+        "常",
+        "工",
+        "作",
+        "的",
+        "故",
+        "障",
+        "适用对象: 桑塔纳2000GSi轿车、捷达系列轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e1"
+      ],
+      "measurement": null,
+      "predicate": "fault_behavior",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "若自检后发现ABS系统存在影响其正常工作的故障，ECU将关闭ABS系统、恢复常规制动系统，仪表板上的ABS故障灯一直点亮，以警告驾驶员ABS系统存在故障。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0414",
+      "unknowns": "",
+      "value": "自检发现影响正常工作的故障时关闭ABS、恢复常规制动，ABS故障灯一直点亮"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0048",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"点\",\"火\",\"开\",\"关\",\"接\",\"通\",\"时\",\"A\",\"B\",\"S\",\"故\",\"障\",\"灯\",\"不\",\"亮\",\"适用对象: 桑塔纳2000GSi轿车、捷达系列轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0048\",\"object_id\":null,\"predicate\":\"dark_at_ignition_indicates\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"点火开关接通以后，如果 ABS 故障灯没有亮，就应检查故障灯本身及其线路，因为这说明灯或线路有故障。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0422\",\"unknowns\":\"\",\"value\":\"点火开关接通时ABS故障灯不亮，说明故障灯本身或其线路存在故障，应检修\"}",
+      "conditions": [
+        "点",
+        "火",
+        "开",
+        "关",
+        "接",
+        "通",
+        "时",
+        "A",
+        "B",
+        "S",
+        "故",
+        "障",
+        "灯",
+        "不",
+        "亮",
+        "适用对象: 桑塔纳2000GSi轿车、捷达系列轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e1"
+      ],
+      "measurement": null,
+      "predicate": "dark_at_ignition_indicates",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "点火开关接通以后，如果 ABS 故障灯没有亮，就应检查故障灯本身及其线路，因为这说明灯或线路有故障。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0422",
+      "unknowns": "",
+      "value": "点火开关接通时ABS故障灯不亮，说明故障灯本身或其线路存在故障，应检修"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0049",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 桑塔纳2000GSi轿车、捷达系列轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0049\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"液压控制单元装在制动主缸和制动轮缸之间，为整体式结构（图 3.20）。它把 ABS ECU 的指令转换并执行出来，自动改变制动器内的液压。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429\",\"unknowns\":\"\",\"value\":\"装在制动主缸与制动轮缸之间，整体式结构，转换及执行ABS ECU指令，自动调节制动器中的液压压力\"}",
+      "conditions": [
+        "适用对象: 桑塔纳2000GSi轿车、捷达系列轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "液压控制单元装在制动主缸和制动轮缸之间，为整体式结构（图 3.20）。它把 ABS ECU 的指令转换并执行出来，自动改变制动器内的液压。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429",
+      "unknowns": "",
+      "value": "装在制动主缸与制动轮缸之间，整体式结构，转换及执行ABS ECU指令，自动调节制动器中的液压压力"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0050",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 桑塔纳2000GSi轿车、捷达系列轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0050\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0433\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"低压储液罐与电动液压泵合为一体，装在液压控制单元上。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 桑塔纳2000GSi轿车、捷达系列轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0433",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "低压储液罐与电动液压泵合为一体，装在液压控制单元上。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0051",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 桑塔纳2000GSi轿车、捷达系列轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0051\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"低压储液罐的作用是存储从制动轮缸中流出的制动液，以缓和制动液从轮缸流出时产生的脉动。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0433\",\"unknowns\":\"\",\"value\":\"存储从轮缸中流出的制动液，缓和制动液流出时产生的脉动\"}",
+      "conditions": [
+        "适用对象: 桑塔纳2000GSi轿车、捷达系列轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "低压储液罐的作用是存储从制动轮缸中流出的制动液，以缓和制动液从轮缸流出时产生的脉动。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0433",
+      "unknowns": "",
+      "value": "存储从轮缸中流出的制动液，缓和制动液流出时产生的脉动"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0052",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 桑塔纳2000GSi轿车、捷达系列轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0052\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"电动液压泵的作用是在制动压力减小阶段把流入低压储液罐的制动液及时送往制动主缸，并在施加压力阶段从低压储液罐中吸取剩余制动液泵入制动循环系统，为液压系统提供压力支持、增加制动效能；其运转由电子控制单元控制。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0434\",\"unknowns\":\"原文该处两种OCR均作吸取剩余制动力，按文意应为制动液，此处按文意写为制动液并在此注明\",\"value\":\"减压阶段把流入低压储液罐的制动液及时送至制动主缸；加压阶段从低压储液罐吸取剩余制动液泵入制动循环系统，提供压力支持、增加制动效能；运转由电子控制单元控制\"}",
+      "conditions": [
+        "适用对象: 桑塔纳2000GSi轿车、捷达系列轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "电动液压泵的作用是在制动压力减小阶段把流入低压储液罐的制动液及时送往制动主缸，并在施加压力阶段从低压储液罐中吸取剩余制动液泵入制动循环系统，为液压系统提供压力支持、增加制动效能；其运转由电子控制单元控制。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0434",
+      "unknowns": "原文该处两种OCR均作吸取剩余制动力，按文意应为制动液，此处按文意写为制动液并在此注明",
+      "value": "减压阶段把流入低压储液罐的制动液及时送至制动主缸；加压阶段从低压储液罐吸取剩余制动液泵入制动循环系统，提供压力支持、增加制动效能；运转由电子控制单元控制"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0053",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 桑塔纳2000GSi轿车、捷达系列轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0053\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0407\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"液压控制单元（N55）的阀体内包括8个电磁阀，每个回路各一对，其中一个为常开进油阀，另一个为常闭出油阀。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429\",\"unknowns\":\"\",\"value\":\"8个电磁阀，每个回路一对：一个常开进油阀、一个常闭出油阀\"}",
+      "conditions": [
+        "适用对象: 桑塔纳2000GSi轿车、捷达系列轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0407",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "液压控制单元（N55）的阀体内包括8个电磁阀，每个回路各一对，其中一个为常开进油阀，另一个为常闭出油阀。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429",
+      "unknowns": "",
+      "value": "8个电磁阀，每个回路一对：一个常开进油阀、一个常闭出油阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0054",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 桑塔纳2000GSi轿车、捷达系列轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0054\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"液压控制单元把制动主缸、轮缸和回油路连接起来，分别完成加压、保持和泄压，避免车轮在制动中抱死。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429\",\"unknowns\":\"\",\"value\":\"把制动主缸、轮缸与回油通路连成一体，按需要完成升压、保压和降压，避免车轮抱死\"}",
+      "conditions": [
+        "适用对象: 桑塔纳2000GSi轿车、捷达系列轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "液压控制单元把制动主缸、轮缸和回油路连接起来，分别完成加压、保持和泄压，避免车轮在制动中抱死。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429",
+      "unknowns": "",
+      "value": "把制动主缸、轮缸与回油通路连成一体，按需要完成升压、保压和降压，避免车轮抱死"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0055",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"开\",\"始\",\"制\",\"动\",\"适用对象: 桑塔纳2000GSi轿车、捷达系列轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0055\",\"object_id\":null,\"predicate\":\"has_operating_stage\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"开始制动阶段（系统油压建立）：驾驶员踩下制动踏板，制动压力由制动主缸产生，进油阀不带电压而开启并作用到车轮制动轮缸，出油阀不带电压依然关闭，ABS系统未参与控制，整个过程与常规液压制动系统相同，制动压力不断上升（见图3.21）。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429\",\"unknowns\":\"\",\"value\":\"开始制动阶段（系统油压建立）：制动压力由制动主缸产生，进油阀不带电压处于开启、出油阀不带电压保持关闭，ABS未参与控制，过程与常规液压制动相同，制动压力不断上升（图3.21）\"}",
+      "conditions": [
+        "开",
+        "始",
+        "制",
+        "动",
+        "适用对象: 桑塔纳2000GSi轿车、捷达系列轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_operating_stage",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "开始制动阶段（系统油压建立）：驾驶员踩下制动踏板，制动压力由制动主缸产生，进油阀不带电压而开启并作用到车轮制动轮缸，出油阀不带电压依然关闭，ABS系统未参与控制，整个过程与常规液压制动系统相同，制动压力不断上升（见图3.21）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429",
+      "unknowns": "",
+      "value": "开始制动阶段（系统油压建立）：制动压力由制动主缸产生，进油阀不带电压处于开启、出油阀不带电压保持关闭，ABS未参与控制，过程与常规液压制动相同，制动压力不断上升（图3.21）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0056",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"油\",\"压\",\"升\",\"高\",\"到\",\"车\",\"轮\",\"出\",\"现\",\"抱\",\"死\",\"趋\",\"势\",\"适用对象: 桑塔纳2000GSi轿车、捷达系列轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0056\",\"object_id\":null,\"predicate\":\"has_operating_stage\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"进入油压保持阶段后，驾驶人仍踩着踏板，油压继续上升到车轮快要抱死。此时 ABS 的电子控制单元让进油阀得电、把阀门关上；出油阀仍不通电，也维持关闭，于是整个系统的油压不再变化（图 3.22）。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429\",\"unknowns\":\"\",\"value\":\"油压保持阶段：油压升高到车轮出现抱死趋势时，ECU指令进油阀通电关闭，出油阀仍不带电保持关闭，系统油压保持不变（图3.22）\"}",
+      "conditions": [
+        "油",
+        "压",
+        "升",
+        "高",
+        "到",
+        "车",
+        "轮",
+        "出",
+        "现",
+        "抱",
+        "死",
+        "趋",
+        "势",
+        "适用对象: 桑塔纳2000GSi轿车、捷达系列轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_operating_stage",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "进入油压保持阶段后，驾驶人仍踩着踏板，油压继续上升到车轮快要抱死。此时 ABS 的电子控制单元让进油阀得电、把阀门关上；出油阀仍不通电，也维持关闭，于是整个系统的油压不再变化（图 3.22）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429",
+      "unknowns": "",
+      "value": "油压保持阶段：油压升高到车轮出现抱死趋势时，ECU指令进油阀通电关闭，出油阀仍不带电保持关闭，系统油压保持不变（图3.22）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0057",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 桑塔纳2000GSi轿车、捷达系列轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e2\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0057\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0434\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3.20电动液压泵及液压控制单元图中标注有液压泵电动机。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 桑塔纳2000GSi轿车、捷达系列轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0434",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3.20电动液压泵及液压控制单元图中标注有液压泵电动机。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0058",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 桑塔纳2000GSi轿车、捷达系列轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e2\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0058\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0435\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3.20中标注有液压单元，与控制单元由螺栓1、螺栓2连接。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 桑塔纳2000GSi轿车、捷达系列轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0435",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3.20中标注有液压单元，与控制单元由螺栓1、螺栓2连接。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0059",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 桑塔纳2000GSi轿车、捷达系列轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e2\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0059\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0414\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3.20中标注有控制单元。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 桑塔纳2000GSi轿车、捷达系列轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0414",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3.20中标注有控制单元。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0060",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"制\",\"动\",\"压\",\"力\",\"保\",\"持\",\"不\",\"变\",\"且\",\"车\",\"轮\",\"有\",\"抱\",\"死\",\"趋\",\"势\",\"适用对象: 桑塔纳2000GSi轿车、捷达系列轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p40:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0060\",\"object_id\":null,\"predicate\":\"has_operating_stage\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"油压降低阶段：若制动压力保持不变而车轮出现抱死趋势，ABS ECU给出油阀通电将其打开，系统油压经低压储液罐降低，此时进油阀继续通电保持关闭，有抱死趋势的车轮被释放、转速开始上升；与此同时电动液压泵起动，把制动液由低压储液罐送至制动主缸（见图3.23）。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429\",\"unknowns\":\"\",\"value\":\"油压降低阶段：制动压力不变而车轮仍有抱死趋势时，ECU令出油阀通电打开，系统油压经低压储液罐降低，进油阀继续通电保持关闭，抱死趋势车轮被释放、转速上升；电动液压泵同时起动把制动液由低压储液罐送至制动主缸（图3.23）\"}",
+      "conditions": [
+        "制",
+        "动",
+        "压",
+        "力",
+        "保",
+        "持",
+        "不",
+        "变",
+        "且",
+        "车",
+        "轮",
+        "有",
+        "抱",
+        "死",
+        "趋",
+        "势",
+        "适用对象: 桑塔纳2000GSi轿车、捷达系列轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p40:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_operating_stage",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "油压降低阶段：若制动压力保持不变而车轮出现抱死趋势，ABS ECU给出油阀通电将其打开，系统油压经低压储液罐降低，此时进油阀继续通电保持关闭，有抱死趋势的车轮被释放、转速开始上升；与此同时电动液压泵起动，把制动液由低压储液罐送至制动主缸（见图3.23）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429",
+      "unknowns": "",
+      "value": "油压降低阶段：制动压力不变而车轮仍有抱死趋势时，ECU令出油阀通电打开，系统油压经低压储液罐降低，进油阀继续通电保持关闭，抱死趋势车轮被释放、转速上升；电动液压泵同时起动把制动液由低压储液罐送至制动主缸（图3.23）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0061",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"车\",\"轮\",\"转\",\"速\",\"增\",\"加\",\"到\",\"一\",\"定\",\"值\",\"后\",\"适用对象: 桑塔纳2000GSi轿车、捷达系列轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p40:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0061\",\"object_id\":null,\"predicate\":\"has_operating_stage\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"油压增加阶段：为了让制动效果最佳，车轮转速回升到一定程度后，电子控制单元把出油阀断电并关闭，进油阀也不通电而保持打开；电动液压泵继续运转，从低压储液罐吸出制动液送入液压制动系统（图 3.24）。油压升高后车轮转速再次下降，这个过程以每秒 5～6 次反复进行，使车轮滑移率保持在约 20%。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429\",\"unknowns\":\"\",\"value\":\"油压增加阶段：车轮转速增加到一定值后出油阀断电关闭、进油阀不带电打开，电动液压泵继续从低压储液罐吸制动液泵入液压制动系统（图3.24）；反复循环，工作频率5~6次/s，滑移率控制在20%左右\"}",
+      "conditions": [
+        "车",
+        "轮",
+        "转",
+        "速",
+        "增",
+        "加",
+        "到",
+        "一",
+        "定",
+        "值",
+        "后",
+        "适用对象: 桑塔纳2000GSi轿车、捷达系列轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p40:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_operating_stage",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "油压增加阶段：为了让制动效果最佳，车轮转速回升到一定程度后，电子控制单元把出油阀断电并关闭，进油阀也不通电而保持打开；电动液压泵继续运转，从低压储液罐吸出制动液送入液压制动系统（图 3.24）。油压升高后车轮转速再次下降，这个过程以每秒 5～6 次反复进行，使车轮滑移率保持在约 20%。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429",
+      "unknowns": "",
+      "value": "油压增加阶段：车轮转速增加到一定值后出油阀断电关闭、进油阀不带电打开，电动液压泵继续从低压储液罐吸制动液泵入液压制动系统（图3.24）；反复循环，工作频率5~6次/s，滑移率控制在20%左右"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0062",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"A\",\"B\",\"S\",\"系\",\"统\",\"出\",\"现\",\"故\",\"障\",\"适用对象: 桑塔纳2000GSi轿车、捷达系列轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p40:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0062\",\"object_id\":null,\"predicate\":\"fault_behavior\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"ABS 一旦发生故障，进油阀就固定保持常开，出油阀固定保持常闭。这样液压普通制动还能照常进行，只是 ABS 暂时退出工作，直到故障被修好为止。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429\",\"unknowns\":\"\",\"value\":\"ABS故障时进油阀始终常开、出油阀始终常闭，常规液压制动系统继续工作而ABS不工作，直到故障排除\"}",
+      "conditions": [
+        "A",
+        "B",
+        "S",
+        "系",
+        "统",
+        "出",
+        "现",
+        "故",
+        "障",
+        "适用对象: 桑塔纳2000GSi轿车、捷达系列轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p40:e1"
+      ],
+      "measurement": null,
+      "predicate": "fault_behavior",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "ABS 一旦发生故障，进油阀就固定保持常开，出油阀固定保持常闭。这样液压普通制动还能照常进行，只是 ABS 暂时退出工作，直到故障被修好为止。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429",
+      "unknowns": "",
+      "value": "ABS故障时进油阀始终常开、出油阀始终常闭，常规液压制动系统继续工作而ABS不工作，直到故障排除"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0063",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 桑塔纳2000GSi轿车、捷达系列轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p40:e2\",\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p40:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0063\",\"object_id\":null,\"predicate\":\"appears_in\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3.21（开始制动阶段）、图3.22（油压保持）、图3.23（油压降低）、图3.24（油压升高）四幅ABS调节示意图中均标注有ECU接口。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0414\",\"unknowns\":\"四幅图内部阀与油路的符号细节未核\",\"value\":\"图3.21开始制动阶段、图3.22油压保持、图3.23油压降低、图3.24油压升高四幅示意图中均标注有ECU接口\"}",
+      "conditions": [
+        "适用对象: 桑塔纳2000GSi轿车、捷达系列轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p40:e2",
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p40:e3"
+      ],
+      "measurement": null,
+      "predicate": "appears_in",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3.21（开始制动阶段）、图3.22（油压保持）、图3.23（油压降低）、图3.24（油压升高）四幅ABS调节示意图中均标注有ECU接口。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0414",
+      "unknowns": "四幅图内部阀与油路的符号细节未核",
+      "value": "图3.21开始制动阶段、图3.22油压保持、图3.23油压降低、图3.24油压升高四幅示意图中均标注有ECU接口"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0064",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 桑塔纳2000GSi轿车、捷达系列轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p40:e1\",\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0064\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0422\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"MK20-I 型 ABS 在仪表板及其附加部件上设有两只故障警告灯，其中一只是 ABS 警告灯，编号 K47。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 桑塔纳2000GSi轿车、捷达系列轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p40:e1",
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0422",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "MK20-I 型 ABS 在仪表板及其附加部件上设有两只故障警告灯，其中一只是 ABS 警告灯，编号 K47。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0065",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 桑塔纳2000GSi轿车、捷达系列轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0065\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0423\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"两个故障警告灯中的另一个是制动装置警告灯（K118）。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 桑塔纳2000GSi轿车、捷达系列轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0423",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "两个故障警告灯中的另一个是制动装置警告灯（K118）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0066",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 桑塔纳2000GSi轿车、捷达系列轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0066\",\"object_id\":null,\"predicate\":\"normal_lamp_behavior\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"两个警告灯正常的表现是：打开点火开关后，在自检结束前（约 2s）会亮；拉紧驻车制动装置时，制动装置警告灯 K118 会亮。若这些情形下灯不亮，问题就出在警告灯本身或其线路上。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"unknowns\":\"\",\"value\":\"点火开关打开至自检结束（约2s）两灯点亮；拉紧驻车制动装置时制动装置警告灯（K118）点亮；上述情况灯不亮说明警告灯本身或线路有故障\"}",
+      "conditions": [
+        "适用对象: 桑塔纳2000GSi轿车、捷达系列轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e1"
+      ],
+      "measurement": null,
+      "predicate": "normal_lamp_behavior",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "两个警告灯正常的表现是：打开点火开关后，在自检结束前（约 2s）会亮；拉紧驻车制动装置时，制动装置警告灯 K118 会亮。若这些情形下灯不亮，问题就出在警告灯本身或其线路上。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "unknowns": "",
+      "value": "点火开关打开至自检结束（约2s）两灯点亮；拉紧驻车制动装置时制动装置警告灯（K118）点亮；上述情况灯不亮说明警告灯本身或线路有故障"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0067",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"A\",\"B\",\"S\",\"故\",\"障\",\"灯\",\"常\",\"亮\",\"适用对象: 桑塔纳2000GSi轿车、捷达系列轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0067\",\"object_id\":null,\"predicate\":\"steady_light_indicates\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"MK20-I系统中ABS故障灯常亮，说明ABS系统出现故障。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0422\",\"unknowns\":\"\",\"value\":\"ABS系统出现故障\"}",
+      "conditions": [
+        "A",
+        "B",
+        "S",
+        "故",
+        "障",
+        "灯",
+        "常",
+        "亮",
+        "适用对象: 桑塔纳2000GSi轿车、捷达系列轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e1"
+      ],
+      "measurement": null,
+      "predicate": "steady_light_indicates",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "MK20-I系统中ABS故障灯常亮，说明ABS系统出现故障。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0422",
+      "unknowns": "",
+      "value": "ABS系统出现故障"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0068",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"制\",\"动\",\"装\",\"置\",\"警\",\"告\",\"灯\",\"常\",\"亮\",\"适用对象: 桑塔纳2000GSi轿车、捷达系列轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0068\",\"object_id\":null,\"predicate\":\"steady_light_indicates\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"制动装置警告灯常亮，说明制动液缺乏。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0423\",\"unknowns\":\"\",\"value\":\"制动液缺乏\"}",
+      "conditions": [
+        "制",
+        "动",
+        "装",
+        "置",
+        "警",
+        "告",
+        "灯",
+        "常",
+        "亮",
+        "适用对象: 桑塔纳2000GSi轿车、捷达系列轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e1"
+      ],
+      "measurement": null,
+      "predicate": "steady_light_indicates",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "制动装置警告灯常亮，说明制动液缺乏。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0423",
+      "unknowns": "",
+      "value": "制动液缺乏"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0069",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e2\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0069\",\"object_id\":null,\"predicate\":\"has_content\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"ABS 的检修既要定期保养维护，也要做故障诊断检查以及故障排除修理，另外还要掌握一些专属于 ABS 的检查、诊断和修理方法。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0436\",\"unknowns\":\"\",\"value\":\"故障诊断与检查、故障排除与修理、定期保养与维护\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_content",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "ABS 的检修既要定期保养维护，也要做故障诊断检查以及故障排除修理，另外还要掌握一些专属于 ABS 的检查、诊断和修理方法。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0436",
+      "unknowns": "",
+      "value": "故障诊断与检查、故障排除与修理、定期保养与维护"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0070",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e2\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0070\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"ABS系统诊断与检查一般包括4个步骤：初步检查、故障自诊断、快速检查、故障指示灯诊断；通常按这4步即可迅速找到故障点，其中故障自诊断是装用电控单元后提供的快速自动故障诊断法，占极为重要的地位。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0436\",\"unknowns\":\"\",\"value\":\"诊断与检查4步骤：（1）初步检查（2）故障自诊断（3）快速检查（4）故障指示灯诊断\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "ABS系统诊断与检查一般包括4个步骤：初步检查、故障自诊断、快速检查、故障指示灯诊断；通常按这4步即可迅速找到故障点，其中故障自诊断是装用电控单元后提供的快速自动故障诊断法，占极为重要的地位。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0436",
+      "unknowns": "",
+      "value": "诊断与检查4步骤：（1）初步检查（2）故障自诊断（3）快速检查（4）故障指示灯诊断"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0071",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e2\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0071\",\"object_id\":null,\"predicate\":\"has_note\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"不同车型、甚至同一系列不同年代生产的车型，其ABS诊断与检查的方法和程序都会不同，需比较相应的维修手册；但ABS系统基本诊断与检查方法的内容是不变的。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0436\",\"unknowns\":\"\",\"value\":\"不同车型甚至同一系列不同年代车型的诊断与检查方法程序不同，需比较相应维修手册；但基本诊断与检查方法的内容不变\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_note",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "不同车型、甚至同一系列不同年代生产的车型，其ABS诊断与检查的方法和程序都会不同，需比较相应的维修手册；但ABS系统基本诊断与检查方法的内容是不变的。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0436",
+      "unknowns": "",
+      "value": "不同车型甚至同一系列不同年代车型的诊断与检查方法程序不同，需比较相应维修手册；但基本诊断与检查方法的内容不变"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0072",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0072\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"诊断与检查后准确判断出故障部位即可修理，步骤为：先泄去ABS系统中的压力；再对故障部位进行调整、拆卸、修理或换件，最后安装，这一切必须按相应规定进行；然后按规定步骤进行放气，直到故障排除为止。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0436\",\"unknowns\":\"\",\"value\":\"修理3步骤：（1）泄去ABS系统中的压力（2）对故障部位进行调整、拆卸、修理或换件并安装，须按相应规定（3）按规定步骤放气\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "诊断与检查后准确判断出故障部位即可修理，步骤为：先泄去ABS系统中的压力；再对故障部位进行调整、拆卸、修理或换件，最后安装，这一切必须按相应规定进行；然后按规定步骤进行放气，直到故障排除为止。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0436",
+      "unknowns": "",
+      "value": "修理3步骤：（1）泄去ABS系统中的压力（2）对故障部位进行调整、拆卸、修理或换件并安装，须按相应规定（3）按规定步骤放气"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0073",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"车\",\"轮\",\"速\",\"度\",\"传\",\"感\",\"器\",\"或\",\"电\",\"控\",\"单\",\"元\",\"有\",\"故\",\"障\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0073\",\"object_id\":null,\"predicate\":\"has_exception\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"如果是车轮速度传感器或电控单元有故障，可以不进行修理的第一步和第三步，只需按规定进行传感器的调整、更换即可；ABS电控单元损坏只能进行更换。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0436\",\"unknowns\":\"\",\"value\":\"车轮速度传感器或电控单元故障时可不进行修理第一步（泄压）和第三步（放气），只需按规定调整、更换传感器；ABS电控单元损坏只能更换\"}",
+      "conditions": [
+        "车",
+        "轮",
+        "速",
+        "度",
+        "传",
+        "感",
+        "器",
+        "或",
+        "电",
+        "控",
+        "单",
+        "元",
+        "有",
+        "故",
+        "障",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_exception",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "如果是车轮速度传感器或电控单元有故障，可以不进行修理的第一步和第三步，只需按规定进行传感器的调整、更换即可；ABS电控单元损坏只能进行更换。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0436",
+      "unknowns": "",
+      "value": "车轮速度传感器或电控单元故障时可不进行修理第一步（泄压）和第三步（放气），只需按规定调整、更换传感器；ABS电控单元损坏只能更换"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0074",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e4\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0074\",\"object_id\":null,\"predicate\":\"has_caution\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"维修注意事项一：ABS 并不是一套能脱离普通制动系统独立存在的装置，常规制动出了问题，ABS 也会随之失常。检修时应把两者当一个整体看待，不能只盯着传感器、电控单元和液压调节器。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0436\",\"unknowns\":\"\",\"value\":\"ABS系统与普通制动系统不可分，普通制动系统一旦出现问题ABS就不能正常工作，须将二者视为整体维修\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_caution",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "维修注意事项一：ABS 并不是一套能脱离普通制动系统独立存在的装置，常规制动出了问题，ABS 也会随之失常。检修时应把两者当一个整体看待，不能只盯着传感器、电控单元和液压调节器。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0436",
+      "unknowns": "",
+      "value": "ABS系统与普通制动系统不可分，普通制动系统一旦出现问题ABS就不能正常工作，须将二者视为整体维修"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0075",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"点\",\"火\",\"开\",\"关\",\"接\",\"通\",\"时\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e4\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0075\",\"object_id\":null,\"predicate\":\"has_caution\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"维修注意事项二：过电压和静电都很容易伤害 ABS 电控单元，处理不当可能烧坏其中的芯片，导致整套 ABS 失效。因此点火开关处于接通状态时，电控单元上的连接器既不能插上，也不能拔下。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0436\",\"unknowns\":\"该条末句在车上进行电……之后内容在pdf41页末截断，续文见pdf42\",\"value\":\"ABS电控单元对过电压、静电非常敏感，稍有不慎会损坏芯片使整个ABS瘫痪；点火开关接通时不要插或拔电控单元上的连接器\"}",
+      "conditions": [
+        "点",
+        "火",
+        "开",
+        "关",
+        "接",
+        "通",
+        "时",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_caution",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "维修注意事项二：过电压和静电都很容易伤害 ABS 电控单元，处理不当可能烧坏其中的芯片，导致整套 ABS 失效。因此点火开关处于接通状态时，电控单元上的连接器既不能插上，也不能拔下。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0436",
+      "unknowns": "该条末句在车上进行电……之后内容在pdf41页末截断，续文见pdf42",
+      "value": "ABS电控单元对过电压、静电非常敏感，稍有不慎会损坏芯片使整个ABS瘫痪；点火开关接通时不要插或拔电控单元上的连接器"
+    },
+    {
       "@id": "https://example.org/automotive-books-kg/claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0001",
       "@type": "auto:Claim",
       "applicability": null,
@@ -11959,6 +14271,291 @@
       "sourceKind": "BOOK_FIGURE_DIRECT"
     },
     {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e1\",\"locator\":\"MD page:36 + page image p0036_150dpi\",\"observation_summary\":\"支持增压过程claim：电磁阀断磁后柱塞回左端，动力活塞左侧高压解除，油液回液压油箱，轮缸侧容积增量V2减小，压力回到初始值p1\",\"pdf_page_index\":36,\"printed_page_label\":\"032\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c03b\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:36 + page image p0036_150dpi",
+      "observationSummary": "支持增压过程claim：电磁阀断磁后柱塞回左端，动力活塞左侧高压解除，油液回液压油箱，轮缸侧容积增量V2减小，压力回到初始值p1",
+      "pdfPageIndex": 36,
+      "printedPageLabel": "032",
+      "sectionId": "c03b",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c03b-36-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":\"c03b-36-1\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2\",\"locator\":\"MD page:36 图3.16 + page image p0036_150dpi\",\"observation_summary\":\"图3.16保压过程示意：液压部件框内标注单向阀、储能器、电磁阀、柱塞、线圈、储液缸，外部标注主缸、踏板、轮缸、传感器、电控单元、车轮\",\"pdf_page_index\":36,\"printed_page_label\":\"032\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c03b\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:36 图3.16 + page image p0036_150dpi",
+      "observationSummary": "图3.16保压过程示意：液压部件框内标注单向阀、储能器、电磁阀、柱塞、线圈、储液缸，外部标注主缸、踏板、轮缸、传感器、电控单元、车轮",
+      "pdfPageIndex": 36,
+      "printedPageLabel": "032",
+      "sectionId": "c03b",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e3",
+      "@type": "auto:Evidence",
+      "assetId": "c03b-36-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":\"c03b-36-2\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e3\",\"locator\":\"MD page:36 图3.17 + page image p0036_150dpi\",\"observation_summary\":\"图3.17增压过程示意：部件标注与图3.16基本相同，150dpi下未见单独的柱塞标注\",\"pdf_page_index\":36,\"printed_page_label\":\"032\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c03b\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:36 图3.17 + page image p0036_150dpi",
+      "observationSummary": "图3.17增压过程示意：部件标注与图3.16基本相同，150dpi下未见单独的柱塞标注",
+      "pdfPageIndex": 36,
+      "printedPageLabel": "032",
+      "sectionId": "c03b",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e1\",\"locator\":\"MD page:37 + page image p0037_150dpi\",\"observation_summary\":\"支持可变容积式特点与故障指示灯claim：柱塞位置支配动力活塞改变管路容积；红色制动故障灯与琥珀色ABS故障灯常亮各有含义\",\"pdf_page_index\":37,\"printed_page_label\":\"033\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c03b\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:37 + page image p0037_150dpi",
+      "observationSummary": "支持可变容积式特点与故障指示灯claim：柱塞位置支配动力活塞改变管路容积；红色制动故障灯与琥珀色ABS故障灯常亮各有含义",
+      "pdfPageIndex": 37,
+      "printedPageLabel": "033",
+      "sectionId": "c03b",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e2",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e2\",\"locator\":\"MD page:37 + page image p0037_150dpi\",\"observation_summary\":\"支持MK20-I特点claim：桑塔纳2000GSi与捷达系列装用，美国ITT公司开发，组成含ABS控制器、四只轮速传感器与两只警告灯\",\"pdf_page_index\":37,\"printed_page_label\":\"033\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c03b\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:37 + page image p0037_150dpi",
+      "observationSummary": "支持MK20-I特点claim：桑塔纳2000GSi与捷达系列装用，美国ITT公司开发，组成含ABS控制器、四只轮速传感器与两只警告灯",
+      "pdfPageIndex": 37,
+      "printedPageLabel": "033",
+      "sectionId": "c03b",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e3",
+      "@type": "auto:Evidence",
+      "assetId": "c03b-37-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":\"c03b-37-1\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e3\",\"locator\":\"MD page:37 图3.18 + page image p0037_150dpi\",\"observation_summary\":\"图3.18「桑塔纳2000GSi 轿车 MK20-I 型 ABS 布置图（一）」的图注编号1至8按顺序列出：ABS 控制器、制动主缸和真空助力器、自诊断插口、K47、K118、G44/G46、制动灯开关 F、G45/G47。\",\"pdf_page_index\":37,\"printed_page_label\":\"033\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c03b\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:37 图3.18 + page image p0037_150dpi",
+      "observationSummary": "图3.18「桑塔纳2000GSi 轿车 MK20-I 型 ABS 布置图（一）」的图注编号1至8按顺序列出：ABS 控制器、制动主缸和真空助力器、自诊断插口、K47、K118、G44/G46、制动灯开关 F、G45/G47。",
+      "pdfPageIndex": 37,
+      "printedPageLabel": "033",
+      "sectionId": "c03b",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e1\",\"locator\":\"MD page:38 + page image p0038_150dpi + crop p0038_crop0_300dpi\",\"observation_summary\":\"支持MK20-I特点（1）至（5）claim：模块式集成、线圈入ECU并省继电器、故障存储器与诊断接口、三通道低选控制、真空助力\",\"pdf_page_index\":38,\"printed_page_label\":\"034\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c03b\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:38 + page image p0038_150dpi + crop p0038_crop0_300dpi",
+      "observationSummary": "支持MK20-I特点（1）至（5）claim：模块式集成、线圈入ECU并省继电器、故障存储器与诊断接口、三通道低选控制、真空助力",
+      "pdfPageIndex": 38,
+      "printedPageLabel": "034",
+      "sectionId": "c03b",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c03b-38-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":\"c03b-38-1\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e2\",\"locator\":\"MD page:38 图3.19 + page image p0038_150dpi + crop p0038_crop0_300dpi\",\"observation_summary\":\"图3.19桑塔纳2000GSi轿车MK20-I型ABS系统图，图注编号1至7为后轮轮速传感器、鼓式制动器、车轮、液压控制单元、前轮转速传感器、盘式制动器、真空助力器；标题括号内序号未读清\",\"pdf_page_index\":38,\"printed_page_label\":\"034\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c03b\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:38 图3.19 + page image p0038_150dpi + crop p0038_crop0_300dpi",
+      "observationSummary": "图3.19桑塔纳2000GSi轿车MK20-I型ABS系统图，图注编号1至7为后轮轮速传感器、鼓式制动器、车轮、液压控制单元、前轮转速传感器、盘式制动器、真空助力器；标题括号内序号未读清",
+      "pdfPageIndex": 38,
+      "printedPageLabel": "034",
+      "sectionId": "c03b",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e3",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e3\",\"locator\":\"MD page:38 + page image p0038_150dpi + crop p0038_crop0_300dpi\",\"observation_summary\":\"支持工作原理与ECU监控claim：无抱死趋势时ABS不参与；故障时停控液压单元并点亮警告灯；ECU双微处理器互比自检并监视轮速信号与液压压力\",\"pdf_page_index\":38,\"printed_page_label\":\"034\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c03b\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:38 + page image p0038_150dpi + crop p0038_crop0_300dpi",
+      "observationSummary": "支持工作原理与ECU监控claim：无抱死趋势时ABS不参与；故障时停控液压单元并点亮警告灯；ECU双微处理器互比自检并监视轮速信号与液压压力",
+      "pdfPageIndex": 38,
+      "printedPageLabel": "034",
+      "sectionId": "c03b",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e1\",\"locator\":\"MD page:39 + page image p0039_150dpi + crop p0039_crop0_300dpi\",\"observation_summary\":\"支持ECU自检claim：点火接通即自检、ABS故障灯亮约2s后熄灭为正常；自检发现故障则关闭ABS且灯常亮；接通时灯不亮为灯或线路故障\",\"pdf_page_index\":39,\"printed_page_label\":\"035\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c03b\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:39 + page image p0039_150dpi + crop p0039_crop0_300dpi",
+      "observationSummary": "支持ECU自检claim：点火接通即自检、ABS故障灯亮约2s后熄灭为正常；自检发现故障则关闭ABS且灯常亮；接通时灯不亮为灯或线路故障",
+      "pdfPageIndex": 39,
+      "printedPageLabel": "035",
+      "sectionId": "c03b",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c03b-39-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":\"c03b-39-1\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e2\",\"locator\":\"MD page:39 图3.20 + page image p0039_150dpi + crop p0039_crop0_300dpi\",\"observation_summary\":\"图3.20电动液压泵及液压控制单元，标注控制单元、液压单元、液压泵电动机、螺栓1、螺栓2\",\"pdf_page_index\":39,\"printed_page_label\":\"035\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c03b\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:39 图3.20 + page image p0039_150dpi + crop p0039_crop0_300dpi",
+      "observationSummary": "图3.20电动液压泵及液压控制单元，标注控制单元、液压单元、液压泵电动机、螺栓1、螺栓2",
+      "pdfPageIndex": 39,
+      "printedPageLabel": "035",
+      "sectionId": "c03b",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e3",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e3\",\"locator\":\"MD page:39 + page image p0039_150dpi + crop p0039_crop0_300dpi\",\"observation_summary\":\"支持液压控制单元与液压泵claim：整体式结构、储液罐与电动泵功能、N55阀体8电磁阀每回路一对、开始制动与油压保持两阶段阀态\",\"pdf_page_index\":39,\"printed_page_label\":\"035\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c03b\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:39 + page image p0039_150dpi + crop p0039_crop0_300dpi",
+      "observationSummary": "支持液压控制单元与液压泵claim：整体式结构、储液罐与电动泵功能、N55阀体8电磁阀每回路一对、开始制动与油压保持两阶段阀态",
+      "pdfPageIndex": 39,
+      "printedPageLabel": "035",
+      "sectionId": "c03b",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p40:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p40:e1\",\"locator\":\"MD page:40 + page image p0040_150dpi + crop p0040_crop0_300dpi\",\"observation_summary\":\"支持油压降低与油压增加阶段claim及故障安全态claim：出油阀通电泄压、泵回油；循环频率5~6次/s、滑移率约20%；故障时进油阀常开出油阀常闭\",\"pdf_page_index\":40,\"printed_page_label\":\"036\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c03b\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:40 + page image p0040_150dpi + crop p0040_crop0_300dpi",
+      "observationSummary": "支持油压降低与油压增加阶段claim及故障安全态claim：出油阀通电泄压、泵回油；循环频率5~6次/s、滑移率约20%；故障时进油阀常开出油阀常闭",
+      "pdfPageIndex": 40,
+      "printedPageLabel": "036",
+      "sectionId": "c03b",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p40:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c03b-40-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":\"c03b-40-1\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p40:e2\",\"locator\":\"MD page:40 图3.21 图3.22 + page image p0040_150dpi + crop p0040_crop0_300dpi\",\"observation_summary\":\"图3.21开始制动阶段与图3.22油压保持两幅示意图，均标注ECU接口\",\"pdf_page_index\":40,\"printed_page_label\":\"036\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c03b\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:40 图3.21 图3.22 + page image p0040_150dpi + crop p0040_crop0_300dpi",
+      "observationSummary": "图3.21开始制动阶段与图3.22油压保持两幅示意图，均标注ECU接口",
+      "pdfPageIndex": 40,
+      "printedPageLabel": "036",
+      "sectionId": "c03b",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p40:e3",
+      "@type": "auto:Evidence",
+      "assetId": "c03b-40-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":\"c03b-40-2\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p40:e3\",\"locator\":\"MD page:40 图3.23 图3.24 + page image p0040_150dpi + crop p0040_crop0_300dpi\",\"observation_summary\":\"图3.23油压降低与图3.24油压升高两幅示意图，均标注ECU接口\",\"pdf_page_index\":40,\"printed_page_label\":\"036\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c03b\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:40 图3.23 图3.24 + page image p0040_150dpi + crop p0040_crop0_300dpi",
+      "observationSummary": "图3.23油压降低与图3.24油压升高两幅示意图，均标注ECU接口",
+      "pdfPageIndex": 40,
+      "printedPageLabel": "036",
+      "sectionId": "c03b",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e1\",\"locator\":\"MD page:41 + page image p0041_150dpi + crop p0041_crop0_300dpi\",\"observation_summary\":\"支持故障警告灯claim：K47与K118两只灯；点火至自检结束约2s及拉紧驻车制动时正常点亮；ABS灯常亮为ABS故障，制动警告灯常亮为制动液缺乏\",\"pdf_page_index\":41,\"printed_page_label\":\"037\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c03b\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:41 + page image p0041_150dpi + crop p0041_crop0_300dpi",
+      "observationSummary": "支持故障警告灯claim：K47与K118两只灯；点火至自检结束约2s及拉紧驻车制动时正常点亮；ABS灯常亮为ABS故障，制动警告灯常亮为制动液缺乏",
+      "pdfPageIndex": 41,
+      "printedPageLabel": "037",
+      "sectionId": "c03b",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e2",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e2\",\"locator\":\"MD page:41 + page image p0041_150dpi + crop p0041_crop0_300dpi\",\"observation_summary\":\"支持检修基本内容与诊断检查claim：检修三项基本内容；诊断检查4步骤（初步检查、故障自诊断、快速检查、故障指示灯诊断）；车型差异说明\",\"pdf_page_index\":41,\"printed_page_label\":\"037\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c03b\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:41 + page image p0041_150dpi + crop p0041_crop0_300dpi",
+      "observationSummary": "支持检修基本内容与诊断检查claim：检修三项基本内容；诊断检查4步骤（初步检查、故障自诊断、快速检查、故障指示灯诊断）；车型差异说明",
+      "pdfPageIndex": 41,
+      "printedPageLabel": "037",
+      "sectionId": "c03b",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e3",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e3\",\"locator\":\"MD page:41 + page image p0041_150dpi + crop p0041_crop0_300dpi\",\"observation_summary\":\"支持修理步骤claim：泄压、调整修理换件并安装、按规定放气三步；传感器或电控单元故障可免一三步；电控单元损坏只能更换\",\"pdf_page_index\":41,\"printed_page_label\":\"037\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c03b\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:41 + page image p0041_150dpi + crop p0041_crop0_300dpi",
+      "observationSummary": "支持修理步骤claim：泄压、调整修理换件并安装、按规定放气三步；传感器或电控单元故障可免一三步；电控单元损坏只能更换",
+      "pdfPageIndex": 41,
+      "printedPageLabel": "037",
+      "sectionId": "c03b",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e4",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e4\",\"locator\":\"MD page:41 + page image p0041_150dpi + crop p0041_crop0_300dpi\",\"observation_summary\":\"支持维修注意事项claim：ABS与普通制动须整体维修；ECU对过电压静电敏感，点火接通时不要插拔ECU连接器（该条页末截断）\",\"pdf_page_index\":41,\"printed_page_label\":\"037\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c03b\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:41 + page image p0041_150dpi + crop p0041_crop0_300dpi",
+      "observationSummary": "支持维修注意事项claim：ABS与普通制动须整体维修；ECU对过电压静电敏感，点火接通时不要插拔ECU连接器（该条页末截断）",
+      "pdfPageIndex": 41,
+      "printedPageLabel": "037",
+      "sectionId": "c03b",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
       "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0001",
       "@type": "auto:Relation",
       "canonicalJson": "{\"claim_id\":\"claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0005\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k01\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0001\",\"predicate\":\"has_variant\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k02\"}",
@@ -13647,6 +16244,366 @@
       "predicate": "has_part",
       "status": null,
       "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0341"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0170",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0002\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0402\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0170\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0405\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0002",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0402",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0405"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0171",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0003\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0402\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0171\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0406\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0003",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0402",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0406"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0172",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0004\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0402\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0172\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0407\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0004",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0402",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0407"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0173",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0005\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0402\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0173\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0408\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0005",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0402",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0408"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0174",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0006\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0402\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0174\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0410\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0006",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0402",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0410"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0175",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0007\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0402\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0175\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0413\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0007",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0402",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0413"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0176",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0008\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0401\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0176\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0403\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0008",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0401",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0403"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0177",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0009\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0401\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0177\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0404\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0009",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0401",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0404"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0178",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0010\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0401\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0178\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0412\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0010",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0401",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0412"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0179",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0011\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0401\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0179\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0411\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0011",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0401",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0411"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0180",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0012\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0401\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0180\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0414\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0012",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0401",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0414"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0181",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0013\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0401\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0181\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0409\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0013",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0401",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0409"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0182",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0015\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0401\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0182\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0416\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0015",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0401",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0416"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0183",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0016\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0401\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0183\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0417\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0016",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0401",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0417"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0184",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0022\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0184\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0419\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0022",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0419"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0185",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0023\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0185\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0420\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0023",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0420"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0186",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0024\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0186\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0421\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0024",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0421"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0187",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0025\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0187\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0422\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0025",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0422"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0188",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0026\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0188\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0423\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0026",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0423"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0189",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0027\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0189\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0424\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0027",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0424"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0190",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0028\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0190\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0425\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0028",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0425"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0191",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0029\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0191\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0426\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0029",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0426"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0192",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0039\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0192\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0427\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0039",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0427"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0193",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0040\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0193\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0428\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0040",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0428"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0194",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0041\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0194\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0409\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0041",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0409"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0195",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0042\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0195\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0042",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0196",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0043\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0196\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0430\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0043",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0430"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0197",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0044\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0197\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0431\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0044",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0431"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0198",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0045\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0198\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0432\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0045",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0432"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0199",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0050\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0199\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0433\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0050",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0433"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0200",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0053\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0200\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0407\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0053",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0407"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0201",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0057\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0201\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0434\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0057",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0434"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0202",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0058\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0202\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0435\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0058",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0435"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0203",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0059\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0203\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0414\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0059",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0429",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0414"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0204",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0064\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0204\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0422\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0064",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0422"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0205",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0065\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0205\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0423\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03b:0065",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0418",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0423"
     }
   ]
 }

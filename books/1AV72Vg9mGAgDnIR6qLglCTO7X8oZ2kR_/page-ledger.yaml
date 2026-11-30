@@ -640,23 +640,62 @@ pages:
   note: PDF text layer with word-coordinate table reconstruction by kimi-executor;
     no image-capable reader
 - pdf_index: 35
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c02cases00
+  assets:
+  - asset_id: c02cases00-35-b02
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  - asset_id: c02cases00-35-b03
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p35:e1
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p35:e2
+  note: text layer by kimi-executor (no image input)
 - pdf_index: 36
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c02cases00
+  assets:
+  - asset_id: c02cases00-36-b02
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  - asset_id: c02cases00-36-b03
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p36:e1
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p36:e2
+  note: text layer by kimi-executor (no image input)
 - pdf_index: 37
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c02cases00
+  assets:
+  - asset_id: c02cases00-37-b02
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  - asset_id: c02cases00-37-b03
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p37:e1
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p37:e2
+  note: text layer by kimi-executor (no image input)
 - pdf_index: 38
   page_status: PROCESSED_COMBINED
   section_ids:
@@ -724,41 +763,99 @@ pages:
   note: text layer; extracted by the main session (page images opened for pdf 38,
     40, 43)
 - pdf_index: 44
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c02cases02
+  assets:
+  - asset_id: c02cases02-44-1
+    asset_kind: FIGURE
+    asset_status: PARTIAL
+    bbox: 整页
+    note: 图2-14至图2-19 的图像内容未查看（reader 无图像输入），仅登记图题
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p44:e1
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p44:e2
+  note: text layer by kimi-executor (no image input)
 - pdf_index: 45
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c02cases02
+  assets:
+  - asset_id: c02cases02-45-1
+    asset_kind: FIGURE
+    asset_status: PARTIAL
+    bbox: 整页
+    note: 图2-20 的图像内容未查看（reader 无图像输入），仅登记图题
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p45:e1
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p45:e2
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p45:e3
+  note: text layer by kimi-executor (no image input)
 - pdf_index: 46
-  page_status: PENDING
-  section_ids: []
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c02cases02
   assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p46:e1
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p46:e2
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p46:e3
+  note: text layer by kimi-executor (no image input)
 - pdf_index: 47
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c02cases02
+  assets:
+  - asset_id: c02cases02-47-1
+    asset_kind: TABLE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 整页
+    note: null
+  - asset_id: c02cases02-47-2
+    asset_kind: TABLE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 整页
+    note: null
+  - asset_id: c02cases02-47-3
+    asset_kind: TABLE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 整页
+    note: null
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p47:e1
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p47:e2
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p47:e3
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p47:e4
+  note: text layer by kimi-executor (no image input)
 - pdf_index: 48
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c02cases02
+  assets:
+  - asset_id: c02cases02-48-1
+    asset_kind: FIGURE
+    asset_status: PARTIAL
+    bbox: 整页
+    note: 图2-21至图2-24 的图像内容未查看（reader 无图像输入），仅登记图题
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p48:e1
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p48:e2
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p48:e3
+  note: text layer by kimi-executor (no image input)
 - pdf_index: 49
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c02cases02
+  assets:
+  - asset_id: c02cases02-49-1
+    asset_kind: TABLE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 整页
+    note: MD 文字层多栏交错，个别条目与排除方法的对应关系按语义重建; 表2-4 可能在 pdf 50 页还有续行（本次页范围外，未确认）
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e1
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e2
+  note: text layer by kimi-executor (no image input)
 - pdf_index: 50
   page_status: PENDING
   section_ids: []

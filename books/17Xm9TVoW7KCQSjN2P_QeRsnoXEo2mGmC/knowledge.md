@@ -1977,3 +1977,84 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p173:e4.  
 - **has_constraint**: 操纵分动器时若换入低速档，输出转矩较大；为避免后桥超载，前桥需要参加驱动以分担一部分载荷。因此操纵机构必须保证：接上前桥之前不得挂上低速档，低速档退出之前不得摘下前桥。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p173:e4.  
+- **composed_of**: 分动器操纵机构包含操纵杆、传动杆、摇臂以及轴等零件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p174:e1.  
+- **has_safety_interlock**: 分动器操纵必须满足互锁要求：在前桥尚未接合时不允许挂入低速档；在低速档尚未退出时不允许摘下前桥。这样可避免换入低速档后因输出转矩较大而后桥超载，让前桥分担一部分载荷。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p174:e1.  
+- **works_by**: 互锁由结构保证：向后拉换档操纵杆时，其下端带动传动杆前移而挂入高速档；若直接向前推换档操纵杆想挂低速档，会被螺钉挡住。挂低速档须先把前桥操纵杆向前推，使轴转动并经摇臂把传动杆向后推、接合前桥动力后才能实现；因为前桥操纵杆上端前推时其下端连同螺钉向后摆开，不再挡住换档操纵杆。挂上低速档后换档操纵杆下端重新与螺钉接触，于是低速档时前桥也无法摘开。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p174:e1.  
+- **has_usage_condition**: 接合前桥驱动后，各驱动桥车轮同步转动；但当轮胎气压不一致、磨损程度不同或路面凹凸不平时，容易出现轮胎滑移或滑转。所以在良好路面应使用高速档并且不接合前桥；在较差路面行驶时应接合前桥，使汽车有足够驱动力克服增大的行驶阻力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p174:e1.  
+- **defined_as**: 汽车上所说的自动传动装置，主要就是指自动变速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p174:e2.  
+- **evolves_to**: 液力自动变速器原来由液压控制完成的功能改由微处理器完成，于是由AT发展为电控液力自动变速器EAT；这一转变降低了结构复杂程度和制造技术要求，使成本下降、产品适应性提高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p174:e2.  
+- **evolves_to**: 手动机械变速器借助微机控制技术，正演变为由电子计算机控制的机械式自动变速器（EMT或AMT），从而克服了手动操作带来的种种弊端。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p174:e2.  
+- **works_by**: 双离合器式自动变速器是在手动变速器基础上发展而来的：把各档位按奇数与偶数分开布置，分别与两个离合器相连，换档时通过切换两个离合器的工作状态来完成。它也叫DSG，即直接换档变速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p174:e2.  
+- **evolves_to**: 无级变速器用电子控制取代原来的液压控制，由CVT发展为ECVT，其目的在于简化结构并提高控制精度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p174:e3, book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p175:e1.  
+- **composed_of**: 电控液力自动变速器由五大部分构成：液力变矩器、齿轮变速机构、换档执行机构，以及液压控制系统与电子控制系统。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p175:e2.  
+- **has_function**: 液力变矩器装在发动机与变速器之间，负责把发动机转矩传给变速器输入轴。它在车上所起的作用与普通离合器相当，但传力方式不同：普通离合器靠摩擦传矩，液力变矩器靠液力传矩，并且能改变发动机转矩、实现无级变速。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p175:e3.  
+- **has_characteristic**: 液力变矩器靠液力传递汽车动力，而油液内部的摩擦会带来一定的能量损失，所以其传动效率偏低。为了提高传动效率、减少燃油消耗，现代许多轿车的自动变速器采用带锁止离合器的综合式液力变矩器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p175:e3.  
+- **works_by**: 带锁止离合器的液力变矩器特点是：汽车在变工况下行驶（例如起步、频繁加减速）时锁止离合器分离，此时相当于普通液力变矩器；汽车在稳定工况下行驶时锁止离合器接合，动力不再经过液力传动，而是直接通过机械传动传递，此时变矩器效率为100%。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p175:e4.  
+- **has_power_flow**: 锁止离合器接合时的动力传递路线为：动力自发动机出发，依次经过变矩器壳体、锁止离合器压盘、减振器、从动盘，最后到达齿轮变速机构输入轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p175:e4.  
+- **controlled_by**: 自动变速器计算机依据车速、变速器油温度、发动机转速、节气门开度、操纵手柄位置和控制模式等因素，按照预先设定的锁止控制程序向锁止电磁阀发出控制信号，驱动锁止控制阀去改变锁止离合器压盘两侧的油压，以此控制锁止离合器的工作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p175:e4.  
+- **has_state**: 车辆低速行驶时，油液流到锁止离合器的前端，使压盘前端与后端压力相同，锁止离合器因而处于分离状态；此时输入变矩器的动力全部通过ATF传给涡轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p175:e4.  
+- **has_state**: 车辆在良好道路上以中速到高速行驶（通常超过50km/h），并且车速、节气门开度、变速器油温度等因素都符合一定要求时，油液流到锁止离合器后端，使锁止离合器压盘随变矩器壳体一起转动；此时输入变矩器的动力经锁止离合器的机械连接由压盘直接传到涡轮输出，传动效率为100%。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p176:e1.  
+- **has_function**: 齿轮变速机构能够形成不同的传动比，从而组合出电控自动变速器的各个档位。目前绝大多数电控自动变速器用行星齿轮机构来变速，但也有个别车型（如本田车系）采用普通齿轮机构变速。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p177:e1.  
+  Counterexamples: 本；田；车；系；个；别；车；型；采；用；普；通；齿；轮；机；构；变；速
+- **composed_of**: 单排行星齿轮机构主要由太阳轮、齿圈、行星架以及行星轮构成。行星轮一般有3～6个，借助滚针轴承装在行星轮轴上，而行星轮轴均匀地布置在行星架上。该机构工作时，行星轮一边绕自身轴线自转，一边绕太阳轮公转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p177:e1.  
+- **has_formula**: 书中给出的单排行星齿轮机构运动规律特征方程为 n1+αn2-(1+α)n3=0。式中：n1为太阳轮转速，n2为齿圈转速，n3为行星架转速；α表示齿圈齿数Z2与太阳轮齿数Z1的比值（α=Z2/Z1），且α大于1。转速单位书中未标注（通常为r/min）。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p177:e2.  
+- **has_characteristic**: 单排行星齿轮机构能提供的适用传动比数目有限，要获得更多的档数就要采用两排或多排的行星齿轮机构。现代汽车自动变速器中广泛使用的复合式行星齿轮机构有辛普森式和拉维纳式两种类型。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p177:e3.  
+- **composed_of**: 辛普森式行星齿轮机构属于复合式行星齿轮机构，其结构特点是由两排行星齿轮机构共同使用一个太阳轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p177:e3.  
+- **connects**: 在辛普森式行星齿轮机构中，离合器C1的作用是把输入轴与前后行星排共用的太阳轮连接起来。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p177:e3.  
+- **connects**: 在辛普森式行星齿轮机构中，离合器C2的作用是把输入轴与前行星排的齿圈连接起来。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p177:e3.  
+- **fixes**: 在辛普森式行星齿轮机构中，制动器B1的作用是固定前后行星排共用的太阳轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p177:e3.  
+- **fixes**: 在辛普森式行星齿轮机构中，制动器B2的作用是固定后行星排的行星架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p177:e3.  
+- **composed_of**: 拉维纳式行星齿轮机构由前部一个单行星轮式行星排与后部一个双行星轮式行星排组合而成：单排部分由大太阳轮、长行星轮、行星架与齿圈构成；双排部分由小太阳轮、长行星轮、短行星轮、行星架与齿圈构成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p177:e3.  
+- **has_structure**: 拉维纳式四档行星齿轮机构的结构特点是两排齿轮机构共用一个齿圈和一个行星架。行星架上的长行星轮既与前排的大太阳轮啮合，又与后排的短行星轮啮合，而短行星轮还同时与小太阳轮啮合。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p178:e1.  
+- **has_shift_elements**: 拉维纳式四档行星齿轮机构与6个换档执行元件配合工作，这6个元件是离合器C1、C2、C3，制动器B1、B2和单向离合器F1；它们可组成具有4个前进档和1个倒档的行星齿轮变速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p178:e1.  
+- **has_shift_pattern**: 表8-2：操纵手柄在D位、变速器处于一档时，工作的换档执行元件为离合器C1和单向离合器F1。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p179:e1.  
+- **has_shift_pattern**: 表8-2：操纵手柄在D位、变速器处于二档时，工作的换档执行元件为离合器C1和制动器B1。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p179:e1.  
+- **has_shift_pattern**: 表8-2：操纵手柄在D位、变速器处于三档时，工作的换档执行元件为离合器C1和离合器C3。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p179:e1.  
+- **has_shift_pattern**: 表8-2：操纵手柄在D位、变速器处于四档时，工作的换档执行元件为离合器C3和制动器B1。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p179:e1.  
+- **has_shift_pattern**: 表8-2：操纵手柄在1位、变速器处于一档时，工作的换档执行元件为离合器C1和制动器B2。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p179:e1.  
+- **has_shift_pattern**: 表8-2：操纵手柄在R位、变速器处于倒档时，工作的换档执行元件为离合器C2和制动器B2。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p179:e1.  
+- **has_characteristic**: 拉维纳式行星齿轮机构的优点是结构紧凑、所用构件数量少，并且由于相互啮合的齿较多，能够传递较大的转矩，因此许多轿车的自动变速器都采用这种结构。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p179:e2.  
+- **applied_to**: 书中举例：丰田威驰U540E型与捷达O1M型四档行星齿轮变速器都采用了拉维纳式这种结构形式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p179:e2.  
+- **composed_of**: 电控自动变速器的换档执行机构共有三种：离合器、制动器和单向离合器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p179:e2.  
+- **has_function**: 电控自动变速器中的液压控制系统主要用来控制换档执行机构的工作，它由液压泵、各种液压控制阀以及液压管路等组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p179:e2.  
+- **works_with**: 在电控自动变速器中，电子控制系统与液压控制系统两者配合使用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p179:e2.  

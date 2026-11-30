@@ -960,41 +960,192 @@ pages:
   - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p113:e2
   note: markdown OCR layer + page images
 - pdf_index: 114
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - p18a
+  assets:
+  - asset_id: p18a-114-b03
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  - asset_id: p18a-114-b04
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  - asset_id: p18a-114-b05
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p114:e1
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p114:e2
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p114:e3
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p114:e4
+  note: 'kimi-executor: pdf 114-115 reuse previous visual observations; pdf 116-119
+    OCR text only, no image input'
 - pdf_index: 115
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - p18a
+  assets:
+  - asset_id: p18a-115-1
+    asset_kind: FIGURE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页面上部左侧
+    note: null
+  - asset_id: p18a-115-2
+    asset_kind: FIGURE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页面上部右侧
+    note: null
+  - asset_id: p18a-115-3
+    asset_kind: PHOTO
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页面下部右侧
+    note: null
+  - asset_id: p18a-115-b02
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  - asset_id: p18a-115-b07
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p115:e1
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p115:e2
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p115:e3
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p115:e4
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p115:e5
+  note: 'kimi-executor: pdf 114-115 reuse previous visual observations; pdf 116-119
+    OCR text only, no image input'
 - pdf_index: 116
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - p18a
+  assets:
+  - asset_id: p18a-116-1
+    asset_kind: FIGURE
+    asset_status: PARTIAL
+    bbox: 页首
+    note: 图注编号对应未经图像核对（OCR文本层）
+  - asset_id: p18a-116-2
+    asset_kind: FIGURE
+    asset_status: PARTIAL
+    bbox: 页面中部
+    note: 图内蜗杆/蜗轮标注位置未经图像核对
+  - asset_id: p18a-116-3
+    asset_kind: FIGURE
+    asset_status: PARTIAL
+    bbox: 页面下部
+    note: 分图(a)/(b)对应关系未经图像核对
+  - asset_id: p18a-116-b04
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p116:e1
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p116:e2
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p116:e3
+  note: 'kimi-executor: pdf 114-115 reuse previous visual observations; pdf 116-119
+    OCR text only, no image input'
 - pdf_index: 117
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - p18a
+  assets:
+  - asset_id: p18a-117-1
+    asset_kind: TABLE
+    asset_status: PARTIAL
+    bbox: 页面上部
+    note: OCR表格列错位，轴线固定式/轴线旋转式与齿轮副结构形式的归属关系无法确认
+  - asset_id: p18a-117-2
+    asset_kind: FIGURE
+    asset_status: PARTIAL
+    bbox: 页面中部右侧
+    note: 图注编号对应未经图像核对
+  - asset_id: p18a-117-b03
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  - asset_id: p18a-117-b09
+    asset_kind: TEXT
+    asset_status: PARTIAL
+    bbox: reading-order block
+    note: null
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p117:e1
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p117:e2
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p117:e3
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p117:e4
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p117:e5
+  note: 'kimi-executor: pdf 114-115 reuse previous visual observations; pdf 116-119
+    OCR text only, no image input'
 - pdf_index: 118
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - p18a
+  assets:
+  - asset_id: p18a-118-1
+    asset_kind: FIGURE
+    asset_status: PARTIAL
+    bbox: 页面左部
+    note: 图注编号对应未经图像核对; 图中箭头（油流方向）未经图像核对
+  - asset_id: p18a-118-b03
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  - asset_id: p18a-118-b07
+    asset_kind: TEXT
+    asset_status: PARTIAL
+    bbox: reading-order block
+    note: null
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p118:e1
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p118:e2
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p118:e3
+  note: 'kimi-executor: pdf 114-115 reuse previous visual observations; pdf 116-119
+    OCR text only, no image input'
 - pdf_index: 119
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - p18a
+  assets:
+  - asset_id: p18a-119-1
+    asset_kind: FIGURE
+    asset_status: PARTIAL
+    bbox: 页面中部左侧
+    note: 图内印迹细节未经图像核对
+  - asset_id: p18a-119-2
+    asset_kind: FIGURE
+    asset_status: PARTIAL
+    bbox: 页面下部
+    note: 图注编号对应未经图像核对
+  - asset_id: p18a-119-b03
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  - asset_id: p18a-119-b08
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e1
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e2
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e3
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e4
+  note: 'kimi-executor: pdf 114-115 reuse previous visual observations; pdf 116-119
+    OCR text only, no image input'
 - pdf_index: 120
   page_status: PENDING
   section_ids: []

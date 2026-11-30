@@ -1803,6 +1803,78 @@ This is an original summary, not a reproduction of source text; scope and eviden
 - **defined_as**: 执行器检查是利用 HDS 对车上的各个执行器直接进行检测。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p25:e4.  
   Applicability: `{"make":"本田"}`  
+- **has_symptom**: 案例1：2006年款广州本田飞度1.5L轿车，发动机在无负荷怠速下运转正常，但一加速就出现发抖。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p35:e1.  
+- **has_diagnosis_step**: 案例1第1至3步：变速器置空档起动发动机，把加速踏板踩到底确认明显发抖；按现象推测可能与传感器或其控制线路、点火性能下降、燃油系统工作不良有关（书中用“可能”列举，未下定论）；读取故障码显示正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p35:e1.  
+- **has_diagnosis_step**: 案例1第4至5步：拆点火线圈时发现较多污垢，清理后急加速检查发动机依旧抖动；检查点火正时未见异常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p35:e1.  
+- **has_finding**: 案例1检查中发现车上装的火花塞不是原厂件；据车主反映在修理厂保养时换用了副厂空气滤清器和火花塞。书中维修小结把加速发抖、点火性能下降归因于使用了副厂件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p35:e1.  
+- **has_outcome**: 案例1处理结果：更换4个气缸的原厂火花塞和原厂空气滤清器后，急加速检查正常，路试感觉加速性能明显提高，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p35:e1.  
+- **has_note**: 案例1维修小结：做发动机保养时一定要用广州本田原厂配件，本车正是因保养中换用副厂件才出现加速发抖和点火性能下降。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p35:e1.  
+- **has_symptom**: 案例2：广州本田飞度1.5L轿车，装L15A1发动机，已行驶3万km，发动机突然熄火之后再也起动不了。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p35:e2.  
+- **has_diagnosis_step**: 案例2第1步：先做常规检查，发现散热器内冷却液严重不足。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p35:e2.  
+- **has_diagnosis_step**: 案例2第2步：补加冷却液后再起动，散热器加水口处有冷却液喷出，发动机仍无法起动；书中据此提出气缸垫可能已损坏（保留“可能”的限定）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p35:e2.  
+- **has_finding**: 案例2第3步：拆下气缸盖检查，确认气缸垫已经裂损；换上新气缸垫装复发动机后，打开点火开关做起动检查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p36:e1.  
+- **has_diagnosis_step**: 案例2第4步：换垫起动后怠速不稳，变速杆挂入D位时怠速更不稳且发动机很快熄火；用HDS读取故障码为正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p36:e1.  
+- **has_diagnosis_step**: 案例2第5步：在P位重新起动并暖机后，关闭空调与全部用电设备，怠速下读到MAP约40kPa、短期燃油调整ST约0.88、喷油时间约3.1ms；书中据此判断MAP与喷油时间均偏高、进气管真空度有下降趋势，认为可燃混合气过浓从而引起怠速不稳。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p36:e1.  
+- **has_diagnosis_step**: 案例2第6步：变速杆挂入D位后怠速愈发不稳，MAP升到约70kPa、喷油时间达十几毫秒，发动机维持不久即熄火；书中认为MAP与喷油时间已出现异常数值。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p36:e1.  
+- **has_diagnosis_step**: 案例2第7步：认真检查发动机进气系统，没有发现漏气；随后用HDS的行车记录仪对发动机做动态检查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p36:e1.  
+- **has_diagnosis_step**: 案例2第8步：采集起动过程曲线，不踩加速踏板怠速时发动机无法起动的波形显示进气管真空度形成不了、喷油过多、混合气浓到燃烧上限而点不着；踩下踏板后进气量增加、混合气变稀且节气门在中等负荷以上，发动机才勉强起动。起动后轻点加速踏板、节气门位置传感器TP约0.71V时，MAP出现小尖峰，时间轴上对应MAP约71kPa（书中注：气缸窜气已相当严重）、喷油时间约8.56ms，该瞬间发动机工作极不稳定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p36:e1.  
+- **has_finding**: 案例2第9至10步：书中由综合曲线分析判断怠速真空度无法形成而进气系统又不漏气，很可能是燃烧室密封不良；轻踩踏板时的尖峰波形很可能由气缸窜气引起；结合用户“一直开到熄火才停”的陈述，书中断定故障根源是冷却液缺失后发动机高温，引发气缸垫裂损、缸盖变形、散热器开锅乃至气门、活塞等部件的连锁损坏（书中对窜气波形与密封不良均保留“很可能”的表述）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p36:e1.  
+- **has_finding**: 案例2第11步（部分）：解体后拆下气门检查，气门工作面只有一小部分与气门座圈接触，座圈已经变形。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p36:e1.  
+- **has_finding**: 案例2第11步（部分）：抽出活塞检查发现第3缸活塞环已经卡死，活塞也有轻微拉伤；书中指出这些机械损伤是缺少冷却液仍继续高温行驶造成的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p36:e1.  
+- **has_outcome**: 案例2第12步（处理结果）：重新铰削气门座圈并研磨气门，气缸与活塞损伤较轻故用细砂纸打磨后更换活塞环；装复后发动机起动顺畅，再用HDS行车记录仪采集各传感器综合参数一切正常，起动平顺、怠速工况正常，故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p36:e1.  
+- **has_symptom**: 案例3：2006年款广州本田飞度1.3L轿车，行驶11万km后出现早上着车时怠速不稳，热车之后故障依然存在。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p36:e2.  
+- **has_diagnosis_step**: 案例3第1步：用HDS检查发动机动态数据流，发现存在1号点火线圈缺火的故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p37:e1.  
+- **has_diagnosis_step**: 案例3第2步：该车型采用双点火线圈，把两个气缸的点火线圈互换替换后起动发动机，故障照旧，书中据此说明点火线圈本身没有故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p37:e1.  
+- **has_finding**: 案例3第3步：拆下1号点火线圈对应的火花塞检查，发现火花塞上留有油迹，书中说明该缸点火技术状况不良。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p37:e1.  
+- **has_diagnosis_step**: 案例3第4步：检查1号点火线圈插头未见松动；用试灯测插头接线侧试灯不亮，说明插头处电源没有供电。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p37:e1.  
+- **has_finding**: 案例3第5步（判定）：拨开线束插头直接测1号点火线圈电源导线，试灯亮，说明故障在插头本身。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p37:e1.  
+- **has_outcome**: 案例3处理结果：因该插头与点火系统线束一体、整换线束成本太高而车主不愿更换，遂剪下原插头，从旧线束上取一个插头替换并用胶布包扎；起动后怠速为650r/min（关闭其他用电设备），怠速不再发抖，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p37:e1.  
+- **has_symptom**: 案例4：2004年款三厢飞度，行驶1万多km，在行驶途中发动机忽然熄火，之后无法再起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p37:e2.  
+- **has_diagnosis_step**: 案例4第1步：打开点火开关各指示灯正常；转动点火开关起动时起动机转动有力、转速足够，但发动机不起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p37:e2.  
+- **has_diagnosis_step**: 案例4第2步：打开燃油箱盖后开点火开关2s听燃油泵，能听到泵起动的嘶嘶声；打开发动机舱拔开燃油进油管有燃油泵出，书中据此初步证明油路正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p37:e2.  
+- **has_finding**: 案例4第3步：该车点火为本田i-DSI（智能型独立双点火），每缸有前后两个点火线圈与火花塞；取下1、2缸前点火线圈和火花塞，见火花塞沾有较多汽油液体；把火花塞插回点火线圈置于气缸盖上搭铁再起动，火花塞无跳火，书中表明点火系统存在故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p37:e2.  
+- **has_diagnosis_step**: 案例4第4步：拔下点火线圈三芯插头，三根线分别为黑/黄（电源线）、白（电脑控制回路线）、黑（搭铁线）；开点火开关用万用表测黑/黄线，应为蓄电池电压但实测无电压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p37:e2.  
+- **has_finding**: 案例4第5步：按电路图查到驾驶人侧熔丝盒内14号与15号熔丝烧断，14号是前点火线圈熔丝、15号是后点火线圈熔丝；换新熔丝一开点火开关立刻又熔断，书中表明点火系统存在短路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p37:e2.  
+- **has_finding**: 案例4第6步：测熔丝盒内14、15号熔丝插座发现电源对搭铁短路，但线路检查正常；拔下全部点火线圈插头后短路消失；再把八个（前四后四）点火线圈逐一拆下测量，发现第2缸前、后两个点火线圈均内部短路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p37:e2.  
+- **has_diagnosis_step**: 案例4第7步：更换第2缸前、后点火线圈并装回全部线路与熔丝后发动机仍不能起动；检查发现蓄电池电量已明显下降，充足电后再起动，发动机有突突声但依旧起动不了。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p37:e2.  
+- **has_diagnosis_step**: 案例4第8步（前半）：用本田专用HDS进入车辆电脑未读到故障码，数据流各信号正常；起动时发现发动机转速只有约90r/min，明显不正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p37:e2.  
+- **has_finding**: 案例4第8步（后半）：发动机转速信号来自曲轴位置传感器，拆下该传感器测量电阻时发现其端部有非常明显的磨损；该传感器为电磁感应式，靠曲轴触发轮的转动获取发动机转速。本页至此为止，案例4尚未结束。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p37:e2.  
 - **has_symptom**: 本页开头是上一案例的末尾：正常情况下曲轴位置传感器与曲轴触发轮之间留有间隙，不应磨损；本案例的完整故障现象和前半诊断在 pdf 37。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p38:e1.  
 - **has_diagnosis_step**: 抬起车辆后发现油底壳曾碰撞并重新焊过；拆下油底壳后看到曲轴触发轮已经裂成三块，两块掉进油底壳，余下部分能提供给传感器的转速信号过低，发动机因此无法起动。  
@@ -1911,6 +1983,124 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p40:e2.  
 - **shown_in_figure**: 图 2-12 为拆开气门室盖的操作照片，图 2-13 为拆卸气门摇臂紧固螺栓的操作照片。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p43:e2.  
+- **has_diagnosis_step**: 气门摇臂弹簧异响案例的复装阶段：先按与拆卸相反的顺序装回气门摇臂弹簧组件（图2-16），随后用清洁剂将气门摇臂总成清洁干净（图2-17）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p44:e1.  
+- **has_diagnosis_step**: 清洁后按与拆卸相反的顺序装复气门摇臂总成（图2-18）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p44:e1.  
+- **has_outcome**: 全部装复后起动发动机检查气门弹簧（图2-19），异响消失，书中记录故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p44:e1.  
+- **has_note**: 本案例配图图题登记：图2-14 检查气门摇臂弹簧、图2-15 新的气门摇臂弹簧组件、图2-16 安装气门摇臂弹簧组件、图2-17 清洁气门摇臂总成、图2-18 安装气门摇臂总成、图2-19 起动发动机进行检查；reader 无图像输入，仅据 MD 文字层图题登记，未查看图像内容。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p44:e2.  
+- **has_symptom**: 故障现象：车辆行驶过程中冷却液温度偏高，停车后看到冷却液从散热器溢出，同时发动机润滑油呈乳白色。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p45:e1.  
+- **has_diagnosis_step**: 诊断步骤1-2：先查冷却系统与润滑油，机油乳白色并带泡沫，说明机油里已混入水；再逐缸检查火花塞，发现第 1 缸火花塞呈锈蚀状（图2-20），书中初步判断与水蒸气有关。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p45:e1.  
+- **has_finding**: 诊断步骤3：打开散热器盖观察，冷却液中始终存在气泡，书中据此确定发动机气缸垫密封不良，导致冷却液泄漏进入润滑系统。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p45:e1.  
+- **has_outcome**: 处理结果：更换发动机气缸垫，同时重新更换机油与冷却液，之后发动机工作正常，书中记录故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p45:e2.  
+- **has_symptom**: 故障现象：冷车起动发动机后挂 D、S、L 任一前进档都无法前行，此时 D 位指示灯闪烁，但倒档可以倒车；发动机预热约 15 min 后才能前进，行驶过程没有明显异常，热车状态下熄火再起动、挂档行驶也都正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p45:e3.  
+- **has_diagnosis_step**: 诊断步骤1-2：先路试，车辆提速略迟钝但没有明显异常；再检查 CVT 变速器油面，高度在正常范围内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p45:e3.  
+- **has_finding**: 诊断步骤3：用本田专用 HDS 进入 CVT 系统检测，读到故障码 DTC34-1（P1885），即主动带轮转速传感器故障；检查该传感器的供电线、搭铁线和信号线均正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p45:e3.  
+- **has_diagnosis_step**: 诊断步骤4：更换主动带轮转速传感器、用 HDS 清除故障码，再起动发动机并把档位分别放在 R、D、S、L 几秒，不久 D 位指示灯再次闪烁、P1885 故障重现；替换 ECM/PCM 后故障仍然存在。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p46:e1.  
+- **has_diagnosis_step**: 诊断步骤5-6：检查油面时感觉 CVT 油偏脏，于是更换 CVT 专用油；第二天一早发现蓄电池亏电严重（测得电压低于 8.5 V），P 档退不出、起动机不转、喇叭也按不响，遂更换蓄电池。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p46:e1.  
+- **has_diagnosis_step**: 诊断步骤7：更换蓄电池后冷车挂前进档起步约有 3 s 迟滞，之后 D 位灯不再闪烁；待冷却液温度正常（风扇运转）后进行起步离合器校准——起动发动机、打开前照灯、无负载，在 D 位把车开到 60 km/h，随后不踩制动踏板，拉驻车制动用超过 5 s 的时间减速直到停车；再试车确认起步离合器控制系统无障碍。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p46:e1.  
+- **has_finding**: 诊断步骤8：对该变速器做失速测试，失速转速都在 2350～2650 r/min 的正常范围内，书中据此说明前进离合器、起步离合器和倒档制动器当前工作正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p46:e1.  
+- **has_outcome**: 处理结果：再用 HDS 检测该车，无故障码，数据列表中各数值都在正常范围，书中记录故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p46:e1.  
+- **has_symptom**: 故障现象：挂档瞬间变速器顶部发出一声“咔哒”异响；起动发动机后还伴有动力下降、怠速不稳、冷车难着车、间歇性自动熄火等表现。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p46:e2.  
+- **has_finding**: 检查所见：车主保养不及时，发动机内机油和变速器齿轮油已变质或带有油脂沉积，节气门与油路也不畅；书中据此确定是加入了劣质油造成的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p46:e2.  
+- **has_outcome**: 处理结果：按里程和时间正常保养发动机、清洁相关部位，并换加优质变速器油，行驶一段时间后故障现象消失。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p46:e2.  
+- **has_note**: 维修小结（书中观点）：国内油品质量参差不齐，再加上不按时保养变速器，会使变速器内齿轮油变质、传动元件润滑不良，最终引发本例故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p46:e2.  
+- **has_symptom**: 故障现象：挂入 D 位或倒档时车辆出现抖动并熄火，起步之后行驶正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p46:e3.  
+- **has_diagnosis_step**: 诊断步骤1：用 HDS 读取发动机动态数据流（表2-1），变速器挂入档位后发动机转速降到 422 r/min，TP 传感器正常，MAP 达 76 kPa，喷油脉宽 9.22 ms；书中分析这说明发动机电脑在加大喷油以提升怠速但转速并未上升，而空档时怠速加速正常，因此判断转速下降是变速器故障引起的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p46:e3.  
+- **has_note**: 表2-1 发动机数据流表登记的实测值：发动机转速 422 r/min；TP 传感器 0.0°；MAP 传感器 76 kPa；喷油器 9.22 ms。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p47:e1.  
+- **has_diagnosis_step**: 诊断步骤2：读取 CVT 前进档数据流（表2-2），主动带轮转速与从动带轮转速的变化都正常，书中据此说明钢带没有打滑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p47:e4.  
+- **has_note**: 表2-2 CVT 数据流表登记的实测值：发动机转速 486 r/min；主动带轮转速 365 r/min；从动带轮转速 193 r/min。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p47:e2.  
+- **has_finding**: 诊断步骤3：读取起步离合器数据流（表2-3），起步离合器滑移率为 0，说明没有动力传递；起步离合器控制电磁阀为 0.00 A（正常应在 0.4 A 左右），无电压供给，此时离合器应处于无油压的分离状态，但发动机仍发抖，书中判断是起步离合器卡滞、分离不开导致发动机发抖。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p47:e4.  
+- **has_note**: 表2-3 起步离合器数据流表登记的实测值：发动机转速 486 r/min；起步离合器滑移率 0%；D 位指示器为打开（绿色、正常）；起步离合器控制电磁阀 0.00 A。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p47:e3.  
+- **has_finding**: 诊断步骤4：拆下起步离合器并分解，发现其内部胶圈有磨损痕迹，导致活塞回位卡滞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p47:e4.  
+- **has_outcome**: 处理结果：更换起步离合器后试车，挂档抖动、熄火的现象未再出现，书中记录故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p47:e4.  
+- **has_symptom**: 故障现象：车辆行驶 6.2 万 km 后出现挂入 D 位时发动机自动熄火。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p47:e4.  
+- **has_diagnosis_step**: 诊断步骤1-2：先用 HDS 读故障码，显示为换档开关故障，更换该开关后检查故障仍存在；经认真检查确认发动机本身没有故障，再更换火花塞试车，故障依旧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p47:e4.  
+- **has_finding**: 诊断步骤3：根据维修经验将变速器阀体拆下清洗，发现阀体内油污较多，书中说明电磁阀内发生了卡滞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p47:e4.  
+- **has_outcome**: 处理结果：把变速器阀体清洗干净并晾干，装复后试车，故障症状消除，书中记录故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p47:e4.  
+- **has_symptom**: 故障现象：车辆在行驶中加速时自动变速器出现严重冲击，低速行驶时则一切正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p47:e4.  
+- **has_diagnosis_step**: 诊断步骤1：起动 HDS 故障诊断仪（图2-21），读取自动变速器控制系统的信息，没有发现任何故障码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p48:e1.  
+- **has_diagnosis_step**: 诊断步骤2：询问车主得知，该车此前因自动变速器壳体破裂而更换过变速器，且更换后一直正常；按书中维修经验，这类冲击一般是自动变速器内残留碎片造成的，因此建议车主做自动变速器免拆清洗。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p48:e1.  
+- **has_diagnosis_step**: 诊断步骤3-5：把自动变速器免拆清洗机连接到变速器上（图2-22），按规定加注自动变速器油（图2-23），然后起动免拆清洗机让其自动完成清洗（图2-24）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p48:e1.  
+- **has_outcome**: 处理结果：拆下清洗机连接管路，同时确认自动变速器油液处于规定位置，随后起动车辆路试，故障现象消除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p48:e1.  
+- **has_note**: 本案例配图图题登记：图2-21 起动 HDS 故障诊断仪、图2-22 连接自动变速器免拆清洗机、图2-23 添加自动变速器油、图2-24 起动自动变速器免拆清洗机；reader 无图像输入，仅据 MD 文字层图题登记，未查看图像内容。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p48:e2.  
+- **may_indicate**: 表2-4 制动不灵行：连续踩几次制动踏板、踏板能踩到底但没有反应时，可能原因是制动主缸故障——主缸内制动液不足或储液箱盖通气口堵塞；主缸内活塞皮碗、橡胶圈老化变形；主缸活塞与缸体磨损严重而松旷漏油、活塞回位弹簧过软或自由长度不够；回油阀密封不良；出油阀弹簧过软、折断或油阀密封不良等。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e1.  
+- **has_diagnosis_step**: 表2-4 给出的对应检查顺序：先查制动主缸内有无制动液、储液箱盖通气口是否堵塞；再查制动管路是否有破裂或接头严重漏油；然后查机械连接机构是否脱落；若以上都正常，最后检查主缸内活塞皮碗、橡胶圈是否老化、变形。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e1.  
+- **may_indicate**: 表2-4 制动不灵行：连续踩几次制动踏板、踏板能升高时，可能原因是前制动器卡钳故障——活塞油封老化发胀、活塞卡滞；活塞与缸体磨损过量而松旷漏油；活塞防护套损坏等。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e1.  
+- **has_diagnosis_step**: 表2-4 给出的分支检查：若踩下踏板后踏板能升高且制动效果有好转，检查踏板自由行程和车轮制动器间隙；若踩住踏板后踏板缓慢下降，检查制动管路是否破裂或接头漏油，以及主缸活塞皮碗是否损坏、回位弹簧是否损坏、回油阀密封是否良好；若踩下踏板有弹性感，说明液压制动管路内进入空气或制动液受热汽化；若踩踏板时主缸推杆与活塞碰击发响，应检修制动主缸。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e1.  
+- **may_indicate**: 表2-4 制动不灵行还列出制动器其他可能原因：制动片磨损严重或接触面积过小；制动盘厚度变薄或表面凹凸不平；制动鼓失圆、带沟槽或磨损过薄；踏板自由间隙过大；制动管路掺入空气或制动液汽化形成气堵；制动油管凹瘪、接头松脱漏油，或制动软管老化、破裂、堵塞等。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e1.  
+- **has_diagnosis_step**: 表2-4 给出的另一分支：踩下制动踏板感觉踏板发“硬”且制动效能差时，若个别车轮制动效能不良，检查该轮制动软管是否老化堵塞，管路正常则检查车轮制动钳；若各车轮制动效能都不良，检查制动主缸活塞皮碗、密封圈或活塞有无卡滞，主缸工作正常时则重点检查车轮制动钳或制动轮缸。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e1.  
+- **may_indicate**: 表2-4 制动跑偏行的可能原因之一：左右轮胎的气压、花纹或磨损程度不一致。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e2.  
+- **has_note**: 表2-4 对“左右轮胎气压、花纹或磨损程度不一致”给出的排除方法：调整左右轮胎气压，或更换轮胎。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e2.  
+- **may_indicate**: 表2-4 制动跑偏行的可能原因之二：左右车轮轴承拧紧程度不一致，或个别轴承损坏。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e2.  
+- **has_note**: 表2-4 对“左右车轮轴承拧紧不一、个别轴承损坏”给出的排除方法：按照规定力矩拧紧左右车轮轴承，或更换已损坏的轴承。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e2.  
+- **may_indicate**: 表2-4 制动跑偏行的可能原因之三：左右车轮所用制动片的材料不一致。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e2.  
+- **has_note**: 表2-4 对“左右车轮制动片材料不一致”给出的排除方法：全部更换为原厂制动片。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e2.  
+- **may_indicate**: 表2-4 制动跑偏行的可能原因之四：左右车轮制动轮缸的技术状况不统一。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e2.  
+- **has_note**: 表2-4 对“左右车轮制动轮缸技术状况不统一”给出的排除方法：更换为统一的制动轮缸。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e2.  
+- **may_indicate**: 表2-4 制动跑偏行的可能原因之五：左右制动盘在工作中的变形程度与工作粗糙面不一致。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e2.  
+- **has_note**: 表2-4 对“左右制动盘变形程度和工作粗糙面不一”给出的排除方法：修理或更换左右制动盘。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e2.  
+- **may_indicate**: 表2-4 制动跑偏行的可能原因之六：单边制动管路凹瘪、阻塞或漏油，或单边制动管路内混有气泡。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e2.  
+- **has_note**: 表2-4 对“单边制动管路凹瘪、阻塞、漏油或管内气泡”给出的排除方法：更换损坏的制动管，或排除管路故障。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e2.  
+- **may_indicate**: 表2-4 制动跑偏行的可能原因之七：单边制动蹄与支承销配合过紧或出现锈蚀。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e2.  
+- **has_note**: 表2-4 对“单边制动蹄与支承销配合过紧或锈蚀”给出的排除方法：修理或更换支承销。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e2.  
 - **lists_dtc**: 表 1-2 中故障码 P0301 对应的检测项目是「检测到1号气缸缺火」，MIL 状态为点亮。  
   Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
 - **lists_dtc**: 表 1-2 中故障码 P0302 对应的检测项目是「检测到2号气缸缺火」，MIL 状态为点亮。  

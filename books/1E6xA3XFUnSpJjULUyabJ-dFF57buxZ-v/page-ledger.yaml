@@ -1117,77 +1117,316 @@ pages:
   evidence_ids: []
   note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
 - pdf_index: 77
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c05a
+  assets:
+  - asset_id: c05a-77-1
+    asset_kind: FIGURE
+    asset_status: PARTIAL
+    bbox: 整页
+    note: 图形内容（reader 无图像输入，未目检）
+  - asset_id: c05a-77-2
+    asset_kind: FIGURE
+    asset_status: PARTIAL
+    bbox: 整页
+    note: 图形内容（reader 无图像输入，未目检）
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p77:e1
+  note: markdown text layer by kimi-executor (no image input)
 - pdf_index: 78
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c05a
+  assets:
+  - asset_id: c05a-78-1
+    asset_kind: FIGURE
+    asset_status: PARTIAL
+    bbox: 整页
+    note: 图形内容（reader 无图像输入，未目检）
+  - asset_id: c05a-78-2
+    asset_kind: TABLE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 整页
+    note: 表5-1 第 3、5 行的栏位归属未经图像目检，按正文语义交叉确认
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p78:e1
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p78:e2
+  note: markdown text layer by kimi-executor (no image input)
 - pdf_index: 79
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c05a
+  assets:
+  - asset_id: c05a-79-1
+    asset_kind: FIGURE
+    asset_status: PARTIAL
+    bbox: 整页
+    note: 图形内容（reader 无图像输入，未目检）
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p79:e1
+  note: markdown text layer by kimi-executor (no image input)
 - pdf_index: 80
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c05a
+  assets:
+  - asset_id: c05a-80-1
+    asset_kind: FIGURE
+    asset_status: PARTIAL
+    bbox: 整页
+    note: 图形内容（reader 无图像输入，未目检）
+  - asset_id: c05a-80-2
+    asset_kind: FIGURE
+    asset_status: PARTIAL
+    bbox: 整页
+    note: 图形内容（reader 无图像输入，未目检）
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p80:e1
+  note: markdown text layer by kimi-executor (no image input)
 - pdf_index: 81
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c05a
+  assets:
+  - asset_id: c05a-81-1
+    asset_kind: FIGURE
+    asset_status: PARTIAL
+    bbox: 整页
+    note: 图形内容（reader 无图像输入，未目检）
+  - asset_id: c05a-81-2
+    asset_kind: FIGURE
+    asset_status: PARTIAL
+    bbox: 整页
+    note: 图形内容（reader 无图像输入，未目检）
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p81:e1
+  note: markdown text layer by kimi-executor (no image input)
 - pdf_index: 82
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c05a
+  assets:
+  - asset_id: c05a-82-1
+    asset_kind: FIGURE
+    asset_status: PARTIAL
+    bbox: 整页
+    note: 图形内容（reader 无图像输入，未目检）
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p82:e1
+  note: markdown text layer by kimi-executor (no image input)
 - pdf_index: 83
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c05b
+  assets:
+  - asset_id: c05b-83-1
+    asset_kind: FIGURE
+    asset_status: IDENTIFIED
+    bbox: 整页
+    note: 图5-22内部结构/测试回路细节（reader无图像输入，未打开页图）
+  - asset_id: c05b-83-2
+    asset_kind: FIGURE
+    asset_status: IDENTIFIED
+    bbox: 整页
+    note: 图5-23卡滞检查方法细节（reader无图像输入，未打开页图）
+  - asset_id: c05b-83-3
+    asset_kind: FIGURE
+    asset_status: IDENTIFIED
+    bbox: 整页
+    note: 图5-24电磁阀外观/剖面细节（reader无图像输入，未打开页图）
+  - asset_id: c05b-83-b05
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  - asset_id: c05b-83-b07
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p83:e1
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p83:e2
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p83:e3
+  note: markdown text layer by kimi-executor (no image input)
 - pdf_index: 84
-  page_status: PENDING
-  section_ids: []
-  assets: []
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c05b
+  assets:
+  - asset_id: c05b-84-1
+    asset_kind: FIGURE
+    asset_status: IDENTIFIED
+    bbox: 整页
+    note: 图5-25结构细节（reader无图像输入，未打开页图）
+  - asset_id: c05b-84-2
+    asset_kind: FIGURE
+    asset_status: IDENTIFIED
+    bbox: 整页
+    note: 图5-26拆解零件细节（reader无图像输入，未打开页图）
+  - asset_id: c05b-84-3
+    asset_kind: FIGURE
+    asset_status: IDENTIFIED
+    bbox: 整页
+    note: 图5-27拆解零件细节（reader无图像输入，未打开页图）
   evidence_ids: []
-  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+  note: markdown text layer by kimi-executor (no image input)
 - pdf_index: 85
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c05b
+  assets:
+  - asset_id: c05b-85-1
+    asset_kind: FIGURE
+    asset_status: IDENTIFIED
+    bbox: 整页
+    note: 图5-28三种电磁阀实物细节（reader无图像输入，未打开页图）
+  - asset_id: c05b-85-2
+    asset_kind: FIGURE
+    asset_status: IDENTIFIED
+    bbox: 整页
+    note: 图5-29检测曲线的具体数值与坐标（reader无图像输入，未打开页图）
+  - asset_id: c05b-85-3
+    asset_kind: FIGURE
+    asset_status: IDENTIFIED
+    bbox: 整页
+    note: 图5-30占空比区间曲线的具体数值（reader无图像输入，未打开页图）
+  - asset_id: c05b-85-b02
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  - asset_id: c05b-85-b04
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  - asset_id: c05b-85-b07
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p85:e1
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p85:e2
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p85:e3
+  note: markdown text layer by kimi-executor (no image input)
 - pdf_index: 86
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c05b
+  assets:
+  - asset_id: c05b-86-1
+    asset_kind: FIGURE
+    asset_status: IDENTIFIED
+    bbox: 整页
+    note: 图5-31内部零件细节（reader无图像输入，未打开页图）
+  - asset_id: c05b-86-2
+    asset_kind: FIGURE
+    asset_status: IDENTIFIED
+    bbox: 整页
+    note: 图5-32单向锁球结构细节（reader无图像输入，未打开页图）
+  - asset_id: c05b-86-b02
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  - asset_id: c05b-86-b04
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  - asset_id: c05b-86-b06
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  - asset_id: c05b-86-b07
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p86:e1
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p86:e2
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p86:e3
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p86:e4
+  note: markdown text layer by kimi-executor (no image input)
 - pdf_index: 87
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c05b
+  assets:
+  - asset_id: c05b-87-1
+    asset_kind: FIGURE
+    asset_status: IDENTIFIED
+    bbox: 整页
+    note: 图5-33鼻突/滑阀结构细节（reader无图像输入，未打开页图）
+  - asset_id: c05b-87-2
+    asset_kind: FIGURE
+    asset_status: IDENTIFIED
+    bbox: 整页
+    note: 图5-34 AFL阀工作位置与磨损部位标注（reader无图像输入，未打开页图）
+  - asset_id: c05b-87-b02
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  - asset_id: c05b-87-b03
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  - asset_id: c05b-87-b04
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p87:e1
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p87:e2
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p87:e3
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p87:e4
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p87:e5
+  note: markdown text layer by kimi-executor (no image input)
 - pdf_index: 88
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c05b
+  assets:
+  - asset_id: c05b-88-1
+    asset_kind: FIGURE
+    asset_status: IDENTIFIED
+    bbox: 整页
+    note: 图5-35中AFL阀位置与红色真空测试点标注（reader无图像输入，未打开页图）
+  - asset_id: c05b-88-b02
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  - asset_id: c05b-88-b03
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  - asset_id: c05b-88-b05
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: reading-order block
+    note: null
+  - asset_id: c05b-88-b06
+    asset_kind: TEXT
+    asset_status: PARTIAL
+    bbox: reading-order block
+    note: null
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p88:e1
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p88:e2
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p88:e3
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p88:e4
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p88:e5
+  note: markdown text layer by kimi-executor (no image input)
 - pdf_index: 89
   page_status: PENDING
   section_ids: []

@@ -53,6 +53,15 @@ pilot_scope:
   printed_pages:
   - '28'
   - '30'
+- chapter_id: c02cases00
+  label: 第二章 新款飞度车系维修案例 第一节 案例 1-4（火花塞发抖、熄火无法起动、怠速抖动、曲轴位置传感器端部磨损；案例 4 末段由 c02cases01
+    补齐）
+  pdf_pages_range:
+  - 35
+  - 37
+  printed_pages:
+  - '31'
+  - '33'
 - chapter_id: c02cases01
   label: 第二章 新款飞度车系维修案例：上一案例末段 + 案例 5-14（燃油/点火/怠速/蓄电池等）+ 二、发动机机械系统维修实例 1 气门摇臂弹簧异响（未完）
   pdf_pages_range:
@@ -61,10 +70,19 @@ pilot_scope:
   printed_pages:
   - '34'
   - '39'
+- chapter_id: c02cases02
+  label: 第二章（续）机械系统案例 1 复装与试车、案例 2 润滑油进水、变速器案例一至五（冷车前进档、异响、起步离合器磨损、自动熄火、加速冲击）+ 第三节
+    制动系统表 2-4（可能续于 pdf 50）
+  pdf_pages_range:
+  - 44
+  - 49
+  printed_pages:
+  - '40'
+  - '45'
 page_offset_printed_minus_pdfindex: 4
 historical_artifacts: filename contains z-library mirror marker; rights UNKNOWN, local
   processing only
-graph_revision: 5
+graph_revision: 6
 review_status: GENERATED_REVIEW_PENDING
 markdown_layer: null
 rights_gate:
@@ -73,6 +91,6 @@ rights_gate:
   flagged: 0
   max_run: 24
   corpus_source: pdf text-layer dump
-  applied_rewrites: 26
+  applied_rewrites: 27
   skipped_rewrites: 0
   note: null

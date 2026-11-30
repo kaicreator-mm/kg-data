@@ -356,6 +356,156 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p35:e3.  
 - **has_control_process**: 可变容积式保压工况起段：小电流使柱塞左移，活塞左侧油压保持、两端受力平衡，活塞不动管路容积不变；句子在页末被截断。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p35:e1.  
+- **has_boost_process**: 可变容积式ABS的增压过程：电磁阀线圈断电使柱塞退回左端初始位置，动力活塞左侧所受高压被解除，活塞受力失去平衡而左移，制动液泄入液压油箱，此期间轮缸侧容积增加量V2减小，制动压力回升到初始值p1。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e1.  
+- **has_part**: 图3.16与图3.17的液压部件框内均标注有单向阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2, book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e3.  
+- **has_part**: 图3.16与图3.17的液压部件框内均标注有储能器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2, book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e3.  
+- **has_part**: 图3.16与图3.17的液压部件框内均标注有电磁阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2, book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e3.  
+- **has_part**: 图3.16的液压部件框内标注有柱塞。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2.  
+- **has_part**: 图3.16与图3.17的液压部件框内均标注有线圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2, book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e3.  
+- **has_part**: 图3.16与图3.17的液压部件框内均标注有储液缸。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2, book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e3.  
+- **has_part**: 图3.16与图3.17中均标注有主缸。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2, book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e3.  
+- **has_part**: 图3.16与图3.17中均标注有踏板。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2, book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e3.  
+- **has_part**: 图3.16与图3.17中均标注有轮缸。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2, book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e3.  
+- **has_part**: 图3.16与图3.17中均标注有传感器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2, book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e3.  
+- **has_part**: 图3.16与图3.17中均标注有电控单元。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2, book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e3.  
+- **has_part**: 图3.16与图3.17中均标注有车轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2, book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e3.  
+- **has_feature**: 可变容积式调压方式的特点：通过改变电磁阀柱塞的位置来支配动力活塞的移动，以此改变轮缸侧管路的容积，间接地实现制动压力的增减控制，压力增减的快慢取决于动力活塞的移动速度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e1.  
+- **has_part**: ABS系统带有两只故障指示灯，其中一只是红色制动故障指示灯。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e1.  
+- **has_part**: ABS系统带有两只故障指示灯，另一只是琥珀色（黄色）ABS故障指示灯。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e1.  
+- **steady_light_indicates**: 红色制动故障指示灯常亮时，表明制动液不足或蓄压器内压力降到规定值以下，此时普通制动系统和ABS都不能正常工作，应查明故障原因并排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e1.  
+- **steady_light_indicates**: 琥珀色ABS故障指示灯常亮时，表明电控单元检测到ABS系统中存在问题，应及时检修。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e1.  
+- **consists_of**: MK20-I 型 ABS 的主要组成包括：ABS 控制器（电子控制单元、液压单元和液压泵等都装在其中）、分布在四个车轮上的转速传感器，以及 ABS 故障警告灯和制动警告灯。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e2.  
+- **applied_on**: 桑塔纳2000GSi轿车和捷达系列轿车上装用MK20-I型ABS系统。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e2.  
+- **developed_by**: MK20-I型ABS系统由美国ITT汽车公司开发。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e2.  
+- **has_part**: 在图 3.18「桑塔纳2000GSi 轿车 MK20-I 型 ABS 系统布置图（一）」中，编号 1 所指的部件是 ABS 控制器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e3.  
+- **has_part**: 图3.18中编号2标注为制动主缸和真空助力器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e3.  
+- **has_part**: 图3.18中编号3标注为自诊断插口。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e3.  
+- **has_part**: 图3.18中编号4标注为ABS故障警告灯（K47）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e3.  
+- **has_part**: 图3.18中编号5标注为制动警告灯（K118）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e3.  
+- **has_part**: 图3.18中编号6标注为后轮转速传感器（G44/G46）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e3.  
+- **has_part**: 图3.18中编号7标注为制动灯开关（F）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e3.  
+- **has_part**: 图3.18中编号8标注为前轮转速传感器（G45/G47）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e3.  
+- **has_feature**: MK20-I型ABS采用模块式结构设计，把储液室、电动回液泵、电磁阀与ECU集成在一个整体内，使结构更加紧凑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e1.  
+- **has_feature**: MK20-I型ABS的电磁阀线圈集成在ECU内部以节省连接导线，并用大功率集成电路直接驱动电磁阀和回液泵电动机，因而省去了电磁阀继电器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e1.  
+- **has_feature**: MK20-I型ABS的ECU内部设有故障存储器，并且随车带有故障诊断接口。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e1.  
+- **has_feature**: MK20-I型ABS采用三通道调节回路：两个前轮各自独立控制，两个后轮按滑移率低选原则采用同时控制方式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e1.  
+- **has_feature**: MK20-I型ABS采用真空助力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e1.  
+- **control_logic**: 若制动时车轮并未表现出抱死倾向，MK20-I 型 ABS 就不介入压力调节，整个制动过程与普通制动系统完全一样。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e3.  
+- **fault_behavior**: MK20-I型ABS出现故障时，电子控制单元不再对液压单元进行控制，并点亮仪表板上的ABS故障警告灯向驾驶员发出警告，此时ABS不起作用，制动过程与没有ABS的常规制动系统相同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e3.  
+- **has_self_check**: MK20-I的ABS ECU不断监控自身工作：内部两个完全相同的微处理器按同样的程序处理输入信号，并比较各自产生的中间结果与最终结果，一旦发现不一致即判定自身存在故障，自动关闭ABS系统。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e3.  
+- **monitors**: ABS ECU还持续监视ABS系统中其他部件的工作情况，一旦出现车轮速度信号消失、液压压力降低等故障，便发出指令关闭ABS系统并使常规制动系统工作，同时存储故障信息、点亮仪表板上的ABS故障灯向驾驶员示警，此时应及时检查修理。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e3.  
+- **has_part**: 图3.19中编号1标注为后轮轮速传感器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e2.  
+- **has_part**: 图3.19中编号2标注为鼓式制动器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e2.  
+- **has_part**: 图3.19中编号3标注为车轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e2.  
+- **has_part**: 图3.19中编号4标注为液压控制单元。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e2.  
+- **has_part**: 图3.19中编号5标注为前轮转速传感器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e2.  
+- **has_part**: 图3.19中编号6标注为盘式制动器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e2.  
+- **has_part**: 图3.19中编号7标注为真空助力器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e2.  
+- **has_self_check**: 点火开关接通时，ABS ECU即开始运行自检程序对系统自检，此时ABS故障灯点亮；自检过程大约需要2s，正常情况下灯亮2s后自动熄灭表明系统工作正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e1.  
+- **fault_behavior**: 若自检后发现ABS系统存在影响其正常工作的故障，ECU将关闭ABS系统、恢复常规制动系统，仪表板上的ABS故障灯一直点亮，以警告驾驶员ABS系统存在故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e1.  
+- **dark_at_ignition_indicates**: 点火开关接通以后，如果 ABS 故障灯没有亮，就应检查故障灯本身及其线路，因为这说明灯或线路有故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e1.  
+- **has_function**: 液压控制单元装在制动主缸和制动轮缸之间，为整体式结构（图 3.20）。它把 ABS ECU 的指令转换并执行出来，自动改变制动器内的液压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e3.  
+- **has_part**: 低压储液罐与电动液压泵合为一体，装在液压控制单元上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e3.  
+- **has_function**: 低压储液罐的作用是存储从制动轮缸中流出的制动液，以缓和制动液从轮缸流出时产生的脉动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e3.  
+- **has_function**: 电动液压泵的作用是在制动压力减小阶段把流入低压储液罐的制动液及时送往制动主缸，并在施加压力阶段从低压储液罐中吸取剩余制动液泵入制动循环系统，为液压系统提供压力支持、增加制动效能；其运转由电子控制单元控制。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e3.  
+- **has_part**: 液压控制单元（N55）的阀体内包括8个电磁阀，每个回路各一对，其中一个为常开进油阀，另一个为常闭出油阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e3.  
+- **has_function**: 液压控制单元把制动主缸、轮缸和回油路连接起来，分别完成加压、保持和泄压，避免车轮在制动中抱死。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e3.  
+- **has_operating_stage**: 开始制动阶段（系统油压建立）：驾驶员踩下制动踏板，制动压力由制动主缸产生，进油阀不带电压而开启并作用到车轮制动轮缸，出油阀不带电压依然关闭，ABS系统未参与控制，整个过程与常规液压制动系统相同，制动压力不断上升（见图3.21）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e3.  
+- **has_operating_stage**: 进入油压保持阶段后，驾驶人仍踩着踏板，油压继续上升到车轮快要抱死。此时 ABS 的电子控制单元让进油阀得电、把阀门关上；出油阀仍不通电，也维持关闭，于是整个系统的油压不再变化（图 3.22）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e3.  
+- **has_part**: 图3.20电动液压泵及液压控制单元图中标注有液压泵电动机。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e2.  
+- **has_part**: 图3.20中标注有液压单元，与控制单元由螺栓1、螺栓2连接。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e2.  
+- **has_part**: 图3.20中标注有控制单元。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e2.  
+- **has_operating_stage**: 油压降低阶段：若制动压力保持不变而车轮出现抱死趋势，ABS ECU给出油阀通电将其打开，系统油压经低压储液罐降低，此时进油阀继续通电保持关闭，有抱死趋势的车轮被释放、转速开始上升；与此同时电动液压泵起动，把制动液由低压储液罐送至制动主缸（见图3.23）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p40:e1.  
+- **has_operating_stage**: 油压增加阶段：为了让制动效果最佳，车轮转速回升到一定程度后，电子控制单元把出油阀断电并关闭，进油阀也不通电而保持打开；电动液压泵继续运转，从低压储液罐吸出制动液送入液压制动系统（图 3.24）。油压升高后车轮转速再次下降，这个过程以每秒 5～6 次反复进行，使车轮滑移率保持在约 20%。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p40:e1.  
+- **fault_behavior**: ABS 一旦发生故障，进油阀就固定保持常开，出油阀固定保持常闭。这样液压普通制动还能照常进行，只是 ABS 暂时退出工作，直到故障被修好为止。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p40:e1.  
+- **appears_in**: 图3.21（开始制动阶段）、图3.22（油压保持）、图3.23（油压降低）、图3.24（油压升高）四幅ABS调节示意图中均标注有ECU接口。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p40:e2, book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p40:e3.  
+- **has_part**: MK20-I 型 ABS 在仪表板及其附加部件上设有两只故障警告灯，其中一只是 ABS 警告灯，编号 K47。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p40:e1, book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e1.  
+- **has_part**: 两个故障警告灯中的另一个是制动装置警告灯（K118）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e1.  
+- **normal_lamp_behavior**: 两个警告灯正常的表现是：打开点火开关后，在自检结束前（约 2s）会亮；拉紧驻车制动装置时，制动装置警告灯 K118 会亮。若这些情形下灯不亮，问题就出在警告灯本身或其线路上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e1.  
+- **steady_light_indicates**: MK20-I系统中ABS故障灯常亮，说明ABS系统出现故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e1.  
+- **steady_light_indicates**: 制动装置警告灯常亮，说明制动液缺乏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e1.  
+- **has_content**: ABS 的检修既要定期保养维护，也要做故障诊断检查以及故障排除修理，另外还要掌握一些专属于 ABS 的检查、诊断和修理方法。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e2.  
+- **has_step**: ABS系统诊断与检查一般包括4个步骤：初步检查、故障自诊断、快速检查、故障指示灯诊断；通常按这4步即可迅速找到故障点，其中故障自诊断是装用电控单元后提供的快速自动故障诊断法，占极为重要的地位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e2.  
+- **has_note**: 不同车型、甚至同一系列不同年代生产的车型，其ABS诊断与检查的方法和程序都会不同，需比较相应的维修手册；但ABS系统基本诊断与检查方法的内容是不变的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e2.  
+- **has_step**: 诊断与检查后准确判断出故障部位即可修理，步骤为：先泄去ABS系统中的压力；再对故障部位进行调整、拆卸、修理或换件，最后安装，这一切必须按相应规定进行；然后按规定步骤进行放气，直到故障排除为止。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e3.  
+- **has_exception**: 如果是车轮速度传感器或电控单元有故障，可以不进行修理的第一步和第三步，只需按规定进行传感器的调整、更换即可；ABS电控单元损坏只能进行更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e3.  
+- **has_caution**: 维修注意事项一：ABS 并不是一套能脱离普通制动系统独立存在的装置，常规制动出了问题，ABS 也会随之失常。检修时应把两者当一个整体看待，不能只盯着传感器、电控单元和液压调节器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e4.  
+- **has_caution**: 维修注意事项二：过电压和静电都很容易伤害 ABS 电控单元，处理不当可能烧坏其中的芯片，导致整套 ABS 失效。因此点火开关处于接通状态时，电控单元上的连接器既不能插上，也不能拔下。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e4.  
 - **performs_function**: 教材给出驻车制动器的功用之一：汽车停驶后防止汽车滑溜。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e1.  
 - **performs_function**: 教材给出驻车制动器的功用之一：便于在坡道上起步。  

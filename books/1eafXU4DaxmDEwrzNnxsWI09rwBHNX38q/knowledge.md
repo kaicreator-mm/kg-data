@@ -1580,3 +1580,319 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
 - **is_remedied_by**: 表18-3 对故障原因'止推垫片严重磨损'给出的排除方法是：更换止推垫片。  
   Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p137:e5.  
+- **has_part**: 驱动桥的主要组成包括主减速器、差速器、半轴、万向节、驱动桥壳或变速器壳，以及驱动车轮等零部件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p114:e1.  
+- **has_part**: 差速器是驱动桥的组成零部件之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p114:e1.  
+- **has_part**: 半轴是驱动桥的组成零部件之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p114:e1.  
+- **has_part**: 万向节是驱动桥的组成零部件之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p114:e1.  
+- **has_part**: 驱动桥壳（前置前驱轿车为变速器壳）是驱动桥的组成零部件之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p114:e1.  
+- **has_part**: 驱动车轮是驱动桥的组成零部件之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p114:e1.  
+- **has_function**: 驱动桥的第一项功用是借助主减速器的齿轮传动把转速降下来、把转矩增大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p114:e2.  
+- **has_function**: 驱动桥的第二项功用是：其主减速器采用锥齿轮传动，借此改变转矩的传递方向。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p114:e2.  
+- **has_function**: 驱动桥的第三项功用是：通过差速器使汽车内、外侧车轮能够以不同转速转动，从而适应汽车转向的要求。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p114:e2.  
+- **has_function**: 驱动桥的第四项功用是：借助桥壳和车轮实现承载及传力作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p114:e2.  
+- **classified_as**: 按结构特点划分，驱动桥可分为整体式（非断开式）驱动桥和断开式驱动桥两种，整体式（非断开式）驱动桥是其中一种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p114:e3.  
+- **classified_as**: 按结构特点划分，断开式驱动桥是驱动桥的另一种结构类型。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p114:e3.  
+- **classified_as**: 按功能特点划分，驱动桥可分为独立式驱动桥和变速驱动桥，独立式驱动桥是其中一种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p114:e3.  
+- **classified_as**: 按功能特点划分，变速驱动桥是驱动桥的另一种功能类型。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p114:e3.  
+- **is_defined_as**: 车轮采用非独立悬架时驱动桥采用非断开式：半轴套管与主减速器壳体刚性连成一体，整个驱动桥借助弹性悬架与车架相连，两侧车轮和半轴在横向平面内不能相对运动；非断开式驱动桥也称整体式驱动桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p114:e4.  
+- **has_transmission_path**: 图18-1所示非断开式驱动桥中，从变速器或分动器经万向传动装置输入驱动桥的转矩首先传到主减速器（图中编号5），在此处增大转矩并相应降低转速后，经差速器（图中编号4）分配给左右两个半轴（图中编号3），最后通过半轴轴承支承在半轴套管内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p114:e4.  
+- **is_matched_with**: 非断开式（整体式）驱动桥与非独立悬架配合使用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p114:e4.  
+- **is_defined_as**: 当驱动轮采用独立悬架时，两侧驱动轮各经弹性悬架与车架相连，两车轮可彼此独立地相对车架上下跳动；相应的主减速器壳则固定在车架上，半轴经万向节与传动轴铰接，传动轴再经万向节与驱动轮铰接，这种驱动桥称为断开式驱动桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p115:e1.  
+- **is_described_as**: 图18-2所示的断开式驱动桥中，主减速器（图中编号1）固定在车架上，其壳体与驱动轮（图中编号5）的轮轴之间经摆臂（图中编号6）铰接；差速器与半轴之间、驱动轮与半轴之间均以万向节相连。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p115:e1.  
+- **is_matched_with**: 断开式驱动桥与独立悬架配合使用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p115:e1.  
+- **labelled_as**: 图18-1非断开式驱动桥结构图中，编号1对应轮毂。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p115:e2.  
+- **labelled_as**: 图18-1非断开式驱动桥结构图中，编号2对应桥壳。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p115:e2.  
+- **labelled_as**: 图18-1非断开式驱动桥结构图中，编号3对应半轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p115:e2.  
+- **labelled_as**: 图18-1非断开式驱动桥结构图中，编号4对应差速器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p115:e2.  
+- **labelled_as**: 图18-1非断开式驱动桥结构图中，编号5对应主减速器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p115:e2.  
+- **labelled_as**: 图18-2断开式驱动桥结构图中，编号1对应主减速器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p115:e3.  
+- **labelled_as**: 图18-2断开式驱动桥结构图中，编号2对应半轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p115:e3.  
+- **labelled_as**: 图18-2断开式驱动桥结构图中，编号3对应弹性组件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p115:e3.  
+- **labelled_as**: 图18-2断开式驱动桥结构图中，编号4对应减振器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p115:e3.  
+- **labelled_as**: 图18-2断开式驱动桥结构图中，编号5对应驱动轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p115:e3.  
+- **labelled_as**: 图18-2断开式驱动桥结构图中，编号6对应摆臂。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p115:e3.  
+- **labelled_as**: 图18-2断开式驱动桥结构图中，编号7对应摆臂轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p115:e3.  
+- **labelled_as**: 图18-3奥迪轿车断开式后驱动桥照片中，编号1对应摆臂。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p115:e4.  
+- **labelled_as**: 图18-3奥迪轿车断开式后驱动桥照片中，编号2对应主减速器桥壳。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p115:e4.  
+- **labelled_as**: 图18-3奥迪轿车断开式后驱动桥照片中，编号3对应万向节半轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p115:e4.  
+- **labelled_as**: 图18-3奥迪轿车断开式后驱动桥照片中，编号4对应减振器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p115:e4.  
+- **labelled_as**: 图18-3奥迪轿车断开式后驱动桥照片中，编号5对应半轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p115:e4.  
+- **labelled_as**: 图18-3奥迪轿车断开式后驱动桥照片中，编号6对应传动轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p115:e4.  
+- **exemplified_on**: 图18-3给出的实例是奥迪轿车的断开式后驱动桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p115:e5.  
+- **is_defined_as**: 独立式驱动桥指主减速器、差速器、半轴等部件全部装进一个独立的驱动桥壳内、与其他动力总成相互独立存在的驱动桥（图18-1即为其例）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p115:e5.  
+- **is_used_on**: 载货汽车的驱动桥基本上都采用独立式驱动桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p115:e5.  
+- **is_defined_as**: 绝大部分轿车采用发动机前置前桥驱动形式，此时把变速器和驱动桥两个动力总成合为一体、布置在一个壳体内，变速器输出轴也就是主减速器的输入轴，此种桥称为变速驱动桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p115:e5.  
+- **is_used_on**: 变速驱动桥这种结构在轿车上得到了十分广泛的应用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p115:e5.  
+- **has_transmission_path**: 图18-4所示带变速驱动桥的典型汽车动力传动系统中，动力从发动机（图中编号1）经变速器连体齿轮输入轴（编号7）、变速器第二轴（编号6）、主减速器主动齿轮（编号3）、从动齿轮（编号5）、差速器（编号4）传至左右驱动轴（编号2）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p115:e5.  
+- **has_advantage**: 带变速驱动桥的一体式传动中，发动机、变速器、主传动器和差速器集成为一体，省去了传动轴、缩短了传动路线、提高了传动系统的机械效率，同时完成变速、差速和驱动车轮等功能；变速驱动桥还使结构紧凑、大大减轻传动系统重量，有利于汽车底盘轻量化。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p115:e5.  
+- **labelled_as**: 图18-4带变速驱动桥的典型汽车动力传动系统图中，编号1对应发动机。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p116:e1.  
+- **labelled_as**: 图18-4带变速驱动桥的典型汽车动力传动系统图中，编号2对应驱动轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p116:e1.  
+- **labelled_as**: 图18-4带变速驱动桥的典型汽车动力传动系统图中，编号3对应主减速器主动齿轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p116:e1.  
+- **labelled_as**: 图18-4带变速驱动桥的典型汽车动力传动系统图中，编号4对应差速器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p116:e1.  
+- **labelled_as**: 图18-4带变速驱动桥的典型汽车动力传动系统图中，编号5对应从动齿轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p116:e1.  
+- **labelled_as**: 图18-4带变速驱动桥的典型汽车动力传动系统图中，编号6对应变速器第二轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p116:e1.  
+- **labelled_as**: 图18-4带变速驱动桥的典型汽车动力传动系统图中，编号7对应连体齿轮输入轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p116:e1.  
+- **labelled_as**: 图18-4带变速驱动桥的典型汽车动力传动系统图中，编号8对应变速驱动桥壳。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p116:e1.  
+- **has_characteristic**: 直齿锥齿轮（图18-5(a)）工作时容易发出噪声，齿面磨损快，如今已很少采用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p116:e2.  
+- **has_axis_relation**: 螺旋锥齿轮（图18-5(b)）的特点是主、从动锥齿轮轴线垂直且相交（图18-6(a)）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p116:e2.  
+- **has_meshing_feature**: 螺旋锥齿轮的啮合特点：齿面并不沿全长同时接触，而是自一端起连续、平稳地逐渐过渡到另一端。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p116:e2.  
+- **has_advantage**: 螺旋锥齿轮具有工作平稳、噪声小、耐久性好、能承受较大的负荷、动力传递性好等优点，且制造也简单。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p116:e2.  
+- **has_axis_relation**: 双曲面锥齿轮（图18-5(c)）的特点是主、从动锥齿轮轴线垂直但不相交，存在轴线偏移（图18-6(b)）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p116:e2.  
+- **has_characteristic**: 双曲面锥齿轮的主动锥齿轮啮合位置靠近齿根，啮合面积较螺旋锥齿轮更大，因而性能更好；其从动锥齿轮的啮合位置同样靠近齿根，可获得更大空间；目前这类齿轮应用最广泛。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p116:e2.  
+- **requires_lubricant**: 双曲面齿轮工作时齿面间压力和滑动较大、油膜容易被破坏，因此必须用双曲面齿轮油润滑，不得用普通齿轮油替代，否则齿面会迅速擦伤磨损，使用寿命大为降低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p116:e2.  
+- **has_effect_of_axis_offset**: 主动锥齿轮轴线下偏移（图18-6(b)）的作用：驱动桥离地间隙保持不变时，主动锥齿轮轴线位置得以下移，整车车身和重心随之降低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p116:e2.  
+- **has_advantage**: 蜗轮蜗杆传动（图18-5(d)）可传递较大载荷，使用寿命长，结构简单，拆装与调整都方便。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p116:e2.  
+- **has_limitation**: 蜗轮蜗杆传动的缺点是传动效率低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p116:e2.  
+- **is_used_on**: 蜗轮蜗杆传动只用在个别重型多桥驱动汽车，以及装高转速发动机的大客车上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p116:e2.  
+- **labelled_as**: 图18-6主、从动锥齿轮轴线位置图中，分图(a)为螺旋锥齿轮副，主、从动锥齿轮轴线相交。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p116:e3.  
+- **labelled_as**: 图18-6主、从动锥齿轮轴线位置图中，分图(b)为双曲面锥齿轮副，主、从动锥齿轮轴线偏移。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p116:e3.  
+- **has_function**: 主减速器的功用是将万向传动装置传来的转矩增大、降低转速；对发动机纵置的汽车，还可以改变转矩的旋转方向。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p117:e1.  
+- **is_category_of**: 表18-1：按参加传动的齿轮副数分类，单级主减速器只有一级减速，应用于一般汽车。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p117:e2.  
+- **is_category_of**: 表18-1：按参加传动的齿轮副数分类，双级主减速器有两级减速，应用于重型汽车、越野车、大型客车。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p117:e2.  
+- **is_category_of**: 表18-1：按主减速器传动比的挡数分类，单速主减速器的传动比是一定值。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p117:e2.  
+- **is_category_of**: 表18-1：按主减速器传动比的挡数分类，双速主减速器有两个传动比可供选择，具有副变速器的作用。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p117:e2.  
+- **is_category_of**: 表18-1：按齿轮副结构形式分类，圆柱齿轮式主减速器采用圆柱齿轮，应用于前轮驱动发动机横置的汽车。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p117:e2.  
+- **is_category_of**: 表18-1：按齿轮副结构形式分类，螺旋锥齿轮式主减速器采用螺旋锥齿轮、耐久性好，应用于前轮驱动发动机纵置的汽车。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p117:e2.  
+- **is_category_of**: 表18-1：按齿轮副结构形式分类，双曲面锥齿轮式主减速器采用双曲面锥齿轮、轮齿强度高，应用于前置后驱的汽车。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p117:e2.  
+- **is_defined_as**: 表18-1脚注：有些汽车把双级主减速器第二级的齿轮减速机构做成相同的两套，分别布置在两侧驱动车轮附近，称为轮边减速器。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p117:e2.  
+- **is_used_on**: 目前轿车和一般轻、中型货车装用单级主减速器就能满足汽车动力性要求。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p117:e3.  
+- **has_advantage**: 单级主减速器具有结构简单、体积小、重量轻和传动效率高等优点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p117:e3.  
+- **is_composed_of**: 单级驱动桥主减速器主要由一对主、从动锥齿轮副以及主减速器壳体组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p117:e3.  
+- **has_role**: 主动锥齿轮轴为主减速器输入轴，它同时又是变速器的从动轴，与其相啮合的为从动锥齿轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p117:e3.  
+- **defines_formula**: 单级主减速器的传动比 i 等于从动锥齿轮齿数 z2 与主动锥齿轮齿数 z1 之比，即 i=z2/z1，其中 z1、z2 分别为主动、从动锥齿轮的齿数。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p117:e5.  
+- **has_value**: 图18-7所示桑塔纳2000GSI型轿车的主传动比 i=37/9≈4.11。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p117:e3.  
+- **has_function**: 通过单级主减速器这一对主、从动锥齿轮副，实现输入转矩的增大、转速的降低，并改变输入转矩的传递旋转方向。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p117:e3.  
+- **labelled_as**: 在图18-7（桑塔纳2000GSI轿车的主减速器与差速器）中，编号1对应主减速器主动锥齿轮轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p117:e4.  
+- **labelled_as**: 在图18-7（桑塔纳2000GSI轿车的主减速器与差速器）中，编号2对应从动锥齿轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p117:e4.  
+- **labelled_as**: 在图18-7（桑塔纳2000GSI轿车的主减速器与差速器）中，编号3对应差速器侧齿轮（半轴齿轮）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p117:e4.  
+- **labelled_as**: 在图18-7（桑塔纳2000GSI轿车的主减速器与差速器）中，编号4对应防转螺母。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p117:e4.  
+- **labelled_as**: 在图18-7（桑塔纳2000GSI轿车的主减速器与差速器）中，编号5对应行星齿轮轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p117:e4.  
+- **labelled_as**: 在图18-7（桑塔纳2000GSI轿车的主减速器与差速器）中，编号6对应行星齿轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p117:e4.  
+- **labelled_as**: 在图18-7（桑塔纳2000GSI轿车的主减速器与差速器）中，编号7对应差速器壳。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p117:e4.  
+- **labelled_as**: 在图18-7（桑塔纳2000GSI轿车的主减速器与差速器）中，编号8对应差速器圆锥滚子轴承。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p117:e4.  
+- **labelled_as**: 在图18-7（桑塔纳2000GSI轿车的主减速器与差速器）中，编号9对应凸缘轴螺栓。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p117:e4.  
+- **labelled_as**: 在图18-7（桑塔纳2000GSI轿车的主减速器与差速器）中，编号10对应凸缘轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p117:e4.  
+- **has_value**: 图18-8为东风EQ1090E汽车驱动桥的单级主减速器与差速器总成剖面图，其减速传动机构是一对准双曲面锥齿轮（图中编号18和7），从动锥齿轮（编号7）有38个齿，主传动比 i=38/6≈6.33。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p117:e3.  
+- **labelled_as**: 在图18-8（东风EQ1090E汽车的主减速器与差速器剖面图）中，编号1对应差速器轴承盖。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p118:e1.  
+- **labelled_as**: 在图18-8（东风EQ1090E汽车的主减速器与差速器剖面图）中，编号2对应轴承调整螺母。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p118:e1.  
+- **labelled_as**: 在图18-8（东风EQ1090E汽车的主减速器与差速器剖面图）中，编号3、13、17对应圆锥滚子轴承。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p118:e1.  
+- **labelled_as**: 在图18-8（东风EQ1090E汽车的主减速器与差速器剖面图）中，编号4对应主减速器壳。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p118:e1.  
+- **labelled_as**: 在图18-8（东风EQ1090E汽车的主减速器与差速器剖面图）中，编号5对应差速器壳。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p118:e1.  
+- **labelled_as**: 在图18-8（东风EQ1090E汽车的主减速器与差速器剖面图）中，编号6对应支承螺栓。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p118:e1.  
+- **labelled_as**: 在图18-8（东风EQ1090E汽车的主减速器与差速器剖面图）中，编号7对应从动锥齿轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p118:e1.  
+- **labelled_as**: 在图18-8（东风EQ1090E汽车的主减速器与差速器剖面图）中，编号8对应进油道。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p118:e1.  
+- **labelled_as**: 在图18-8（东风EQ1090E汽车的主减速器与差速器剖面图）中，编号9、14对应调整垫片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p118:e1.  
+- **labelled_as**: 在图18-8（东风EQ1090E汽车的主减速器与差速器剖面图）中，编号10对应防尘罩。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p118:e1.  
+- **labelled_as**: 在图18-8（东风EQ1090E汽车的主减速器与差速器剖面图）中，编号11对应叉形凸缘。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p118:e1.  
+- **labelled_as**: 在图18-8（东风EQ1090E汽车的主减速器与差速器剖面图）中，编号12对应油封。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p118:e1.  
+- **labelled_as**: 在图18-8（东风EQ1090E汽车的主减速器与差速器剖面图）中，编号15对应轴承座。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p118:e1.  
+- **labelled_as**: 在图18-8（东风EQ1090E汽车的主减速器与差速器剖面图）中，编号16对应回油道。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p118:e1.  
+- **labelled_as**: 在图18-8（东风EQ1090E汽车的主减速器与差速器剖面图）中，编号18对应主动锥齿轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p118:e1.  
+- **labelled_as**: 在图18-8（东风EQ1090E汽车的主减速器与差速器剖面图）中，编号19对应圆柱滚子轴承。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p118:e1.  
+- **labelled_as**: 在图18-8（东风EQ1090E汽车的主减速器与差速器剖面图）中，编号20对应行星齿轮垫片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p118:e1.  
+- **labelled_as**: 在图18-8（东风EQ1090E汽车的主减速器与差速器剖面图）中，编号21对应行星齿轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p118:e1.  
+- **labelled_as**: 在图18-8（东风EQ1090E汽车的主减速器与差速器剖面图）中，编号22对应半轴齿轮推力垫片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p118:e1.  
+- **labelled_as**: 在图18-8（东风EQ1090E汽车的主减速器与差速器剖面图）中，编号23对应半轴齿轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p118:e1.  
+- **labelled_as**: 在图18-8（东风EQ1090E汽车的主减速器与差速器剖面图）中，编号24对应行星齿轮轴（十字轴）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p118:e1.  
+- **labelled_as**: 在图18-8（东风EQ1090E汽车的主减速器与差速器剖面图）中，编号25对应螺栓。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p118:e1.  
+- **has_support**: 图18-8中，为保证主动锥齿轮（编号18）有足够的支承刚度，主动锥齿轮与轴制成一体，其前端支承在互相贴近而小端相向的两个圆锥滚子轴承（编号13和17）上，后端支承在圆柱滚子轴承（编号19）上，形成跨置式支承。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p118:e2.  
+- **is_supported_by**: 图18-8中，环状的从动锥齿轮（编号7）连接在差速器壳（编号5）上，而差速器壳用两个圆锥滚子轴承（编号3）支承在主减速器壳（编号4）的座孔中。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p118:e2.  
+- **has_function**: 在从动锥齿轮背面装有支承螺栓（图18-8编号6），用以限制从动锥齿轮过度变形而影响齿轮的正常工作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p118:e2.  
+- **has_clearance**: 装配时要求支承螺栓端面与从动锥齿轮端面之间留有0.3~0.5mm的间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p118:e2.  
+- **has_lubrication_method**: 主减速器壳内储存的齿轮油，借助从动锥齿轮转动时的甩溅作用润滑各齿轮、轴与轴承。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p118:e2.  
+- **has_oil_passage**: 为保证主动锥齿轮轴前端的圆锥滚子轴承（图18-8编号13和17）得到可靠润滑，主减速器壳体中铸有进油道（编号8）和回油道（编号16）；齿轮转动时飞溅起的润滑油从进油道经轴承座（编号15）的孔进入两圆锥滚子轴承小端之间，在离心力作用下自轴承小端流向大端，流出大端的润滑油经回油道流回主减速器内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p118:e2.  
+- **has_function**: 主减速器壳体上装有通气塞，防止壳体内气压过高而使润滑油渗漏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p118:e2.  
+- **has_adjustment_method**: 调整圆锥滚子轴承（图18-8编号13和17）预紧度的方法：在两轴承内座圈之间的隔离套的一端装一组厚度不同的调整垫片（编号14），发现过紧则增加垫片总厚度，反之减小垫片总厚度；预紧的目的是消除轴向力引起的齿轮轴轴向位移、提高轴的支承刚度、保证锥齿轮副正常啮合，但预紧过度会使传动效率降低并加速轴承磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p118:e3.  
+- **has_adjustment_method**: 差速器圆锥滚子轴承的预紧度通过调整螺母（图18-8编号2）进行调整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p118:e3.  
+- **has_adjustment_requirement**: 锥齿轮啮合调整要求：主、从动锥齿轮之间必须有正确的相对位置和间隙，使两齿轮啮合传动时冲击噪声较小、轮齿沿长度方向磨损较均匀；为此结构上一方面要使主、从动锥齿轮有足够的支承刚度，另一方面应有必要的啮合调整装置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p118:e3.  
+- **has_adjustment_item**: 锥齿轮啮合调整是指齿面啮合印迹和齿侧间隙的调整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e1.  
+- **has_step**: 检查啮合印迹的方法：在主动锥齿轮轮齿齿面涂上红色颜料（红丹粉与机油混合而成），再让主动锥齿轮往复转动，从动锥齿轮轮齿的两个工作面便会出现红色印迹。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e1.  
+- **has_limit**: 正确啮合的判定：从动锥齿轮轮齿在正转与逆转工作面上的印迹位于齿高中部、略偏向小端，且占齿面宽度60%以上，即为正确啮合（图18-9）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e1.  
+- **has_adjustment_method**: 正确啮合的印迹位置可通过改变主减速器壳与主动锥齿轮轴承座之间的调整垫片（图18-8编号9）的总厚度（即移动主动锥齿轮的位置）来获得。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e1.  
+- **has_step**: 啮合间隙的调整方法是拧动调整螺母（图18-8编号2）以改变从动锥齿轮的位置：若间隙大于规定值，应使从动锥齿轮靠近主动锥齿轮；反之则使其离开。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e1.  
+- **has_limit**: 轮齿啮合间隙应在0.15~0.40mm范围内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e1.  
+- **has_adjustment_rule**: 为保持已调好的差速器圆锥滚子轴承预紧度不变，要求一端调整螺母拧入的圈数与另一端拧出的圈数相等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e1.  
+- **has_adjustment_sequence**: 主减速器调整顺序：第一步调轴承预紧度，第二步调啮合印迹，最后调啮合间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e1.  
+- **has_application_condition**: 根据发动机特性和汽车使用条件，当要求主减速器有较大的主传动比时，单级主减速器（一对锥齿轮）会因齿轮过大而使尺寸过大、无法保证足够的最小离地间隙，此时需采用由两对齿轮降速的双级主减速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e3.  
+- **exemplified_on**: 解放CA1091型汽车驱动桥即为双级主减速器，其结构如图18-10所示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e3.  
+- **has_stage_structure**: 解放CA1091双级主减速器的第一级传动比由一对曲线齿锥齿轮副（图18-10编号11和16）决定，第二级传动比由一对斜齿圆柱齿轮副（编号5和1）决定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e3.  
+- **has_value**: 解放CA1091双级主减速器主传动比方案一：主动锥齿轮与从动锥齿轮齿数分别为13和25，第二级主、从动斜齿圆柱齿轮齿数分别为15和45，主传动比为25/13×45/15=5.77。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e3.  
+- **has_value**: 解放CA1091双级主减速器主传动比方案二：主传动比为25/12×45/15=6.25。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e3.  
+- **has_value**: 解放CA1091双级主减速器主传动比方案三：主传动比为25/11×47/14=7.63。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e3.  
+- **has_support**: 解放CA1091双级主减速器中，主动锥齿轮与轴做成一体并采用悬臂式支承：主动锥齿轮轴支承在齿轮同侧、相距较远的两个圆锥滚子轴承上，主动锥齿轮悬伸在轴承之外；这种支承结构较简单，但支承刚度稍差。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e3.  
+- **has_adjustment_method**: 解放CA1091双级主减速器中，主动锥齿轮轴轴承的预紧度可借助增减调整垫片（图18-10编号8）的厚度来调整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e3.  
+- **has_adjustment_method**: 解放CA1091双级主减速器中，中间轴圆锥滚子轴承的预紧度借助改变两边侧向轴承盖（图18-10编号4、15）和主减速器壳（编号12）之间的调整垫片（编号6和13）的总厚度来调整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e3.  
+- **has_adjustment_method**: 解放CA1091双级主减速器中，支承差速器壳的滚子轴承的预紧度靠旋动调整螺母（图18-10编号3）调整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e3.  
+- **has_adjustment_feature**: 为便于进行锥齿轮副的啮合调整，解放CA1091双级主减速器主、从动锥齿轮的轴向位置都可以略加移动；其后的具体做法（增加轴承座10和主减速器壳……）在pdf 119页末截断。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e3.  
+- **is_shown_in**: 图18-9啮合印迹图给出了正转工作时与逆转工作时从动锥齿轮轮齿工作面上的印迹位置示意。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e2.  
+- **labelled_as**: 图18-10解放CA1091型汽车双级主减速器图中，编号1对应第二级从动齿轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e4.  
+- **labelled_as**: 图18-10解放CA1091型汽车双级主减速器图中，编号2对应差速器壳。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e4.  
+- **labelled_as**: 图18-10解放CA1091型汽车双级主减速器图中，编号3对应调整螺母。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e4.  
+- **labelled_as**: 图18-10解放CA1091型汽车双级主减速器图中，编号4、15对应轴承盖。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e4.  
+- **labelled_as**: 图18-10解放CA1091型汽车双级主减速器图中，编号5对应第二级主动齿轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e4.  
+- **labelled_as**: 图18-10解放CA1091型汽车双级主减速器图中，编号6、7、8、13对应调整垫片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e4.  
+- **labelled_as**: 图18-10解放CA1091型汽车双级主减速器图中，编号9对应第一级主动锥齿轮轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e4.  
+- **labelled_as**: 图18-10解放CA1091型汽车双级主减速器图中，编号10对应轴承座。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e4.  
+- **labelled_as**: 图18-10解放CA1091型汽车双级主减速器图中，编号11对应第一级主动锥齿轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e4.  
+- **labelled_as**: 图18-10解放CA1091型汽车双级主减速器图中，编号12对应主减速器壳。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e4.  
+- **labelled_as**: 图18-10解放CA1091型汽车双级主减速器图中，编号14对应中间轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e4.  
+- **labelled_as**: 图18-10解放CA1091型汽车双级主减速器图中，编号16对应第一级从动锥齿轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e4.  
+- **labelled_as**: 图18-10解放CA1091型汽车双级主减速器图中，编号17对应后盖。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p119:e4.  

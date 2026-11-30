@@ -484,41 +484,107 @@ pages:
   note: scanned page visual reading (markdown OCR layer + page image; formulas checked
     on a 300dpi crop)
 - pdf_index: 36
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c03b
+  assets:
+  - asset_id: c03b-36-1
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页面上部中央
+    note: 图中连线的箭头指向在150dpi下不易分辨
+  - asset_id: c03b-36-2
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页面下部中央
+    note: 图中连线的箭头指向在150dpi下不易分辨; 柱塞二字是否标注于图3.17未完全确认
+  evidence_ids:
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e1
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e2
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p36:e3
+  note: 'kimi-executor: MD OCR plus an independent RapidOCR pass over 300dpi crops;
+    no image-capable reader, figure details not visually verified'
 - pdf_index: 37
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c03b
+  assets:
+  - asset_id: c03b-37-1
+    asset_kind: FIGURE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页面下半部整车透视图
+    note: 各编号引线在整车图上的具体落点未逐一核对，编号对应以图注文字为准
+  evidence_ids:
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e1
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e2
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p37:e3
+  note: 'kimi-executor: MD OCR plus an independent RapidOCR pass over 300dpi crops;
+    no image-capable reader, figure details not visually verified'
 - pdf_index: 38
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c03b
+  assets:
+  - asset_id: c03b-38-1
+    asset_kind: FIGURE
+    asset_status: PARTIAL
+    bbox: 页面上部
+    note: 图3.19图注标题括号内的序号（应为（二）但未读清）; 本执行环境不支持图像直读，图面以300dpi整页裁块RapidOCR文字核对，引线落点未核
+  evidence_ids:
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e1
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e2
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p38:e3
+  note: 'kimi-executor: MD OCR plus an independent RapidOCR pass over 300dpi crops;
+    no image-capable reader, figure details not visually verified'
 - pdf_index: 39
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c03b
+  assets:
+  - asset_id: c03b-39-1
+    asset_kind: FIGURE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页面中部
+    note: 本执行环境不支持图像直读，图面标注以300dpi整页裁块RapidOCR文字核对，引线落点未核
+  evidence_ids:
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e1
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e2
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p39:e3
+  note: 'kimi-executor: MD OCR plus an independent RapidOCR pass over 300dpi crops;
+    no image-capable reader, figure details not visually verified'
 - pdf_index: 40
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c03b
+  assets:
+  - asset_id: c03b-40-1
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页面上部左右两图
+    note: 图3.21/3.22内部阀态符号细节未核（本环境不支持图像直读，以300dpi裁块OCR核对文字）
+  - asset_id: c03b-40-2
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页面中部左右两图
+    note: 图3.23/3.24内部阀态符号细节未核
+  evidence_ids:
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p40:e1
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p40:e2
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p40:e3
+  note: 'kimi-executor: MD OCR plus an independent RapidOCR pass over 300dpi crops;
+    no image-capable reader, figure details not visually verified'
 - pdf_index: 41
-  page_status: PENDING
-  section_ids: []
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c03b
   assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  evidence_ids:
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e1
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e2
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e3
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p41:e4
+  note: 'kimi-executor: MD OCR plus an independent RapidOCR pass over 300dpi crops;
+    no image-capable reader, figure details not visually verified'
 - pdf_index: 42
   page_status: PENDING
   section_ids: []

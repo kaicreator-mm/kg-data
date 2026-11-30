@@ -1,12 +1,12 @@
 # Integrated automotive-books coverage report
 
-Generated 2026-11-30T03:09:47+00:00 (UTC).
+Generated 2026-11-30T03:31:53+00:00 (UTC).
 
 - Inventory snapshot: 765 PDFs (765 unique fileIds) — INVENTORY_COMPLETE_AT_SNAPSHOT, not KG complete.
-- Books with a BookGraph in this repository: 19 (7255 claims). Books page-complete: 0. Every BookGraph is chapter-scoped and IN_PROGRESS.
+- Books with a BookGraph in this repository: 19 (7719 claims). Books page-complete: 0. Every BookGraph is chapter-scoped and IN_PROGRESS.
 - Books never started: 745; blocked with reason: 1.
-- Pages processed across those books: 435/5004; every other page is PENDING or blocked in the page ledger.
-- Master graph: 3637 entities, 7255 claims, 109 same-label alignment candidates (none merged).
+- Pages processed across those books: 474/5004; every other page is PENDING or blocked in the page ledger.
+- Master graph: 3859 entities, 7719 claims, 132 same-label alignment candidates (none merged).
 
 ## Rights gate (verbatim overlap with the book's own text; a field fails at 25 identical consecutive characters)
 
@@ -15,8 +15,8 @@ Generated 2026-11-30T03:09:47+00:00 (UTC).
 
 ## Books published or updated in this round
 
-### book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC (revision 6)
-- claims=977 entities=472 edges=497; pages 49/300 processed; assets 67/75; graph sha256 6febbaac603423a3…
+### book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC (revision 7)
+- claims=1017 entities=506 edges=504; pages 55/300 processed; assets 80/97; graph sha256 770903d048544bdb…
 
 ### book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y (revision 8)
 - claims=817 entities=554 edges=577; pages 47/206 processed; assets 55/61; graph sha256 c5815fc1cd468963…
@@ -30,8 +30,8 @@ Generated 2026-11-30T03:09:47+00:00 (UTC).
 ### book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1 (revision 2)
 - claims=105 entities=77 edges=81; pages 18/109 processed; assets 6/6; graph sha256 5432651f2c18591a…
 
-### book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_ (revision 5)
-- claims=978 entities=461 edges=648; pages 37/299 processed; assets 38/38; graph sha256 d6bf9b857cd3025c…
+### book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_ (revision 6)
+- claims=1073 entities=490 edges=660; pages 46/299 processed; assets 48/51; graph sha256 e6b289d4c316a45a…
 
 ### book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv (revision 5)
 - claims=530 entities=164 edges=199; pages 42/404 processed; assets 35/35; graph sha256 d938d969cab9dd3e…
@@ -39,8 +39,8 @@ Generated 2026-11-30T03:09:47+00:00 (UTC).
 ### book:1A0TcG3A9Z2Uq8wPTTJz6v1pqaQufcf_B (revision 1)
 - claims=37 entities=20 edges=9; pages 14/278 processed; assets 19/19; graph sha256 50ba417589ea7560…
 
-### book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v (revision 5)
-- claims=406 entities=197 edges=99; pages 39/303 processed; assets 49/60; graph sha256 92b32bf7effd897d…
+### book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v (revision 7)
+- claims=502 entities=237 edges=108; pages 51/303 processed; assets 65/100; graph sha256 e90f332bb6ac6579…
 
 ### book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz (revision 2)
 - claims=243 entities=101 edges=41; pages 22/277 processed; assets 34/34; graph sha256 09c5484c39fb5854…
@@ -66,11 +66,11 @@ Generated 2026-11-30T03:09:47+00:00 (UTC).
 ### book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe (revision 2)
 - claims=193 entities=121 edges=111; pages 8/68 processed; assets 0/2; graph sha256 ee77c3d335999cb4…
 
-### book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q (revision 3)
-- claims=786 entities=345 edges=291; pages 21/366 processed; assets 36/36; graph sha256 ebb126a843d8f943…
+### book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q (revision 4)
+- claims=944 entities=428 edges=381; pages 27/366 processed; assets 49/59; graph sha256 de09a403095877e0…
 
-### book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN (revision 3)
-- claims=357 entities=190 edges=169; pages 16/198 processed; assets 29/31; graph sha256 45bd38bf32e073a5…
+### book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN (revision 4)
+- claims=432 entities=226 edges=205; pages 22/198 processed; assets 35/38; graph sha256 206f646b75dfd785…
 
 ## Qualification
 

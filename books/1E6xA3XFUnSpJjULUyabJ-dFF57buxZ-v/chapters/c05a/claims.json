@@ -1,0 +1,1229 @@
+{
+ "book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+ "chapter_id": "c05a",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0601",
+   "label": "脉宽调制（PWM）电磁阀",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0602",
+   "label": "PWM 电磁阀供油压力",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0603",
+   "label": "单向球磨平失效",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0604",
+   "label": "电磁阀底座磨损或开裂失效",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0605",
+   "label": "奥迪 01J CVT 变速器",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0606",
+   "label": "线性电磁阀",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0607",
+   "label": "电子压力调节阀",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0608",
+   "label": "GM 4T60E 变速器",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0609",
+   "label": "变矩器锁止离合器（TCC）",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0610",
+   "label": "占空比",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0611",
+   "label": "AW55-50SN 变速器",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0614",
+   "label": "PWM 与线性电磁阀特性对比（表5-1）",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0615",
+   "label": "电磁阀小型化设计",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0616",
+   "label": "电磁阀调节器",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0617",
+   "label": "离合器控制阀",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0618",
+   "label": "真空测试法",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0619",
+   "label": "电磁阀热态卡滞",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0620",
+   "label": "电磁阀热态晃动检测法",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0621",
+   "label": "大众 09G（爱信 AW6）6 档变速器",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0622",
+   "label": "热 ATF 自动冲洗",
+   "kind": "Method",
+   "applicability": ""
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0001",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0601",
+   "predicate": "has_cleaning_method",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0622",
+   "value": null,
+   "statement": "PWM 电磁阀的清洗可采用加热后的 ATF 进行自动冲洗。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p77:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "该句是上一页（pdf 76）清洗方法列表的末尾残句，列表其余条目不在本页范围"
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0002",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0602",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "60~90 lbf/in²",
+   "statement": "PWM 电磁阀的供油在进入电磁阀之前必须先被限制在规定的油压之下，一般为 60~90 lbf/in²。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p77:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0003",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0601",
+   "predicate": "loses_pressure_regulation_when",
+   "object_id": null,
+   "value": "供油压力高于 60~90 lbf/in² 的限制",
+   "statement": "若供给油压过高，电磁阀的进油速度会超过泄油速度，阀相当于被油液“淹没”，从而失去对油压的调节作用。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p77:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "供",
+    "给",
+    "油",
+    "压",
+    "超",
+    "过",
+    "规",
+    "定",
+    "限",
+    "制",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0004",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0603",
+   "predicate": "is_failure_mode_of",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0601",
+   "value": null,
+   "statement": "图5-13 所示的典型 PWM 电磁阀采用单向球设计，其常见机械失效之一是单向球被磨平。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p77:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0005",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0604",
+   "predicate": "is_failure_mode_of",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0601",
+   "value": null,
+   "statement": "单向球设计的 PWM 电磁阀还可能因单向球的作用使底座被磨损或被撞击开裂。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p77:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0006",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0605",
+   "predicate": "has_failure_mode",
+   "object_id": null,
+   "value": "内部污染；电枢轴底座磨损",
+   "statement": "奥迪 01J CVT 使用的电磁阀（图5-14）也是脉宽调制型，其失效点除内部污染问题外，电枢轴底座磨损也是常见问题。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p77:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪 01J CVT"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0007",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0606",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "输入电流与输出调制油压成正比或反比的线性关系",
+   "statement": "线性电磁阀指输入电流与输出调制油压呈正比或反比线性关系的电磁阀（图5-15），利用这一特性可用电流精确地控制输出油压。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p77:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0008",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0601",
+   "predicate": "has_working_principle",
+   "object_id": null,
+   "value": "PWM 电磁阀通常在较低频率下工作，依靠液压和机械系统对占空比循环产生的油压脉冲与流量脉冲取平均，使油压和流量的控制随占空比循环的变化而变化。",
+   "statement": "PWM 电磁阀通常在较低频率下工作，依靠液压和机械系统对占空比循环产生的油压脉冲与流量脉冲取平均，使油压和流量的控制随占空比循环的变化而变化。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p78:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0009",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0606",
+   "predicate": "has_working_principle",
+   "object_id": null,
+   "value": "线性电磁阀一般在更高频率下工作，只由电磁部分对占空比循环产生的脉冲信号取平均，其内部控制滑阀则动态地平衡控制油压与流量速率，因此油压和流量很少随占空比变化，而是由电流大小直接控制。",
+   "statement": "线性电磁阀一般在更高频率下工作，只由电磁部分对占空比循环产生的脉冲信号取平均，其内部控制滑阀则动态地平衡控制油压与流量速率，因此油压和流量很少随占空比变化，而是由电流大小直接控制。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p78:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0010",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0601",
+   "predicate": "is_a",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0607",
+   "value": null,
+   "statement": "典型的 PWM 电磁阀在本质上属于一种电子压力调节阀（图5-16 所示）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p78:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0011",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0608",
+   "predicate": "uses_pwm_valve_to_control",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0609",
+   "value": null,
+   "statement": "在 GM 4T60E 变速器中，图5-16 所示电磁阀将主油压转换为 PWM 油压信号，以此控制变矩器的锁止作用油压。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p78:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: GM 4T60E"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0012",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0614",
+   "predicate": "has_comparison",
+   "object_id": null,
+   "value": "价格",
+   "statement": "表5-1 对比维度“价格”：PWM 电磁阀价格更便宜，线性电磁阀价格更贵。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p78:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0013",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0614",
+   "predicate": "has_comparison",
+   "object_id": null,
+   "value": "工作频率",
+   "statement": "表5-1 对比维度“工作频率”：PWM 电磁阀通常在较低的频率上工作，线性电磁阀通常在较高的频率上工作。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p78:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0014",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0614",
+   "predicate": "has_comparison",
+   "object_id": null,
+   "value": "油压控制依据",
+   "statement": "表5-1 对比维度“油压控制依据”：线性电磁阀对油压的控制与电磁线圈中通过的电流呈线性关系；PWM 电磁阀对油压的控制由信号的占空比以及供给油压决定（前提是供给油压足够高）。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p78:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "P",
+    "W",
+    "M",
+    " ",
+    "侧",
+    "以",
+    "供",
+    "给",
+    "油",
+    "压",
+    "足",
+    "够",
+    "高",
+    "为",
+    "前",
+    "提",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "MD 文字层此行两栏顺序与物理语义相反，已按正文描述交叉确认归类，未经页面图像目检"
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0015",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0614",
+   "predicate": "has_comparison",
+   "object_id": null,
+   "value": "油压泄漏",
+   "statement": "表5-1 对比维度“油压泄漏”：PWM 电磁阀在控制范围内总是会有一些油压泄漏，线性电磁阀的油压泄漏更少。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p78:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0016",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0614",
+   "predicate": "has_comparison",
+   "object_id": null,
+   "value": "内部运动方式",
+   "statement": "表5-1 对比维度“内部运动方式”：线性电磁阀由一个控制滑阀在平衡压力作用下于很小的工作范围内来回移动；PWM 电磁阀的单向锁球在每个工作循环中于两个位置之间来回运动。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p78:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "MD 文字层此行两栏顺序与物理语义相反，已按正文描述交叉确认归类，未经页面图像目检"
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0017",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0614",
+   "predicate": "has_comparison",
+   "object_id": null,
+   "value": "控制油压对频率的敏感性",
+   "statement": "表5-1 对比维度“控制油压对频率的敏感性”：PWM 电磁阀的控制油压会随信号频率变化而有一定变化，且其供给油压对输出控制油压影响很大；线性电磁阀的内部控制滑阀不对电信号取平均、只对压力进行平衡，因此控制油压不随信号频率变化。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p78:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0018",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0614",
+   "predicate": "has_comparison",
+   "object_id": null,
+   "value": "通过流量",
+   "statement": "表5-1 对比维度“通过流量”：PWM 电磁阀通过的液体流量较低，线性电磁阀通过的液体流量较高。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p78:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0019",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0614",
+   "predicate": "has_comparison",
+   "object_id": null,
+   "value": "流量速度",
+   "statement": "表5-1 对比维度“流量速度”：PWM 电磁阀的流量速度受信号占空比影响，线性电磁阀的流量速度不受信号占空比影响。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p78:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0020",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0608",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "步骤1",
+   "statement": "GM 4T60E 用 PWM 电磁阀控制变矩器锁止油压的第一步：由变速器控制电脑（TCM）以 32Hz 频率向该电磁阀发送开关信号。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p78:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "T",
+    "C",
+    "M",
+    " ",
+    "输",
+    "出",
+    "信",
+    "号",
+    "频",
+    "率",
+    " ",
+    "3",
+    "2",
+    "H",
+    "z",
+    "适用对象: GM 4T60E"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0021",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0608",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "步骤2",
+   "statement": "第二步：开关信号通过电磁阀的电磁线圈改变电流，以此控制作用在单向锁球上电磁力的大小。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p78:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: GM 4T60E"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0022",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0608",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "步骤3",
+   "statement": "第三步：单向锁球位置的改变控制 PWM 电磁阀供油的泄漏量，进而控制由此产生的、通向锁止阀的输出油压。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p78:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: GM 4T60E"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0023",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0610",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "电磁阀开信号时间占整个脉冲宽度时间的比率，0%~100%",
+   "statement": "占空比指电磁阀开信号所占时间对整个脉冲宽度时间的比率，可在 0% 到 100% 之间变化；在 GM 4T60E 的例子中一个脉冲周期为 1.875ms，该比率控制通过电磁阀的泄油量以及油压的改变。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p78:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "G",
+    "M",
+    " ",
+    "4",
+    "T",
+    "6",
+    "0",
+    "E",
+    " ",
+    "例",
+    "：",
+    "脉",
+    "冲",
+    "周",
+    "期",
+    " ",
+    "1",
+    ".",
+    "8",
+    "7",
+    "5",
+    "m",
+    "s",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0024",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0610",
+   "predicate": "has_effect",
+   "object_id": null,
+   "value": "占空比越大泄漏越大、调制油压越低；100% 时锁止油压最小",
+   "statement": "占空比越大，电磁阀的泄漏量越大，被调制后的油压越低；占空比为 100% 时电磁阀在一个脉冲周期内完全处于充电状态，PWM 油压达到最小值，变矩器锁止油压也随之最小。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p79:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0025",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0610",
+   "predicate": "has_effect",
+   "object_id": null,
+   "value": "0% 时锁止油压最大",
+   "statement": "占空比为 0%（电磁阀未通电）时，流过电磁阀的供油量最大，作用在锁止调压阀上的油压最大，从而使变矩器达到最大的锁止油压。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p79:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0026",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0609",
+   "predicate": "is_controlled_by",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0610",
+   "value": null,
+   "statement": "电磁阀占空比在电脑不间断的指令下于一定范围内变化，使变矩器锁止离合器能根据车速、所在档位、节气门开度等参数进行锁止与不锁止，并对锁止滑差率进行控制和调节。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p79:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0027",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0611",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "步骤1",
+   "statement": "AW55-50SN 锁止线性电磁阀的工作过程第一步：由变速器电控单元（TCM）以 300Hz 频率向该阀发送信号，信号的占空比是可变化的。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p79:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "T",
+    "C",
+    "M",
+    " ",
+    "输",
+    "出",
+    "信",
+    "号",
+    "频",
+    "率",
+    " ",
+    "3",
+    "0",
+    "0",
+    "H",
+    "z",
+    "适用对象: AW55-50SN"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0028",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0611",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "步骤2",
+   "statement": "第二步：电流通过电磁阀线圈产生电磁力，推动阀内柱塞克服弹簧力，调整位于电磁阀前端鼻突内的控制滑阀位置（图5-17）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p79:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: AW55-50SN"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0029",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0611",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "步骤3",
+   "statement": "第三步：控制滑阀在各个作用力的平衡下改变位置，从而在液压上实现对油压的调节控制。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p79:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: AW55-50SN"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0030",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0606",
+   "predicate": "has_control_characteristic",
+   "object_id": null,
+   "value": "控制油压与输入电流成正比",
+   "statement": "电流改变时电磁阀产生的电磁力随之改变，滑阀通过移动找到新的平衡位置，控制油压大小与输入电流大小成正比；对图5-17 所示的 AW55-50SN 锁止线性电磁阀，增大输入电流会使柱塞阀向鼻突方向移动，推动控制滑阀到输出更大油压的位置，让更多 TCC 锁止油压被送往锁止控制阀和锁止中继阀，使变矩器锁止离合器开始锁止。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p79:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: AW55-50SN"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0031",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0606",
+   "predicate": "is_applied_in",
+   "object_id": null,
+   "value": "爱信 5 档和 6 档变速器、本田和丰田变速器",
+   "statement": "线性电磁阀在最新的自动变速器中应用越来越普遍，逐渐取代原来的 PWM 型电磁阀来控制油压；爱信在广受欢迎的 5 档和 6 档变速器中使用线性电磁阀控制变矩器锁止离合器的锁止与释放、对主油压进行电子压力控制（EPC）并控制每个离合器的油压；本田和丰田的变速器也成功应用了这种阀，但设计有诸多不同（图5-18）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p79:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0032",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0606",
+   "predicate": "has_installation_form",
+   "object_id": null,
+   "value": "本田：整合入铝制阀板螺栓外接壳体外部；爱信/丰田：鼻突插入阀体孔",
+   "statement": "安装形式上，许多本田线性电磁阀被整合进一个铝制阀板，并由螺栓外接在变速器壳体外部；而爱信和丰田的线性电磁阀则以其前端的鼻突部分插入阀体孔内。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p79:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0033",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0615",
+   "predicate": "has_design_trend",
+   "object_id": null,
+   "value": "电磁阀与控制滑阀小型化、滑阀材质钢改铝",
+   "statement": "随着自动变速器技术发展，电磁阀被设计得越来越小，原因是减轻重量、提供更多空间并降低制造成本；阀体中绝大多数控制滑阀也随之做得更小，材质由钢改为铝，主要目的是让滑阀更灵敏、能在更高的信号频率下有效运动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p80:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0034",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0615",
+   "predicate": "has_design_rule",
+   "object_id": null,
+   "value": "鼻突与内部滑阀采用相似材质",
+   "statement": "把电磁阀的鼻突部分与其内部滑阀用相似材质制造，能更好地控制在不同温度区间下的配合间隙，从而提供更快的响应速度和更稳定的油路控制。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p80:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0035",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0611",
+   "predicate": "has_inspection_point",
+   "object_id": null,
+   "value": "鼻突与线圈凸缘连接处、塑料连接头",
+   "statement": "对 AW55-50SN 的线性电磁阀，首先要检查鼻突与线圈部分的凸缘连接处以及电磁阀的塑料连接头，这两个位置最容易产生裂纹和断裂；很多破损是阀体在运输和操作过程中被损坏造成的（图5-19）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p81:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: AW55-50SN"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0036",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0611",
+   "predicate": "has_inspection_point",
+   "object_id": null,
+   "value": "鼻突与内部控制滑阀的配合间隙",
+   "statement": "线性电磁阀鼻突部分与内部控制滑阀之间的配合间隙至关重要，对保持正常密封性以维持油压有重要作用；有些情况下鼻突内部的磨损可直接用眼睛看到，有些电磁阀的设计允许拆下内部控制滑阀和弹簧以便更好地目测。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p81:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: AW55-50SN"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0037",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0616",
+   "predicate": "requires_marking_before_disassembly",
+   "object_id": null,
+   "value": "拆卸前测量并做标记",
+   "statement": "解体线性电磁阀时要注意记录其拆卸前的状态：有些线性电磁阀头部带有可旋转的调节器，是生产厂商在组装时用来设定特定油压值的，因此拆卸前进行测量并做标记是保证正确标定的必要步骤。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p81:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0038",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0621",
+   "predicate": "has_structure",
+   "object_id": null,
+   "value": "线性电磁阀调节器位于阀体上；电磁阀前有离合器控制阀，阀前有调节器",
+   "statement": "09G 等 AW6 变速器的线性电磁阀，其调节器不在电磁阀上而是在阀体上（图5-20）；线性电磁阀前面装有一个离合器控制阀，离合器控制阀的前面是电磁阀的调节器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p82:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 大众 09G 等 AW6（爱信 6 档）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0039",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0616",
+   "predicate": "adjusts",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0617",
+   "value": null,
+   "statement": "转动 09G 等变速器的电磁阀调节器，会改变调节器头部位置到阀板边缘的距离，从而改变离合器的充油和释放速度；一般转到 1 圈至 1 圈半时就能明显感到离合器状态的改变。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p82:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "调",
+    "节",
+    "器",
+    "转",
+    "动",
+    "约",
+    " ",
+    "1",
+    "~",
+    "1",
+    ".",
+    "5",
+    " ",
+    "圈",
+    "即",
+    "有",
+    "明",
+    "显",
+    "变",
+    "化",
+    "适用对象: 大众 09G 等 AW6（爱信 6 档）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0040",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0618",
+   "predicate": "has_test_point",
+   "object_id": null,
+   "value": "图5-21 A 处",
+   "statement": "在 09G 等爱信 6 档变速器中，真空测试法可简单有效地检测许多线性电磁阀问题：在图5-21 的 A 处测试可同时检出三处——电磁阀前端盖帽是否漏油、电磁阀管头内壁是否被阀芯磨损而泄压、阀孔内的离合器控制阀是否磨损阀孔内壁而泄压，这三处都是 AW6 线性电磁阀的常见失效处。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p82:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 大众 09G 等爱信 6 档（AW6）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0041",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0618",
+   "predicate": "has_test_point",
+   "object_id": null,
+   "value": "图5-21 B 处",
+   "statement": "在图5-21 的 B 处进行真空测试，可检出两类问题：离合器控制阀的阀孔磨损泄压，以及电磁阀调节器处的泄压；若 B 处真空值很低，会导致离合器控制阀运动速度过快，从而引起换档冲击。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p82:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 大众 09G 等爱信 6 档（AW6）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0042",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0618",
+   "predicate": "has_test_method",
+   "object_id": null,
+   "value": "利用线性电磁阀上的节流孔",
+   "statement": "真空测试除了用在阀体油路上，还可以利用线性电磁阀上的节流孔来检测电磁阀内部阀芯的磨损情况（图5-22）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p82:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0043",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0619",
+   "predicate": "has_symptom",
+   "object_id": null,
+   "value": "85℃以上降档冲击或升档空转打滑，尤其 3-2 和 2-3 换档",
+   "statement": "AW5 和 AW6 电磁阀都存在热车时性能不稳定的问题，原因是高温下电磁阀内的电枢、柱塞在电磁线圈的铜套内卡滞，而冷车时很难检测到；冷车换档感觉尚可接受，但 85℃ 以上时会引起降档冲击或升档空转打滑，尤其是 3-2 和 2-3 换档。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p82:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "温",
+    "度",
+    " ",
+    "8",
+    "5",
+    "℃",
+    " ",
+    "以",
+    "上",
+    "适用对象: AW5、AW6"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0044",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0620",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "加热至工作温度后推阀芯并晃动电磁阀",
+   "statement": "检测电磁阀内部卡滞或活动变慢的方法（图5-23）：将电磁阀加热到工作温度后取出，用一块抹布垫着防止烫伤手，用小的一字旋具插入电磁阀管头内把内部阀芯推离电枢并保持该位置，然后晃动电磁阀；若电枢来回移动灵活则说明电磁阀性能良好；若电枢运动不顺畅，即表明该电磁阀在工作温度下存在故障。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p82:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "电",
+    "磁",
+    "阀",
+    "须",
+    "加",
+    "热",
+    "至",
+    "工",
+    "作",
+    "温",
+    "度",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0100",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0601",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0622",
+   "predicate": "has_cleaning_method",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0001"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0101",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0603",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0601",
+   "predicate": "is_failure_mode_of",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0004"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0102",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0604",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0601",
+   "predicate": "is_failure_mode_of",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0005"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0103",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0601",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0607",
+   "predicate": "is_a",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0010"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0104",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0608",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0609",
+   "predicate": "uses_pwm_valve_to_control",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0011"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0105",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0609",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0610",
+   "predicate": "is_controlled_by",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0026"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0106",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0616",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0617",
+   "predicate": "adjusts",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05a:0039"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p77:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 77,
+   "printed_page_label": "69",
+   "section_id": "c05a",
+   "asset_id": "c05a-77-1",
+   "locator": "MD page:77 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持 PWM 阀热 ATF 冲洗残句、供油限压 60~90 lbf/in² 与过压“淹没”失效、图5-13/5-14 对应的单向球与电枢轴底座失效描述、线性电磁阀定义开头",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p78:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 78,
+   "printed_page_label": "70",
+   "section_id": "c05a",
+   "asset_id": "c05a-78-1",
+   "locator": "MD page:78 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持 PWM 与线性电磁阀运行原理差异、PWM 阀即电子压力调节阀、GM 4T60E 锁止油压控制三步（32Hz 信号）、占空比定义与 1.875ms 脉冲周期",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p78:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 78,
+   "printed_page_label": "70",
+   "section_id": "c05a",
+   "asset_id": "c05a-78-2",
+   "locator": "MD page:78 表5-1 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "observation_summary": "支持表5-1 八个维度上 PWM 与线性电磁阀的特点对比；第 3、5 行栏序按正文语义交叉确认",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p79:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 79,
+   "printed_page_label": "71",
+   "section_id": "c05a",
+   "asset_id": "c05a-79-1",
+   "locator": "MD page:79 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持占空比 100%/0% 对锁止油压的影响、TCC 按工况调节滑差率、AW55-50SN 线性阀 300Hz 信号三步工作过程、电流-油压正比关系、线性阀在爱信/本田/丰田变速器中的应用与两种安装形式",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p80:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 80,
+   "printed_page_label": "72",
+   "section_id": "c05a",
+   "asset_id": "c05a-80-1",
+   "locator": "MD page:80 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持电磁阀与控制滑阀小型化趋势、滑阀钢改铝的目的、鼻突与滑阀用相似材质控制温度配合间隙的设计规则",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p81:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 81,
+   "printed_page_label": "73",
+   "section_id": "c05a",
+   "asset_id": "c05a-81-1",
+   "locator": "MD page:81 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持 AW55-50SN 线性阀两处易裂部位、鼻突与滑阀配合间隙检查、解体前记录与标记调节器的要求",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p82:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 82,
+   "printed_page_label": "74",
+   "section_id": "c05a",
+   "asset_id": "c05a-82-1",
+   "locator": "MD page:82 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持 09G/AW6 调节器在阀体上的结构与 1~1.5 圈调整量、真空测试 A/B 两处检测内容、节流孔测阀芯磨损、AW5/AW6 热态卡滞症状（85℃以上）与加热晃动检测法",
+   "reader_model": "kimi-executor"
+  }
+ ],
+ "open_questions": [
+  "图5-13~图5-21 的图形内容均未目检（reader 无图像输入），仅登记图题文字；图5-15、5-16、5-17、5-19、5-20、5-21 的结构细节无从确认。",
+  "表5-1 第 3 行（油压控制依据）与第 5 行（内部运动方式）在 MD 文字层中的栏序与物理语义相反，已按正文描述交叉确认归类，未经页面图像核对。",
+  "p77 首句“利用热的 ATF 进行自动冲洗”是上一页（pdf 76）清洗方法列表的末尾残句，列表其余条目在上一章抽取范围。",
+  "图5-22、图5-23 的图题位于 pdf 83（下一章页范围），本页仅有正文引用，图题登记留给下一章。",
+  "派发消息给出 printed = pdf − 9，但 MD 页锚与页脚印码均为 pdf − 8（p77=69 … p82=74），本抽取按页锚与印码取值。"
+ ]
+}

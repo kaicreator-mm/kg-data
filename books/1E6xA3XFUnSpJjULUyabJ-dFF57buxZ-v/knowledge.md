@@ -876,3 +876,195 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p70:e3.  
 - **shown_in_figure**: 图 4-35 标出了铰刀、阀体夹具和压缩空气。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p70:e4.  
+- **has_cleaning_method**: PWM 电磁阀的清洗可采用加热后的 ATF 进行自动冲洗。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p77:e1.  
+- **has_limit**: PWM 电磁阀的供油在进入电磁阀之前必须先被限制在规定的油压之下，一般为 60~90 lbf/in²。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p77:e1.  
+- **loses_pressure_regulation_when**: 若供给油压过高，电磁阀的进油速度会超过泄油速度，阀相当于被油液“淹没”，从而失去对油压的调节作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p77:e1.  
+- **is_failure_mode_of**: 图5-13 所示的典型 PWM 电磁阀采用单向球设计，其常见机械失效之一是单向球被磨平。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p77:e1.  
+- **is_failure_mode_of**: 单向球设计的 PWM 电磁阀还可能因单向球的作用使底座被磨损或被撞击开裂。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p77:e1.  
+- **has_failure_mode**: 奥迪 01J CVT 使用的电磁阀（图5-14）也是脉宽调制型，其失效点除内部污染问题外，电枢轴底座磨损也是常见问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p77:e1.  
+- **has_definition**: 线性电磁阀指输入电流与输出调制油压呈正比或反比线性关系的电磁阀（图5-15），利用这一特性可用电流精确地控制输出油压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p77:e1.  
+- **has_working_principle**: PWM 电磁阀通常在较低频率下工作，依靠液压和机械系统对占空比循环产生的油压脉冲与流量脉冲取平均，使油压和流量的控制随占空比循环的变化而变化。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p78:e1.  
+- **has_working_principle**: 线性电磁阀一般在更高频率下工作，只由电磁部分对占空比循环产生的脉冲信号取平均，其内部控制滑阀则动态地平衡控制油压与流量速率，因此油压和流量很少随占空比变化，而是由电流大小直接控制。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p78:e1.  
+- **is_a**: 典型的 PWM 电磁阀在本质上属于一种电子压力调节阀（图5-16 所示）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p78:e1.  
+- **uses_pwm_valve_to_control**: 在 GM 4T60E 变速器中，图5-16 所示电磁阀将主油压转换为 PWM 油压信号，以此控制变矩器的锁止作用油压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p78:e1.  
+- **has_comparison**: 表5-1 对比维度“价格”：PWM 电磁阀价格更便宜，线性电磁阀价格更贵。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p78:e2.  
+- **has_comparison**: 表5-1 对比维度“工作频率”：PWM 电磁阀通常在较低的频率上工作，线性电磁阀通常在较高的频率上工作。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p78:e2.  
+- **has_comparison**: 表5-1 对比维度“油压控制依据”：线性电磁阀对油压的控制与电磁线圈中通过的电流呈线性关系；PWM 电磁阀对油压的控制由信号的占空比以及供给油压决定（前提是供给油压足够高）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p78:e2.  
+- **has_comparison**: 表5-1 对比维度“油压泄漏”：PWM 电磁阀在控制范围内总是会有一些油压泄漏，线性电磁阀的油压泄漏更少。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p78:e2.  
+- **has_comparison**: 表5-1 对比维度“内部运动方式”：线性电磁阀由一个控制滑阀在平衡压力作用下于很小的工作范围内来回移动；PWM 电磁阀的单向锁球在每个工作循环中于两个位置之间来回运动。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p78:e2.  
+- **has_comparison**: 表5-1 对比维度“控制油压对频率的敏感性”：PWM 电磁阀的控制油压会随信号频率变化而有一定变化，且其供给油压对输出控制油压影响很大；线性电磁阀的内部控制滑阀不对电信号取平均、只对压力进行平衡，因此控制油压不随信号频率变化。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p78:e2.  
+- **has_comparison**: 表5-1 对比维度“通过流量”：PWM 电磁阀通过的液体流量较低，线性电磁阀通过的液体流量较高。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p78:e2.  
+- **has_comparison**: 表5-1 对比维度“流量速度”：PWM 电磁阀的流量速度受信号占空比影响，线性电磁阀的流量速度不受信号占空比影响。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p78:e2.  
+- **has_step**: GM 4T60E 用 PWM 电磁阀控制变矩器锁止油压的第一步：由变速器控制电脑（TCM）以 32Hz 频率向该电磁阀发送开关信号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p78:e1.  
+- **has_step**: 第二步：开关信号通过电磁阀的电磁线圈改变电流，以此控制作用在单向锁球上电磁力的大小。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p78:e1.  
+- **has_step**: 第三步：单向锁球位置的改变控制 PWM 电磁阀供油的泄漏量，进而控制由此产生的、通向锁止阀的输出油压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p78:e1.  
+- **has_definition**: 占空比指电磁阀开信号所占时间对整个脉冲宽度时间的比率，可在 0% 到 100% 之间变化；在 GM 4T60E 的例子中一个脉冲周期为 1.875ms，该比率控制通过电磁阀的泄油量以及油压的改变。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p78:e1.  
+- **has_effect**: 占空比越大，电磁阀的泄漏量越大，被调制后的油压越低；占空比为 100% 时电磁阀在一个脉冲周期内完全处于充电状态，PWM 油压达到最小值，变矩器锁止油压也随之最小。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p79:e1.  
+- **has_effect**: 占空比为 0%（电磁阀未通电）时，流过电磁阀的供油量最大，作用在锁止调压阀上的油压最大，从而使变矩器达到最大的锁止油压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p79:e1.  
+- **is_controlled_by**: 电磁阀占空比在电脑不间断的指令下于一定范围内变化，使变矩器锁止离合器能根据车速、所在档位、节气门开度等参数进行锁止与不锁止，并对锁止滑差率进行控制和调节。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p79:e1.  
+- **has_step**: AW55-50SN 锁止线性电磁阀的工作过程第一步：由变速器电控单元（TCM）以 300Hz 频率向该阀发送信号，信号的占空比是可变化的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p79:e1.  
+- **has_step**: 第二步：电流通过电磁阀线圈产生电磁力，推动阀内柱塞克服弹簧力，调整位于电磁阀前端鼻突内的控制滑阀位置（图5-17）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p79:e1.  
+- **has_step**: 第三步：控制滑阀在各个作用力的平衡下改变位置，从而在液压上实现对油压的调节控制。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p79:e1.  
+- **has_control_characteristic**: 电流改变时电磁阀产生的电磁力随之改变，滑阀通过移动找到新的平衡位置，控制油压大小与输入电流大小成正比；对图5-17 所示的 AW55-50SN 锁止线性电磁阀，增大输入电流会使柱塞阀向鼻突方向移动，推动控制滑阀到输出更大油压的位置，让更多 TCC 锁止油压被送往锁止控制阀和锁止中继阀，使变矩器锁止离合器开始锁止。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p79:e1.  
+- **is_applied_in**: 线性电磁阀在最新的自动变速器中应用越来越普遍，逐渐取代原来的 PWM 型电磁阀来控制油压；爱信在广受欢迎的 5 档和 6 档变速器中使用线性电磁阀控制变矩器锁止离合器的锁止与释放、对主油压进行电子压力控制（EPC）并控制每个离合器的油压；本田和丰田的变速器也成功应用了这种阀，但设计有诸多不同（图5-18）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p79:e1.  
+- **has_installation_form**: 安装形式上，许多本田线性电磁阀被整合进一个铝制阀板，并由螺栓外接在变速器壳体外部；而爱信和丰田的线性电磁阀则以其前端的鼻突部分插入阀体孔内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p79:e1.  
+- **has_design_trend**: 随着自动变速器技术发展，电磁阀被设计得越来越小，原因是减轻重量、提供更多空间并降低制造成本；阀体中绝大多数控制滑阀也随之做得更小，材质由钢改为铝，主要目的是让滑阀更灵敏、能在更高的信号频率下有效运动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p80:e1.  
+- **has_design_rule**: 把电磁阀的鼻突部分与其内部滑阀用相似材质制造，能更好地控制在不同温度区间下的配合间隙，从而提供更快的响应速度和更稳定的油路控制。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p80:e1.  
+- **has_inspection_point**: 对 AW55-50SN 的线性电磁阀，首先要检查鼻突与线圈部分的凸缘连接处以及电磁阀的塑料连接头，这两个位置最容易产生裂纹和断裂；很多破损是阀体在运输和操作过程中被损坏造成的（图5-19）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p81:e1.  
+- **has_inspection_point**: 线性电磁阀鼻突部分与内部控制滑阀之间的配合间隙至关重要，对保持正常密封性以维持油压有重要作用；有些情况下鼻突内部的磨损可直接用眼睛看到，有些电磁阀的设计允许拆下内部控制滑阀和弹簧以便更好地目测。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p81:e1.  
+- **requires_marking_before_disassembly**: 解体线性电磁阀时要注意记录其拆卸前的状态：有些线性电磁阀头部带有可旋转的调节器，是生产厂商在组装时用来设定特定油压值的，因此拆卸前进行测量并做标记是保证正确标定的必要步骤。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p81:e1.  
+- **has_structure**: 09G 等 AW6 变速器的线性电磁阀，其调节器不在电磁阀上而是在阀体上（图5-20）；线性电磁阀前面装有一个离合器控制阀，离合器控制阀的前面是电磁阀的调节器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p82:e1.  
+- **adjusts**: 转动 09G 等变速器的电磁阀调节器，会改变调节器头部位置到阀板边缘的距离，从而改变离合器的充油和释放速度；一般转到 1 圈至 1 圈半时就能明显感到离合器状态的改变。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p82:e1.  
+- **has_test_point**: 在 09G 等爱信 6 档变速器中，真空测试法可简单有效地检测许多线性电磁阀问题：在图5-21 的 A 处测试可同时检出三处——电磁阀前端盖帽是否漏油、电磁阀管头内壁是否被阀芯磨损而泄压、阀孔内的离合器控制阀是否磨损阀孔内壁而泄压，这三处都是 AW6 线性电磁阀的常见失效处。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p82:e1.  
+- **has_test_point**: 在图5-21 的 B 处进行真空测试，可检出两类问题：离合器控制阀的阀孔磨损泄压，以及电磁阀调节器处的泄压；若 B 处真空值很低，会导致离合器控制阀运动速度过快，从而引起换档冲击。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p82:e1.  
+- **has_test_method**: 真空测试除了用在阀体油路上，还可以利用线性电磁阀上的节流孔来检测电磁阀内部阀芯的磨损情况（图5-22）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p82:e1.  
+- **has_symptom**: AW5 和 AW6 电磁阀都存在热车时性能不稳定的问题，原因是高温下电磁阀内的电枢、柱塞在电磁线圈的铜套内卡滞，而冷车时很难检测到；冷车换档感觉尚可接受，但 85℃ 以上时会引起降档冲击或升档空转打滑，尤其是 3-2 和 2-3 换档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p82:e1.  
+- **has_step**: 检测电磁阀内部卡滞或活动变慢的方法（图5-23）：将电磁阀加热到工作温度后取出，用一块抹布垫着防止烫伤手，用小的一字旋具插入电磁阀管头内把内部阀芯推离电枢并保持该位置，然后晃动电磁阀；若电枢来回移动灵活则说明电磁阀性能良好；若电枢运动不顺畅，即表明该电磁阀在工作温度下存在故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p82:e1.  
+- **has_value**: 通用6档变速器使用VFS电磁阀（Variable Force Solenoid），其特点是输出油压可变，随控制电流的大小而变化。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p83:e1.  
+- **has_value**: 与PWM电磁阀相比，VFS电磁阀的工作频率很高，为600～900Hz。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p83:e1.  
+- **has_value**: 爱信线性电磁阀的工作频率大约只有300Hz，书中以此对比说明VFS电磁阀频率更高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p83:e1.  
+- **has_variant**: 通用6档VFS电磁阀分为常开型和常闭型两种，常闭型为其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p83:e2.  
+- **has_variant**: 通用6档VFS电磁阀分为常开型和常闭型两种，常开型为其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p83:e2.  
+- **has_structure**: 常闭型电磁阀中，AFL供油从电磁阀前端进入并顶开前面的闭合口；不通电时其大部分油压会从泄油孔漏走。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p83:e2.  
+- **has_working_principle**: 常闭型电磁阀通电时，线圈产生的电磁力推动前端阀芯，封闭通往泄油口的通道，使电磁阀内的油压都流向输出端，作用到各离合器的调压阀上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p83:e2.  
+- **has_value**: 常闭型电磁阀通过改变前端阀芯的位置来调节其输出油压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p83:e2.  
+- **has_structure**: 常开型电磁阀的电枢轴上有一个弹簧；不通电时前端阀芯总是堵住通往泄油口的通道，使电磁阀输出油压一直处于高位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p83:e2.  
+- **has_working_principle**: 常开型电磁阀通电后阀芯向后退，才打开通往泄油口的通道，因此常开型电磁阀只有在通电时输出油压才会降低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p83:e2.  
+- **has_working_principle**: VFS电磁阀的原理是把前端阀芯用作可变节流器：电磁阀输出油压作用在该前端阀芯上，用来平衡阀芯另一端电枢轴的推力和弹簧的推力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p83:e3.  
+- **has_failure_mode**: 拆开后的6T40常闭/常开电磁阀内部零件显示，污染物和磨损是这类电磁阀主要的失效原因。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p83:e3.  
+- **has_limit**: 这类电磁阀若不拆开，仅用ATF从外部冲洗无法洗到电磁阀内部，只能冲洗到电磁阀的前端部分。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p83:e3.  
+- **has_value**: ZF6HP系列阀体以及福特6R60、6R80阀体（均来自ZF公司）所用电磁阀的电信号频率更高，为900～1200Hz，属于相当高的频率信号，对电磁阀测试的要求也更高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p85:e1.  
+- **has_value**: 宝马ZF6HP电磁阀、福特6R60/6HP26电磁阀和福特6R80电磁阀属于同一系列，物理上都可以插入不同的阀体，但它们内部设计的流量值不同，因此实际维修中不能互相替换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p85:e1.  
+- **has_value**: 三种ZF6HP系列电磁阀在测试仪上显示的检测曲线形状大致相同，但在某些区域有明显区别，这是各电磁阀内部流量值不同造成的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p85:e2.  
+- **compensates**: 电磁阀的流量值记录在变速器电控单元的程序里；该程序只对很窄的一段流量速率范围做适量调整与补偿，一旦超出这个范围就无法调节，于是会出现各种换档故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p85:e2.  
+- **has_limit**: 测量高频率电磁阀时要注意其有效占空比范围很窄；如果测量所用的占空比超出有效范围，这种测量就是无效的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p85:e3.  
+- **has_value**: 随着控制频率升高，占空比的有效控制区间会变窄。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p85:e3.  
+- **has_value**: 高频控制（800～1200Hz）时，电磁阀的有效占空比一般落在28%～40%区间。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p85:e3.  
+- **has_value**: 低频控制的电磁阀频率大概在250～600Hz时，其有效占空比范围大很多，为20%～65%。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p85:e3, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p86:e1.  
+- **has_consequence**: 在不正确的频率和占空比情况下测量电磁阀线圈会导致线圈饱和，表现为电枢轴运动过慢、电磁阀过热以及油压曲线不正确。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p86:e1.  
+- **has_failure_mode**: 宝马ZF6HP19/26电磁阀内部零件显示，污染物和磨损依然是其主要失效原因；常规ATF冲洗无法洗净其内部污染物，只有将其彻底打开才能彻底清洗干净。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p86:e2.  
+- **has_limit**: 对宝马ZF6HP19/26电磁阀重新压合非常关键，微小的差别就会对其控制线性行程产生很大影响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p86:e2.  
+- **has_value**: 电磁阀的供油是维修中的关键因素：如果电磁阀得到的油压本身不正常，它调节出来的油压也不可能正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p86:e3.  
+- **has_value**: 较新款变速器上更换电磁阀消除故障的成功率较高，但随着该款变速器年份增多，这种成功率逐渐降低（有时刚换新电磁阀能跑一段时间，之后问题复发）；书中指出其根源在于维修者未对阀体与电磁阀做全面检查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p86:e3.  
+- **has_structure**: 开关电磁阀内的一个常见结构是：单向锁球在弹簧作用下顶在电磁阀底座上实现油压密封；当油压进入电磁阀时会把单向球顶开，但正常情况下单向球被顶开的程度在一定范围内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p86:e4.  
+- **has_failure_mode**: 如果进入的油压过大，单向球与油压的受力面积过大，所受油压作用力会大于弹簧力，单向球就回不到原位；这时进入电磁阀的油多于流出的油，即电磁阀被淹，其调节性能就不再正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p87:e1.  
+- **has_note**: 电磁阀被淹时会让人怀疑是电磁阀本身有问题，但实际上是它的供油出了问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p87:e1.  
+- **has_value**: 09G变速器维修早期一般更换电磁阀就能解决大多数问题；后来原厂改进了电磁阀，新款小壳电磁阀比老款大壳电磁阀耐用很多，但维修中发现仅更换电磁阀也不总能解决问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p87:e2.  
+- **has_structure**: 09G的N90、N92、N93电磁阀中，线圈控制鼻突内的控制滑阀；电磁阀供油进入线性电磁阀后，经鼻突另一侧的小节流孔流出鼻突外，然后又流进滑阀的中部。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p87:e2.  
+- **has_working_principle**: 09G线性电磁阀滑阀中部的油压有两个出口：一个经阀芯的控制流出电磁阀、通向离合器，形成离合器控制油压；另一个通往泄油孔，滑阀的位置控制着有多少油从泄油孔流出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p87:e2.  
+- **has_limit**: 除电磁阀线圈对阀芯的控制影响通向离合器的控制油压外，电磁阀供油本身也直接影响电磁阀的输出油压；因此油压在进入电磁阀之前必须被限定在一个固定数值上，而不是随主油压一起上下波动，这个功能由阀体内的电磁阀调压阀完成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p87:e3.  
+- **has_alias**: 在通用系列变速器中，电磁阀调压阀使用另一个名字AFL阀；其中A代表Actuator，在通用系统里Actuator指的就是电磁阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p87:e3.  
+- **has_failure_mode**: 以通用的6档变速器6T40为例，电磁阀调压阀（即AFL阀）正是最早出现的阀体失效点之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p87:e3.  
+- **has_working_principle**: 6T40的AFL阀一端受弹簧作用力，另一端受系统主油压的平衡力；主油压进入后推动AFL阀向弹簧方向运动，以此控制AFL油压的输出量。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p87:e4.  
+- **has_working_principle**: 当系统油压升高时，AFL阀被更多地推向右，系统油压的进口随之变小，输出的AFL油压也就越小，这样使AFL油压不随主油压的变化而变化。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p87:e4.  
+- **has_source**: 也就是说，电磁阀的供油取自系统主油压，并在主油压基础上经AFL阀再作调节与限压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p87:e4.  
+- **has_failure_mode**: 实际情况是，变速器里程数达到一定数值后，AFL阀孔会在图5-34所示的部位出现严重磨损，而滑阀本身也许并没有多少磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p87:e5.  
+- **has_failure_mode**: 如果图5-34中阀芯中部位置的阀孔磨损，主油压会有一部分从泄油孔漏走，输出的AFL油压就会偏低，从而影响电磁阀的输出油压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p87:e5, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p88:e1.  
+- **has_failure_mode**: 相反的情形是图5-34左侧阀孔部位磨损：此时从左端进入的主油压会直接穿过磨损处进入AFL油路，导致AFL油压过高，最终把电磁阀淹没。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p88:e1.  
+- **has_limit**: 6T40的AFL油压一旦低于48psi，电磁阀输出油压就会过低，进而导致起动档位错误。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p88:e1.  
+- **has_limit**: 在6T40中，当AFL油压高于115psi时，会造成3档遗失。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p88:e1.  
+- **has_value**: 按设计规范要求，该处AFL油压的上限为110psi，不应超过。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p88:e1.  
+- **has_step**: 图5-35标出了6T40里AFL阀所在的位置；油路板上对应的红色区域，就是用真空测试法检测该阀孔的测试点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p88:e2.  
+- **has_step**: 检查油路板时须仔细查看阀孔内部状况；只看阀芯表面、或晃动阀体看阀芯能否自由活动，这些做法都无法说明该处油路是否存在问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p88:e2.  
+- **has_value**: 宝马6HP19/26阀体中，经电磁阀调节的油压会影响到锁止油路和润滑油路；6HP系列阀体的润滑油路还控制着各离合器中的平衡活塞油路，因此会影响到各档位的换档品质。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p88:e3.  
+- **has_step**: 追查此类故障根源的顺序是：从最末端的离合器活塞入手，倒序追到润滑控制油路，再追到更上游的电磁阀及其供油油路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p88:e3.  
+- **has_failure_mode**: 维修实践证明，6HP系列阀体中的电磁阀调压阀是其常见磨损点之一，是此类阀体必须检测的位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p88:e4.  
+- **has_step**: 针对实际磨损情况的修复方案：对磨损的阀孔进行铰孔后安装配套的改良阀，并同时更换此滑阀后面端塞的密封圈。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p88:e4.  
+- **has_value**: 该处密封圈使用时间长了以后会变形，无法密封两侧的油路；更换此处密封圈可以有效防止两侧油路相互交叉渗漏，避免今后一些疑难杂症的出现。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p88:e4.  
+- **has_value**: 大众01M/01N阀体中也有电磁阀调压阀；维修这款变速器时大多数维修人员会更换一些电磁阀，却很少人注意阀体中的这个小阀，其实这个阀很重要。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p88:e5.  

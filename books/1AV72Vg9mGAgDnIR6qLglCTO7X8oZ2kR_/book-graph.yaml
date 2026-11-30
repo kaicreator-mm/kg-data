@@ -1,7 +1,7 @@
 book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
 schema_version: 1.0.0
 ontology_version: automotive-books-kg-ontology-1.0
-graph_revision: 5
+graph_revision: 6
 source:
   drive_file_id: 1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
   title: 新款本田车系维修案例精选（第2版）
@@ -1933,60 +1933,176 @@ entities:
   kind: Document
   applicability: 本田 PGM-FI 系统
 - id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0501
+  label: 案例1：火花塞引起的发动机发抖故障
+  kind: Case
+  applicability: 2006年款广州本田飞度1.5L轿车
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0502
+  label: 案例2：飞度发动机无法起动
+  kind: Case
+  applicability: 广州本田飞度1.5L轿车，L15A1发动机
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0503
+  label: 案例3：1缸点火线圈插头引起的故障
+  kind: Case
+  applicability: 2006年款广州本田飞度1.3L轿车
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0504
+  label: 案例4：飞度无法起动故障
+  kind: Case
+  applicability: 2004年款三厢飞度
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0505
+  label: 副厂火花塞
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0506
+  label: 副厂空气滤清器
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0507
+  label: 气缸垫
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0508
+  label: 气门座圈
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0509
+  label: 第3缸活塞环
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0510
+  label: 1号点火线圈
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0511
+  label: 1号点火线圈插头
+  kind: Connector
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0512
+  label: 第2缸前、后点火线圈
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0513
+  label: 驾驶人侧熔丝盒14号熔丝（前点火线圈熔丝）
+  kind: Fuse
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0514
+  label: 曲轴位置传感器
+  kind: Sensor
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0515
+  label: HDS诊断仪
+  kind: Tool
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0516
+  label: i-DSI智能型独立双点火系统
+  kind: System
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0601
   label: 案例 上一案例末段：曲轴触发轮损坏导致无法起动
   kind: Case
   applicability: 车型信息在本页范围之外
-- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0502
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0602
   label: 案例 5：发动机怠速发抖
   kind: Case
   applicability: 2008 年款广州本田飞度 1.3L，行驶 3.5 万 km
-- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0503
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0603
   label: 案例 6：发动机加速无力
   kind: Case
   applicability: 2008 年款广州本田飞度 1.5L
-- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0504
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0604
   label: 案例 7：车身发抖
   kind: Case
   applicability: 2006 年款广州本田飞度 1.3L，行驶 6 万 km
-- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0505
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0605
   label: 案例 8：燃油泵烧毁
   kind: Case
   applicability: 2008 年款广州本田飞度 1.5L，行驶 4.6 万 km
-- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0506
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0606
   label: 案例 9：发动机喷油器故障
   kind: Case
   applicability: 2008 年款广州本田飞度 1.5L
-- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0507
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0607
   label: 案例 10：发动机燃油系统故障
   kind: Case
   applicability: 2006 年款广州本田飞度 1.5L，自动变速器
-- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0508
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0608
   label: 案例 11：发动机怠速不稳
   kind: Case
   applicability: 2008 年款广州本田飞度，L15A7 发动机，行驶 4.9 万 km
-- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0509
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0609
   label: 案例 12：蓄电池接线柱氧化
   kind: Case
   applicability: 2014 年款广州本田飞度 1.5L
-- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0510
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0610
   label: 案例 13：发动机加速无力
   kind: Case
   applicability: 2011 年款广州本田飞度 1.5L
-- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0511
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0611
   label: 案例 14：发动机急加速时发抖
   kind: Case
   applicability: 2011 年款广州本田飞度 1.5L
-- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0512
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0612
   label: 案例 二-1：气门摇臂弹簧异响
   kind: Case
   applicability: 2011 年款广州本田飞度 1.5L
-- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0513
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0613
   label: 蓄电池接线柱氧化处理（图2-1、图2-2）
   kind: Method
   applicability: ''
-- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0514
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0614
   label: 气门摇臂弹簧异响的拆装图（图2-12、图2-13）
   kind: Document
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0701
+  label: 案例 二-1续：气门摇臂弹簧异响（复装、清洁与试车）
+  kind: Case
+  applicability: 2011 年款广州本田飞度 1.5L
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0702
+  label: 案例 二-2：发动机润滑油中有水故障
+  kind: Case
+  applicability: 2008 年款广州本田飞度 1.5L
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0703
+  label: 案例 第二节一：飞度冷车前进档不工作
+  kind: Case
+  applicability: 2006 年款广州本田飞度 1.5L（CVT）
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0704
+  label: 案例 第二节二：变速器出现异响
+  kind: Case
+  applicability: 2008 年款广州本田飞度 1.5L（手动档）
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0705
+  label: 案例 第二节三：变速器起步离合器磨损导致挂入 D 位和倒档熄火
+  kind: Case
+  applicability: 2004 年款广州本田飞度 1.5L
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0706
+  label: 案例 第二节四：自动变速器故障引起发动机自动熄火
+  kind: Case
+  applicability: 2008 年款广州本田飞度 1.5L，行驶 6.2 万 km
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0707
+  label: 案例 第二节五：加速时自动变速器严重冲击
+  kind: Case
+  applicability: 2011 年款广州本田飞度 1.5L
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0708
+  label: 发动机气缸垫
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0709
+  label: DTC34-1（P1885）主动带轮转速传感器故障
+  kind: FaultCode
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0710
+  label: 起步离合器（起动离合器）
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0711
+  label: 变速器阀体
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0712
+  label: 制动不灵：行驶中迅速踩下制动踏板时汽车不能立即减速或停车，制动减速度小、制动距离过长
+  kind: Symptom
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0713
+  label: 制动跑偏：行驶制动时行驶方向偏移；紧急制动时方向偏移或车辆甩尾
+  kind: Symptom
   applicability: ''
 claims:
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01:0001
@@ -16808,8 +16924,601 @@ claims:
   - '适用对象: 新款本田车系'
   counterexamples: ''
   unknowns: ''
-- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0001
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0001
   subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0501
+  predicate: has_symptom
+  object_id: null
+  value: 无负荷怠速正常，加速时发动机发抖
+  statement: 案例1：2006年款广州本田飞度1.5L轿车，发动机在无负荷怠速下运转正常，但一加速就出现发抖。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p35:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006年款广州本田飞度1.5L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0002
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0501
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 空档确认故障，故障码正常
+  statement: 案例1第1至3步：变速器置空档起动发动机，把加速踏板踩到底确认明显发抖；按现象推测可能与传感器或其控制线路、点火性能下降、燃油系统工作不良有关（书中用“可能”列举，未下定论）；读取故障码显示正常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p35:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006年款广州本田飞度1.5L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0003
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0501
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 清理点火线圈污垢后仍抖，点火正时无异常
+  statement: 案例1第4至5步：拆点火线圈时发现较多污垢，清理后急加速检查发动机依旧抖动；检查点火正时未见异常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p35:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006年款广州本田飞度1.5L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0004
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0501
+  predicate: has_finding
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0505
+  value: null
+  statement: 案例1检查中发现车上装的火花塞不是原厂件；据车主反映在修理厂保养时换用了副厂空气滤清器和火花塞。书中维修小结把加速发抖、点火性能下降归因于使用了副厂件。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p35:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006年款广州本田飞度1.5L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0005
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0501
+  predicate: has_outcome
+  object_id: null
+  value: 换4个原厂火花塞与原厂空气滤清器后故障排除
+  statement: 案例1处理结果：更换4个气缸的原厂火花塞和原厂空气滤清器后，急加速检查正常，路试感觉加速性能明显提高，故障排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p35:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006年款广州本田飞度1.5L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0006
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0501
+  predicate: has_note
+  object_id: null
+  value: 发动机保养应使用原厂配件
+  statement: 案例1维修小结：做发动机保养时一定要用广州本田原厂配件，本车正是因保养中换用副厂件才出现加速发抖和点火性能下降。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p35:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006年款广州本田飞度1.5L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0007
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0502
+  predicate: has_symptom
+  object_id: null
+  value: 发动机突然熄火后再无法起动
+  statement: 案例2：广州本田飞度1.5L轿车，装L15A1发动机，已行驶3万km，发动机突然熄火之后再也起动不了。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p35:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 广州本田飞度1.5L轿车，L15A1发动机'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0008
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0502
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 冷却液严重不足
+  statement: 案例2第1步：先做常规检查，发现散热器内冷却液严重不足。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p35:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 广州本田飞度1.5L轿车，L15A1发动机'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0009
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0502
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 补水后加水口喷出冷却液，提示气缸垫可能损坏
+  statement: 案例2第2步：补加冷却液后再起动，散热器加水口处有冷却液喷出，发动机仍无法起动；书中据此提出气缸垫可能已损坏（保留“可能”的限定）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p35:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 广州本田飞度1.5L轿车，L15A1发动机'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0010
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0502
+  predicate: has_finding
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0507
+  value: null
+  statement: 案例2第3步：拆下气缸盖检查，确认气缸垫已经裂损；换上新气缸垫装复发动机后，打开点火开关做起动检查。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p36:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 广州本田飞度1.5L轿车，L15A1发动机'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0011
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0502
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 换气垫后怠速不稳，挂D位很快熄火，故障码正常
+  statement: 案例2第4步：换垫起动后怠速不稳，变速杆挂入D位时怠速更不稳且发动机很快熄火；用HDS读取故障码为正常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p36:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 广州本田飞度1.5L轿车，L15A1发动机'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0012
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0502
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 怠速数据流MAP 40kPa、ST 0.88、喷油时间3.1ms，书中判断混合气过浓
+  statement: 案例2第5步：在P位重新起动并暖机后，关闭空调与全部用电设备，怠速下读到MAP约40kPa、短期燃油调整ST约0.88、喷油时间约3.1ms；书中据此判断MAP与喷油时间均偏高、进气管真空度有下降趋势，认为可燃混合气过浓从而引起怠速不稳。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p36:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - P
+  - 位
+  - 怠
+  - 速
+  - 、
+  - 暖
+  - 机
+  - 后
+  - 、
+  - 空
+  - 调
+  - 及
+  - 用
+  - 电
+  - 设
+  - 备
+  - 关
+  - 闭
+  - '适用对象: 广州本田飞度1.5L轿车，L15A1发动机'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0013
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0502
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 挂D位后MAP升至70kPa、喷油十几毫秒后熄火
+  statement: 案例2第6步：变速杆挂入D位后怠速愈发不稳，MAP升到约70kPa、喷油时间达十几毫秒，发动机维持不久即熄火；书中认为MAP与喷油时间已出现异常数值。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p36:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 变
+  - 速
+  - 杆
+  - 挂
+  - D
+  - 位
+  - '适用对象: 广州本田飞度1.5L轿车，L15A1发动机'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0014
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0502
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 进气系统检查无漏气
+  statement: 案例2第7步：认真检查发动机进气系统，没有发现漏气；随后用HDS的行车记录仪对发动机做动态检查。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p36:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 广州本田飞度1.5L轿车，L15A1发动机'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0015
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0502
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 起动波形：怠速真空度无法形成，轻踩踏板时MAP尖峰71kPa对应喷油8.56ms
+  statement: 案例2第8步：采集起动过程曲线，不踩加速踏板怠速时发动机无法起动的波形显示进气管真空度形成不了、喷油过多、混合气浓到燃烧上限而点不着；踩下踏板后进气量增加、混合气变稀且节气门在中等负荷以上，发动机才勉强起动。起动后轻点加速踏板、节气门位置传感器TP约0.71V时，MAP出现小尖峰，时间轴上对应MAP约71kPa（书中注：气缸窜气已相当严重）、喷油时间约8.56ms，该瞬间发动机工作极不稳定。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p36:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - H
+  - D
+  - S
+  - 行
+  - 车
+  - 记
+  - 录
+  - 仪
+  - 采
+  - 集
+  - 起
+  - 动
+  - 过
+  - 程
+  - 曲
+  - 线
+  - '适用对象: 广州本田飞度1.5L轿车，L15A1发动机'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0016
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0502
+  predicate: has_finding
+  object_id: null
+  value: 书中断定缺水高温引起气缸垫裂损、缸盖变形等连锁损坏
+  statement: 案例2第9至10步：书中由综合曲线分析判断怠速真空度无法形成而进气系统又不漏气，很可能是燃烧室密封不良；轻踩踏板时的尖峰波形很可能由气缸窜气引起；结合用户“一直开到熄火才停”的陈述，书中断定故障根源是冷却液缺失后发动机高温，引发气缸垫裂损、缸盖变形、散热器开锅乃至气门、活塞等部件的连锁损坏（书中对窜气波形与密封不良均保留“很可能”的表述）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p36:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 广州本田飞度1.5L轿车，L15A1发动机'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0017
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0502
+  predicate: has_finding
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0508
+  value: null
+  statement: 案例2第11步（部分）：解体后拆下气门检查，气门工作面只有一小部分与气门座圈接触，座圈已经变形。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p36:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 广州本田飞度1.5L轿车，L15A1发动机'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0018
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0502
+  predicate: has_finding
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0509
+  value: null
+  statement: 案例2第11步（部分）：抽出活塞检查发现第3缸活塞环已经卡死，活塞也有轻微拉伤；书中指出这些机械损伤是缺少冷却液仍继续高温行驶造成的。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p36:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 广州本田飞度1.5L轿车，L15A1发动机'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0019
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0502
+  predicate: has_outcome
+  object_id: null
+  value: 铰削座圈、研磨气门、更换活塞环后起动顺畅，数据流正常
+  statement: 案例2第12步（处理结果）：重新铰削气门座圈并研磨气门，气缸与活塞损伤较轻故用细砂纸打磨后更换活塞环；装复后发动机起动顺畅，再用HDS行车记录仪采集各传感器综合参数一切正常，起动平顺、怠速工况正常，故障彻底排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p36:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 广州本田飞度1.5L轿车，L15A1发动机'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0020
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0503
+  predicate: has_symptom
+  object_id: null
+  value: 冷车着车怠速不稳，热车后依旧
+  statement: 案例3：2006年款广州本田飞度1.3L轿车，行驶11万km后出现早上着车时怠速不稳，热车之后故障依然存在。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p36:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006年款广州本田飞度1.3L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0021
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0503
+  predicate: has_diagnosis_step
+  object_id: null
+  value: HDS数据流显示1号点火线圈缺火
+  statement: 案例3第1步：用HDS检查发动机动态数据流，发现存在1号点火线圈缺火的故障。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p37:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006年款广州本田飞度1.3L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0022
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0503
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 替换法互换两缸点火线圈故障依旧，排除线圈本体
+  statement: 案例3第2步：该车型采用双点火线圈，把两个气缸的点火线圈互换替换后起动发动机，故障照旧，书中据此说明点火线圈本身没有故障。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p37:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006年款广州本田飞度1.3L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0023
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0503
+  predicate: has_finding
+  object_id: null
+  value: 1缸火花塞有油迹
+  statement: 案例3第3步：拆下1号点火线圈对应的火花塞检查，发现火花塞上留有油迹，书中说明该缸点火技术状况不良。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p37:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006年款广州本田飞度1.3L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0024
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0503
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 插头无松动但接线侧试灯不亮，无供电
+  statement: 案例3第4步：检查1号点火线圈插头未见松动；用试灯测插头接线侧试灯不亮，说明插头处电源没有供电。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p37:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006年款广州本田飞度1.3L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0025
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0503
+  predicate: has_finding
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0511
+  value: null
+  statement: 案例3第5步（判定）：拨开线束插头直接测1号点火线圈电源导线，试灯亮，说明故障在插头本身。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p37:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006年款广州本田飞度1.3L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0026
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0503
+  predicate: has_outcome
+  object_id: null
+  value: 剪插头换用旧线束插头包扎后，怠速650r/min不再发抖
+  statement: 案例3处理结果：因该插头与点火系统线束一体、整换线束成本太高而车主不愿更换，遂剪下原插头，从旧线束上取一个插头替换并用胶布包扎；起动后怠速为650r/min（关闭其他用电设备），怠速不再发抖，故障排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p37:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 怠
+  - 速
+  - 测
+  - 量
+  - 时
+  - 关
+  - 闭
+  - 其
+  - 他
+  - 用
+  - 电
+  - 设
+  - 备
+  - '适用对象: 2006年款广州本田飞度1.3L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0027
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0504
+  predicate: has_symptom
+  object_id: null
+  value: 行驶中发动机忽然熄火，无法再起动
+  statement: 案例4：2004年款三厢飞度，行驶1万多km，在行驶途中发动机忽然熄火，之后无法再起动。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p37:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2004年款三厢飞度'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0028
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0504
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 起动机有力但发动机不起动
+  statement: 案例4第1步：打开点火开关各指示灯正常；转动点火开关起动时起动机转动有力、转速足够，但发动机不起动。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p37:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2004年款三厢飞度'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0029
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0504
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 燃油泵有声、进油管有油泵出，初步证明油路正常
+  statement: 案例4第2步：打开燃油箱盖后开点火开关2s听燃油泵，能听到泵起动的嘶嘶声；打开发动机舱拔开燃油进油管有燃油泵出，书中据此初步证明油路正常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p37:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2004年款三厢飞度'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0030
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0504
+  predicate: has_finding
+  object_id: null
+  value: 火花塞湿汽油、搭铁试火无跳火，判定点火系统故障
+  statement: 案例4第3步：该车点火为本田i-DSI（智能型独立双点火），每缸有前后两个点火线圈与火花塞；取下1、2缸前点火线圈和火花塞，见火花塞沾有较多汽油液体；把火花塞插回点火线圈置于气缸盖上搭铁再起动，火花塞无跳火，书中表明点火系统存在故障。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p37:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2004年款三厢飞度'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0031
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0504
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 点火线圈黑/黄电源线无蓄电池电压
+  statement: 案例4第4步：拔下点火线圈三芯插头，三根线分别为黑/黄（电源线）、白（电脑控制回路线）、黑（搭铁线）；开点火开关用万用表测黑/黄线，应为蓄电池电压但实测无电压。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p37:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2004年款三厢飞度'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0032
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0504
+  predicate: has_finding
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0513
+  value: null
+  statement: 案例4第5步：按电路图查到驾驶人侧熔丝盒内14号与15号熔丝烧断，14号是前点火线圈熔丝、15号是后点火线圈熔丝；换新熔丝一开点火开关立刻又熔断，书中表明点火系统存在短路。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p37:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2004年款三厢飞度'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0033
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0504
+  predicate: has_finding
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0512
+  value: null
+  statement: 案例4第6步：测熔丝盒内14、15号熔丝插座发现电源对搭铁短路，但线路检查正常；拔下全部点火线圈插头后短路消失；再把八个（前四后四）点火线圈逐一拆下测量，发现第2缸前、后两个点火线圈均内部短路。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p37:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2004年款三厢飞度'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0034
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0504
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 更换第2缸点火线圈后仍不起动，蓄电池亏电
+  statement: 案例4第7步：更换第2缸前、后点火线圈并装回全部线路与熔丝后发动机仍不能起动；检查发现蓄电池电量已明显下降，充足电后再起动，发动机有突突声但依旧起动不了。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p37:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2004年款三厢飞度'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0035
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0504
+  predicate: has_diagnosis_step
+  object_id: null
+  value: HDS无故障码，起动转速仅90r/min
+  statement: 案例4第8步（前半）：用本田专用HDS进入车辆电脑未读到故障码，数据流各信号正常；起动时发现发动机转速只有约90r/min，明显不正常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p37:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2004年款三厢飞度'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0036
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0504
+  predicate: has_finding
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0514
+  value: null
+  statement: 案例4第8步（后半）：发动机转速信号来自曲轴位置传感器，拆下该传感器测量电阻时发现其端部有非常明显的磨损；该传感器为电磁感应式，靠曲轴触发轮的转动获取发动机转速。本页至此为止，案例4尚未结束。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p37:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2004年款三厢飞度'
+  counterexamples: ''
+  unknowns: 案例4在本章范围内未完结，后续检查与最终原因、处理结果在第38页（属下一抽取任务范围）。
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0001
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0601
   predicate: has_symptom
   object_id: null
   value: 本页开头是上一案例的末尾：正常情况下曲轴位置传感器与曲轴触发轮之间留有间隙，不应磨损；本案例的完整故障现象和前半诊断在 pdf 37。
@@ -16824,7 +17533,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0002
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0501
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0601
   predicate: has_diagnosis_step
   object_id: null
   value: 抬起车辆后发现油底壳曾碰撞并重新焊过；拆下油底壳后看到曲轴触发轮已经裂成三块，两块掉进油底壳，余下部分能提供给传感器的转速信号过低，发动机因此无法起动。
@@ -16839,7 +17548,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0003
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0501
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0601
   predicate: has_outcome
   object_id: null
   value: 更换触发轮后发动机能够起动，HDS 数据流正常，故障排除。
@@ -16854,7 +17563,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0004
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0501
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0601
   predicate: has_note
   object_id: null
   value: 本案例只抽到末段，车型、初始症状和前面的检查过程需从 pdf 37 补齐。
@@ -16869,7 +17578,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0005
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0502
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0602
   predicate: has_symptom
   object_id: null
   value: 发动机怠速发抖；无负荷时实测怠速为 550r/min，而书列标准值为 700r/min±50r/min，明显偏低。
@@ -16884,7 +17593,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0006
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0502
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0602
   predicate: has_diagnosis_step
   object_id: null
   value: 检修怠速控制系统后故障没有根本解决；进一步排查发现曲轴箱强制通风盖和油底壳后部有漏油痕迹，书中据此把原因归为相关密封件质量达不到使用要求。
@@ -16899,7 +17608,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0007
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0502
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0602
   predicate: has_outcome
   object_id: null
   value: 更换新件并做适当处理后，故障排除。
@@ -16914,7 +17623,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0008
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0503
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0603
   predicate: has_symptom
   object_id: null
   value: 怠速正常，但开空调后怠速不稳，行驶中加速无力。
@@ -16929,7 +17638,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0009
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0503
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0603
   predicate: has_diagnosis_step
   object_id: null
   value: 常规检查发现节气门体和喷油器过脏；拆下手动清洗并用故障诊断仪重新匹配节气门，再用免拆清洗机清洗发动机油路。
@@ -16944,7 +17653,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0010
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0503
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0603
   predicate: has_outcome
   object_id: null
   value: 清洗后起动发动机，怠速恢复正常，故障排除。
@@ -16959,7 +17668,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0011
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0503
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0603
   predicate: has_note
   object_id: null
   value: 维修小结指出：节气门体重置后，需让发动机怠速运转 10min。
@@ -16974,7 +17683,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0012
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0504
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0604
   predicate: has_symptom
   object_id: null
   value: 车速 40～60km/h 时车身抖动，高速行驶正常；此前因打滑大修变速器并更换全部离合器片和压板。
@@ -16989,7 +17698,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0013
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0504
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0604
   predicate: has_diagnosis_step
   object_id: null
   value: HDS 检查发动机和 CVT 均无 DTC；各离合器无打滑，但 40～70km/h 时车速明显波动，TP 正常而发动机转速波动，主动带轮和从动带轮电磁阀数据也明显异常，书中据此按电磁干扰方向排查。
@@ -17004,7 +17713,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0014
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0504
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0604
   predicate: has_diagnosis_step
   object_id: null
   value: 重点检查火花塞和点火线圈，更换火花塞后故障排除。
@@ -17019,7 +17728,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0015
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0504
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0604
   predicate: has_outcome
   object_id: null
   value: 更换火花塞后故障排除。
@@ -17034,7 +17743,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0016
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0504
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0604
   predicate: has_note
   object_id: null
   value: 维修小结认为故障由副厂火花塞造成电磁干扰；无 DTC 而电磁阀数据在特定区间持续波动时，可从排除电磁干扰入手。
@@ -17049,7 +17758,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0017
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0505
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0605
   predicate: has_symptom
   object_id: null
   value: 行驶中突然熄火后发动机再也无法起动；此前一个月做过油电路保养。
@@ -17064,7 +17773,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0018
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0505
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0605
   predicate: has_diagnosis_step
   object_id: null
   value: HDS 未读出发动机故障码，蓄电池电压正常；点火开关 ON（II）时喷油器 2P 插头电压为 12V，喷油器控制线路正常；燃油表测得系统没有油压。
@@ -17079,7 +17788,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0019
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0505
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0605
   predicate: has_diagnosis_step
   object_id: null
   value: 拆燃油泵插头时发现插头松动，汽油滤清器上的插座粘有大量胶水，滤清器曾破裂并被人用胶粘接；燃油泵侧电源正常，泵总成插头已有烧蚀痕迹，书中据此判定燃油泵已烧毁。
@@ -17094,7 +17803,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0020
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0505
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0605
   predicate: has_outcome
   object_id: null
   value: 更换燃油泵和汽油滤清器后，发动机工作正常。
@@ -17109,7 +17818,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0021
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0505
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0605
   predicate: has_note
   object_id: null
   value: 维修小结提醒：接头松动、接触不良会烧毁燃油泵；出现异常要严格按维修程序处理，不能盲目应急。
@@ -17124,7 +17833,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0022
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0506
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0606
   predicate: has_symptom
   object_id: null
   value: 低速行驶正常，高速时加速不良；路试到 85km/h 时发动机转速很难提高。
@@ -17139,7 +17848,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0023
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0506
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0606
   predicate: has_diagnosis_step
   object_id: null
   value: 燃油管路无损坏或外部泄漏，发动机室各导线插头无松动或接触不良；怠速时用听诊器比较，3 缸喷油器工作声明显小于其他三个缸。
@@ -17154,7 +17863,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0024
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0506
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0606
   predicate: has_diagnosis_step
   object_id: null
   value: 3 缸喷油器 1 号与 2 号端子之间电阻为 12Ω，阻值正常，但工作声异常，书中据此怀疑针阀卡滞；4 个喷油器在超声波清洗机上检测喷油量，确认 3 缸喷油量不足。
@@ -17169,7 +17878,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0025
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0506
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0606
   predicate: has_outcome
   object_id: null
   value: 更换 3 缸喷油器后故障排除。
@@ -17184,7 +17893,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0026
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0507
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0607
   predicate: has_symptom
   object_id: null
   value: 踩加速踏板时感觉踏板沉重、加速困难。
@@ -17199,7 +17908,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0027
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0507
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0607
   predicate: has_diagnosis_step
   object_id: null
   value: 检查自动变速器电磁阀未见故障，清洗装复后试车故障依旧。
@@ -17214,7 +17923,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0028
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0507
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0607
   predicate: has_diagnosis_step
   object_id: null
   value: 拆下火花塞见有胶质物，清洁后起动发动机又自行熄火，再拆下发现又积一层胶质物，书中据此判定为汽油质量差所致；对发动机进行油电路清洗。
@@ -17229,7 +17938,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0029
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0507
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0607
   predicate: has_outcome
   object_id: null
   value: 清洗后自行熄火故障排除，建议车主用尽现油后改用 97 号汽油。
@@ -17244,7 +17953,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0030
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0507
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0607
   predicate: has_note
   object_id: null
   value: 维修小结强调汽油质量对发动机工作性能影响很大。
@@ -17259,7 +17968,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0031
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0508
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0608
   predicate: has_symptom
   object_id: null
   value: 早上着车后发动机怠速抖动；多次起动检查均正常，停放一夜后故障再现。
@@ -17274,7 +17983,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0032
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0508
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0608
   predicate: has_diagnosis_step
   object_id: null
   value: 发动机室线路插头无接触不良或未插，油压正常；HDS 未显示发动机故障码，但数据流显示 2 缸缺火。
@@ -17289,7 +17998,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0033
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0508
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0608
   predicate: has_diagnosis_step
   object_id: null
   value: 互换 2 缸与 3 缸点火线圈后，2 缸缺火消失而 3 缸开始缺火，书中据此判断 2 缸点火线圈在冷态下工作不良。
@@ -17304,7 +18013,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0034
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0508
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0608
   predicate: has_outcome
   object_id: null
   value: 更换 2 缸点火线圈后怠速抖动消失，故障排除。
@@ -17319,7 +18028,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0035
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0509
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0609
   predicate: has_symptom
   object_id: null
   value: 发动机起动时起动机运转无力。
@@ -17334,7 +18043,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0036
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0509
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0609
   predicate: has_diagnosis_step
   object_id: null
   value: 打开机舱检查蓄电池外观，发现负极接线柱覆盖一层氧化物（图 2-1）；清洁负极接线柱后涂抹润滑脂（图 2-2）。
@@ -17349,7 +18058,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0037
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0509
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0609
   predicate: has_diagnosis_step
   object_id: null
   value: 处理后再次起动发动机，运转正常。
@@ -17364,7 +18073,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0038
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0509
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0609
   predicate: has_outcome
   object_id: null
   value: 故障彻底排除。
@@ -17379,7 +18088,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0039
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0510
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0610
   predicate: has_symptom
   object_id: null
   value: 怠速正常，但开空调后怠速不稳，行驶中加速无力。
@@ -17394,7 +18103,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0040
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0510
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0610
   predicate: has_diagnosis_step
   object_id: null
   value: 常规检查发现节气门体和喷油器过脏；拆下手动清洗（图 2-3），按相反顺序装回，再用免拆清洗机清洗燃油系统（图 2-4）。
@@ -17409,7 +18118,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0041
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0510
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0610
   predicate: has_diagnosis_step
   object_id: null
   value: 最后用 HDS 对节气门体进行匹配，起动后读取数据流（图 2-5），怠速正常。
@@ -17424,7 +18133,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0042
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0510
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0610
   predicate: has_outcome
   object_id: null
   value: 故障彻底排除。
@@ -17439,7 +18148,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0043
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0510
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0610
   predicate: has_note
   object_id: null
   value: 维修小结同样指出：此车型节气门体重置后需让发动机怠速运转 10min。
@@ -17454,7 +18163,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0044
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0511
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0611
   predicate: has_symptom
   object_id: null
   value: 急加速时发动机发抖，低速驾驶正常。
@@ -17469,7 +18178,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0045
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0511
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0611
   predicate: has_diagnosis_step
   object_id: null
   value: 接燃油压力表测试，急加速时燃油压力反而下降，怀疑燃油滤清器堵塞；拆开燃油泵总成盖板（图 2-6），泄压后从油箱取出燃油泵总成（图 2-7），放在托盘内避免燃油洒入车内（图 2-8）。
@@ -17484,7 +18193,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0046
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0511
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0611
   predicate: has_diagnosis_step
   object_id: null
   value: 分解燃油滤清器（图 2-9），按相反顺序安装新的滤清器（图 2-10），再把燃油泵总成装回油箱并确认线束插头与燃油管路连接可靠（图 2-11）。
@@ -17499,7 +18208,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0047
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0511
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0611
   predicate: has_diagnosis_step
   object_id: null
   value: 起动发动机后路试，故障彻底排除。
@@ -17514,7 +18223,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0048
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0511
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0611
   predicate: has_outcome
   object_id: null
   value: 故障彻底排除。
@@ -17529,7 +18238,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0049
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0511
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0611
   predicate: has_note
   object_id: null
   value: 维修小结认为燃油滤清器堵塞造成瞬间供油不畅，从而出现急加速发抖。
@@ -17544,7 +18253,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0050
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0512
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0612
   predicate: has_symptom
   object_id: null
   value: 发动机工作时气门摇臂发出敲击的“嗒嗒”声。
@@ -17559,7 +18268,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0051
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0512
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0612
   predicate: has_diagnosis_step
   object_id: null
   value: 起动发动机确认噪声来自气门摇臂后，拆开气门室盖（图 2-12），再拆下气门摇臂紧固螺栓（图 2-13）。
@@ -17574,7 +18283,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0052
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0512
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0612
   predicate: has_finding
   object_id: null
   value: 检查气门摇臂时发现其弹簧有折断痕迹（图 2-14），书中随后选择新的气门摇臂弹簧进行更换（图 2-15）。
@@ -17589,7 +18298,7 @@ claims:
   counterexamples: ''
   unknowns: 后续安装步骤与结果在 pdf 44，超出本章页范围
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0053
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0513
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0613
   predicate: shown_in_figure
   object_id: null
   value: 图 2-1 为检查蓄电池外观的照片，图 2-2 为向接线柱添加润滑脂的照片。
@@ -17604,7 +18313,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0054
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0514
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0614
   predicate: shown_in_figure
   object_id: null
   value: 图 2-12 为拆开气门室盖的操作照片，图 2-13 为拆卸气门摇臂紧固螺栓的操作照片。
@@ -17618,6 +18327,1231 @@ claims:
   - '适用对象: '
   counterexamples: ''
   unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0001
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0701
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 步骤6：按相反顺序装回气门摇臂弹簧组件（图2-16）；步骤7：装好后用清洁剂把气门摇臂总成清洗干净（图2-17）。
+  statement: 气门摇臂弹簧异响案例的复装阶段：先按与拆卸相反的顺序装回气门摇臂弹簧组件（图2-16），随后用清洁剂将气门摇臂总成清洁干净（图2-17）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p44:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2011 年款广州本田飞度 1.5L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0002
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0701
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 步骤8：按相反顺序装复气门摇臂总成（图2-18）。
+  statement: 清洁后按与拆卸相反的顺序装复气门摇臂总成（图2-18）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p44:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2011 年款广州本田飞度 1.5L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0003
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0701
+  predicate: has_outcome
+  object_id: null
+  value: 步骤9：起动发动机检查气门弹簧（图2-19），异响消除，故障彻底排除。
+  statement: 全部装复后起动发动机检查气门弹簧（图2-19），异响消失，书中记录故障彻底排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p44:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2011 年款广州本田飞度 1.5L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0004
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0701
+  predicate: has_note
+  object_id: null
+  value: 图2-14～图2-19 依次为：检查气门摇臂弹簧、新的气门摇臂弹簧组件、安装气门摇臂弹簧组件、清洁气门摇臂总成、安装气门摇臂总成、起动发动机进行检查。
+  statement: 本案例配图图题登记：图2-14 检查气门摇臂弹簧、图2-15 新的气门摇臂弹簧组件、图2-16 安装气门摇臂弹簧组件、图2-17 清洁气门摇臂总成、图2-18 安装气门摇臂总成、图2-19 起动发动机进行检查；reader 无图像输入，仅据 MD 文字层图题登记，未查看图像内容。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p44:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2011 年款广州本田飞度 1.5L'
+  counterexamples: ''
+  unknowns: 各图的实际画面内容未查看（reader 无图像输入）。
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0005
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0702
+  predicate: has_symptom
+  object_id: null
+  value: 行驶中冷却液温度偏高，停车后发现冷却液自散热器溢出，发动机润滑油同时呈乳白色。
+  statement: 故障现象：车辆行驶过程中冷却液温度偏高，停车后看到冷却液从散热器溢出，同时发动机润滑油呈乳白色。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p45:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008 年款广州本田飞度 1.5L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0006
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0702
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 步骤1-2：机油呈乳白色并伴有泡沫，说明机油中进水；逐缸检查火花塞，第1缸火花塞呈锈蚀状（图2-20），初步判断由水蒸气引起。
+  statement: 诊断步骤1-2：先查冷却系统与润滑油，机油乳白色并带泡沫，说明机油里已混入水；再逐缸检查火花塞，发现第 1 缸火花塞呈锈蚀状（图2-20），书中初步判断与水蒸气有关。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p45:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008 年款广州本田飞度 1.5L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0007
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0702
+  predicate: has_finding
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0708
+  value: null
+  statement: 诊断步骤3：打开散热器盖观察，冷却液中始终存在气泡，书中据此确定发动机气缸垫密封不良，导致冷却液泄漏进入润滑系统。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p45:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008 年款广州本田飞度 1.5L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0008
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0702
+  predicate: has_outcome
+  object_id: null
+  value: 步骤4：更换发动机气缸垫，并重新更换发动机机油及冷却液后，发动机工作正常，故障彻底排除。
+  statement: 处理结果：更换发动机气缸垫，同时重新更换机油与冷却液，之后发动机工作正常，书中记录故障彻底排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p45:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008 年款广州本田飞度 1.5L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0009
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0703
+  predicate: has_symptom
+  object_id: null
+  value: 冷车起动后挂前进档（D、S、L）均不能前行，D 位灯闪烁，挂倒档可以倒车；预热约 15 min 后才能前行，行驶中无异常感觉，热车熄火后再起动挂档行驶正常。
+  statement: 故障现象：冷车起动发动机后挂 D、S、L 任一前进档都无法前行，此时 D 位指示灯闪烁，但倒档可以倒车；发动机预热约 15 min 后才能前进，行驶过程没有明显异常，热车状态下熄火再起动、挂档行驶也都正常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p45:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 冷
+  - 车
+  - 状
+  - 态
+  - '适用对象: 2006 年款广州本田飞度 1.5L（CVT）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0010
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0703
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 步骤1-2：路试提速稍迟钝、无明显异常感觉；检查 CVT 变速器油面高度在正常范围内。
+  statement: 诊断步骤1-2：先路试，车辆提速略迟钝但没有明显异常；再检查 CVT 变速器油面，高度在正常范围内。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p45:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006 年款广州本田飞度 1.5L（CVT）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0011
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0703
+  predicate: has_finding
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0709
+  value: null
+  statement: 诊断步骤3：用本田专用 HDS 进入 CVT 系统检测，读到故障码 DTC34-1（P1885），即主动带轮转速传感器故障；检查该传感器的供电线、搭铁线和信号线均正常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p45:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006 年款广州本田飞度 1.5L（CVT）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0012
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0703
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 步骤4：更换主动带轮转速传感器并用 HDS 清码，起动后各档位分别置数秒，D 位灯又闪烁、P1885 复现；替换 ECM/PCM 后故障依旧。
+  statement: 诊断步骤4：更换主动带轮转速传感器、用 HDS 清除故障码，再起动发动机并把档位分别放在 R、D、S、L 几秒，不久 D 位指示灯再次闪烁、P1885 故障重现；替换 ECM/PCM 后故障仍然存在。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p46:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006 年款广州本田飞度 1.5L（CVT）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0013
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0703
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 步骤5-6：CVT 油较脏，更换 CVT 专用油；次日早上蓄电池严重亏电（电压低于 8.5 V），P 位退不出、起动机不转、喇叭不响，更换蓄电池。
+  statement: 诊断步骤5-6：检查油面时感觉 CVT 油偏脏，于是更换 CVT 专用油；第二天一早发现蓄电池亏电严重（测得电压低于 8.5 V），P 档退不出、起动机不转、喇叭也按不响，遂更换蓄电池。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p46:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006 年款广州本田飞度 1.5L（CVT）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0014
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0703
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 步骤7：换电池后冷车起步约 3 s 迟滞，D 位灯不再闪；冷却液温度正常（风扇运转）后做起步离合器校准：开前照灯、无负载，D 位行驶至 60 km/h，不踩制动踏板，用驻车制动在 5 s 以上减速至停车。
+  statement: 诊断步骤7：更换蓄电池后冷车挂前进档起步约有 3 s 迟滞，之后 D 位灯不再闪烁；待冷却液温度正常（风扇运转）后进行起步离合器校准——起动发动机、打开前照灯、无负载，在 D 位把车开到 60 km/h，随后不踩制动踏板，拉驻车制动用超过 5 s 的时间减速直到停车；再试车确认起步离合器控制系统无障碍。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p46:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 发
+  - 动
+  - 机
+  - 冷
+  - 却
+  - 液
+  - 温
+  - 度
+  - 正
+  - 常
+  - （
+  - 风
+  - 扇
+  - 运
+  - 转
+  - ）
+  - 后
+  - 、
+  - 无
+  - 负
+  - 载
+  - 、
+  - 打
+  - 开
+  - 前
+  - 照
+  - 灯
+  - '适用对象: 2006 年款广州本田飞度 1.5L（CVT）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0015
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0703
+  predicate: has_finding
+  object_id: null
+  value: 步骤8：失速测试失速转速均在 2350～2650 r/min 正常范围内，说明前进离合器、起步离合器和倒档制动器工作正常。
+  statement: 诊断步骤8：对该变速器做失速测试，失速转速都在 2350～2650 r/min 的正常范围内，书中据此说明前进离合器、起步离合器和倒档制动器当前工作正常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p46:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006 年款广州本田飞度 1.5L（CVT）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0016
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0703
+  predicate: has_outcome
+  object_id: null
+  value: 步骤9：HDS 复检无故障码，数据流各项均在正常范围，故障排除。
+  statement: 处理结果：再用 HDS 检测该车，无故障码，数据列表中各数值都在正常范围，书中记录故障排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p46:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006 年款广州本田飞度 1.5L（CVT）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0017
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0704
+  predicate: has_symptom
+  object_id: null
+  value: 挂档瞬间变速器顶部发出一声“咔哒”异响；还伴有动力下降、怠速不稳、冷车难起动、间歇性自动熄火等表现。
+  statement: 故障现象：挂档瞬间变速器顶部发出一声“咔哒”异响；起动发动机后还伴有动力下降、怠速不稳、冷车难着车、间歇性自动熄火等表现。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p46:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008 年款广州本田飞度 1.5L（手动档）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0018
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0704
+  predicate: has_finding
+  object_id: null
+  value: 步骤2：该车保养不及时，发动机机油与变速器齿轮油变质或有油脂沉积，节气门、油路不畅，确定为加了劣质油。
+  statement: 检查所见：车主保养不及时，发动机内机油和变速器齿轮油已变质或带有油脂沉积，节气门与油路也不畅；书中据此确定是加入了劣质油造成的。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p46:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008 年款广州本田飞度 1.5L（手动档）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0019
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0704
+  predicate: has_outcome
+  object_id: null
+  value: 步骤3：按时按里程保养发动机并清洁相关部位，添加优质变速器油，跑一段时间后故障现象消失。
+  statement: 处理结果：按里程和时间正常保养发动机、清洁相关部位，并换加优质变速器油，行驶一段时间后故障现象消失。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p46:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008 年款广州本田飞度 1.5L（手动档）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0020
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0704
+  predicate: has_note
+  object_id: null
+  value: 维修小结：国内油品状况参差不一，不按时保养变速器会造成齿轮油变质、传动元件润滑不良，从而导致上述故障。
+  statement: 维修小结（书中观点）：国内油品质量参差不齐，再加上不按时保养变速器，会使变速器内齿轮油变质、传动元件润滑不良，最终引发本例故障。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p46:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008 年款广州本田飞度 1.5L（手动档）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0021
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0705
+  predicate: has_symptom
+  object_id: null
+  value: 挂入 D 位和倒档时出现抖动、熄火，但起步后正常。
+  statement: 故障现象：挂入 D 位或倒档时车辆出现抖动并熄火，起步之后行驶正常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p46:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2004 年款广州本田飞度 1.5L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0022
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0705
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 步骤1：HDS 读发动机动态数据流（表2-1），挂档后转速降至 422 r/min、TP 传感器正常、MAP 76 kPa、喷油脉宽 9.22 ms；换空档怠速加速正常，判断转速下降为变速器故障引起。
+  statement: 诊断步骤1：用 HDS 读取发动机动态数据流（表2-1），变速器挂入档位后发动机转速降到 422 r/min，TP 传感器正常，MAP 达 76 kPa，喷油脉宽 9.22 ms；书中分析这说明发动机电脑在加大喷油以提升怠速但转速并未上升，而空档时怠速加速正常，因此判断转速下降是变速器故障引起的。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p46:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 变
+  - 速
+  - 器
+  - 挂
+  - 入
+  - 档
+  - 位
+  - 后
+  - '适用对象: 2004 年款广州本田飞度 1.5L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0023
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0705
+  predicate: has_note
+  object_id: null
+  value: 表2-1 发动机数据流：发动机转速 422 r/min，TP 传感器 0.0°，MAP 传感器 76 kPa，喷油器 9.22 ms。
+  statement: 表2-1 发动机数据流表登记的实测值：发动机转速 422 r/min；TP 传感器 0.0°；MAP 传感器 76 kPa；喷油器 9.22 ms。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p47:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 变
+  - 速
+  - 器
+  - 挂
+  - 入
+  - 档
+  - 位
+  - 后
+  - '适用对象: 2004 年款广州本田飞度 1.5L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0024
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0705
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 步骤2：读 CVT 前进档数据（表2-2），主动带轮与从动带轮转速变化正常，说明钢带无打滑。
+  statement: 诊断步骤2：读取 CVT 前进档数据流（表2-2），主动带轮转速与从动带轮转速的变化都正常，书中据此说明钢带没有打滑。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p47:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2004 年款广州本田飞度 1.5L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0025
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0705
+  predicate: has_note
+  object_id: null
+  value: 表2-2 CVT 数据流：发动机转速 486 r/min，主动带轮转速 365 r/min，从动带轮转速 193 r/min。
+  statement: 表2-2 CVT 数据流表登记的实测值：发动机转速 486 r/min；主动带轮转速 365 r/min；从动带轮转速 193 r/min。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p47:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2004 年款广州本田飞度 1.5L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0026
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0705
+  predicate: has_finding
+  object_id: null
+  value: 步骤3：起步离合器数据（表2-3）滑移率 0、控制电磁阀 0.00 A（正常约 0.4 A），离合器应无油压处于分离状态，但发动机发抖，判断起步离合器卡滞分离不开。
+  statement: 诊断步骤3：读取起步离合器数据流（表2-3），起步离合器滑移率为 0，说明没有动力传递；起步离合器控制电磁阀为 0.00 A（正常应在 0.4 A 左右），无电压供给，此时离合器应处于无油压的分离状态，但发动机仍发抖，书中判断是起步离合器卡滞、分离不开导致发动机发抖。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p47:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2004 年款广州本田飞度 1.5L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0027
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0705
+  predicate: has_note
+  object_id: null
+  value: 表2-3 起步离合器数据流：发动机转速 486 r/min，起步离合器滑移率 0%，D 位指示器打开（绿色、正常），起步离合器控制电磁阀 0.00 A。
+  statement: 表2-3 起步离合器数据流表登记的实测值：发动机转速 486 r/min；起步离合器滑移率 0%；D 位指示器为打开（绿色、正常）；起步离合器控制电磁阀 0.00 A。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p47:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2004 年款广州本田飞度 1.5L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0028
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0705
+  predicate: has_finding
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0710
+  value: null
+  statement: 诊断步骤4：拆下起步离合器并分解，发现其内部胶圈有磨损痕迹，导致活塞回位卡滞。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p47:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2004 年款广州本田飞度 1.5L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0029
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0705
+  predicate: has_outcome
+  object_id: null
+  value: 步骤5：更换起步离合器后试车，上述现象未再出现，故障排除。
+  statement: 处理结果：更换起步离合器后试车，挂档抖动、熄火的现象未再出现，书中记录故障排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p47:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2004 年款广州本田飞度 1.5L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0030
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0706
+  predicate: has_symptom
+  object_id: null
+  value: 该车行驶了 6.2 万 km 后，挂入 D 位时发动机自动熄火。
+  statement: 故障现象：车辆行驶 6.2 万 km 后出现挂入 D 位时发动机自动熄火。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p47:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008 年款广州本田飞度 1.5L，行驶 6.2 万 km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0031
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0706
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 步骤1-2：HDS 读故障码显示换档开关故障，更换后故障依旧；确认发动机无故障，换火花塞试车故障仍依旧。
+  statement: 诊断步骤1-2：先用 HDS 读故障码，显示为换档开关故障，更换该开关后检查故障仍存在；经认真检查确认发动机本身没有故障，再更换火花塞试车，故障依旧。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p47:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008 年款广州本田飞度 1.5L，行驶 6.2 万 km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0032
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0706
+  predicate: has_finding
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0711
+  value: null
+  statement: 诊断步骤3：根据维修经验将变速器阀体拆下清洗，发现阀体内油污较多，书中说明电磁阀内发生了卡滞。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p47:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008 年款广州本田飞度 1.5L，行驶 6.2 万 km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0033
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0706
+  predicate: has_outcome
+  object_id: null
+  value: 步骤4：阀体清洗干净并晾干后装复，试车故障症状消除，故障彻底排除。
+  statement: 处理结果：把变速器阀体清洗干净并晾干，装复后试车，故障症状消除，书中记录故障彻底排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p47:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008 年款广州本田飞度 1.5L，行驶 6.2 万 km'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0034
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0707
+  predicate: has_symptom
+  object_id: null
+  value: 行驶过程中加速时自动变速器严重冲击，低速时则正常。
+  statement: 故障现象：车辆在行驶中加速时自动变速器出现严重冲击，低速行驶时则一切正常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p47:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2011 年款广州本田飞度 1.5L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0035
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0707
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 步骤1：起动 HDS 故障诊断仪（图2-21），读取自动变速器控制系统信息，未发现任何故障码。
+  statement: 诊断步骤1：起动 HDS 故障诊断仪（图2-21），读取自动变速器控制系统的信息，没有发现任何故障码。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p48:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2011 年款广州本田飞度 1.5L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0036
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0707
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 步骤2：车主称该车曾因自动变速器壳体破裂更换过，换后一切正常；按以往维修经验多为变速器内有碎片所致，建议免拆清洗。
+  statement: 诊断步骤2：询问车主得知，该车此前因自动变速器壳体破裂而更换过变速器，且更换后一直正常；按书中维修经验，这类冲击一般是自动变速器内残留碎片造成的，因此建议车主做自动变速器免拆清洗。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p48:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2011 年款广州本田飞度 1.5L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0037
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0707
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 步骤3-5：连接自动变速器免拆清洗机（图2-22），按规定添加自动变速器油（图2-23），起动清洗机自动清洗（图2-24）。
+  statement: 诊断步骤3-5：把自动变速器免拆清洗机连接到变速器上（图2-22），按规定加注自动变速器油（图2-23），然后起动免拆清洗机让其自动完成清洗（图2-24）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p48:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2011 年款广州本田飞度 1.5L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0038
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0707
+  predicate: has_outcome
+  object_id: null
+  value: 步骤6：拆下连接管路并确保油液在规定位置，起动车辆路试，故障现象消除。
+  statement: 处理结果：拆下清洗机连接管路，同时确认自动变速器油液处于规定位置，随后起动车辆路试，故障现象消除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p48:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2011 年款广州本田飞度 1.5L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0039
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0707
+  predicate: has_note
+  object_id: null
+  value: 图2-21～图2-24 依次为：起动 HDS 故障诊断仪、连接自动变速器免拆清洗机、添加自动变速器油、起动自动变速器免拆清洗机。
+  statement: 本案例配图图题登记：图2-21 起动 HDS 故障诊断仪、图2-22 连接自动变速器免拆清洗机、图2-23 添加自动变速器油、图2-24 起动自动变速器免拆清洗机；reader 无图像输入，仅据 MD 文字层图题登记，未查看图像内容。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p48:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2011 年款广州本田飞度 1.5L'
+  counterexamples: ''
+  unknowns: 各图的实际画面内容未查看（reader 无图像输入）。
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0040
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0712
+  predicate: may_indicate
+  object_id: null
+  value: 制动主缸故障：主缸内制动液不足或储液箱盖通气口堵塞；主缸活塞皮碗、橡胶圈老化变形；主缸活塞与缸体磨损松旷漏油、回位弹簧过软或自由长度不足；回油阀密封不良；出油阀弹簧过软或折断、油阀密封不良等。
+  statement: 表2-4 制动不灵行：连续踩几次制动踏板、踏板能踩到底但没有反应时，可能原因是制动主缸故障——主缸内制动液不足或储液箱盖通气口堵塞；主缸内活塞皮碗、橡胶圈老化变形；主缸活塞与缸体磨损严重而松旷漏油、活塞回位弹簧过软或自由长度不够；回油阀密封不良；出油阀弹簧过软、折断或油阀密封不良等。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 连
+  - 续
+  - 踩
+  - 几
+  - 次
+  - 制
+  - 动
+  - 踏
+  - 板
+  - ，
+  - 踏
+  - 板
+  - 能
+  - 踩
+  - 到
+  - 底
+  - 但
+  - 没
+  - 有
+  - 反
+  - 应
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表中未指明适用车型。
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0041
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0712
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 对应检查：查主缸内有无制动液、储液箱盖通气口是否堵塞；查制动管路有无破裂或接头严重漏油；查机械连接机构是否脱落；以上正常再查主缸活塞皮碗、橡胶圈是否老化变形。
+  statement: 表2-4 给出的对应检查顺序：先查制动主缸内有无制动液、储液箱盖通气口是否堵塞；再查制动管路是否有破裂或接头严重漏油；然后查机械连接机构是否脱落；若以上都正常，最后检查主缸内活塞皮碗、橡胶圈是否老化、变形。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 连
+  - 续
+  - 踩
+  - 几
+  - 次
+  - 制
+  - 动
+  - 踏
+  - 板
+  - ，
+  - 踏
+  - 板
+  - 能
+  - 踩
+  - 到
+  - 底
+  - 但
+  - 没
+  - 有
+  - 反
+  - 应
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表中未指明适用车型。
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0042
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0712
+  predicate: may_indicate
+  object_id: null
+  value: 前制动器卡钳故障：活塞油封老化、发胀，活塞卡滞；活塞与缸体磨损过量松旷漏油；活塞防护套损坏等。
+  statement: 表2-4 制动不灵行：连续踩几次制动踏板、踏板能升高时，可能原因是前制动器卡钳故障——活塞油封老化发胀、活塞卡滞；活塞与缸体磨损过量而松旷漏油；活塞防护套损坏等。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 连
+  - 续
+  - 踩
+  - 几
+  - 次
+  - 制
+  - 动
+  - 踏
+  - 板
+  - ，
+  - 踏
+  - 板
+  - 能
+  - 升
+  - 高
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表中未指明适用车型。
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0043
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0712
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 踏板能升高且制动好转→查踏板自由行程与车轮制动器间隙；踩住踏板缓慢下降→查管路破裂/接头漏油、主缸皮碗与回位弹簧、回油阀密封；踏板有弹性感→管路内有空气或制动液受热汽化；主缸推杆与活塞碰击发响→检修制动主缸。
+  statement: 表2-4 给出的分支检查：若踩下踏板后踏板能升高且制动效果有好转，检查踏板自由行程和车轮制动器间隙；若踩住踏板后踏板缓慢下降，检查制动管路是否破裂或接头漏油，以及主缸活塞皮碗是否损坏、回位弹簧是否损坏、回油阀密封是否良好；若踩下踏板有弹性感，说明液压制动管路内进入空气或制动液受热汽化；若踩踏板时主缸推杆与活塞碰击发响，应检修制动主缸。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 连
+  - 续
+  - 踩
+  - 几
+  - 次
+  - 制
+  - 动
+  - 踏
+  - 板
+  - ，
+  - 踏
+  - 板
+  - 能
+  - 升
+  - 高
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表中未指明适用车型。
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0044
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0712
+  predicate: may_indicate
+  object_id: null
+  value: 制动器其他原因：制动片磨损严重或接触面积过小；制动盘厚度变薄或凹凸不平；制动鼓失圆、有沟槽或磨损过薄；踏板自由间隙过大；管路掺入空气或制动液汽化形成气堵；制动油管凹瘪、接头松脱漏油，或制动软管老化、破裂、堵塞等。
+  statement: 表2-4 制动不灵行还列出制动器其他可能原因：制动片磨损严重或接触面积过小；制动盘厚度变薄或表面凹凸不平；制动鼓失圆、带沟槽或磨损过薄；踏板自由间隙过大；制动管路掺入空气或制动液汽化形成气堵；制动油管凹瘪、接头松脱漏油，或制动软管老化、破裂、堵塞等。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表中未指明适用车型。
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0045
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0712
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 踏板“硬”且制动效能差时：个别车轮效能不良查该轮制动软管是否老化堵塞，管路正常则查车轮制动钳；各车轮均不良查主缸活塞皮碗、密封圈或活塞有无卡滞，主缸正常则重点查车轮制动钳或制动轮缸。
+  statement: 表2-4 给出的另一分支：踩下制动踏板感觉踏板发“硬”且制动效能差时，若个别车轮制动效能不良，检查该轮制动软管是否老化堵塞，管路正常则检查车轮制动钳；若各车轮制动效能都不良，检查制动主缸活塞皮碗、密封圈或活塞有无卡滞，主缸工作正常时则重点检查车轮制动钳或制动轮缸。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 踩
+  - 下
+  - 制
+  - 动
+  - 踏
+  - 板
+  - 感
+  - 觉
+  - 踏
+  - 板
+  - 硬
+  - 并
+  - 且
+  - 制
+  - 动
+  - 效
+  - 能
+  - 差
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表中未指明适用车型。
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0046
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0713
+  predicate: may_indicate
+  object_id: null
+  value: 左右轮胎气压、花纹或磨损程度不一致。
+  statement: 表2-4 制动跑偏行的可能原因之一：左右轮胎的气压、花纹或磨损程度不一致。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 汽
+  - 车
+  - 行
+  - 驶
+  - 制
+  - 动
+  - 时
+  - 行
+  - 驶
+  - 方
+  - 向
+  - 偏
+  - 移
+  - ，
+  - 或
+  - 紧
+  - 急
+  - 制
+  - 动
+  - 时
+  - 方
+  - 向
+  - 偏
+  - 移
+  - 、
+  - 车
+  - 辆
+  - 甩
+  - 尾
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表中未指明适用车型。
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0047
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0713
+  predicate: has_note
+  object_id: null
+  value: 对应排除方法：调整左右轮胎气压或更换轮胎。
+  statement: 表2-4 对“左右轮胎气压、花纹或磨损程度不一致”给出的排除方法：调整左右轮胎气压，或更换轮胎。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表中未指明适用车型。
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0048
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0713
+  predicate: may_indicate
+  object_id: null
+  value: 左右车轮轴承拧紧不一，个别轴承损坏。
+  statement: 表2-4 制动跑偏行的可能原因之二：左右车轮轴承拧紧程度不一致，或个别轴承损坏。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 汽
+  - 车
+  - 行
+  - 驶
+  - 制
+  - 动
+  - 时
+  - 行
+  - 驶
+  - 方
+  - 向
+  - 偏
+  - 移
+  - ，
+  - 或
+  - 紧
+  - 急
+  - 制
+  - 动
+  - 时
+  - 方
+  - 向
+  - 偏
+  - 移
+  - 、
+  - 车
+  - 辆
+  - 甩
+  - 尾
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表中未指明适用车型。
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0049
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0713
+  predicate: has_note
+  object_id: null
+  value: 对应排除方法：按规定力矩拧紧左右车轮轴承，或更换损坏的轴承。
+  statement: 表2-4 对“左右车轮轴承拧紧不一、个别轴承损坏”给出的排除方法：按照规定力矩拧紧左右车轮轴承，或更换已损坏的轴承。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表中未指明适用车型。
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0050
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0713
+  predicate: may_indicate
+  object_id: null
+  value: 左右车轮的制动片材料不一致。
+  statement: 表2-4 制动跑偏行的可能原因之三：左右车轮所用制动片的材料不一致。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 汽
+  - 车
+  - 行
+  - 驶
+  - 制
+  - 动
+  - 时
+  - 行
+  - 驶
+  - 方
+  - 向
+  - 偏
+  - 移
+  - ，
+  - 或
+  - 紧
+  - 急
+  - 制
+  - 动
+  - 时
+  - 方
+  - 向
+  - 偏
+  - 移
+  - 、
+  - 车
+  - 辆
+  - 甩
+  - 尾
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表中未指明适用车型。
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0051
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0713
+  predicate: has_note
+  object_id: null
+  value: 对应排除方法：全部更换原厂的制动片。
+  statement: 表2-4 对“左右车轮制动片材料不一致”给出的排除方法：全部更换为原厂制动片。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表中未指明适用车型。
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0052
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0713
+  predicate: may_indicate
+  object_id: null
+  value: 左右车轮的制动轮缸技术状况不统一。
+  statement: 表2-4 制动跑偏行的可能原因之四：左右车轮制动轮缸的技术状况不统一。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 汽
+  - 车
+  - 行
+  - 驶
+  - 制
+  - 动
+  - 时
+  - 行
+  - 驶
+  - 方
+  - 向
+  - 偏
+  - 移
+  - ，
+  - 或
+  - 紧
+  - 急
+  - 制
+  - 动
+  - 时
+  - 方
+  - 向
+  - 偏
+  - 移
+  - 、
+  - 车
+  - 辆
+  - 甩
+  - 尾
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表中未指明适用车型。
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0053
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0713
+  predicate: has_note
+  object_id: null
+  value: 对应排除方法：更换统一的制动轮缸。
+  statement: 表2-4 对“左右车轮制动轮缸技术状况不统一”给出的排除方法：更换为统一的制动轮缸。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表中未指明适用车型。
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0054
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0713
+  predicate: may_indicate
+  object_id: null
+  value: 左右制动盘工作中变形程度和工作粗糙面不一致。
+  statement: 表2-4 制动跑偏行的可能原因之五：左右制动盘在工作中的变形程度与工作粗糙面不一致。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 汽
+  - 车
+  - 行
+  - 驶
+  - 制
+  - 动
+  - 时
+  - 行
+  - 驶
+  - 方
+  - 向
+  - 偏
+  - 移
+  - ，
+  - 或
+  - 紧
+  - 急
+  - 制
+  - 动
+  - 时
+  - 方
+  - 向
+  - 偏
+  - 移
+  - 、
+  - 车
+  - 辆
+  - 甩
+  - 尾
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表中未指明适用车型。
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0055
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0713
+  predicate: has_note
+  object_id: null
+  value: 对应排除方法：修理或更换左右制动盘。
+  statement: 表2-4 对“左右制动盘变形程度和工作粗糙面不一”给出的排除方法：修理或更换左右制动盘。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表中未指明适用车型。
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0056
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0713
+  predicate: may_indicate
+  object_id: null
+  value: 某一侧的制动管路被压扁、堵塞或渗漏；该侧管路里还混进了空气
+  statement: 表2-4 制动跑偏行的可能原因之六：单边制动管路凹瘪、阻塞或漏油，或单边制动管路内混有气泡。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 汽
+  - 车
+  - 行
+  - 驶
+  - 制
+  - 动
+  - 时
+  - 行
+  - 驶
+  - 方
+  - 向
+  - 偏
+  - 移
+  - ，
+  - 或
+  - 紧
+  - 急
+  - 制
+  - 动
+  - 时
+  - 方
+  - 向
+  - 偏
+  - 移
+  - 、
+  - 车
+  - 辆
+  - 甩
+  - 尾
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表中未指明适用车型。
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0057
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0713
+  predicate: has_note
+  object_id: null
+  value: 对应排除方法：更换损坏的制动管或排除管路的故障。
+  statement: 表2-4 对“单边制动管路凹瘪、阻塞、漏油或管内气泡”给出的排除方法：更换损坏的制动管，或排除管路故障。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表中未指明适用车型。
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0058
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0713
+  predicate: may_indicate
+  object_id: null
+  value: 单边制动蹄与支承销配合过紧或锈蚀。
+  statement: 表2-4 制动跑偏行的可能原因之七：单边制动蹄与支承销配合过紧或出现锈蚀。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 汽
+  - 车
+  - 行
+  - 驶
+  - 制
+  - 动
+  - 时
+  - 行
+  - 驶
+  - 方
+  - 向
+  - 偏
+  - 移
+  - ，
+  - 或
+  - 紧
+  - 急
+  - 制
+  - 动
+  - 时
+  - 方
+  - 向
+  - 偏
+  - 移
+  - 、
+  - 车
+  - 辆
+  - 甩
+  - 尾
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表中未指明适用车型。
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0059
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0713
+  predicate: has_note
+  object_id: null
+  value: 对应排除方法：修理或更换支承销。
+  statement: 表2-4 对“单边制动蹄与支承销配合过紧或锈蚀”给出的排除方法：修理或更换支承销。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表中未指明适用车型。
 edges:
 - id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0001
   from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k02
@@ -20859,6 +22793,66 @@ edges:
   to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k383
   predicate: differs_from
   claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c01t1:0700
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0675
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0501
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0505
+  predicate: has_finding
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0004
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0676
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0502
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0507
+  predicate: has_finding
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0010
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0677
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0502
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0508
+  predicate: has_finding
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0017
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0678
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0502
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0509
+  predicate: has_finding
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0018
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0679
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0503
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0511
+  predicate: has_finding
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0025
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0680
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0504
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0513
+  predicate: has_finding
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0032
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0681
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0504
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0512
+  predicate: has_finding
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0033
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0682
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0504
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0514
+  predicate: has_finding
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases00:0036
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0683
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0702
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0708
+  predicate: has_finding
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0007
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0684
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0703
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0709
+  predicate: has_finding
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0011
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0685
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0705
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0710
+  predicate: has_finding
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0028
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0686
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0706
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0711
+  predicate: has_finding
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases02:0032
 evidence:
 - id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p4:e1
   source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
@@ -21710,6 +23704,66 @@ evidence:
   source_kind: BOOK_BODY_DIRECT
   observation_summary: 表下注意框两条：HDS 中 PGM-FI 系统显示表中故障码、MIL 亮而无码时改查 A/T 系统；各车系故障码大体相同、个别有差异需查具体车型表
   reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p35:e1
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 35
+  printed_page_label: '31'
+  section_id: c02cases00
+  asset_id: c02cases00-35-b02
+  locator: MD page:35 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持案例1（2006年款飞度1.5L加速发抖）的故障现象、七步检查过程、判定副厂火花塞与空气滤清器为原因、换原厂件排除及维修小结
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p35:e2
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 35
+  printed_page_label: '31'
+  section_id: c02cases00
+  asset_id: c02cases00-35-b03
+  locator: MD page:35 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持案例2（飞度L15A1发动机行驶3万km熄火后无法起动）的故障现象，以及冷却液不足、补水后加水口喷液提示气缸垫可能损坏的前两步检查
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p36:e1
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 36
+  printed_page_label: '32'
+  section_id: c02cases00
+  asset_id: c02cases00-36-b02
+  locator: MD page:36 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持案例2第3至12步：数据流数值、波形分析、书中对缺水高温连锁损坏的断定、解体所见机械损伤与最终修复结果
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p36:e2
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 36
+  printed_page_label: '32'
+  section_id: c02cases00
+  asset_id: c02cases00-36-b03
+  locator: MD page:36 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持案例3（2006年款飞度1.3L行驶11万km冷车怠速不稳、热车依旧）的故障现象
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p37:e1
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 37
+  printed_page_label: '33'
+  section_id: c02cases00
+  asset_id: c02cases00-37-b02
+  locator: MD page:37 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持案例3第1至5步：数据流示1号点火线圈缺火、替换法排除线圈、火花塞油迹、插头无供电判定及剪插头替换后怠速恢复的结果
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p37:e2
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 37
+  printed_page_label: '33'
+  section_id: c02cases00
+  asset_id: c02cases00-37-b03
+  locator: MD page:37 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持案例4（2004年款三厢飞度行驶1万多km行驶中熄火无法起动）在本页内的现象与第1至8步检查，含i-DSI结构、熔丝烧断、第2缸点火线圈短路、曲轴位置传感器磨损等；案例在第38页续，本页截断
+  reader_model: kimi-executor
 - id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p38:e1
   source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
   pdf_page_index: 38
@@ -21790,6 +23844,176 @@ evidence:
   source_kind: BOOK_FIGURE_DIRECT
   observation_summary: 图2-10 安装新的燃油滤清器；图2-11 安装燃油泵总成；图2-12 拆开气门室盖；图2-13 拆卸气门摇臂紧固螺栓
   reader_model: main-session (k3.1-pro-highspeed)
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p44:e1
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 44
+  printed_page_label: '40'
+  section_id: c02cases02
+  asset_id: ''
+  locator: MD page:44 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 气门摇臂弹簧异响案例的复装、清洁、试车段落：步骤6-9 的正文，含按相反顺序装回弹簧组件与摇臂总成、清洁剂清洁、起动发动机确认异响消除。
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p44:e2
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 44
+  printed_page_label: '40'
+  section_id: c02cases02
+  asset_id: c02cases02-44-1
+  locator: MD page:44 图2-14至图2-19 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页六张操作照片的图题文字：检查气门摇臂弹簧、新弹簧组件、安装弹簧组件、清洁摇臂总成、安装摇臂总成、起动发动机检查；图像内容未查看。
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p45:e1
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 45
+  printed_page_label: '41'
+  section_id: c02cases02
+  asset_id: ''
+  locator: MD page:45 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 发动机润滑油中有水故障案例的症状与诊断段落：冷却液溢出、机油乳白、第1缸火花塞锈蚀（图2-20）、散热器内持续气泡、判定气缸垫密封不良。
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p45:e2
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 45
+  printed_page_label: '41'
+  section_id: c02cases02
+  asset_id: ''
+  locator: MD page:45 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 润滑油进水案例的处理结果段：更换气缸垫并重新更换机油与冷却液后发动机工作正常、故障排除。
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p45:e3
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 45
+  printed_page_label: '41'
+  section_id: c02cases02
+  asset_id: ''
+  locator: MD page:45 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 第二节节标题及冷车前进档不工作案例的开头：故障现象（冷车挂前进档不行走、D位灯闪、预热约15min后正常）与诊断步骤1-3（路试、油面、HDS 检出 P1885）。
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p46:e1
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 46
+  printed_page_label: '42'
+  section_id: c02cases02
+  asset_id: ''
+  locator: MD page:46 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 冷车前进档不工作案例的步骤4-9：换传感器与 ECM/PCM 无效、换 CVT 油、换亏电蓄电池（低于8.5V）、起步离合器校准方法、失速测试 2350～2650 r/min、复检无故障码后排除。
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p46:e2
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 46
+  printed_page_label: '42'
+  section_id: c02cases02
+  asset_id: ''
+  locator: MD page:46 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 变速器出现异响案例全文：挂档咔哒声及伴随现象、保养不及时加劣质油的判定、保养换油后故障消失，以及关于油品与保养的维修小结。
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p46:e3
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 46
+  printed_page_label: '42'
+  section_id: c02cases02
+  asset_id: ''
+  locator: MD page:46 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 起步离合器磨损案例的症状与步骤1：挂 D 位和倒档抖动熄火；HDS 数据流显示挂档后转速降至 422 r/min、MAP 76 kPa、喷油脉宽 9.22 ms，判断为变速器侧故障。
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p47:e1
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 47
+  printed_page_label: '43'
+  section_id: c02cases02
+  asset_id: c02cases02-47-1
+  locator: MD page:47 表2-1 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_TABLE_DIRECT
+  observation_summary: 表2-1 发动机数据流表：发动机转速 422 r/min、TP 传感器 0.0°、MAP 传感器 76 kPa、喷油器 9.22 ms。
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p47:e2
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 47
+  printed_page_label: '43'
+  section_id: c02cases02
+  asset_id: c02cases02-47-2
+  locator: MD page:47 表2-2 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_TABLE_DIRECT
+  observation_summary: 表2-2 CVT 数据流表：发动机转速 486 r/min、主动带轮转速 365 r/min、从动带轮转速 193 r/min。
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p47:e3
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 47
+  printed_page_label: '43'
+  section_id: c02cases02
+  asset_id: c02cases02-47-3
+  locator: MD page:47 表2-3 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_TABLE_DIRECT
+  observation_summary: 表2-3 起步离合器数据流：发动机转速 486 r/min、滑移率 0%、D 位指示器打开（绿色正常）、控制电磁阀 0.00 A。
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p47:e4
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 47
+  printed_page_label: '43'
+  section_id: c02cases02
+  asset_id: ''
+  locator: MD page:47 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 起步离合器磨损案例的步骤2-5（带轮数据、电磁阀 0.00 A 分析、胶圈磨损、更换后排除）；自动变速器引起熄火案例全文（换档开关、火花塞无效，阀体油污卡滞，清洗后排除）；加速冲击案例的故障现象段。
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p48:e1
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 48
+  printed_page_label: '44'
+  section_id: c02cases02
+  asset_id: ''
+  locator: MD page:48 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 加速时自动变速器严重冲击案例的步骤1-6：HDS 无故障码、曾因壳体破裂换过总成、按经验判断内部碎片并做免拆清洗、清洗后确认油位路试故障消除。
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p48:e2
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 48
+  printed_page_label: '44'
+  section_id: c02cases02
+  asset_id: c02cases02-48-1
+  locator: MD page:48 图2-21至图2-24 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页四张操作照片的图题文字：起动 HDS 故障诊断仪、连接免拆清洗机、添加自动变速器油、起动免拆清洗机；图像内容未查看。
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p48:e3
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 48
+  printed_page_label: '44'
+  section_id: c02cases02
+  asset_id: ''
+  locator: MD page:48 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 第三节 制动系统故障诊断实例的节标题与小节标题，以及“制动系统常见故障及排除方法见表2-4”的指引句。
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e1
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 49
+  printed_page_label: '45'
+  section_id: c02cases02
+  asset_id: c02cases02-49-1
+  locator: MD page:49 表2-4 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_TABLE_DIRECT
+  observation_summary: 表2-4 制动系统检查表的制动不灵行：按踩踏板表现分三类（踩到底无反应、踏板能升高、踏板硬且效能差），各列主缸、卡钳、制动器等可能原因与对应检查方法；MD 文字层多栏交错，归属按语义重建。
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e2
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 49
+  printed_page_label: '45'
+  section_id: c02cases02
+  asset_id: c02cases02-49-1
+  locator: MD page:49 表2-4 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_TABLE_DIRECT
+  observation_summary: 表2-4 制动跑偏行：七项可能原因（轮胎、轴承、制动片、轮缸、制动盘、单边管路、制动蹄支承销）及各自对应的排除方法；表是否在 pdf 50 页续未确认。
+  reader_model: kimi-executor
 sections:
 - id: c01
   label: 第一章 新款本田车系概述与发动机故障诊断基础（printed 1-9）
@@ -21811,19 +24035,29 @@ sections:
   start_pdf_page: 32
   end_pdf_page: 34
   section_status: EXTRACTED
+- id: c02cases00
+  label: 第二章 新款飞度车系维修案例 第一节 案例 1-4（火花塞发抖、熄火无法起动、怠速抖动、曲轴位置传感器端部磨损；案例 4 末段由 c02cases01 补齐）
+  start_pdf_page: 35
+  end_pdf_page: 37
+  section_status: EXTRACTED
 - id: c02cases01
   label: 第二章 新款飞度车系维修案例：上一案例末段 + 案例 5-14（燃油/点火/怠速/蓄电池等）+ 二、发动机机械系统维修实例 1 气门摇臂弹簧异响（未完）
   start_pdf_page: 38
   end_pdf_page: 43
   section_status: EXTRACTED
+- id: c02cases02
+  label: 第二章（续）机械系统案例 1 复装与试车、案例 2 润滑油进水、变速器案例一至五（冷车前进档、异响、起步离合器磨损、自动熄火、加速冲击）+ 第三节 制动系统表 2-4（可能续于 pdf 50）
+  start_pdf_page: 44
+  end_pdf_page: 49
+  section_status: EXTRACTED
 coverage_summary:
   pages_total: 299
-  pages_processed: 37
-  pages_blocked: 262
-  assets_total: 38
-  assets_processed: 38
-  sections_total: 5
-  sections_closed: 5
+  pages_processed: 46
+  pages_blocked: 253
+  assets_total: 51
+  assets_processed: 48
+  sections_total: 7
+  sections_closed: 7
 review_status: GENERATED_REVIEW_PENDING
 page_ledger_ref: page-ledger.yaml
 generation_receipt:
@@ -21833,13 +24067,15 @@ generation_receipt:
   - kimi-executor
   - main-session (GLM-5.4)
   - main-session (k3.1-pro-highspeed)
-  generated_utc: '2026-11-30T03:08:49+00:00'
+  generated_utc: '2026-11-30T03:22:56+00:00'
   source_pdf_sha256: 9d5b28c5743157c7c0876668a27eb77df77919a9d6bc7720ae64f27b0c5de3fa
   chapters:
   - c01
   - c01t1
   - c01c3c4
   - c04dtc
+  - c02cases00
   - c02cases01
+  - c02cases02
   observations: local-private (not committed); evidence observation_summary in graph
   rights_note: local processing only; no external API upload performed
