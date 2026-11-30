@@ -1,5 +1,5 @@
 policy: equal normalized label+kind across books -> SAME_AS_CANDIDATE only; no auto same_as_verified; vehicle/transmission-variant merging forbidden without review
-candidates_total: 91
+candidates_total: 92
 candidates:
 - label_normalized: o形密封圈
   kind: Component
@@ -14,6 +14,14 @@ candidates:
   candidate_entity_ids:
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0312
   - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0201
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
+- label_normalized: 万向节
+  kind: Component
+  candidate_entity_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0303
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0450
+  - book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0309
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: 万向节
@@ -593,6 +601,7 @@ candidates:
   - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0462
   - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0496
   - book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0205
+  - book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0321
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: 起动机
@@ -638,6 +647,7 @@ candidates:
   candidate_entity_ids:
   - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0460
   - book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0206
+  - book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0310
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: 进油软管

@@ -249,3 +249,177 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p25:e1.  
 - **has_step**: 检测第五步：先拆下连接转向柱与转向器的中间轴，再把千分表测杆抵在转向柱下端并转动转向盘；跳动量若超出生产厂家规定的范围，说明转向轴已弯曲，应予更换。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p25:e1.  
+- **has_answer**: 问7问的是可调角度转向柱怎么拆，答案是一套从气囊控制器开始到转向轴衬套为止的典型拆卸步骤。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p26:e1.  
+- **has_variant**: 可调角度转向柱在设计上分两种：一种靠转向盘调角度，另一种靠转向柱本身调角度；拆卸时必须分别遵循生产厂家维修手册写明的步骤。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p26:e1.  
+- **labelled_as**: 图1-20可调角度的转向盘中，编号1的引线标注的是转向轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p26:e2.  
+- **labelled_as**: 图1-20中编号2指向的部件是万向节。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p26:e2.  
+- **labelled_as**: 图1-20中编号3对应的零件为转向盘。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p26:e2.  
+- **labelled_as**: 图1-20中编号4标注的部件是锁定钮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p26:e2.  
+- **labelled_as**: 图1-20中编号5指的是止动键。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p26:e2.  
+- **labelled_as**: 图1-20中编号6标注的是转向柱。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p26:e2.  
+- **labelled_as**: 图1-21旋转关节式可调角度转向柱中，编号1标注的是球面轴承。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p26:e3.  
+- **labelled_as**: 图1-21中编号2对应上转向轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p26:e3.  
+- **labelled_as**: 图1-21中编号3对应下转向轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p26:e3.  
+- **labelled_as**: 图1-22分解图里编号1标注的零件是转向柱上盖。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p27:e1.  
+- **labelled_as**: 图1-22中编号2是一个螺钉。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p27:e1.  
+- **labelled_as**: 图1-22中编号3标注的部件为转向减震器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p27:e1.  
+- **labelled_as**: 图1-22中编号4是转向柱总成。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p27:e1.  
+- **labelled_as**: 图1-22中编号5是一枚螺母。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p27:e1.  
+- **labelled_as**: 图1-22中编号6标注的部件为铰链总成。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p27:e1.  
+- **labelled_as**: 图1-22中编号7同样是一枚螺钉。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p27:e1.  
+- **labelled_as**: 图1-22中编号8标注的零件是防尘套。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p27:e1.  
+- **labelled_as**: 图1-22中编号9对应中间轴总成。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p27:e1.  
+- **labelled_as**: 图1-22中编号10也是一枚螺钉。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p27:e1.  
+- **labelled_as**: 图1-22中编号11标注的零件是转向柱下盖。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p27:e1.  
+- **labelled_as**: 图1-22中编号12又是一枚螺钉。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p27:e1.  
+- **labelled_as**: 图1-22中编号13对应转向盘底座。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p27:e1.  
+- **labelled_as**: 图1-22中编号14仍为螺钉。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p27:e1.  
+- **labelled_as**: 图1-22中编号15标注的零件叫第二护盖。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p27:e1.  
+- **labelled_as**: 图1-22中编号16是另一枚螺母。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p27:e1.  
+- **labelled_as**: 图1-22中编号17标注的是转向盘。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p27:e1.  
+- **labelled_as**: 图1-22中编号18为螺钉。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p27:e1.  
+- **labelled_as**: 图1-22中编号19标注的零件是第三护盖。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p27:e1.  
+- **labelled_as**: 图1-22中编号20也是螺钉之一。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p27:e1.  
+- **labelled_as**: 图1-22中编号21对应组合开关。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p27:e1.  
+- **labelled_as**: 图1-22中编号22还是螺钉。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p27:e1.  
+- **labelled_as**: 图1-22中编号23标注的部件是仪表板下装饰板。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p27:e1.  
+- **labelled_as**: 图1-22中编号24对应的零件为暖风导管。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p27:e1.  
+- **has_step**: 拆卸的第一步是先拆下气囊控制器与转向盘，然后拆下时钟发条形状接线或螺旋电缆。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p26:e4.  
+- **has_step**: 第2步是把点火开关顶端安装的点火钥匙筒照明装置拆下来，参见图1-23。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p26:e4.  
+- **has_step**: 第3步从转向轴的下端把万向节拆下来。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p26:e4.  
+- **has_step**: 第4步拆掉位于转向柱下部的护套以及固定它的卡子。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p26:e4.  
+- **has_step**: 第5步把安装在转向柱底部附近的转向减震器拆下。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p26:e4.  
+- **has_step**: 第6步旋出紧固螺钉后，把连着电线的组合开关卸下来，参见图1-22。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p26:e4.  
+- **has_step**: 第7步先在转向柱上的锥形头螺栓顶部冲出记号，再用直径3～4mm的钻头向螺栓顶部钻入，参见图1-24。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p26:e4.  
+- **has_step**: 第8步借助起螺栓器把锥形头螺栓拆下，同时让上支架和转向柱管分开，参见图1-25。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p26:e4.  
+- **has_step**: 第9步先用卡钳夹住压缩弹簧座，转动弹簧座将其卸下，接着把压缩弹簧和衬套取下来，参见图1-26。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p26:e4.  
+- **labelled_as**: 图1-23分解图中编号1标注的是一枚螺钉。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p28:e1.  
+- **labelled_as**: 图1-23中编号2对应的零件是钥匙联锁线圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p28:e1.  
+- **labelled_as**: 图1-23中编号3为螺钉。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p28:e1.  
+- **labelled_as**: 图1-23中编号4标注的部件是上支架。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p28:e1.  
+- **labelled_as**: 图1-23中编号5对应钥匙筒。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p28:e1.  
+- **labelled_as**: 图1-23中编号6也是螺钉。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p28:e1.  
+- **labelled_as**: 图1-23中编号7标注的零件为钥匙筒照明器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p28:e1.  
+- **labelled_as**: 图1-23中编号8是一枚卡环。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p28:e1.  
+- **labelled_as**: 图1-23中编号9对应上柱管。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p28:e1.  
+- **labelled_as**: 图1-23中编号10同样是螺钉。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p28:e1.  
+- **labelled_as**: 图1-23中编号11标注的零件是弹簧套。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p28:e1.  
+- **labelled_as**: 图1-23中编号12对应弹簧。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p28:e1.  
+- **labelled_as**: 图1-23中编号13标注的是主轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p28:e1.  
+- **labelled_as**: 图1-23中编号14对应的零件为轴套。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p28:e1.  
+- **labelled_as**: 图1-23中编号15标注的零件是压缩弹簧。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p28:e1.  
+- **labelled_as**: 图1-23中编号16是一枚平垫圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p28:e1.  
+- **labelled_as**: 图1-23中编号17对应弹簧座。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p28:e1.  
+- **labelled_as**: 图1-23中编号18仍是一枚螺钉。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p28:e1.  
+- **labelled_as**: 图1-23中编号19标注的零件叫主轴轴套。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p28:e1.  
+- **labelled_as**: 图1-23中编号20是另一枚卡环。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p28:e1.  
+- **labelled_as**: 图1-23中编号21对应下柱管。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p28:e1.  
+- **labelled_as**: 图1-23中编号22是第二枚平垫圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p28:e1.  
+- **labelled_as**: 图1-23中编号23标注的是螺母。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p28:e1.  
+- **labelled_as**: 图1-23中编号24对应的零件为斜杠杆。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p28:e1.  
+- **labelled_as**: 图1-23中编号25标注的零件是夹板。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p28:e1.  
+- **labelled_as**: 图1-23中编号26对应锥形头螺栓。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p28:e1.  
+- **labelled_as**: 图1-23中编号27标注的部件是固定支架。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p28:e1.  
+- **labelled_as**: 图1-23中编号28也是螺钉之一。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p28:e1.  
+- **labelled_as**: 图1-23中编号29对应万向节。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p28:e1.  
+- **labelled_as**: 图1-23中编号30又是一枚螺钉。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p28:e1.  
+- **labelled_as**: 图1-23中编号31同样是螺钉。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p28:e1.  
+- **labelled_as**: 图1-23中编号32标注的零件为保护套。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p28:e1.  
+- **labelled_as**: 图1-23中编号33还是螺钉。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p28:e1.  
+- **labelled_as**: 图1-23中编号34对应线夹。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p28:e1.  
+- **labelled_as**: 图1-23中编号35是图注螺钉组的最后一个编号。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p28:e1.  
+- **has_step**: 第10步用卡钳卡住拉力弹簧，把弹簧拉长后从转向柱上拆下来，参见图1-27。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p28:e2.  
+- **has_step**: 第11步用弹簧锁环钳子把转向柱上套管处的弹簧锁环卸下来，参见图1-28。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p28:e2.  
+- **has_step**: 第12步借助软锤敲击并用螺丝刀撬动，把上转向柱管内楔住的零件撬松，参见图1-29。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p28:e2.  
+- **has_step**: 第13步把上柱枢轴螺栓上装着的两个螺母拧下来，参见图1-30。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p30:e1.  
+- **has_step**: 第14步用塑料锤把枢轴螺栓从转向柱里敲出来，参见图1-31。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p30:e1.  
+- **has_step**: 第15步把上柱套管、调角杆总成和平垫圈一起拆下，参见图1-32。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p30:e1.  
+- **has_step**: 第16步把转向轴从转向柱上拆下来，参见图1-33。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p30:e1.  
+- **has_step**: 第17步先用弹簧锁环钳子拆掉转向轴轴套上方的弹簧锁环，随后取下转向轴衬套，整套拆卸到此完成，参见图1-34。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p30:e1.  
