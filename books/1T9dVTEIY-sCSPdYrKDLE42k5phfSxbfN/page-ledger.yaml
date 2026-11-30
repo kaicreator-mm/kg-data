@@ -226,41 +226,114 @@ pages:
   - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p23:e6
   note: markdown OCR layer + page images
 - pdf_index: 24
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_VISION
+  section_ids:
+  - c02c
+  assets:
+  - asset_id: c02c-24-1
+    asset_kind: FIGURE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页中部插图
+    note: null
+  evidence_ids:
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e1
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e2
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e4
+  note: scanned page visual reading (markdown OCR layer + page image; formulas checked
+    on a 300dpi crop)
 - pdf_index: 25
-  page_status: PENDING
-  section_ids: []
+  page_status: PROCESSED_VISION
+  section_ids:
+  - c02c
   assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  evidence_ids:
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p25:e1
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p25:e2
+  note: scanned page visual reading (markdown OCR layer + page image; formulas checked
+    on a 300dpi crop)
 - pdf_index: 26
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_VISION
+  section_ids:
+  - c02c
+  assets:
+  - asset_id: c02c-26-1
+    asset_kind: FIGURE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页中部图3.1
+    note: null
+  - asset_id: c02c-26-2
+    asset_kind: FORMULA
+    asset_status: INTERPRETED_SCOPED
+    bbox: 正文区三条公式
+    note: 滑移率定义式第二式分子中 ω 后的斜体字符（形似 γ，疑为 r）; 不等式中 F_z 的符号含义（本页未定义）
+  evidence_ids:
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p26:e1
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p26:e2
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p26:e3
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p26:e4
+  note: scanned page visual reading (markdown OCR layer + page image; formulas checked
+    on a 300dpi crop)
 - pdf_index: 27
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_VISION
+  section_ids:
+  - c02c
+  assets:
+  - asset_id: c02c-27-1
+    asset_kind: FIGURE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页上部图3.2
+    note: null
+  evidence_ids:
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e1
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e2
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e3
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e4
+  note: scanned page visual reading (markdown OCR layer + page image; formulas checked
+    on a 300dpi crop)
 - pdf_index: 28
-  page_status: PENDING
-  section_ids: []
+  page_status: PROCESSED_VISION
+  section_ids:
+  - c02c
   assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  evidence_ids:
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e1
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e2
+  note: scanned page visual reading (markdown OCR layer + page image; formulas checked
+    on a 300dpi crop)
 - pdf_index: 29
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_VISION
+  section_ids:
+  - c02c
+  assets:
+  - asset_id: c02c-29-1
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页上部结构框图
+    note: null
+  - asset_id: c02c-29-2
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页上部工作原理流程
+    note: null
+  - asset_id: c02c-29-3
+    asset_kind: FIGURE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页下部左图 图3.3
+    note: null
+  - asset_id: c02c-29-4
+    asset_kind: FIGURE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页下部右图 图3.4
+    note: null
+  evidence_ids:
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e1
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e2
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e3
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e4
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e5
+  note: scanned page visual reading (markdown OCR layer + page image; formulas checked
+    on a 300dpi crop)
 - pdf_index: 30
   page_status: PENDING
   section_ids: []

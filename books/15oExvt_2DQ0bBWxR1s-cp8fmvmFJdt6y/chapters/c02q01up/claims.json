@@ -1,0 +1,1490 @@
+{
+ "book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+ "chapter_id": "c02q01up",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0601",
+   "label": "如何检修气缸的圆度、圆柱度误差（第二篇问1）",
+   "kind": "Question",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0602",
+   "label": "气缸圆度与圆柱度检修测量法",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0603",
+   "label": "气缸圆度",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0604",
+   "label": "气缸圆柱度",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0605",
+   "label": "气缸（缸筒）",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0606",
+   "label": "量缸表（内径百分表）",
+   "kind": "Tool",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0607",
+   "label": "外径千分尺",
+   "kind": "Tool",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0608",
+   "label": "卡尺",
+   "kind": "Tool",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0609",
+   "label": "钢直尺",
+   "kind": "Tool",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0610",
+   "label": "千分表",
+   "kind": "Tool",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0611",
+   "label": "气缸测量断面①（上部）",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0612",
+   "label": "气缸测量断面②（中部）",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0613",
+   "label": "气缸测量断面③（下部）",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0616",
+   "label": "表2-1 气缸圆度圆柱度计算记录表",
+   "kind": "Document",
+   "applicability": ""
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0001",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0601",
+   "predicate": "has_answer",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0602",
+   "value": null,
+   "statement": "第二篇问1问的是气缸圆度、圆柱度误差怎样检修；书中的回答是一套完整的气缸磨损测量流程，涵盖测量断面选取、量具准备、量缸表组装校对、进缸测量与读数计算。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0002",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0602",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "在活塞全行程范围内选①、②、③三个断面附近测取缸径数据",
+   "statement": "测缸径时在活塞全行程范围内选①、②、③三个断面附近测取数据，这样才能正确测出气缸的最大磨损量以及圆度、圆柱度误差。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "三",
+    "断",
+    "面",
+    "位",
+    "置",
+    "关",
+    "系",
+    "见",
+    "图",
+    "2",
+    "-",
+    "1",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0003",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0611",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "第1道活塞环上止点稍下处",
+   "statement": "上部断面①取在第1道活塞环到达上止点时稍靠下的位置，书中指出该断面通常就是气缸磨损最严重的地方。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0004",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0612",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "活塞上、下止点中间的位置",
+   "statement": "中部断面②取在气缸中部，对应活塞位于上止点与下止点之间行程的中点处。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0005",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0613",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "活塞到下止点最下一道活塞环对应的位置附近",
+   "statement": "下部断面③选在活塞行至下止点时最下面一道活塞环所对着的缸壁位置附近。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0006",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0605",
+   "predicate": "labelled_as",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0611",
+   "value": "①",
+   "statement": "图2-1（气缸体的测量部位）中编号①标在缸筒上部断面处。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0007",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0605",
+   "predicate": "labelled_as",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0612",
+   "value": "②",
+   "statement": "图2-1中编号②标在缸筒中部断面处。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0008",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0605",
+   "predicate": "labelled_as",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0613",
+   "value": "③",
+   "statement": "图2-1中编号③标在缸筒下部断面处。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0009",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0605",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "图2-1在断面①处画出A、B两个双向箭头",
+   "statement": "图2-1在断面①处画出两个互相垂直的双向箭头：A沿气缸轴线方向、B垂直于轴线（沿直径方向），示意每个断面要测的两个方向。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "A、B两个字母的含义书中正文未作文字说明，此处按箭头指向判读为轴向与径向"
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0010",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0605",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "图2-1在①、③断面旁各标注10的尺寸线",
+   "statement": "图2-1在断面①与缸顶之间、断面③与缸底附近各画有数值为10的尺寸线。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "图中未注明该尺寸的单位与基准，按图判读为两断面距缸顶、缸底约10mm"
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0011",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0602",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "测量前清洗擦干缸筒与缸体上平面，并清洁全部量具",
+   "statement": "准备工作的第一步是把被检气缸的缸筒及缸体上平面清洗、擦干，同时把此次测量要用的各量具都清洁干净。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "涉",
+    "及",
+    "量",
+    "具",
+    "：",
+    "千",
+    "分",
+    "尺",
+    "、",
+    "卡",
+    "尺",
+    "、",
+    "量",
+    "缸",
+    "表",
+    "、",
+    "钢",
+    "直",
+    "尺",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0012",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0609",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "测气缸长度并画轴向、径向测量位置线",
+   "statement": "钢直尺在本流程中的用途是量取气缸长度，并据此在缸筒内标画出计划测量的轴向与径向位置。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0013",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0602",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "用卡尺测气缸口直径，卡尺须与气缸平面垂直",
+   "statement": "准备工作的第二步是用卡尺测量气缸口处的直径，测量时卡尺必须与气缸平面保持垂直。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p45:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "两",
+    "个",
+    "内",
+    "量",
+    "爪",
+    "贴",
+    "住",
+    "缸",
+    "壁",
+    "时",
+    "要",
+    "轻",
+    "轻",
+    "晃",
+    "动",
+    "卡",
+    "尺",
+    "以",
+    "取",
+    "得",
+    "最",
+    "大",
+    "直",
+    "径",
+    "读",
+    "数",
+    "，",
+    "随",
+    "后",
+    "锁",
+    "紧",
+    "卡",
+    "尺",
+    "锁",
+    "紧",
+    "螺",
+    "母",
+    "再",
+    "读",
+    "数",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0014",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0608",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图2-2",
+   "statement": "图2-2（测量气缸直径）为双手持卡尺在缸体缸口上测量直径的操作照片。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p45:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0015",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0602",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "千分尺先校零，误差用校正扳手调整并记录",
+   "statement": "第三步是把千分尺校零：校量杆必须放平，放得不平校零就不准；若发现零位有误差，用校正扳手对固定套筒或旋转套筒进行调校，并把误差值记录下来。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p45:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "操",
+    "作",
+    "示",
+    "意",
+    "见",
+    "图",
+    "2",
+    "-",
+    "3",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0016",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0607",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图2-3",
+   "statement": "图2-3（千分尺校零及调整）为千分尺校零与套筒调整的多幅操作照片。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p45:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0017",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0602",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "把千分尺调到所测气缸的标准直径尺寸",
+   "statement": "第四步按被测气缸直径的名义尺寸，把千分尺预先调到该气缸的标准直径值，为校对量缸表做准备。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p45:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0018",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0602",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "按缸径选接杆旋入量缸表下端，百分表测量杆比缸径大0.5~1.0mm",
+   "statement": "第五步按气缸直径大小选接杆旋进量缸表下端：用百分表时测量杆长度应比缸径大0.5～1.0mm，例如缸径81.01mm时接杆取80～90mm、调整垫片取2mm；改用千分表时则选与气缸尺寸相近的规格，同样算例下垫片取1mm。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p45:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "示",
+    "例",
+    "缸",
+    "径",
+    "8",
+    "1",
+    ".",
+    "0",
+    "1",
+    "m",
+    "m",
+    "：",
+    "百",
+    "分",
+    "表",
+    "接",
+    "杆",
+    "8",
+    "0",
+    "~",
+    "9",
+    "0",
+    "m",
+    "m",
+    "、",
+    "垫",
+    "片",
+    "2",
+    "m",
+    "m",
+    "；",
+    "千",
+    "分",
+    "表",
+    "接",
+    "杆",
+    "8",
+    "0",
+    "~",
+    "9",
+    "0",
+    "m",
+    "m",
+    "、",
+    "垫",
+    "片",
+    "1",
+    "m",
+    "m",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0019",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0606",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "杆件分垫片调整式与螺旋调整式两种",
+   "statement": "量缸表的杆件有两种结构形式：一种靠垫片调整，另一种靠螺旋调整。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p45:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0020",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0602",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "测量杆装上支架并按表种预留预压缩量",
+   "statement": "第六步把已装好紧固螺母的测量杆装到支架上；装百分表时要预留0.5～1.0mm的预压缩量，若用千分表则预压缩0.1～0.2mm。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p46:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "百",
+    "分",
+    "表",
+    "预",
+    "压",
+    "缩",
+    "0",
+    ".",
+    "5",
+    "~",
+    "1",
+    ".",
+    "0",
+    "m",
+    "m",
+    "；",
+    "千",
+    "分",
+    "表",
+    "预",
+    "压",
+    "缩",
+    "0",
+    ".",
+    "1",
+    "~",
+    "0",
+    ".",
+    "2",
+    "m",
+    "m",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0021",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0606",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图2-4",
+   "statement": "图2-4（装上量缸表进行预压缩）并列两幅表盘照片，a)为百分表预压缩状态，b)为千分表预压缩状态。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p46:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0022",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0602",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "组装后简单检查、再次清洁，持表拿隔热套",
+   "statement": "第七步：量缸表组装完成后先做一次简单检查并再次清洁；持表时一手拿住隔热套，另一只手托住下部靠近本体的部位。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p46:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0023",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0606",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图2-5",
+   "statement": "图2-5（量缸表的正确拿法）为单手拿隔热套、另一手托住表体下部的持表姿势照片。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p46:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0024",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0602",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "用外径千分尺按标准尺寸校对量缸表并对零",
+   "statement": "第八步按被测气缸的标准尺寸，用外径千分尺校对量缸表：给测杆留出适当伸长量（预压0.5～1.0mm），右手拇指轻旋表盘让大指针的零位对正指针，记住小针指示的毫米数，固定接杆螺母后再复核一次；校对时测头要分别顶在千分尺前后测砧的中央，保证量缸表处于垂直位置。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p46:e1",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p47:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "预",
+    "压",
+    "0",
+    ".",
+    "5",
+    "~",
+    "1",
+    ".",
+    "0",
+    "m",
+    "m",
+    "；",
+    "测",
+    "头",
+    "分",
+    "别",
+    "顶",
+    "住",
+    "千",
+    "分",
+    "尺",
+    "前",
+    "后",
+    "测",
+    "砧",
+    "中",
+    "央",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0025",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0602",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "先测垂直于曲轴轴线方向的气缸上部直径",
+   "statement": "正式测量从气缸上部开始：把内径百分表的测杆伸进缸筒上部，对准第一道活塞环处于上止点位置时所对着的缸壁处，先测垂直于曲轴轴线方向那个方位的直径。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p46:e1",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p47:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "测",
+    "杆",
+    "对",
+    "准",
+    "第",
+    "一",
+    "道",
+    "活",
+    "塞",
+    "环",
+    "上",
+    "止",
+    "点",
+    "对",
+    "应",
+    "的",
+    "缸",
+    "壁",
+    "位",
+    "置",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0026",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0602",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "导向轮端先倾斜入缸，摆动表杆至与缸轴成直角",
+   "statement": "进缸手法：先把导向轮端倾斜着放进气缸，再让测量接杆端进入，然后贴着缸壁摆动表杆，直到量缸表的测量杆与气缸轴线成直角为止。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p47:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0027",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0602",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "测量端放不进气缸时禁止硬放",
+   "statement": "测量端必须放进缸体内测量；如果塞不进去，绝不能用力硬放，否则会把量缸表损坏。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p47:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0028",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0606",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图2-6",
+   "statement": "图2-6（量缸表校零）为手持量缸表与表盘（盘面标0.01mm）特写的照片组合。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p47:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0029",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0602",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "导向轮两个支脚与气缸壁紧密配合",
+   "statement": "测量中还要求导向轮的两个支脚与气缸壁贴合紧密，不得悬空。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p47:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "示",
+    "意",
+    "见",
+    "图",
+    "2",
+    "-",
+    "7",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0030",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0606",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图2-7",
+   "statement": "图2-7（量缸表的使用方法）为量缸表伸入缸筒内测量位置的两幅照片。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p47:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0031",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0606",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "百分表表盘刻度为100，每格0.01mm",
+   "statement": "量缸表所配百分表的圆表盘刻度共100格，指针在盘上每转过一格对应0.01mm。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p47:e1",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p48:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0032",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0610",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "每格0.001mm，小表盘每格0.1mm、一圈1mm",
+   "statement": "千分表表盘每一格代表0.001mm；它的小表盘每转一格是0.1mm，指针转满一圈相当于1mm。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p48:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0033",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0606",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "小指针每格1mm",
+   "statement": "量缸表表盘上的小指针每移动一格代表1mm。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p48:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0034",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0602",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "顺时针离0位取差、逆时针离0位取和",
+   "statement": "读数方向规则：测量中表针顺时针离开零位，说明缸径比标准尺寸小，测量值是标准缸径减去偏离格数对应的量；表针逆时针离开零位，说明缸径比标准尺寸大，测量值是标准缸径加上偏离格数对应的量。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p48:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0035",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0602",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "小针移动超1mm时实测值相应加减1mm",
+   "statement": "若测量期间小指针移动量超过1mm，应在实际测量结果中相应地加上或减去1mm。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p48:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0036",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0602",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "81.01mm校零例：逆偏2格读81.03mm、顺偏2格读80.99mm",
+   "statement": "书例：按标准缸径81.01mm对零后，若测量时大指针逆时针偏转2格，读数为81.01mm加0.02mm即81.03mm；若顺时针偏转2格，读数为81.01mm减0.02mm即80.99mm。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p48:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "示",
+    "例",
+    "基",
+    "于",
+    "标",
+    "准",
+    "缸",
+    "径",
+    "8",
+    "1",
+    ".",
+    "0",
+    "1",
+    "m",
+    "m",
+    "、",
+    "每",
+    "格",
+    "0",
+    ".",
+    "0",
+    "1",
+    "m",
+    "m",
+    "的",
+    "百",
+    "分",
+    "表",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0037",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0606",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图2-8",
+   "statement": "图2-8（量缸表的读法）并列两幅表盘照片：a)指针逆时针离开0位，b)指针顺时针离开0位。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p48:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0038",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0602",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "放入气缸后前后轻摆，指针偏转最大时读数",
+   "statement": "读取数值时把量缸表放进气缸后前后轻轻摆动，当指针偏转达到最大——也就是量缸表与气缸真正成直角的瞬间——读取该数值。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p48:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "操",
+    "作",
+    "示",
+    "意",
+    "见",
+    "图",
+    "2",
+    "-",
+    "9",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0039",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0602",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "拿入拿出气缸时禁止拖擦测头",
+   "statement": "书中特别提示：量缸表放进或取出气缸的过程中，不允许让测头在缸壁上拖擦。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p48:e1",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0040",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0602",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "读数时眼睛与表面同一水平面",
+   "statement": "读数的第一条提示是让视线与表盘表面处于同一水平面，避免斜视读数引入偏差。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0041",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0602",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "活动测杆与气缸轴线保持垂直才能测准",
+   "statement": "第二条提示：测量时必须让量缸表的活动测杆与气缸轴线保持垂直，测量结果才准确。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0042",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0602",
+   "predicate": "uses_record_sheet",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0616",
+   "value": null,
+   "statement": "第三条提示：完成各点测量后，按表2-1的格式记录并计算气缸的圆度与圆柱度。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0043",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0616",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "表头字段：气缸号、位置号、直径1（轴或纵向）、直径2（横或径向）、圆度、圆柱度",
+   "statement": "表2-1是一张空白计算记录表，列为气缸号、位置号、直径1（轴或纵向）、直径2（横或径向）、圆度、圆柱度六栏。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0044",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0616",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "每缸记上部、中部、下部三行，示例为两缸",
+   "statement": "表2-1按每个气缸三行编排，对应同一缸的上部、中部、下部三个测量位置；书中的样表列出两个气缸（位置1系列与位置2系列）共六行。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0045",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0606",
+   "predicate": "illustrated_by",
+   "object_id": null,
+   "value": "图2-9",
+   "statement": "图2-9（用同样方法测其他位置）左侧线图示意量表在缸筒内摆动读数的动作，右侧照片显示量表伸入缸筒测量其他位置。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0046",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0601",
+   "predicate": "has_answer",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0603",
+   "value": null,
+   "statement": "问1所问的圆度误差部分，答案落在按三个断面测得的缸径数据计算气缸圆度并按表2-1记录这一环节。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0047",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0601",
+   "predicate": "has_answer",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0604",
+   "value": null,
+   "statement": "问1所问的圆柱度误差部分，答案落在同一批断面直径数据的整理与按表2-1计算圆柱度这一环节。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0551",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0601",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0602",
+   "predicate": "has_answer",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0001"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0552",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0605",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0611",
+   "predicate": "labelled_as",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0006"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0553",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0605",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0612",
+   "predicate": "labelled_as",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0007"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0554",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0605",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0613",
+   "predicate": "labelled_as",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0008"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0555",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0602",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0616",
+   "predicate": "uses_record_sheet",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0042"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0556",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0601",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0603",
+   "predicate": "has_answer",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0046"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0557",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0601",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0604",
+   "predicate": "has_answer",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q01up:0047"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 44,
+   "printed_page_label": "34",
+   "section_id": "c02q01up",
+   "asset_id": "c02q01up-44-1",
+   "locator": "MD page:44 + page image p0044_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "第二篇篇首页起问1标题与小节(1)(2)正文，给出三测量断面位置定义及清洗准备要求",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 44,
+   "printed_page_label": "34",
+   "section_id": "c02q01up",
+   "asset_id": "c02q01up-44-1",
+   "locator": "MD page:44 图2-1 + page image p0044_150dpi + crop p0044_crop1_300dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图2-1缸筒图标注三个测量断面编号、轴向径向箭头及两处10尺寸线",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p45:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 45,
+   "printed_page_label": "35",
+   "section_id": "c02q01up",
+   "asset_id": "c02q01up-45-1",
+   "locator": "MD page:45 + page image p0045_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "准备步骤2)至5)正文，含卡尺测缸口操作要领与接杆垫片选择数值算例",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p45:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 45,
+   "printed_page_label": "35",
+   "section_id": "c02q01up",
+   "asset_id": "c02q01up-45-1",
+   "locator": "MD page:45 图2-2 + page image p0045_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图2-2照片演示手持卡尺测缸体缸口直径的操作姿势",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p45:e3",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 45,
+   "printed_page_label": "35",
+   "section_id": "c02q01up",
+   "asset_id": "c02q01up-45-2",
+   "locator": "MD page:45 图2-3 + page image p0045_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图2-3照片组展示千分尺校零及套筒调整操作",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p46:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 46,
+   "printed_page_label": "36",
+   "section_id": "c02q01up",
+   "asset_id": "c02q01up-46-1",
+   "locator": "MD page:46 + page image p0046_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "步骤6)至8)及小节(3)开头正文，含预压缩量数值与量缸表校对要领",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p46:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 46,
+   "printed_page_label": "36",
+   "section_id": "c02q01up",
+   "asset_id": "c02q01up-46-1",
+   "locator": "MD page:46 图2-4 + page image p0046_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图2-4两幅表盘照片分别演示百分表与千分表的预压缩",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p46:e3",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 46,
+   "printed_page_label": "36",
+   "section_id": "c02q01up",
+   "asset_id": "c02q01up-46-2",
+   "locator": "MD page:46 图2-5 + page image p0046_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图2-5照片演示量缸表的正确持表姿势",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p47:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 47,
+   "printed_page_label": "37",
+   "section_id": "c02q01up",
+   "asset_id": "c02q01up-47-1",
+   "locator": "MD page:47 + page image p0047_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "小节(3)续与三条测量注意事项及(4)读数方法起句",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p47:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 47,
+   "printed_page_label": "37",
+   "section_id": "c02q01up",
+   "asset_id": "c02q01up-47-1",
+   "locator": "MD page:47 图2-6 + page image p0047_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图2-6照片组合展示量缸表校零持表姿势与0.01mm表盘特写",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p47:e3",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 47,
+   "printed_page_label": "37",
+   "section_id": "c02q01up",
+   "asset_id": "c02q01up-47-2",
+   "locator": "MD page:47 图2-7 + page image p0047_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图2-7照片展示量缸表在缸筒内的测量位置",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p48:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 48,
+   "printed_page_label": "38",
+   "section_id": "c02q01up",
+   "asset_id": "c02q01up-48-1",
+   "locator": "MD page:48 + page image p0048_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "读数方法1)续至4)正文，含表盘分度值、读数方向规则与81.01mm算例",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p48:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 48,
+   "printed_page_label": "38",
+   "section_id": "c02q01up",
+   "asset_id": "c02q01up-48-1",
+   "locator": "MD page:48 图2-8 + page image p0048_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图2-8两幅表盘照片分别演示指针逆时针与顺时针离开0位的读法",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 49,
+   "printed_page_label": "39",
+   "section_id": "c02q01up",
+   "asset_id": "c02q01up-49-2",
+   "locator": "MD page:49 + page image p0049_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "禁止拖擦测头提示续句、读数提示①②③及被截断的修理尺寸公式起句",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 49,
+   "printed_page_label": "39",
+   "section_id": "c02q01up",
+   "asset_id": "c02q01up-49-1",
+   "locator": "MD page:49 图2-9 + page image p0049_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图2-9左线图右照片，示意用量缸表以同样摆动方法测其他位置",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e3",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 49,
+   "printed_page_label": "39",
+   "section_id": "c02q01up",
+   "asset_id": "c02q01up-49-2",
+   "locator": "MD page:49 表2-1 + page image p0049_150dpi",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "observation_summary": "表2-1空白记录表结构，六列表头与每缸上中下三行、两缸样例",
+   "reader_model": "glm-flash-free"
+  }
+ ],
+ "open_questions": [
+  "问1第(5)条「气缸修理尺寸计算公式」在pdf页49（印刷页39）页末被截断，页面止于「气缸修理尺寸=气缸最大」，公式其余内容在pdf页50及以后，超出本章页范围，未抽成claim，需由下一章接续。",
+  "图2-1中字母A、B的含义（轴向/径向）书中无文字说明，仅按箭头方向判读，见claim 0009 unknowns。"
+ ]
+}

@@ -1,4 +1,4 @@
-merged_at_utc: '2026-11-30T00:25:34+00:00'
+merged_at_utc: '2026-11-30T00:31:46+00:00'
 writer: zcode-main-session:global-integrator (single-writer queue)
 inputs:
 - book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
@@ -18,21 +18,21 @@ inputs:
   evidence: 211
   graph_sha256: 3be83550472227a34cf56551a7fe7727591c75ba2a8a8365bb8d2e724720cbdc
 - book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
-  graph_revision: 5
+  graph_revision: 6
   review_status: GENERATED_REVIEW_PENDING
   book_status:
     pages_total: 206
-    pages_processed: 29
-    pages_blocked: 177
-    assets_total: 29
-    assets_processed: 24
-    sections_total: 5
-    sections_closed: 5
-  claims: 654
-  entities: 480
-  edges: 549
-  evidence: 58
-  graph_sha256: 7f1d70650b177cbc907177b7ab23fae9efc7ddf4f34a812037734a585707d9ec
+    pages_processed: 35
+    pages_blocked: 171
+    assets_total: 39
+    assets_processed: 34
+    sections_total: 6
+    sections_closed: 6
+  claims: 701
+  entities: 496
+  edges: 556
+  evidence: 74
+  graph_sha256: c1ddab9837d97d22dcff214580bbdf7520623df3f78235ccb2ed2a31e89b2c0c
 - book_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8
   graph_revision: 2
   review_status: GENERATED_REVIEW_PENDING
@@ -290,30 +290,30 @@ inputs:
   evidence: 78
   graph_sha256: 98127867d6f8c247d2968810ac6ab59ca27c34935a1ef7837b7db427b1c6494d
 - book_id: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN
-  graph_revision: 1
+  graph_revision: 2
   review_status: GENERATED_REVIEW_PENDING
   book_status:
     pages_total: 198
-    pages_processed: 4
-    pages_blocked: 194
-    assets_total: 6
-    assets_processed: 5
-    sections_total: 1
-    sections_closed: 1
-  claims: 182
-  entities: 99
-  edges: 114
-  evidence: 22
-  graph_sha256: b73ee1533a34a1fe42055f2d4e2301deb5d0e0c24deb71721baf4955dc577eaf
+    pages_processed: 10
+    pages_blocked: 188
+    assets_total: 14
+    assets_processed: 13
+    sections_total: 2
+    sections_closed: 2
+  claims: 263
+  entities: 148
+  edges: 140
+  evidence: 43
+  graph_sha256: 022da24676f25e13037c5ee9645193ab250c85d6d7448e39573df8aa9e75efba
 master:
   books: 19
-  entities: 3079
-  claims: 6042
-  edges: 3338
-  evidence: 1268
-  alignment_candidates: 93
+  entities: 3144
+  claims: 6170
+  edges: 3371
+  evidence: 1305
+  alignment_candidates: 94
 merge_status: PROVISIONAL_NO_ENTITY_COLLAPSE
-expected_base_head: 49ebc16efc1ea2fefdec4967a6ee97d08fb2154b
+expected_base_head: ce9954b896c947ee7c55ab36d6b254acc6cffb02
 rights_gate_this_round:
   17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:
     gate: PASS

@@ -1314,3 +1314,97 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p43:e1.  
 - **located_at**: 性能观察孔布置在蓄电池顶部。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p43:e1.  
+- **has_answer**: 第二篇问1问的是气缸圆度、圆柱度误差怎样检修；书中的回答是一套完整的气缸磨损测量流程，涵盖测量断面选取、量具准备、量缸表组装校对、进缸测量与读数计算。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e1.  
+- **has_step**: 测缸径时在活塞全行程范围内选①、②、③三个断面附近测取数据，这样才能正确测出气缸的最大磨损量以及圆度、圆柱度误差。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e1.  
+- **has_value**: 上部断面①取在第1道活塞环到达上止点时稍靠下的位置，书中指出该断面通常就是气缸磨损最严重的地方。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e1.  
+- **has_value**: 中部断面②取在气缸中部，对应活塞位于上止点与下止点之间行程的中点处。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e1.  
+- **has_value**: 下部断面③选在活塞行至下止点时最下面一道活塞环所对着的缸壁位置附近。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e1.  
+- **labelled_as**: 图2-1（气缸体的测量部位）中编号①标在缸筒上部断面处。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e2.  
+- **labelled_as**: 图2-1中编号②标在缸筒中部断面处。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e2.  
+- **labelled_as**: 图2-1中编号③标在缸筒下部断面处。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e2.  
+- **has_value**: 图2-1在断面①处画出两个互相垂直的双向箭头：A沿气缸轴线方向、B垂直于轴线（沿直径方向），示意每个断面要测的两个方向。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e2.  
+- **has_value**: 图2-1在断面①与缸顶之间、断面③与缸底附近各画有数值为10的尺寸线。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e2.  
+- **has_step**: 准备工作的第一步是把被检气缸的缸筒及缸体上平面清洗、擦干，同时把此次测量要用的各量具都清洁干净。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e1.  
+- **has_value**: 钢直尺在本流程中的用途是量取气缸长度，并据此在缸筒内标画出计划测量的轴向与径向位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e1.  
+- **has_step**: 准备工作的第二步是用卡尺测量气缸口处的直径，测量时卡尺必须与气缸平面保持垂直。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p45:e1.  
+- **illustrated_by**: 图2-2（测量气缸直径）为双手持卡尺在缸体缸口上测量直径的操作照片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p45:e2.  
+- **has_step**: 第三步是把千分尺校零：校量杆必须放平，放得不平校零就不准；若发现零位有误差，用校正扳手对固定套筒或旋转套筒进行调校，并把误差值记录下来。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p45:e1.  
+- **illustrated_by**: 图2-3（千分尺校零及调整）为千分尺校零与套筒调整的多幅操作照片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p45:e3.  
+- **has_step**: 第四步按被测气缸直径的名义尺寸，把千分尺预先调到该气缸的标准直径值，为校对量缸表做准备。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p45:e1.  
+- **has_step**: 第五步按气缸直径大小选接杆旋进量缸表下端：用百分表时测量杆长度应比缸径大0.5～1.0mm，例如缸径81.01mm时接杆取80～90mm、调整垫片取2mm；改用千分表时则选与气缸尺寸相近的规格，同样算例下垫片取1mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p45:e1.  
+- **has_value**: 量缸表的杆件有两种结构形式：一种靠垫片调整，另一种靠螺旋调整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p45:e1.  
+- **has_step**: 第六步把已装好紧固螺母的测量杆装到支架上；装百分表时要预留0.5～1.0mm的预压缩量，若用千分表则预压缩0.1～0.2mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p46:e1.  
+- **illustrated_by**: 图2-4（装上量缸表进行预压缩）并列两幅表盘照片，a)为百分表预压缩状态，b)为千分表预压缩状态。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p46:e2.  
+- **has_step**: 第七步：量缸表组装完成后先做一次简单检查并再次清洁；持表时一手拿住隔热套，另一只手托住下部靠近本体的部位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p46:e1.  
+- **illustrated_by**: 图2-5（量缸表的正确拿法）为单手拿隔热套、另一手托住表体下部的持表姿势照片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p46:e3.  
+- **has_step**: 第八步按被测气缸的标准尺寸，用外径千分尺校对量缸表：给测杆留出适当伸长量（预压0.5～1.0mm），右手拇指轻旋表盘让大指针的零位对正指针，记住小针指示的毫米数，固定接杆螺母后再复核一次；校对时测头要分别顶在千分尺前后测砧的中央，保证量缸表处于垂直位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p46:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p47:e1.  
+- **has_step**: 正式测量从气缸上部开始：把内径百分表的测杆伸进缸筒上部，对准第一道活塞环处于上止点位置时所对着的缸壁处，先测垂直于曲轴轴线方向那个方位的直径。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p46:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p47:e1.  
+- **has_step**: 进缸手法：先把导向轮端倾斜着放进气缸，再让测量接杆端进入，然后贴着缸壁摆动表杆，直到量缸表的测量杆与气缸轴线成直角为止。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p47:e1.  
+- **has_step**: 测量端必须放进缸体内测量；如果塞不进去，绝不能用力硬放，否则会把量缸表损坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p47:e1.  
+- **illustrated_by**: 图2-6（量缸表校零）为手持量缸表与表盘（盘面标0.01mm）特写的照片组合。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p47:e2.  
+- **has_step**: 测量中还要求导向轮的两个支脚与气缸壁贴合紧密，不得悬空。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p47:e1.  
+- **illustrated_by**: 图2-7（量缸表的使用方法）为量缸表伸入缸筒内测量位置的两幅照片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p47:e3.  
+- **has_value**: 量缸表所配百分表的圆表盘刻度共100格，指针在盘上每转过一格对应0.01mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p47:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p48:e1.  
+- **has_value**: 千分表表盘每一格代表0.001mm；它的小表盘每转一格是0.1mm，指针转满一圈相当于1mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p48:e1.  
+- **has_value**: 量缸表表盘上的小指针每移动一格代表1mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p48:e1.  
+- **has_value**: 读数方向规则：测量中表针顺时针离开零位，说明缸径比标准尺寸小，测量值是标准缸径减去偏离格数对应的量；表针逆时针离开零位，说明缸径比标准尺寸大，测量值是标准缸径加上偏离格数对应的量。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p48:e1.  
+- **has_value**: 若测量期间小指针移动量超过1mm，应在实际测量结果中相应地加上或减去1mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p48:e1.  
+- **has_value**: 书例：按标准缸径81.01mm对零后，若测量时大指针逆时针偏转2格，读数为81.01mm加0.02mm即81.03mm；若顺时针偏转2格，读数为81.01mm减0.02mm即80.99mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p48:e1.  
+- **illustrated_by**: 图2-8（量缸表的读法）并列两幅表盘照片：a)指针逆时针离开0位，b)指针顺时针离开0位。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p48:e2.  
+- **has_step**: 读取数值时把量缸表放进气缸后前后轻轻摆动，当指针偏转达到最大——也就是量缸表与气缸真正成直角的瞬间——读取该数值。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p48:e1.  
+- **has_value**: 书中特别提示：量缸表放进或取出气缸的过程中，不允许让测头在缸壁上拖擦。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p48:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e1.  
+- **has_value**: 读数的第一条提示是让视线与表盘表面处于同一水平面，避免斜视读数引入偏差。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e1.  
+- **has_value**: 第二条提示：测量时必须让量缸表的活动测杆与气缸轴线保持垂直，测量结果才准确。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e1.  
+- **uses_record_sheet**: 第三条提示：完成各点测量后，按表2-1的格式记录并计算气缸的圆度与圆柱度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e1.  
+- **has_value**: 表2-1是一张空白计算记录表，列为气缸号、位置号、直径1（轴或纵向）、直径2（横或径向）、圆度、圆柱度六栏。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e3.  
+- **has_value**: 表2-1按每个气缸三行编排，对应同一缸的上部、中部、下部三个测量位置；书中的样表列出两个气缸（位置1系列与位置2系列）共六行。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e3.  
+- **illustrated_by**: 图2-9（用同样方法测其他位置）左侧线图示意量表在缸筒内摆动读数的动作，右侧照片显示量表伸入缸筒测量其他位置。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e2.  
+- **has_answer**: 问1所问的圆度误差部分，答案落在按三个断面测得的缸径数据计算气缸圆度并按表2-1记录这一环节。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e1.  
+- **has_answer**: 问1所问的圆柱度误差部分，答案落在同一批断面直径数据的整理与按表2-1计算圆柱度这一环节。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e1.  

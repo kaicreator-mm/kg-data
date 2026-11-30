@@ -35,7 +35,7 @@
     {
       "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
       "@type": "auto:KnowledgeGraph",
-      "canonicalJson": "{\"book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"coverage_summary\":{\"assets_processed\":5,\"assets_total\":6,\"pages_blocked\":194,\"pages_processed\":4,\"pages_total\":198,\"sections_closed\":1,\"sections_total\":1},\"generation_receipt\":{\"chapters\":[\"c02s1s2\"],\"extractors\":[\"glm-flash-user\"],\"generated_utc\":\"2026-11-29T20:50:33+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"0364927be1800863eee177829f5b8c2b2df629de83b14e1502129547548bfb52\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":1,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":23,\"id\":\"c02s1s2\",\"label\":\"学习情境二 停车制动失效故障的诊断与修复：一、驻车制动器的概述；二、中央制动器（pdf 20-23）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":20}],\"source\":{\"drive_file_id\":\"1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"edition\":null,\"isbn\":null,\"pdf_page_count\":198,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"0364927be1800863eee177829f5b8c2b2df629de83b14e1502129547548bfb52\",\"title\":\"汽车行驶转向制动系统的故障诊断与修复（褚红宽主编）\"}}",
+      "canonicalJson": "{\"book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"coverage_summary\":{\"assets_processed\":13,\"assets_total\":14,\"pages_blocked\":188,\"pages_processed\":10,\"pages_total\":198,\"sections_closed\":2,\"sections_total\":2},\"generation_receipt\":{\"chapters\":[\"c02s1s2\",\"c02c\"],\"extractors\":[\"glm-flash-free\",\"glm-flash-user\"],\"generated_utc\":\"2026-11-30T00:30:52+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"0364927be1800863eee177829f5b8c2b2df629de83b14e1502129547548bfb52\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":2,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":23,\"id\":\"c02s1s2\",\"label\":\"学习情境二 停车制动失效故障的诊断与修复：一、驻车制动器的概述；二、中央制动器（pdf 20-23）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":20},{\"end_pdf_page\":29,\"id\":\"c02c\",\"label\":\"学习情境二末尾（带驻车制动机构的盘式制动器，图 2.7）+ 学习情境三 ABS 失效故障的诊断与修复：一、概述（理论基础、制动力与滑移率公式、ABS 功用与分类、控制过程）；二、结构与工作原理（传感器：轮速传感器、G 传感器，图 3.1~3.4）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":24}],\"source\":{\"drive_file_id\":\"1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"edition\":null,\"isbn\":null,\"pdf_page_count\":198,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"0364927be1800863eee177829f5b8c2b2df629de83b14e1502129547548bfb52\",\"title\":\"汽车行驶转向制动系统的故障诊断与修复（褚红宽主编）\"}}",
       "ontologyVersion": "automotive-books-kg-ontology-1.0",
       "reviewStatus": "GENERATED_REVIEW_PENDING",
       "schemaVersion": "1.0.0"
@@ -59,6 +59,496 @@
       "domain": "",
       "kind": "assembly",
       "label": "中央制动器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0201",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0201\",\"kind\":\"Component\",\"label\":\"鼓式行车制动器（浮式支撑制动蹄，兼作驻车制动器）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "鼓式行车制动器（浮式支撑制动蹄，兼作驻车制动器）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0202",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0202\",\"kind\":\"Component\",\"label\":\"驻车制动机械促动装置（鼓式制动器内）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "驻车制动机械促动装置（鼓式制动器内）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0203",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0203\",\"kind\":\"Component\",\"label\":\"驻车制动杠杆（鼓式制动器）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "驻车制动杠杆（鼓式制动器）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0204",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0204\",\"kind\":\"Component\",\"label\":\"驻车制动推杆\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "驻车制动推杆"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0205",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0205\",\"kind\":\"Component\",\"label\":\"平头销\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "平头销"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0206",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0206\",\"kind\":\"Component\",\"label\":\"推杆外弹簧\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "推杆外弹簧"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0207",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0207\",\"kind\":\"Component\",\"label\":\"推杆内弹簧\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "推杆内弹簧"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0208",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0208\",\"kind\":\"Component\",\"label\":\"后制动蹄\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "后制动蹄"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0209",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0209\",\"kind\":\"Component\",\"label\":\"前制动蹄\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "前制动蹄"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0210",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0210\",\"kind\":\"Component\",\"label\":\"驻车制动拉绳\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "驻车制动拉绳"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211\",\"kind\":\"Component\",\"label\":\"带驻车制动机构的盘式制动器（浮式制动钳）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "带驻车制动机构的盘式制动器（浮式制动钳）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0212",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0212\",\"kind\":\"Component\",\"label\":\"制动钳体\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "制动钳体"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0213",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0213\",\"kind\":\"Component\",\"label\":\"活塞护罩\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "活塞护罩"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0214",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0214\",\"kind\":\"Component\",\"label\":\"活塞密封圈\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "活塞密封圈"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0215",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0215\",\"kind\":\"Component\",\"label\":\"自调螺杆密封圈\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "自调螺杆密封圈"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0216",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0216\",\"kind\":\"Component\",\"label\":\"膜片弹簧支撑垫圈\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "膜片弹簧支撑垫圈"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0217",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0217\",\"kind\":\"Component\",\"label\":\"驻车制动杠杆护罩\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "驻车制动杠杆护罩"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0218",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0218\",\"kind\":\"Component\",\"label\":\"驻车制动杠杆（盘式制动钳）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "驻车制动杠杆（盘式制动钳）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0219",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0219\",\"kind\":\"Component\",\"label\":\"膜片弹簧\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "膜片弹簧"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0220",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0220\",\"kind\":\"Component\",\"label\":\"自调螺杆\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "自调螺杆"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0221",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0221\",\"kind\":\"Component\",\"label\":\"挡片\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "挡片"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0222",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0222\",\"kind\":\"Component\",\"label\":\"推力球轴承\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "推力球轴承"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0223",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0223\",\"kind\":\"Component\",\"label\":\"自调螺母\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "自调螺母"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0224",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0224\",\"kind\":\"Component\",\"label\":\"扭簧\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "扭簧"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0225",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0225\",\"kind\":\"Component\",\"label\":\"活塞（盘式制动钳）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "活塞（盘式制动钳）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0226",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0226\",\"kind\":\"Concept\",\"label\":\"汽车制动性\"}",
+      "domain": "",
+      "kind": "Concept",
+      "label": "汽车制动性"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0227",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0227\",\"kind\":\"Concept\",\"label\":\"制动效能\"}",
+      "domain": "",
+      "kind": "Concept",
+      "label": "制动效能"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0228",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0228\",\"kind\":\"Parameter\",\"label\":\"地面制动力（F_t）\"}",
+      "domain": "",
+      "kind": "Parameter",
+      "label": "地面制动力（F_t）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0229",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0229\",\"kind\":\"Parameter\",\"label\":\"附着力（F_φ）\"}",
+      "domain": "",
+      "kind": "Parameter",
+      "label": "附着力（F_φ）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0230",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0230\",\"kind\":\"Formula\",\"label\":\"制动力不等式（F_t ≤ F_φ = F_z·μ_纵）\"}",
+      "domain": "",
+      "kind": "Formula",
+      "label": "制动力不等式（F_t ≤ F_φ = F_z·μ_纵）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0231",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0231\",\"kind\":\"Parameter\",\"label\":\"制动器制动力（F_u）\"}",
+      "domain": "",
+      "kind": "Parameter",
+      "label": "制动器制动力（F_u）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0232",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0232\",\"kind\":\"Parameter\",\"label\":\"滑移率（S）\"}",
+      "domain": "",
+      "kind": "Parameter",
+      "label": "滑移率（S）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0233",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0233\",\"kind\":\"Parameter\",\"label\":\"纵向附着系数（μ_纵）\"}",
+      "domain": "",
+      "kind": "Parameter",
+      "label": "纵向附着系数（μ_纵）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0234",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0234\",\"kind\":\"Formula\",\"label\":\"函数关系式 μ_纵 = μ_纵(S)\"}",
+      "domain": "",
+      "kind": "Formula",
+      "label": "函数关系式 μ_纵 = μ_纵(S)"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0235",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0235\",\"kind\":\"Formula\",\"label\":\"滑移率定义式\"}",
+      "domain": "",
+      "kind": "Formula",
+      "label": "滑移率定义式"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0236",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0236\",\"kind\":\"Concept\",\"label\":\"制动稳定性\"}",
+      "domain": "",
+      "kind": "Concept",
+      "label": "制动稳定性"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0237",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0237\",\"kind\":\"Parameter\",\"label\":\"侧向附着系数（横向附着系数 μ_横）\"}",
+      "domain": "",
+      "kind": "Parameter",
+      "label": "侧向附着系数（横向附着系数 μ_横）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238\",\"kind\":\"System\",\"label\":\"ABS（防抱死制动系统）\"}",
+      "domain": "",
+      "kind": "System",
+      "label": "ABS（防抱死制动系统）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0239",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0239\",\"kind\":\"Symptom\",\"label\":\"前轮制动抱死\"}",
+      "domain": "",
+      "kind": "Symptom",
+      "label": "前轮制动抱死"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0240",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0240\",\"kind\":\"Symptom\",\"label\":\"后轮制动抱死\"}",
+      "domain": "",
+      "kind": "Symptom",
+      "label": "后轮制动抱死"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0241",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0241\",\"kind\":\"Parameter\",\"label\":\"制动系统压力（p）\"}",
+      "domain": "",
+      "kind": "Parameter",
+      "label": "制动系统压力（p）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0242",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0242\",\"kind\":\"Parameter\",\"label\":\"制动踏板力（F_p）\"}",
+      "domain": "",
+      "kind": "Parameter",
+      "label": "制动踏板力（F_p）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0243",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0243\",\"kind\":\"Sensor\",\"label\":\"车轮转速传感器（轮速传感器/转速传感器）\"}",
+      "domain": "",
+      "kind": "Sensor",
+      "label": "车轮转速传感器（轮速传感器/转速传感器）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0244",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0244\",\"kind\":\"Sensor\",\"label\":\"车速传感器\"}",
+      "domain": "",
+      "kind": "Sensor",
+      "label": "车速传感器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0245",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0245\",\"kind\":\"Sensor\",\"label\":\"汽车减速度传感器（G传感器）\"}",
+      "domain": "",
+      "kind": "Sensor",
+      "label": "汽车减速度传感器（G传感器）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0246",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0246\",\"kind\":\"ECU\",\"label\":\"ABS 电控单元（ABS ECU）\"}",
+      "domain": "",
+      "kind": "ECU",
+      "label": "ABS 电控单元（ABS ECU）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0247",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0247\",\"kind\":\"Actuator\",\"label\":\"ABS 压力调节装置（电磁阀等）\"}",
+      "domain": "",
+      "kind": "Actuator",
+      "label": "ABS 压力调节装置（电磁阀等）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0248",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0248\",\"kind\":\"Component\",\"label\":\"ABS 警示灯\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "ABS 警示灯"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0249",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0249\",\"kind\":\"Symptom\",\"label\":\"车轮抱死（制动中）\"}",
+      "domain": "",
+      "kind": "Symptom",
+      "label": "车轮抱死（制动中）"
     },
     {
       "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k03",
@@ -1029,6 +1519,2148 @@
       "domain": "",
       "kind": "component",
       "label": "楔形调节块拉力弹簧"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0001",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0001\",\"object_id\":null,\"predicate\":\"has_design_characteristic\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"该鼓式制动器的制动蹄为浮式支撑：蹄块上下两个支撑部位都被加工成弧面，蹄块下端抵在装于制动底板的支撑板上，上端的促动力由轮缸活塞经两侧支撑块施加，整个蹄块能沿支撑平面少量浮动。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0201\",\"unknowns\":\"本页文字未给出该鼓式制动器的图号，浮式支撑插图的部件编号在前一页\",\"value\":\"制动蹄上下两个支撑部位均加工出弧面；蹄的下端抵靠在固定于制动底板的支撑板上；促动力由轮缸活塞经两侧支撑块作用到蹄的上端；蹄可沿支撑面少量浮动\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_design_characteristic",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "该鼓式制动器的制动蹄为浮式支撑：蹄块上下两个支撑部位都被加工成弧面，蹄块下端抵在装于制动底板的支撑板上，上端的促动力由轮缸活塞经两侧支撑块施加，整个蹄块能沿支撑平面少量浮动。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0201",
+      "unknowns": "本页文字未给出该鼓式制动器的图号，浮式支撑插图的部件编号在前一页",
+      "value": "制动蹄上下两个支撑部位均加工出弧面；蹄的下端抵靠在固定于制动底板的支撑板上；促动力由轮缸活塞经两侧支撑块作用到蹄的上端；蹄可沿支撑面少量浮动"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0002",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0002\",\"object_id\":null,\"predicate\":\"has_design_characteristic\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"由于蹄块可沿支撑面浮动，这种支撑方式一方面让制动蹄自动定心，另一方面保证蹄片与制动鼓的接触覆盖全部摩擦表面。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0201\",\"unknowns\":\"\",\"value\":\"浮动的蹄块既能自行对中，又能与制动鼓内圆全面贴合\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_design_characteristic",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "由于蹄块可沿支撑面浮动，这种支撑方式一方面让制动蹄自动定心，另一方面保证蹄片与制动鼓的接触覆盖全部摩擦表面。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0201",
+      "unknowns": "",
+      "value": "浮动的蹄块既能自行对中，又能与制动鼓内圆全面贴合"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0003",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0003\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0202\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"因为该行车制动器还要承担驻车制动功能，制动器内部另装了一套纯机械式的驻车促动装置。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0201\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0202",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "因为该行车制动器还要承担驻车制动功能，制动器内部另装了一套纯机械式的驻车促动装置。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0201",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0004",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"连\",\"接\",\"部\",\"位\",\"为\",\"杠\",\"杆\",\"上\",\"端\",\"，\",\"中\",\"间\",\"件\",\"为\",\"平\",\"头\",\"销\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0004\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0208\",\"predicate\":\"attaches_to\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"驻车制动杠杆的上端借助一枚平头销与后制动蹄铰接在一起。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0203\",\"unknowns\":\"部件编号出自上一页插图，本页未给出图号\",\"value\":null}",
+      "conditions": [
+        "连",
+        "接",
+        "部",
+        "位",
+        "为",
+        "杠",
+        "杆",
+        "上",
+        "端",
+        "，",
+        "中",
+        "间",
+        "件",
+        "为",
+        "平",
+        "头",
+        "销",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0208",
+      "predicate": "attaches_to",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "驻车制动杠杆的上端借助一枚平头销与后制动蹄铰接在一起。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0203",
+      "unknowns": "部件编号出自上一页插图，本页未给出图号"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0005",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"杠\",\"杆\",\"上\",\"部\",\"嵌\",\"入\",\"推\",\"杆\",\"右\",\"端\",\"切\",\"槽\",\"，\",\"作\",\"为\",\"中\",\"间\",\"支\",\"点\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0005\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0204\",\"predicate\":\"engages_with\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"驻车制动杠杆的上部卡进驻车制动推杆右端的切槽里，推杆切槽成为杠杆的中间支点。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0203\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "杠",
+        "杆",
+        "上",
+        "部",
+        "嵌",
+        "入",
+        "推",
+        "杆",
+        "右",
+        "端",
+        "切",
+        "槽",
+        "，",
+        "作",
+        "为",
+        "中",
+        "间",
+        "支",
+        "点",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0204",
+      "predicate": "engages_with",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "驻车制动杠杆的上部卡进驻车制动推杆右端的切槽里，推杆切槽成为杠杆的中间支点。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0203",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0006",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"连\",\"接\",\"部\",\"位\",\"为\",\"杠\",\"杆\",\"下\",\"端\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0006\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0210\",\"predicate\":\"connects_to\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"驻车制动杠杆的下端与驻车拉绳相连，驻车操纵力经拉绳传入。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0203\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "连",
+        "接",
+        "部",
+        "位",
+        "为",
+        "杠",
+        "杆",
+        "下",
+        "端",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0210",
+      "predicate": "connects_to",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "驻车制动杠杆的下端与驻车拉绳相连，驻车操纵力经拉绳传入。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0203",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0007",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"推\",\"杆\",\"两\",\"端\",\"均\",\"设\",\"切\",\"槽\",\"，\",\"前\",\"后\",\"蹄\",\"腹\",\"板\",\"分\",\"别\",\"嵌\",\"入\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0007\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0204\",\"predicate\":\"engages_with\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"后制动蹄的腹板卡在驻车制动推杆一端的切槽之中。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0208\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "推",
+        "杆",
+        "两",
+        "端",
+        "均",
+        "设",
+        "切",
+        "槽",
+        "，",
+        "前",
+        "后",
+        "蹄",
+        "腹",
+        "板",
+        "分",
+        "别",
+        "嵌",
+        "入",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0204",
+      "predicate": "engages_with",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "后制动蹄的腹板卡在驻车制动推杆一端的切槽之中。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0208",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0008",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"推\",\"杆\",\"两\",\"端\",\"均\",\"设\",\"切\",\"槽\",\"，\",\"前\",\"后\",\"蹄\",\"腹\",\"板\",\"分\",\"别\",\"嵌\",\"入\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0008\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0204\",\"predicate\":\"engages_with\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"前制动蹄的腹板卡在驻车制动推杆另一端的切槽之中。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0209\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "推",
+        "杆",
+        "两",
+        "端",
+        "均",
+        "设",
+        "切",
+        "槽",
+        "，",
+        "前",
+        "后",
+        "蹄",
+        "腹",
+        "板",
+        "分",
+        "别",
+        "嵌",
+        "入",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0204",
+      "predicate": "engages_with",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "前制动蹄的腹板卡在驻车制动推杆另一端的切槽之中。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0209",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0009",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0009\",\"object_id\":null,\"predicate\":\"has_installation\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"推杆外弹簧的挂装位置：弹簧一端钩住驻车制动杠杆伸出的左弯舌，另一端钩住后制动蹄的腹板。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0206\",\"unknowns\":\"\",\"value\":\"左端钩在驻车制动杠杆的左弯舌上，右端钩在后制动蹄的腹板上\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_installation",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "推杆外弹簧的挂装位置：弹簧一端钩住驻车制动杠杆伸出的左弯舌，另一端钩住后制动蹄的腹板。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0206",
+      "unknowns": "",
+      "value": "左端钩在驻车制动杠杆的左弯舌上，右端钩在后制动蹄的腹板上"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0010",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0010\",\"object_id\":null,\"predicate\":\"has_installation\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"推杆内弹簧的挂装位置：弹簧一端钩住前制动蹄的腹板，另一端钩住驻车制动杠杆的右弯舌。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0207\",\"unknowns\":\"\",\"value\":\"左端钩在前制动蹄的腹板上，右端钩在驻车制动杠杆的右弯舌上\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_installation",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "推杆内弹簧的挂装位置：弹簧一端钩住前制动蹄的腹板，另一端钩住驻车制动杠杆的右弯舌。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0207",
+      "unknowns": "",
+      "value": "左端钩在前制动蹄的腹板上，右端钩在驻车制动杠杆的右弯舌上"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0011",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0011\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0212\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图2.7 所示浮式制动钳剖视图中，编号1对应的零件是制动钳体。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211\",\"unknowns\":\"\",\"value\":\"图2.7 编号1\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0212",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图2.7 所示浮式制动钳剖视图中，编号1对应的零件是制动钳体。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211",
+      "unknowns": "",
+      "value": "图2.7 编号1"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0012",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0012\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0213\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图2.7 剖视图中编号2指引的零件是活塞护罩。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211\",\"unknowns\":\"\",\"value\":\"图2.7 编号2\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0213",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图2.7 剖视图中编号2指引的零件是活塞护罩。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211",
+      "unknowns": "",
+      "value": "图2.7 编号2"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0013",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0013\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0214\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图2.7 剖视图中编号3指引的零件是活塞密封圈。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211\",\"unknowns\":\"\",\"value\":\"图2.7 编号3\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0214",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图2.7 剖视图中编号3指引的零件是活塞密封圈。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211",
+      "unknowns": "",
+      "value": "图2.7 编号3"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0014",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0014\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0215\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图2.7 剖视图中编号4指引的零件是自调螺杆密封圈。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211\",\"unknowns\":\"\",\"value\":\"图2.7 编号4\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0215",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图2.7 剖视图中编号4指引的零件是自调螺杆密封圈。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211",
+      "unknowns": "",
+      "value": "图2.7 编号4"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0015",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0015\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0216\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图2.7 剖视图中编号5指引的零件是膜片弹簧支撑垫圈。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211\",\"unknowns\":\"\",\"value\":\"图2.7 编号5\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0216",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图2.7 剖视图中编号5指引的零件是膜片弹簧支撑垫圈。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211",
+      "unknowns": "",
+      "value": "图2.7 编号5"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0016",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0016\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0217\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图2.7 剖视图中编号6指引的零件是驻车制动杠杆护罩。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211\",\"unknowns\":\"\",\"value\":\"图2.7 编号6\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0217",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图2.7 剖视图中编号6指引的零件是驻车制动杠杆护罩。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211",
+      "unknowns": "",
+      "value": "图2.7 编号6"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0017",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0017\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0218\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图2.7 剖视图中编号7指引的零件是驻车制动杠杆（盘式制动钳上的）。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211\",\"unknowns\":\"\",\"value\":\"图2.7 编号7\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0218",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图2.7 剖视图中编号7指引的零件是驻车制动杠杆（盘式制动钳上的）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211",
+      "unknowns": "",
+      "value": "图2.7 编号7"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0018",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0018\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0219\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图2.7 剖视图中编号8指引的零件是膜片弹簧。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211\",\"unknowns\":\"\",\"value\":\"图2.7 编号8\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0219",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图2.7 剖视图中编号8指引的零件是膜片弹簧。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211",
+      "unknowns": "",
+      "value": "图2.7 编号8"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0019",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0019\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0220\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图2.7 剖视图中编号9指引的零件是自调螺杆。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211\",\"unknowns\":\"\",\"value\":\"图2.7 编号9\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0220",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图2.7 剖视图中编号9指引的零件是自调螺杆。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211",
+      "unknowns": "",
+      "value": "图2.7 编号9"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0020",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0020\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0221\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图2.7 剖视图中编号10指引的零件是挡片。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211\",\"unknowns\":\"\",\"value\":\"图2.7 编号10\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0221",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图2.7 剖视图中编号10指引的零件是挡片。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211",
+      "unknowns": "",
+      "value": "图2.7 编号10"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0021",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0021\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0222\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图2.7 剖视图中编号11指引的零件是推力球轴承。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211\",\"unknowns\":\"\",\"value\":\"图2.7 编号11\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0222",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图2.7 剖视图中编号11指引的零件是推力球轴承。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211",
+      "unknowns": "",
+      "value": "图2.7 编号11"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0022",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0022\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0223\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图2.7 剖视图中编号12指引的零件是自调螺母。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211\",\"unknowns\":\"\",\"value\":\"图2.7 编号12\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0223",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图2.7 剖视图中编号12指引的零件是自调螺母。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211",
+      "unknowns": "",
+      "value": "图2.7 编号12"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0023",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0023\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0224\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图2.7 剖视图中编号13指引的零件是扭簧。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211\",\"unknowns\":\"\",\"value\":\"图2.7 编号13\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0224",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图2.7 剖视图中编号13指引的零件是扭簧。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211",
+      "unknowns": "",
+      "value": "图2.7 编号13"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0024",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0024\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0225\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图2.7 剖视图中编号14指引的零件是活塞（盘式制动钳的）。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211\",\"unknowns\":\"\",\"value\":\"图2.7 编号14\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0225",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图2.7 剖视图中编号14指引的零件是活塞（盘式制动钳的）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211",
+      "unknowns": "",
+      "value": "图2.7 编号14"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0025",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e2\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0025\",\"object_id\":null,\"predicate\":\"has_design_characteristic\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"驻车自调机构的螺杆-螺母-扭簧布置：带粗牙螺纹的螺杆左段旋装着自调螺母并穿过钳体孔，螺母的螺纹凸缘左方被扭簧箍紧；扭簧一端固连于活塞，另一端只是自由地顶在螺母上。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211\",\"unknowns\":\"\",\"value\":\"自调螺杆穿过制动钳体上的孔；螺杆左端粗牙螺纹段上悬装自调螺母，螺母螺纹凸缘左侧被扭簧箍住；扭簧一端固定在活塞上，另一端自由抵靠螺母\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_design_characteristic",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "驻车自调机构的螺杆-螺母-扭簧布置：带粗牙螺纹的螺杆左段旋装着自调螺母并穿过钳体孔，螺母的螺纹凸缘左方被扭簧箍紧；扭簧一端固连于活塞，另一端只是自由地顶在螺母上。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211",
+      "unknowns": "",
+      "value": "自调螺杆穿过制动钳体上的孔；螺杆左端粗牙螺纹段上悬装自调螺母，螺母螺纹凸缘左侧被扭簧箍住；扭簧一端固定在活塞上，另一端自由抵靠螺母"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0026",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e2\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0026\",\"object_id\":null,\"predicate\":\"has_design_characteristic\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"驻车自调机构的传力与复位件布置：膜片弹簧让螺杆右端斜面始终贴住驻车制动杠杆的凸轮斜面；推力球轴承装在螺母凸缘的右侧，外侧由固定于活塞的挡片遮封。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211\",\"unknowns\":\"\",\"value\":\"膜片弹簧使自调螺杆右端斜面与驻车制动杠杆的凸轮斜面保持贴合；推力球轴承固定在螺母凸缘右侧，由固定在活塞上的挡片封住\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_design_characteristic",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "驻车自调机构的传力与复位件布置：膜片弹簧让螺杆右端斜面始终贴住驻车制动杠杆的凸轮斜面；推力球轴承装在螺母凸缘的右侧，外侧由固定于活塞的挡片遮封。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211",
+      "unknowns": "",
+      "value": "膜片弹簧使自调螺杆右端斜面与驻车制动杠杆的凸轮斜面保持贴合；推力球轴承固定在螺母凸缘右侧，由固定在活塞上的挡片封住"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0027",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"前\",\"提\",\"：\",\"制\",\"动\",\"间\",\"隙\",\"大\",\"于\",\"标\",\"准\",\"值\",\"，\",\"进\",\"行\",\"行\",\"车\",\"制\",\"动\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e4\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0027\",\"object_id\":null,\"predicate\":\"has_working_principle\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"行车制动过程中的间隙自调原理：当制动间隙超过标准值时，活塞在液压作用下左移；由于螺杆被凸轮斜面和膜片弹簧约束，既不能旋转也不能轴向窜动，待挡片与推力球轴承的间隙耗尽后，活塞的液压推力便经由该轴承压到螺母凸缘上，逼使螺母转动，并随活塞一道相对螺杆继续左移，直到制动器的过量间隙被消除；此期间扭簧张开，螺圈直径略有增大。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211\",\"unknowns\":\"\",\"value\":\"制动间隙大于标准值时行车制动：活塞在液压下左移；螺杆受凸轮斜面与膜片弹簧限制不能转动也不能轴向移动；挡片与推力球轴承间隙消失后，液压推力经轴承作用到螺母凸缘，迫使螺母转动并随活塞相对螺杆左移，直到过量间隙消失；扭簧随之张开、螺圈直径略有增大\"}",
+      "conditions": [
+        "前",
+        "提",
+        "：",
+        "制",
+        "动",
+        "间",
+        "隙",
+        "大",
+        "于",
+        "标",
+        "准",
+        "值",
+        "，",
+        "进",
+        "行",
+        "行",
+        "车",
+        "制",
+        "动",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_working_principle",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "行车制动过程中的间隙自调原理：当制动间隙超过标准值时，活塞在液压作用下左移；由于螺杆被凸轮斜面和膜片弹簧约束，既不能旋转也不能轴向窜动，待挡片与推力球轴承的间隙耗尽后，活塞的液压推力便经由该轴承压到螺母凸缘上，逼使螺母转动，并随活塞一道相对螺杆继续左移，直到制动器的过量间隙被消除；此期间扭簧张开，螺圈直径略有增大。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211",
+      "unknowns": "",
+      "value": "制动间隙大于标准值时行车制动：活塞在液压下左移；螺杆受凸轮斜面与膜片弹簧限制不能转动也不能轴向移动；挡片与推力球轴承间隙消失后，液压推力经轴承作用到螺母凸缘，迫使螺母转动并随活塞相对螺杆左移，直到过量间隙消失；扭簧随之张开、螺圈直径略有增大"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0028",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"撤\",\"除\",\"液\",\"压\",\"（\",\"行\",\"车\",\"制\",\"动\",\"结\",\"束\",\"）\",\"后\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p25:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0028\",\"object_id\":null,\"predicate\":\"has_working_principle\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"自调完成后的回位与保持：撤压后活塞由密封圈推动退回，停在相当于标准间隙的位置；扭簧自由端因摩擦力矩不复存在而转回原处，螺母则保持制动开始前的轴向位置不动，这样挡片与推力球轴承之间的间隙又回到原值。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211\",\"unknowns\":\"\",\"value\":\"撤除液压后：活塞密封圈使活塞退回到对应标准间隙的位置；扭簧自由端因摩擦力矩消失转回原位；自调螺母保持制动前的轴向位置，挡片与推力球轴承间间隙恢复原值\"}",
+      "conditions": [
+        "撤",
+        "除",
+        "液",
+        "压",
+        "（",
+        "行",
+        "车",
+        "制",
+        "动",
+        "结",
+        "束",
+        "）",
+        "后",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p25:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_working_principle",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "自调完成后的回位与保持：撤压后活塞由密封圈推动退回，停在相当于标准间隙的位置；扭簧自由端因摩擦力矩不复存在而转回原处，螺母则保持制动开始前的轴向位置不动，这样挡片与推力球轴承之间的间隙又回到原值。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211",
+      "unknowns": "",
+      "value": "撤除液压后：活塞密封圈使活塞退回到对应标准间隙的位置；扭簧自由端因摩擦力矩消失转回原位；自调螺母保持制动前的轴向位置，挡片与推力球轴承间间隙恢复原值"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0029",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"施\",\"行\",\"驻\",\"车\",\"制\",\"动\",\"时\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p25:e2\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0029\",\"object_id\":null,\"predicate\":\"has_working_principle\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"驻车制动的施力原理：拉紧驻车制动时，杠杆上的凸轮推动螺杆带着螺母一同左移，直到螺母顶住活塞底部；此时扭簧阻止螺母相对螺杆向右倒转，轴向推力便经活塞传给制动块而产生制动力。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211\",\"unknowns\":\"\",\"value\":\"施行驻车制动：杠杆凸轮推动自调螺杆连同螺母一起左移，至螺母接触活塞底部；因扭簧阻碍，螺母不可能倒转相对螺杆右移；轴向推力经活塞传到制动块实现制动\"}",
+      "conditions": [
+        "施",
+        "行",
+        "驻",
+        "车",
+        "制",
+        "动",
+        "时",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p25:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_working_principle",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "驻车制动的施力原理：拉紧驻车制动时，杠杆上的凸轮推动螺杆带着螺母一同左移，直到螺母顶住活塞底部；此时扭簧阻止螺母相对螺杆向右倒转，轴向推力便经活塞传给制动块而产生制动力。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211",
+      "unknowns": "",
+      "value": "施行驻车制动：杠杆凸轮推动自调螺杆连同螺母一起左移，至螺母接触活塞底部；因扭簧阻碍，螺母不可能倒转相对螺杆右移；轴向推力经活塞传到制动块实现制动"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0030",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"解\",\"除\",\"驻\",\"车\",\"制\",\"动\",\"时\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p25:e2\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0030\",\"object_id\":null,\"predicate\":\"has_working_principle\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"驻车制动解除过程：膜片弹簧推动自调螺杆，使其跟随驻车制动杠杆一起退回原位。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211\",\"unknowns\":\"\",\"value\":\"解除驻车制动时，自调螺杆在膜片弹簧作用下随驻车制动杠杆回位\"}",
+      "conditions": [
+        "解",
+        "除",
+        "驻",
+        "车",
+        "制",
+        "动",
+        "时",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p25:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_working_principle",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "驻车制动解除过程：膜片弹簧推动自调螺杆，使其跟随驻车制动杠杆一起退回原位。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211",
+      "unknowns": "",
+      "value": "解除驻车制动时，自调螺杆在膜片弹簧作用下随驻车制动杠杆回位"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0031",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p26:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0031\",\"object_id\":null,\"predicate\":\"has_design_characteristic\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"理论基础部分把制动效能的衡量归纳为三项指标：制动距离、制动时间与制动减速度。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0227\",\"unknowns\":\"\",\"value\":\"制动距离、制动时间、制动减速度\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p26:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_design_characteristic",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "理论基础部分把制动效能的衡量归纳为三项指标：制动距离、制动时间与制动减速度。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0227",
+      "unknowns": "",
+      "value": "制动距离、制动时间、制动减速度"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0032",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p26:e4\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0032\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FORMULA_DIRECT\",\"statement\":\"制动力关系式：地面制动力 F_t 不超过附着力 F_φ，且 F_φ 等于 F_z 与纵向附着系数 μ_纵 的乘积。符号含义（依图3.1图注）：F_t 为地面制动力，F_φ 为附着力，p 为制动系统压力，F_p 为制动踏板力；μ_纵 为纵向附着系数。力、压力、踏板力等量的单位书中本页未标注；式中 F_z 的含义本页未作定义。书中未给该式编号。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0230\",\"unknowns\":\"F_z 的符号含义本页图注与正文均未定义\",\"value\":\"F_t ≤ F_φ = F_z · μ_纵\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p26:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FORMULA_DIRECT",
+      "statement": "制动力关系式：地面制动力 F_t 不超过附着力 F_φ，且 F_φ 等于 F_z 与纵向附着系数 μ_纵 的乘积。符号含义（依图3.1图注）：F_t 为地面制动力，F_φ 为附着力，p 为制动系统压力，F_p 为制动踏板力；μ_纵 为纵向附着系数。力、压力、踏板力等量的单位书中本页未标注；式中 F_z 的含义本页未作定义。书中未给该式编号。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0230",
+      "unknowns": "F_z 的符号含义本页图注与正文均未定义",
+      "value": "F_t ≤ F_φ = F_z · μ_纵"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0033",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"图\",\"3\",\".\",\"1\",\" \",\"O\",\"A\",\"段\",\"；\",\"此\",\"时\",\" \",\"F\",\"_\",\"t\",\" \",\"=\",\" \",\"F\",\"_\",\"u\",\"；\",\"同\",\"时\",\"也\",\"随\",\" \",\"F\",\"_\",\"p\",\" \",\"增\",\"大\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p26:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0033\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0241\",\"predicate\":\"increases_with\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"在图3.1的OA段，地面制动力与制动器制动力 F_u 相等，并随制动系统压力 p 或制动踏板力 F_p 的增大而上升。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0228\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "图",
+        "3",
+        ".",
+        "1",
+        " ",
+        "O",
+        "A",
+        "段",
+        "；",
+        "此",
+        "时",
+        " ",
+        "F",
+        "_",
+        "t",
+        " ",
+        "=",
+        " ",
+        "F",
+        "_",
+        "u",
+        "；",
+        "同",
+        "时",
+        "也",
+        "随",
+        " ",
+        "F",
+        "_",
+        "p",
+        " ",
+        "增",
+        "大",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p26:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0241",
+      "predicate": "increases_with",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "在图3.1的OA段，地面制动力与制动器制动力 F_u 相等，并随制动系统压力 p 或制动踏板力 F_p 的增大而上升。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0228",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0034",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"图\",\"3\",\".\",\"1\",\" \",\"A\",\"B\",\"段\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p26:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0034\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0229\",\"predicate\":\"has_limit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"进入图3.1的AB段后，地面制动力不再随制动系统压力 p 或制动踏板力 F_p 增大，被钳制在附着力 F_φ 的水平上。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0228\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "图",
+        "3",
+        ".",
+        "1",
+        " ",
+        "A",
+        "B",
+        "段",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p26:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0229",
+      "predicate": "has_limit",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "进入图3.1的AB段后，地面制动力不再随制动系统压力 p 或制动踏板力 F_p 增大，被钳制在附着力 F_φ 的水平上。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0228",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0035",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p26:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0035\",\"object_id\":null,\"predicate\":\"has_working_principle\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"书中以箭头链概括制动效能与各力、系数的联动关系：制动效能增大对应地面制动力增大、附着力增大与纵向附着系数增大。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0227\",\"unknowns\":\"\",\"value\":\"制动效能↑→F_t↑→F_φ↑→μ_纵↑（书中箭头链）\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p26:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_working_principle",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "书中以箭头链概括制动效能与各力、系数的联动关系：制动效能增大对应地面制动力增大、附着力增大与纵向附着系数增大。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0227",
+      "unknowns": "",
+      "value": "制动效能↑→F_t↑→F_φ↑→μ_纵↑（书中箭头链）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0036",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p26:e4\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0036\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FORMULA_DIRECT\",\"statement\":\"纵向附着系数是滑移率的函数，书中写作 μ_纵 = μ_纵(S)，即 μ_纵 的取值随滑移率 S 变化。式中 μ_纵 为纵向附着系数，S 为滑移率。未给公式编号。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0234\",\"unknowns\":\"\",\"value\":\"μ_纵 = μ_纵(S)\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p26:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FORMULA_DIRECT",
+      "statement": "纵向附着系数是滑移率的函数，书中写作 μ_纵 = μ_纵(S)，即 μ_纵 的取值随滑移率 S 变化。式中 μ_纵 为纵向附着系数，S 为滑移率。未给公式编号。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0234",
+      "unknowns": "",
+      "value": "μ_纵 = μ_纵(S)"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0037",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p26:e4\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0037\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FORMULA_DIRECT\",\"statement\":\"滑移率定义式：S 等于车速 v_a 与车轮速度 v_轮 之差占车速的百分比；第二等式把车轮速度写成角速度 ω 与一个斜体单字符的乘积。符号：v_a 为车速，v_轮 为车轮速度，ω 为角速度，S 为滑移率。书中未给公式编号，也未附符号与单位说明。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0235\",\"unknowns\":\"第二式分子中与 ω 相乘的斜体字符印刷形体接近 γ（按教材惯例应为车轮滚动半径 r），本书未附符号定义，按字形原样记录\",\"value\":\"S = (v_a − v_轮)/v_a × 100% = (v_a − ωγ)/v_a × 100%\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p26:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FORMULA_DIRECT",
+      "statement": "滑移率定义式：S 等于车速 v_a 与车轮速度 v_轮 之差占车速的百分比；第二等式把车轮速度写成角速度 ω 与一个斜体单字符的乘积。符号：v_a 为车速，v_轮 为车轮速度，ω 为角速度，S 为滑移率。书中未给公式编号，也未附符号与单位说明。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0235",
+      "unknowns": "第二式分子中与 ω 相乘的斜体字符印刷形体接近 γ（按教材惯例应为车轮滚动半径 r），本书未附符号定义，按字形原样记录",
+      "value": "S = (v_a − v_轮)/v_a × 100% = (v_a − ωγ)/v_a × 100%"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0038",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p26:e2\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0038\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3.1 的曲线画法：横坐标为制动系统压力 p 或制动踏板力 F_p；由原点引出的上升直线以 F_u 标注，越过 A 点后折为水平（AB 段），该水平段由引线标注为 F_t；纵轴方向另以 F_φ 虚线给出附着力的高度位置。图注定义了 F_t（地面制动力）、F_φ（附着力）、F_u（制动器制动力）、p（制动系统压力）、F_p（制动踏板力）。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0230\",\"unknowns\":\"\",\"value\":\"图3.1 画法：横轴为 p 或 F_p；自原点 O 上升的直线段标注 F_u；越过 A 点后转为水平段 AB，经引线标注 F_t；纵轴以 F_φ 水平虚线标出附着力高度\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p26:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3.1 的曲线画法：横坐标为制动系统压力 p 或制动踏板力 F_p；由原点引出的上升直线以 F_u 标注，越过 A 点后折为水平（AB 段），该水平段由引线标注为 F_t；纵轴方向另以 F_φ 虚线给出附着力的高度位置。图注定义了 F_t（地面制动力）、F_φ（附着力）、F_u（制动器制动力）、p（制动系统压力）、F_p（制动踏板力）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0230",
+      "unknowns": "",
+      "value": "图3.1 画法：横轴为 p 或 F_p；自原点 O 上升的直线段标注 F_u；越过 A 点后转为水平段 AB，经引线标注 F_t；纵轴以 F_φ 水平虚线标出附着力高度"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0039",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0039\",\"object_id\":null,\"predicate\":\"has_design_characteristic\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3.2 给出纵向附着系数随滑移率变化的规律：曲线随滑移率增大迅速爬升到峰值（图上虚线标为峰值附着系数），之后逐步回落，向滑动附着系数的水平趋近；峰值位置在横轴约0.2处，图上未标注具体数值。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0233\",\"unknowns\":\"峰值对应滑移率由图读出约0.2，图中未印数值\",\"value\":\"纵向附着系数曲线随滑移率先升至峰值（虚线标注为峰值附着系数），随后缓慢下降并趋于滑动附着系数水平；峰值出现在横轴约0.2处\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_design_characteristic",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3.2 给出纵向附着系数随滑移率变化的规律：曲线随滑移率增大迅速爬升到峰值（图上虚线标为峰值附着系数），之后逐步回落，向滑动附着系数的水平趋近；峰值位置在横轴约0.2处，图上未标注具体数值。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0233",
+      "unknowns": "峰值对应滑移率由图读出约0.2，图中未印数值",
+      "value": "纵向附着系数曲线随滑移率先升至峰值（虚线标注为峰值附着系数），随后缓慢下降并趋于滑动附着系数水平；峰值出现在横轴约0.2处"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0040",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0040\",\"object_id\":null,\"predicate\":\"has_design_characteristic\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3.2 中侧向附着系数曲线的走向与纵向不同：它随滑移率增大一路下滑，到滑移率接近1时已几乎降到零。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0237\",\"unknowns\":\"\",\"value\":\"侧向附着系数随滑移率增大持续下降，滑移率趋近1时几乎降为零\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_design_characteristic",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3.2 中侧向附着系数曲线的走向与纵向不同：它随滑移率增大一路下滑，到滑移率接近1时已几乎降到零。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0237",
+      "unknowns": "",
+      "value": "侧向附着系数随滑移率增大持续下降，滑移率趋近1时几乎降为零"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0041",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e2\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0041\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FORMULA_DIRECT\",\"statement\":\"滑移率为零的条件：车速与车轮速度相等且不为零（书中写作 v_a = v_轮 = ωγ ≠ 0），此时车轮处于纯滚动状态。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0232\",\"unknowns\":\"式中与 ω 相乘的斜体字符印刷形似 γ（疑为车轮滚动半径 r），本书未附符号说明\",\"value\":\"v_a = v_轮 = ωγ ≠ 0 时，S = 0（纯滚动）\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FORMULA_DIRECT",
+      "statement": "滑移率为零的条件：车速与车轮速度相等且不为零（书中写作 v_a = v_轮 = ωγ ≠ 0），此时车轮处于纯滚动状态。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0232",
+      "unknowns": "式中与 ω 相乘的斜体字符印刷形似 γ（疑为车轮滚动半径 r），本书未附符号说明",
+      "value": "v_a = v_轮 = ωγ ≠ 0 时，S = 0（纯滚动）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0042",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e2\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0042\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FORMULA_DIRECT\",\"statement\":\"滑移率为1的条件：车轮速度为零而车速不为零，即车轮在地面纯滑移，书中说明此时车轮已被完全抱死。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0232\",\"unknowns\":\"\",\"value\":\"v_轮 = 0、v_a ≠ 0 时，S = 1（纯滑移，车轮被完全抱死）\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FORMULA_DIRECT",
+      "statement": "滑移率为1的条件：车轮速度为零而车速不为零，即车轮在地面纯滑移，书中说明此时车轮已被完全抱死。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0232",
+      "unknowns": "",
+      "value": "v_轮 = 0、v_a ≠ 0 时，S = 1（纯滑移，车轮被完全抱死）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0043",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e2\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0043\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FORMULA_DIRECT\",\"statement\":\"滑移率介于0和1之间时，车轮处于边滚动边滑移的中间状态。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0232\",\"unknowns\":\"\",\"value\":\"0 < S < 1 时，边滚动边滑移\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FORMULA_DIRECT",
+      "statement": "滑移率介于0和1之间时，车轮处于边滚动边滑移的中间状态。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0232",
+      "unknowns": "",
+      "value": "0 < S < 1 时，边滚动边滑移"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0044",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0044\",\"object_id\":null,\"predicate\":\"has_design_characteristic\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"纵向附着系数的峰值不出现在车轮完全抱死（S=1）时，而是当滑移率处于15%~20%区间时达到最大。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0233\",\"unknowns\":\"\",\"value\":\"S=1（车轮抱死）时 μ_纵 并不是最大；S=15%~20% 时 μ_纵 最大\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_design_characteristic",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "纵向附着系数的峰值不出现在车轮完全抱死（S=1）时，而是当滑移率处于15%~20%区间时达到最大。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0233",
+      "unknowns": "",
+      "value": "S=1（车轮抱死）时 μ_纵 并不是最大；S=15%~20% 时 μ_纵 最大"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0045",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0045\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"ABS 的目的（书中原表述）：把滑移率维持在15%~20%这一区间，使地面制动力达到最大。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238\",\"unknowns\":\"\",\"value\":\"把滑移率 S 控制在15%~20%，从而使地面制动力 F_t 最大\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "ABS 的目的（书中原表述）：把滑移率维持在15%~20%这一区间，使地面制动力达到最大。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238",
+      "unknowns": "",
+      "value": "把滑移率 S 控制在15%~20%，从而使地面制动力 F_t 最大"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0046",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0046\",\"object_id\":null,\"predicate\":\"has_design_characteristic\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"制动稳定性的定义：指汽车制动时仍能沿指定方向轨迹行驶的能力，该能力取决于横向附着力，也就是横向附着系数的大小。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0236\",\"unknowns\":\"\",\"value\":\"制动时按指定方向的轨迹行驶的能力；与横向附着力（横向附着系数）有关\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_design_characteristic",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "制动稳定性的定义：指汽车制动时仍能沿指定方向轨迹行驶的能力，该能力取决于横向附着力，也就是横向附着系数的大小。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0236",
+      "unknowns": "",
+      "value": "制动时按指定方向的轨迹行驶的能力；与横向附着力（横向附着系数）有关"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0047",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"S\",\"=\",\"1\",\"0\",\"0\",\"%\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0047\",\"object_id\":null,\"predicate\":\"has_design_characteristic\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"当滑移率达到100%（车轮完全滑移）时，横向附着系数降为零，制动稳定性急剧恶化。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0236\",\"unknowns\":\"\",\"value\":\"S=100% 时 μ_横=0，制动稳定性急剧变坏\"}",
+      "conditions": [
+        "S",
+        "=",
+        "1",
+        "0",
+        "0",
+        "%",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_design_characteristic",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "当滑移率达到100%（车轮完全滑移）时，横向附着系数降为零，制动稳定性急剧恶化。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0236",
+      "unknowns": "",
+      "value": "S=100% 时 μ_横=0，制动稳定性急剧变坏"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0048",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"S\",\"=\",\"1\",\"5\",\"%\",\"~\",\"2\",\"0\",\"%\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0048\",\"object_id\":null,\"predicate\":\"has_design_characteristic\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"滑移率维持在15%~20%时，横向附着系数仍保持较大数值，足以保障制动稳定性。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0236\",\"unknowns\":\"\",\"value\":\"S=15%~20% 时 μ_横 仍较大，可保证制动稳定性\"}",
+      "conditions": [
+        "S",
+        "=",
+        "1",
+        "5",
+        "%",
+        "~",
+        "2",
+        "0",
+        "%",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_design_characteristic",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "滑移率维持在15%~20%时，横向附着系数仍保持较大数值，足以保障制动稳定性。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0236",
+      "unknowns": "",
+      "value": "S=15%~20% 时 μ_横 仍较大，可保证制动稳定性"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0049",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0049\",\"object_id\":null,\"predicate\":\"has_design_characteristic\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"综合分析的结论（书中称之为ABS的设计思想）：车轮抱死会让制动效能与方向稳定性同时变坏；把滑移率S限定在15%~20%，纵向附着系数达到最大而获得最大制动力，横向附着系数也维持较大值，汽车既不易侧滑又保有制动中的转向操纵能力，从而取得最佳制动效果。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238\",\"unknowns\":\"\",\"value\":\"车轮抱死使制动效能与方向稳定性均变坏；S 控制在15%~20% 时纵向附着系数最大、制动力最大，横向附着系数保持较大，兼具抗侧滑能力与转向操纵能力，制动效果最佳\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_design_characteristic",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "综合分析的结论（书中称之为ABS的设计思想）：车轮抱死会让制动效能与方向稳定性同时变坏；把滑移率S限定在15%~20%，纵向附着系数达到最大而获得最大制动力，横向附着系数也维持较大值，汽车既不易侧滑又保有制动中的转向操纵能力，从而取得最佳制动效果。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238",
+      "unknowns": "",
+      "value": "车轮抱死使制动效能与方向稳定性均变坏；S 控制在15%~20% 时纵向附着系数最大、制动力最大，横向附着系数保持较大，兼具抗侧滑能力与转向操纵能力，制动效果最佳"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0050",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e4\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0050\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"ABS 功用的总述：让实际发生的制动过程尽量逼近理想的制动过程。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238\",\"unknowns\":\"\",\"value\":\"使实际的制动过程非常接近理想的制动过程\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "ABS 功用的总述：让实际发生的制动过程尽量逼近理想的制动过程。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238",
+      "unknowns": "",
+      "value": "使实际的制动过程非常接近理想的制动过程"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0051",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"车\",\"轮\",\"趋\",\"于\",\"抱\",\"死\",\"时\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e4\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0051\",\"object_id\":null,\"predicate\":\"has_working_principle\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"ABS 的构成与动作方式：它在传统制动系统之外加装一套防抱死控制部分；一旦车轮出现抱死趋势，系统立即调低制动系统压力（制动分泵处尤其明显），把滑移率约束在理想值附近的窄小范围内，使纵向附着系数逼近峰值、横向附着系数也维持较高水平。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238\",\"unknowns\":\"\",\"value\":\"在传统制动系统基础上增加一套防止车轮抱死的控制系统；车轮趋于抱死时迅速降低制动系统（特别是制动分泵）压力，使滑移率保持在理想滑移率附近狭小范围，纵向附着系数达峰值、横向附着系数也较大\"}",
+      "conditions": [
+        "车",
+        "轮",
+        "趋",
+        "于",
+        "抱",
+        "死",
+        "时",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_working_principle",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "ABS 的构成与动作方式：它在传统制动系统之外加装一套防抱死控制部分；一旦车轮出现抱死趋势，系统立即调低制动系统压力（制动分泵处尤其明显），把滑移率约束在理想值附近的窄小范围内，使纵向附着系数逼近峰值、横向附着系数也维持较高水平。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238",
+      "unknowns": "",
+      "value": "在传统制动系统基础上增加一套防止车轮抱死的控制系统；车轮趋于抱死时迅速降低制动系统（特别是制动分泵）压力，使滑移率保持在理想滑移率附近狭小范围，纵向附着系数达峰值、横向附着系数也较大"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0052",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"制\",\"动\",\"中\",\"前\",\"轮\",\"抱\",\"死\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e4\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0052\",\"object_id\":null,\"predicate\":\"has_consequence\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"前轮抱死的后果（功用1条目下）：车辆仍沿直线行驶或出现侧滑，但驾驶员丧失转向控制能力。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0239\",\"unknowns\":\"\",\"value\":\"汽车沿直线行驶或侧滑，但失去转向控制能力\"}",
+      "conditions": [
+        "制",
+        "动",
+        "中",
+        "前",
+        "轮",
+        "抱",
+        "死",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_consequence",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "前轮抱死的后果（功用1条目下）：车辆仍沿直线行驶或出现侧滑，但驾驶员丧失转向控制能力。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0239",
+      "unknowns": "",
+      "value": "汽车沿直线行驶或侧滑，但失去转向控制能力"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0053",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"制\",\"动\",\"中\",\"后\",\"轮\",\"抱\",\"死\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e4\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0053\",\"object_id\":null,\"predicate\":\"has_consequence\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"后轮抱死的后果（功用1条目下）：车辆会发生甩尾、侧滑乃至整车掉头等事故。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0240\",\"unknowns\":\"\",\"value\":\"甩尾、侧滑、掉头等事故\"}",
+      "conditions": [
+        "制",
+        "动",
+        "中",
+        "后",
+        "轮",
+        "抱",
+        "死",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_consequence",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "后轮抱死的后果（功用1条目下）：车辆会发生甩尾、侧滑乃至整车掉头等事故。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0240",
+      "unknowns": "",
+      "value": "甩尾、侧滑、掉头等事故"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0054",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e4\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0054\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"书中指出制动时四轮制动力并不一致，前轮抱死会让驾驶员无法控制行驶方向、后轮先抱死则引发侧滑甩尾甚至调头；ABS 可避免四个车轮在制动中被完全抱死，从而提升行驶稳定性。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238\",\"unknowns\":\"\",\"value\":\"防止四个车轮制动时被完全抱死，提高汽车行驶的稳定性\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "书中指出制动时四轮制动力并不一致，前轮抱死会让驾驶员无法控制行驶方向、后轮先抱死则引发侧滑甩尾甚至调头；ABS 可避免四个车轮在制动中被完全抱死，从而提升行驶稳定性。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238",
+      "unknowns": "",
+      "value": "防止四个车轮制动时被完全抱死，提高汽车行驶的稳定性"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0055",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"书\",\"中\",\"注\",\"明\",\"资\",\"料\",\"来\",\"源\",\"未\",\"给\",\"出\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e4\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0055\",\"object_id\":null,\"predicate\":\"has_statistic\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"书中引述的统计资料：装备ABS的车辆，由车轮侧滑引发的事故所占比例可降低约8%。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238\",\"unknowns\":\"统计出处书中未注明\",\"value\":\"可使因车轮侧滑引起的事故比例下降8%左右（书中引述的资料）\"}",
+      "conditions": [
+        "书",
+        "中",
+        "注",
+        "明",
+        "资",
+        "料",
+        "来",
+        "源",
+        "未",
+        "给",
+        "出",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_statistic",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "书中引述的统计资料：装备ABS的车辆，由车轮侧滑引发的事故所占比例可降低约8%。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238",
+      "unknowns": "统计出处书中未注明",
+      "value": "可使因车轮侧滑引起的事故比例下降8%左右（书中引述的资料）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0056",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"同\",\"样\",\"紧\",\"急\",\"制\",\"动\",\"的\",\"情\",\"况\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0056\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"功用2：在同样紧急制动的条件下，ABS 把滑移率维持在20%上下即可拿到最大纵向制动力，制动距离因此缩短。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238\",\"unknowns\":\"\",\"value\":\"缩短制动距离：同样紧急制动下将滑移率控制在20%左右，即可获得最大纵向制动力\"}",
+      "conditions": [
+        "同",
+        "样",
+        "紧",
+        "急",
+        "制",
+        "动",
+        "的",
+        "情",
+        "况",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "功用2：在同样紧急制动的条件下，ABS 把滑移率维持在20%上下即可拿到最大纵向制动力，制动距离因此缩短。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238",
+      "unknowns": "",
+      "value": "缩短制动距离：同样紧急制动下将滑移率控制在20%左右，即可获得最大纵向制动力"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0057",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"车\",\"轮\",\"抱\",\"死\",\"（\",\"紧\",\"急\",\"制\",\"动\",\"）\",\"时\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0057\",\"object_id\":null,\"predicate\":\"has_consequence\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"车轮抱死对轮胎的损害：会造成轮胎的杯形磨损，胎面磨耗也变得不均匀，轮胎的磨损消耗费用随之增加。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0249\",\"unknowns\":\"\",\"value\":\"轮胎杯形磨损、胎面磨耗不均匀，轮胎磨损消耗费增加\"}",
+      "conditions": [
+        "车",
+        "轮",
+        "抱",
+        "死",
+        "（",
+        "紧",
+        "急",
+        "制",
+        "动",
+        "）",
+        "时",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_consequence",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "车轮抱死对轮胎的损害：会造成轮胎的杯形磨损，胎面磨耗也变得不均匀，轮胎的磨损消耗费用随之增加。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0249",
+      "unknowns": "",
+      "value": "轮胎杯形磨损、胎面磨耗不均匀，轮胎磨损消耗费增加"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0058",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"紧\",\"急\",\"制\",\"动\",\"工\",\"况\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0058\",\"object_id\":null,\"predicate\":\"has_statistic\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"书中引述的测定结论：紧急制动时由车轮抱死累积出的轮胎磨损费用已经超过一整套ABS的造价，因此装用ABS具有一定的经济效益。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238\",\"unknowns\":\"测定数据来源与具体数值书中未给出\",\"value\":\"按书中测定：紧急制动下因抱死累积出的轮胎磨损开销，已高于一整套ABS的购置价格\"}",
+      "conditions": [
+        "紧",
+        "急",
+        "制",
+        "动",
+        "工",
+        "况",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_statistic",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "书中引述的测定结论：紧急制动时由车轮抱死累积出的轮胎磨损费用已经超过一整套ABS的造价，因此装用ABS具有一定的经济效益。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238",
+      "unknowns": "测定数据来源与具体数值书中未给出",
+      "value": "按书中测定：紧急制动下因抱死累积出的轮胎磨损开销，已高于一整套ABS的购置价格"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0059",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0059\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"功用4：ABS 能减轻驾驶员的紧张情绪；书内此条只有标题，没有附加文字说明。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238\",\"unknowns\":\"书中该条仅有标题、无正文\",\"value\":\"减少驾驶员的紧张情绪（书中仅列出条目标题，未展开说明）\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "功用4：ABS 能减轻驾驶员的紧张情绪；书内此条只有标题，没有附加文字说明。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238",
+      "unknowns": "书中该条仅有标题、无正文",
+      "value": "减少驾驶员的紧张情绪（书中仅列出条目标题，未展开说明）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0060",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0060\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"功用5：ABS 在使用上与普通制动系统几乎没有差别——制动时只需把脚踩上踏板，系统便会视情况自动投入工作；遇到雨雪湿滑路面，驾驶员也不必反复点刹，ABS 会把制动状态维持在最佳点。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238\",\"unknowns\":\"\",\"value\":\"使用方便、工作可靠：使用方法与普通制动系统几乎无区别，踩下制动踏板即自动进入工作状态；雨雪路滑无需一连串点刹，ABS 使制动状态保持最佳\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "功用5：ABS 在使用上与普通制动系统几乎没有差别——制动时只需把脚踩上踏板，系统便会视情况自动投入工作；遇到雨雪湿滑路面，驾驶员也不必反复点刹，ABS 会把制动状态维持在最佳点。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238",
+      "unknowns": "",
+      "value": "使用方便、工作可靠：使用方法与普通制动系统几乎无区别，踩下制动踏板即自动进入工作状态；雨雪路滑无需一连串点刹，ABS 使制动状态保持最佳"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0061",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"A\",\"B\",\"S\",\" \",\"系\",\"统\",\"工\",\"作\",\"时\",\"／\",\"发\",\"现\",\"系\",\"统\",\"内\",\"部\",\"故\",\"障\",\"时\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0061\",\"object_id\":null,\"predicate\":\"has_operational_note\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"操作注意（安全相关，照书抽取）：ABS 起作用时踏板出现颤动并伴随轻微噪声属于正常现象；系统自身可靠且具备自诊断功能，一旦查出内部故障便会自动存下记录、点亮琥珀色（黄色）ABS 故障指示灯，同时让普通制动系统继续工作；维修人员依据以故障码形式输出的记录开展修理。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238\",\"unknowns\":\"\",\"value\":\"ABS 起作用时踏板出现颤动、伴有轻微噪声，属正常现象；系统工作可靠、具备自诊断功能，查出内部故障会自动存入记录，点亮琥珀色（黄色）的ABS故障灯，普通制动系统仍照常起作用；维修人员按以故障码形式输出的记录开展修理\"}",
+      "conditions": [
+        "A",
+        "B",
+        "S",
+        " ",
+        "系",
+        "统",
+        "工",
+        "作",
+        "时",
+        "／",
+        "发",
+        "现",
+        "系",
+        "统",
+        "内",
+        "部",
+        "故",
+        "障",
+        "时",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_operational_note",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "操作注意（安全相关，照书抽取）：ABS 起作用时踏板出现颤动并伴随轻微噪声属于正常现象；系统自身可靠且具备自诊断功能，一旦查出内部故障便会自动存下记录、点亮琥珀色（黄色）ABS 故障指示灯，同时让普通制动系统继续工作；维修人员依据以故障码形式输出的记录开展修理。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238",
+      "unknowns": "",
+      "value": "ABS 起作用时踏板出现颤动、伴有轻微噪声，属正常现象；系统工作可靠、具备自诊断功能，查出内部故障会自动存入记录，点亮琥珀色（黄色）的ABS故障灯，普通制动系统仍照常起作用；维修人员按以故障码形式输出的记录开展修理"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0062",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e2\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0062\",\"object_id\":null,\"predicate\":\"has_classification\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"ABS 分类的第一视角：按所采用的控制装置划分为机械式和电子式两类，其中机械式在国外已逐步被淘汰。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238\",\"unknowns\":\"\",\"value\":\"按控制装置分：机械式与电子式；机械式在国外已趋于淘汰\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_classification",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "ABS 分类的第一视角：按所采用的控制装置划分为机械式和电子式两类，其中机械式在国外已逐步被淘汰。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238",
+      "unknowns": "",
+      "value": "按控制装置分：机械式与电子式；机械式在国外已趋于淘汰"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0063",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e2\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0063\",\"object_id\":null,\"predicate\":\"has_classification\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"ABS 分类的第二视角：按控制通道数与传感器数量划分，控制方式分为独立控制与一同控制两种，一同控制又依选择原则分为高选原则和低选原则。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238\",\"unknowns\":\"\",\"value\":\"按控制通道和传感器数量分：独立控制；一同控制（高选原则、低选原则）\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_classification",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "ABS 分类的第二视角：按控制通道数与传感器数量划分，控制方式分为独立控制与一同控制两种，一同控制又依选择原则分为高选原则和低选原则。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238",
+      "unknowns": "",
+      "value": "按控制通道和传感器数量分：独立控制；一同控制（高选原则、低选原则）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0064",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e2\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0064\",\"object_id\":null,\"predicate\":\"has_design_characteristic\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"通道数的确定因素：制动压力调节装置的数量以及这些装置之间的相互关系，决定了 ABS 的通道数。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238\",\"unknowns\":\"\",\"value\":\"ABS 的通道数由制动压力调节装置的数量及其之间的关系决定\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_design_characteristic",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "通道数的确定因素：制动压力调节装置的数量以及这些装置之间的相互关系，决定了 ABS 的通道数。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238",
+      "unknowns": "",
+      "value": "ABS 的通道数由制动压力调节装置的数量及其之间的关系决定"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0065",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e2\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0065\",\"object_id\":null,\"predicate\":\"has_classification\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"ABS 分类的第三视角：按生产厂家区分，德国有戴维斯（TEVES）与博世（BOSCH）两家，美国有德尔克（Delco）与本迪克斯（Bendix）两家，日本为 OEM ABS。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238\",\"unknowns\":\"\",\"value\":\"按生产厂家分：德国的戴维斯（TEVES）与博世（BOSCH）两家ABS；美国的德尔克（Delco）与本迪克斯（Bendix）两家ABS；日本的 OEM ABS\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_classification",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "ABS 分类的第三视角：按生产厂家区分，德国有戴维斯（TEVES）与博世（BOSCH）两家，美国有德尔克（Delco）与本迪克斯（Bendix）两家，日本为 OEM ABS。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238",
+      "unknowns": "",
+      "value": "按生产厂家分：德国的戴维斯（TEVES）与博世（BOSCH）两家ABS；美国的德尔克（Delco）与本迪克斯（Bendix）两家ABS；日本的 OEM ABS"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0066",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e2\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0066\",\"object_id\":null,\"predicate\":\"has_classification\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"ABS 分类的第四视角之一：以车轮滑移率S作为控制参数的系统需要同时获得车身相对地面的移动速度信号与车轮车速信号，而车身对地速度信号很难测准，因此这类 ABS 十分少见。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238\",\"unknowns\":\"\",\"value\":\"以车轮滑移率 S 为控制参数的 ABS：需要准确的车身对地移动速度信号和车轮车速信号；车身对地速度信号难以准确取得，故很少见\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_classification",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "ABS 分类的第四视角之一：以车轮滑移率S作为控制参数的系统需要同时获得车身相对地面的移动速度信号与车轮车速信号，而车身对地速度信号很难测准，因此这类 ABS 十分少见。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238",
+      "unknowns": "",
+      "value": "以车轮滑移率 S 为控制参数的 ABS：需要准确的车身对地移动速度信号和车轮车速信号；车身对地速度信号难以准确取得，故很少见"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0067",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e2\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0067\",\"object_id\":null,\"predicate\":\"has_working_principle\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"以车轮角加速度为控制参数的ABS中，电控单元依据车轮的车速传感器信号算出角加速度，把它用作调节制动力的依据。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0246\",\"unknowns\":\"书中原文写「车轮的车速传感器信号」，未说明该传感器即轮速传感器\",\"value\":\"以车轮的车速传感器信号算出车轮角加速度，并以此作为调节制动力的依据\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_working_principle",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "以车轮角加速度为控制参数的ABS中，电控单元依据车轮的车速传感器信号算出角加速度，把它用作调节制动力的依据。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0246",
+      "unknowns": "书中原文写「车轮的车速传感器信号」，未说明该传感器即轮速传感器",
+      "value": "以车轮的车速传感器信号算出车轮角加速度，并以此作为调节制动力的依据"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0068",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e2\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0068\",\"object_id\":null,\"predicate\":\"has_design_characteristic\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"角加速度控制方式设置两个门限值：其一为角减速度门限值，出现即标志车轮濒临抱死；其二为角加速度门限值，出现则标志制动力过小、车速过高。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0246\",\"unknowns\":\"门限值的具体数值书中未给出\",\"value\":\"两个门限值：角减速度门限值作为被抱死的标志；角加速度门限值作为制动力过小、车速过高的标志\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_design_characteristic",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "角加速度控制方式设置两个门限值：其一为角减速度门限值，出现即标志车轮濒临抱死；其二为角加速度门限值，出现则标志制动力过小、车速过高。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0246",
+      "unknowns": "门限值的具体数值书中未给出",
+      "value": "两个门限值：角减速度门限值作为被抱死的标志；角加速度门限值作为制动力过小、车速过高的标志"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0069",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e2\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0069\",\"object_id\":null,\"predicate\":\"has_working_principle\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"ABS 控制过程的总体取法：把车轮的（角）减速度与（角）加速度当作主要控制量，滑移率只作辅助控制量。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238\",\"unknowns\":\"\",\"value\":\"通常以车轮的（角）减速度和（角）加速度为主要控制依据，滑移率作为辅助控制依据\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_working_principle",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "ABS 控制过程的总体取法：把车轮的（角）减速度与（角）加速度当作主要控制量，滑移率只作辅助控制量。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238",
+      "unknowns": "",
+      "value": "通常以车轮的（角）减速度和（角）加速度为主要控制依据，滑移率作为辅助控制依据"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0070",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e1\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0070\",\"object_id\":null,\"predicate\":\"has_classification\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"书中列举的 ABS 控制过程共三类：分别对应高附着系数路面、低附着系数路面，以及附着系数由高突降到低的路面。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238\",\"unknowns\":\"\",\"value\":\"控制过程三种：高附着系数路面上的控制过程；低附着系数路面上的控制过程；由高附着系数路面突变到低附着系数路面的控制过程\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_classification",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "书中列举的 ABS 控制过程共三类：分别对应高附着系数路面、低附着系数路面，以及附着系数由高突降到低的路面。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238",
+      "unknowns": "",
+      "value": "控制过程三种：高附着系数路面上的控制过程；低附着系数路面上的控制过程；由高附着系数路面突变到低附着系数路面的控制过程"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0071",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e2\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0071\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0246\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"按书中结构框图，ABS 的组成分为信号输入装置、ECU 与执行元件三大部分，ECU 即其中的电控单元。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0246",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "按书中结构框图，ABS 的组成分为信号输入装置、ECU 与执行元件三大部分，ECU 即其中的电控单元。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0072",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e2\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0072\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0247\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"结构框图中执行元件一类包含压力调节装置，其构成以电磁阀等元件为主。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0247",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "结构框图中执行元件一类包含压力调节装置，其构成以电磁阀等元件为主。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0073",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e2\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0073\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0248\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"结构框图中 ABS 警示灯也归入执行元件一类。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0248",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "结构框图中 ABS 警示灯也归入执行元件一类。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0074",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e2\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0074\",\"object_id\":null,\"predicate\":\"has_design_characteristic\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"结构框图中的信号输入装置一类，列举了车轮转速传感器、车速传感器、减速度传感器等（以「等」字收尾，未列全）。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238\",\"unknowns\":\"\",\"value\":\"信号输入装置包括车轮转速传感器、车速传感器、减速度传感器等\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_design_characteristic",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "结构框图中的信号输入装置一类，列举了车轮转速传感器、车速传感器、减速度传感器等（以「等」字收尾，未列全）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238",
+      "unknowns": "",
+      "value": "信号输入装置包括车轮转速传感器、车速传感器、减速度传感器等"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0075",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e2\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0075\",\"object_id\":null,\"predicate\":\"has_working_principle\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"书中以流程线概括 ABS 的液路与工况：制动液沿总泵、进液电磁阀、分泵、出液电磁阀到储液器的路径流动；制动工况分常规制动与 ABS 调节两类，ABS 调节再细分为压力保持、压力减小、压力增大三个阶段。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238\",\"unknowns\":\"\",\"value\":\"总泵→进液电磁阀→分泵→出液电磁阀→储液器；工况分为常规制动与 ABS 调节，ABS 调节含制动压力保持、减小、增大三个阶段\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_working_principle",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "书中以流程线概括 ABS 的液路与工况：制动液沿总泵、进液电磁阀、分泵、出液电磁阀到储液器的路径流动；制动工况分常规制动与 ABS 调节两类，ABS 调节再细分为压力保持、压力减小、压力增大三个阶段。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238",
+      "unknowns": "",
+      "value": "总泵→进液电磁阀→分泵→出液电磁阀→储液器；工况分为常规制动与 ABS 调节，ABS 调节含制动压力保持、减小、增大三个阶段"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0076",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0076\",\"object_id\":null,\"predicate\":\"has_design_characteristic\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"车轮转速传感器的基本特性：它另有轮速传感器、转速传感器两个叫法；工作方式是感应与车轮同步转动的齿圈齿数，输出幅值频率与转速成正比的交流信号。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0243\",\"unknowns\":\"\",\"value\":\"又叫轮速传感器或转速传感器；测出车轮与驱动轴共同旋转的齿圈数，产生与车轮转速成正比的交流信号\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_design_characteristic",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "车轮转速传感器的基本特性：它另有轮速传感器、转速传感器两个叫法；工作方式是感应与车轮同步转动的齿圈齿数，输出幅值频率与转速成正比的交流信号。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0243",
+      "unknowns": "",
+      "value": "又叫轮速传感器或转速传感器；测出车轮与驱动轴共同旋转的齿圈数，产生与车轮转速成正比的交流信号"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0077",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e3\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0077\",\"object_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0246\",\"predicate\":\"sends_signal_to\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"轮速传感器把车轮轮速信号传给 ABS 系统电控单元；电控单元经计算判断是否开始以及如何准确地进行防抱死制动，书中强调该传感器十分重要。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0243\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0246",
+      "predicate": "sends_signal_to",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "轮速传感器把车轮轮速信号传给 ABS 系统电控单元；电控单元经计算判断是否开始以及如何准确地进行防抱死制动，书中强调该传感器十分重要。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0243",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0078",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"汽\",\"车\",\"制\",\"动\",\"时\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e4\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0078\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"G 传感器（汽车减速度传感器）的用途：感知汽车制动中产生的减速度，据此辨别当前是否处于雪路、冰路一类易滑路面。书中本条节标题印作「汽车加速度传感器」，与正文称谓不一致。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0245\",\"unknowns\":\"节标题「汽车加速度传感器」与正文「汽车减速度传感器」表述不一致，按正文含义抽取\",\"value\":\"感知制动中车辆的减速度，据此判别当前路面是否属于冰雪一类易滑路面\"}",
+      "conditions": [
+        "汽",
+        "车",
+        "制",
+        "动",
+        "时",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "G 传感器（汽车减速度传感器）的用途：感知汽车制动中产生的减速度，据此辨别当前是否处于雪路、冰路一类易滑路面。书中本条节标题印作「汽车加速度传感器」，与正文称谓不一致。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0245",
+      "unknowns": "节标题「汽车加速度传感器」与正文「汽车减速度传感器」表述不一致，按正文含义抽取",
+      "value": "感知制动中车辆的减速度，据此判别当前路面是否属于冰雪一类易滑路面"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0079",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e4\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0079\",\"object_id\":null,\"predicate\":\"has_design_characteristic\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"G 传感器按工作原理分为多种形式：水银开关式、借助霍尔元件的模拟式、光学阶梯检测式以及差动变压器式等。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0245\",\"unknowns\":\"\",\"value\":\"形式多样：有差动变压器式、光学阶梯检测式、水银开关式，以及用霍尔元件做成的模拟式等\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_design_characteristic",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "G 传感器按工作原理分为多种形式：水银开关式、借助霍尔元件的模拟式、光学阶梯检测式以及差动变压器式等。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0245",
+      "unknowns": "",
+      "value": "形式多样：有差动变压器式、光学阶梯检测式、水银开关式，以及用霍尔元件做成的模拟式等"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0080",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e5\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0080\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3.3 为 G 传感器的外形图，图中另用箭头标出汽车行进方向，提示传感器装用时的方向参照。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0245\",\"unknowns\":\"图3.3 上未标注零件编号或文字说明，仅「汽车行进方向」箭头可读\",\"value\":\"图3.3 示出 G 传感器外形，图上以粗箭头标注汽车行进方向\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e5"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3.3 为 G 传感器的外形图，图中另用箭头标出汽车行进方向，提示传感器装用时的方向参照。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0245",
+      "unknowns": "图3.3 上未标注零件编号或文字说明，仅「汽车行进方向」箭头可读",
+      "value": "图3.3 示出 G 传感器外形，图上以粗箭头标注汽车行进方向"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0081",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e5\"],\"id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0081\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3.4 以车内透视图表示 G 传感器的安装位置：引线把「G传感器」标注在换挡操纵杆旁的中通道台面处；正文未另附文字说明具体安装部位。\",\"subject_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0245\",\"unknowns\":\"具体安装方位以图示引线落点为准，引线落点较粗略，未到零件级精度\",\"value\":\"图3.4 示意 G 传感器安装位置：车内中控台（换挡操纵杆附近）台面区域，G 传感器以引线标注\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e5"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3.4 以车内透视图表示 G 传感器的安装位置：引线把「G传感器」标注在换挡操纵杆旁的中通道台面处；正文未另附文字说明具体安装部位。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0245",
+      "unknowns": "具体安装方位以图示引线落点为准，引线落点较粗略，未到零件级精度",
+      "value": "图3.4 示意 G 传感器安装位置：车内中控台（换挡操纵杆附近）台面区域，G 传感器以引线标注"
     },
     {
       "@id": "https://example.org/automotive-books-kg/claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0001",
@@ -5810,6 +8442,321 @@
       "sourceKind": "BOOK_BODY_DIRECT"
     },
     {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c02c-24-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":\"c02c-24-1\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e1\",\"locator\":\"MD page:24 + page image p0024_150dpi\",\"observation_summary\":\"支持鼓式制动器浮式支撑结构特点、自动定心与全面接触效果，以及兼作驻车制动器时机械促动装置中杠杆、推杆、内外弹簧与前后蹄的连接布置\",\"pdf_page_index\":24,\"printed_page_label\":\"20\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c02c\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:24 + page image p0024_150dpi",
+      "observationSummary": "支持鼓式制动器浮式支撑结构特点、自动定心与全面接触效果，以及兼作驻车制动器时机械促动装置中杠杆、推杆、内外弹簧与前后蹄的连接布置",
+      "pdfPageIndex": 24,
+      "printedPageLabel": "20",
+      "sectionId": "c02c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c02c-24-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":\"c02c-24-1\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e2\",\"locator\":\"MD page:24 + page image p0024_150dpi\",\"observation_summary\":\"支持带驻车制动机构盘式制动器自调机构的组成与装配关系（螺杆螺母扭簧布置、膜片弹簧贴合、轴承挡片密封）\",\"pdf_page_index\":24,\"printed_page_label\":\"20\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c02c\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:24 + page image p0024_150dpi",
+      "observationSummary": "支持带驻车制动机构盘式制动器自调机构的组成与装配关系（螺杆螺母扭簧布置、膜片弹簧贴合、轴承挡片密封）",
+      "pdfPageIndex": 24,
+      "printedPageLabel": "20",
+      "sectionId": "c02c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3",
+      "@type": "auto:Evidence",
+      "assetId": "c02c-24-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":\"c02c-24-1\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3\",\"locator\":\"MD page:24 图2.7 + page image p0024_150dpi\",\"observation_summary\":\"图2.7剖视图及图注给出14个编号部件的名称对应，支持浮式制动钳部件清单各条\",\"pdf_page_index\":24,\"printed_page_label\":\"20\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c02c\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:24 图2.7 + page image p0024_150dpi",
+      "observationSummary": "图2.7剖视图及图注给出14个编号部件的名称对应，支持浮式制动钳部件清单各条",
+      "pdfPageIndex": 24,
+      "printedPageLabel": "20",
+      "sectionId": "c02c",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e4",
+      "@type": "auto:Evidence",
+      "assetId": "c02c-24-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":\"c02c-24-1\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e4\",\"locator\":\"MD page:24 + page image p0024_150dpi\",\"observation_summary\":\"支持行车制动且间隙超标时自调机构的动作过程（活塞左移、螺杆被约束、推力经轴承压螺母凸缘、螺母转动左移、扭簧张开）\",\"pdf_page_index\":24,\"printed_page_label\":\"20\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c02c\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:24 + page image p0024_150dpi",
+      "observationSummary": "支持行车制动且间隙超标时自调机构的动作过程（活塞左移、螺杆被约束、推力经轴承压螺母凸缘、螺母转动左移、扭簧张开）",
+      "pdfPageIndex": 24,
+      "printedPageLabel": "20",
+      "sectionId": "c02c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p25:e1",
+      "@type": "auto:Evidence",
+      "assetId": null,
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":null,\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p25:e1\",\"locator\":\"MD page:25 + page image p0025_150dpi\",\"observation_summary\":\"支持撤压后活塞退回标准间隙位置、扭簧转回原位、螺母保持原轴向位置使挡片与轴承间隙恢复原值的保持原理\",\"pdf_page_index\":25,\"printed_page_label\":\"21\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c02c\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:25 + page image p0025_150dpi",
+      "observationSummary": "支持撤压后活塞退回标准间隙位置、扭簧转回原位、螺母保持原轴向位置使挡片与轴承间隙恢复原值的保持原理",
+      "pdfPageIndex": 25,
+      "printedPageLabel": "21",
+      "sectionId": "c02c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p25:e2",
+      "@type": "auto:Evidence",
+      "assetId": null,
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":null,\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p25:e2\",\"locator\":\"MD page:25 + page image p0025_150dpi\",\"observation_summary\":\"支持驻车制动施加时螺杆螺母左移顶住活塞、扭簧防倒转传力到制动块，以及解除时螺杆随杠杆回位两条原理\",\"pdf_page_index\":25,\"printed_page_label\":\"21\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c02c\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:25 + page image p0025_150dpi",
+      "observationSummary": "支持驻车制动施加时螺杆螺母左移顶住活塞、扭簧防倒转传力到制动块，以及解除时螺杆随杠杆回位两条原理",
+      "pdfPageIndex": 25,
+      "printedPageLabel": "21",
+      "sectionId": "c02c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p26:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c02c-26-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":\"c02c-26-1\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p26:e1\",\"locator\":\"MD page:26 + page image p0026_150dpi\",\"observation_summary\":\"支持制动效能以制动距离、制动时间、制动减速度三项指标衡量\",\"pdf_page_index\":26,\"printed_page_label\":\"22\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c02c\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:26 + page image p0026_150dpi",
+      "observationSummary": "支持制动效能以制动距离、制动时间、制动减速度三项指标衡量",
+      "pdfPageIndex": 26,
+      "printedPageLabel": "22",
+      "sectionId": "c02c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p26:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c02c-26-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":\"c02c-26-1\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p26:e2\",\"locator\":\"MD page:26 图3.1 + page image p0026_150dpi + crop p0026_crop0_300dpi\",\"observation_summary\":\"支持图3.1曲线画法（横轴p或F_p、上升段F_u、水平段F_t、F_φ虚线）及图注五个符号定义\",\"pdf_page_index\":26,\"printed_page_label\":\"22\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c02c\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:26 图3.1 + page image p0026_150dpi + crop p0026_crop0_300dpi",
+      "observationSummary": "支持图3.1曲线画法（横轴p或F_p、上升段F_u、水平段F_t、F_φ虚线）及图注五个符号定义",
+      "pdfPageIndex": 26,
+      "printedPageLabel": "22",
+      "sectionId": "c02c",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p26:e3",
+      "@type": "auto:Evidence",
+      "assetId": "c02c-26-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":\"c02c-26-1\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p26:e3\",\"locator\":\"MD page:26 + page image p0026_150dpi + crop p0026_crop0_300dpi\",\"observation_summary\":\"支持OA段地面制动力随p或F_p增大、AB段钳制在附着力和箭头链结论三条正文结论\",\"pdf_page_index\":26,\"printed_page_label\":\"22\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c02c\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:26 + page image p0026_150dpi + crop p0026_crop0_300dpi",
+      "observationSummary": "支持OA段地面制动力随p或F_p增大、AB段钳制在附着力和箭头链结论三条正文结论",
+      "pdfPageIndex": 26,
+      "printedPageLabel": "22",
+      "sectionId": "c02c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p26:e4",
+      "@type": "auto:Evidence",
+      "assetId": "c02c-26-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":\"c02c-26-2\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p26:e4\",\"locator\":\"MD page:26 + page image p0026_150dpi + crop p0026_crop0_300dpi\",\"observation_summary\":\"支持制动力不等式F_t≤F_φ=F_z·μ纵、函数关系μ纵=μ纵(S)与滑移率定义式三条公式及其符号说明\",\"pdf_page_index\":26,\"printed_page_label\":\"22\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c02c\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_FORMULA_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:26 + page image p0026_150dpi + crop p0026_crop0_300dpi",
+      "observationSummary": "支持制动力不等式F_t≤F_φ=F_z·μ纵、函数关系μ纵=μ纵(S)与滑移率定义式三条公式及其符号说明",
+      "pdfPageIndex": 26,
+      "printedPageLabel": "22",
+      "sectionId": "c02c",
+      "sourceKind": "BOOK_FORMULA_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c02c-27-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":\"c02c-27-1\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e1\",\"locator\":\"MD page:27 图3.2 + page image p0027_150dpi\",\"observation_summary\":\"支持图3.2中纵向附着系数曲线峰值形态（约0.2处）与侧向附着系数持续下降趋零的曲线规律\",\"pdf_page_index\":27,\"printed_page_label\":\"23\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c02c\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:27 图3.2 + page image p0027_150dpi",
+      "observationSummary": "支持图3.2中纵向附着系数曲线峰值形态（约0.2处）与侧向附着系数持续下降趋零的曲线规律",
+      "pdfPageIndex": 27,
+      "printedPageLabel": "23",
+      "sectionId": "c02c",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c02c-27-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":\"c02c-27-1\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e2\",\"locator\":\"MD page:27 + page image p0027_150dpi\",\"observation_summary\":\"支持三种运动状态条件（S=0纯滚动、S=1纯滑移抱死、0<S<1边滚边滑）\",\"pdf_page_index\":27,\"printed_page_label\":\"23\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c02c\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_FORMULA_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:27 + page image p0027_150dpi",
+      "observationSummary": "支持三种运动状态条件（S=0纯滚动、S=1纯滑移抱死、0<S<1边滚边滑）",
+      "pdfPageIndex": 27,
+      "printedPageLabel": "23",
+      "sectionId": "c02c",
+      "sourceKind": "BOOK_FORMULA_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e3",
+      "@type": "auto:Evidence",
+      "assetId": "c02c-27-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":\"c02c-27-1\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e3\",\"locator\":\"MD page:27 + page image p0027_150dpi\",\"observation_summary\":\"支持抱死时纵向附着系数非最大、15%~20%最大、ABS目的、制动稳定性定义与两种滑移率下的稳定性结论及ABS设计思想\",\"pdf_page_index\":27,\"printed_page_label\":\"23\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c02c\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:27 + page image p0027_150dpi",
+      "observationSummary": "支持抱死时纵向附着系数非最大、15%~20%最大、ABS目的、制动稳定性定义与两种滑移率下的稳定性结论及ABS设计思想",
+      "pdfPageIndex": 27,
+      "printedPageLabel": "23",
+      "sectionId": "c02c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e4",
+      "@type": "auto:Evidence",
+      "assetId": "c02c-27-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":\"c02c-27-1\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e4\",\"locator\":\"MD page:27 + page image p0027_150dpi\",\"observation_summary\":\"支持ABS功用总述、防抱死构成与调压动作、前/后轮抱死各自后果、防四轮抱死提高稳定性及侧滑事故比例下降约8%的引述\",\"pdf_page_index\":27,\"printed_page_label\":\"23\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c02c\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:27 + page image p0027_150dpi",
+      "observationSummary": "支持ABS功用总述、防抱死构成与调压动作、前/后轮抱死各自后果、防四轮抱死提高稳定性及侧滑事故比例下降约8%的引述",
+      "pdfPageIndex": 27,
+      "printedPageLabel": "23",
+      "sectionId": "c02c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e1",
+      "@type": "auto:Evidence",
+      "assetId": null,
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":null,\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e1\",\"locator\":\"MD page:28 + page image p0028_150dpi\",\"observation_summary\":\"支持功用2缩短制动距离、功用3轮胎磨损与造价对比、功用4标题、功用5使用方便可靠及踏板颤动噪声、自诊断与琥珀色指示灯的注意事项\",\"pdf_page_index\":28,\"printed_page_label\":\"24\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c02c\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:28 + page image p0028_150dpi",
+      "observationSummary": "支持功用2缩短制动距离、功用3轮胎磨损与造价对比、功用4标题、功用5使用方便可靠及踏板颤动噪声、自诊断与琥珀色指示灯的注意事项",
+      "pdfPageIndex": 28,
+      "printedPageLabel": "24",
+      "sectionId": "c02c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e2",
+      "@type": "auto:Evidence",
+      "assetId": null,
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":null,\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e2\",\"locator\":\"MD page:28 + page image p0028_150dpi\",\"observation_summary\":\"支持ABS四种分类（控制装置、通道与传感器数量、生产厂家、控制参数）及以角加速度为参数时的双门限值和控制过程总则\",\"pdf_page_index\":28,\"printed_page_label\":\"24\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c02c\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:28 + page image p0028_150dpi",
+      "observationSummary": "支持ABS四种分类（控制装置、通道与传感器数量、生产厂家、控制参数）及以角加速度为参数时的双门限值和控制过程总则",
+      "pdfPageIndex": 28,
+      "printedPageLabel": "24",
+      "sectionId": "c02c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c02c-29-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":\"c02c-29-1\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e1\",\"locator\":\"MD page:29 + page image p0029_150dpi\",\"observation_summary\":\"支持ABS控制过程按路面分为高附着、低附着、高突变低三类\",\"pdf_page_index\":29,\"printed_page_label\":\"25\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c02c\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:29 + page image p0029_150dpi",
+      "observationSummary": "支持ABS控制过程按路面分为高附着、低附着、高突变低三类",
+      "pdfPageIndex": 29,
+      "printedPageLabel": "25",
+      "sectionId": "c02c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c02c-29-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":\"c02c-29-1\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e2\",\"locator\":\"MD page:29 + page image p0029_150dpi\",\"observation_summary\":\"支持ABS结构框图（信号输入装置、ECU、执行元件含压力调节装置与警示灯）与工作原理流程（总泵→进液电磁阀→分泵→出液电磁阀→储液器；常规制动与ABS调节三阶段）\",\"pdf_page_index\":29,\"printed_page_label\":\"25\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c02c\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:29 + page image p0029_150dpi",
+      "observationSummary": "支持ABS结构框图（信号输入装置、ECU、执行元件含压力调节装置与警示灯）与工作原理流程（总泵→进液电磁阀→分泵→出液电磁阀→储液器；常规制动与ABS调节三阶段）",
+      "pdfPageIndex": 29,
+      "printedPageLabel": "25",
+      "sectionId": "c02c",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e3",
+      "@type": "auto:Evidence",
+      "assetId": "c02c-29-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":\"c02c-29-1\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e3\",\"locator\":\"MD page:29 + page image p0029_150dpi\",\"observation_summary\":\"支持轮速传感器别名、齿圈计数产生正比交流信号、信号送ABS电控单元决定防抱死动作的表述\",\"pdf_page_index\":29,\"printed_page_label\":\"25\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c02c\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:29 + page image p0029_150dpi",
+      "observationSummary": "支持轮速传感器别名、齿圈计数产生正比交流信号、信号送ABS电控单元决定防抱死动作的表述",
+      "pdfPageIndex": 29,
+      "printedPageLabel": "25",
+      "sectionId": "c02c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e4",
+      "@type": "auto:Evidence",
+      "assetId": "c02c-29-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":\"c02c-29-1\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e4\",\"locator\":\"MD page:29 + page image p0029_150dpi\",\"observation_summary\":\"支持G传感器测制动减速度识别易滑路面的作用及四种形式的列举\",\"pdf_page_index\":29,\"printed_page_label\":\"25\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c02c\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:29 + page image p0029_150dpi",
+      "observationSummary": "支持G传感器测制动减速度识别易滑路面的作用及四种形式的列举",
+      "pdfPageIndex": 29,
+      "printedPageLabel": "25",
+      "sectionId": "c02c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e5",
+      "@type": "auto:Evidence",
+      "assetId": "c02c-29-3",
+      "bookRef": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+      "canonicalJson": "{\"asset_id\":\"c02c-29-3\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e5\",\"locator\":\"MD page:29 图3.3/图3.4 + page image p0029_150dpi\",\"observation_summary\":\"支持图3.3 G传感器外形与汽车行进方向箭头、图3.4 G传感器在换挡杆附近中控台区域的安装位置标注\",\"pdf_page_index\":29,\"printed_page_label\":\"25\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c02c\",\"source_book_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:29 图3.3/图3.4 + page image p0029_150dpi",
+      "observationSummary": "支持图3.3 G传感器外形与汽车行进方向箭头、图3.4 G传感器在换挡杆附近中控台区域的安装位置标注",
+      "pdfPageIndex": 29,
+      "printedPageLabel": "25",
+      "sectionId": "c02c",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
       "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0001",
       "@type": "auto:Relation",
       "canonicalJson": "{\"claim_id\":\"claim:book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02s1s2:0005\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k01\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0001\",\"predicate\":\"has_variant\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k02\"}",
@@ -6948,6 +9895,266 @@
       "predicate": "has_component",
       "status": null,
       "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k99"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0115",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0003\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0201\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0115\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0202\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0003",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0201",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0202"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0116",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0004\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0203\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0116\",\"predicate\":\"attaches_to\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0208\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0004",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0203",
+      "predicate": "attaches_to",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0208"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0117",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0005\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0203\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0117\",\"predicate\":\"engages_with\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0204\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0005",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0203",
+      "predicate": "engages_with",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0204"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0118",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0006\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0203\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0118\",\"predicate\":\"connects_to\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0210\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0006",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0203",
+      "predicate": "connects_to",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0210"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0119",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0007\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0208\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0119\",\"predicate\":\"engages_with\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0204\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0007",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0208",
+      "predicate": "engages_with",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0204"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0120",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0008\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0209\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0120\",\"predicate\":\"engages_with\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0204\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0008",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0209",
+      "predicate": "engages_with",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0204"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0121",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0011\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0121\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0212\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0011",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0212"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0122",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0012\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0122\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0213\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0012",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0213"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0123",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0013\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0123\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0214\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0013",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0214"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0124",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0014\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0124\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0215\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0014",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0215"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0125",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0015\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0125\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0216\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0015",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0216"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0126",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0016\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0126\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0217\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0016",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0217"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0127",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0017\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0127\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0218\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0017",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0218"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0128",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0018\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0128\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0219\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0018",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0219"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0129",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0019\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0129\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0220\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0019",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0220"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0130",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0020\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0130\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0221\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0020",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0221"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0131",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0021\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0131\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0222\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0021",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0222"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0132",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0022\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0132\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0223\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0022",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0223"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0133",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0023\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0133\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0224\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0023",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0224"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0134",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0024\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0134\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0225\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0024",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0211",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0225"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0135",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0033\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0228\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0135\",\"predicate\":\"increases_with\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0241\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0033",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0228",
+      "predicate": "increases_with",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0241"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0136",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0034\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0228\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0136\",\"predicate\":\"has_limit\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0229\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0034",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0228",
+      "predicate": "has_limit",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0229"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0137",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0071\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0137\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0246\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0071",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0246"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0138",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0072\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0138\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0247\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0072",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0247"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0139",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0073\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0139\",\"predicate\":\"has_part\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0248\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0073",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0238",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0248"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0140",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0077\",\"from_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0243\",\"id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0140\",\"predicate\":\"sends_signal_to\",\"to_id\":\"book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0246\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c02c:0077",
+      "from": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0243",
+      "predicate": "sends_signal_to",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0246"
     }
   ]
 }

@@ -2960,6 +2960,100 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p43:e1.  
 - **located_at**: 性能观察孔布置在蓄电池顶部。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p43:e1.  
+- **has_answer**: 第二篇问1问的是气缸圆度、圆柱度误差怎样检修；书中的回答是一套完整的气缸磨损测量流程，涵盖测量断面选取、量具准备、量缸表组装校对、进缸测量与读数计算。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e1.  
+- **has_step**: 测缸径时在活塞全行程范围内选①、②、③三个断面附近测取数据，这样才能正确测出气缸的最大磨损量以及圆度、圆柱度误差。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e1.  
+- **has_value**: 上部断面①取在第1道活塞环到达上止点时稍靠下的位置，书中指出该断面通常就是气缸磨损最严重的地方。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e1.  
+- **has_value**: 中部断面②取在气缸中部，对应活塞位于上止点与下止点之间行程的中点处。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e1.  
+- **has_value**: 下部断面③选在活塞行至下止点时最下面一道活塞环所对着的缸壁位置附近。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e1.  
+- **labelled_as**: 图2-1（气缸体的测量部位）中编号①标在缸筒上部断面处。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e2.  
+- **labelled_as**: 图2-1中编号②标在缸筒中部断面处。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e2.  
+- **labelled_as**: 图2-1中编号③标在缸筒下部断面处。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e2.  
+- **has_value**: 图2-1在断面①处画出两个互相垂直的双向箭头：A沿气缸轴线方向、B垂直于轴线（沿直径方向），示意每个断面要测的两个方向。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e2.  
+- **has_value**: 图2-1在断面①与缸顶之间、断面③与缸底附近各画有数值为10的尺寸线。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e2.  
+- **has_step**: 准备工作的第一步是把被检气缸的缸筒及缸体上平面清洗、擦干，同时把此次测量要用的各量具都清洁干净。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e1.  
+- **has_value**: 钢直尺在本流程中的用途是量取气缸长度，并据此在缸筒内标画出计划测量的轴向与径向位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e1.  
+- **has_step**: 准备工作的第二步是用卡尺测量气缸口处的直径，测量时卡尺必须与气缸平面保持垂直。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p45:e1.  
+- **illustrated_by**: 图2-2（测量气缸直径）为双手持卡尺在缸体缸口上测量直径的操作照片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p45:e2.  
+- **has_step**: 第三步是把千分尺校零：校量杆必须放平，放得不平校零就不准；若发现零位有误差，用校正扳手对固定套筒或旋转套筒进行调校，并把误差值记录下来。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p45:e1.  
+- **illustrated_by**: 图2-3（千分尺校零及调整）为千分尺校零与套筒调整的多幅操作照片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p45:e3.  
+- **has_step**: 第四步按被测气缸直径的名义尺寸，把千分尺预先调到该气缸的标准直径值，为校对量缸表做准备。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p45:e1.  
+- **has_step**: 第五步按气缸直径大小选接杆旋进量缸表下端：用百分表时测量杆长度应比缸径大0.5～1.0mm，例如缸径81.01mm时接杆取80～90mm、调整垫片取2mm；改用千分表时则选与气缸尺寸相近的规格，同样算例下垫片取1mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p45:e1.  
+- **has_value**: 量缸表的杆件有两种结构形式：一种靠垫片调整，另一种靠螺旋调整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p45:e1.  
+- **has_step**: 第六步把已装好紧固螺母的测量杆装到支架上；装百分表时要预留0.5～1.0mm的预压缩量，若用千分表则预压缩0.1～0.2mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p46:e1.  
+- **illustrated_by**: 图2-4（装上量缸表进行预压缩）并列两幅表盘照片，a)为百分表预压缩状态，b)为千分表预压缩状态。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p46:e2.  
+- **has_step**: 第七步：量缸表组装完成后先做一次简单检查并再次清洁；持表时一手拿住隔热套，另一只手托住下部靠近本体的部位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p46:e1.  
+- **illustrated_by**: 图2-5（量缸表的正确拿法）为单手拿隔热套、另一手托住表体下部的持表姿势照片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p46:e3.  
+- **has_step**: 第八步按被测气缸的标准尺寸，用外径千分尺校对量缸表：给测杆留出适当伸长量（预压0.5～1.0mm），右手拇指轻旋表盘让大指针的零位对正指针，记住小针指示的毫米数，固定接杆螺母后再复核一次；校对时测头要分别顶在千分尺前后测砧的中央，保证量缸表处于垂直位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p46:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p47:e1.  
+- **has_step**: 正式测量从气缸上部开始：把内径百分表的测杆伸进缸筒上部，对准第一道活塞环处于上止点位置时所对着的缸壁处，先测垂直于曲轴轴线方向那个方位的直径。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p46:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p47:e1.  
+- **has_step**: 进缸手法：先把导向轮端倾斜着放进气缸，再让测量接杆端进入，然后贴着缸壁摆动表杆，直到量缸表的测量杆与气缸轴线成直角为止。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p47:e1.  
+- **has_step**: 测量端必须放进缸体内测量；如果塞不进去，绝不能用力硬放，否则会把量缸表损坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p47:e1.  
+- **illustrated_by**: 图2-6（量缸表校零）为手持量缸表与表盘（盘面标0.01mm）特写的照片组合。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p47:e2.  
+- **has_step**: 测量中还要求导向轮的两个支脚与气缸壁贴合紧密，不得悬空。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p47:e1.  
+- **illustrated_by**: 图2-7（量缸表的使用方法）为量缸表伸入缸筒内测量位置的两幅照片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p47:e3.  
+- **has_value**: 量缸表所配百分表的圆表盘刻度共100格，指针在盘上每转过一格对应0.01mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p47:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p48:e1.  
+- **has_value**: 千分表表盘每一格代表0.001mm；它的小表盘每转一格是0.1mm，指针转满一圈相当于1mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p48:e1.  
+- **has_value**: 量缸表表盘上的小指针每移动一格代表1mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p48:e1.  
+- **has_value**: 读数方向规则：测量中表针顺时针离开零位，说明缸径比标准尺寸小，测量值是标准缸径减去偏离格数对应的量；表针逆时针离开零位，说明缸径比标准尺寸大，测量值是标准缸径加上偏离格数对应的量。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p48:e1.  
+- **has_value**: 若测量期间小指针移动量超过1mm，应在实际测量结果中相应地加上或减去1mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p48:e1.  
+- **has_value**: 书例：按标准缸径81.01mm对零后，若测量时大指针逆时针偏转2格，读数为81.01mm加0.02mm即81.03mm；若顺时针偏转2格，读数为81.01mm减0.02mm即80.99mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p48:e1.  
+- **illustrated_by**: 图2-8（量缸表的读法）并列两幅表盘照片：a)指针逆时针离开0位，b)指针顺时针离开0位。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p48:e2.  
+- **has_step**: 读取数值时把量缸表放进气缸后前后轻轻摆动，当指针偏转达到最大——也就是量缸表与气缸真正成直角的瞬间——读取该数值。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p48:e1.  
+- **has_value**: 书中特别提示：量缸表放进或取出气缸的过程中，不允许让测头在缸壁上拖擦。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p48:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e1.  
+- **has_value**: 读数的第一条提示是让视线与表盘表面处于同一水平面，避免斜视读数引入偏差。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e1.  
+- **has_value**: 第二条提示：测量时必须让量缸表的活动测杆与气缸轴线保持垂直，测量结果才准确。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e1.  
+- **uses_record_sheet**: 第三条提示：完成各点测量后，按表2-1的格式记录并计算气缸的圆度与圆柱度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e1.  
+- **has_value**: 表2-1是一张空白计算记录表，列为气缸号、位置号、直径1（轴或纵向）、直径2（横或径向）、圆度、圆柱度六栏。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e3.  
+- **has_value**: 表2-1按每个气缸三行编排，对应同一缸的上部、中部、下部三个测量位置；书中的样表列出两个气缸（位置1系列与位置2系列）共六行。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e3.  
+- **illustrated_by**: 图2-9（用同样方法测其他位置）左侧线图示意量表在缸筒内摆动读数的动作，右侧照片显示量表伸入缸筒测量其他位置。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e2.  
+- **has_answer**: 问1所问的圆度误差部分，答案落在按三个断面测得的缸径数据计算气缸圆度并按表2-1记录这一环节。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e1.  
+- **has_answer**: 问1所问的圆柱度误差部分，答案落在同一批断面直径数据的整理与按表2-1计算圆柱度这一环节。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e1.  
 - **has_part**: 图2-9整体式压力调节器分解图中编号1标注的部件是固定螺栓。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p44:e1.  
 - **has_part**: 图2-9整体式压力调节器分解图中编号2标注的部件是储油箱固定支架。  
@@ -8942,6 +9036,168 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e3.  
 - **describes**: 十病逐项细目自第4页末起列出，第一病『不守交通規則』之下第一条为『不遵交通標誌扣10分』（不遵交通标志扣10分），细目续于后页。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1SqDFVLJKcnFlwhHeDUxckKmoHLfhacGe:ev:p4:e3.  
+- **has_design_characteristic**: 该鼓式制动器的制动蹄为浮式支撑：蹄块上下两个支撑部位都被加工成弧面，蹄块下端抵在装于制动底板的支撑板上，上端的促动力由轮缸活塞经两侧支撑块施加，整个蹄块能沿支撑平面少量浮动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e1.  
+- **has_design_characteristic**: 由于蹄块可沿支撑面浮动，这种支撑方式一方面让制动蹄自动定心，另一方面保证蹄片与制动鼓的接触覆盖全部摩擦表面。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e1.  
+- **has_part**: 因为该行车制动器还要承担驻车制动功能，制动器内部另装了一套纯机械式的驻车促动装置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e1.  
+- **attaches_to**: 驻车制动杠杆的上端借助一枚平头销与后制动蹄铰接在一起。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e1.  
+- **engages_with**: 驻车制动杠杆的上部卡进驻车制动推杆右端的切槽里，推杆切槽成为杠杆的中间支点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e1.  
+- **connects_to**: 驻车制动杠杆的下端与驻车拉绳相连，驻车操纵力经拉绳传入。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e1.  
+- **engages_with**: 后制动蹄的腹板卡在驻车制动推杆一端的切槽之中。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e1.  
+- **engages_with**: 前制动蹄的腹板卡在驻车制动推杆另一端的切槽之中。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e1.  
+- **has_installation**: 推杆外弹簧的挂装位置：弹簧一端钩住驻车制动杠杆伸出的左弯舌，另一端钩住后制动蹄的腹板。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e1.  
+- **has_installation**: 推杆内弹簧的挂装位置：弹簧一端钩住前制动蹄的腹板，另一端钩住驻车制动杠杆的右弯舌。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e1.  
+- **has_part**: 图2.7 所示浮式制动钳剖视图中，编号1对应的零件是制动钳体。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3.  
+- **has_part**: 图2.7 剖视图中编号2指引的零件是活塞护罩。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3.  
+- **has_part**: 图2.7 剖视图中编号3指引的零件是活塞密封圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3.  
+- **has_part**: 图2.7 剖视图中编号4指引的零件是自调螺杆密封圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3.  
+- **has_part**: 图2.7 剖视图中编号5指引的零件是膜片弹簧支撑垫圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3.  
+- **has_part**: 图2.7 剖视图中编号6指引的零件是驻车制动杠杆护罩。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3.  
+- **has_part**: 图2.7 剖视图中编号7指引的零件是驻车制动杠杆（盘式制动钳上的）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3.  
+- **has_part**: 图2.7 剖视图中编号8指引的零件是膜片弹簧。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3.  
+- **has_part**: 图2.7 剖视图中编号9指引的零件是自调螺杆。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3.  
+- **has_part**: 图2.7 剖视图中编号10指引的零件是挡片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3.  
+- **has_part**: 图2.7 剖视图中编号11指引的零件是推力球轴承。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3.  
+- **has_part**: 图2.7 剖视图中编号12指引的零件是自调螺母。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3.  
+- **has_part**: 图2.7 剖视图中编号13指引的零件是扭簧。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3.  
+- **has_part**: 图2.7 剖视图中编号14指引的零件是活塞（盘式制动钳的）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e3.  
+- **has_design_characteristic**: 驻车自调机构的螺杆-螺母-扭簧布置：带粗牙螺纹的螺杆左段旋装着自调螺母并穿过钳体孔，螺母的螺纹凸缘左方被扭簧箍紧；扭簧一端固连于活塞，另一端只是自由地顶在螺母上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e2.  
+- **has_design_characteristic**: 驻车自调机构的传力与复位件布置：膜片弹簧让螺杆右端斜面始终贴住驻车制动杠杆的凸轮斜面；推力球轴承装在螺母凸缘的右侧，外侧由固定于活塞的挡片遮封。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e2.  
+- **has_working_principle**: 行车制动过程中的间隙自调原理：当制动间隙超过标准值时，活塞在液压作用下左移；由于螺杆被凸轮斜面和膜片弹簧约束，既不能旋转也不能轴向窜动，待挡片与推力球轴承的间隙耗尽后，活塞的液压推力便经由该轴承压到螺母凸缘上，逼使螺母转动，并随活塞一道相对螺杆继续左移，直到制动器的过量间隙被消除；此期间扭簧张开，螺圈直径略有增大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p24:e4.  
+- **has_working_principle**: 自调完成后的回位与保持：撤压后活塞由密封圈推动退回，停在相当于标准间隙的位置；扭簧自由端因摩擦力矩不复存在而转回原处，螺母则保持制动开始前的轴向位置不动，这样挡片与推力球轴承之间的间隙又回到原值。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p25:e1.  
+- **has_working_principle**: 驻车制动的施力原理：拉紧驻车制动时，杠杆上的凸轮推动螺杆带着螺母一同左移，直到螺母顶住活塞底部；此时扭簧阻止螺母相对螺杆向右倒转，轴向推力便经活塞传给制动块而产生制动力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p25:e2.  
+- **has_working_principle**: 驻车制动解除过程：膜片弹簧推动自调螺杆，使其跟随驻车制动杠杆一起退回原位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p25:e2.  
+- **has_design_characteristic**: 理论基础部分把制动效能的衡量归纳为三项指标：制动距离、制动时间与制动减速度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p26:e1.  
+- **has_value**: 制动力关系式：地面制动力 F_t 不超过附着力 F_φ，且 F_φ 等于 F_z 与纵向附着系数 μ_纵 的乘积。符号含义（依图3.1图注）：F_t 为地面制动力，F_φ 为附着力，p 为制动系统压力，F_p 为制动踏板力；μ_纵 为纵向附着系数。力、压力、踏板力等量的单位书中本页未标注；式中 F_z 的含义本页未作定义。书中未给该式编号。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p26:e4.  
+- **increases_with**: 在图3.1的OA段，地面制动力与制动器制动力 F_u 相等，并随制动系统压力 p 或制动踏板力 F_p 的增大而上升。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p26:e3.  
+- **has_limit**: 进入图3.1的AB段后，地面制动力不再随制动系统压力 p 或制动踏板力 F_p 增大，被钳制在附着力 F_φ 的水平上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p26:e3.  
+- **has_working_principle**: 书中以箭头链概括制动效能与各力、系数的联动关系：制动效能增大对应地面制动力增大、附着力增大与纵向附着系数增大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p26:e3.  
+- **has_value**: 纵向附着系数是滑移率的函数，书中写作 μ_纵 = μ_纵(S)，即 μ_纵 的取值随滑移率 S 变化。式中 μ_纵 为纵向附着系数，S 为滑移率。未给公式编号。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p26:e4.  
+- **has_value**: 滑移率定义式：S 等于车速 v_a 与车轮速度 v_轮 之差占车速的百分比；第二等式把车轮速度写成角速度 ω 与一个斜体单字符的乘积。符号：v_a 为车速，v_轮 为车轮速度，ω 为角速度，S 为滑移率。书中未给公式编号，也未附符号与单位说明。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p26:e4.  
+- **has_value**: 图3.1 的曲线画法：横坐标为制动系统压力 p 或制动踏板力 F_p；由原点引出的上升直线以 F_u 标注，越过 A 点后折为水平（AB 段），该水平段由引线标注为 F_t；纵轴方向另以 F_φ 虚线给出附着力的高度位置。图注定义了 F_t（地面制动力）、F_φ（附着力）、F_u（制动器制动力）、p（制动系统压力）、F_p（制动踏板力）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p26:e2.  
+- **has_design_characteristic**: 图3.2 给出纵向附着系数随滑移率变化的规律：曲线随滑移率增大迅速爬升到峰值（图上虚线标为峰值附着系数），之后逐步回落，向滑动附着系数的水平趋近；峰值位置在横轴约0.2处，图上未标注具体数值。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e1.  
+- **has_design_characteristic**: 图3.2 中侧向附着系数曲线的走向与纵向不同：它随滑移率增大一路下滑，到滑移率接近1时已几乎降到零。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e1.  
+- **has_value**: 滑移率为零的条件：车速与车轮速度相等且不为零（书中写作 v_a = v_轮 = ωγ ≠ 0），此时车轮处于纯滚动状态。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e2.  
+- **has_value**: 滑移率为1的条件：车轮速度为零而车速不为零，即车轮在地面纯滑移，书中说明此时车轮已被完全抱死。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e2.  
+- **has_value**: 滑移率介于0和1之间时，车轮处于边滚动边滑移的中间状态。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e2.  
+- **has_design_characteristic**: 纵向附着系数的峰值不出现在车轮完全抱死（S=1）时，而是当滑移率处于15%~20%区间时达到最大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e3.  
+- **has_function**: ABS 的目的（书中原表述）：把滑移率维持在15%~20%这一区间，使地面制动力达到最大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e3.  
+- **has_design_characteristic**: 制动稳定性的定义：指汽车制动时仍能沿指定方向轨迹行驶的能力，该能力取决于横向附着力，也就是横向附着系数的大小。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e3.  
+- **has_design_characteristic**: 当滑移率达到100%（车轮完全滑移）时，横向附着系数降为零，制动稳定性急剧恶化。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e3.  
+- **has_design_characteristic**: 滑移率维持在15%~20%时，横向附着系数仍保持较大数值，足以保障制动稳定性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e3.  
+- **has_design_characteristic**: 综合分析的结论（书中称之为ABS的设计思想）：车轮抱死会让制动效能与方向稳定性同时变坏；把滑移率S限定在15%~20%，纵向附着系数达到最大而获得最大制动力，横向附着系数也维持较大值，汽车既不易侧滑又保有制动中的转向操纵能力，从而取得最佳制动效果。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e3.  
+- **has_function**: ABS 功用的总述：让实际发生的制动过程尽量逼近理想的制动过程。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e4.  
+- **has_working_principle**: ABS 的构成与动作方式：它在传统制动系统之外加装一套防抱死控制部分；一旦车轮出现抱死趋势，系统立即调低制动系统压力（制动分泵处尤其明显），把滑移率约束在理想值附近的窄小范围内，使纵向附着系数逼近峰值、横向附着系数也维持较高水平。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e4.  
+- **has_consequence**: 前轮抱死的后果（功用1条目下）：车辆仍沿直线行驶或出现侧滑，但驾驶员丧失转向控制能力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e4.  
+- **has_consequence**: 后轮抱死的后果（功用1条目下）：车辆会发生甩尾、侧滑乃至整车掉头等事故。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e4.  
+- **has_function**: 书中指出制动时四轮制动力并不一致，前轮抱死会让驾驶员无法控制行驶方向、后轮先抱死则引发侧滑甩尾甚至调头；ABS 可避免四个车轮在制动中被完全抱死，从而提升行驶稳定性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e4.  
+- **has_statistic**: 书中引述的统计资料：装备ABS的车辆，由车轮侧滑引发的事故所占比例可降低约8%。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p27:e4.  
+- **has_function**: 功用2：在同样紧急制动的条件下，ABS 把滑移率维持在20%上下即可拿到最大纵向制动力，制动距离因此缩短。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e1.  
+- **has_consequence**: 车轮抱死对轮胎的损害：会造成轮胎的杯形磨损，胎面磨耗也变得不均匀，轮胎的磨损消耗费用随之增加。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e1.  
+- **has_statistic**: 书中引述的测定结论：紧急制动时由车轮抱死累积出的轮胎磨损费用已经超过一整套ABS的造价，因此装用ABS具有一定的经济效益。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e1.  
+- **has_function**: 功用4：ABS 能减轻驾驶员的紧张情绪；书内此条只有标题，没有附加文字说明。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e1.  
+- **has_function**: 功用5：ABS 在使用上与普通制动系统几乎没有差别——制动时只需把脚踩上踏板，系统便会视情况自动投入工作；遇到雨雪湿滑路面，驾驶员也不必反复点刹，ABS 会把制动状态维持在最佳点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e1.  
+- **has_operational_note**: 操作注意（安全相关，照书抽取）：ABS 起作用时踏板出现颤动并伴随轻微噪声属于正常现象；系统自身可靠且具备自诊断功能，一旦查出内部故障便会自动存下记录、点亮琥珀色（黄色）ABS 故障指示灯，同时让普通制动系统继续工作；维修人员依据以故障码形式输出的记录开展修理。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e1.  
+- **has_classification**: ABS 分类的第一视角：按所采用的控制装置划分为机械式和电子式两类，其中机械式在国外已逐步被淘汰。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e2.  
+- **has_classification**: ABS 分类的第二视角：按控制通道数与传感器数量划分，控制方式分为独立控制与一同控制两种，一同控制又依选择原则分为高选原则和低选原则。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e2.  
+- **has_design_characteristic**: 通道数的确定因素：制动压力调节装置的数量以及这些装置之间的相互关系，决定了 ABS 的通道数。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e2.  
+- **has_classification**: ABS 分类的第三视角：按生产厂家区分，德国有戴维斯（TEVES）与博世（BOSCH）两家，美国有德尔克（Delco）与本迪克斯（Bendix）两家，日本为 OEM ABS。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e2.  
+- **has_classification**: ABS 分类的第四视角之一：以车轮滑移率S作为控制参数的系统需要同时获得车身相对地面的移动速度信号与车轮车速信号，而车身对地速度信号很难测准，因此这类 ABS 十分少见。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e2.  
+- **has_working_principle**: 以车轮角加速度为控制参数的ABS中，电控单元依据车轮的车速传感器信号算出角加速度，把它用作调节制动力的依据。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e2.  
+- **has_design_characteristic**: 角加速度控制方式设置两个门限值：其一为角减速度门限值，出现即标志车轮濒临抱死；其二为角加速度门限值，出现则标志制动力过小、车速过高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e2.  
+- **has_working_principle**: ABS 控制过程的总体取法：把车轮的（角）减速度与（角）加速度当作主要控制量，滑移率只作辅助控制量。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p28:e2.  
+- **has_classification**: 书中列举的 ABS 控制过程共三类：分别对应高附着系数路面、低附着系数路面，以及附着系数由高突降到低的路面。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e1.  
+- **has_part**: 按书中结构框图，ABS 的组成分为信号输入装置、ECU 与执行元件三大部分，ECU 即其中的电控单元。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e2.  
+- **has_part**: 结构框图中执行元件一类包含压力调节装置，其构成以电磁阀等元件为主。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e2.  
+- **has_part**: 结构框图中 ABS 警示灯也归入执行元件一类。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e2.  
+- **has_design_characteristic**: 结构框图中的信号输入装置一类，列举了车轮转速传感器、车速传感器、减速度传感器等（以「等」字收尾，未列全）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e2.  
+- **has_working_principle**: 书中以流程线概括 ABS 的液路与工况：制动液沿总泵、进液电磁阀、分泵、出液电磁阀到储液器的路径流动；制动工况分常规制动与 ABS 调节两类，ABS 调节再细分为压力保持、压力减小、压力增大三个阶段。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e2.  
+- **has_design_characteristic**: 车轮转速传感器的基本特性：它另有轮速传感器、转速传感器两个叫法；工作方式是感应与车轮同步转动的齿圈齿数，输出幅值频率与转速成正比的交流信号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e3.  
+- **sends_signal_to**: 轮速传感器把车轮轮速信号传给 ABS 系统电控单元；电控单元经计算判断是否开始以及如何准确地进行防抱死制动，书中强调该传感器十分重要。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e3.  
+- **has_function**: G 传感器（汽车减速度传感器）的用途：感知汽车制动中产生的减速度，据此辨别当前是否处于雪路、冰路一类易滑路面。书中本条节标题印作「汽车加速度传感器」，与正文称谓不一致。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e4.  
+- **has_design_characteristic**: G 传感器按工作原理分为多种形式：水银开关式、借助霍尔元件的模拟式、光学阶梯检测式以及差动变压器式等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e4.  
+- **has_value**: 图3.3 为 G 传感器的外形图，图中另用箭头标出汽车行进方向，提示传感器装用时的方向参照。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e5.  
+- **has_value**: 图3.4 以车内透视图表示 G 传感器的安装位置：引线把「G传感器」标注在换挡操纵杆旁的中通道台面处；正文未另附文字说明具体安装部位。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e5.  
 - **has_function**: 第1章导语指出转向系统的功能是使汽车改变行驶方向，并引导参见图1-1、图1-2和图1-3。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p15:e1.  
 - **relates_to**: 书中指出，转向系统不仅关乎行车安全，还影响到轮胎能否延长使用寿命以及燃油消耗能否降低。  
