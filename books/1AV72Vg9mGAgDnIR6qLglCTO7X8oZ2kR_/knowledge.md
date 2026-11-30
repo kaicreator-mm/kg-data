@@ -1803,3 +1803,111 @@ This is an original summary, not a reproduction of source text; scope and eviden
 - **defined_as**: 执行器检查是利用 HDS 对车上的各个执行器直接进行检测。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p25:e4.  
   Applicability: `{"make":"本田"}`  
+- **has_symptom**: 本页开头是上一案例的末尾：正常情况下曲轴位置传感器与曲轴触发轮之间留有间隙，不应磨损；本案例的完整故障现象和前半诊断在 pdf 37。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p38:e1.  
+- **has_diagnosis_step**: 抬起车辆后发现油底壳曾碰撞并重新焊过；拆下油底壳后看到曲轴触发轮已经裂成三块，两块掉进油底壳，余下部分能提供给传感器的转速信号过低，发动机因此无法起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p38:e1.  
+- **has_outcome**: 更换触发轮后发动机能够起动，HDS 数据流正常，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p38:e1.  
+- **has_note**: 本案例只抽到末段，车型、初始症状和前面的检查过程需从 pdf 37 补齐。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p38:e1.  
+- **has_symptom**: 发动机怠速发抖；无负荷时实测怠速为 550r/min，而书列标准值为 700r/min±50r/min，明显偏低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p38:e1.  
+- **has_diagnosis_step**: 检修怠速控制系统后故障没有根本解决；进一步排查发现曲轴箱强制通风盖和油底壳后部有漏油痕迹，书中据此把原因归为相关密封件质量达不到使用要求。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p38:e1.  
+- **has_outcome**: 更换新件并做适当处理后，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p38:e1.  
+- **has_symptom**: 怠速正常，但开空调后怠速不稳，行驶中加速无力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p38:e1.  
+- **has_diagnosis_step**: 常规检查发现节气门体和喷油器过脏；拆下手动清洗并用故障诊断仪重新匹配节气门，再用免拆清洗机清洗发动机油路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p38:e1.  
+- **has_outcome**: 清洗后起动发动机，怠速恢复正常，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p38:e1.  
+- **has_note**: 维修小结指出：节气门体重置后，需让发动机怠速运转 10min。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p38:e1.  
+- **has_symptom**: 车速 40～60km/h 时车身抖动，高速行驶正常；此前因打滑大修变速器并更换全部离合器片和压板。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p38:e1.  
+- **has_diagnosis_step**: HDS 检查发动机和 CVT 均无 DTC；各离合器无打滑，但 40～70km/h 时车速明显波动，TP 正常而发动机转速波动，主动带轮和从动带轮电磁阀数据也明显异常，书中据此按电磁干扰方向排查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p38:e1.  
+- **has_diagnosis_step**: 重点检查火花塞和点火线圈，更换火花塞后故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p38:e1.  
+- **has_outcome**: 更换火花塞后故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p38:e1.  
+- **has_note**: 维修小结认为故障由副厂火花塞造成电磁干扰；无 DTC 而电磁阀数据在特定区间持续波动时，可从排除电磁干扰入手。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p38:e1.  
+- **has_symptom**: 行驶中突然熄火后发动机再也无法起动；此前一个月做过油电路保养。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p39:e1.  
+- **has_diagnosis_step**: HDS 未读出发动机故障码，蓄电池电压正常；点火开关 ON（II）时喷油器 2P 插头电压为 12V，喷油器控制线路正常；燃油表测得系统没有油压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p39:e1.  
+- **has_diagnosis_step**: 拆燃油泵插头时发现插头松动，汽油滤清器上的插座粘有大量胶水，滤清器曾破裂并被人用胶粘接；燃油泵侧电源正常，泵总成插头已有烧蚀痕迹，书中据此判定燃油泵已烧毁。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p39:e1.  
+- **has_outcome**: 更换燃油泵和汽油滤清器后，发动机工作正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p39:e1.  
+- **has_note**: 维修小结提醒：接头松动、接触不良会烧毁燃油泵；出现异常要严格按维修程序处理，不能盲目应急。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p39:e1.  
+- **has_symptom**: 低速行驶正常，高速时加速不良；路试到 85km/h 时发动机转速很难提高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p39:e1.  
+- **has_diagnosis_step**: 燃油管路无损坏或外部泄漏，发动机室各导线插头无松动或接触不良；怠速时用听诊器比较，3 缸喷油器工作声明显小于其他三个缸。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p39:e1.  
+- **has_diagnosis_step**: 3 缸喷油器 1 号与 2 号端子之间电阻为 12Ω，阻值正常，但工作声异常，书中据此怀疑针阀卡滞；4 个喷油器在超声波清洗机上检测喷油量，确认 3 缸喷油量不足。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p39:e1.  
+- **has_outcome**: 更换 3 缸喷油器后故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p39:e1.  
+- **has_symptom**: 踩加速踏板时感觉踏板沉重、加速困难。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p40:e1.  
+- **has_diagnosis_step**: 检查自动变速器电磁阀未见故障，清洗装复后试车故障依旧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p39:e1.  
+- **has_diagnosis_step**: 拆下火花塞见有胶质物，清洁后起动发动机又自行熄火，再拆下发现又积一层胶质物，书中据此判定为汽油质量差所致；对发动机进行油电路清洗。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p40:e1.  
+- **has_outcome**: 清洗后自行熄火故障排除，建议车主用尽现油后改用 97 号汽油。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p40:e1.  
+- **has_note**: 维修小结强调汽油质量对发动机工作性能影响很大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p40:e1.  
+- **has_symptom**: 早上着车后发动机怠速抖动；多次起动检查均正常，停放一夜后故障再现。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p40:e1.  
+- **has_diagnosis_step**: 发动机室线路插头无接触不良或未插，油压正常；HDS 未显示发动机故障码，但数据流显示 2 缸缺火。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p40:e1.  
+- **has_diagnosis_step**: 互换 2 缸与 3 缸点火线圈后，2 缸缺火消失而 3 缸开始缺火，书中据此判断 2 缸点火线圈在冷态下工作不良。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p40:e1.  
+- **has_outcome**: 更换 2 缸点火线圈后怠速抖动消失，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p40:e1.  
+- **has_symptom**: 发动机起动时起动机运转无力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p40:e1.  
+- **has_diagnosis_step**: 打开机舱检查蓄电池外观，发现负极接线柱覆盖一层氧化物（图 2-1）；清洁负极接线柱后涂抹润滑脂（图 2-2）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p40:e1.  
+- **has_diagnosis_step**: 处理后再次起动发动机，运转正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p41:e1.  
+- **has_outcome**: 故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p41:e1.  
+- **has_symptom**: 怠速正常，但开空调后怠速不稳，行驶中加速无力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p41:e1.  
+- **has_diagnosis_step**: 常规检查发现节气门体和喷油器过脏；拆下手动清洗（图 2-3），按相反顺序装回，再用免拆清洗机清洗燃油系统（图 2-4）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p41:e1.  
+- **has_diagnosis_step**: 最后用 HDS 对节气门体进行匹配，起动后读取数据流（图 2-5），怠速正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p41:e1.  
+- **has_outcome**: 故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p41:e1.  
+- **has_note**: 维修小结同样指出：此车型节气门体重置后需让发动机怠速运转 10min。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p41:e1.  
+- **has_symptom**: 急加速时发动机发抖，低速驾驶正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p43:e1.  
+- **has_diagnosis_step**: 接燃油压力表测试，急加速时燃油压力反而下降，怀疑燃油滤清器堵塞；拆开燃油泵总成盖板（图 2-6），泄压后从油箱取出燃油泵总成（图 2-7），放在托盘内避免燃油洒入车内（图 2-8）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p42:e1.  
+- **has_diagnosis_step**: 分解燃油滤清器（图 2-9），按相反顺序安装新的滤清器（图 2-10），再把燃油泵总成装回油箱并确认线束插头与燃油管路连接可靠（图 2-11）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p42:e1.  
+- **has_diagnosis_step**: 起动发动机后路试，故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p43:e1.  
+- **has_outcome**: 故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p43:e1.  
+- **has_note**: 维修小结认为燃油滤清器堵塞造成瞬间供油不畅，从而出现急加速发抖。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p43:e1.  
+- **has_symptom**: 发动机工作时气门摇臂发出敲击的“嗒嗒”声。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p43:e1.  
+- **has_diagnosis_step**: 起动发动机确认噪声来自气门摇臂后，拆开气门室盖（图 2-12），再拆下气门摇臂紧固螺栓（图 2-13）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p43:e1.  
+- **has_finding**: 检查气门摇臂时发现其弹簧有折断痕迹（图 2-14），书中随后选择新的气门摇臂弹簧进行更换（图 2-15）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p43:e1.  
+- **shown_in_figure**: 图 2-1 为检查蓄电池外观的照片，图 2-2 为向接线柱添加润滑脂的照片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p40:e2.  
+- **shown_in_figure**: 图 2-12 为拆开气门室盖的操作照片，图 2-13 为拆卸气门摇臂紧固螺栓的操作照片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p43:e2.  
