@@ -3151,3 +3151,129 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p233:e4.  
 - **has_figure**: 图10-5为奥迪100型轿车转向操纵机构，图注按编号列出8个零件：安全支架、转向柱转换器、转向盘、喇叭接触板、转向角限制器外壳、转向柱套管、安全转向柱、法兰套管。图面未目检。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p233:e5.  
+- **has_function**: 转向器是转向系中的减速传动装置，作用是把驾驶人施加在转向盘上的力矩放大、同时降低转速，再传递给转向传动机构。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e1.  
+- **has_type**: 齿轮齿条式是常见转向器两大类之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e1.  
+- **has_type**: 循环球式是与齿轮齿条式并列的另一类常见转向器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e1.  
+- **has_type**: 齿轮齿条式转向器按输出端形式分为两种：两端输出式与中间（或单端）输出式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e2.  
+- **applied_in**: 捷达轿车机械转向器的基本结构形式就是两端输出的齿轮齿条式转向器（图10-6）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e2.  
+- **has_figure**: 图10-6为齿轮齿条式转向器结构图，图注按编号列出13个零件：转向横拉杆、防尘套、球头座、转向齿条、转向器壳体、滚针轴承、深沟球轴承、转向齿轮轴、万向节叉、压块、锁紧螺母、压紧弹簧、调整螺母。图面未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e3.  
+- **has_part**: 传动副的主动件是转向齿轮轴，它通过轴承安装在转向器壳体中，上端经花键与万向节叉及转向轴连接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e4.  
+- **has_part**: 与转向齿轮啮合的转向齿条水平布置，是从动件，其两端通过球头座与转向横拉杆相连。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e4.  
+- **has_structure**: 压紧弹簧通过压块把齿条压靠在齿轮上，保证二者无间隙啮合；弹簧的预紧力可用调整螺母调整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e4.  
+- **has_working_principle**: 转动转向盘时转向齿轮轴随之转动，与其啮合的转向齿条沿轴向移动；左右横拉杆因此推拉转向节向左或向右偏摆，转向车轮偏转相应角度，汽车随即完成转向。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e4.  
+- **has_variant**: 中间输出的齿轮齿条式转向器在结构原理上与两端输出式基本相同，差别在于它在转向齿条的中部用螺栓与左、右转向横拉杆相连。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e5.  
+- **has_advantage**: 采用齿轮齿条式转向器可简化转向传动机构（转向摇臂、转向直拉杆等均可省去）；齿轮与齿条保持无间隙啮合、无需调整，逆传动效率也比较高，所以前轮采用独立悬架的轿车以及微型、轻型货车大多使用它。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e5.  
+- **has_type**: 循环球-齿条齿扇式是循环球式转向器的一种，应用较广。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e6.  
+- **has_type**: 循环球-滑块曲柄销式是循环球式转向器的另一种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e6.  
+- **has_structure**: 循环球-齿条齿扇式转向器设有两级传动副：第一级是螺杆螺母传动副，第二级是齿条齿扇传动副。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e6.  
+- **has_structure**: 循环球-齿条齿扇式转向器中，转向螺杆的轴颈支承在两个推力球轴承上，轴承紧度可用调整垫片（图10-7中2号和6号件）调整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e1.  
+- **has_structure**: 转向螺母的下平面加工成齿条，与齿扇部分啮合，因此它既是第一级传动副的从动件，又是第二级齿条齿扇传动副的主动件；用转向盘和转向轴转动转向螺杆时，螺母本身不能转动、只作轴向移动，从而驱使齿扇及摇臂轴转动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e1.  
+- **has_figure**: 图10-7为循环球-齿条齿扇式转向器的整体结构，图注按编号列出10个零件：下盖、垫片（2号与6号两件）、外壳、转向螺杆、螺塞、上盖、导管、螺母、转向摇臂。图面未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e2.  
+- **has_structure**: 为减少转向螺杆与转向螺母之间的摩擦，二者的螺纹不直接接触，中间装有许多钢球以实现滚动摩擦；螺母内径大于螺杆外径，所以能松套在螺杆上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e3.  
+- **has_structure**: 转向螺母外装设两根钢球导管，各导管两端分别插进螺母侧面的一对通孔，管内充满钢球；这两根导管连同螺母内部的螺旋管状通道，构成两条互相独立、各自封闭的钢球流道。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e3.  
+- **has_working_principle**: 转向螺杆转动时通过钢球把力传给转向螺母，螺母即沿轴向移动；同时在螺杆、螺母与钢球之间的摩擦力偶作用下，所有钢球在螺旋管状通道内滚动，形成球流。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e4.  
+- **has_performance**: 循环球式转向器的正传动效率很高，最高可达90%～95%，所以操纵轻便、使用寿命长；但它的逆效率同样很高，容易把路面冲击力传到转向盘。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e4.  
+- **has_application**: 对较轻型的、前轴轴载质量不大且经常在好路上行驶的汽车而言，逆效率高的缺点影响不大，因此循环球式转向器广泛应用于各类各级汽车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e4.  
+- **has_function**: 转向传动机构的作用是把转向器输出的力和运动传递到转向桥两侧的转向节，让两侧转向轮发生偏转，同时令两轮的偏转角保持一定关系，尽量减小汽车转向过程中车轮相对地面的滑动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e5.  
+- **has_feature**: 转向传动机构的组成与布置随转向器位置和转向轮悬架类型的不同而不同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e5.  
+- **has_part**: 与非独立悬架配用的转向传动机构包括转向摇臂（图10-8中2号件）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e6.  
+- **has_part**: 与非独立悬架配用的转向传动机构包括转向直拉杆（图10-8中3号件）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e6.  
+- **has_part**: 与非独立悬架配用的转向传动机构包括转向节臂（图10-8中4号件）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e6.  
+- **has_part**: 与非独立悬架配用的转向传动机构包括转向梯形（图10-8）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e6.  
+- **has_layout**: 前桥仅作转向桥时，由转向横拉杆和左、右梯形臂组成的转向梯形一般布置在前桥之后（图10-8a）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e1.  
+- **has_layout**: 发动机位置较低或转向桥兼充驱动桥时，为避免运动干涉，转向梯形往往布置在前桥之前（图10-8b）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e1.  
+- **has_layout**: 若转向摇臂不在汽车纵向平面内前后摆动，而是在与道路平行的平面上向左右摆动（如北京BJ2020N型汽车），可把转向直拉杆横置，借球头销直接带动转向横拉杆，推使两侧梯形臂转动（图10-8c）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e1.  
+- **has_figure**: 图10-8为与非独立悬架配用的转向传动机构，分a）转向梯形布置在前桥之后、b）转向梯形布置在前桥之前、c）转向直拉杆横置三种布置；图注按编号列出6个零件：转向器、转向摇臂、转向直拉杆、转向节臂、梯形臂、转向横拉杆。图面未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e2.  
+- **has_feature**: 采用独立悬架时，每个转向轮都需相对车架作独立运动，转向桥必须是断开式的；与此相应，转向梯形也必须分成两段或三段，并由在平行于路面的平面中摆动的转向摇臂直接带动，或通过转向直拉杆带动（图10-9）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e3.  
+- **has_structure**: 奥迪100型轿车的转向器安装在前围板上；左、右转向横拉杆与转向减振器的内端借支架和螺栓固定到转向器齿条上，减振器外端则固定在车身支架上（图10-10）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e4.  
+- **has_structure**: 为防止运动干涉，奥迪100左、右横拉杆的外端用球头与左、右转向节臂连接在一起，转向节臂与转向节焊接成一体。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e4.  
+- **has_figure**: 图10-9为与独立悬架配用的转向传动机构，图注按编号列出5个零件：主动齿轮、壳体、齿条、梯形臂、转向横拉杆。图面未目检；图注归属经PDF词坐标重建确认（与图10-10图注同页并排）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e5.  
+- **has_figure**: 图10-10为奥迪100型轿车转向器及转向传动机构，图注按编号列出14个零件：右侧车轮罩、螺栓、转向减振器、支架、波纹管（内为转向齿条）、调整螺钉、法兰套管、左侧车轮罩、调整拉杆、横拉杆球头销、锁止螺母、转向齿轮、左转向横拉杆、右转向横拉杆。图面未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e6.  
+- **has_working_principle**: 汽车转向时，奥迪100的转向齿条作横向移动，左、右横拉杆一根受压、另一根受拉，跟随齿条一起运动；横拉杆再经球头铰接带动两侧的转向节臂与转向节绕主销转动，转向轮随之偏过一定角度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e1.  
+- **has_purpose**: 为了减轻驾驶人的疲劳程度、增加驾驶舒适性、保证行车安全，一些车型中加装了转向加力装置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e2.  
+- **has_energy**: 转向加力装置以发动机输出的动力或电力为能源；转向时只有一小部分能量来自驾驶人的体能，大部分来自发动机提供的液压能或气压能以及电动机提供的电能。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e2.  
+- **has_type**: 常见的动力转向系统包括液压动力转向系统。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e3.  
+- **has_type**: 电动转向系统是与液压动力转向系统并列的另一类常见动力转向系统。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e3.  
+- **has_advantage**: 液压系统的工作压力高，因此其部件尺寸小、工作时无噪声、工作滞后时间短，还能吸收来自不平路面的冲击，所以液压动力转向装置在各类车上得到广泛应用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e3.  
+- **has_figure**: 图10-11为与齿轮齿条式转向器配用的动力转向系，图注按编号列出6个零件：车速表、电控装置、储油罐、转向泵、齿轮齿条式转向器、传感器。图面未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e4.  
+- **has_type**: 液压动力转向装置根据油液的工作情况可分为常压式与常流式两种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e5.  
+- **has_type**: 液压动力转向装置根据转向加力装置的结构可分为整体式和半整体式两种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e5.  
+- **has_advantage**: 常压式动力转向系的长处在于：系统借助储能器储存液压能，因此可以配用流量较小的转向泵；即使转向泵停止运转，系统仍能维持一定的动力转向能力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e6.  
+- **has_disadvantage**: 常压式系统工作压力高、容易泄漏，发动机功率消耗也较大，因此目前只有少数重型汽车采用这种动力转向系统。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e1.  
+- **has_working_principle**: 常压式系统（图10-12）图示位置为转向控制阀关闭、汽车直线行驶的状态：转向泵输出的压力油注入储能器，待储能器压力升至规定值，转向泵便自动卸荷空转；汽车转向时，机械转向器带着转向控制阀转入开启位置，储能器内的压力油随即流入转向动力缸，产生推力帮助转向。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e1.  
+- **has_figure**: 图10-12为常压式液压动力转向系，图注按编号列出6个零件：转向液罐、储能器、转向泵、转向动力缸、转向控制阀、机械转向器。图面未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e2.  
+- **has_advantage**: 常流式液压动力转向系的结构简单，转向泵使用寿命长，泄漏与功率消耗都比较少，因而在各种汽车上得到广泛应用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e3.  
+- **has_figure**: 图10-13为常流式液压动力转向系，图注按编号列出8个零件：转向油罐、转向泵、安全阀、流量控制阀、单向阀、转向控制阀、机械转向器、转向动力缸。图面未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e4.  
+- **has_working_principle**: 汽车直线行驶时，转向控制阀处于图示位置，转向动力缸活塞两侧都与低压油路及转向油罐相通、压力相等，动力缸不动作，转向泵空转，油液处于低压流动状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e5.  
+- **has_working_principle**: 驾驶人转动转向盘时，通过机械转向器使流量控制阀处于某一工作位置，转向动力缸活塞一侧与回油管隔绝、与转向泵相通而压力升高（地面转向阻力经转向传动机构传到动力缸的推杆和活塞上，形成较大的转向泵输出阻力），另一侧仍与回油管路相通、压力较低，活塞于是移动产生推力；转向盘停止转动后，转向控制阀回到中立位置，动力缸停止工作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e5.  
+- **has_name_origin**: 这种系统中，无论汽车是否正在转向，管路里的油液始终处于流动状态且压力不高，只有转向瞬间才出现高压，常流式由此得名。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e5.  
+- **has_type**: 按机械转向器、转向控制阀和转向动力缸三者的组合方式与相对位置，常流式液压动力转向系统可分成整体式、半整体式和转向加力器三类。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e6.  
+- **has_definition**: 整体式是目前大多数车型采用的动力转向形式：它把动力缸、控制阀与机械转向器三件组装进同一壳体，形成的三合一总成叫做整体式动力转向器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e7.  
+- **has_structure**: 轿车常用的齿轮齿条式整体动力转向器（图10-14，工作原理见图10-15）把活塞直接做在转向齿条上：齿条壳体充当动力缸，动力缸活塞即齿条的一部分；活塞两侧的齿条套管加以密封，形成两个油液腔并接通左、右转向回路；控制阀则装在转向齿轮壳体之内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e7.  
+- **has_working_principle**: 驾驶人转动转向盘时，旋转阀随之改变油液流量，使转向齿条两端出现压力差，齿条于是朝压力较低的一侧移动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e7.  
+- **has_working_principle**: 在整体式动力转向系中，齿条相当于动力缸的推杆，以此减轻驾驶人加在转向盘上的力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p239:e1.  
+- **has_figure**: 图10-14为整体式动力转向系，图注按编号列出13个零件：横拉杆、左转进油管、右转进油管、右转进油口、转向输入轴、旋转式控制阀、出油口、进油口、左转进油口、套管、活塞、转向齿条、波纹管。图面未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p239:e2.  
+- **has_figure**: 图10-15为整体式动力转向系工作原理图。文字层只有图题、没有图注零件表，图面未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p239:e3.  

@@ -35,7 +35,7 @@
     {
       "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
       "@type": "auto:KnowledgeGraph",
-      "canonicalJson": "{\"book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"coverage_summary\":{\"assets_processed\":59,\"assets_total\":65,\"pages_blocked\":147,\"pages_processed\":59,\"pages_total\":206,\"sections_closed\":10,\"sections_total\":10},\"generation_receipt\":{\"chapters\":[\"c01q0509\",\"c01q1014\",\"c01q1417\",\"c01q18up\",\"c01q22up\",\"c02q01up\",\"c02q01c\",\"c02q05up\",\"c02q09up\",\"c02q11up\"],\"extractors\":[\"glm-flash-free\",\"glm-flash-user\",\"main-session (GLM-5.4)\",\"main-session (k3.1-pro-highspeed)\",\"main-session (k3.1-pro-highspeed, text layer only)\"],\"generated_utc\":\"2026-11-30T12:14:00+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"986e74c6fe6e58806013f27efe2fa3b39b5d7245c0df67970513210bc6d67d60\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":10,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":22,\"id\":\"c01q0509\",\"label\":\"第一篇 基础知识篇 Q5-Q9（起动/点火/燃油电控/润滑/冷却）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":16},{\"end_pdf_page\":29,\"id\":\"c01q1014\",\"label\":\"第一篇 基础知识篇 Q10-Q14（传动系组成、离合器结构、离合器气压助力/液压操作机构、长安微型三轴式变速器）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":23},{\"end_pdf_page\":35,\"id\":\"c01q1417\",\"label\":\"第一篇 基础知识篇 图1-20 图注后半（编号 27-61）+ Q15 万向传动装置 + Q16 驱动桥 + Q17 转向系统（图1-21 至图1-24）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":30},{\"end_pdf_page\":40,\"id\":\"c01q18up\",\"label\":\"第一篇 基础知识篇 Q18 东风 EQ1118GA 主减速器与差速器 + Q19/Q20 五菱微型车前、后悬架 + Q21 制动系统组成与 EQ2102 排气制动（图1-25 至图1-29）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":35},{\"end_pdf_page\":43,\"id\":\"c01q22up\",\"label\":\"第一篇 基础知识篇 图1-30 东风 EQ2102 排气制动系统电路图 + Q22 五菱微型车 ABS 组成及部件功能（图1-31）+ Q23 蓄电池的组成及功用（图1-32）——第一篇至此完\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":41},{\"end_pdf_page\":49,\"id\":\"c02q01up\",\"label\":\"第二篇 使用维修篇 Q1 如何检修气缸的圆度、圆柱度误差（测量位置、量具与步骤 1)-8)、注意事项、读数方法、表 2-1；图 2-1~2-9）——答案在 pdf 49 末截断，第 (5) 条修理尺寸计算公式由下一章接续\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":44},{\"end_pdf_page\":55,\"id\":\"c02q01c\",\"label\":\"第二篇 Q1 收尾（气缸修理尺寸与镗削量计算公式、修理级数）+ Q2 选配与检修活塞 + Q3 检修连杆 + Q4 选配活塞销与连杆衬套（图 2-10~2-13）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":50},{\"end_pdf_page\":61,\"id\":\"c02q05up\",\"label\":\"第二篇 Q5 如何刮配连杆轴瓦 + Q6 选配、安装活塞环及测量“三隙”（弹力、漏光度、端隙、侧隙、背隙；图 2-14~2-17）+ Q7 活塞与缸壁间隙的测量（图 2-18）+ Q8 如何选配轴承（1-5 条；图 2-19；第 5 条末句在 pdf 61 截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":55},{\"end_pdf_page\":67,\"id\":\"c02q09up\",\"label\":\"第二篇 Q9 如何检修曲轴（裂纹磁力探伤/浸油敲击、轴颈磨损 0.025mm 限值、弯曲 0.15mm 限值）+ Q10 曲轴轴向/径向间隙检修与主轴承瓦盖安装顺序（塑性间隙规、色标选配、0.05～0.15mm/极限 0.35mm、65N·m 再转 90°；图 2-20~2-27）+ Q11 检修飞轮开头（pdf 67 末截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":62},{\"end_pdf_page\":73,\"id\":\"c02q11up\",\"label\":\"第二篇 Q11 飞轮检修收尾（齿圈 165℃ 翻面/350～400℃ 过盈 0.25～0.60mm、工作面 0.5mm/1.20mm、端面圆跳动 150mm 处 0.10mm、25g·cm）+ Q12 凸轮轴（弯曲 0.10mm、圆柱度 0.01mm、升程、磨损 1mm 堆焊、轴向间隙两组数值）+ Q13 液压挺柱（80℃/2500r/min、0.2mm 判定、漏降 200N 50s/mm、30min 不起动）+ Q14 从动盘开头（图 2-28~2-35）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":68}],\"source\":{\"drive_file_id\":\"15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"edition\":\"第2版\",\"isbn\":null,\"pdf_page_count\":206,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"986e74c6fe6e58806013f27efe2fa3b39b5d7245c0df67970513210bc6d67d60\",\"title\":\"汽车简单维修百问百答（第2版）\"}}",
+      "canonicalJson": "{\"book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"coverage_summary\":{\"assets_processed\":59,\"assets_total\":65,\"pages_blocked\":141,\"pages_processed\":65,\"pages_total\":206,\"sections_closed\":11,\"sections_total\":11},\"generation_receipt\":{\"chapters\":[\"c01q0509\",\"c01q1014\",\"c01q1417\",\"c01q18up\",\"c01q22up\",\"c02q01up\",\"c02q01c\",\"c02q05up\",\"c02q09up\",\"c02q11up\",\"c02q15up\"],\"extractors\":[\"glm-flash-free\",\"glm-flash-user\",\"main-session (GLM-5.4)\",\"main-session (k3.1-pro-highspeed)\",\"main-session (k3.1-pro-highspeed, text layer only)\"],\"generated_utc\":\"2026-11-30T12:25:39+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"986e74c6fe6e58806013f27efe2fa3b39b5d7245c0df67970513210bc6d67d60\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":11,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":22,\"id\":\"c01q0509\",\"label\":\"第一篇 基础知识篇 Q5-Q9（起动/点火/燃油电控/润滑/冷却）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":16},{\"end_pdf_page\":29,\"id\":\"c01q1014\",\"label\":\"第一篇 基础知识篇 Q10-Q14（传动系组成、离合器结构、离合器气压助力/液压操作机构、长安微型三轴式变速器）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":23},{\"end_pdf_page\":35,\"id\":\"c01q1417\",\"label\":\"第一篇 基础知识篇 图1-20 图注后半（编号 27-61）+ Q15 万向传动装置 + Q16 驱动桥 + Q17 转向系统（图1-21 至图1-24）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":30},{\"end_pdf_page\":40,\"id\":\"c01q18up\",\"label\":\"第一篇 基础知识篇 Q18 东风 EQ1118GA 主减速器与差速器 + Q19/Q20 五菱微型车前、后悬架 + Q21 制动系统组成与 EQ2102 排气制动（图1-25 至图1-29）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":35},{\"end_pdf_page\":43,\"id\":\"c01q22up\",\"label\":\"第一篇 基础知识篇 图1-30 东风 EQ2102 排气制动系统电路图 + Q22 五菱微型车 ABS 组成及部件功能（图1-31）+ Q23 蓄电池的组成及功用（图1-32）——第一篇至此完\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":41},{\"end_pdf_page\":49,\"id\":\"c02q01up\",\"label\":\"第二篇 使用维修篇 Q1 如何检修气缸的圆度、圆柱度误差（测量位置、量具与步骤 1)-8)、注意事项、读数方法、表 2-1；图 2-1~2-9）——答案在 pdf 49 末截断，第 (5) 条修理尺寸计算公式由下一章接续\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":44},{\"end_pdf_page\":55,\"id\":\"c02q01c\",\"label\":\"第二篇 Q1 收尾（气缸修理尺寸与镗削量计算公式、修理级数）+ Q2 选配与检修活塞 + Q3 检修连杆 + Q4 选配活塞销与连杆衬套（图 2-10~2-13）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":50},{\"end_pdf_page\":61,\"id\":\"c02q05up\",\"label\":\"第二篇 Q5 如何刮配连杆轴瓦 + Q6 选配、安装活塞环及测量“三隙”（弹力、漏光度、端隙、侧隙、背隙；图 2-14~2-17）+ Q7 活塞与缸壁间隙的测量（图 2-18）+ Q8 如何选配轴承（1-5 条；图 2-19；第 5 条末句在 pdf 61 截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":55},{\"end_pdf_page\":67,\"id\":\"c02q09up\",\"label\":\"第二篇 Q9 如何检修曲轴（裂纹磁力探伤/浸油敲击、轴颈磨损 0.025mm 限值、弯曲 0.15mm 限值）+ Q10 曲轴轴向/径向间隙检修与主轴承瓦盖安装顺序（塑性间隙规、色标选配、0.05～0.15mm/极限 0.35mm、65N·m 再转 90°；图 2-20~2-27）+ Q11 检修飞轮开头（pdf 67 末截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":62},{\"end_pdf_page\":73,\"id\":\"c02q11up\",\"label\":\"第二篇 Q11 飞轮检修收尾（齿圈 165℃ 翻面/350～400℃ 过盈 0.25～0.60mm、工作面 0.5mm/1.20mm、端面圆跳动 150mm 处 0.10mm、25g·cm）+ Q12 凸轮轴（弯曲 0.10mm、圆柱度 0.01mm、升程、磨损 1mm 堆焊、轴向间隙两组数值）+ Q13 液压挺柱（80℃/2500r/min、0.2mm 判定、漏降 200N 50s/mm、30min 不起动）+ Q14 从动盘开头（图 2-28~2-35）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":68},{\"end_pdf_page\":79,\"id\":\"c02q15up\",\"label\":\"第二篇 Q14 压紧弹簧收尾（极限 0.60mm/5mm、高度检测）+ Q15 离合器自由行程（10～15mm、拉索调整 4 步、液压式推杆/偏心螺栓、排气）+ Q16 五菱同步器间隙（1.0～1.4mm/0.5mm）+ Q17 五菱哈飞长安同步器组件 + Q18 车轮轴向间隙（0.1mm）+ Q19 真空助力器三项检查与制动踏板自由行程 1～8mm 开头（图 2-35~2-46）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":74}],\"source\":{\"drive_file_id\":\"15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"edition\":\"第2版\",\"isbn\":null,\"pdf_page_count\":206,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"986e74c6fe6e58806013f27efe2fa3b39b5d7245c0df67970513210bc6d67d60\",\"title\":\"汽车简单维修百问百答（第2版）\"}}",
       "ontologyVersion": "automotive-books-kg-ontology-1.0",
       "reviewStatus": "GENERATED_REVIEW_PENDING",
       "schemaVersion": "1.0.0"
@@ -4541,6 +4541,96 @@
       "label": "中间轴后箱后轴承衬套"
     },
     {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1101",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1101\",\"kind\":\"Method\",\"label\":\"从动盘压紧弹簧的检修（续）\"}",
+      "domain": "",
+      "kind": "Method",
+      "label": "从动盘压紧弹簧的检修（续）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1102",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1102\",\"kind\":\"Question\",\"label\":\"第二篇问 15：如何调整离合器自由行程\"}",
+      "domain": "",
+      "kind": "Question",
+      "label": "第二篇问 15：如何调整离合器自由行程"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1103",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1103\",\"kind\":\"Method\",\"label\":\"离合器踏板自由行程的检查\"}",
+      "domain": "",
+      "kind": "Method",
+      "label": "离合器踏板自由行程的检查"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1104",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1104\",\"kind\":\"Method\",\"label\":\"离合器拉索自由行程的调整\"}",
+      "domain": "",
+      "kind": "Method",
+      "label": "离合器拉索自由行程的调整"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1105",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1105\",\"kind\":\"Method\",\"label\":\"液压操纵式离合器自由行程的调整\"}",
+      "domain": "",
+      "kind": "Method",
+      "label": "液压操纵式离合器自由行程的调整"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1106",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1106\",\"kind\":\"Method\",\"label\":\"离合器液压系统的排气\"}",
+      "domain": "",
+      "kind": "Method",
+      "label": "离合器液压系统的排气"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1107",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1107\",\"kind\":\"Question\",\"label\":\"第二篇问 16：五菱微型车的同步器间隙如何检查\"}",
+      "domain": "",
+      "kind": "Question",
+      "label": "第二篇问 16：五菱微型车的同步器间隙如何检查"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1108",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "五菱微型车",
+      "canonicalJson": "{\"applicability\":\"五菱微型车\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1108\",\"kind\":\"Method\",\"label\":\"同步器间隙的检查\"}",
+      "domain": "",
+      "kind": "Method",
+      "label": "同步器间隙的检查"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1109",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1109\",\"kind\":\"Question\",\"label\":\"第二篇问 17：如何检查五菱、哈飞、长安微型车的同步器组件\"}",
+      "domain": "",
+      "kind": "Question",
+      "label": "第二篇问 17：如何检查五菱、哈飞、长安微型车的同步器组件"
+    },
+    {
       "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k111",
       "@type": "auto:Entity",
       "aliases": [],
@@ -4549,6 +4639,66 @@
       "domain": "",
       "kind": "Component",
       "label": "滚子轴承"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1110",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "五菱、哈飞、长安微型车",
+      "canonicalJson": "{\"applicability\":\"五菱、哈飞、长安微型车\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1110\",\"kind\":\"Method\",\"label\":\"同步器组件的检查\"}",
+      "domain": "",
+      "kind": "Method",
+      "label": "同步器组件的检查"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1111",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1111\",\"kind\":\"Question\",\"label\":\"第二篇问 18：车轮轴向间隙如何检查\"}",
+      "domain": "",
+      "kind": "Question",
+      "label": "第二篇问 18：车轮轴向间隙如何检查"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1112",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1112\",\"kind\":\"Method\",\"label\":\"车轮轴向间隙的检查\"}",
+      "domain": "",
+      "kind": "Method",
+      "label": "车轮轴向间隙的检查"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1113",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1113\",\"kind\":\"Question\",\"label\":\"第二篇问 19：如何检查真空助力器及制动踏板自由行程、高度调整\"}",
+      "domain": "",
+      "kind": "Question",
+      "label": "第二篇问 19：如何检查真空助力器及制动踏板自由行程、高度调整"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1114",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1114\",\"kind\":\"Method\",\"label\":\"真空助力器工作情况的检查\"}",
+      "domain": "",
+      "kind": "Method",
+      "label": "真空助力器工作情况的检查"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1115",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1115\",\"kind\":\"Method\",\"label\":\"制动踏板自由行程的调整\"}",
+      "domain": "",
+      "kind": "Method",
+      "label": "制动踏板自由行程的调整"
     },
     {
       "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k112",
@@ -28370,6 +28520,837 @@
       "unknowns": "压紧弹簧检修在 pdf 73 末刚开始，数值限值在下一页"
     },
     {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0001",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p74:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0001\",\"object_id\":null,\"predicate\":\"has_limit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"膜片弹簧磨损的极限：深度 0.60mm、宽度 5mm（承 pdf 73 的测量方法句）。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1101\",\"unknowns\":\"该句主语承自 pdf 73 末「用游标卡尺测量膜片弹簧磨损深度和宽度（图 2-35）所示」\",\"value\":\"极限深度 0.60mm、宽度 5mm\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p74:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_limit",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "膜片弹簧磨损的极限：深度 0.60mm、宽度 5mm（承 pdf 73 的测量方法句）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1101",
+      "unknowns": "该句主语承自 pdf 73 末「用游标卡尺测量膜片弹簧磨损深度和宽度（图 2-35）所示」",
+      "value": "极限深度 0.60mm、宽度 5mm"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0002",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p74:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0002\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"膜片弹簧的高度按图 2-36 检测（图注标出 1—游标卡尺、2—膜片弹簧、3—压盘、4—膜片弹簧高度）。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1101\",\"unknowns\":\"\",\"value\":\"膜片弹簧的高度按图 2-36 检测（图注标出 1—游标卡尺、2—膜片弹簧、3—压盘、4—膜片弹簧高度）。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p74:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "膜片弹簧的高度按图 2-36 检测（图注标出 1—游标卡尺、2—膜片弹簧、3—压盘、4—膜片弹簧高度）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1101",
+      "unknowns": "",
+      "value": "膜片弹簧的高度按图 2-36 检测（图注标出 1—游标卡尺、2—膜片弹簧、3—压盘、4—膜片弹簧高度）。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0003",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p74:e2\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0003\",\"object_id\":null,\"predicate\":\"shown_in_figure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图 2-35 为膜片弹簧深（宽）度的检测，图 2-36 为膜片弹簧高度检测。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1101\",\"unknowns\":\"\",\"value\":\"图 2-35 为膜片弹簧深（宽）度的检测，图 2-36 为膜片弹簧高度检测。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p74:e2"
+      ],
+      "measurement": null,
+      "predicate": "shown_in_figure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图 2-35 为膜片弹簧深（宽）度的检测，图 2-36 为膜片弹簧高度检测。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1101",
+      "unknowns": "",
+      "value": "图 2-35 为膜片弹簧深（宽）度的检测，图 2-36 为膜片弹簧高度检测。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0004",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p74:e3\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0004\",\"object_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1103\",\"predicate\":\"has_answer\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"问 15 第一部分是离合器自由行程：先检查，踏板自由行程的规定值为 10～15mm。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1102\",\"unknowns\":\"\",\"value\":\"10～15mm\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p74:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1103",
+      "predicate": "has_answer",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "问 15 第一部分是离合器自由行程：先检查，踏板自由行程的规定值为 10～15mm。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1102",
+      "unknowns": "",
+      "value": "10～15mm"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0005",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p74:e3\",\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0005\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"测量方法第一步：在未踩动踏板（踏板处于松弛位置）时，先量从离合器踏板中部沿切线方向到地板的距离。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1103\",\"unknowns\":\"\",\"value\":\"测量方法第一步：在未踩动踏板（踏板处于松弛位置）时，先量从离合器踏板中部沿切线方向到地板的距离。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p74:e3",
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "测量方法第一步：在未踩动踏板（踏板处于松弛位置）时，先量从离合器踏板中部沿切线方向到地板的距离。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1103",
+      "unknowns": "",
+      "value": "测量方法第一步：在未踩动踏板（踏板处于松弛位置）时，先量从离合器踏板中部沿切线方向到地板的距离。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0006",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0006\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第二步：再适当踩下踏板，直至感到阻力明显增加（此时离合器分离轴承与膜片弹簧接触），量出该位置踏板中部沿切线方向到地板的距离；两次测量结果的差值即为离合器踏板自由行程（图 2-37）。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1103\",\"unknowns\":\"\",\"value\":\"第二步：再适当踩下踏板，直至感到阻力明显增加（此时离合器分离轴承与膜片弹簧接触），量出该位置踏板中部沿切线方向到地板的距离；两次测量结果的差值即为离合器踏板自由行程（图 2-37）。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第二步：再适当踩下踏板，直至感到阻力明显增加（此时离合器分离轴承与膜片弹簧接触），量出该位置踏板中部沿切线方向到地板的距离；两次测量结果的差值即为离合器踏板自由行程（图 2-37）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1103",
+      "unknowns": "",
+      "value": "第二步：再适当踩下踏板，直至感到阻力明显增加（此时离合器分离轴承与膜片弹簧接触），量出该位置踏板中部沿切线方向到地板的距离；两次测量结果的差值即为离合器踏板自由行程（图 2-37）。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0007",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0007\",\"object_id\":null,\"predicate\":\"has_note\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"书中提示：离合器踏板高于制动踏板；随着离合器衬片磨损加深，离合器踏板会向上抬高。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1103\",\"unknowns\":\"\",\"value\":\"书中提示：离合器踏板高于制动踏板；随着离合器衬片磨损加深，离合器踏板会向上抬高。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_note",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "书中提示：离合器踏板高于制动踏板；随着离合器衬片磨损加深，离合器踏板会向上抬高。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1103",
+      "unknowns": "",
+      "value": "书中提示：离合器踏板高于制动踏板；随着离合器衬片磨损加深，离合器踏板会向上抬高。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0008",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0008\",\"object_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1104\",\"predicate\":\"has_answer\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"问 15 说明：如有必要，通过调整离合器拉索挡圈与套管的位置来调节踏板自由行程。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1102\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1104",
+      "predicate": "has_answer",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "问 15 说明：如有必要，通过调整离合器拉索挡圈与套管的位置来调节踏板自由行程。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1102",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0009",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0009\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"调整第 1 步：放松踏板，让踏板在回位弹簧作用下向上运动，使踏板杆与制动支架上的踏板限位板接触。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1104\",\"unknowns\":\"\",\"value\":\"调整第 1 步：放松踏板，让踏板在回位弹簧作用下向上运动，使踏板杆与制动支架上的踏板限位板接触。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "调整第 1 步：放松踏板，让踏板在回位弹簧作用下向上运动，使踏板杆与制动支架上的踏板限位板接触。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1104",
+      "unknowns": "",
+      "value": "调整第 1 步：放松踏板，让踏板在回位弹簧作用下向上运动，使踏板杆与制动支架上的踏板限位板接触。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0010",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0010\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"调整第 2 步：按图 2-38，通过旋转拉索调节螺母来调节踏板自由行程。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1104\",\"unknowns\":\"\",\"value\":\"调整第 2 步：按图 2-38，通过旋转拉索调节螺母来调节踏板自由行程。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "调整第 2 步：按图 2-38，通过旋转拉索调节螺母来调节踏板自由行程。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1104",
+      "unknowns": "",
+      "value": "调整第 2 步：按图 2-38，通过旋转拉索调节螺母来调节踏板自由行程。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0011",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0011\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"调整第 3 步：调整后踩下离合器踏板数次，再次检查踏板自由行程是否仍在规定范围内。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1104\",\"unknowns\":\"\",\"value\":\"调整第 3 步：调整后踩下离合器踏板数次，再次检查踏板自由行程是否仍在规定范围内。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "调整第 3 步：调整后踩下离合器踏板数次，再次检查踏板自由行程是否仍在规定范围内。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1104",
+      "unknowns": "",
+      "value": "调整第 3 步：调整后踩下离合器踏板数次，再次检查踏板自由行程是否仍在规定范围内。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0012",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0012\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"调整第 4 步：经过上述调整，还应在发动机运转时检查离合器功能是否良好。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1104\",\"unknowns\":\"\",\"value\":\"调整第 4 步：经过上述调整，还应在发动机运转时检查离合器功能是否良好。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "调整第 4 步：经过上述调整，还应在发动机运转时检查离合器功能是否良好。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1104",
+      "unknowns": "",
+      "value": "调整第 4 步：经过上述调整，还应在发动机运转时检查离合器功能是否良好。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0013",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e2\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0013\",\"object_id\":null,\"predicate\":\"shown_in_figure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图 2-37 示出离合器间隙自由行程（a 为踏板的自由行程），图 2-38 示出调节离合器拉索上的螺母。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1103\",\"unknowns\":\"\",\"value\":\"图 2-37 示出离合器间隙自由行程（a 为踏板的自由行程），图 2-38 示出调节离合器拉索上的螺母。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e2"
+      ],
+      "measurement": null,
+      "predicate": "shown_in_figure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图 2-37 示出离合器间隙自由行程（a 为踏板的自由行程），图 2-38 示出调节离合器拉索上的螺母。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1103",
+      "unknowns": "",
+      "value": "图 2-37 示出离合器间隙自由行程（a 为踏板的自由行程），图 2-38 示出调节离合器拉索上的螺母。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0014",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e3\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0014\",\"object_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1105\",\"predicate\":\"has_answer\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"问 15 第二部分是液压操纵式离合器的自由行程调整。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1102\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1105",
+      "predicate": "has_answer",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "问 15 第二部分是液压操纵式离合器的自由行程调整。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1102",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0015",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p76:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0015\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"方法一：用扳手松开离合器工作缸推杆上的锁紧螺母，把推杆调长，离合器踏板自由行程减小；反之自由行程增大（图 2-39，图注：1—工作缸、2—工作缸推杆、3—锁紧螺母、4—扳手）。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1105\",\"unknowns\":\"\",\"value\":\"方法一：用扳手松开离合器工作缸推杆上的锁紧螺母，把推杆调长，离合器踏板自由行程减小；反之自由行程增大（图 2-39，图注：1—工作缸、2—工作缸推杆、3—锁紧螺母、4—扳手）。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p76:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "方法一：用扳手松开离合器工作缸推杆上的锁紧螺母，把推杆调长，离合器踏板自由行程减小；反之自由行程增大（图 2-39，图注：1—工作缸、2—工作缸推杆、3—锁紧螺母、4—扳手）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1105",
+      "unknowns": "",
+      "value": "方法一：用扳手松开离合器工作缸推杆上的锁紧螺母，把推杆调长，离合器踏板自由行程减小；反之自由行程增大（图 2-39，图注：1—工作缸、2—工作缸推杆、3—锁紧螺母、4—扳手）。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0016",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p76:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0016\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"方法二：先用扳手把离合器踏板臂上那颗连接离合器主缸的偏心螺栓的锁紧螺母松开，再转动偏心螺栓——向左转踏板自由行程减小，向右转则增大（图 2-40，图注：1—主缸活塞、2—主缸推杆、3—偏心螺栓、4—锁紧螺母）；调好后重新拧紧锁紧螺母。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1105\",\"unknowns\":\"\",\"value\":\"方法二：先用扳手把离合器踏板臂上那颗连接离合器主缸的偏心螺栓的锁紧螺母松开，再转动偏心螺栓——向左转踏板自由行程减小，向右转则增大（图 2-40，图注：1—主缸活塞、2—主缸推杆、3—偏心螺栓、4—锁紧螺母）；调好后重新拧紧锁紧螺母。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p76:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "方法二：先用扳手把离合器踏板臂上那颗连接离合器主缸的偏心螺栓的锁紧螺母松开，再转动偏心螺栓——向左转踏板自由行程减小，向右转则增大（图 2-40，图注：1—主缸活塞、2—主缸推杆、3—偏心螺栓、4—锁紧螺母）；调好后重新拧紧锁紧螺母。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1105",
+      "unknowns": "",
+      "value": "方法二：先用扳手把离合器踏板臂上那颗连接离合器主缸的偏心螺栓的锁紧螺母松开，再转动偏心螺栓——向左转踏板自由行程减小，向右转则增大（图 2-40，图注：1—主缸活塞、2—主缸推杆、3—偏心螺栓、4—锁紧螺母）；调好后重新拧紧锁紧螺母。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0017",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p77:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0017\",\"object_id\":null,\"predicate\":\"shown_in_figure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图 2-41 示出工作缸推杆的调整位置（图注：1—活塞、2—皮碗、3—管接头、4—放气螺栓、5—工作缸体、6—推杆、7—锁紧螺母）。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1105\",\"unknowns\":\"\",\"value\":\"图 2-41 示出工作缸推杆的调整位置（图注：1—活塞、2—皮碗、3—管接头、4—放气螺栓、5—工作缸体、6—推杆、7—锁紧螺母）。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p77:e1"
+      ],
+      "measurement": null,
+      "predicate": "shown_in_figure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图 2-41 示出工作缸推杆的调整位置（图注：1—活塞、2—皮碗、3—管接头、4—放气螺栓、5—工作缸体、6—推杆、7—锁紧螺母）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1105",
+      "unknowns": "",
+      "value": "图 2-41 示出工作缸推杆的调整位置（图注：1—活塞、2—皮碗、3—管接头、4—放气螺栓、5—工作缸体、6—推杆、7—锁紧螺母）。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0018",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p76:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0018\",\"object_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1106\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"液压操纵式调整的第 4 项是液压系统的排气。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1105\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p76:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1106",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "液压操纵式调整的第 4 项是液压系统的排气。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1105",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0019",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p76:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0019\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"排气准备：把一根塑料管接在放气塞上，另一端插入盛有半满制动液的容器中（图 2-42，图注：1—放气螺栓、2—工作缸、3—透明胶管、4—容器）。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1106\",\"unknowns\":\"\",\"value\":\"排气准备：把一根塑料管接在放气塞上，另一端插入盛有半满制动液的容器中（图 2-42，图注：1—放气螺栓、2—工作缸、3—透明胶管、4—容器）。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p76:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "排气准备：把一根塑料管接在放气塞上，另一端插入盛有半满制动液的容器中（图 2-42，图注：1—放气螺栓、2—工作缸、3—透明胶管、4—容器）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1106",
+      "unknowns": "",
+      "value": "排气准备：把一根塑料管接在放气塞上，另一端插入盛有半满制动液的容器中（图 2-42，图注：1—放气螺栓、2—工作缸、3—透明胶管、4—容器）。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0020",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p77:e3\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0020\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"排气操作：轻踩离合器踏板数次后踏着不动，拧松放气塞，让液压系统中的空气排放到容器内，再拧紧放气塞、松开踏板；反复数次直到容器中不出现气泡，说明空气已排完，然后加注制动液至规定位置。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1106\",\"unknowns\":\"\",\"value\":\"排气操作：轻踩离合器踏板数次后踏着不动，拧松放气塞，让液压系统中的空气排放到容器内，再拧紧放气塞、松开踏板；反复数次直到容器中不出现气泡，说明空气已排完，然后加注制动液至规定位置。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p77:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "排气操作：轻踩离合器踏板数次后踏着不动，拧松放气塞，让液压系统中的空气排放到容器内，再拧紧放气塞、松开踏板；反复数次直到容器中不出现气泡，说明空气已排完，然后加注制动液至规定位置。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1106",
+      "unknowns": "",
+      "value": "排气操作：轻踩离合器踏板数次后踏着不动，拧松放气塞，让液压系统中的空气排放到容器内，再拧紧放气塞、松开踏板；反复数次直到容器中不出现气泡，说明空气已排完，然后加注制动液至规定位置。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0021",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 五菱微型车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p77:e4\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0021\",\"object_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1108\",\"predicate\":\"has_answer\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"问 16：当同步器零部件需要修理时，用塞尺分别测量齿环与齿轮之间、齿轮各轮齿之间以及齿环与啮合套之间的间隙，据此决定需要更换的零件。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1107\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 五菱微型车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p77:e4"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1108",
+      "predicate": "has_answer",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "问 16：当同步器零部件需要修理时，用塞尺分别测量齿环与齿轮之间、齿轮各轮齿之间以及齿环与啮合套之间的间隙，据此决定需要更换的零件。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1107",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0022",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 五菱微型车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p77:e4\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0022\",\"object_id\":null,\"predicate\":\"has_limit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"间隙 a 的标准值是 1.0～1.4mm，维修极限值是 0.5mm（图 2-43）。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1108\",\"unknowns\":\"\",\"value\":\"标准 1.0～1.4mm；维修极限 0.5mm\"}",
+      "conditions": [
+        "适用对象: 五菱微型车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p77:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_limit",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "间隙 a 的标准值是 1.0～1.4mm，维修极限值是 0.5mm（图 2-43）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1108",
+      "unknowns": "",
+      "value": "标准 1.0～1.4mm；维修极限 0.5mm"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0023",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p77:e4\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0023\",\"object_id\":null,\"predicate\":\"shown_in_figure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"图 2-43 为同步器的检查示意图。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1108\",\"unknowns\":\"\",\"value\":\"图 2-43 为同步器的检查示意图。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p77:e4"
+      ],
+      "measurement": null,
+      "predicate": "shown_in_figure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "图 2-43 为同步器的检查示意图。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1108",
+      "unknowns": "",
+      "value": "图 2-43 为同步器的检查示意图。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0024",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 五菱、哈飞、长安微型车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p78:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0024\",\"object_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1110\",\"predicate\":\"has_answer\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"问 17：检查输出轴花键有无严重磨损和损坏，若有则必须更换输出轴。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1109\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 五菱、哈飞、长安微型车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p78:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1110",
+      "predicate": "has_answer",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "问 17：检查输出轴花键有无严重磨损和损坏，若有则必须更换输出轴。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1109",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0025",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 五菱、哈飞、长安微型车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p78:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0025\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"按图 2-44 检查同步器组件滑动的灵活性；若有卡滞现象，必须修复或更换零件。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1110\",\"unknowns\":\"\",\"value\":\"按图 2-44 检查同步器组件滑动的灵活性；若有卡滞现象，必须修复或更换零件。\"}",
+      "conditions": [
+        "适用对象: 五菱、哈飞、长安微型车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p78:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "按图 2-44 检查同步器组件滑动的灵活性；若有卡滞现象，必须修复或更换零件。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1110",
+      "unknowns": "",
+      "value": "按图 2-44 检查同步器组件滑动的灵活性；若有卡滞现象，必须修复或更换零件。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0026",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p78:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0026\",\"object_id\":null,\"predicate\":\"shown_in_figure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"图 2-44 为检查同步器组件滑动灵活性的示意图。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1110\",\"unknowns\":\"\",\"value\":\"图 2-44 为检查同步器组件滑动灵活性的示意图。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p78:e1"
+      ],
+      "measurement": null,
+      "predicate": "shown_in_figure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "图 2-44 为检查同步器组件滑动灵活性的示意图。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1110",
+      "unknowns": "",
+      "value": "图 2-44 为检查同步器组件滑动灵活性的示意图。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0027",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p78:e2\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0027\",\"object_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1112\",\"predicate\":\"has_answer\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"问 18（图 2-45）：车轮应能在轮毂轴承上灵活旋转而无卡滞，但又不能有过大的轴向间隙。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1111\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p78:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1112",
+      "predicate": "has_answer",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "问 18（图 2-45）：车轮应能在轮毂轴承上灵活旋转而无卡滞，但又不能有过大的轴向间隙。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1111",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0028",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p78:e2\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0028\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"检查时先拆下车轮防尘罩，把百分表吸盘支架置于转向节上，让触头垂直于轮毂表面；然后轴向扳动车轮，百分表的指示值即为轴向间隙。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1112\",\"unknowns\":\"\",\"value\":\"检查时先拆下车轮防尘罩，把百分表吸盘支架置于转向节上，让触头垂直于轮毂表面；然后轴向扳动车轮，百分表的指示值即为轴向间隙。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p78:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "检查时先拆下车轮防尘罩，把百分表吸盘支架置于转向节上，让触头垂直于轮毂表面；然后轴向扳动车轮，百分表的指示值即为轴向间隙。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1112",
+      "unknowns": "",
+      "value": "检查时先拆下车轮防尘罩，把百分表吸盘支架置于转向节上，让触头垂直于轮毂表面；然后轴向扳动车轮，百分表的指示值即为轴向间隙。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0029",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p78:e2\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0029\",\"object_id\":null,\"predicate\":\"has_limit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"车轮轴向间隙的极限值为 0.1mm；超过极限值时应修理或更换不良零件。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1112\",\"unknowns\":\"\",\"value\":\"极限 0.1mm\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p78:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_limit",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "车轮轴向间隙的极限值为 0.1mm；超过极限值时应修理或更换不良零件。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1112",
+      "unknowns": "",
+      "value": "极限 0.1mm"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0030",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p78:e2\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0030\",\"object_id\":null,\"predicate\":\"shown_in_figure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"图 2-45 为车轮的轴向间隙检查示意图。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1112\",\"unknowns\":\"\",\"value\":\"图 2-45 为车轮的轴向间隙检查示意图。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p78:e2"
+      ],
+      "measurement": null,
+      "predicate": "shown_in_figure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "图 2-45 为车轮的轴向间隙检查示意图。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1112",
+      "unknowns": "",
+      "value": "图 2-45 为车轮的轴向间隙检查示意图。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0031",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p79:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0031\",\"object_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1114\",\"predicate\":\"has_answer\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"问 19 第一部分是真空助力器工作情况检查；书中说明：检查时应确保液压管路内无空气。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1113\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p79:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1114",
+      "predicate": "has_answer",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "问 19 第一部分是真空助力器工作情况检查；书中说明：检查时应确保液压管路内无空气。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1113",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0032",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p79:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0032\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"气密性检查：起动发动机，运行 1～2min 后关闭发动机；用相同的一般制动力踩动制动踏板几次并观察踏板行程——第 1 次踏板下沉很深、第 2 次和第 3 次行程减小，表示气密形成；若踏板行程不变，表明气密并未形成。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1114\",\"unknowns\":\"\",\"value\":\"运行 1～2min 后熄火\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p79:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "气密性检查：起动发动机，运行 1～2min 后关闭发动机；用相同的一般制动力踩动制动踏板几次并观察踏板行程——第 1 次踏板下沉很深、第 2 次和第 3 次行程减小，表示气密形成；若踏板行程不变，表明气密并未形成。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1114",
+      "unknowns": "",
+      "value": "运行 1～2min 后熄火"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0033",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p79:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0033\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"工作情况检查：发动机停止运转后，用相同的力踩动制动踏板几次，确认踏板行程未改变；然后在起动发动机的同时踩制动踏板——踏板行程有少许增大表明操作良好，行程无变化则表明有故障。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1114\",\"unknowns\":\"\",\"value\":\"工作情况检查：发动机停止运转后，用相同的力踩动制动踏板几次，确认踏板行程未改变；然后在起动发动机的同时踩制动踏板——踏板行程有少许增大表明操作良好，行程无变化则表明有故障。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p79:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "工作情况检查：发动机停止运转后，用相同的力踩动制动踏板几次，确认踏板行程未改变；然后在起动发动机的同时踩制动踏板——踏板行程有少许增大表明操作良好，行程无变化则表明有故障。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1114",
+      "unknowns": "",
+      "value": "工作情况检查：发动机停止运转后，用相同的力踩动制动踏板几次，确认踏板行程未改变；然后在起动发动机的同时踩制动踏板——踏板行程有少许增大表明操作良好，行程无变化则表明有故障。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0034",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p79:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0034\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"负荷条件下气密性检查：发动机运转的同时踩动制动踏板，然后让发动机停止运转而踏板保持踩下；保持 30s，踏板高度不变表明气密性良好，踏板升高则表明有问题。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1114\",\"unknowns\":\"\",\"value\":\"保持 30s\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p79:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "负荷条件下气密性检查：发动机运转的同时踩动制动踏板，然后让发动机停止运转而踏板保持踩下；保持 30s，踏板高度不变表明气密性良好，踏板升高则表明有问题。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1114",
+      "unknowns": "",
+      "value": "保持 30s"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0035",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p79:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0035\",\"object_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1115\",\"predicate\":\"has_answer\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"问 19 第二部分是制动踏板自由行程的调整（图 2-46）：自由行程为 1～8mm。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1113\",\"unknowns\":\"\",\"value\":\"1～8mm\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p79:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1115",
+      "predicate": "has_answer",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "问 19 第二部分是制动踏板自由行程的调整（图 2-46）：自由行程为 1～8mm。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1113",
+      "unknowns": "",
+      "value": "1～8mm"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0036",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p79:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0036\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"若踏板自由行程不符合规定值，应检查踏板臂轴螺栓与主缸的安装是否松动、部件是否（本页截断，后续在 pdf 80）。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1115\",\"unknowns\":\"检查项列举在 pdf 79 末截断\",\"value\":\"若踏板自由行程不符合规定值，应检查踏板臂轴螺栓与主缸的安装是否松动、部件是否（本页截断，后续在 pdf 80）。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p79:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "若踏板自由行程不符合规定值，应检查踏板臂轴螺栓与主缸的安装是否松动、部件是否（本页截断，后续在 pdf 80）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1115",
+      "unknowns": "检查项列举在 pdf 79 末截断",
+      "value": "若踏板自由行程不符合规定值，应检查踏板臂轴螺栓与主缸的安装是否松动、部件是否（本页截断，后续在 pdf 80）。"
+    },
+    {
       "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p16:e1",
       "@type": "auto:Evidence",
       "assetId": null,
@@ -30543,6 +31524,246 @@
       "printedPageLabel": "63",
       "sectionId": "c02q11up",
       "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p74:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p74:e1\",\"locator\":\"MD page:74 (text layer; page image not opened)\",\"observation_summary\":\"本页：膜片弹簧磨损极限 0.60mm/5mm 与高度检测（图2-36 图注）\",\"pdf_page_index\":74,\"printed_page_label\":\"64\",\"reader_model\":\"main-session (k3.1-pro-highspeed, text layer only)\",\"section_id\":\"c02q15up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:74 (text layer; page image not opened)",
+      "observationSummary": "本页：膜片弹簧磨损极限 0.60mm/5mm 与高度检测（图2-36 图注）",
+      "pdfPageIndex": 74,
+      "printedPageLabel": "64",
+      "sectionId": "c02q15up",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p74:e2",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p74:e2\",\"locator\":\"MD page:74 (text layer; page image not opened) 图2-35、2-36（仅按图题登记）\",\"observation_summary\":\"图2-35 膜片弹簧深（宽）度的检测；图2-36 膜片弹簧高度检测（图注 1-4）\",\"pdf_page_index\":74,\"printed_page_label\":\"64\",\"reader_model\":\"main-session (k3.1-pro-highspeed, text layer only)\",\"section_id\":\"c02q15up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:74 (text layer; page image not opened) 图2-35、2-36（仅按图题登记）",
+      "observationSummary": "图2-35 膜片弹簧深（宽）度的检测；图2-36 膜片弹簧高度检测（图注 1-4）",
+      "pdfPageIndex": 74,
+      "printedPageLabel": "64",
+      "sectionId": "c02q15up",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p74:e3",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p74:e3\",\"locator\":\"MD page:74 (text layer; page image not opened)\",\"observation_summary\":\"本页：问 15 开头——自由行程规定值 10～15mm 与第一次测量\",\"pdf_page_index\":74,\"printed_page_label\":\"64\",\"reader_model\":\"main-session (k3.1-pro-highspeed, text layer only)\",\"section_id\":\"c02q15up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:74 (text layer; page image not opened)",
+      "observationSummary": "本页：问 15 开头——自由行程规定值 10～15mm 与第一次测量",
+      "pdfPageIndex": 74,
+      "printedPageLabel": "64",
+      "sectionId": "c02q15up",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e1\",\"locator\":\"MD page:75 (text layer; page image not opened)\",\"observation_summary\":\"本页：第二次测量与差值定义、踏板高于制动踏板提示、拉索挡圈调整说明与 1)-4) 步\",\"pdf_page_index\":75,\"printed_page_label\":\"65\",\"reader_model\":\"main-session (k3.1-pro-highspeed, text layer only)\",\"section_id\":\"c02q15up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:75 (text layer; page image not opened)",
+      "observationSummary": "本页：第二次测量与差值定义、踏板高于制动踏板提示、拉索挡圈调整说明与 1)-4) 步",
+      "pdfPageIndex": 75,
+      "printedPageLabel": "65",
+      "sectionId": "c02q15up",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e2",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e2\",\"locator\":\"MD page:75 (text layer; page image not opened) 图2-37、2-38（仅按图题登记）\",\"observation_summary\":\"图2-37 离合器间隙自由行程（a—踏板的自由行程）；图2-38 调节离合器拉索上的螺母\",\"pdf_page_index\":75,\"printed_page_label\":\"65\",\"reader_model\":\"main-session (k3.1-pro-highspeed, text layer only)\",\"section_id\":\"c02q15up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:75 (text layer; page image not opened) 图2-37、2-38（仅按图题登记）",
+      "observationSummary": "图2-37 离合器间隙自由行程（a—踏板的自由行程）；图2-38 调节离合器拉索上的螺母",
+      "pdfPageIndex": 75,
+      "printedPageLabel": "65",
+      "sectionId": "c02q15up",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e3",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e3\",\"locator\":\"MD page:75 (text layer; page image not opened)\",\"observation_summary\":\"本页末：（2）液压操纵式离合器自由行程调整标题\",\"pdf_page_index\":75,\"printed_page_label\":\"65\",\"reader_model\":\"main-session (k3.1-pro-highspeed, text layer only)\",\"section_id\":\"c02q15up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:75 (text layer; page image not opened)",
+      "observationSummary": "本页末：（2）液压操纵式离合器自由行程调整标题",
+      "pdfPageIndex": 75,
+      "printedPageLabel": "65",
+      "sectionId": "c02q15up",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p76:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p76:e1\",\"locator\":\"MD page:76 (text layer; page image not opened)\",\"observation_summary\":\"本页：液压式调整 1)2)3)4)——工作缸推杆调长、偏心螺栓左小右大、图2-41、排气准备\",\"pdf_page_index\":76,\"printed_page_label\":\"66\",\"reader_model\":\"main-session (k3.1-pro-highspeed, text layer only)\",\"section_id\":\"c02q15up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:76 (text layer; page image not opened)",
+      "observationSummary": "本页：液压式调整 1)2)3)4)——工作缸推杆调长、偏心螺栓左小右大、图2-41、排气准备",
+      "pdfPageIndex": 76,
+      "printedPageLabel": "66",
+      "sectionId": "c02q15up",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p76:e2",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p76:e2\",\"locator\":\"MD page:76 (text layer; page image not opened) 图2-39（仅按图题登记）\",\"observation_summary\":\"图2-39 液压离合器自由行程调整（一）（图注 1-4）\",\"pdf_page_index\":76,\"printed_page_label\":\"66\",\"reader_model\":\"main-session (k3.1-pro-highspeed, text layer only)\",\"section_id\":\"c02q15up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:76 (text layer; page image not opened) 图2-39（仅按图题登记）",
+      "observationSummary": "图2-39 液压离合器自由行程调整（一）（图注 1-4）",
+      "pdfPageIndex": 76,
+      "printedPageLabel": "66",
+      "sectionId": "c02q15up",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p76:e3",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p76:e3\",\"locator\":\"MD page:76 (text layer; page image not opened) 图2-40（仅按图题登记）\",\"observation_summary\":\"图2-40 液压离合器自由行程调整（二）（图注 1-4）\",\"pdf_page_index\":76,\"printed_page_label\":\"66\",\"reader_model\":\"main-session (k3.1-pro-highspeed, text layer only)\",\"section_id\":\"c02q15up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:76 (text layer; page image not opened) 图2-40（仅按图题登记）",
+      "observationSummary": "图2-40 液压离合器自由行程调整（二）（图注 1-4）",
+      "pdfPageIndex": 76,
+      "printedPageLabel": "66",
+      "sectionId": "c02q15up",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p77:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p77:e1\",\"locator\":\"MD page:77 (text layer; page image not opened) 图2-41（仅按图题登记）\",\"observation_summary\":\"图2-41 工作缸推杆调整位置（图注 1-7）\",\"pdf_page_index\":77,\"printed_page_label\":\"67\",\"reader_model\":\"main-session (k3.1-pro-highspeed, text layer only)\",\"section_id\":\"c02q15up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:77 (text layer; page image not opened) 图2-41（仅按图题登记）",
+      "observationSummary": "图2-41 工作缸推杆调整位置（图注 1-7）",
+      "pdfPageIndex": 77,
+      "printedPageLabel": "67",
+      "sectionId": "c02q15up",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p77:e2",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p77:e2\",\"locator\":\"MD page:77 (text layer; page image not opened) 图2-42（仅按图题登记）\",\"observation_summary\":\"图2-42 液压系统的排气（图注 1-4）\",\"pdf_page_index\":77,\"printed_page_label\":\"67\",\"reader_model\":\"main-session (k3.1-pro-highspeed, text layer only)\",\"section_id\":\"c02q15up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:77 (text layer; page image not opened) 图2-42（仅按图题登记）",
+      "observationSummary": "图2-42 液压系统的排气（图注 1-4）",
+      "pdfPageIndex": 77,
+      "printedPageLabel": "67",
+      "sectionId": "c02q15up",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p77:e3",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p77:e3\",\"locator\":\"MD page:77 (text layer; page image not opened)\",\"observation_summary\":\"本页：排气操作与加制动液；问 16 五菱同步器间隙（1.0～1.4mm、极限 0.5mm、图2-43）\",\"pdf_page_index\":77,\"printed_page_label\":\"67\",\"reader_model\":\"main-session (k3.1-pro-highspeed, text layer only)\",\"section_id\":\"c02q15up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:77 (text layer; page image not opened)",
+      "observationSummary": "本页：排气操作与加制动液；问 16 五菱同步器间隙（1.0～1.4mm、极限 0.5mm、图2-43）",
+      "pdfPageIndex": 77,
+      "printedPageLabel": "67",
+      "sectionId": "c02q15up",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p77:e4",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p77:e4\",\"locator\":\"MD page:77 (text layer; page image not opened)\",\"observation_summary\":\"本页：问 16 正文与图2-43 图题\",\"pdf_page_index\":77,\"printed_page_label\":\"67\",\"reader_model\":\"main-session (k3.1-pro-highspeed, text layer only)\",\"section_id\":\"c02q15up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:77 (text layer; page image not opened)",
+      "observationSummary": "本页：问 16 正文与图2-43 图题",
+      "pdfPageIndex": 77,
+      "printedPageLabel": "67",
+      "sectionId": "c02q15up",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p78:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p78:e1\",\"locator\":\"MD page:78 (text layer; page image not opened)\",\"observation_summary\":\"本页：问 17 输出轴花键与滑动灵活性检查（图2-44）\",\"pdf_page_index\":78,\"printed_page_label\":\"68\",\"reader_model\":\"main-session (k3.1-pro-highspeed, text layer only)\",\"section_id\":\"c02q15up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:78 (text layer; page image not opened)",
+      "observationSummary": "本页：问 17 输出轴花键与滑动灵活性检查（图2-44）",
+      "pdfPageIndex": 78,
+      "printedPageLabel": "68",
+      "sectionId": "c02q15up",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p78:e2",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p78:e2\",\"locator\":\"MD page:78 (text layer; page image not opened)\",\"observation_summary\":\"本页：问 18 车轮轴向间隙检查（图2-45、极限 0.1mm）\",\"pdf_page_index\":78,\"printed_page_label\":\"68\",\"reader_model\":\"main-session (k3.1-pro-highspeed, text layer only)\",\"section_id\":\"c02q15up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:78 (text layer; page image not opened)",
+      "observationSummary": "本页：问 18 车轮轴向间隙检查（图2-45、极限 0.1mm）",
+      "pdfPageIndex": 78,
+      "printedPageLabel": "68",
+      "sectionId": "c02q15up",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p79:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p79:e1\",\"locator\":\"MD page:79 (text layer; page image not opened)\",\"observation_summary\":\"本页：问 19 真空助力器三项检查（1～2min、30s）与制动踏板自由行程 1～8mm 开头\",\"pdf_page_index\":79,\"printed_page_label\":\"69\",\"reader_model\":\"main-session (k3.1-pro-highspeed, text layer only)\",\"section_id\":\"c02q15up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:79 (text layer; page image not opened)",
+      "observationSummary": "本页：问 19 真空助力器三项检查（1～2min、30s）与制动踏板自由行程 1～8mm 开头",
+      "pdfPageIndex": 79,
+      "printedPageLabel": "69",
+      "sectionId": "c02q15up",
+      "sourceKind": "BOOK_BODY_DIRECT"
     },
     {
       "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0001",
@@ -36503,6 +37724,96 @@
       "predicate": "has_part",
       "status": null,
       "to": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1018"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0598",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0004\",\"from_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1102\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0598\",\"predicate\":\"has_answer\",\"to_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1103\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0004",
+      "from": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1102",
+      "predicate": "has_answer",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1103"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0599",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0008\",\"from_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1102\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0599\",\"predicate\":\"has_answer\",\"to_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1104\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0008",
+      "from": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1102",
+      "predicate": "has_answer",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1104"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0600",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0014\",\"from_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1102\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0600\",\"predicate\":\"has_answer\",\"to_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1105\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0014",
+      "from": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1102",
+      "predicate": "has_answer",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1105"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0601",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0018\",\"from_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1105\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0601\",\"predicate\":\"has_part\",\"to_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1106\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0018",
+      "from": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1105",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1106"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0602",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0021\",\"from_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1107\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0602\",\"predicate\":\"has_answer\",\"to_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1108\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0021",
+      "from": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1107",
+      "predicate": "has_answer",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1108"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0603",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0024\",\"from_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1109\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0603\",\"predicate\":\"has_answer\",\"to_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1110\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0024",
+      "from": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1109",
+      "predicate": "has_answer",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1110"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0604",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0027\",\"from_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1111\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0604\",\"predicate\":\"has_answer\",\"to_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1112\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0027",
+      "from": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1111",
+      "predicate": "has_answer",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1112"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0605",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0031\",\"from_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1113\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0605\",\"predicate\":\"has_answer\",\"to_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1114\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0031",
+      "from": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1113",
+      "predicate": "has_answer",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1114"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0606",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0035\",\"from_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1113\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0606\",\"predicate\":\"has_answer\",\"to_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1115\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0035",
+      "from": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1113",
+      "predicate": "has_answer",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1115"
     }
   ]
 }

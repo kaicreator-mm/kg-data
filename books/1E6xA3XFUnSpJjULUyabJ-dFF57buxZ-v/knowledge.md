@@ -2091,3 +2091,115 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p154:e5.  
 - **repaired_by**: 若内侧端连 18inHg 都达不到，说明阀孔磨损已很严重，须用图9-37 所示的专用铰刀铰孔，然后安装改良修包——修包内含滑阀、增压阀与带密封圈的端塞共三部分。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p154:e5.  
+- **labelled_as**: 图9-36 的图题为 6HP 系列的 A 离合器控制阀系列，用于标示该阀所属的阀系列（仅图题文字可据，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p155:e2.  
+- **labelled_as**: 图9-37 的图题为 A 离合器控制阀油路的检测点，给出该阀油路的检测位置（仅图题文字可据，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p155:e3.  
+- **is_located_in**: D1 离合器控制阀安装在上阀板内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p155:e1.  
+- **is_located_in**: E 离合器控制阀安装在下阀板内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p155:e1.  
+- **interchangeable_with**: D1 离合器控制阀与 E 离合器控制阀虽然分装在上、下阀板内，但两者完全一样，可以相互替换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p155:e1.  
+- **has_function**: D1 和 E 离合器控制阀的工作原理与 A 离合器控制阀相同：按变速器电控单元与电磁阀发来的信号、并跟随发动机转矩的变化来操纵离合器，为离合器的接合与释放提供正确的正时点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p155:e1.  
+- **may_cause**: 在 6HP19/26/32 系列变速器中，D1 和 E 这两个控制阀常出现阀孔磨损，使离合器控制的正时性被破坏，从而引起升档打滑或空档以及降档冲击；此外还可能伴随车辆滑行时出现空档，或者报出油压超出调节范围的故障码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p155:e1.  
+- **labelled_as**: 图9-38 的图题将 D1 离合器控制阀和 E 离合器控制阀并列展示（仅图题文字可据，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p155:e4.  
+- **has_limit**: 检测 D1 和 E 离合器控制阀两个阀孔的油路状态时，要利用图9-39 中标出的位置做真空检测，两个位置的真空压都必须达到 18inHg，达不到就要通过铰孔来修复。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p156:e1.  
+- **repaired_with**: D1 和 E 这两个滑阀与 A 离合器控制阀使用同一把专用铰刀 F-95740-TL8 进行铰孔修复，这样可以降低修复成本。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p156:e1.  
+- **labelled_as**: 图9-39 的图题为 D1 和 E 离合器控制油路的检测点，标出两阀油路的真空检测位置（仅图题文字可据，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p156:e2.  
+- **has_function**: 润滑控制阀的作用是控制润滑油路的流量，它既和锁止控制有关，也和换档品质有关。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p156:e3.  
+- **controls**: 润滑油路来自于变矩器的油路，变速器内各零件（比如各个铜套以及行星轮）就是靠这条润滑油路来提供散热的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p156:e3.  
+- **may_cause**: 润滑控制阀的常见问题：滑阀把阀孔两端磨出磨损后，关键的变矩器/润滑油压会从阀两端泄走，造成变矩器油压过低，既产生各种锁止问题和变矩器过热，又使润滑油路流量过低，令变速器内各铜套与行星轮提前失效。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p156:e3.  
+- **labelled_as**: 图9-40 以润滑控制阀为图题展示该阀（仅图题文字可据，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p156:e4.  
+- **is_supplied_by**: ZF6HP 变速器的离合器都带有平衡活塞的设计，平衡活塞里的油压来自于润滑控制阀控制的润滑油路；平衡活塞起着离合器接合时的缓冲器作用，因此当润滑控制阀工作不正常时会产生换档冲击。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p157:e1.  
+- **has_limit**: 润滑控制油路的真空测试临界值是 16inHg；一旦看到变速器内铜套出现因过热失效的迹象，就应检查这条润滑控制油路是否已经磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p157:e1.  
+- **labelled_as**: 图9-41 的图题为润滑控制油路的检测点，显示该油路的检测位置（仅图题文字可据，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p157:e2.  
+- **has_failure_points**: 图9-42 列出 ZF6HP19/26/32 阀体中 12 个常见失效部位：锁止故障与其中 1、2、3 号阀的油路相关，而换档品质的问题与全部 12 项都有关系；故障现象与故障原因之间没有一一对应关系，所以应采用正确的工艺流程对变速器各部分包括阀体仔细检查，而不是通过盲目换件来猜测故障原因。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p157:e3.  
+- **has_part**: 图9-42 图注中编号 1 对应的部件是锁止释放油路调压阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p157:e4.  
+- **has_part**: 图9-42 图注中编号 2 对应的部件是润滑控制阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p157:e4.  
+- **has_part**: 图9-42 图注中编号 3 对应的部件是锁止离合器控制阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p157:e4.  
+- **has_part**: 图9-42 图注中编号 4 对应的部件是主调压阀套。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p157:e4.  
+- **has_part**: 图9-42 图注中编号 5 对应的部件是主调压阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p157:e4.  
+- **has_part**: 图9-42 图注中编号 6 对应的部件是电磁阀调压阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p157:e4.  
+- **has_part**: 图9-42 图注中编号 7 对应的部件是 D1 和 E 离合器控制阀（两阀同号列出，本 claim 以 D1 离合器控制阀为对象实体）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p157:e4.  
+- **has_part**: 图9-42 图注中编号 8 对应的部件是 A 离合器控制阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p157:e4.  
+- **has_part**: 图9-42 图注中编号 9 对应的部件是 A 离合器增压阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p157:e4.  
+- **has_part**: 图9-42 图注中编号 10 对应的部件是蓄能器活塞。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p157:e4.  
+- **has_part**: 图9-42 图注中编号 11 和 12 对应的部件是滑阀端塞（两个编号同属一类端塞）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p157:e4.  
+- **has_property**: 第二代 6HP 阀体（6HP21/28/34）有些阀的位置和尺寸都有所变化；这些阀失效后产生的故障现象与 6HP19/26/32 一节所介绍的相同，差别只在修复零件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p157:e5.  
+- **labelled_as**: 图9-43 的图题为 ZF6HP21/28/34 阀体的常见修复点，显示第二代阀体上常见的失效位置（仅图题文字可据，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p158:e1.  
+- **has_part**: 图9-43 图注中编号 1 对应的部件是润滑控制阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p158:e1.  
+- **has_part**: 图9-43 图注中编号 2 对应的部件是锁止释放油路调压阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p158:e1.  
+- **has_part**: 图9-43 图注中编号 3 对应的部件是锁止离合器控制阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p158:e1.  
+- **has_part**: 图9-43 图注中编号 4 对应的部件是主调压阀套。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p158:e1.  
+- **has_part**: 图9-43 图注中编号 5 对应的部件是主调压阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p158:e1.  
+- **has_part**: 图9-43 图注中编号 6 对应的部件是电磁阀调压阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p158:e1.  
+- **has_part**: 图9-43 图注中编号 7 对应的部件是 A 和 E 离合器增压阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p158:e1.  
+- **has_part**: 图9-43 图注中编号 8 对应的部件是 A 和 E 离合器控制阀组。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p158:e1.  
+- **has_part**: 图9-43 图注中编号 9 对应的部件是 #3 换档阀/定位阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p158:e1.  
+- **has_part**: 图9-43 图注中编号 10 对应的部件是蓄能器活塞。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p158:e1.  
+- **has_part**: 图9-43 图注中编号 11 对应的部件是滑阀外部端塞。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p158:e1.  
+- **has_part**: 图9-43 图注中编号 12 对应的部件是滑阀内部端塞。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p158:e1.  
+- **has_repair_solution**: 表9-4 第 1 行：润滑控制阀失效时的症状为锁止故障、润滑失效且过热、换档冲击，以及行星轮/铜套/轴承失效；对应修复零件 95740-71K，工具 F-95740-TL71。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p158:e2.  
+- **has_repair_solution**: 表9-4 第 2 行：锁止释放油路调压阀失效时的症状为锁止打滑故障码、降档冲击、变矩器过热；对应修复零件 95740-05K，工具 F-95740-TL5。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p158:e2.  
+- **has_repair_solution**: 表9-4 第 3 行：锁止离合器控制阀失效时的症状为锁止打滑/不稳、变矩器过热；对应修复零件 95740-73K，工具 F-95740-TL73。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p158:e2.  
+- **has_repair_solution**: 表9-4 第 4 行：主调压阀套失效时的症状为主油压不稳定/冲击；对应修复零件 95740-29K，不需要专用工具（工具栏为无）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p158:e2.  
+- **has_repair_solution**: 表9-4 第 5 行：主调压阀失效时的症状为无倒档/倒档延迟、换档品质差；对应修复零件 95740-69K，工具 F-95740-TL69。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p158:e2.  
+- **has_repair_solution**: 表9-4 第 6 行：电磁阀调压阀失效时的症状为传动比/电磁阀故障码、起动档位错误、入档延迟；对应修复零件 95740-64K，工具 F-95740-TL17，该工具与 95740-17K 通用。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p159:e1.  
+- **has_repair_solution**: 表9-4 第 7 行：A 和 E 离合器增压阀失效时的症状为入 D 档冲击/延迟、5-4 打滑/空转；对应修复零件 95740-28K，不需要专用工具（工具栏为无）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p159:e1.  
+- **has_repair_solution**: 表9-4 第 8 行：A 和 E 离合器控制阀组失效时的症状为升档打滑、降档干涉、油压控制超过范围故障码；M 版阀体用修复零件 95740-66K 配工具 F-95740-TL66，E 版阀体用修复零件 95740-72K 配工具 F-95740-TL72。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p159:e1.  
+- **has_repair_solution**: 表9-4 第 9 行：#3 换档阀（M 版阀体）/定位阀（E 版阀体）失效时的症状为 D1 制动器烧毁、入倒档冲击、A/B/E 离合器烧毁、各种换档品质问题；M 版阀体用修复零件 95740-74K 配工具 F-95740-TL74，E 版阀体用修复零件 95740-75K 配工具 F-95740-TL75。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p159:e1.  
+- **has_repair_solution**: 表9-4 第 10 行：蓄能器活塞失效时的症状为升档/降档/入档冲击、EDS 电磁阀控制不稳定；对应修复零件 95740-15K，不需要专用工具（工具栏为无）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p159:e1.  
+- **has_repair_solution**: 表9-4 第 11 行：滑阀外部端塞（2 个大号、6 个小号）失效时的症状为换档感觉疲软/生硬；对应修复零件 95740-27K，不需要专用工具（工具栏为无）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p159:e1.  
+- **has_repair_solution**: 表9-4 第 12 行：滑阀内部端塞（7 个）失效时的症状为换档感觉疲软/生硬；对应修复零件 95740-30K，不需要专用工具（工具栏为无）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p159:e1.  

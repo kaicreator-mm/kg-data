@@ -699,3 +699,77 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p67:e4.  
 - **has_connector**: 电路连接原则还包括：系统各电路导线的连接均采用插接器（该条后续要求及第（4）条延续至下一页，超出本章范围）。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p67:e4.  
+- **requires**: 电路连接原则第(3)条要求：系统各电路导线均以插接器连接，使用中须让插接器保持清洁干燥，以免锈蚀、变形造成接触不良。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p68:e1.  
+- **outputs_signal_via**: 电路连接原则第(4)条：车轮速度传感器的信号输出线采用屏蔽式专用导线。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p68:e2.  
+- **requires**: 屏蔽信号导线若有破损，应换用同规格的屏蔽线；焊接屏蔽层时必须接地牢靠，以防电磁干扰，保证车速信号正确传送给ECU。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p68:e2.  
+- **has_characteristic**: 各类ABS系统因所配压力调节电磁阀的结构不同，工作方式也不相同；书中以三位三通电磁阀ABS系统和组合式电磁阀ABS系统为例详细介绍其工作情况。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p68:e3.  
+- **has_pressure_regulator**: 德国波许公司的ABS2S系统，其压力调节器采用三位三通电磁阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p68:e4.  
+- **has_control_strategy**: 该系统对两个前轮分别独立加以控制，两个后轮则遵循低选原则实施一同控制。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p68:e4.  
+- **is_classified_as**: 波许ABS2S系统是典型的三通道三传感器ABS系统，也是目前装备车型最多的防抱死制动系统。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p68:e4.  
+- **has_state_in_normal_braking**: 常规制动（ABS不工作）时，各电磁阀线圈和电动液压泵在ECU控制下均不通电；三位电磁阀在弹簧作用下上面的进液孔开启、下面的出液孔①关闭。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p68:e5.  
+- **has_state_in_normal_braking**: 常规制动时各通道的电磁阀把制动总泵至各车轮制动分泵的制动管路沟通，同时把各制动分泵至储液箱的制动液通路封闭。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p68:e5.  
+- **has_pressure_behavior**: 常规制动中踩下制动踏板后，制动总泵内制动液的液压随之上升，制动液经三位电磁阀的进液孔与出液孔②被送入各车轮制动分泵，各分泵的制动压力随总泵液压升高而升高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p68:e5.  
+- **has_figure**: 图2-26给出常规制动时三位三通电磁阀ABS的工作示意，OCR标注含制动总泵、进液孔开启、出液孔①关闭、出液孔②、单向阀①、单向阀②、单向阀③、泵电机、电磁线圈、电子控制器（ECU）、制动分泵、储液箱、前轮速度传感器（仅按图题与OCR标注登记，图未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p69:e1.  
+- **returns_fluid_to**: 常规制动放松制动踏板时，车轮制动分泵中的制动液经三位电磁阀的出液孔②、进液孔和单向阀③流回制动总泵。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p69:e2.  
+- **controls**: 紧急制动时，ECU判定四轮中任一车轮即将抱死，即向位于该车轮制动管路中的三位电磁阀发出指令，控制制动分泵中的制动液压力，使制动处于最佳状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p69:e3.  
+- **has_value**: 压力降低时，三位电磁阀线圈在ECU控制下通过5~5.5A的电流，产生强大的电磁吸力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p69:e4.  
+- **has_state_when_pressure_reduces**: 压力降低时电磁吸力吸动衔铁向上移动，使进液孔关闭、出液孔①和出液孔②开启，车轮制动分泵中的制动液经电磁阀出液孔和出液孔①被送至储液箱。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p69:e4.  
+- **delivers_fluid_to**: 压力降低时ECU同时指令电动液压泵转动工作，把储液箱中的制动液送回制动总泵。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p69:e4, book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p70:e1.  
+- **has_pressure_behavior**: 压力降低状态的作用结果是车轮制动分泵中的制动液压力下降，从而防止制动车轮抱死。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p70:e1.  
+- **has_pressure_regulation**: 压力降低状态时制动压力降低的速率，由「压力降低」和「压力保持」两种状态交替调节来决定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p70:e1.  
+- **has_figure**: 图2-27给出ABS工作时压力降低制动状态的示意，OCR标注含进液孔关闭、出液孔①开启、出液孔②、单向阀、5A、12V、泵电机、线圈、电子控制器（ECU）等（仅按图题与OCR标注登记，图未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p70:e2.  
+- **has_value**: 压力保持时，一旦车轮速度传感器送入ECU的车速信号达到某个预定数值，ECU立即把供给电磁阀线圈的电流值由5A减小到2A。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p70:e3.  
+- **has_state_when_pressure_holds**: 电流减小后电磁吸力相应减小，衔铁在弹簧作用下移至中间位置，使进液孔和出液孔①均关闭，制动分泵及其管路中的制动液被封闭，制动压力保持一定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p70:e3.  
+- **has_figure**: 图2-28给出ABS工作时压力保持制动状态的示意，OCR标注含进液孔关闭、出液孔①关闭、出液孔②、单向阀、2A、12V、泵电机、回位弹簧、电子控制器（ECU）、储液箱等（仅按图题与OCR标注登记，图未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p71:e1.  
+- **has_state_when_pressure_increases**: 压力升高时，ECU测定某一车轮速度升高、需对其增大制动压力，立即使该控制通道中的电磁阀线圈断电。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p71:e2.  
+- **has_state_when_pressure_increases**: 线圈断电后衔铁在回位弹簧作用下使进液孔保持开启、出液孔①保持关闭，制动总泵里的制动液流经电磁阀的进液孔与出液孔②，进入该控制通道及对应的车轮制动分泵，制动压力随即升高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p71:e2.  
+- **has_pressure_regulation**: 压力升高状态时压力升高的速度，由「压力升高」和「压力保持」两种状态交替调节来决定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p71:e2.  
+- **has_control_mode**: ECU对ABS系统的工作实行瞬时随机控制，压力降低、压力保持、压力升高的上述过程循环往复。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p71:e3.  
+- **has_value**: 通过上述循环往复的调节，车轮滑移率S被控制在20%附近，使制动达到最佳制动状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p71:e3.  
+- **has_figure**: 图2-29给出ABS工作时压力升高制动状态的示意，OCR标注含进液孔开启、出液孔①关闭、出液孔②、单向阀、单向阀②、0A、12V、泵电机、电子控制器（ECU）、储液箱等（仅按图题与OCR标注登记，图未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p72:e1.  
+- **applied_in**: 采用二位二通（输入和输出）电磁阀的防抱死制动系统，书中以目前汽车装用较多的三通道三传感器ABS系统为例介绍其工作情况。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p72:e2.  
+- **has_value**: 没有施行制动且点火开关处在接通位置（ON）时，电动液压泵工作，使蓄压器压力保持在14000~18000kPa的正常范围内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p72:e3.  
+- **has_state_when_no_braking**: 没有施行制动时，控制阀的进油孔处于关闭状态、回油孔处于开启状态，蓄压器压力无法进入总泵。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p72:e3.  
+- **has_value**: 没有施行制动时，制动管路内制动液的压力与储液箱内的压力相同，都等于大气压力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p72:e4.  
+- **has_figure**: 图2-30给出采用二位二通电磁阀ABS系统无制动时的状态，OCR标注含油箱压力、动态压力、左前轮、右前轮、后轮等（仅按图题与OCR标注登记，图未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p73:e1.  
+- **figure_legend**: 图2-30的图注编号对应为：1蓄压器、2控制阀、3液压助力装置的助力腔、4剪刀形传动杆、5制动踏板推杆、6助力活塞、7总泵活塞、8总泵一级活塞（供右前轮）、9总泵内部储液室、10助力液压球阀、11主电磁阀、12前轮制动液输入管路、13后轮制动液输入管路、14常开的输入电磁阀、15常闭的输出电磁阀、16总泵密封垫外缘、17复位套筒、18总泵二级活塞（供左前轮）（编号对应来自OCR文字层，图未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p73:e1.  
+- **has_characteristic**: 没有施行制动时，每个控制通道中的输入电磁阀保持常开状态，输出电磁阀保持常闭状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p73:e2.  
+- **monitors**: 没有施行制动时，ABS的电子控制器（ECU）始终通过车轮速度传感器监测车轮速度，同时也监测自身和电磁阀是否正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p73:e3.  
+- **has_state_in_normal_braking**: 常规制动（ABS没作用）时，制动踏板左移，经剪刀形传动杆带动控制阀一同向左移动，控制阀的进液孔随之开启、回液孔随之关闭。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p73:e4.  

@@ -1816,3 +1816,75 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p73:e1.  
 - **has_part**: 从动盘检修的第二项是压紧弹簧检修：用游标卡尺测量膜片弹簧的磨损深度和宽度（图 2-35，本页截断，后续在 pdf 74）。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p73:e1.  
+- **has_limit**: 膜片弹簧磨损的极限：深度 0.60mm、宽度 5mm（承 pdf 73 的测量方法句）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p74:e1.  
+- **has_step**: 膜片弹簧的高度按图 2-36 检测（图注标出 1—游标卡尺、2—膜片弹簧、3—压盘、4—膜片弹簧高度）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p74:e1.  
+- **shown_in_figure**: 图 2-35 为膜片弹簧深（宽）度的检测，图 2-36 为膜片弹簧高度检测。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p74:e2.  
+- **has_answer**: 问 15 第一部分是离合器自由行程：先检查，踏板自由行程的规定值为 10～15mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p74:e3.  
+- **has_step**: 测量方法第一步：在未踩动踏板（踏板处于松弛位置）时，先量从离合器踏板中部沿切线方向到地板的距离。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p74:e3, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e1.  
+- **has_step**: 第二步：再适当踩下踏板，直至感到阻力明显增加（此时离合器分离轴承与膜片弹簧接触），量出该位置踏板中部沿切线方向到地板的距离；两次测量结果的差值即为离合器踏板自由行程（图 2-37）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e1.  
+- **has_note**: 书中提示：离合器踏板高于制动踏板；随着离合器衬片磨损加深，离合器踏板会向上抬高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e1.  
+- **has_answer**: 问 15 说明：如有必要，通过调整离合器拉索挡圈与套管的位置来调节踏板自由行程。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e1.  
+- **has_step**: 调整第 1 步：放松踏板，让踏板在回位弹簧作用下向上运动，使踏板杆与制动支架上的踏板限位板接触。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e1.  
+- **has_step**: 调整第 2 步：按图 2-38，通过旋转拉索调节螺母来调节踏板自由行程。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e1.  
+- **has_step**: 调整第 3 步：调整后踩下离合器踏板数次，再次检查踏板自由行程是否仍在规定范围内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e1.  
+- **has_step**: 调整第 4 步：经过上述调整，还应在发动机运转时检查离合器功能是否良好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e1.  
+- **shown_in_figure**: 图 2-37 示出离合器间隙自由行程（a 为踏板的自由行程），图 2-38 示出调节离合器拉索上的螺母。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e2.  
+- **has_answer**: 问 15 第二部分是液压操纵式离合器的自由行程调整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e3.  
+- **has_step**: 方法一：用扳手松开离合器工作缸推杆上的锁紧螺母，把推杆调长，离合器踏板自由行程减小；反之自由行程增大（图 2-39，图注：1—工作缸、2—工作缸推杆、3—锁紧螺母、4—扳手）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p76:e1.  
+- **has_step**: 方法二：先用扳手把离合器踏板臂上那颗连接离合器主缸的偏心螺栓的锁紧螺母松开，再转动偏心螺栓——向左转踏板自由行程减小，向右转则增大（图 2-40，图注：1—主缸活塞、2—主缸推杆、3—偏心螺栓、4—锁紧螺母）；调好后重新拧紧锁紧螺母。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p76:e1.  
+- **shown_in_figure**: 图 2-41 示出工作缸推杆的调整位置（图注：1—活塞、2—皮碗、3—管接头、4—放气螺栓、5—工作缸体、6—推杆、7—锁紧螺母）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p77:e1.  
+- **has_part**: 液压操纵式调整的第 4 项是液压系统的排气。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p76:e1.  
+- **has_step**: 排气准备：把一根塑料管接在放气塞上，另一端插入盛有半满制动液的容器中（图 2-42，图注：1—放气螺栓、2—工作缸、3—透明胶管、4—容器）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p76:e1.  
+- **has_step**: 排气操作：轻踩离合器踏板数次后踏着不动，拧松放气塞，让液压系统中的空气排放到容器内，再拧紧放气塞、松开踏板；反复数次直到容器中不出现气泡，说明空气已排完，然后加注制动液至规定位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p77:e3.  
+- **has_answer**: 问 16：当同步器零部件需要修理时，用塞尺分别测量齿环与齿轮之间、齿轮各轮齿之间以及齿环与啮合套之间的间隙，据此决定需要更换的零件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p77:e4.  
+- **has_limit**: 间隙 a 的标准值是 1.0～1.4mm，维修极限值是 0.5mm（图 2-43）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p77:e4.  
+- **shown_in_figure**: 图 2-43 为同步器的检查示意图。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p77:e4.  
+- **has_answer**: 问 17：检查输出轴花键有无严重磨损和损坏，若有则必须更换输出轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p78:e1.  
+- **has_step**: 按图 2-44 检查同步器组件滑动的灵活性；若有卡滞现象，必须修复或更换零件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p78:e1.  
+- **shown_in_figure**: 图 2-44 为检查同步器组件滑动灵活性的示意图。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p78:e1.  
+- **has_answer**: 问 18（图 2-45）：车轮应能在轮毂轴承上灵活旋转而无卡滞，但又不能有过大的轴向间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p78:e2.  
+- **has_step**: 检查时先拆下车轮防尘罩，把百分表吸盘支架置于转向节上，让触头垂直于轮毂表面；然后轴向扳动车轮，百分表的指示值即为轴向间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p78:e2.  
+- **has_limit**: 车轮轴向间隙的极限值为 0.1mm；超过极限值时应修理或更换不良零件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p78:e2.  
+- **shown_in_figure**: 图 2-45 为车轮的轴向间隙检查示意图。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p78:e2.  
+- **has_answer**: 问 19 第一部分是真空助力器工作情况检查；书中说明：检查时应确保液压管路内无空气。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p79:e1.  
+- **has_step**: 气密性检查：起动发动机，运行 1～2min 后关闭发动机；用相同的一般制动力踩动制动踏板几次并观察踏板行程——第 1 次踏板下沉很深、第 2 次和第 3 次行程减小，表示气密形成；若踏板行程不变，表明气密并未形成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p79:e1.  
+- **has_step**: 工作情况检查：发动机停止运转后，用相同的力踩动制动踏板几次，确认踏板行程未改变；然后在起动发动机的同时踩制动踏板——踏板行程有少许增大表明操作良好，行程无变化则表明有故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p79:e1.  
+- **has_step**: 负荷条件下气密性检查：发动机运转的同时踩动制动踏板，然后让发动机停止运转而踏板保持踩下；保持 30s，踏板高度不变表明气密性良好，踏板升高则表明有问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p79:e1.  
+- **has_answer**: 问 19 第二部分是制动踏板自由行程的调整（图 2-46）：自由行程为 1～8mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p79:e1.  
+- **has_step**: 若踏板自由行程不符合规定值，应检查踏板臂轴螺栓与主缸的安装是否松动、部件是否（本页截断，后续在 pdf 80）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p79:e1.  

@@ -1415,3 +1415,159 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p103:e5.  
 - **may_cause**: 离合器易发生的故障之一是同一组离合器摩擦片反复烧蚀。可能原因在于蓄压器内部过脏，导致蓄压器活塞卡滞：接合时间被拉长（也叫上档过迟，往往伴随换档冲击、撞击声明显），或者离合器无法及时分离。升档过程中哪个档出现撞击声，就去检查负责该档升档离合器的蓄压器。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p103:e6.  
+- **repaired_by**: 蓄压器活塞卡滞的修法：拆下阀体后手指抵住卡滞的蓄压器活塞，从蓄压器并联油路用压缩空气枪注入 0.2MPa 压缩空气把活塞顶出，再用压缩空气吹净内部全部脏物，换新活塞密封圈并在零件上涂自动变速器油后装回。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p104:e1.  
+- **caused_by**: 冷车时有档、热车后一部分档或全部档消失，成因是离合器活塞卡滞：离合器内部工作温度过高使活塞变形，变形后活塞厚度明显大于离合器壳或离合器鼓，热车时发生卡滞，冷车时两者变形量有限通常不卡滞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p104:e2.  
+- **has_property**: 部分离合器的活塞用铝制造，离合器壳与离合器鼓则通常是钢板件；铝活塞的膨胀系数大于钢质壳和鼓，热车后活塞膨胀量更大，因此在热车时发生卡滞，冷车时因变形量都有限而一般不卡滞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p104:e2.  
+- **diagnosis_feature**: 出现这类热卡滞故障的离合器，分解检查时可在离合器锥盘与从动盘上看到离合器过热留下的蓝色斑迹。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p104:e2.  
+- **replacement_constraint**: 离合器活塞与离合器壳或离合器鼓属于配套加工件，不允许单独换其中一件，出现热卡滞类损坏时只能更换离合器总成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p104:e2.  
+- **repaired_by**: 热车卡滞的另一修法是打磨：把活塞受热变形后多出的、即发生卡滞的部位均匀打磨，让活塞恢复正圆，再换一个新的活塞密封圈（密封主要靠密封圈实现），此后热机不再卡滞，也不会引发其他故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p104:e2.  
+- **caused_by**: 离合器鼓缸套拉毛的故障原因是主油压过高；主油压过高通常是主调压阀卡滞在不泄油一侧，或节气门油压过高造成的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p104:e3.  
+- **repaired_by**: 主调压阀卡滞的处理：放入酒精浸泡，浸泡后把阀体立着放，在干燥、无润滑状态下主调压阀靠自重能在阀体内滑动，故障即消除；若还发卡，用 600 号金相砂纸（预先在自动变速器油液里泡 30min）或牙膏抛光。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p104:e3.  
+- **may_be_caused_by**: 节气门油压过高的可能原因：节气门拉索过紧，或真空调节器软管严重泄漏，维修时视情况调整或更换即可；对电控自动变速器，还可能是节气门位置传感器信号不良。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p104:e3.  
+- **caused_by**: 时滞时间过长是离合器工作间隙过大造成的：离合器接合时要先消除间隙才可能产生工作压力，间隙过大时活塞行程全消耗在间隙上，压紧力矩被削弱，离合器打滑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p104:e4.  
+- **has_spec**: 离合器活塞的工作行程一般只有 3～4mm，因此工作间隙稍大就会吃掉大部分行程。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p104:e4.  
+- **repaired_by**: 时滞过长的修法：检查摩擦片含油层与摩擦片油槽是否已被磨平，磨损过度就更换离合器摩擦片；若摩擦片仍可使用，则改用加厚的压盘。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p104:e4.  
+- **may_be_caused_by**: 离合器活塞及密封圈漏油的可能原因是装配不当或自动变速器油液太脏；安装 O 形密封圈不宜直接用手套，手套装容易将密封圈拽长而失去密封性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p104:e5.  
+- **disassembly_method**: 离合器活塞的拆卸：先拆离合器片与活塞回位弹簧，用布把活塞包好并在离合器下侧垫厚些，将压缩空气枪对准活塞进油孔、以 0.4MPa 压缩空气把活塞顶出；或者把离合器鼓倒转，用橡胶锤敲击鼓的底部让活塞慢慢滑下，然后小心拆下活塞的内、外密封圈。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p105:e1.  
+- **inspection_method**: 活塞单向球阀的检查：摇晃活塞时应当听到球阀在活塞内活动的声音；听不到即说明球阀卡死，用清洗剂把球阀打通后，若其关闭不严就应更换活塞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p105:e1.  
+- **installation_requirement**: 密封圈更换与活塞装配要求：大修包内油封分新、旧两种结构，只能装与原件相同结构的；装唇形密封圈须注意方向，装反会发生卡滞；装 O 形密封圈不可拉伸，在活塞装配面和密封圈上涂自动变速器油，用薄塑料片卷成锥形把油封慢慢推到位；装活塞时缸筒内壁涂自动变速器油，将活塞旋转着装入。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p105:e1.  
+- **caused_by**: 档摘不下来的成因是离合器主、从动片之间发生摩擦焊接：摩擦片用得太久，或烧蚀后没有及时更换，含油层磨掉后失去自动变速器油保护的摩擦材料会快速磨损，主动片本体与从动钢片直接相碰而焊在一起，离合器陷入永远接合、无法分离的状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p105:e2.  
+- **manifestation**: 摩擦焊接发生在前进档离合器时，汽车向前行驶中会出现摘不下档的怪现象；发生在倒档离合器时，则在 R 位驱动状态下摘不下倒档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p105:e2.  
+- **replace_criteria**: 分解离合器时见到以下现象就必须换摩擦片：摩擦片表面粉末化、摩擦材料剥落；含油层已磨光，用手指轻按表面没有渗油；摩擦片上的油槽被磨平；摩擦片发黑，或表面出现一条环绕整周的黑线（这是工作温度过高导致表面硬化的表现）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p105:e2.  
+- **repaired_by**: 若离合器已经发生摩擦焊接，处理办法是更换离合器总成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p105:e2.  
+- **caused_by**: 冷车时所有档都没有、热车后开始有档，原因是离合器和制动器工作间隙过大：活塞行程有限，冷车时压紧力矩不足，离合器和制动器严重打滑挂不上档；热车后每片摩擦片膨胀 0.03mm 使间隙变小，才能勉强升档，但间隙仍超过极限，接合时依旧严重滑磨。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p105:e3.  
+- **manifestation**: 该故障下汽车表现为升档明显变慢、车速低、加速性能极差。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p105:e3.  
+- **has_property**: 热车之后每一片摩擦片会膨胀 0.03mm，这使离合器和制动器的工作间隙变小。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p105:e3.  
+- **repaired_by**: 该故障必须及时更换间隙过大的离合器；如果全部离合器和制动器的工作间隙都过大，而距上一次维修的行驶里程又不长，还应检查主油压是否偏低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p105:e3.  
+- **inspection_method**: 继续沿用旧离合器片时，要逐片检查是否翘曲变形，做法是把两片合在一起比对；注意有些过热变形的钢片表面并不带过热斑迹，不能仅凭斑迹判断。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p105:e3.  
+- **diagnosis_method**: 拆变速器前判断烧片子的方法之一：看自动变速器油的颜色并闻气味，油色发黑且气味恶臭即说明已发生烧片子。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p105:e4.  
+- **diagnosis_method**: 判断法之二：上坡时猛踩加速踏板做加速试验，若发动机转速上去了而车速没有明显增加，说明发生了烧片子。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p105:e4.  
+- **diagnosis_method**: 判断法之三：观察散热器冷却液温度——烧片子后离合器打滑，自动变速器油温随之急剧升高；而 ATF 冷却器与发动机冷却系统的散热器布置在一起，发动机冷却液温度也会跟着上升。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p106:e1.  
+- **prohibition**: 维修禁忌：任何情况下自动变速器维修都不许用润滑脂和底盘润滑油——这类油脂无法被自动变速器油溶解，会堵住小孔与通道，还可能把单向球阀与座圈隔开使油压建立不起来，最终造成离合器打滑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p106:e1.  
+- **assembly_note**: 装配钢制或塑料的止推垫片以及推力轴承时，为防止其移位，允许用凡士林把它们粘结固定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p106:e1.  
+- **required_action**: 离合器烧过片子之后，必须彻底清洗变速器、变矩器和冷却器；清洗过程中禁止使用汽油和棉纱。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p106:e1.  
+- **main_cause**: 油压低是导致离合器打滑乃至烧片子的主要原因。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p106:e1.  
+- **cleaning_rule**: 零件清洗规则：整个清洗过程严禁用汽油；所有摩擦件、摩擦片和制动带因合成纤维吸附力很强，只许用洁净的自动变速器油来洗，任何清洗剂都不能用在它们上面。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p106:e2.  
+- **cleaning_procedure**: 正确清洗程序：第一步用清洗剂（酒精或化油器清洗剂，后者浸泡时间不要超过 5min）清洗；第二步无论用过哪种清洗剂，都要再用温水洗一遍，把清洗剂彻底除净；第三步用干燥洁净的压缩空气吹干每个部件；最后一步给所有部件均匀抹上一层洁净的自动变速器油。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p106:e2.  
+- **operation_requirement**: 清洗操作要求：为防止纤维堵塞油道，作业时不能戴手套，擦零件必须用不掉毛的无毛布。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p106:e2.  
+- **prohibition**: 有的修理厂习惯用汽油洗零件、甚至把控制阀泡在汽油盆里几分钟后吹干就装配，书中明确指出这是错误做法；推荐用酒精清洗，酒精价格比汽油低、挥发性也更小，修理厂应当备一些。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p106:e2.  
+- **replacement_rule**: 密封圈更换范围：修变速器时拆到哪里就把哪里的密封圈换掉，分解过程中看见的密封圈一律更换；新圈尺寸必须合适——油泵上的密封圈要比油泵直径略小，蓄压器、伺服装置以及离合器和片式制动器活塞上的密封圈，内径要略小于活塞、外径要略大于缸径，才能保证密封良好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p106:e3.  
+- **installation_requirement**: 像离合器活塞密封环这类靠外径密封的密封件，往鼓的内径里装时手感应当偏紧才对；装之前要检查密封圈环槽有无裂痕、划伤，若有伤痕，可先放在自动变速器油里浸泡，再用金相砂纸打磨其表面，最后清洗干净。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p106:e3.  
+- **installation_method**: 装密封件时，在密封件本身和它的装配面上都均匀涂上自动变速器油，然后轻推让密封件滑到装配位置，切勿把它拽长，以保证密封性能。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p106:e3.  
+- **has_type**: 密封环的材质类型之一是铸铁；铸铁密封圈装配时应略感发紧，两种材质密封环在接口处的搭钩形式也不相同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p106:e3.  
+- **has_type**: 密封环的材质类型之二是聚四氟乙烯；聚四氟乙烯密封圈装配时若略感发紧，则可能是密封圈已经变形。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p106:e3.  
+- **design_note**: 这类密封环在设计上并不要求闭口密封：离合器支撑轴与变速器里其他轴一样兼作油道，支撑轴的密封环槽上开有给离合器活塞输送工作油压的油孔，倘若密封环把油孔完全封死，活塞反倒得不到工作油压；当然密封环仍须维持相对的密封性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p106:e3.  
+- **failure_effect**: 若漏装密封环、密封环搭钩形式不对，或密封环严重变形（例如聚四氟乙烯环过度膨胀、装配时手感发紧），密封性会严重受损，使该密封环负责的离合器工作油压不足、不能进入完全接合状态，工作时打滑严重，摩擦片因此过早烧蚀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p106:e3.  
+- **has_property**: 油泵支撑轴上的铸铁密封环，无论使用寿命还是工作可靠性都明显优于聚四氟乙烯密封环；它也是分解自动变速器时见到的所有密封件里，唯一不必每次拆解都更换的一种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p107:e1, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p106:e3.  
+- **has_feature**: 部分自动变速器采用离心平衡式离合器：它消除了离心液压力、增强了离合器的控制能力，并取消了传统的单向球阀；其结构特点是在普通离合器油缸的对面设置一个离心平衡室，平衡室内始终充有由涡轮轴润滑油管输送来的自动变速器油。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p107:e2.  
+- **working_principle**: 旋转而未接合时：离合器油缸内的油液残压在离心力作用下推压活塞，但离心力同样作用于离心平衡室内的自动变速器油上，两股力方向相反、彼此抵消，活塞不动作，离合器也就不会接合。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p107:e2.  
+- **working_principle**: 接合过程：活塞油缸内的离合器压力远大于平衡室内的润滑油压力与弹簧压力之和，液压力推动活塞使离合器接合；接合油液与平衡油液产生的离心力互相抵消，活塞在整个转动过程中因此获得稳定的推力，换档振动得以减小。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p107:e2.  
+- **working_principle**: 分离过程：离合器油缸内油液残压产生的离心力与平衡室内的液压离心力相互抵消，活塞在回位弹簧作用下回位；由于取消了单向球阀，离合器能够迅速而彻底地分离。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p107:e2.  
+- **depicts**: 图 5-17 为奥迪 09E 离心平衡式离合器接合状态示意图（仅按图题登记，reader 无图像输入，图未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p107:e3.  
+- **function**: 制动器的作用是：把行星齿轮机构中的太阳轮、内齿圈、行星架三者之一制动住，使行星齿轮机构在有动力输入时获得固定的传动比并输出动力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p107:e4.  
+- **has_type**: 自动变速器中作为换档执行元件的制动器主要有两种类型，其中一种是多片湿式制动器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p107:e4.  
+- **has_type**: 自动变速器中作为换档执行元件的制动器主要有两种类型，另一种是带式制动器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p107:e4.  
+- **differs_from**: 多片湿式制动器的结构与离合器基本相同，差别有两处：其一，它的制动毂就是变速器壳体，因此作用不是把两个基本元件连为一体共同旋转，而是把某一元件固定到变速器壳体上；其二，制动器的活塞不运动，所以活塞上不装单向球阀。除这两点外，其构造、组装和检修都与离合器一样。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p108:e1, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p107:e4.  
+- **composed_of**: 片式制动器的组成包括：活塞、制动鼓、回位弹簧及其弹簧座、摩擦片、钢片、制动毂和卡环等；它的制动鼓相当于离合器鼓，固定安装在变速器壳体上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p108:e2.  
+- **assembly_relation**: 片式制动器的花键连接关系：钢片借外花键齿装入固定在变速器壳体上的制动鼓的内花键齿圈，或直接装进变速器壳体上的内花键齿圈；摩擦片则借内花键齿与制动毂的外花键齿相连。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p108:e2.  
+- **release_principle**: 片式制动器释放过程：油缸内液压油的压力被解除后，回位弹簧把活塞推回原位，钢片与摩擦片之间不再有压紧力，制动毂得以自由旋转，制动器处于释放状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p108:e3.  
+- **braking_principle**: 片式制动器制动过程：来自控制阀的液压油进入制动鼓内的油缸，油压作用于活塞、推动活塞克服回位弹簧的弹力移动，把摩擦片与钢片压紧成一体，于是与行星排某一基本元件相连的制动毂被固定住无法旋转，制动器进入制动状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p108:e3.  
+- **depicts**: 图 5-18 为片式制动器结构图（仅按图题登记，reader 无图像输入，图未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p108:e4.  
+- **depicts**: 图 5-19 为制动器释放状态示意图（仅按图题登记，reader 无图像输入，图未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p108:e4.  
+- **definition**: 带式制动器的定义：依靠围绕在制动鼓四周的制动带收缩来产生制动效果的制动器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p108:e5.  
+- **has_advantage**: 带式制动器的优点：在自动变速器内占用空间小；工作时具有方向自增力特性；单向制动力强，而且释放快。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p108:e5.  
+- **composed_of**: 带式制动器主要由活塞、油缸、回位弹簧、制动鼓、制动带、推杆和密封圈等零件组成，结构示意见图 5-21。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p108:e5.  
+- **depicts**: 图 5-20 为制动器制动状态示意图（图题印在 page:109；仅按图题登记，reader 无图像输入，图未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p109:e1.  
+- **depicts**: 图 5-21 为带式制动器结构图（仅按图题登记，reader 无图像输入，图未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p109:e1.  
+- **structure**: 制动带是带式制动器的关键元件之一：它是在卷绕钢带底板上粘接摩擦材料制成的开口式环形钢带，开口的一端支承在固定于变速器壳体的支座上，另一端与推杆相接触。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p109:e2.  
+- **has_type**: 按变形能力划分，制动带的一种类型是刚性制动带；刚性制动带比挠性制动带厚。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p109:e2.  
+- **has_type**: 按变形能力划分，制动带的另一种类型是挠性制动带，其厚度小于刚性制动带。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p109:e2.  
+- **has_property**: 刚性制动带能产生较大的夹紧力，因此可用于发动机功率大的汽车自动变速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p109:e2.  
+- **has_property**: 挠性制动带能施加的夹紧力较小，但因为柔性好、自增力作用强，反而能产生较大的制动力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p109:e2.  
+- **has_spec**: 制动带的厚度一般在 0.76～2.64mm 之间。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p109:e2.  
+- **has_type**: 按结构划分，制动带分为单边式和双边式两种；其中双边式的制动效果更好，常用于转矩较大的低档或倒档制动器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p109:e2.  
+- **uses_material**: 制动带钢带内表面粘接的摩擦材料对自动变速器性能十分重要；在商用汽车上一般采用硬度较高的铜基粉末冶金材料。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p109:e3.  
+- **uses_material**: 商用汽车自动变速器的制动带摩擦材料还一般采用半金属摩擦材料（与铜基粉末冶金材料并列，硬度较高）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p109:e3.  
+- **uses_material**: 小客车上采用的制动带摩擦材料是纸基摩擦材料。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p109:e3.  
+- **composed_of**: 纸基摩擦材料的组成：纤维素纤维、酚醛树脂和填充剂。酚醛树脂充当粘结剂，把纤维素纤维连成连续基体；填充剂用于提高材料强度、摩擦性能和耐磨性，自动变速器摩擦材料所用的填充剂包括石墨、金属以及陶瓷材料的粉末。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p109:e3.  
+- **has_property**: 现代纸基摩擦材料已能用作重载工况下的摩擦元件，摩擦性能稳定；加之纤维素纤维资源丰富、成本低、制造工艺比较简单，可降低自动变速器造价，所以得到广泛应用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p109:e3.  
+- **working_principle**: 带式制动器的制动过程（图 5-22）：制动鼓与行星排某一基本元件相连并一同旋转；液压油进入油缸推动活塞，活塞一边克服回位弹簧弹力一边推动推杆，当推杆把制动带推至死点时，制动带被抱死在制动鼓上，而制动带本身固定在壳体上，于是制动鼓连同壳体把该基本元件固定住。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p109:e4.  
+- **release_principle**: 带式制动器的释放过程：油缸内的液压油与油底壳相通后，回位弹簧把制动器活塞推回原位，制动带随之松开制动鼓，制动鼓可以自由转动，基本元件被释放。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p109:e4.  

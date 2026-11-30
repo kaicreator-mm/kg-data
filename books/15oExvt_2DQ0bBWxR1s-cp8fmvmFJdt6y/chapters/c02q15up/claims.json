@@ -1,0 +1,1047 @@
+{
+ "book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+ "chapter_id": "c02q15up",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1101",
+   "label": "从动盘压紧弹簧的检修（续）",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1102",
+   "label": "第二篇问 15：如何调整离合器自由行程",
+   "kind": "Question",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1103",
+   "label": "离合器踏板自由行程的检查",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1104",
+   "label": "离合器拉索自由行程的调整",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1105",
+   "label": "液压操纵式离合器自由行程的调整",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1106",
+   "label": "离合器液压系统的排气",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1107",
+   "label": "第二篇问 16：五菱微型车的同步器间隙如何检查",
+   "kind": "Question",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1108",
+   "label": "同步器间隙的检查",
+   "kind": "Method",
+   "applicability": "五菱微型车"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1109",
+   "label": "第二篇问 17：如何检查五菱、哈飞、长安微型车的同步器组件",
+   "kind": "Question",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1110",
+   "label": "同步器组件的检查",
+   "kind": "Method",
+   "applicability": "五菱、哈飞、长安微型车"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1111",
+   "label": "第二篇问 18：车轮轴向间隙如何检查",
+   "kind": "Question",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1112",
+   "label": "车轮轴向间隙的检查",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1113",
+   "label": "第二篇问 19：如何检查真空助力器及制动踏板自由行程、高度调整",
+   "kind": "Question",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1114",
+   "label": "真空助力器工作情况的检查",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1115",
+   "label": "制动踏板自由行程的调整",
+   "kind": "Method",
+   "applicability": ""
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0001",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1101",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "极限深度 0.60mm、宽度 5mm",
+   "statement": "膜片弹簧磨损的极限：深度 0.60mm、宽度 5mm（承 pdf 73 的测量方法句）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p74:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "该句主语承自 pdf 73 末「用游标卡尺测量膜片弹簧磨损深度和宽度（图 2-35）所示」"
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0002",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1101",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "膜片弹簧的高度按图 2-36 检测（图注标出 1—游标卡尺、2—膜片弹簧、3—压盘、4—膜片弹簧高度）。",
+   "statement": "膜片弹簧的高度按图 2-36 检测（图注标出 1—游标卡尺、2—膜片弹簧、3—压盘、4—膜片弹簧高度）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p74:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0003",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1101",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 2-35 为膜片弹簧深（宽）度的检测，图 2-36 为膜片弹簧高度检测。",
+   "statement": "图 2-35 为膜片弹簧深（宽）度的检测，图 2-36 为膜片弹簧高度检测。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p74:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0004",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1102",
+   "predicate": "has_answer",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1103",
+   "value": "10～15mm",
+   "statement": "问 15 第一部分是离合器自由行程：先检查，踏板自由行程的规定值为 10～15mm。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p74:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0005",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1103",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "测量方法第一步：在未踩动踏板（踏板处于松弛位置）时，先量从离合器踏板中部沿切线方向到地板的距离。",
+   "statement": "测量方法第一步：在未踩动踏板（踏板处于松弛位置）时，先量从离合器踏板中部沿切线方向到地板的距离。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p74:e3",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0006",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1103",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第二步：再适当踩下踏板，直至感到阻力明显增加（此时离合器分离轴承与膜片弹簧接触），量出该位置踏板中部沿切线方向到地板的距离；两次测量结果的差值即为离合器踏板自由行程（图 2-37）。",
+   "statement": "第二步：再适当踩下踏板，直至感到阻力明显增加（此时离合器分离轴承与膜片弹簧接触），量出该位置踏板中部沿切线方向到地板的距离；两次测量结果的差值即为离合器踏板自由行程（图 2-37）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0007",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1103",
+   "predicate": "has_note",
+   "object_id": null,
+   "value": "书中提示：离合器踏板高于制动踏板；随着离合器衬片磨损加深，离合器踏板会向上抬高。",
+   "statement": "书中提示：离合器踏板高于制动踏板；随着离合器衬片磨损加深，离合器踏板会向上抬高。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0008",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1102",
+   "predicate": "has_answer",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1104",
+   "value": null,
+   "statement": "问 15 说明：如有必要，通过调整离合器拉索挡圈与套管的位置来调节踏板自由行程。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0009",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1104",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "调整第 1 步：放松踏板，让踏板在回位弹簧作用下向上运动，使踏板杆与制动支架上的踏板限位板接触。",
+   "statement": "调整第 1 步：放松踏板，让踏板在回位弹簧作用下向上运动，使踏板杆与制动支架上的踏板限位板接触。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0010",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1104",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "调整第 2 步：按图 2-38，通过旋转拉索调节螺母来调节踏板自由行程。",
+   "statement": "调整第 2 步：按图 2-38，通过旋转拉索调节螺母来调节踏板自由行程。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0011",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1104",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "调整第 3 步：调整后踩下离合器踏板数次，再次检查踏板自由行程是否仍在规定范围内。",
+   "statement": "调整第 3 步：调整后踩下离合器踏板数次，再次检查踏板自由行程是否仍在规定范围内。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0012",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1104",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "调整第 4 步：经过上述调整，还应在发动机运转时检查离合器功能是否良好。",
+   "statement": "调整第 4 步：经过上述调整，还应在发动机运转时检查离合器功能是否良好。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0013",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1103",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 2-37 示出离合器间隙自由行程（a 为踏板的自由行程），图 2-38 示出调节离合器拉索上的螺母。",
+   "statement": "图 2-37 示出离合器间隙自由行程（a 为踏板的自由行程），图 2-38 示出调节离合器拉索上的螺母。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0014",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1102",
+   "predicate": "has_answer",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1105",
+   "value": null,
+   "statement": "问 15 第二部分是液压操纵式离合器的自由行程调整。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0015",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1105",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "方法一：用扳手松开离合器工作缸推杆上的锁紧螺母，把推杆调长，离合器踏板自由行程减小；反之自由行程增大（图 2-39，图注：1—工作缸、2—工作缸推杆、3—锁紧螺母、4—扳手）。",
+   "statement": "方法一：用扳手松开离合器工作缸推杆上的锁紧螺母，把推杆调长，离合器踏板自由行程减小；反之自由行程增大（图 2-39，图注：1—工作缸、2—工作缸推杆、3—锁紧螺母、4—扳手）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p76:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0016",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1105",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "方法二：先用扳手把离合器踏板臂上那颗连接离合器主缸的偏心螺栓的锁紧螺母松开，再转动偏心螺栓——向左转踏板自由行程减小，向右转则增大（图 2-40，图注：1—主缸活塞、2—主缸推杆、3—偏心螺栓、4—锁紧螺母）；调好后重新拧紧锁紧螺母。",
+   "statement": "方法二：先用扳手把离合器踏板臂上那颗连接离合器主缸的偏心螺栓的锁紧螺母松开，再转动偏心螺栓——向左转踏板自由行程减小，向右转则增大（图 2-40，图注：1—主缸活塞、2—主缸推杆、3—偏心螺栓、4—锁紧螺母）；调好后重新拧紧锁紧螺母。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p76:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0017",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1105",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 2-41 示出工作缸推杆的调整位置（图注：1—活塞、2—皮碗、3—管接头、4—放气螺栓、5—工作缸体、6—推杆、7—锁紧螺母）。",
+   "statement": "图 2-41 示出工作缸推杆的调整位置（图注：1—活塞、2—皮碗、3—管接头、4—放气螺栓、5—工作缸体、6—推杆、7—锁紧螺母）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p77:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0018",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1105",
+   "predicate": "has_part",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1106",
+   "value": null,
+   "statement": "液压操纵式调整的第 4 项是液压系统的排气。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p76:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0019",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1106",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "排气准备：把一根塑料管接在放气塞上，另一端插入盛有半满制动液的容器中（图 2-42，图注：1—放气螺栓、2—工作缸、3—透明胶管、4—容器）。",
+   "statement": "排气准备：把一根塑料管接在放气塞上，另一端插入盛有半满制动液的容器中（图 2-42，图注：1—放气螺栓、2—工作缸、3—透明胶管、4—容器）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p76:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0020",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1106",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "排气操作：轻踩离合器踏板数次后踏着不动，拧松放气塞，让液压系统中的空气排放到容器内，再拧紧放气塞、松开踏板；反复数次直到容器中不出现气泡，说明空气已排完，然后加注制动液至规定位置。",
+   "statement": "排气操作：轻踩离合器踏板数次后踏着不动，拧松放气塞，让液压系统中的空气排放到容器内，再拧紧放气塞、松开踏板；反复数次直到容器中不出现气泡，说明空气已排完，然后加注制动液至规定位置。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p77:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0021",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1107",
+   "predicate": "has_answer",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1108",
+   "value": null,
+   "statement": "问 16：当同步器零部件需要修理时，用塞尺分别测量齿环与齿轮之间、齿轮各轮齿之间以及齿环与啮合套之间的间隙，据此决定需要更换的零件。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p77:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 五菱微型车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0022",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1108",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "标准 1.0～1.4mm；维修极限 0.5mm",
+   "statement": "间隙 a 的标准值是 1.0～1.4mm，维修极限值是 0.5mm（图 2-43）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p77:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 五菱微型车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0023",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1108",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 2-43 为同步器的检查示意图。",
+   "statement": "图 2-43 为同步器的检查示意图。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p77:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0024",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1109",
+   "predicate": "has_answer",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1110",
+   "value": null,
+   "statement": "问 17：检查输出轴花键有无严重磨损和损坏，若有则必须更换输出轴。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p78:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 五菱、哈飞、长安微型车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0025",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1110",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "按图 2-44 检查同步器组件滑动的灵活性；若有卡滞现象，必须修复或更换零件。",
+   "statement": "按图 2-44 检查同步器组件滑动的灵活性；若有卡滞现象，必须修复或更换零件。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p78:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 五菱、哈飞、长安微型车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0026",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1110",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 2-44 为检查同步器组件滑动灵活性的示意图。",
+   "statement": "图 2-44 为检查同步器组件滑动灵活性的示意图。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p78:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0027",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1111",
+   "predicate": "has_answer",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1112",
+   "value": null,
+   "statement": "问 18（图 2-45）：车轮应能在轮毂轴承上灵活旋转而无卡滞，但又不能有过大的轴向间隙。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p78:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0028",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1112",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "检查时先拆下车轮防尘罩，把百分表吸盘支架置于转向节上，让触头垂直于轮毂表面；然后轴向扳动车轮，百分表的指示值即为轴向间隙。",
+   "statement": "检查时先拆下车轮防尘罩，把百分表吸盘支架置于转向节上，让触头垂直于轮毂表面；然后轴向扳动车轮，百分表的指示值即为轴向间隙。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p78:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0029",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1112",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "极限 0.1mm",
+   "statement": "车轮轴向间隙的极限值为 0.1mm；超过极限值时应修理或更换不良零件。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p78:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0030",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1112",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 2-45 为车轮的轴向间隙检查示意图。",
+   "statement": "图 2-45 为车轮的轴向间隙检查示意图。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p78:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0031",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1113",
+   "predicate": "has_answer",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1114",
+   "value": null,
+   "statement": "问 19 第一部分是真空助力器工作情况检查；书中说明：检查时应确保液压管路内无空气。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p79:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0032",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1114",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "运行 1～2min 后熄火",
+   "statement": "气密性检查：起动发动机，运行 1～2min 后关闭发动机；用相同的一般制动力踩动制动踏板几次并观察踏板行程——第 1 次踏板下沉很深、第 2 次和第 3 次行程减小，表示气密形成；若踏板行程不变，表明气密并未形成。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p79:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0033",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1114",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "工作情况检查：发动机停止运转后，用相同的力踩动制动踏板几次，确认踏板行程未改变；然后在起动发动机的同时踩制动踏板——踏板行程有少许增大表明操作良好，行程无变化则表明有故障。",
+   "statement": "工作情况检查：发动机停止运转后，用相同的力踩动制动踏板几次，确认踏板行程未改变；然后在起动发动机的同时踩制动踏板——踏板行程有少许增大表明操作良好，行程无变化则表明有故障。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p79:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0034",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1114",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "保持 30s",
+   "statement": "负荷条件下气密性检查：发动机运转的同时踩动制动踏板，然后让发动机停止运转而踏板保持踩下；保持 30s，踏板高度不变表明气密性良好，踏板升高则表明有问题。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p79:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0035",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1113",
+   "predicate": "has_answer",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1115",
+   "value": "1～8mm",
+   "statement": "问 19 第二部分是制动踏板自由行程的调整（图 2-46）：自由行程为 1～8mm。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p79:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0036",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1115",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "若踏板自由行程不符合规定值，应检查踏板臂轴螺栓与主缸的安装是否松动、部件是否（本页截断，后续在 pdf 80）。",
+   "statement": "若踏板自由行程不符合规定值，应检查踏板臂轴螺栓与主缸的安装是否松动、部件是否（本页截断，后续在 pdf 80）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p79:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "检查项列举在 pdf 79 末截断"
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0598",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1102",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1103",
+   "predicate": "has_answer",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0004"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0599",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1102",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1104",
+   "predicate": "has_answer",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0008"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0600",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1102",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1105",
+   "predicate": "has_answer",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0014"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0601",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1105",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1106",
+   "predicate": "has_part",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0018"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0602",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1107",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1108",
+   "predicate": "has_answer",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0021"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0603",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1109",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1110",
+   "predicate": "has_answer",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0024"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0604",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1111",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1112",
+   "predicate": "has_answer",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0027"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0605",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1113",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1114",
+   "predicate": "has_answer",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0031"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0606",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1113",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1115",
+   "predicate": "has_answer",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0035"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p74:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 74,
+   "printed_page_label": "64",
+   "section_id": "c02q15up",
+   "asset_id": "",
+   "locator": "MD page:74 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：膜片弹簧磨损极限 0.60mm/5mm 与高度检测（图2-36 图注）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p74:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 74,
+   "printed_page_label": "64",
+   "section_id": "c02q15up",
+   "asset_id": "",
+   "locator": "MD page:74 (text layer; page image not opened) 图2-35、2-36（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图2-35 膜片弹簧深（宽）度的检测；图2-36 膜片弹簧高度检测（图注 1-4）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p74:e3",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 74,
+   "printed_page_label": "64",
+   "section_id": "c02q15up",
+   "asset_id": "",
+   "locator": "MD page:74 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 15 开头——自由行程规定值 10～15mm 与第一次测量",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 75,
+   "printed_page_label": "65",
+   "section_id": "c02q15up",
+   "asset_id": "",
+   "locator": "MD page:75 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：第二次测量与差值定义、踏板高于制动踏板提示、拉索挡圈调整说明与 1)-4) 步",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 75,
+   "printed_page_label": "65",
+   "section_id": "c02q15up",
+   "asset_id": "",
+   "locator": "MD page:75 (text layer; page image not opened) 图2-37、2-38（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图2-37 离合器间隙自由行程（a—踏板的自由行程）；图2-38 调节离合器拉索上的螺母",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e3",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 75,
+   "printed_page_label": "65",
+   "section_id": "c02q15up",
+   "asset_id": "",
+   "locator": "MD page:75 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页末：（2）液压操纵式离合器自由行程调整标题",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p76:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 76,
+   "printed_page_label": "66",
+   "section_id": "c02q15up",
+   "asset_id": "",
+   "locator": "MD page:76 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：液压式调整 1)2)3)4)——工作缸推杆调长、偏心螺栓左小右大、图2-41、排气准备",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p76:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 76,
+   "printed_page_label": "66",
+   "section_id": "c02q15up",
+   "asset_id": "",
+   "locator": "MD page:76 (text layer; page image not opened) 图2-39（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图2-39 液压离合器自由行程调整（一）（图注 1-4）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p76:e3",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 76,
+   "printed_page_label": "66",
+   "section_id": "c02q15up",
+   "asset_id": "",
+   "locator": "MD page:76 (text layer; page image not opened) 图2-40（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图2-40 液压离合器自由行程调整（二）（图注 1-4）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p77:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 77,
+   "printed_page_label": "67",
+   "section_id": "c02q15up",
+   "asset_id": "",
+   "locator": "MD page:77 (text layer; page image not opened) 图2-41（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图2-41 工作缸推杆调整位置（图注 1-7）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p77:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 77,
+   "printed_page_label": "67",
+   "section_id": "c02q15up",
+   "asset_id": "",
+   "locator": "MD page:77 (text layer; page image not opened) 图2-42（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图2-42 液压系统的排气（图注 1-4）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p77:e3",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 77,
+   "printed_page_label": "67",
+   "section_id": "c02q15up",
+   "asset_id": "",
+   "locator": "MD page:77 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：排气操作与加制动液；问 16 五菱同步器间隙（1.0～1.4mm、极限 0.5mm、图2-43）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p77:e4",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 77,
+   "printed_page_label": "67",
+   "section_id": "c02q15up",
+   "asset_id": "",
+   "locator": "MD page:77 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 16 正文与图2-43 图题",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p78:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 78,
+   "printed_page_label": "68",
+   "section_id": "c02q15up",
+   "asset_id": "",
+   "locator": "MD page:78 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 17 输出轴花键与滑动灵活性检查（图2-44）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p78:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 78,
+   "printed_page_label": "68",
+   "section_id": "c02q15up",
+   "asset_id": "",
+   "locator": "MD page:78 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 18 车轮轴向间隙检查（图2-45、极限 0.1mm）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p79:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 79,
+   "printed_page_label": "69",
+   "section_id": "c02q15up",
+   "asset_id": "",
+   "locator": "MD page:79 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 19 真空助力器三项检查（1～2min、30s）与制动踏板自由行程 1～8mm 开头",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  }
+ ],
+ "open_questions": [
+  "本章六页均只读 MD 文字层、未开页图：图2-35~2-46 只按图题/图注登记，图中细节未抽取",
+  "问 19 制动踏板自由行程的检查项列举在 pdf 79 末截断，续于 pdf 80"
+ ]
+}

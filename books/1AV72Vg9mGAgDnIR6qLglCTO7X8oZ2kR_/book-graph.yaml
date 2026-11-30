@@ -1,7 +1,7 @@
 book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
 schema_version: 1.0.0
 ontology_version: automotive-books-kg-ontology-1.0
-graph_revision: 15
+graph_revision: 16
 source:
   drive_file_id: 1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
   title: 新款本田车系维修案例精选（第2版）
@@ -3622,6 +3622,134 @@ entities:
   applicability: ''
 - id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1758
   label: 图3-45 检查暗电流的操作
+  kind: Document
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1801
+  label: 案例：冷凝器风扇电路故障（2006年款广州本田雅阁2.4L）
+  kind: Document
+  applicability: 2006年款广州本田雅阁2.4L
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1802
+  label: 案例：冷凝器风扇高速电路故障（2007年款广州本田雅阁2.4L）
+  kind: Document
+  applicability: 2007年款广州本田雅阁2.4L
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1803
+  label: 案例：音响自动退片故障（2006年款广州本田雅阁2.4L）
+  kind: Document
+  applicability: 2006年款广州本田雅阁2.4L
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1804
+  label: 案例：音响系统电源开关无法打开（2008年款广州本田雅阁2.0L带导航系统）
+  kind: Document
+  applicability: 2008年款广州本田雅阁2.0L（带导航系统）
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1805
+  label: 案例：没有听到来自音响喇叭的声音（显示正常）（2008年款广州本田雅阁2.4L带导航系统）
+  kind: Document
+  applicability: 2008年款广州本田雅阁2.4L（带导航系统）
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1806
+  label: 案例：音响/导航开关面板按钮指示灯不工作故障（2008年款广州本田雅阁3.5L）
+  kind: Document
+  applicability: 2008年款广州本田雅阁3.5L（J35Z2发动机）
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1807
+  label: 案例：左前碰撞传感器故障（2007年款广州本田雅阁3.0L）
+  kind: Document
+  applicability: 2007年款广州本田雅阁3.0L
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1808
+  label: 冷凝器风扇电动机
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1809
+  label: ECM/PCM
+  kind: ECU
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1810
+  label: G401搭铁点
+  kind: GroundPoint
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1811
+  label: 左前碰撞传感器
+  kind: Sensor
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1812
+  label: DTC 41-11（左前碰撞传感器无信号）
+  kind: FaultCode
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1813
+  label: CD激光头
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1814
+  label: 安全气囊（SRS）系统
+  kind: System
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1815
+  label: 整个音响系统无法工作
+  kind: Symptom
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1816
+  label: 所有扬声器无声音
+  kind: Symptom
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1817
+  label: 扬声器破声或音质差
+  kind: Symptom
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1818
+  label: 收音机发出噪声
+  kind: Symptom
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1819
+  label: 无线接收频率错乱
+  kind: Symptom
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1820
+  label: 音响CD跳音
+  kind: Symptom
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1821
+  label: 图3-46 检查冷凝器风扇继电器插座1号端子
+  kind: Document
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1822
+  label: 图3-47 使用跨接线将继电器短接
+  kind: Document
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1823
+  label: 图3-48 检查冷凝器1号端子与车身搭铁
+  kind: Document
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1824
+  label: 图3-49 测量风扇继电器5号端子与车身搭铁电压
+  kind: Document
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1825
+  label: 图3-50 测量风扇控制继电器2号端子与车身搭铁
+  kind: Document
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1826
+  label: 图3-51 测量风扇控制继电器3号端子与散热器风扇继电器4号端子导通情况
+  kind: Document
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1827
+  label: 图3-52 检查音响系统的连接插头A（24P）14号、24号端子电压
+  kind: Document
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1828
+  label: 图3-53 检查音响系统的连接插头A（24P）12号端子电压
+  kind: Document
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1829
+  label: 图3-54 立体声放大器插接器B（18针）插头
+  kind: Document
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1830
+  label: 图3-55 音响/导航开关与仪表控制单元连接端子
+  kind: Document
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1831
+  label: 图3-56 SRS故障诊断流程
+  kind: Document
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1832
+  label: 图3-57 检查SRS控制单元15号与27号端子之间导通情况
   kind: Document
   applicability: ''
 claims:
@@ -33223,6 +33351,1037 @@ claims:
   - '适用对象: '
   counterexamples: ''
   unknowns: 图形内容未目检
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0001
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1801
+  predicate: has_step
+  object_id: null
+  value: 第4步：按图3-47用跨接线把冷凝器继电器插座短接后冷凝器风扇仍不转，据此判断继电器2号端子通往冷凝器风扇的电路存在断路或短路。
+  statement: 第4步：按图3-47用跨接线把冷凝器继电器插座短接后冷凝器风扇仍不转，据此判断继电器2号端子通往冷凝器风扇的电路存在断路或短路。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006年款广州本田雅阁2.4L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0002
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1801
+  predicate: has_step
+  object_id: null
+  value: 第5步：断开冷凝器风扇2P插头，把试灯一端接蓄电池负极、另一端接风扇2号端子，试灯正常点亮说明电源线路正常，可能是1号端子搭铁故障或电动风扇故障。
+  statement: 第5步：断开冷凝器风扇2P插头，把试灯一端接蓄电池负极、另一端接风扇2号端子，试灯正常点亮说明电源线路正常，可能是1号端子搭铁故障或电动风扇故障。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006年款广州本田雅阁2.4L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0003
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1801
+  predicate: has_step
+  object_id: null
+  value: 第6步：按图3-48用万用表测冷凝器风扇插头1号端子与车身之间导通，说明1号端子的车身搭铁没有故障，故障只可能存在于冷凝器风扇电动机。
+  statement: 第6步：按图3-48用万用表测冷凝器风扇插头1号端子与车身之间导通，说明1号端子的车身搭铁没有故障，故障只可能存在于冷凝器风扇电动机。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006年款广州本田雅阁2.4L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0004
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1801
+  predicate: root_cause
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1808
+  value: null
+  statement: 第7步进一步确认：给冷凝器风扇电动机2号端子接蓄电池正极、1号端子接蓄电池负极，电动机没有任何反应，确定故障点在冷凝器风扇电动机。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006年款广州本田雅阁2.4L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0005
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1801
+  predicate: has_fix
+  object_id: null
+  value: 第8步：换上新的冷凝器风扇电动机，随后起动发动机并开启空调，制冷系统工作恢复正常，故障排除。
+  statement: 第8步：换上新的冷凝器风扇电动机，随后起动发动机并开启空调，制冷系统工作恢复正常，故障排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006年款广州本田雅阁2.4L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0006
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1802
+  predicate: has_symptom
+  object_id: null
+  value: 2007年款广州本田雅阁2.4L轿车刚开启空调时一切正常，使用一段时间后制冷效果变差，检查发现冷凝器烫手、散热效果变差。
+  statement: 2007年款广州本田雅阁2.4L轿车刚开启空调时一切正常，使用一段时间后制冷效果变差，检查发现冷凝器烫手、散热效果变差。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0007
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1802
+  predicate: has_step
+  object_id: null
+  value: 第1步：检查冷凝器发现很脏、灰尘很多，先用自来水把冷凝器上的灰尘清理干净。
+  statement: 第1步：检查冷凝器发现很脏、灰尘很多，先用自来水把冷凝器上的灰尘清理干净。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0008
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1802
+  predicate: has_step
+  object_id: null
+  value: 第2步：重新开空调后制冷效果有所变化，说明故障由冷凝器散热不好导致；再查散热系统发现冷凝器风扇一直在低速运转，故障点明确为冷凝器风扇系统。
+  statement: 第2步：重新开空调后制冷效果有所变化，说明故障由冷凝器散热不好导致；再查散热系统发现冷凝器风扇一直在低速运转，故障点明确为冷凝器风扇系统。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0009
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1802
+  predicate: has_step
+  object_id: null
+  value: 第3步：检查发现仪表熔断器/继电器盒内30号熔丝没有异常。
+  statement: 第3步：检查发现仪表熔断器/继电器盒内30号熔丝没有异常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0010
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1802
+  predicate: has_step
+  object_id: null
+  value: 第4步：怀疑风扇控制继电器故障，将其更换后故障依旧。
+  statement: 第4步：怀疑风扇控制继电器故障，将其更换后故障依旧。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0011
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1802
+  predicate: has_step
+  object_id: null
+  value: 第5-6步：把点火开关置于ON（Ⅱ）位置，按图3-49用万用表测得风扇继电器5号端子对车身搭铁电压为12.5V。
+  statement: 第5-6步：把点火开关置于ON（Ⅱ）位置，按图3-49用万用表测得风扇继电器5号端子对车身搭铁电压为12.5V。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 点
+  - 火
+  - 开
+  - 关
+  - O
+  - N
+  - （
+  - Ⅱ
+  - ）
+  - '适用对象: 2007年款广州本田雅阁2.4L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0012
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1802
+  predicate: has_step
+  object_id: null
+  value: 第7步：关闭点火开关，按图3-50检查风扇控制继电器2号端子与车身之间导通，说明风扇继电器的车身搭铁导线良好。
+  statement: 第7步：关闭点火开关，按图3-50检查风扇控制继电器2号端子与车身之间导通，说明风扇继电器的车身搭铁导线良好。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 点
+  - 火
+  - 开
+  - 关
+  - 关
+  - 闭
+  - '适用对象: 2007年款广州本田雅阁2.4L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0013
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1802
+  predicate: has_step
+  object_id: null
+  value: 第8步：按图3-51测量风扇控制继电器的3号端子与散热器风扇继电器的4号端子，两者之间不导通，说明散热风扇继电器通往ECM/PCM的E7端子的控制线路存在断路。
+  statement: 第8步：按图3-51测量风扇控制继电器的3号端子与散热器风扇继电器的4号端子，两者之间不导通，说明散热风扇继电器通往ECM/PCM的E7端子的控制线路存在断路。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e1
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p111:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0014
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1802
+  predicate: has_fix
+  object_id: null
+  value: 第9步：拆下ECM/PCM后找到E7端子导线，发现该导线连接松动，重新处理后空调系统不再出现工作一段时间后制冷效果变差的故障，风扇也恢复正常工作。
+  statement: 第9步：拆下ECM/PCM后找到E7端子导线，发现该导线连接松动，重新处理后空调系统不再出现工作一段时间后制冷效果变差的故障，风扇也恢复正常工作。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p111:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0015
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1802
+  predicate: root_cause
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1809
+  value: null
+  statement: 故障点为ECM/PCM的E7端子连接导线松动，造成风扇控制继电器3号端子至散热器风扇继电器4号端子的控制线路断路，冷凝器风扇无法进入高速运转。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p111:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0016
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1803
+  predicate: has_symptom
+  object_id: null
+  value: 2006年款广州本田雅阁2.4L轿车已运行12万km，某天打开音响没有反应，用随车附带的音响防盗码解锁后装入CD片，显示屏出现CDPEO字样，2s后自动退片。
+  statement: 2006年款广州本田雅阁2.4L轿车已运行12万km，某天打开音响没有反应，用随车附带的音响防盗码解锁后装入CD片，显示屏出现CDPEO字样，2s后自动退片。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p112:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006年款广州本田雅阁2.4L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0017
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1803
+  predicate: has_note
+  object_id: null
+  value: 背景说明：本田车系音响大多设有防盗码，液晶板上有ANTITHEFT（防盗）字样，其下方附近的红色指示灯不停闪烁以示该音响带防盗码；防盗码一般由5位数字组成，正确输入5个数字并听到提示音后即可使用音响。
+  statement: 背景说明：本田车系音响大多设有防盗码，液晶板上有ANTITHEFT（防盗）字样，其下方附近的红色指示灯不停闪烁以示该音响带防盗码；防盗码一般由5位数字组成，正确输入5个数字并听到提示音后即可使用音响。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p112:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0018
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1803
+  predicate: has_step
+  object_id: null
+  value: 第1-2步：检修电气故障时曾误将音响熔丝拆除，电气故障修好后音响因断电而自锁；自锁后必须输入随车密码卡片上的防盗密码，新款本田雅阁的密码由4位1～6的自然数组成。
+  statement: 第1-2步：检修电气故障时曾误将音响熔丝拆除，电气故障修好后音响因断电而自锁；自锁后必须输入随车密码卡片上的防盗密码，新款本田雅阁的密码由4位1～6的自然数组成。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p112:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006年款广州本田雅阁2.4L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0019
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1803
+  predicate: has_step
+  object_id: null
+  value: 第3步：把防盗卡片上的密码1342顺序输入，听到提示音后打开音响并放入CD片，屏显CDPEO字样、2s后自动退片；该现象说明激光头没有读到CD片，据此判定为CD激光头故障。
+  statement: 第3步：把防盗卡片上的密码1342顺序输入，听到提示音后打开音响并放入CD片，屏显CDPEO字样、2s后自动退片；该现象说明激光头没有读到CD片，据此判定为CD激光头故障。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p112:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006年款广州本田雅阁2.4L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0020
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1803
+  predicate: root_cause
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1813
+  value: null
+  statement: 故障点为CD机激光头表面太脏，导致激光头读不到碟片。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p112:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006年款广州本田雅阁2.4L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0021
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1803
+  predicate: has_fix
+  object_id: null
+  value: 第4-5步：将音响解体，用丝绸和酒精把激光头擦拭干净，装复后试验音响一切正常，故障排除。
+  statement: 第4-5步：将音响解体，用丝绸和酒精把激光头擦拭干净，装复后试验音响一切正常，故障排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p112:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006年款广州本田雅阁2.4L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0022
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1804
+  predicate: has_symptom
+  object_id: null
+  value: 2008年款广州本田雅阁2.0L（带导航系统）轿车行驶了5万km，打开音响系统没有任何反应，无信息显示并且没有声音。
+  statement: 2008年款广州本田雅阁2.0L（带导航系统）轿车行驶了5万km，打开音响系统没有任何反应，无信息显示并且没有声音。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p112:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.0L（带导航系统）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0023
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1804
+  predicate: has_step
+  object_id: null
+  value: 第1-3步：把点火开关转到LOCK（0）位置；先查电源系统，发动机舱盖下熔断器/继电器盒内15号（10A）熔丝与驾驶人侧仪表板下熔断器/继电器盒内18号（7.5A）熔丝均无异常；拆下导航单元检查插接器插头完好、没有松脱。
+  statement: 第1-3步：把点火开关转到LOCK（0）位置；先查电源系统，发动机舱盖下熔断器/继电器盒内15号（10A）熔丝与驾驶人侧仪表板下熔断器/继电器盒内18号（7.5A）熔丝均无异常；拆下导航单元检查插接器插头完好、没有松脱。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p112:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.0L（带导航系统）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0024
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1804
+  predicate: has_step
+  object_id: null
+  value: 第4-5步：断开音响系统插接器插头A（24P），把点火开关转到ON（Ⅱ）位置，按图3-52用万用表分别测得A（24P）14号、24号端子对车身搭铁电压为12.4V，说明电源供给正常。
+  statement: 第4-5步：断开音响系统插接器插头A（24P），把点火开关转到ON（Ⅱ）位置，按图3-52用万用表分别测得A（24P）14号、24号端子对车身搭铁电压为12.4V，说明电源供给正常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p112:e2
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p113:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 插
+  - 接
+  - 器
+  - A
+  - （
+  - '2'
+  - '4'
+  - P
+  - ）
+  - 断
+  - 开
+  - 、
+  - 点
+  - 火
+  - 开
+  - 关
+  - O
+  - N
+  - （
+  - Ⅱ
+  - ）
+  - '适用对象: 2008年款广州本田雅阁2.0L（带导航系统）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0025
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1804
+  predicate: has_step
+  object_id: null
+  value: 第6步：按图3-53检查音响系统插接器A（24P）12号端子对车身搭铁电压，正常时应低于0.5V，而实测值与标准值不符，说明12号端子线路存在故障。
+  statement: 第6步：按图3-53检查音响系统插接器A（24P）12号端子对车身搭铁电压，正常时应低于0.5V，而实测值与标准值不符，说明12号端子线路存在故障。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p113:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.0L（带导航系统）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0026
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1804
+  predicate: root_cause
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1810
+  value: null
+  statement: 第7步：查音响系统插接器A（24P）12号端子的连接线路图，得知该端子的搭铁点为G401，现场检查发现G401连接松动、甚至接近松脱。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p113:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.0L（带导航系统）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0027
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1804
+  predicate: has_fix
+  object_id: null
+  value: 把G401搭铁点重新紧固后故障排除。
+  statement: 把G401搭铁点重新紧固后故障排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p113:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.0L（带导航系统）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0028
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1805
+  predicate: has_symptom
+  object_id: null
+  value: 2008年款广州本田雅阁2.4L（带导航系统）轿车行驶了7.5万km，早上打开音响系统，音响界面显示正常但没有声音。
+  statement: 2008年款广州本田雅阁2.4L（带导航系统）轿车行驶了7.5万km，早上打开音响系统，音响界面显示正常但没有声音。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p113:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L（带导航系统）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0029
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1805
+  predicate: has_step
+  object_id: null
+  value: 第1-3步：点火开关转到ON（Ⅱ）位置并确认音量按钮设置在合适位置；进入扬声器检查模式的方法：点火开关ON（Ⅱ）且音响关闭时按住1号和3号按钮，同时把VOL PUSH PWR旋钮推至ON位置，松开按钮即进入该模式。
+  statement: 第1-3步：点火开关转到ON（Ⅱ）位置并确认音量按钮设置在合适位置；进入扬声器检查模式的方法：点火开关ON（Ⅱ）且音响关闭时按住1号和3号按钮，同时把VOL PUSH PWR旋钮推至ON位置，松开按钮即进入该模式。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p113:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L（带导航系统）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0030
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1805
+  predicate: has_step
+  object_id: null
+  value: 第3-4步：按下SKIP按钮后按SPKFR-L→SPKFR-R→SPKRR-R→SPKSUBW→SPKRR-L→SPKALL的顺序测试扬声器，均没有声音，说明扬声器不可能全部损坏，而且系统没有音频信号；关闭音响单元或把点火开关转到LOCK（0）位置时，扬声器检查模式终止。
+  statement: 第3-4步：按下SKIP按钮后按SPKFR-L→SPKFR-R→SPKRR-R→SPKSUBW→SPKRR-L→SPKALL的顺序测试扬声器，均没有声音，说明扬声器不可能全部损坏，而且系统没有音频信号；关闭音响单元或把点火开关转到LOCK（0）位置时，扬声器检查模式终止。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p113:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L（带导航系统）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0031
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1805
+  predicate: has_step
+  object_id: null
+  value: 第5-6步：查音响控制线路得知立体声放大器插接器B18号端子是立体声放大器的电源端子；按图3-54测得立体声放大器插接器B（18针）18号端子与车身搭铁之间没有电压，说明乘客侧仪表板下熔断器/继电器盒内15号（20A）熔丝到立体声放大器插接器B18号端子之间的线束存在断路。
+  statement: 第5-6步：查音响控制线路得知立体声放大器插接器B18号端子是立体声放大器的电源端子；按图3-54测得立体声放大器插接器B（18针）18号端子与车身搭铁之间没有电压，说明乘客侧仪表板下熔断器/继电器盒内15号（20A）熔丝到立体声放大器插接器B18号端子之间的线束存在断路。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p113:e1
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p114:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L（带导航系统）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0032
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1805
+  predicate: has_fix
+  object_id: null
+  value: 第7步：检查15号熔丝正常；对18号端子的白色导线仔细检查，发现从仪表板下熔断器/继电器盒接往立体声放大器18号端子的白色导线已经断开，重新连接并包扎好后故障排除。
+  statement: 第7步：检查15号熔丝正常；对18号端子的白色导线仔细检查，发现从仪表板下熔断器/继电器盒接往立体声放大器18号端子的白色导线已经断开，重新连接并包扎好后故障排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p114:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L（带导航系统）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0033
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1805
+  predicate: has_note
+  object_id: null
+  value: 维修小结：维修汽车音响系统时借助电路图做故障分析，可以更快找出故障点并有效排除故障。
+  statement: 维修小结：维修汽车音响系统时借助电路图做故障分析，可以更快找出故障点并有效排除故障。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p114:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0034
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1806
+  predicate: has_symptom
+  object_id: null
+  value: 2008年款广州本田雅阁3.5L轿车（配置J35Z2发动机）行驶了8.5万km，发现音响/导航开关面板的按钮指示灯没有显示。
+  statement: 2008年款广州本田雅阁3.5L轿车（配置J35Z2发动机）行驶了8.5万km，发现音响/导航开关面板的按钮指示灯没有显示。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p114:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁3.5L（J35Z2发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0035
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1806
+  predicate: has_step
+  object_id: null
+  value: 第1步确认故障：把点火开关转到ON（Ⅱ）位置、组合灯开关转到驻车灯位置，按下音响/导航开关后面板指示灯无显示，而与音响/导航开关无关的其他按钮指示灯都正常点亮。
+  statement: 第1步确认故障：把点火开关转到ON（Ⅱ）位置、组合灯开关转到驻车灯位置，按下音响/导航开关后面板指示灯无显示，而与音响/导航开关无关的其他按钮指示灯都正常点亮。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p114:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁3.5L（J35Z2发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0036
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1806
+  predicate: has_step
+  object_id: null
+  value: 第2-3步：点火开关转到LOCK（0）位置，断开音响/导航开关面板24针插接器与仪表控制单元32针插接器；查线路图得知指示灯控制与仪表控制单元有关；按图3-55测量，面板24针12号端子与仪表控制单元32针1号端子之间导通，而面板24针11号端子与仪表控制单元32针2号端子之间不导通，说明这两个端子之间的线路断路。
+  statement: 第2-3步：点火开关转到LOCK（0）位置，断开音响/导航开关面板24针插接器与仪表控制单元32针插接器；查线路图得知指示灯控制与仪表控制单元有关；按图3-55测量，面板24针12号端子与仪表控制单元32针1号端子之间导通，而面板24针11号端子与仪表控制单元32针2号端子之间不导通，说明这两个端子之间的线路断路。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p114:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁3.5L（J35Z2发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0037
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1806
+  predicate: root_cause
+  object_id: null
+  value: 音响/导航开关面板24针插接器11号端子至仪表控制单元32针插接器2号端子之间的橙色导线断路
+  statement: 故障点：用抽取法抽取该回路的橙色导线时很容易就能抽出，说明这根橙色导线已经断路；断路点位于音响/导航开关面板24针插接器11号端子与仪表控制单元32针插接器2号端子之间。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p114:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁3.5L（J35Z2发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0038
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1806
+  predicate: has_fix
+  object_id: null
+  value: 第4步：把断路的橙色导线重新连接并用绝缘胶布包扎好，故障彻底排除。
+  statement: 第4步：把断路的橙色导线重新连接并用绝缘胶布包扎好，故障彻底排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p114:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁3.5L（J35Z2发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0039
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1807
+  predicate: has_symptom
+  object_id: null
+  value: 2007年款广州本田雅阁3.0L轿车在行车过程中SRS指示灯突然点亮。
+  statement: 2007年款广州本田雅阁3.0L轿车在行车过程中SRS指示灯突然点亮。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p115:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁3.0L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0040
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1807
+  predicate: has_finding
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1812
+  value: null
+  statement: 第1步：用HDS读取故障码，显示DTC 41-11，含义为左前碰撞传感器无信号。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p115:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁3.0L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0041
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1807
+  predicate: has_step
+  object_id: null
+  value: 第2-3步：关闭点火开关，检查SRS控制单元与发动机室线束2P插接器和左前碰撞传感器之间的线束连接正常；随后断开蓄电池负极并等待3min以上（注意：断开蓄电池之前必须记住音响的所有密码设置）。
+  statement: 第2-3步：关闭点火开关，检查SRS控制单元与发动机室线束2P插接器和左前碰撞传感器之间的线束连接正常；随后断开蓄电池负极并等待3min以上（注意：断开蓄电池之前必须记住音响的所有密码设置）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p115:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁3.0L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0042
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1807
+  predicate: has_step
+  object_id: null
+  value: 第4步：断开左前碰撞传感器2P插头与SRS控制单元28P插头，按图3-57用万用表测得SRS控制单元28P插头15号端子与27号端子之间为断路，说明这两根导线之间不存在短路故障。
+  statement: 第4步：断开左前碰撞传感器2P插头与SRS控制单元28P插头，按图3-57用万用表测得SRS控制单元28P插头15号端子与27号端子之间为断路，说明这两根导线之间不存在短路故障。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p115:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁3.0L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0043
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1807
+  predicate: root_cause
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1811
+  value: null
+  statement: 第5步：左前碰撞传感器没有信号，而线路检查没有异常，据此判定故障在左前碰撞传感器本身，将其更换。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p115:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁3.0L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0044
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1807
+  predicate: has_fix
+  object_id: null
+  value: 第6步：重新接好蓄电池负极与连接插头，并清除故障码（换件后的指示灯验证步骤在下一页，超出本范围）。
+  statement: 第6步：重新接好蓄电池负极与连接插头，并清除故障码（换件后的指示灯验证步骤在下一页，超出本范围）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p115:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁3.0L'
+  counterexamples: ''
+  unknowns: 步骤7的验证结果与维修小结在page:116，超出本范围未抽取
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0045
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1814
+  predicate: has_note
+  object_id: null
+  value: 检查SRS控制单元的注意事项之一：车辆发生碰撞使气囊引爆膨开后，该车的SRS控制单元不能继续使用。
+  statement: 检查SRS控制单元的注意事项之一：车辆发生碰撞使气囊引爆膨开后，该车的SRS控制单元不能继续使用。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p114:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0046
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1814
+  predicate: has_note
+  object_id: null
+  value: 检查SRS控制单元的注意事项之二：连接或拆下SRS控制单元上的插接器插头时，应先把SRS控制单元安装固定好再进行操作，否则防护传感器起不到防护作用。
+  statement: 检查SRS控制单元的注意事项之二：连接或拆下SRS控制单元上的插接器插头时，应先把SRS控制单元安装固定好再进行操作，否则防护传感器起不到防护作用。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p114:e1
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p115:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0047
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1814
+  predicate: has_note
+  object_id: null
+  value: 检查SRS控制单元的注意事项之三：拆卸SRS控制单元之前，必须先把点火开关转到OFF位置，并在拆下蓄电池负极电缆端子3min以上之后才开始作业。
+  statement: 检查SRS控制单元的注意事项之三：拆卸SRS控制单元之前，必须先把点火开关转到OFF位置，并在拆下蓄电池负极电缆端子3min以上之后才开始作业。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p115:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0048
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1814
+  predicate: has_note
+  object_id: null
+  value: 检查插接器与线束的注意事项：安装转向盘时位置必须正确（装在转向柱管上）并使螺旋弹簧处于中间位置，否则会导致螺旋电缆脱落或发生故障；SRS线束套在特殊颜色（一般为黄色）的塑料波纹管内并与车身线束和地板连成一体，所有线束插接器也用特殊颜色（一般为黄色）以便区分，事故造成SRS线束脱开或插接器破损时应更换新导线；禁止维修SRS导线或对其修改；安装线束时确保导线、插头不被其他零部件挤压。
+  statement: 检查插接器与线束的注意事项：安装转向盘时位置必须正确（装在转向柱管上）并使螺旋弹簧处于中间位置，否则会导致螺旋电缆脱落或发生故障；SRS线束套在特殊颜色（一般为黄色）的塑料波纹管内并与车身线束和地板连成一体，所有线束插接器也用特殊颜色（一般为黄色）以便区分，事故造成SRS线束脱开或插接器破损时应更换新导线；禁止维修SRS导线或对其修改；安装线束时确保导线、插头不被其他零部件挤压。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p115:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0049
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1815
+  predicate: may_indicate
+  object_id: null
+  value: 音响装置插接器连接不良或插头损坏；音响装置故障；汽车导航故障（带音响系统）；音响熔丝烧断；音响电源线束断路或短路
+  statement: 表3-4中故障现象为整个音响系统无法工作时列出的可能原因与主要部件共5项：音响装置插接器连接不良或插头损坏、音响装置故障、汽车导航故障（带音响系统）、音响熔丝烧断、音响电源线束断路或短路。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p111:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表中未指明适用车型
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0050
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1816
+  predicate: may_indicate
+  object_id: null
+  value: 扬声器故障；音频放大器故障；音频放大器与扬声器之间的线束断路或短路；音频放大器与汽车导航装置之间的线束断路或短路；音响/汽车导航装置或音响功放的连接插头连接不良或损坏
+  statement: 表3-4中故障现象为所有扬声器无声音时列出的可能原因与主要部件共5项：扬声器故障、音频放大器故障、音频放大器与扬声器之间的线束断路或短路、音频放大器与汽车导航装置之间的线束断路或短路、音响/汽车导航装置或音响功放的连接插头连接不良或损坏。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p111:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表中未指明适用车型
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0051
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1817
+  predicate: may_indicate
+  object_id: null
+  value: 扬声器故障；扬声器安装不正确；音频装置故障；汽车导航装置故障（带音响系统）；车门饰板或组件振动
+  statement: 表3-4中故障现象为扬声器破声或音质差时列出的可能原因与主要部件共5项：扬声器故障、扬声器安装不正确、音频装置故障、汽车导航装置故障（带音响系统）、车门饰板或组件振动。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p111:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表中未指明适用车型
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0052
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1818
+  predicate: may_indicate
+  object_id: null
+  value: 车辆上的电器系统发出噪声；蓄电池故障；充电系统故障；音响装置故障；天线插头连接不良；天线馈线故障；广播电台无线电电波恶劣条件的电子干扰；天线安装松动
+  statement: 表3-4中故障现象为收音机发出噪声时列出的可能原因与主要部件共8项（跨页续表）：车辆上的电器系统发出噪声、蓄电池故障、充电系统故障、音响装置故障、天线插头连接不良、天线馈线故障、广播电台无线电电波恶劣条件的电子干扰、天线安装松动。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p111:e2
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p112:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表中未指明适用车型
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0053
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1819
+  predicate: may_indicate
+  object_id: null
+  value: 广播电台无线电电波恶劣条件的电子干扰；音频装置故障；汽车导航装置故障（带音响系统）
+  statement: 表3-4中故障现象为无线接收频率错乱时列出的可能原因与主要部件共3项：广播电台无线电电波恶劣条件的电子干扰、音频装置故障、汽车导航装置故障（带音响系统）。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p112:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表中未指明适用车型
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0054
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1820
+  predicate: may_indicate
+  object_id: null
+  value: 音响设备出现故障；CD存在破裂、严重弯曲、边缘粗糙、刮花、脏污等故障；音响设备安装不正确
+  statement: 表3-4中故障现象为音响CD跳音时列出的可能原因与主要部件共3项：音响设备出现故障、CD存在破裂、严重弯曲、边缘粗糙、刮花、脏污等故障、音响设备安装不正确。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p112:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表中未指明适用车型
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0055
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1821
+  predicate: captioned_as
+  object_id: null
+  value: 检查冷凝器风扇继电器插座1号端子
+  statement: 书中图3-46的图题为“检查冷凝器风扇继电器插座1号端子”，冷凝器风扇电路故障案例中检测继电器插座1号端子的步骤引用该图；reader无图像输入，图形内容未目检。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图形内容未目检（reader无图像输入）
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0056
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1822
+  predicate: captioned_as
+  object_id: null
+  value: 使用跨接线将继电器短接
+  statement: 书中图3-47的图题为“使用跨接线将继电器短接”，冷凝器风扇电路故障案例第4步短接冷凝器继电器插座时引用；reader无图像输入，图形内容未目检。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图形内容未目检（reader无图像输入）
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0057
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1823
+  predicate: captioned_as
+  object_id: null
+  value: 检查冷凝器1号端子与车身搭铁
+  statement: 书中图3-48的图题为“检查冷凝器1号端子与车身搭铁”，冷凝器风扇电路故障案例第6步检测风扇插头1号端子与车身导通时引用；reader无图像输入，图形内容未目检。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图形内容未目检（reader无图像输入）
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0058
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1824
+  predicate: captioned_as
+  object_id: null
+  value: 测量风扇继电器5号端子与车身搭铁电压
+  statement: 书中图3-49的图题为“测量风扇继电器5号端子与车身搭铁电压”，冷凝器风扇高速电路故障案例第6步测5号端子电压时引用；reader无图像输入，图形内容未目检。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图形内容未目检（reader无图像输入）
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0059
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1825
+  predicate: captioned_as
+  object_id: null
+  value: 测量风扇控制继电器2号端子与车身搭铁
+  statement: 书中图3-50的图题为“测量风扇控制继电器2号端子与车身搭铁”，冷凝器风扇高速电路故障案例第7步检查2号端子搭铁时引用；reader无图像输入，图形内容未目检。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p111:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图形内容未目检（reader无图像输入）
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0060
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1826
+  predicate: captioned_as
+  object_id: null
+  value: 测量风扇控制继电器3号端子与散热器风扇继电器4号端子导通情况
+  statement: 书中图3-51的图题为“测量风扇控制继电器3号端子与散热器风扇继电器4号端子导通情况”，冷凝器风扇高速电路故障案例第8步测两端子导通时引用；reader无图像输入，图形内容未目检。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p111:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图形内容未目检（reader无图像输入）
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0061
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1827
+  predicate: captioned_as
+  object_id: null
+  value: 检查音响系统的连接插头A（24P）14号、24号端子电压
+  statement: 书中图3-52的图题为“检查音响系统的连接插头A（24P）14号、24号端子电压”，音响电源开关无法打开案例第5步测电压时引用；reader无图像输入，图形内容未目检。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p113:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图形内容未目检（reader无图像输入）
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0062
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1828
+  predicate: captioned_as
+  object_id: null
+  value: 检查音响系统的连接插头A（24P）12号端子电压
+  statement: 书中图3-53的图题为“检查音响系统的连接插头A（24P）12号端子电压”，音响电源开关无法打开案例第6步检查12号端子时引用；reader无图像输入，图形内容未目检。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p113:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图形内容未目检（reader无图像输入）
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0063
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1829
+  predicate: captioned_as
+  object_id: null
+  value: 立体声放大器插接器B（18针）插头
+  statement: 书中图3-54的图题为“立体声放大器插接器B（18针）插头”，音响喇叭无声音案例第6步测18号端子电压时引用；reader无图像输入，图形内容未目检。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p113:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图形内容未目检（reader无图像输入）
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0064
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1830
+  predicate: captioned_as
+  object_id: null
+  value: 音响/导航开关与仪表控制单元连接端子
+  statement: 书中图3-55的图题为“音响/导航开关与仪表控制单元连接端子”，面板按钮指示灯不工作案例第3步测两端子导通时引用；reader无图像输入，图形内容未目检。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p114:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图形内容未目检（reader无图像输入）
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0065
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1831
+  predicate: captioned_as
+  object_id: null
+  value: SRS故障诊断流程
+  statement: 书中图3-56的图题为“SRS故障诊断流程”，第七节以该流程图给出SRS故障诊断步骤；reader无图像输入，流程图内容未目检。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p115:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 流程图内容未目检（reader无图像输入）
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0066
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1832
+  predicate: captioned_as
+  object_id: null
+  value: 检查SRS控制单元15号与27号端子之间导通情况
+  statement: 书中图3-57的图题为“检查SRS控制单元15号与27号端子之间导通情况”，左前碰撞传感器故障案例第4步测28P插头两端子时引用；reader无图像输入，图形内容未目检。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p115:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图形内容未目检（reader无图像输入）
 edges:
 - id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0001
   from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k02
@@ -37294,6 +38453,36 @@ edges:
   to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1746
   predicate: has_fix
   claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases09:0087
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0841
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1801
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1808
+  predicate: root_cause
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0004
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0842
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1802
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1809
+  predicate: root_cause
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0015
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0843
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1803
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1813
+  predicate: root_cause
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0020
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0844
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1804
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1810
+  predicate: root_cause
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0026
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0845
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1807
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1812
+  predicate: has_finding
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0040
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0846
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1807
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1811
+  predicate: root_cause
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases10:0043
 evidence:
 - id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p4:e1
   source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
@@ -39855,6 +41044,206 @@ evidence:
   source_kind: BOOK_FIGURE_DIRECT
   observation_summary: 支持图3-45图题“检查暗电流的操作”的登记，图形内容未目检
   reader_model: kimi-for-coding
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e1
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 110
+  printed_page_label: '106'
+  section_id: c03cases10
+  asset_id: c03cases10-110-b02
+  locator: MD page:110 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持冷凝器风扇电路故障案例收尾步骤4-8（跨接继电器、试灯验电源、测搭铁、电动机通电确认、换件排除），以及冷凝器风扇高速电路故障案例（2007款雅阁2.4L）的症状与步骤1-8（含12.5V电压、30号熔丝、E7端子线路断路判断）
+  reader_model: kimi-for-coding
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e2
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 110
+  printed_page_label: '106'
+  section_id: c03cases10
+  asset_id: c03cases10-110-1
+  locator: MD page:110（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 支持图3-46图题“检查冷凝器风扇继电器插座1号端子”的登记，图形内容未目检
+  reader_model: kimi-for-coding
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e3
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 110
+  printed_page_label: '106'
+  section_id: c03cases10
+  asset_id: c03cases10-110-2
+  locator: MD page:110（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 支持图3-47图题“使用跨接线将继电器短接”的登记，图形内容未目检
+  reader_model: kimi-for-coding
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e4
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 110
+  printed_page_label: '106'
+  section_id: c03cases10
+  asset_id: c03cases10-110-3
+  locator: MD page:110（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 支持图3-48图题“检查冷凝器1号端子与车身搭铁”的登记，图形内容未目检
+  reader_model: kimi-for-coding
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e5
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 110
+  printed_page_label: '106'
+  section_id: c03cases10
+  asset_id: c03cases10-110-4
+  locator: MD page:110（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 支持图3-49图题“测量风扇继电器5号端子与车身搭铁电压”的登记，图形内容未目检
+  reader_model: kimi-for-coding
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p111:e1
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 111
+  printed_page_label: '107'
+  section_id: c03cases10
+  asset_id: c03cases10-111-b04
+  locator: MD page:111 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持冷凝器风扇高速电路故障案例步骤9：拆下ECM/PCM发现E7端子导线松动，重新处理后空调与风扇恢复正常
+  reader_model: kimi-for-coding
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p111:e2
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 111
+  printed_page_label: '107'
+  section_id: c03cases10
+  asset_id: c03cases10-111-3
+  locator: MD page:111 + PDF 文本层词坐标重建（reader 无图像输入）
+  source_kind: BOOK_TABLE_DIRECT
+  observation_summary: 支持表3-4本页部分：整个音响系统无法工作5项、所有扬声器无声音5项、扬声器破声或音质差5项、收音机发出噪声第1-6项可能原因；两栏结构经PDF词坐标重建确认
+  reader_model: kimi-for-coding
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p111:e3
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 111
+  printed_page_label: '107'
+  section_id: c03cases10
+  asset_id: c03cases10-111-1
+  locator: MD page:111（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 支持图3-50图题“测量风扇控制继电器2号端子与车身搭铁”的登记，图形内容未目检
+  reader_model: kimi-for-coding
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p111:e4
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 111
+  printed_page_label: '107'
+  section_id: c03cases10
+  asset_id: c03cases10-111-2
+  locator: MD page:111（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 支持图3-51图题“测量风扇控制继电器3号端子与散热器风扇继电器4号端子导通情况”的登记，图形内容未目检
+  reader_model: kimi-for-coding
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p112:e1
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 112
+  printed_page_label: '108'
+  section_id: c03cases10
+  asset_id: c03cases10-112-1
+  locator: MD page:112 + PDF 文本层词坐标重建（reader 无图像输入）
+  source_kind: BOOK_TABLE_DIRECT
+  observation_summary: 支持表3-4续表：收音机发出噪声第7-8项、无线接收频率错乱3项、音响CD跳音3项可能原因
+  reader_model: kimi-for-coding
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p112:e2
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 112
+  printed_page_label: '108'
+  section_id: c03cases10
+  asset_id: c03cases10-112-b04
+  locator: MD page:112 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持音响自动退片故障案例（2006款雅阁2.4L，12万km）全部步骤与防盗码背景（密码1342、CDPEO、2s退片、激光头脏污），以及音响电源开关无法打开案例（2008款2.0L带导航）的症状与步骤1-5（15号10A与18号7.5A熔丝、A（24P）14/24号端子12.4V）
+  reader_model: kimi-for-coding
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p113:e1
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 113
+  printed_page_label: '109'
+  section_id: c03cases10
+  asset_id: c03cases10-113-b03
+  locator: MD page:113 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持音响电源开关无法打开案例步骤6-7（12号端子电压低于0.5V标准、G401搭铁松动紧固排除），以及喇叭无声音案例（2008款2.4L带导航）症状与步骤1-6（扬声器检查模式、SPK顺序测试、B18号端子无电压判线束断路）
+  reader_model: kimi-for-coding
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p113:e2
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 113
+  printed_page_label: '109'
+  section_id: c03cases10
+  asset_id: c03cases10-113-1
+  locator: MD page:113（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 支持图3-52图题“检查音响系统的连接插头A（24P）14号、24号端子电压”的登记，图形内容未目检
+  reader_model: kimi-for-coding
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p113:e3
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 113
+  printed_page_label: '109'
+  section_id: c03cases10
+  asset_id: c03cases10-113-2
+  locator: MD page:113（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 支持图3-53图题“检查音响系统的连接插头A（24P）12号端子电压”的登记，图形内容未目检
+  reader_model: kimi-for-coding
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p113:e4
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 113
+  printed_page_label: '109'
+  section_id: c03cases10
+  asset_id: c03cases10-113-3
+  locator: MD page:113（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 支持图3-54图题“立体声放大器插接器B（18针）插头”的登记，图形内容未目检
+  reader_model: kimi-for-coding
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p114:e1
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 114
+  printed_page_label: '110'
+  section_id: c03cases10
+  asset_id: c03cases10-114-b02
+  locator: MD page:114 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持喇叭无声音案例步骤7与维修小结（15号20A熔丝正常、白色导线断开重接）、面板按钮指示灯不工作案例（2008款3.5L J35Z2）全部步骤（24针12号/32针1号导通、11号/2号断路、橙色导线抽取法），以及SRS控制单元注意事项第1-2项
+  reader_model: kimi-for-coding
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p114:e2
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 114
+  printed_page_label: '110'
+  section_id: c03cases10
+  asset_id: c03cases10-114-1
+  locator: MD page:114（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 支持图3-55图题“音响/导航开关与仪表控制单元连接端子”的登记，图形内容未目检
+  reader_model: kimi-for-coding
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p115:e1
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 115
+  printed_page_label: '111'
+  section_id: c03cases10
+  asset_id: c03cases10-115-b02
+  locator: MD page:115 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持SRS控制单元注意第3项（OFF加拆蓄电池负极3min以上）与插接器线束注意4项（转向盘螺旋弹簧中间位置、黄色波纹管线束、禁止维修SRS导线、防挤压），以及左前碰撞传感器故障案例（2007款3.0L）症状与步骤1-6（DTC 41-11、28P插头15/27号端子断路、换传感器清码）
+  reader_model: kimi-for-coding
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p115:e2
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 115
+  printed_page_label: '111'
+  section_id: c03cases10
+  asset_id: c03cases10-115-1
+  locator: MD page:115（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 支持图3-56图题“SRS故障诊断流程”的登记，流程图内容未目检
+  reader_model: kimi-for-coding
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p115:e3
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 115
+  printed_page_label: '111'
+  section_id: c03cases10
+  asset_id: c03cases10-115-2
+  locator: MD page:115（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 支持图3-57图题“检查SRS控制单元15号与27号端子之间导通情况”的登记，图形内容未目检
+  reader_model: kimi-for-coding
 sections:
 - id: c01
   label: 第一章 新款本田车系概述与发动机故障诊断基础（printed 1-9）
@@ -39941,14 +41330,19 @@ sections:
   start_pdf_page: 104
   end_pdf_page: 109
   section_status: EXTRACTED
+- id: c03cases10
+  label: 第三章第五节收尾（冷凝器风扇电路步骤4-8、高速电路 E7 导线 12.5V/30号熔丝）+ 第六节 音响/喇叭/面板/SRS：表3-4 六行（词坐标重建）、音响自动退片（密码1342）、电源开关 0.5V/G401、喇叭无声（白色导线）、面板指示灯（J35Z2 24针/32针）、SRS 注意事项与左前碰撞传感器 DTC 41-11 开头
+  start_pdf_page: 110
+  end_pdf_page: 115
+  section_status: EXTRACTED
 coverage_summary:
   pages_total: 299
-  pages_processed: 106
-  pages_blocked: 193
-  assets_total: 178
-  assets_processed: 127
-  sections_total: 17
-  sections_closed: 17
+  pages_processed: 112
+  pages_blocked: 187
+  assets_total: 198
+  assets_processed: 135
+  sections_total: 18
+  sections_closed: 18
 review_status: GENERATED_REVIEW_PENDING
 page_ledger_ref: page-ledger.yaml
 generation_receipt:
@@ -39960,7 +41354,7 @@ generation_receipt:
   - main-session (GLM-5.4)
   - main-session (evidence reconstruction; claims by kimi-executor)
   - main-session (k3.1-pro-highspeed)
-  generated_utc: '2026-11-30T12:21:43+00:00'
+  generated_utc: '2026-11-30T12:33:20+00:00'
   source_pdf_sha256: 9d5b28c5743157c7c0876668a27eb77df77919a9d6bc7720ae64f27b0c5de3fa
   chapters:
   - c01
@@ -39980,5 +41374,6 @@ generation_receipt:
   - c03cases07
   - c03cases08
   - c03cases09
+  - c03cases10
   observations: local-private (not committed); evidence observation_summary in graph
   rights_note: local processing only; no external API upload performed

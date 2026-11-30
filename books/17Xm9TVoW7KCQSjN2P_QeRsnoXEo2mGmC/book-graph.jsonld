@@ -35,7 +35,7 @@
     {
       "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
       "@type": "auto:KnowledgeGraph",
-      "canonicalJson": "{\"book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"coverage_summary\":{\"assets_processed\":190,\"assets_total\":295,\"pages_blocked\":191,\"pages_processed\":109,\"pages_total\":300,\"sections_closed\":16,\"sections_total\":16},\"generation_receipt\":{\"chapters\":[\"c07\",\"c06s2\",\"c08\",\"c08b\",\"c08c\",\"c08d\",\"c08e\",\"c08f\",\"c08g\",\"c08h\",\"c09a\",\"c09b\",\"c09c\",\"c09d\",\"c09e\",\"c09f\"],\"extractors\":[\"glm-flash-free\",\"glm-flash-user\",\"kimi-executor\",\"kimi-for-coding\",\"main-session (GLM-5.4)\"],\"generated_utc\":\"2026-11-30T12:21:41+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"dcb4645196ba230f157282899851b8c4a5d1de8d11bcbee7e1b67cac5df7c862\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":13,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":146,\"id\":\"c07\",\"label\":\"第七章 发动机点火系与起动系\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":139},{\"end_pdf_page\":138,\"id\":\"c06s2\",\"label\":\"第六章第二节 发动机润滑系\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":128},{\"end_pdf_page\":155,\"id\":\"c08\",\"label\":\"第八章 汽车传动系：第一节 概述 + 第二节 手动传动装置（前段，至离合器）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":147},{\"end_pdf_page\":161,\"id\":\"c08b\",\"label\":\"第八章第二节（续）手动变速器：图 8-18 至图 8-28、传动比公式、五条动力传递路线（pdf 156-161）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":156},{\"end_pdf_page\":167,\"id\":\"c08c\",\"label\":\"第八章第二节（续）输入轴/输出轴分解图（图8-30、8-31）、表 8-1 桑塔纳 2000 轿车变速器动力传动路线、（四）三轴式变速器的变速传动机构（CA1092 六档变速器，图8-32）、（五）同步器：锁环式惯性同步器的构造（图8-33、8-34）与工作原理（图8-35）；锁销式开头（页末截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":162},{\"end_pdf_page\":173,\"id\":\"c08d\",\"label\":\"第八章第二节（续）锁销式惯性同步器（EQ1092 四、五档，图8-36）+（六）变速器操纵机构：直接操纵式（CA1092，图8-37）、远距离操纵式（桑塔纳 2000，图8-38、8-39）、换档锁装置（自锁 图8-40、互锁 图8-41/8-42、倒档锁 图8-43）+（七）分动器：齿轮传动机构（行星齿轮式两输出轴，图8-44）与操纵机构\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":168},{\"end_pdf_page\":179,\"id\":\"c08e\",\"label\":\"第八章（七）分动器操纵机构收尾（图8-45）+ 第三节 自动传动装置：AT/MT/DCT/CVT/ECVT、电控液力自动变速器五大组成、液力变矩器与锁止控制、齿轮变速机构与特征方程、换档执行机构（表8-2）、液压与电子控制系统开头\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":174},{\"end_pdf_page\":185,\"id\":\"c08f\",\"label\":\"第八章 电控液力自动变速器：电液控制系统组成与控制过程、控制原理、档位介绍（P/R/N/D/3/2/L 与闭锁档）、三、双离合器自动变速器（迈腾 02E K1/K2 与动力换档）、四、电控机械无级自动变速器（奥迪 A6 01J 传动路线与链式关键部件）+ 第四节 万向传动装置：一、组成、功用及其应用\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":180},{\"end_pdf_page\":191,\"id\":\"c08g\",\"label\":\"第八章 第四节 万向传动装置：二、万向节（刚性/挠性、十字轴式与不等速性、双十字轴等速传动两条件、等速万向节与球笼式 42°）+ 三、传动轴（功用、管式/实心、动平衡、CA1092、分段与中间支承）+ 第五节 驱动桥：一、功用组成分类 + 二、主减速器开头（EQ1090E i0=6.33）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":186},{\"end_pdf_page\":197,\"id\":\"c08h\",\"label\":\"第八章 二、主减速器收尾（图8-75/8-76、准双曲面齿轮、双级/贯通式）+ 三、差速器（功用种类、锥齿轮差速器结构与三工况原理、图8-82）+ 四、半轴（全浮式/半浮式，图8-83~8-85）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":192},{\"end_pdf_page\":203,\"id\":\"c09a\",\"label\":\"第九章 汽车行驶系：第一节 组成与功用 + 第二节 车架（边梁式/X形/梯形、中梁式、承载式车身）+ 第三节 车桥（功用种类、转向桥、转向驱动桥，图9-1~9-10，未完）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":198},{\"end_pdf_page\":209,\"id\":\"c09b\",\"label\":\"第九章 第三节 车桥（续）：整体式与断开式转向驱动桥（图9-9/9-10）、传动半轴总成（图9-11）+ 四、支持桥（奥迪 100，图9-12）+ 五、转向轮定位（主销后倾/内倾、车轮外倾、前轮前束，图9-13~9-18）+ 第四节 车轮与轮胎开头\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":204},{\"end_pdf_page\":215,\"id\":\"c09c\",\"label\":\"第九章 第四节 车轮与轮胎：车轮功用/组成/类型、轮辋规格代号、轮胎功用/分类/结构（斜交/子午线）、规格标记、胎面花纹 + 表9-1（图9-19~9-28）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":210},{\"end_pdf_page\":221,\"id\":\"c09d\",\"label\":\"第九章 第五节 悬架：一、悬架组成与功用、二、悬架主要部件（弹性元件：钢板弹簧/螺旋弹簧/扭杆弹簧/气体弹簧；减振器：双向作用筒式，图9-29~9-38，图9-39 起续于 pdf 222）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":216},{\"end_pdf_page\":227,\"id\":\"c09e\",\"label\":\"第九章 第五节 悬架（续）：三、非独立悬架（纵置板簧式 解放CA1091、螺旋弹簧 奥迪100、空气弹簧）+ 四、独立悬架（定义/优缺点、双纵臂扭杆、烛式/麦弗逊、多连杆式；图9-39~9-47；「五、电控悬架」续于 pdf 228）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":222},{\"end_pdf_page\":233,\"id\":\"c09f\",\"label\":\"第九章收尾（五、电控悬架：主动/半主动、三菱 GALANT A-ECS、LEXUS LS400；图9-48~9-51；思考题仅登记）+ 第十章 汽车转向系开头（功用、机械/动力转向系、转向中心 cotα=cotβ+B/L、Rmin=L/sinαmax、自由行程 10°～15°、转向操纵机构；图10-1~10-5）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":228}],\"source\":{\"drive_file_id\":\"17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"edition\":\"第2版\",\"isbn\":null,\"pdf_page_count\":300,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"dcb4645196ba230f157282899851b8c4a5d1de8d11bcbee7e1b67cac5df7c862\",\"title\":\"汽车构造（第2版）\"}}",
+      "canonicalJson": "{\"book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"coverage_summary\":{\"assets_processed\":214,\"assets_total\":328,\"pages_blocked\":185,\"pages_processed\":115,\"pages_total\":300,\"sections_closed\":17,\"sections_total\":17},\"generation_receipt\":{\"chapters\":[\"c07\",\"c06s2\",\"c08\",\"c08b\",\"c08c\",\"c08d\",\"c08e\",\"c08f\",\"c08g\",\"c08h\",\"c09a\",\"c09b\",\"c09c\",\"c09d\",\"c09e\",\"c09f\",\"c10a\"],\"extractors\":[\"glm-flash-free\",\"glm-flash-user\",\"kimi-executor\",\"kimi-for-coding\",\"main-session (GLM-5.4)\"],\"generated_utc\":\"2026-11-30T12:33:17+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"dcb4645196ba230f157282899851b8c4a5d1de8d11bcbee7e1b67cac5df7c862\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":14,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":146,\"id\":\"c07\",\"label\":\"第七章 发动机点火系与起动系\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":139},{\"end_pdf_page\":138,\"id\":\"c06s2\",\"label\":\"第六章第二节 发动机润滑系\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":128},{\"end_pdf_page\":155,\"id\":\"c08\",\"label\":\"第八章 汽车传动系：第一节 概述 + 第二节 手动传动装置（前段，至离合器）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":147},{\"end_pdf_page\":161,\"id\":\"c08b\",\"label\":\"第八章第二节（续）手动变速器：图 8-18 至图 8-28、传动比公式、五条动力传递路线（pdf 156-161）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":156},{\"end_pdf_page\":167,\"id\":\"c08c\",\"label\":\"第八章第二节（续）输入轴/输出轴分解图（图8-30、8-31）、表 8-1 桑塔纳 2000 轿车变速器动力传动路线、（四）三轴式变速器的变速传动机构（CA1092 六档变速器，图8-32）、（五）同步器：锁环式惯性同步器的构造（图8-33、8-34）与工作原理（图8-35）；锁销式开头（页末截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":162},{\"end_pdf_page\":173,\"id\":\"c08d\",\"label\":\"第八章第二节（续）锁销式惯性同步器（EQ1092 四、五档，图8-36）+（六）变速器操纵机构：直接操纵式（CA1092，图8-37）、远距离操纵式（桑塔纳 2000，图8-38、8-39）、换档锁装置（自锁 图8-40、互锁 图8-41/8-42、倒档锁 图8-43）+（七）分动器：齿轮传动机构（行星齿轮式两输出轴，图8-44）与操纵机构\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":168},{\"end_pdf_page\":179,\"id\":\"c08e\",\"label\":\"第八章（七）分动器操纵机构收尾（图8-45）+ 第三节 自动传动装置：AT/MT/DCT/CVT/ECVT、电控液力自动变速器五大组成、液力变矩器与锁止控制、齿轮变速机构与特征方程、换档执行机构（表8-2）、液压与电子控制系统开头\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":174},{\"end_pdf_page\":185,\"id\":\"c08f\",\"label\":\"第八章 电控液力自动变速器：电液控制系统组成与控制过程、控制原理、档位介绍（P/R/N/D/3/2/L 与闭锁档）、三、双离合器自动变速器（迈腾 02E K1/K2 与动力换档）、四、电控机械无级自动变速器（奥迪 A6 01J 传动路线与链式关键部件）+ 第四节 万向传动装置：一、组成、功用及其应用\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":180},{\"end_pdf_page\":191,\"id\":\"c08g\",\"label\":\"第八章 第四节 万向传动装置：二、万向节（刚性/挠性、十字轴式与不等速性、双十字轴等速传动两条件、等速万向节与球笼式 42°）+ 三、传动轴（功用、管式/实心、动平衡、CA1092、分段与中间支承）+ 第五节 驱动桥：一、功用组成分类 + 二、主减速器开头（EQ1090E i0=6.33）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":186},{\"end_pdf_page\":197,\"id\":\"c08h\",\"label\":\"第八章 二、主减速器收尾（图8-75/8-76、准双曲面齿轮、双级/贯通式）+ 三、差速器（功用种类、锥齿轮差速器结构与三工况原理、图8-82）+ 四、半轴（全浮式/半浮式，图8-83~8-85）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":192},{\"end_pdf_page\":203,\"id\":\"c09a\",\"label\":\"第九章 汽车行驶系：第一节 组成与功用 + 第二节 车架（边梁式/X形/梯形、中梁式、承载式车身）+ 第三节 车桥（功用种类、转向桥、转向驱动桥，图9-1~9-10，未完）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":198},{\"end_pdf_page\":209,\"id\":\"c09b\",\"label\":\"第九章 第三节 车桥（续）：整体式与断开式转向驱动桥（图9-9/9-10）、传动半轴总成（图9-11）+ 四、支持桥（奥迪 100，图9-12）+ 五、转向轮定位（主销后倾/内倾、车轮外倾、前轮前束，图9-13~9-18）+ 第四节 车轮与轮胎开头\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":204},{\"end_pdf_page\":215,\"id\":\"c09c\",\"label\":\"第九章 第四节 车轮与轮胎：车轮功用/组成/类型、轮辋规格代号、轮胎功用/分类/结构（斜交/子午线）、规格标记、胎面花纹 + 表9-1（图9-19~9-28）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":210},{\"end_pdf_page\":221,\"id\":\"c09d\",\"label\":\"第九章 第五节 悬架：一、悬架组成与功用、二、悬架主要部件（弹性元件：钢板弹簧/螺旋弹簧/扭杆弹簧/气体弹簧；减振器：双向作用筒式，图9-29~9-38，图9-39 起续于 pdf 222）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":216},{\"end_pdf_page\":227,\"id\":\"c09e\",\"label\":\"第九章 第五节 悬架（续）：三、非独立悬架（纵置板簧式 解放CA1091、螺旋弹簧 奥迪100、空气弹簧）+ 四、独立悬架（定义/优缺点、双纵臂扭杆、烛式/麦弗逊、多连杆式；图9-39~9-47；「五、电控悬架」续于 pdf 228）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":222},{\"end_pdf_page\":233,\"id\":\"c09f\",\"label\":\"第九章收尾（五、电控悬架：主动/半主动、三菱 GALANT A-ECS、LEXUS LS400；图9-48~9-51；思考题仅登记）+ 第十章 汽车转向系开头（功用、机械/动力转向系、转向中心 cotα=cotβ+B/L、Rmin=L/sinαmax、自由行程 10°～15°、转向操纵机构；图10-1~10-5）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":228},{\"end_pdf_page\":239,\"id\":\"c10a\",\"label\":\"第十章 二、转向器（齿轮齿条式、循环球-齿条齿扇式 效率 90%～95%）+ 三、转向传动机构（转向梯形三种布置 BJ2020N、与独立悬架配用、奥迪100）+ 第三节 动力转向系（常压式/常流式、整体式；图10-6~10-15）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":234}],\"source\":{\"drive_file_id\":\"17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"edition\":\"第2版\",\"isbn\":null,\"pdf_page_count\":300,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"dcb4645196ba230f157282899851b8c4a5d1de8d11bcbee7e1b67cac5df7c862\",\"title\":\"汽车构造（第2版）\"}}",
       "ontologyVersion": "automotive-books-kg-ontology-1.0",
       "reviewStatus": "GENERATED_REVIEW_PENDING",
       "schemaVersion": "1.0.0"
@@ -7745,6 +7745,226 @@
       "domain": "",
       "kind": "system",
       "label": "电力起动系"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1701",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1701\",\"kind\":\"Component\",\"label\":\"转向器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "转向器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1702",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1702\",\"kind\":\"Component\",\"label\":\"齿轮齿条式转向器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "齿轮齿条式转向器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1703",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1703\",\"kind\":\"Component\",\"label\":\"循环球式转向器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "循环球式转向器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1704",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1704\",\"kind\":\"Component\",\"label\":\"循环球-齿条齿扇式转向器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "循环球-齿条齿扇式转向器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1705",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1705\",\"kind\":\"Component\",\"label\":\"循环球-滑块曲柄销式转向器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "循环球-滑块曲柄销式转向器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1706",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1706\",\"kind\":\"Component\",\"label\":\"转向传动机构\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "转向传动机构"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1707",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1707\",\"kind\":\"Component\",\"label\":\"转向梯形\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "转向梯形"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1708",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1708\",\"kind\":\"System\",\"label\":\"动力转向系\"}",
+      "domain": "",
+      "kind": "System",
+      "label": "动力转向系"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1709",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1709\",\"kind\":\"System\",\"label\":\"液压动力转向系统\"}",
+      "domain": "",
+      "kind": "System",
+      "label": "液压动力转向系统"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1710",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1710\",\"kind\":\"System\",\"label\":\"电动转向系统\"}",
+      "domain": "",
+      "kind": "System",
+      "label": "电动转向系统"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1711",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1711\",\"kind\":\"System\",\"label\":\"常压式动力转向系\"}",
+      "domain": "",
+      "kind": "System",
+      "label": "常压式动力转向系"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1712",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1712\",\"kind\":\"System\",\"label\":\"常流式动力转向系\"}",
+      "domain": "",
+      "kind": "System",
+      "label": "常流式动力转向系"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1713",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1713\",\"kind\":\"Component\",\"label\":\"整体式动力转向器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "整体式动力转向器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1714",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1714\",\"kind\":\"Component\",\"label\":\"转向螺杆\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "转向螺杆"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1715",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1715\",\"kind\":\"Component\",\"label\":\"转向螺母\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "转向螺母"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1716",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1716\",\"kind\":\"Component\",\"label\":\"转向齿条\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "转向齿条"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1717",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1717\",\"kind\":\"Component\",\"label\":\"转向齿轮轴\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "转向齿轮轴"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1718",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1718\",\"kind\":\"Component\",\"label\":\"转向摇臂\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "转向摇臂"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1719",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1719\",\"kind\":\"Component\",\"label\":\"转向直拉杆\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "转向直拉杆"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1720",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1720\",\"kind\":\"Component\",\"label\":\"转向节臂\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "转向节臂"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1721",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "捷达",
+      "canonicalJson": "{\"applicability\":\"捷达\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1721\",\"kind\":\"Component\",\"label\":\"捷达轿车机械转向器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "捷达轿车机械转向器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1722",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "奥迪100",
+      "canonicalJson": "{\"applicability\":\"奥迪100\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1722\",\"kind\":\"Component\",\"label\":\"奥迪100型轿车转向传动机构\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "奥迪100型轿车转向传动机构"
     },
     {
       "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k18",
@@ -45337,6 +45557,1608 @@
       "value": "图10-5"
     },
     {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0001",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0001\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"转向器是转向系中的减速传动装置，作用是把驾驶人施加在转向盘上的力矩放大、同时降低转速，再传递给转向传动机构。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1701\",\"unknowns\":\"\",\"value\":\"放大力矩并减低转速后传给转向传动机构\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "转向器是转向系中的减速传动装置，作用是把驾驶人施加在转向盘上的力矩放大、同时降低转速，再传递给转向传动机构。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1701",
+      "unknowns": "",
+      "value": "放大力矩并减低转速后传给转向传动机构"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0002",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0002\",\"object_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1702\",\"predicate\":\"has_type\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"齿轮齿条式是常见转向器两大类之一。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1701\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1702",
+      "predicate": "has_type",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "齿轮齿条式是常见转向器两大类之一。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1701",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0003",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0003\",\"object_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1703\",\"predicate\":\"has_type\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"循环球式是与齿轮齿条式并列的另一类常见转向器。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1701\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1703",
+      "predicate": "has_type",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "循环球式是与齿轮齿条式并列的另一类常见转向器。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1701",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0004",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e2\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0004\",\"object_id\":null,\"predicate\":\"has_type\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"齿轮齿条式转向器按输出端形式分为两种：两端输出式与中间（或单端）输出式。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1702\",\"unknowns\":\"\",\"value\":\"两端输出式和中间（或单端）输出式\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_type",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "齿轮齿条式转向器按输出端形式分为两种：两端输出式与中间（或单端）输出式。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1702",
+      "unknowns": "",
+      "value": "两端输出式和中间（或单端）输出式"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0005",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 捷达\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e2\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0005\",\"object_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1721\",\"predicate\":\"applied_in\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"捷达轿车机械转向器的基本结构形式就是两端输出的齿轮齿条式转向器（图10-6）。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1702\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 捷达"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1721",
+      "predicate": "applied_in",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "捷达轿车机械转向器的基本结构形式就是两端输出的齿轮齿条式转向器（图10-6）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1702",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0006",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e3\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0006\",\"object_id\":null,\"predicate\":\"has_figure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图10-6为齿轮齿条式转向器结构图，图注按编号列出13个零件：转向横拉杆、防尘套、球头座、转向齿条、转向器壳体、滚针轴承、深沟球轴承、转向齿轮轴、万向节叉、压块、锁紧螺母、压紧弹簧、调整螺母。图面未目检。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1702\",\"unknowns\":\"图面未目检，仅登记图题与图注。\",\"value\":\"图10-6\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_figure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图10-6为齿轮齿条式转向器结构图，图注按编号列出13个零件：转向横拉杆、防尘套、球头座、转向齿条、转向器壳体、滚针轴承、深沟球轴承、转向齿轮轴、万向节叉、压块、锁紧螺母、压紧弹簧、调整螺母。图面未目检。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1702",
+      "unknowns": "图面未目检，仅登记图题与图注。",
+      "value": "图10-6"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0007",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e4\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0007\",\"object_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1717\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"传动副的主动件是转向齿轮轴，它通过轴承安装在转向器壳体中，上端经花键与万向节叉及转向轴连接。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1702\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e4"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1717",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "传动副的主动件是转向齿轮轴，它通过轴承安装在转向器壳体中，上端经花键与万向节叉及转向轴连接。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1702",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0008",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e4\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0008\",\"object_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1716\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"与转向齿轮啮合的转向齿条水平布置，是从动件，其两端通过球头座与转向横拉杆相连。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1702\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e4"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1716",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "与转向齿轮啮合的转向齿条水平布置，是从动件，其两端通过球头座与转向横拉杆相连。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1702",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0009",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e4\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0009\",\"object_id\":null,\"predicate\":\"has_structure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"压紧弹簧通过压块把齿条压靠在齿轮上，保证二者无间隙啮合；弹簧的预紧力可用调整螺母调整。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1702\",\"unknowns\":\"\",\"value\":\"弹簧经压块压紧齿条实现无间隙啮合\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_structure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "压紧弹簧通过压块把齿条压靠在齿轮上，保证二者无间隙啮合；弹簧的预紧力可用调整螺母调整。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1702",
+      "unknowns": "",
+      "value": "弹簧经压块压紧齿条实现无间隙啮合"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0010",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e4\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0010\",\"object_id\":null,\"predicate\":\"has_working_principle\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"转动转向盘时转向齿轮轴随之转动，与其啮合的转向齿条沿轴向移动；左右横拉杆因此推拉转向节向左或向右偏摆，转向车轮偏转相应角度，汽车随即完成转向。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1702\",\"unknowns\":\"\",\"value\":\"齿轮轴转动使齿条轴向移动，横拉杆带转向节偏转\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_working_principle",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "转动转向盘时转向齿轮轴随之转动，与其啮合的转向齿条沿轴向移动；左右横拉杆因此推拉转向节向左或向右偏摆，转向车轮偏转相应角度，汽车随即完成转向。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1702",
+      "unknowns": "",
+      "value": "齿轮轴转动使齿条轴向移动，横拉杆带转向节偏转"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0011",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e5\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0011\",\"object_id\":null,\"predicate\":\"has_variant\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"中间输出的齿轮齿条式转向器在结构原理上与两端输出式基本相同，差别在于它在转向齿条的中部用螺栓与左、右转向横拉杆相连。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1702\",\"unknowns\":\"\",\"value\":\"中间（或单端）输出式\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e5"
+      ],
+      "measurement": null,
+      "predicate": "has_variant",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "中间输出的齿轮齿条式转向器在结构原理上与两端输出式基本相同，差别在于它在转向齿条的中部用螺栓与左、右转向横拉杆相连。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1702",
+      "unknowns": "",
+      "value": "中间（或单端）输出式"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0012",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"多\",\"用\",\"于\",\"前\",\"轮\",\"为\",\"独\",\"立\",\"悬\",\"架\",\"的\",\"轿\",\"车\",\"和\",\"微\",\"型\",\"及\",\"轻\",\"型\",\"货\",\"车\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e5\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0012\",\"object_id\":null,\"predicate\":\"has_advantage\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"采用齿轮齿条式转向器可简化转向传动机构（转向摇臂、转向直拉杆等均可省去）；齿轮与齿条保持无间隙啮合、无需调整，逆传动效率也比较高，所以前轮采用独立悬架的轿车以及微型、轻型货车大多使用它。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1702\",\"unknowns\":\"\",\"value\":\"传动机构简化、无间隙啮合免调整、逆传动效率较高\"}",
+      "conditions": [
+        "多",
+        "用",
+        "于",
+        "前",
+        "轮",
+        "为",
+        "独",
+        "立",
+        "悬",
+        "架",
+        "的",
+        "轿",
+        "车",
+        "和",
+        "微",
+        "型",
+        "及",
+        "轻",
+        "型",
+        "货",
+        "车",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e5"
+      ],
+      "measurement": null,
+      "predicate": "has_advantage",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "采用齿轮齿条式转向器可简化转向传动机构（转向摇臂、转向直拉杆等均可省去）；齿轮与齿条保持无间隙啮合、无需调整，逆传动效率也比较高，所以前轮采用独立悬架的轿车以及微型、轻型货车大多使用它。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1702",
+      "unknowns": "",
+      "value": "传动机构简化、无间隙啮合免调整、逆传动效率较高"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0013",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e6\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0013\",\"object_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1704\",\"predicate\":\"has_type\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"循环球-齿条齿扇式是循环球式转向器的一种，应用较广。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1703\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e6"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1704",
+      "predicate": "has_type",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "循环球-齿条齿扇式是循环球式转向器的一种，应用较广。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1703",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0014",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e6\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0014\",\"object_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1705\",\"predicate\":\"has_type\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"循环球-滑块曲柄销式是循环球式转向器的另一种。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1703\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e6"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1705",
+      "predicate": "has_type",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "循环球-滑块曲柄销式是循环球式转向器的另一种。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1703",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0015",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e6\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0015\",\"object_id\":null,\"predicate\":\"has_structure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"循环球-齿条齿扇式转向器设有两级传动副：第一级是螺杆螺母传动副，第二级是齿条齿扇传动副。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1704\",\"unknowns\":\"\",\"value\":\"两级传动副：螺杆螺母传动副+齿条齿扇传动副\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e6"
+      ],
+      "measurement": null,
+      "predicate": "has_structure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "循环球-齿条齿扇式转向器设有两级传动副：第一级是螺杆螺母传动副，第二级是齿条齿扇传动副。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1704",
+      "unknowns": "",
+      "value": "两级传动副：螺杆螺母传动副+齿条齿扇传动副"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0016",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0016\",\"object_id\":null,\"predicate\":\"has_structure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"循环球-齿条齿扇式转向器中，转向螺杆的轴颈支承在两个推力球轴承上，轴承紧度可用调整垫片（图10-7中2号和6号件）调整。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1714\",\"unknowns\":\"\",\"value\":\"轴颈支承在两个推力球轴承上，紧度用垫片2、6调整\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_structure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "循环球-齿条齿扇式转向器中，转向螺杆的轴颈支承在两个推力球轴承上，轴承紧度可用调整垫片（图10-7中2号和6号件）调整。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1714",
+      "unknowns": "",
+      "value": "轴颈支承在两个推力球轴承上，紧度用垫片2、6调整"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0017",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0017\",\"object_id\":null,\"predicate\":\"has_structure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"转向螺母的下平面加工成齿条，与齿扇部分啮合，因此它既是第一级传动副的从动件，又是第二级齿条齿扇传动副的主动件；用转向盘和转向轴转动转向螺杆时，螺母本身不能转动、只作轴向移动，从而驱使齿扇及摇臂轴转动。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1715\",\"unknowns\":\"\",\"value\":\"下平面加工成齿条与齿扇啮合；第一级从动件兼第二级主动件\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_structure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "转向螺母的下平面加工成齿条，与齿扇部分啮合，因此它既是第一级传动副的从动件，又是第二级齿条齿扇传动副的主动件；用转向盘和转向轴转动转向螺杆时，螺母本身不能转动、只作轴向移动，从而驱使齿扇及摇臂轴转动。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1715",
+      "unknowns": "",
+      "value": "下平面加工成齿条与齿扇啮合；第一级从动件兼第二级主动件"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0018",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e2\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0018\",\"object_id\":null,\"predicate\":\"has_figure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图10-7为循环球-齿条齿扇式转向器的整体结构，图注按编号列出10个零件：下盖、垫片（2号与6号两件）、外壳、转向螺杆、螺塞、上盖、导管、螺母、转向摇臂。图面未目检。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1704\",\"unknowns\":\"图面未目检，仅登记图题与图注。\",\"value\":\"图10-7\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_figure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图10-7为循环球-齿条齿扇式转向器的整体结构，图注按编号列出10个零件：下盖、垫片（2号与6号两件）、外壳、转向螺杆、螺塞、上盖、导管、螺母、转向摇臂。图面未目检。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1704",
+      "unknowns": "图面未目检，仅登记图题与图注。",
+      "value": "图10-7"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0019",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e3\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0019\",\"object_id\":null,\"predicate\":\"has_structure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"为减少转向螺杆与转向螺母之间的摩擦，二者的螺纹不直接接触，中间装有许多钢球以实现滚动摩擦；螺母内径大于螺杆外径，所以能松套在螺杆上。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1704\",\"unknowns\":\"\",\"value\":\"螺纹间装钢球实现滚动摩擦，螺母松套在螺杆上\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_structure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "为减少转向螺杆与转向螺母之间的摩擦，二者的螺纹不直接接触，中间装有许多钢球以实现滚动摩擦；螺母内径大于螺杆外径，所以能松套在螺杆上。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1704",
+      "unknowns": "",
+      "value": "螺纹间装钢球实现滚动摩擦，螺母松套在螺杆上"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0020",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e3\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0020\",\"object_id\":null,\"predicate\":\"has_structure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"转向螺母外装设两根钢球导管，各导管两端分别插进螺母侧面的一对通孔，管内充满钢球；这两根导管连同螺母内部的螺旋管状通道，构成两条互相独立、各自封闭的钢球流道。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1704\",\"unknowns\":\"\",\"value\":\"两根钢球导管与螺母内螺旋通道组成两条独立封闭流道\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_structure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "转向螺母外装设两根钢球导管，各导管两端分别插进螺母侧面的一对通孔，管内充满钢球；这两根导管连同螺母内部的螺旋管状通道，构成两条互相独立、各自封闭的钢球流道。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1704",
+      "unknowns": "",
+      "value": "两根钢球导管与螺母内螺旋通道组成两条独立封闭流道"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0021",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e4\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0021\",\"object_id\":null,\"predicate\":\"has_working_principle\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"转向螺杆转动时通过钢球把力传给转向螺母，螺母即沿轴向移动；同时在螺杆、螺母与钢球之间的摩擦力偶作用下，所有钢球在螺旋管状通道内滚动，形成球流。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1704\",\"unknowns\":\"\",\"value\":\"钢球传力使螺母轴向移动，摩擦力偶使钢球滚动形成球流\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_working_principle",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "转向螺杆转动时通过钢球把力传给转向螺母，螺母即沿轴向移动；同时在螺杆、螺母与钢球之间的摩擦力偶作用下，所有钢球在螺旋管状通道内滚动，形成球流。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1704",
+      "unknowns": "",
+      "value": "钢球传力使螺母轴向移动，摩擦力偶使钢球滚动形成球流"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0022",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e4\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0022\",\"object_id\":null,\"predicate\":\"has_performance\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"循环球式转向器的正传动效率很高，最高可达90%～95%，所以操纵轻便、使用寿命长；但它的逆效率同样很高，容易把路面冲击力传到转向盘。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1704\",\"unknowns\":\"\",\"value\":\"正传动效率最高可达90%～95%，逆效率也很高\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_performance",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "循环球式转向器的正传动效率很高，最高可达90%～95%，所以操纵轻便、使用寿命长；但它的逆效率同样很高，容易把路面冲击力传到转向盘。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1704",
+      "unknowns": "",
+      "value": "正传动效率最高可达90%～95%，逆效率也很高"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0023",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"较\",\"轻\",\"型\",\"的\",\"、\",\"前\",\"轴\",\"轴\",\"载\",\"质\",\"量\",\"不\",\"大\",\"且\",\"经\",\"常\",\"在\",\"好\",\"路\",\"上\",\"行\",\"驶\",\"的\",\"汽\",\"车\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e4\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0023\",\"object_id\":null,\"predicate\":\"has_application\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"对较轻型的、前轴轴载质量不大且经常在好路上行驶的汽车而言，逆效率高的缺点影响不大，因此循环球式转向器广泛应用于各类各级汽车。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1704\",\"unknowns\":\"\",\"value\":\"广泛应用于各类各级汽车\"}",
+      "conditions": [
+        "较",
+        "轻",
+        "型",
+        "的",
+        "、",
+        "前",
+        "轴",
+        "轴",
+        "载",
+        "质",
+        "量",
+        "不",
+        "大",
+        "且",
+        "经",
+        "常",
+        "在",
+        "好",
+        "路",
+        "上",
+        "行",
+        "驶",
+        "的",
+        "汽",
+        "车",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_application",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "对较轻型的、前轴轴载质量不大且经常在好路上行驶的汽车而言，逆效率高的缺点影响不大，因此循环球式转向器广泛应用于各类各级汽车。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1704",
+      "unknowns": "",
+      "value": "广泛应用于各类各级汽车"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0024",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e5\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0024\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"转向传动机构的作用是把转向器输出的力和运动传递到转向桥两侧的转向节，让两侧转向轮发生偏转，同时令两轮的偏转角保持一定关系，尽量减小汽车转向过程中车轮相对地面的滑动。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1706\",\"unknowns\":\"\",\"value\":\"把转向器输出的力和运动传到两侧转向节\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e5"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "转向传动机构的作用是把转向器输出的力和运动传递到转向桥两侧的转向节，让两侧转向轮发生偏转，同时令两轮的偏转角保持一定关系，尽量减小汽车转向过程中车轮相对地面的滑动。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1706",
+      "unknowns": "",
+      "value": "把转向器输出的力和运动传到两侧转向节"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0025",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e5\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0025\",\"object_id\":null,\"predicate\":\"has_feature\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"转向传动机构的组成与布置随转向器位置和转向轮悬架类型的不同而不同。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1706\",\"unknowns\":\"\",\"value\":\"组成和布置因转向器位置与悬架类型而异\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e5"
+      ],
+      "measurement": null,
+      "predicate": "has_feature",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "转向传动机构的组成与布置随转向器位置和转向轮悬架类型的不同而不同。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1706",
+      "unknowns": "",
+      "value": "组成和布置因转向器位置与悬架类型而异"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0026",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"与\",\"非\",\"独\",\"立\",\"悬\",\"架\",\"配\",\"用\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e6\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0026\",\"object_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1718\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"与非独立悬架配用的转向传动机构包括转向摇臂（图10-8中2号件）。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1706\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "与",
+        "非",
+        "独",
+        "立",
+        "悬",
+        "架",
+        "配",
+        "用",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e6"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1718",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "与非独立悬架配用的转向传动机构包括转向摇臂（图10-8中2号件）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1706",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0027",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"与\",\"非\",\"独\",\"立\",\"悬\",\"架\",\"配\",\"用\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e6\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0027\",\"object_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1719\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"与非独立悬架配用的转向传动机构包括转向直拉杆（图10-8中3号件）。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1706\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "与",
+        "非",
+        "独",
+        "立",
+        "悬",
+        "架",
+        "配",
+        "用",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e6"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1719",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "与非独立悬架配用的转向传动机构包括转向直拉杆（图10-8中3号件）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1706",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0028",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"与\",\"非\",\"独\",\"立\",\"悬\",\"架\",\"配\",\"用\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e6\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0028\",\"object_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1720\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"与非独立悬架配用的转向传动机构包括转向节臂（图10-8中4号件）。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1706\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "与",
+        "非",
+        "独",
+        "立",
+        "悬",
+        "架",
+        "配",
+        "用",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e6"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1720",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "与非独立悬架配用的转向传动机构包括转向节臂（图10-8中4号件）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1706",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0029",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"与\",\"非\",\"独\",\"立\",\"悬\",\"架\",\"配\",\"用\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e6\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0029\",\"object_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1707\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"与非独立悬架配用的转向传动机构包括转向梯形（图10-8）。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1706\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "与",
+        "非",
+        "独",
+        "立",
+        "悬",
+        "架",
+        "配",
+        "用",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e6"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1707",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "与非独立悬架配用的转向传动机构包括转向梯形（图10-8）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1706",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0030",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"前\",\"桥\",\"仅\",\"为\",\"转\",\"向\",\"桥\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0030\",\"object_id\":null,\"predicate\":\"has_layout\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"前桥仅作转向桥时，由转向横拉杆和左、右梯形臂组成的转向梯形一般布置在前桥之后（图10-8a）。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1707\",\"unknowns\":\"\",\"value\":\"一般布置在前桥之后（图10-8a）\"}",
+      "conditions": [
+        "前",
+        "桥",
+        "仅",
+        "为",
+        "转",
+        "向",
+        "桥",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_layout",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "前桥仅作转向桥时，由转向横拉杆和左、右梯形臂组成的转向梯形一般布置在前桥之后（图10-8a）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1707",
+      "unknowns": "",
+      "value": "一般布置在前桥之后（图10-8a）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0031",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"发\",\"动\",\"机\",\"位\",\"置\",\"较\",\"低\",\"或\",\"转\",\"向\",\"桥\",\"兼\",\"充\",\"驱\",\"动\",\"桥\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0031\",\"object_id\":null,\"predicate\":\"has_layout\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"发动机位置较低或转向桥兼充驱动桥时，为避免运动干涉，转向梯形往往布置在前桥之前（图10-8b）。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1707\",\"unknowns\":\"\",\"value\":\"往往布置在前桥之前（图10-8b）\"}",
+      "conditions": [
+        "发",
+        "动",
+        "机",
+        "位",
+        "置",
+        "较",
+        "低",
+        "或",
+        "转",
+        "向",
+        "桥",
+        "兼",
+        "充",
+        "驱",
+        "动",
+        "桥",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_layout",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "发动机位置较低或转向桥兼充驱动桥时，为避免运动干涉，转向梯形往往布置在前桥之前（图10-8b）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1707",
+      "unknowns": "",
+      "value": "往往布置在前桥之前（图10-8b）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0032",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"转\",\"向\",\"摇\",\"臂\",\"在\",\"与\",\"道\",\"路\",\"平\",\"行\",\"的\",\"平\",\"面\",\"向\",\"左\",\"右\",\"摆\",\"动\",\"适用对象: 北京BJ2020N\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0032\",\"object_id\":null,\"predicate\":\"has_layout\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"若转向摇臂不在汽车纵向平面内前后摆动，而是在与道路平行的平面上向左右摆动（如北京BJ2020N型汽车），可把转向直拉杆横置，借球头销直接带动转向横拉杆，推使两侧梯形臂转动（图10-8c）。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1706\",\"unknowns\":\"\",\"value\":\"直拉杆横置，借球头销直接带动转向横拉杆（图10-8c）\"}",
+      "conditions": [
+        "转",
+        "向",
+        "摇",
+        "臂",
+        "在",
+        "与",
+        "道",
+        "路",
+        "平",
+        "行",
+        "的",
+        "平",
+        "面",
+        "向",
+        "左",
+        "右",
+        "摆",
+        "动",
+        "适用对象: 北京BJ2020N"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_layout",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "若转向摇臂不在汽车纵向平面内前后摆动，而是在与道路平行的平面上向左右摆动（如北京BJ2020N型汽车），可把转向直拉杆横置，借球头销直接带动转向横拉杆，推使两侧梯形臂转动（图10-8c）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1706",
+      "unknowns": "",
+      "value": "直拉杆横置，借球头销直接带动转向横拉杆（图10-8c）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0033",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e2\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0033\",\"object_id\":null,\"predicate\":\"has_figure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图10-8为与非独立悬架配用的转向传动机构，分a）转向梯形布置在前桥之后、b）转向梯形布置在前桥之前、c）转向直拉杆横置三种布置；图注按编号列出6个零件：转向器、转向摇臂、转向直拉杆、转向节臂、梯形臂、转向横拉杆。图面未目检。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1706\",\"unknowns\":\"图面未目检，仅登记图题与图注。\",\"value\":\"图10-8\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_figure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图10-8为与非独立悬架配用的转向传动机构，分a）转向梯形布置在前桥之后、b）转向梯形布置在前桥之前、c）转向直拉杆横置三种布置；图注按编号列出6个零件：转向器、转向摇臂、转向直拉杆、转向节臂、梯形臂、转向横拉杆。图面未目检。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1706",
+      "unknowns": "图面未目检，仅登记图题与图注。",
+      "value": "图10-8"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0034",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"采\",\"用\",\"独\",\"立\",\"悬\",\"架\",\"时\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e3\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0034\",\"object_id\":null,\"predicate\":\"has_feature\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"采用独立悬架时，每个转向轮都需相对车架作独立运动，转向桥必须是断开式的；与此相应，转向梯形也必须分成两段或三段，并由在平行于路面的平面中摆动的转向摇臂直接带动，或通过转向直拉杆带动（图10-9）。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1706\",\"unknowns\":\"\",\"value\":\"转向桥断开式，转向梯形分两段或三段\"}",
+      "conditions": [
+        "采",
+        "用",
+        "独",
+        "立",
+        "悬",
+        "架",
+        "时",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_feature",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "采用独立悬架时，每个转向轮都需相对车架作独立运动，转向桥必须是断开式的；与此相应，转向梯形也必须分成两段或三段，并由在平行于路面的平面中摆动的转向摇臂直接带动，或通过转向直拉杆带动（图10-9）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1706",
+      "unknowns": "",
+      "value": "转向桥断开式，转向梯形分两段或三段"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0035",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 奥迪100\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e4\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0035\",\"object_id\":null,\"predicate\":\"has_structure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"奥迪100型轿车的转向器安装在前围板上；左、右转向横拉杆与转向减振器的内端借支架和螺栓固定到转向器齿条上，减振器外端则固定在车身支架上（图10-10）。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1722\",\"unknowns\":\"\",\"value\":\"转向器装在前围板上，横拉杆与减振器内端固定在齿条上\"}",
+      "conditions": [
+        "适用对象: 奥迪100"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_structure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "奥迪100型轿车的转向器安装在前围板上；左、右转向横拉杆与转向减振器的内端借支架和螺栓固定到转向器齿条上，减振器外端则固定在车身支架上（图10-10）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1722",
+      "unknowns": "",
+      "value": "转向器装在前围板上，横拉杆与减振器内端固定在齿条上"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0036",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 奥迪100\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e4\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0036\",\"object_id\":null,\"predicate\":\"has_structure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"为防止运动干涉，奥迪100左、右横拉杆的外端用球头与左、右转向节臂连接在一起，转向节臂与转向节焊接成一体。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1722\",\"unknowns\":\"\",\"value\":\"横拉杆外端球头连接转向节臂，节臂与转向节焊接\"}",
+      "conditions": [
+        "适用对象: 奥迪100"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_structure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "为防止运动干涉，奥迪100左、右横拉杆的外端用球头与左、右转向节臂连接在一起，转向节臂与转向节焊接成一体。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1722",
+      "unknowns": "",
+      "value": "横拉杆外端球头连接转向节臂，节臂与转向节焊接"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0037",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e5\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0037\",\"object_id\":null,\"predicate\":\"has_figure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图10-9为与独立悬架配用的转向传动机构，图注按编号列出5个零件：主动齿轮、壳体、齿条、梯形臂、转向横拉杆。图面未目检；图注归属经PDF词坐标重建确认（与图10-10图注同页并排）。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1706\",\"unknowns\":\"图面未目检，仅登记图题与图注。\",\"value\":\"图10-9\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e5"
+      ],
+      "measurement": null,
+      "predicate": "has_figure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图10-9为与独立悬架配用的转向传动机构，图注按编号列出5个零件：主动齿轮、壳体、齿条、梯形臂、转向横拉杆。图面未目检；图注归属经PDF词坐标重建确认（与图10-10图注同页并排）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1706",
+      "unknowns": "图面未目检，仅登记图题与图注。",
+      "value": "图10-9"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0038",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 奥迪100\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e6\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0038\",\"object_id\":null,\"predicate\":\"has_figure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图10-10为奥迪100型轿车转向器及转向传动机构，图注按编号列出14个零件：右侧车轮罩、螺栓、转向减振器、支架、波纹管（内为转向齿条）、调整螺钉、法兰套管、左侧车轮罩、调整拉杆、横拉杆球头销、锁止螺母、转向齿轮、左转向横拉杆、右转向横拉杆。图面未目检。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1722\",\"unknowns\":\"图面未目检，仅登记图题与图注；'（内为转向齿条）'限定经PDF词坐标重建确认属第5项波纹管。\",\"value\":\"图10-10\"}",
+      "conditions": [
+        "适用对象: 奥迪100"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e6"
+      ],
+      "measurement": null,
+      "predicate": "has_figure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图10-10为奥迪100型轿车转向器及转向传动机构，图注按编号列出14个零件：右侧车轮罩、螺栓、转向减振器、支架、波纹管（内为转向齿条）、调整螺钉、法兰套管、左侧车轮罩、调整拉杆、横拉杆球头销、锁止螺母、转向齿轮、左转向横拉杆、右转向横拉杆。图面未目检。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1722",
+      "unknowns": "图面未目检，仅登记图题与图注；'（内为转向齿条）'限定经PDF词坐标重建确认属第5项波纹管。",
+      "value": "图10-10"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0039",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"汽\",\"车\",\"转\",\"向\",\"时\",\"适用对象: 奥迪100\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0039\",\"object_id\":null,\"predicate\":\"has_working_principle\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"汽车转向时，奥迪100的转向齿条作横向移动，左、右横拉杆一根受压、另一根受拉，跟随齿条一起运动；横拉杆再经球头铰接带动两侧的转向节臂与转向节绕主销转动，转向轮随之偏过一定角度。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1722\",\"unknowns\":\"\",\"value\":\"齿条横移使两横拉杆一压一拉，经球头带转向节绕主销偏转\"}",
+      "conditions": [
+        "汽",
+        "车",
+        "转",
+        "向",
+        "时",
+        "适用对象: 奥迪100"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_working_principle",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "汽车转向时，奥迪100的转向齿条作横向移动，左、右横拉杆一根受压、另一根受拉，跟随齿条一起运动；横拉杆再经球头铰接带动两侧的转向节臂与转向节绕主销转动，转向轮随之偏过一定角度。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1722",
+      "unknowns": "",
+      "value": "齿条横移使两横拉杆一压一拉，经球头带转向节绕主销偏转"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0040",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e2\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0040\",\"object_id\":null,\"predicate\":\"has_purpose\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"为了减轻驾驶人的疲劳程度、增加驾驶舒适性、保证行车安全，一些车型中加装了转向加力装置。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1708\",\"unknowns\":\"\",\"value\":\"减轻疲劳、增加舒适性、保证行车安全\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_purpose",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "为了减轻驾驶人的疲劳程度、增加驾驶舒适性、保证行车安全，一些车型中加装了转向加力装置。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1708",
+      "unknowns": "",
+      "value": "减轻疲劳、增加舒适性、保证行车安全"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0041",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e2\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0041\",\"object_id\":null,\"predicate\":\"has_energy\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"转向加力装置以发动机输出的动力或电力为能源；转向时只有一小部分能量来自驾驶人的体能，大部分来自发动机提供的液压能或气压能以及电动机提供的电能。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1708\",\"unknowns\":\"\",\"value\":\"发动机动力或电力为主，驾驶人体能为辅\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_energy",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "转向加力装置以发动机输出的动力或电力为能源；转向时只有一小部分能量来自驾驶人的体能，大部分来自发动机提供的液压能或气压能以及电动机提供的电能。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1708",
+      "unknowns": "",
+      "value": "发动机动力或电力为主，驾驶人体能为辅"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0042",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e3\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0042\",\"object_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1709\",\"predicate\":\"has_type\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"常见的动力转向系统包括液压动力转向系统。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1708\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1709",
+      "predicate": "has_type",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "常见的动力转向系统包括液压动力转向系统。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1708",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0043",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e3\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0043\",\"object_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1710\",\"predicate\":\"has_type\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"电动转向系统是与液压动力转向系统并列的另一类常见动力转向系统。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1708\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1710",
+      "predicate": "has_type",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "电动转向系统是与液压动力转向系统并列的另一类常见动力转向系统。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1708",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0044",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e3\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0044\",\"object_id\":null,\"predicate\":\"has_advantage\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"液压系统的工作压力高，因此其部件尺寸小、工作时无噪声、工作滞后时间短，还能吸收来自不平路面的冲击，所以液压动力转向装置在各类车上得到广泛应用。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1709\",\"unknowns\":\"\",\"value\":\"部件尺寸小、无噪声、滞后时间短、能吸收路面冲击\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_advantage",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "液压系统的工作压力高，因此其部件尺寸小、工作时无噪声、工作滞后时间短，还能吸收来自不平路面的冲击，所以液压动力转向装置在各类车上得到广泛应用。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1709",
+      "unknowns": "",
+      "value": "部件尺寸小、无噪声、滞后时间短、能吸收路面冲击"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0045",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e4\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0045\",\"object_id\":null,\"predicate\":\"has_figure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图10-11为与齿轮齿条式转向器配用的动力转向系，图注按编号列出6个零件：车速表、电控装置、储油罐、转向泵、齿轮齿条式转向器、传感器。图面未目检。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1709\",\"unknowns\":\"图面未目检，仅登记图题与图注。\",\"value\":\"图10-11\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_figure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图10-11为与齿轮齿条式转向器配用的动力转向系，图注按编号列出6个零件：车速表、电控装置、储油罐、转向泵、齿轮齿条式转向器、传感器。图面未目检。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1709",
+      "unknowns": "图面未目检，仅登记图题与图注。",
+      "value": "图10-11"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0046",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e5\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0046\",\"object_id\":null,\"predicate\":\"has_type\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"液压动力转向装置根据油液的工作情况可分为常压式与常流式两种。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1709\",\"unknowns\":\"\",\"value\":\"常压式与常流式\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e5"
+      ],
+      "measurement": null,
+      "predicate": "has_type",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "液压动力转向装置根据油液的工作情况可分为常压式与常流式两种。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1709",
+      "unknowns": "",
+      "value": "常压式与常流式"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0047",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e5\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0047\",\"object_id\":null,\"predicate\":\"has_type\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"液压动力转向装置根据转向加力装置的结构可分为整体式和半整体式两种。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1709\",\"unknowns\":\"\",\"value\":\"整体式和半整体式\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e5"
+      ],
+      "measurement": null,
+      "predicate": "has_type",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "液压动力转向装置根据转向加力装置的结构可分为整体式和半整体式两种。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1709",
+      "unknowns": "",
+      "value": "整体式和半整体式"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0048",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e6\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0048\",\"object_id\":null,\"predicate\":\"has_advantage\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"常压式动力转向系的长处在于：系统借助储能器储存液压能，因此可以配用流量较小的转向泵；即使转向泵停止运转，系统仍能维持一定的动力转向能力。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1711\",\"unknowns\":\"\",\"value\":\"储能器蓄能，可用小流量泵，泵不运转仍保有一定转向能力\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e6"
+      ],
+      "measurement": null,
+      "predicate": "has_advantage",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "常压式动力转向系的长处在于：系统借助储能器储存液压能，因此可以配用流量较小的转向泵；即使转向泵停止运转，系统仍能维持一定的动力转向能力。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1711",
+      "unknowns": "",
+      "value": "储能器蓄能，可用小流量泵，泵不运转仍保有一定转向能力"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0049",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0049\",\"object_id\":null,\"predicate\":\"has_disadvantage\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"常压式系统工作压力高、容易泄漏，发动机功率消耗也较大，因此目前只有少数重型汽车采用这种动力转向系统。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1711\",\"unknowns\":\"\",\"value\":\"工作压力高、易泄漏、发动机功率消耗较大\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_disadvantage",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "常压式系统工作压力高、容易泄漏，发动机功率消耗也较大，因此目前只有少数重型汽车采用这种动力转向系统。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1711",
+      "unknowns": "",
+      "value": "工作压力高、易泄漏、发动机功率消耗较大"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0050",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0050\",\"object_id\":null,\"predicate\":\"has_working_principle\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"常压式系统（图10-12）图示位置为转向控制阀关闭、汽车直线行驶的状态：转向泵输出的压力油注入储能器，待储能器压力升至规定值，转向泵便自动卸荷空转；汽车转向时，机械转向器带着转向控制阀转入开启位置，储能器内的压力油随即流入转向动力缸，产生推力帮助转向。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1711\",\"unknowns\":\"\",\"value\":\"直线行驶时泵向储能器充油并自动卸荷，转向时压力油入动力缸助转向\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_working_principle",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "常压式系统（图10-12）图示位置为转向控制阀关闭、汽车直线行驶的状态：转向泵输出的压力油注入储能器，待储能器压力升至规定值，转向泵便自动卸荷空转；汽车转向时，机械转向器带着转向控制阀转入开启位置，储能器内的压力油随即流入转向动力缸，产生推力帮助转向。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1711",
+      "unknowns": "",
+      "value": "直线行驶时泵向储能器充油并自动卸荷，转向时压力油入动力缸助转向"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0051",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e2\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0051\",\"object_id\":null,\"predicate\":\"has_figure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图10-12为常压式液压动力转向系，图注按编号列出6个零件：转向液罐、储能器、转向泵、转向动力缸、转向控制阀、机械转向器。图面未目检。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1711\",\"unknowns\":\"图面未目检，仅登记图题与图注。\",\"value\":\"图10-12\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_figure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图10-12为常压式液压动力转向系，图注按编号列出6个零件：转向液罐、储能器、转向泵、转向动力缸、转向控制阀、机械转向器。图面未目检。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1711",
+      "unknowns": "图面未目检，仅登记图题与图注。",
+      "value": "图10-12"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0052",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e3\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0052\",\"object_id\":null,\"predicate\":\"has_advantage\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"常流式液压动力转向系的结构简单，转向泵使用寿命长，泄漏与功率消耗都比较少，因而在各种汽车上得到广泛应用。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1712\",\"unknowns\":\"\",\"value\":\"结构简单、泵寿命长、泄漏较少、耗功率较少\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_advantage",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "常流式液压动力转向系的结构简单，转向泵使用寿命长，泄漏与功率消耗都比较少，因而在各种汽车上得到广泛应用。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1712",
+      "unknowns": "",
+      "value": "结构简单、泵寿命长、泄漏较少、耗功率较少"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0053",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e4\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0053\",\"object_id\":null,\"predicate\":\"has_figure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图10-13为常流式液压动力转向系，图注按编号列出8个零件：转向油罐、转向泵、安全阀、流量控制阀、单向阀、转向控制阀、机械转向器、转向动力缸。图面未目检。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1712\",\"unknowns\":\"图面未目检，仅登记图题与图注。\",\"value\":\"图10-13\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_figure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图10-13为常流式液压动力转向系，图注按编号列出8个零件：转向油罐、转向泵、安全阀、流量控制阀、单向阀、转向控制阀、机械转向器、转向动力缸。图面未目检。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1712",
+      "unknowns": "图面未目检，仅登记图题与图注。",
+      "value": "图10-13"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0054",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"汽\",\"车\",\"直\",\"线\",\"行\",\"驶\",\"时\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e5\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0054\",\"object_id\":null,\"predicate\":\"has_working_principle\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"汽车直线行驶时，转向控制阀处于图示位置，转向动力缸活塞两侧都与低压油路及转向油罐相通、压力相等，动力缸不动作，转向泵空转，油液处于低压流动状态。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1712\",\"unknowns\":\"\",\"value\":\"直线行驶时活塞两侧等压、动力缸不动、泵空转\"}",
+      "conditions": [
+        "汽",
+        "车",
+        "直",
+        "线",
+        "行",
+        "驶",
+        "时",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e5"
+      ],
+      "measurement": null,
+      "predicate": "has_working_principle",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "汽车直线行驶时，转向控制阀处于图示位置，转向动力缸活塞两侧都与低压油路及转向油罐相通、压力相等，动力缸不动作，转向泵空转，油液处于低压流动状态。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1712",
+      "unknowns": "",
+      "value": "直线行驶时活塞两侧等压、动力缸不动、泵空转"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0055",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"驾\",\"驶\",\"人\",\"转\",\"动\",\"转\",\"向\",\"盘\",\"时\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e5\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0055\",\"object_id\":null,\"predicate\":\"has_working_principle\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"驾驶人转动转向盘时，通过机械转向器使流量控制阀处于某一工作位置，转向动力缸活塞一侧与回油管隔绝、与转向泵相通而压力升高（地面转向阻力经转向传动机构传到动力缸的推杆和活塞上，形成较大的转向泵输出阻力），另一侧仍与回油管路相通、压力较低，活塞于是移动产生推力；转向盘停止转动后，转向控制阀回到中立位置，动力缸停止工作。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1712\",\"unknowns\":\"\",\"value\":\"转向时活塞一侧升压产生推力，停转后控制阀回中立\"}",
+      "conditions": [
+        "驾",
+        "驶",
+        "人",
+        "转",
+        "动",
+        "转",
+        "向",
+        "盘",
+        "时",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e5"
+      ],
+      "measurement": null,
+      "predicate": "has_working_principle",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "驾驶人转动转向盘时，通过机械转向器使流量控制阀处于某一工作位置，转向动力缸活塞一侧与回油管隔绝、与转向泵相通而压力升高（地面转向阻力经转向传动机构传到动力缸的推杆和活塞上，形成较大的转向泵输出阻力），另一侧仍与回油管路相通、压力较低，活塞于是移动产生推力；转向盘停止转动后，转向控制阀回到中立位置，动力缸停止工作。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1712",
+      "unknowns": "",
+      "value": "转向时活塞一侧升压产生推力，停转后控制阀回中立"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0056",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e5\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0056\",\"object_id\":null,\"predicate\":\"has_name_origin\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"这种系统中，无论汽车是否正在转向，管路里的油液始终处于流动状态且压力不高，只有转向瞬间才出现高压，常流式由此得名。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1712\",\"unknowns\":\"\",\"value\":\"油液始终低压流动，仅转向时产生瞬时高压\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e5"
+      ],
+      "measurement": null,
+      "predicate": "has_name_origin",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "这种系统中，无论汽车是否正在转向，管路里的油液始终处于流动状态且压力不高，只有转向瞬间才出现高压，常流式由此得名。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1712",
+      "unknowns": "",
+      "value": "油液始终低压流动，仅转向时产生瞬时高压"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0057",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e6\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0057\",\"object_id\":null,\"predicate\":\"has_type\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"按机械转向器、转向控制阀和转向动力缸三者的组合方式与相对位置，常流式液压动力转向系统可分成整体式、半整体式和转向加力器三类。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1712\",\"unknowns\":\"\",\"value\":\"整体式、半整体式、转向加力器三种\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e6"
+      ],
+      "measurement": null,
+      "predicate": "has_type",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "按机械转向器、转向控制阀和转向动力缸三者的组合方式与相对位置，常流式液压动力转向系统可分成整体式、半整体式和转向加力器三类。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1712",
+      "unknowns": "",
+      "value": "整体式、半整体式、转向加力器三种"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0058",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e7\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0058\",\"object_id\":null,\"predicate\":\"has_definition\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"整体式是目前大多数车型采用的动力转向形式：它把动力缸、控制阀与机械转向器三件组装进同一壳体，形成的三合一总成叫做整体式动力转向器。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1713\",\"unknowns\":\"\",\"value\":\"动力缸、控制阀、机械转向器三合一装于一个壳体\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e7"
+      ],
+      "measurement": null,
+      "predicate": "has_definition",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "整体式是目前大多数车型采用的动力转向形式：它把动力缸、控制阀与机械转向器三件组装进同一壳体，形成的三合一总成叫做整体式动力转向器。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1713",
+      "unknowns": "",
+      "value": "动力缸、控制阀、机械转向器三合一装于一个壳体"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0059",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e7\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0059\",\"object_id\":null,\"predicate\":\"has_structure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"轿车常用的齿轮齿条式整体动力转向器（图10-14，工作原理见图10-15）把活塞直接做在转向齿条上：齿条壳体充当动力缸，动力缸活塞即齿条的一部分；活塞两侧的齿条套管加以密封，形成两个油液腔并接通左、右转向回路；控制阀则装在转向齿轮壳体之内。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1713\",\"unknowns\":\"\",\"value\":\"活塞装在转向齿条上，两侧套管密封形成两个油液腔\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e7"
+      ],
+      "measurement": null,
+      "predicate": "has_structure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "轿车常用的齿轮齿条式整体动力转向器（图10-14，工作原理见图10-15）把活塞直接做在转向齿条上：齿条壳体充当动力缸，动力缸活塞即齿条的一部分；活塞两侧的齿条套管加以密封，形成两个油液腔并接通左、右转向回路；控制阀则装在转向齿轮壳体之内。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1713",
+      "unknowns": "",
+      "value": "活塞装在转向齿条上，两侧套管密封形成两个油液腔"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0060",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"转\",\"动\",\"转\",\"向\",\"盘\",\"时\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e7\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0060\",\"object_id\":null,\"predicate\":\"has_working_principle\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"驾驶人转动转向盘时，旋转阀随之改变油液流量，使转向齿条两端出现压力差，齿条于是朝压力较低的一侧移动。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1713\",\"unknowns\":\"\",\"value\":\"旋转阀改变油液流量，齿条两端形成压力差而移动\"}",
+      "conditions": [
+        "转",
+        "动",
+        "转",
+        "向",
+        "盘",
+        "时",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e7"
+      ],
+      "measurement": null,
+      "predicate": "has_working_principle",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "驾驶人转动转向盘时，旋转阀随之改变油液流量，使转向齿条两端出现压力差，齿条于是朝压力较低的一侧移动。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1713",
+      "unknowns": "",
+      "value": "旋转阀改变油液流量，齿条两端形成压力差而移动"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0061",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p239:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0061\",\"object_id\":null,\"predicate\":\"has_working_principle\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"在整体式动力转向系中，齿条相当于动力缸的推杆，以此减轻驾驶人加在转向盘上的力。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1713\",\"unknowns\":\"\",\"value\":\"齿条相当于动力缸的推杆\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p239:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_working_principle",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "在整体式动力转向系中，齿条相当于动力缸的推杆，以此减轻驾驶人加在转向盘上的力。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1713",
+      "unknowns": "",
+      "value": "齿条相当于动力缸的推杆"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0062",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p239:e2\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0062\",\"object_id\":null,\"predicate\":\"has_figure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图10-14为整体式动力转向系，图注按编号列出13个零件：横拉杆、左转进油管、右转进油管、右转进油口、转向输入轴、旋转式控制阀、出油口、进油口、左转进油口、套管、活塞、转向齿条、波纹管。图面未目检。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1713\",\"unknowns\":\"图面未目检，仅登记图题与图注。\",\"value\":\"图10-14\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p239:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_figure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图10-14为整体式动力转向系，图注按编号列出13个零件：横拉杆、左转进油管、右转进油管、右转进油口、转向输入轴、旋转式控制阀、出油口、进油口、左转进油口、套管、活塞、转向齿条、波纹管。图面未目检。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1713",
+      "unknowns": "图面未目检，仅登记图题与图注。",
+      "value": "图10-14"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0063",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p239:e3\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0063\",\"object_id\":null,\"predicate\":\"has_figure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图10-15为整体式动力转向系工作原理图。文字层只有图题、没有图注零件表，图面未目检。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1713\",\"unknowns\":\"图面未目检；文字层无图注零件表。\",\"value\":\"图10-15\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p239:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_figure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图10-15为整体式动力转向系工作原理图。文字层只有图题、没有图注零件表，图面未目检。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1713",
+      "unknowns": "图面未目检；文字层无图注零件表。",
+      "value": "图10-15"
+    },
+    {
       "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p128:e1",
       "@type": "auto:Evidence",
       "assetId": null,
@@ -51724,6 +53546,516 @@
       "pdfPageIndex": 233,
       "printedPageLabel": "227",
       "sectionId": "c09f",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c10a-234-b01",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10a-234-b01\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e1\",\"locator\":\"MD page:234 + PDF 文字层核对（reader 无图像输入）\",\"observation_summary\":\"支持转向器的减速传动装置定位、放大力矩并降速传给转向传动机构的功用，以及齿轮齿条式与循环球式两大类\",\"pdf_page_index\":234,\"printed_page_label\":\"228\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c10a\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:234 + PDF 文字层核对（reader 无图像输入）",
+      "observationSummary": "支持转向器的减速传动装置定位、放大力矩并降速传给转向传动机构的功用，以及齿轮齿条式与循环球式两大类",
+      "pdfPageIndex": 234,
+      "printedPageLabel": "228",
+      "sectionId": "c10a",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c10a-234-b02",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10a-234-b02\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e2\",\"locator\":\"MD page:234 + PDF 文字层核对（reader 无图像输入）\",\"observation_summary\":\"支持齿轮齿条式转向器分两端输出式与中间（或单端）输出式两种，及捷达轿车机械转向器采用两端输出式\",\"pdf_page_index\":234,\"printed_page_label\":\"228\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c10a\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:234 + PDF 文字层核对（reader 无图像输入）",
+      "observationSummary": "支持齿轮齿条式转向器分两端输出式与中间（或单端）输出式两种，及捷达轿车机械转向器采用两端输出式",
+      "pdfPageIndex": 234,
+      "printedPageLabel": "228",
+      "sectionId": "c10a",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e3",
+      "@type": "auto:Evidence",
+      "assetId": "c10a-234-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10a-234-1\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e3\",\"locator\":\"MD page:234 图10-6（文字层；reader 无图像输入）\",\"observation_summary\":\"登记图10-6齿轮齿条式转向器图题及13项图注零件名，图面未目检\",\"pdf_page_index\":234,\"printed_page_label\":\"228\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c10a\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:234 图10-6（文字层；reader 无图像输入）",
+      "observationSummary": "登记图10-6齿轮齿条式转向器图题及13项图注零件名，图面未目检",
+      "pdfPageIndex": 234,
+      "printedPageLabel": "228",
+      "sectionId": "c10a",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e4",
+      "@type": "auto:Evidence",
+      "assetId": "c10a-234-b04",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10a-234-b04\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e4\",\"locator\":\"MD page:234 + PDF 文字层核对（reader 无图像输入）\",\"observation_summary\":\"支持齿轮齿条式转向器主动件与齿条布置、无间隙啮合的弹簧压紧结构及转向传动工作原理\",\"pdf_page_index\":234,\"printed_page_label\":\"228\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c10a\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:234 + PDF 文字层核对（reader 无图像输入）",
+      "observationSummary": "支持齿轮齿条式转向器主动件与齿条布置、无间隙啮合的弹簧压紧结构及转向传动工作原理",
+      "pdfPageIndex": 234,
+      "printedPageLabel": "228",
+      "sectionId": "c10a",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e5",
+      "@type": "auto:Evidence",
+      "assetId": "c10a-234-b05",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10a-234-b05\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e5\",\"locator\":\"MD page:234 + PDF 文字层核对（reader 无图像输入）\",\"observation_summary\":\"支持中间输出式与两端输出式的结构差异（齿条中部螺栓连横拉杆）及齿轮齿条式简化机构、免调整、逆传动效率较高等优点与适用车型\",\"pdf_page_index\":234,\"printed_page_label\":\"228\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c10a\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:234 + PDF 文字层核对（reader 无图像输入）",
+      "observationSummary": "支持中间输出式与两端输出式的结构差异（齿条中部螺栓连横拉杆）及齿轮齿条式简化机构、免调整、逆传动效率较高等优点与适用车型",
+      "pdfPageIndex": 234,
+      "printedPageLabel": "228",
+      "sectionId": "c10a",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e6",
+      "@type": "auto:Evidence",
+      "assetId": "c10a-234-b07",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10a-234-b07\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p234:e6\",\"locator\":\"MD page:234 + PDF 文字层核对（reader 无图像输入）\",\"observation_summary\":\"支持循环球式转向器分齿条齿扇式与滑块曲柄销式两种、齿条齿扇式应用较广及其两级传动副构成\",\"pdf_page_index\":234,\"printed_page_label\":\"228\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c10a\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:234 + PDF 文字层核对（reader 无图像输入）",
+      "observationSummary": "支持循环球式转向器分齿条齿扇式与滑块曲柄销式两种、齿条齿扇式应用较广及其两级传动副构成",
+      "pdfPageIndex": 234,
+      "printedPageLabel": "228",
+      "sectionId": "c10a",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c10a-235-b01",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10a-235-b01\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e1\",\"locator\":\"MD page:235 + PDF 文字层核对（reader 无图像输入）\",\"observation_summary\":\"支持转向螺杆轴颈支承与轴承紧度调整、转向螺母齿条与齿扇啮合及其在两级传动副中的双重身份和轴向移动驱动关系\",\"pdf_page_index\":235,\"printed_page_label\":\"229\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c10a\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:235 + PDF 文字层核对（reader 无图像输入）",
+      "observationSummary": "支持转向螺杆轴颈支承与轴承紧度调整、转向螺母齿条与齿扇啮合及其在两级传动副中的双重身份和轴向移动驱动关系",
+      "pdfPageIndex": 235,
+      "printedPageLabel": "229",
+      "sectionId": "c10a",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c10a-235-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10a-235-1\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e2\",\"locator\":\"MD page:235 图10-7（文字层；reader 无图像输入）\",\"observation_summary\":\"登记图10-7循环球-齿条齿扇式转向器整体结构图题及10项图注零件名，图面未目检\",\"pdf_page_index\":235,\"printed_page_label\":\"229\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c10a\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:235 图10-7（文字层；reader 无图像输入）",
+      "observationSummary": "登记图10-7循环球-齿条齿扇式转向器整体结构图题及10项图注零件名，图面未目检",
+      "pdfPageIndex": 235,
+      "printedPageLabel": "229",
+      "sectionId": "c10a",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e3",
+      "@type": "auto:Evidence",
+      "assetId": "c10a-235-b03",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10a-235-b03\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e3\",\"locator\":\"MD page:235 + PDF 文字层核对（reader 无图像输入）\",\"observation_summary\":\"支持螺杆螺母间钢球滚动摩擦结构、螺母松套关系及两根钢球导管与螺旋管状通道组成两条独立封闭流道\",\"pdf_page_index\":235,\"printed_page_label\":\"229\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c10a\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:235 + PDF 文字层核对（reader 无图像输入）",
+      "observationSummary": "支持螺杆螺母间钢球滚动摩擦结构、螺母松套关系及两根钢球导管与螺旋管状通道组成两条独立封闭流道",
+      "pdfPageIndex": 235,
+      "printedPageLabel": "229",
+      "sectionId": "c10a",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e4",
+      "@type": "auto:Evidence",
+      "assetId": "c10a-235-b04",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10a-235-b04\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e4\",\"locator\":\"MD page:235 + PDF 文字层核对（reader 无图像输入）\",\"observation_summary\":\"支持循环球式经钢球传力与球流形成的工作原理、正传动效率90%～95%、逆效率高的缺点及其适用性结论\",\"pdf_page_index\":235,\"printed_page_label\":\"229\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c10a\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:235 + PDF 文字层核对（reader 无图像输入）",
+      "observationSummary": "支持循环球式经钢球传力与球流形成的工作原理、正传动效率90%～95%、逆效率高的缺点及其适用性结论",
+      "pdfPageIndex": 235,
+      "printedPageLabel": "229",
+      "sectionId": "c10a",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e5",
+      "@type": "auto:Evidence",
+      "assetId": "c10a-235-b05",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10a-235-b05\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e5\",\"locator\":\"MD page:235 + PDF 文字层核对（reader 无图像输入）\",\"observation_summary\":\"支持转向传动机构把力和运动传到两侧转向节、使两轮偏转角按一定关系变化以减小相对滑动的功用及其布置依据\",\"pdf_page_index\":235,\"printed_page_label\":\"229\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c10a\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:235 + PDF 文字层核对（reader 无图像输入）",
+      "observationSummary": "支持转向传动机构把力和运动传到两侧转向节、使两轮偏转角按一定关系变化以减小相对滑动的功用及其布置依据",
+      "pdfPageIndex": 235,
+      "printedPageLabel": "229",
+      "sectionId": "c10a",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e6",
+      "@type": "auto:Evidence",
+      "assetId": "c10a-235-b06",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10a-235-b06\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p235:e6\",\"locator\":\"MD page:235 + PDF 文字层核对（reader 无图像输入）\",\"observation_summary\":\"支持与非独立悬架配用的转向传动机构由转向摇臂、转向直拉杆、转向节臂和转向梯形组成\",\"pdf_page_index\":235,\"printed_page_label\":\"229\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c10a\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:235 + PDF 文字层核对（reader 无图像输入）",
+      "observationSummary": "支持与非独立悬架配用的转向传动机构由转向摇臂、转向直拉杆、转向节臂和转向梯形组成",
+      "pdfPageIndex": 235,
+      "printedPageLabel": "229",
+      "sectionId": "c10a",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c10a-236-b01",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10a-236-b01\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e1\",\"locator\":\"MD page:236 + PDF 文字层核对（reader 无图像输入）\",\"observation_summary\":\"支持转向梯形在前桥之后、之前及直拉杆横置三种布置的适用条件（含北京BJ2020N示例）\",\"pdf_page_index\":236,\"printed_page_label\":\"230\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c10a\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:236 + PDF 文字层核对（reader 无图像输入）",
+      "observationSummary": "支持转向梯形在前桥之后、之前及直拉杆横置三种布置的适用条件（含北京BJ2020N示例）",
+      "pdfPageIndex": 236,
+      "printedPageLabel": "230",
+      "sectionId": "c10a",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c10a-236-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10a-236-1\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e2\",\"locator\":\"MD page:236 图10-8（文字层；reader 无图像输入）\",\"observation_summary\":\"登记图10-8与非独立悬架配用的转向传动机构三种布置分图题及6项图注零件名，图面未目检\",\"pdf_page_index\":236,\"printed_page_label\":\"230\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c10a\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:236 图10-8（文字层；reader 无图像输入）",
+      "observationSummary": "登记图10-8与非独立悬架配用的转向传动机构三种布置分图题及6项图注零件名，图面未目检",
+      "pdfPageIndex": 236,
+      "printedPageLabel": "230",
+      "sectionId": "c10a",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e3",
+      "@type": "auto:Evidence",
+      "assetId": "c10a-236-b03",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10a-236-b03\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e3\",\"locator\":\"MD page:236 + PDF 文字层核对（reader 无图像输入）\",\"observation_summary\":\"支持与独立悬架配用时转向桥断开、转向梯形分两段或三段并由摇臂直接带动或经直拉杆带动的结构特点\",\"pdf_page_index\":236,\"printed_page_label\":\"230\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c10a\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:236 + PDF 文字层核对（reader 无图像输入）",
+      "observationSummary": "支持与独立悬架配用时转向桥断开、转向梯形分两段或三段并由摇臂直接带动或经直拉杆带动的结构特点",
+      "pdfPageIndex": 236,
+      "printedPageLabel": "230",
+      "sectionId": "c10a",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e4",
+      "@type": "auto:Evidence",
+      "assetId": "c10a-236-b04",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10a-236-b04\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e4\",\"locator\":\"MD page:236 + PDF 文字层核对（reader 无图像输入）\",\"observation_summary\":\"支持奥迪100型轿车转向器安装位置、横拉杆与转向减振器固定方式及球头连接转向节臂防干涉的结构\",\"pdf_page_index\":236,\"printed_page_label\":\"230\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c10a\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:236 + PDF 文字层核对（reader 无图像输入）",
+      "observationSummary": "支持奥迪100型轿车转向器安装位置、横拉杆与转向减振器固定方式及球头连接转向节臂防干涉的结构",
+      "pdfPageIndex": 236,
+      "printedPageLabel": "230",
+      "sectionId": "c10a",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e5",
+      "@type": "auto:Evidence",
+      "assetId": "c10a-236-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10a-236-1\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e5\",\"locator\":\"MD page:236 图10-9（文字层；reader 无图像输入；图注归属经PDF词坐标重建确认）\",\"observation_summary\":\"登记图10-9与独立悬架配用的转向传动机构图题及5项图注零件名（主动齿轮、壳体、齿条、梯形臂、转向横拉杆），图面未目检\",\"pdf_page_index\":236,\"printed_page_label\":\"230\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c10a\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:236 图10-9（文字层；reader 无图像输入；图注归属经PDF词坐标重建确认）",
+      "observationSummary": "登记图10-9与独立悬架配用的转向传动机构图题及5项图注零件名（主动齿轮、壳体、齿条、梯形臂、转向横拉杆），图面未目检",
+      "pdfPageIndex": 236,
+      "printedPageLabel": "230",
+      "sectionId": "c10a",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e6",
+      "@type": "auto:Evidence",
+      "assetId": "c10a-236-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10a-236-2\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p236:e6\",\"locator\":\"MD page:236 图10-10（文字层；reader 无图像输入；图注归属经PDF词坐标重建确认）\",\"observation_summary\":\"登记图10-10奥迪100型轿车转向器及转向传动机构图题及14项图注零件名，其中第5项波纹管带'（内为转向齿条）'限定，图面未目检\",\"pdf_page_index\":236,\"printed_page_label\":\"230\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c10a\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:236 图10-10（文字层；reader 无图像输入；图注归属经PDF词坐标重建确认）",
+      "observationSummary": "登记图10-10奥迪100型轿车转向器及转向传动机构图题及14项图注零件名，其中第5项波纹管带'（内为转向齿条）'限定，图面未目检",
+      "pdfPageIndex": 236,
+      "printedPageLabel": "230",
+      "sectionId": "c10a",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c10a-237-b01",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10a-237-b01\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e1\",\"locator\":\"MD page:237 + PDF 文字层核对（reader 无图像输入）\",\"observation_summary\":\"支持奥迪100转向时齿条横移、两横拉杆一压一拉、经球头铰接带转向节臂及转向节绕主销转动使车轮偏转的工作原理\",\"pdf_page_index\":237,\"printed_page_label\":\"231\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c10a\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:237 + PDF 文字层核对（reader 无图像输入）",
+      "observationSummary": "支持奥迪100转向时齿条横移、两横拉杆一压一拉、经球头铰接带转向节臂及转向节绕主销转动使车轮偏转的工作原理",
+      "pdfPageIndex": 237,
+      "printedPageLabel": "231",
+      "sectionId": "c10a",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c10a-237-b02",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10a-237-b02\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e2\",\"locator\":\"MD page:237 + PDF 文字层核对（reader 无图像输入）\",\"observation_summary\":\"支持动力转向系为减轻疲劳、增加舒适性、保证行车安全而设，及转向加力装置能源构成（液压能、气压能、电能为主，驾驶人体能为辅）\",\"pdf_page_index\":237,\"printed_page_label\":\"231\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c10a\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:237 + PDF 文字层核对（reader 无图像输入）",
+      "observationSummary": "支持动力转向系为减轻疲劳、增加舒适性、保证行车安全而设，及转向加力装置能源构成（液压能、气压能、电能为主，驾驶人体能为辅）",
+      "pdfPageIndex": 237,
+      "printedPageLabel": "231",
+      "sectionId": "c10a",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e3",
+      "@type": "auto:Evidence",
+      "assetId": "c10a-237-b03",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10a-237-b03\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e3\",\"locator\":\"MD page:237 + PDF 文字层核对（reader 无图像输入）\",\"observation_summary\":\"支持动力转向系统分液压与电动两类，及液压系统工作压力高带来的尺寸小、无噪声、滞后短、吸收冲击等优点和广泛应用\",\"pdf_page_index\":237,\"printed_page_label\":\"231\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c10a\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:237 + PDF 文字层核对（reader 无图像输入）",
+      "observationSummary": "支持动力转向系统分液压与电动两类，及液压系统工作压力高带来的尺寸小、无噪声、滞后短、吸收冲击等优点和广泛应用",
+      "pdfPageIndex": 237,
+      "printedPageLabel": "231",
+      "sectionId": "c10a",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e4",
+      "@type": "auto:Evidence",
+      "assetId": "c10a-237-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10a-237-1\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e4\",\"locator\":\"MD page:237 图10-11（文字层；reader 无图像输入）\",\"observation_summary\":\"登记图10-11与齿轮齿条式转向器配用的动力转向系图题及6项图注零件名，图面未目检\",\"pdf_page_index\":237,\"printed_page_label\":\"231\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c10a\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:237 图10-11（文字层；reader 无图像输入）",
+      "observationSummary": "登记图10-11与齿轮齿条式转向器配用的动力转向系图题及6项图注零件名，图面未目检",
+      "pdfPageIndex": 237,
+      "printedPageLabel": "231",
+      "sectionId": "c10a",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e5",
+      "@type": "auto:Evidence",
+      "assetId": "c10a-237-b05",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10a-237-b05\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e5\",\"locator\":\"MD page:237 + PDF 文字层核对（reader 无图像输入）\",\"observation_summary\":\"支持液压动力转向装置按油液工作情况分常压式与常流式、按转向加力装置结构分整体式与半整体式的分类\",\"pdf_page_index\":237,\"printed_page_label\":\"231\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c10a\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:237 + PDF 文字层核对（reader 无图像输入）",
+      "observationSummary": "支持液压动力转向装置按油液工作情况分常压式与常流式、按转向加力装置结构分整体式与半整体式的分类",
+      "pdfPageIndex": 237,
+      "printedPageLabel": "231",
+      "sectionId": "c10a",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e6",
+      "@type": "auto:Evidence",
+      "assetId": "c10a-237-b06",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10a-237-b06\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p237:e6\",\"locator\":\"MD page:237 + PDF 文字层核对（reader 无图像输入）\",\"observation_summary\":\"支持常压式动力转向系以储能器积蓄液压能、可用较小流量转向泵且泵不运转时仍保有一定转向能力的优点\",\"pdf_page_index\":237,\"printed_page_label\":\"231\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c10a\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:237 + PDF 文字层核对（reader 无图像输入）",
+      "observationSummary": "支持常压式动力转向系以储能器积蓄液压能、可用较小流量转向泵且泵不运转时仍保有一定转向能力的优点",
+      "pdfPageIndex": 237,
+      "printedPageLabel": "231",
+      "sectionId": "c10a",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c10a-238-b01",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10a-238-b01\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e1\",\"locator\":\"MD page:238 + PDF 文字层核对（reader 无图像输入）\",\"observation_summary\":\"支持常压式工作压力高、易泄漏、耗功大、少数重型车采用的缺点，及直线行驶时泵向储能器充油自动卸荷、转向时压力油入动力缸助转向的工作原理\",\"pdf_page_index\":238,\"printed_page_label\":\"232\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c10a\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:238 + PDF 文字层核对（reader 无图像输入）",
+      "observationSummary": "支持常压式工作压力高、易泄漏、耗功大、少数重型车采用的缺点，及直线行驶时泵向储能器充油自动卸荷、转向时压力油入动力缸助转向的工作原理",
+      "pdfPageIndex": 238,
+      "printedPageLabel": "232",
+      "sectionId": "c10a",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c10a-238-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10a-238-1\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e2\",\"locator\":\"MD page:238 图10-12（文字层；reader 无图像输入）\",\"observation_summary\":\"登记图10-12常压式液压动力转向系图题及6项图注零件名，图面未目检\",\"pdf_page_index\":238,\"printed_page_label\":\"232\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c10a\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:238 图10-12（文字层；reader 无图像输入）",
+      "observationSummary": "登记图10-12常压式液压动力转向系图题及6项图注零件名，图面未目检",
+      "pdfPageIndex": 238,
+      "printedPageLabel": "232",
+      "sectionId": "c10a",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e3",
+      "@type": "auto:Evidence",
+      "assetId": "c10a-238-b03",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10a-238-b03\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e3\",\"locator\":\"MD page:238 + PDF 文字层核对（reader 无图像输入）\",\"observation_summary\":\"支持常流式结构简单、转向泵寿命长、泄漏少、耗功率少并广泛应用于各种汽车的优点\",\"pdf_page_index\":238,\"printed_page_label\":\"232\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c10a\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:238 + PDF 文字层核对（reader 无图像输入）",
+      "observationSummary": "支持常流式结构简单、转向泵寿命长、泄漏少、耗功率少并广泛应用于各种汽车的优点",
+      "pdfPageIndex": 238,
+      "printedPageLabel": "232",
+      "sectionId": "c10a",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e4",
+      "@type": "auto:Evidence",
+      "assetId": "c10a-238-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10a-238-2\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e4\",\"locator\":\"MD page:238 图10-13（文字层；reader 无图像输入）\",\"observation_summary\":\"登记图10-13常流式液压动力转向系图题及8项图注零件名，图面未目检\",\"pdf_page_index\":238,\"printed_page_label\":\"232\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c10a\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:238 图10-13（文字层；reader 无图像输入）",
+      "observationSummary": "登记图10-13常流式液压动力转向系图题及8项图注零件名，图面未目检",
+      "pdfPageIndex": 238,
+      "printedPageLabel": "232",
+      "sectionId": "c10a",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e5",
+      "@type": "auto:Evidence",
+      "assetId": "c10a-238-b05",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10a-238-b05\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e5\",\"locator\":\"MD page:238 + PDF 文字层核对（reader 无图像输入）\",\"observation_summary\":\"支持常流式直线行驶时活塞两侧等压、转向时一侧升压产生推力、停转回中立的工作原理及常流式名称由来\",\"pdf_page_index\":238,\"printed_page_label\":\"232\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c10a\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:238 + PDF 文字层核对（reader 无图像输入）",
+      "observationSummary": "支持常流式直线行驶时活塞两侧等压、转向时一侧升压产生推力、停转回中立的工作原理及常流式名称由来",
+      "pdfPageIndex": 238,
+      "printedPageLabel": "232",
+      "sectionId": "c10a",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e6",
+      "@type": "auto:Evidence",
+      "assetId": "c10a-238-b06",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10a-238-b06\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e6\",\"locator\":\"MD page:238 + PDF 文字层核对（reader 无图像输入）\",\"observation_summary\":\"支持常流式按机械转向器、转向控制阀、转向动力缸三者组合及相对位置分整体式、半整体式、转向加力器三种\",\"pdf_page_index\":238,\"printed_page_label\":\"232\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c10a\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:238 + PDF 文字层核对（reader 无图像输入）",
+      "observationSummary": "支持常流式按机械转向器、转向控制阀、转向动力缸三者组合及相对位置分整体式、半整体式、转向加力器三种",
+      "pdfPageIndex": 238,
+      "printedPageLabel": "232",
+      "sectionId": "c10a",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e7",
+      "@type": "auto:Evidence",
+      "assetId": "c10a-238-b07",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10a-238-b07\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p238:e7\",\"locator\":\"MD page:238 + PDF 文字层核对（reader 无图像输入）\",\"observation_summary\":\"支持整体式动力转向器三合一结构定义、齿轮齿条式整体动力转向器的活塞齿条一体化与两油腔布置及旋转阀形成压力差的工作原理\",\"pdf_page_index\":238,\"printed_page_label\":\"232\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c10a\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:238 + PDF 文字层核对（reader 无图像输入）",
+      "observationSummary": "支持整体式动力转向器三合一结构定义、齿轮齿条式整体动力转向器的活塞齿条一体化与两油腔布置及旋转阀形成压力差的工作原理",
+      "pdfPageIndex": 238,
+      "printedPageLabel": "232",
+      "sectionId": "c10a",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p239:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c10a-239-b01",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10a-239-b01\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p239:e1\",\"locator\":\"MD page:239 + PDF 文字层核对（reader 无图像输入）\",\"observation_summary\":\"支持整体式动力转向系中齿条相当于动力缸推杆、从而减轻驾驶人加在转向盘上之力的结论\",\"pdf_page_index\":239,\"printed_page_label\":\"233\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c10a\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:239 + PDF 文字层核对（reader 无图像输入）",
+      "observationSummary": "支持整体式动力转向系中齿条相当于动力缸推杆、从而减轻驾驶人加在转向盘上之力的结论",
+      "pdfPageIndex": 239,
+      "printedPageLabel": "233",
+      "sectionId": "c10a",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p239:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c10a-239-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10a-239-1\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p239:e2\",\"locator\":\"MD page:239 图10-14（文字层；reader 无图像输入）\",\"observation_summary\":\"登记图10-14整体式动力转向系图题及13项图注零件名，图面未目检\",\"pdf_page_index\":239,\"printed_page_label\":\"233\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c10a\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:239 图10-14（文字层；reader 无图像输入）",
+      "observationSummary": "登记图10-14整体式动力转向系图题及13项图注零件名，图面未目检",
+      "pdfPageIndex": 239,
+      "printedPageLabel": "233",
+      "sectionId": "c10a",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p239:e3",
+      "@type": "auto:Evidence",
+      "assetId": "c10a-239-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10a-239-2\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p239:e3\",\"locator\":\"MD page:239 图10-15（文字层；reader 无图像输入）\",\"observation_summary\":\"登记图10-15整体式动力转向系工作原理图题，文字层无图注零件表，图面未目检\",\"pdf_page_index\":239,\"printed_page_label\":\"233\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c10a\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:239 图10-15（文字层；reader 无图像输入）",
+      "observationSummary": "登记图10-15整体式动力转向系工作原理图题，文字层无图注零件表，图面未目检",
+      "pdfPageIndex": 239,
+      "printedPageLabel": "233",
+      "sectionId": "c10a",
       "sourceKind": "BOOK_FIGURE_DIRECT"
     },
     {
@@ -58875,6 +61207,136 @@
       "predicate": "has_part",
       "status": null,
       "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1628"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0728",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0002\",\"from_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1701\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0728\",\"predicate\":\"has_type\",\"to_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1702\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0002",
+      "from": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1701",
+      "predicate": "has_type",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1702"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0729",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0003\",\"from_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1701\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0729\",\"predicate\":\"has_type\",\"to_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1703\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0003",
+      "from": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1701",
+      "predicate": "has_type",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1703"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0730",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0005\",\"from_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1702\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0730\",\"predicate\":\"applied_in\",\"to_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1721\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0005",
+      "from": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1702",
+      "predicate": "applied_in",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1721"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0731",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0007\",\"from_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1702\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0731\",\"predicate\":\"has_part\",\"to_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1717\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0007",
+      "from": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1702",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1717"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0732",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0008\",\"from_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1702\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0732\",\"predicate\":\"has_part\",\"to_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1716\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0008",
+      "from": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1702",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1716"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0733",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0013\",\"from_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1703\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0733\",\"predicate\":\"has_type\",\"to_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1704\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0013",
+      "from": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1703",
+      "predicate": "has_type",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1704"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0734",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0014\",\"from_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1703\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0734\",\"predicate\":\"has_type\",\"to_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1705\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0014",
+      "from": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1703",
+      "predicate": "has_type",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1705"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0735",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0026\",\"from_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1706\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0735\",\"predicate\":\"has_part\",\"to_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1718\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0026",
+      "from": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1706",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1718"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0736",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0027\",\"from_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1706\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0736\",\"predicate\":\"has_part\",\"to_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1719\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0027",
+      "from": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1706",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1719"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0737",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0028\",\"from_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1706\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0737\",\"predicate\":\"has_part\",\"to_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1720\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0028",
+      "from": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1706",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1720"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0738",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0029\",\"from_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1706\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0738\",\"predicate\":\"has_part\",\"to_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1707\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0029",
+      "from": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1706",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1707"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0739",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0042\",\"from_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1708\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0739\",\"predicate\":\"has_type\",\"to_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1709\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0042",
+      "from": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1708",
+      "predicate": "has_type",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1709"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0740",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0043\",\"from_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1708\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0740\",\"predicate\":\"has_type\",\"to_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1710\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10a:0043",
+      "from": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1708",
+      "predicate": "has_type",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1710"
     }
   ]
 }

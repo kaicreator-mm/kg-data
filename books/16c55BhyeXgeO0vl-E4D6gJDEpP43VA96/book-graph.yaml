@@ -1,7 +1,7 @@
 book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
 schema_version: 1.0.0
 ontology_version: automotive-books-kg-ontology-1.0
-graph_revision: 5
+graph_revision: 6
 source:
   drive_file_id: 16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
   title: 汽车防抱死制动系统（ABS）结构与使用维护（田沛然、陈丙辰编著）
@@ -853,6 +853,110 @@ entities:
   applicability: ''
 - id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0532
   label: 电路保护装置
+  kind: Component
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0601
+  label: 插接器
+  kind: Connector
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0602
+  label: 车轮速度传感器
+  kind: Sensor
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0603
+  label: 轮速传感器屏蔽信号导线
+  kind: Wire
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0604
+  label: ABS电子控制器（ECU）
+  kind: ECU
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0605
+  label: 电动液压泵
+  kind: Actuator
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0606
+  label: 三位三通电磁阀
+  kind: Actuator
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0607
+  label: 防抱死制动系统（ABS）
+  kind: System
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0608
+  label: 波许ABS2S系统
+  kind: System
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0609
+  label: 制动总泵
+  kind: Component
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0610
+  label: 车轮制动分泵
+  kind: Component
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0611
+  label: 储液箱
+  kind: Component
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0612
+  label: 电磁阀进液孔
+  kind: Component
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0613
+  label: 电磁阀出液孔①
+  kind: Component
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0614
+  label: 电磁阀出液孔②
+  kind: Component
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0615
+  label: 单向阀③
+  kind: Component
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0616
+  label: 电磁阀线圈
+  kind: Component
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0617
+  label: 电磁阀衔铁
+  kind: Component
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0618
+  label: 电磁阀回位弹簧
+  kind: Component
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0619
+  label: 车轮滑移率S
+  kind: Parameter
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0620
+  label: 二位二通电磁阀（输入和输出）
+  kind: Actuator
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0621
+  label: 蓄压器
+  kind: Component
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0622
+  label: 控制阀
+  kind: Component
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0623
+  label: 点火开关
+  kind: Component
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0624
+  label: 制动管路
+  kind: Component
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0625
+  label: 剪刀形传动杆
+  kind: Component
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0626
+  label: 制动踏板
   kind: Component
   applicability: ''
 claims:
@@ -6400,6 +6504,855 @@ claims:
   - '适用对象: '
   counterexamples: ''
   unknowns: 连接原则第（3）条后半句与第（4）条在page:68，超出本范围，未抽取
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0001
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0601
+  predicate: requires
+  object_id: null
+  value: 保持清洁干燥
+  statement: 电路连接原则第(3)条要求：系统各电路导线均以插接器连接，使用中须让插接器保持清洁干燥，以免锈蚀、变形造成接触不良。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p68:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 该
+  - 条
+  - 前
+  - 半
+  - 句
+  - 在
+  - p
+  - a
+  - g
+  - e
+  - ':'
+  - '6'
+  - '7'
+  - （
+  - c
+  - '0'
+  - '3'
+  - c
+  - 范
+  - 围
+  - ）
+  - ，
+  - 此
+  - 处
+  - 为
+  - 其
+  - 延
+  - 续
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0002
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0602
+  predicate: outputs_signal_via
+  object_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0603
+  value: null
+  statement: 电路连接原则第(4)条：车轮速度传感器的信号输出线采用屏蔽式专用导线。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p68:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0003
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0603
+  predicate: requires
+  object_id: null
+  value: 破损换同规格屏蔽线；焊接屏蔽层须接地牢靠
+  statement: 屏蔽信号导线若有破损，应换用同规格的屏蔽线；焊接屏蔽层时必须接地牢靠，以防电磁干扰，保证车速信号正确传送给ECU。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p68:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 屏
+  - 蔽
+  - 线
+  - 破
+  - 损
+  - 需
+  - 更
+  - 换
+  - 或
+  - 焊
+  - 接
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0004
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0607
+  predicate: has_characteristic
+  object_id: null
+  value: 工作方式随压力调节电磁阀结构不同而不同
+  statement: 各类ABS系统因所配压力调节电磁阀的结构不同，工作方式也不相同；书中以三位三通电磁阀ABS系统和组合式电磁阀ABS系统为例详细介绍其工作情况。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p68:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 第五节引言提到的「组合式电磁阀ABS系统」在后续页展开，超出本范围
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0005
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0608
+  predicate: has_pressure_regulator
+  object_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0606
+  value: null
+  statement: 德国波许公司的ABS2S系统，其压力调节器采用三位三通电磁阀。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p68:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0006
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0608
+  predicate: has_control_strategy
+  object_id: null
+  value: 两前轮分别独立控制；两后轮按低选原则一同控制
+  statement: 该系统对两个前轮分别独立加以控制，两个后轮则遵循低选原则实施一同控制。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p68:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0007
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0608
+  predicate: is_classified_as
+  object_id: null
+  value: 三通道三传感器ABS系统
+  statement: 波许ABS2S系统是典型的三通道三传感器ABS系统，也是目前装备车型最多的防抱死制动系统。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p68:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0008
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0606
+  predicate: has_state_in_normal_braking
+  object_id: null
+  value: 线圈与泵不通电；进液孔开启、出液孔①关闭
+  statement: 常规制动（ABS不工作）时，各电磁阀线圈和电动液压泵在ECU控制下均不通电；三位电磁阀在弹簧作用下上面的进液孔开启、下面的出液孔①关闭。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p68:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 常
+  - 规
+  - 制
+  - 动
+  - 过
+  - 程
+  - 中
+  - ，
+  - A
+  - B
+  - S
+  - 未
+  - 作
+  - 用
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0009
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0606
+  predicate: has_state_in_normal_braking
+  object_id: null
+  value: 沟通总泵至分泵管路；封闭分泵至储液箱通路
+  statement: 常规制动时各通道的电磁阀把制动总泵至各车轮制动分泵的制动管路沟通，同时把各制动分泵至储液箱的制动液通路封闭。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p68:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 常
+  - 规
+  - 制
+  - 动
+  - 过
+  - 程
+  - 中
+  - ，
+  - A
+  - B
+  - S
+  - 未
+  - 作
+  - 用
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0010
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0610
+  predicate: has_pressure_behavior
+  object_id: null
+  value: 随制动总泵液压升高而升高
+  statement: 常规制动中踩下制动踏板后，制动总泵内制动液的液压随之上升，制动液经三位电磁阀的进液孔与出液孔②被送入各车轮制动分泵，各分泵的制动压力随总泵液压升高而升高。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p68:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 常
+  - 规
+  - 制
+  - 动
+  - 、
+  - 踏
+  - 下
+  - 制
+  - 动
+  - 踏
+  - 板
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0011
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0606
+  predicate: has_figure
+  object_id: null
+  value: 图2-26
+  statement: 图2-26给出常规制动时三位三通电磁阀ABS的工作示意，OCR标注含制动总泵、进液孔开启、出液孔①关闭、出液孔②、单向阀①、单向阀②、单向阀③、泵电机、电磁线圈、电子控制器（ECU）、制动分泵、储液箱、前轮速度传感器（仅按图题与OCR标注登记，图未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p69:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图未目检，标注内容仅来自OCR文字层
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0012
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0610
+  predicate: returns_fluid_to
+  object_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0609
+  value: null
+  statement: 常规制动放松制动踏板时，车轮制动分泵中的制动液经三位电磁阀的出液孔②、进液孔和单向阀③流回制动总泵。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p69:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 常
+  - 规
+  - 制
+  - 动
+  - 、
+  - 放
+  - 松
+  - 制
+  - 动
+  - 踏
+  - 板
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0013
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0604
+  predicate: controls
+  object_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0606
+  value: null
+  statement: 紧急制动时，ECU判定四轮中任一车轮即将抱死，即向位于该车轮制动管路中的三位电磁阀发出指令，控制制动分泵中的制动液压力，使制动处于最佳状态。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p69:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 施
+  - 行
+  - 紧
+  - 急
+  - 制
+  - 动
+  - 、
+  - A
+  - B
+  - S
+  - 工
+  - 作
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0014
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0616
+  predicate: has_value
+  object_id: null
+  value: 5~5.5A
+  statement: 压力降低时，三位电磁阀线圈在ECU控制下通过5~5.5A的电流，产生强大的电磁吸力。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p69:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - A
+  - B
+  - S
+  - 工
+  - 作
+  - 、
+  - 车
+  - 轮
+  - 趋
+  - 于
+  - 抱
+  - 死
+  - 需
+  - 降
+  - 低
+  - 压
+  - 力
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0015
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0606
+  predicate: has_state_when_pressure_reduces
+  object_id: null
+  value: 进液孔关闭；出液孔①、出液孔②开启
+  statement: 压力降低时电磁吸力吸动衔铁向上移动，使进液孔关闭、出液孔①和出液孔②开启，车轮制动分泵中的制动液经电磁阀出液孔和出液孔①被送至储液箱。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p69:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - A
+  - B
+  - S
+  - 工
+  - 作
+  - 、
+  - 压
+  - 力
+  - 降
+  - 低
+  - 状
+  - 态
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0016
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0605
+  predicate: delivers_fluid_to
+  object_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0609
+  value: null
+  statement: 压力降低时ECU同时指令电动液压泵转动工作，把储液箱中的制动液送回制动总泵。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p69:e4
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p70:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - A
+  - B
+  - S
+  - 工
+  - 作
+  - 、
+  - 压
+  - 力
+  - 降
+  - 低
+  - 状
+  - 态
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0017
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0610
+  predicate: has_pressure_behavior
+  object_id: null
+  value: 压力下降，防止车轮抱死
+  statement: 压力降低状态的作用结果是车轮制动分泵中的制动液压力下降，从而防止制动车轮抱死。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p70:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - A
+  - B
+  - S
+  - 工
+  - 作
+  - 、
+  - 压
+  - 力
+  - 降
+  - 低
+  - 状
+  - 态
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0018
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0606
+  predicate: has_pressure_regulation
+  object_id: null
+  value: 压力降低速率由「压力降低」与「压力保持」交替调节决定
+  statement: 压力降低状态时制动压力降低的速率，由「压力降低」和「压力保持」两种状态交替调节来决定。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p70:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - A
+  - B
+  - S
+  - 工
+  - 作
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0019
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0606
+  predicate: has_figure
+  object_id: null
+  value: 图2-27
+  statement: 图2-27给出ABS工作时压力降低制动状态的示意，OCR标注含进液孔关闭、出液孔①开启、出液孔②、单向阀、5A、12V、泵电机、线圈、电子控制器（ECU）等（仅按图题与OCR标注登记，图未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p70:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图未目检；OCR标注有重复项（单向阀①出现两次、出液孔开启/出液孔②并存），无法确认实际标注数量
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0020
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0616
+  predicate: has_value
+  object_id: null
+  value: 由5A减小到2A
+  statement: 压力保持时，一旦车轮速度传感器送入ECU的车速信号达到某个预定数值，ECU立即把供给电磁阀线圈的电流值由5A减小到2A。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p70:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - A
+  - B
+  - S
+  - 工
+  - 作
+  - 、
+  - 轮
+  - 速
+  - 信
+  - 号
+  - 达
+  - 到
+  - 预
+  - 定
+  - 值
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0021
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0606
+  predicate: has_state_when_pressure_holds
+  object_id: null
+  value: 衔铁移至中间位置；进液孔和出液孔①均关闭
+  statement: 电流减小后电磁吸力相应减小，衔铁在弹簧作用下移至中间位置，使进液孔和出液孔①均关闭，制动分泵及其管路中的制动液被封闭，制动压力保持一定。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p70:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - A
+  - B
+  - S
+  - 工
+  - 作
+  - 、
+  - 压
+  - 力
+  - 保
+  - 持
+  - 状
+  - 态
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0022
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0606
+  predicate: has_figure
+  object_id: null
+  value: 图2-28
+  statement: 图2-28给出ABS工作时压力保持制动状态的示意，OCR标注含进液孔关闭、出液孔①关闭、出液孔②、单向阀、2A、12V、泵电机、回位弹簧、电子控制器（ECU）、储液箱等（仅按图题与OCR标注登记，图未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p71:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图未目检；部分标注OCR作「单向阀?」，序号无法确认
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0023
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0616
+  predicate: has_state_when_pressure_increases
+  object_id: null
+  value: 线圈断电
+  statement: 压力升高时，ECU测定某一车轮速度升高、需对其增大制动压力，立即使该控制通道中的电磁阀线圈断电。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p71:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - A
+  - B
+  - S
+  - 工
+  - 作
+  - 、
+  - 某
+  - 轮
+  - 需
+  - 增
+  - 大
+  - 制
+  - 动
+  - 压
+  - 力
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0024
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0606
+  predicate: has_state_when_pressure_increases
+  object_id: null
+  value: 进液孔保持开启、出液孔①保持关闭
+  statement: 线圈断电后衔铁在回位弹簧作用下使进液孔保持开启、出液孔①保持关闭，制动总泵里的制动液流经电磁阀的进液孔与出液孔②，进入该控制通道及对应的车轮制动分泵，制动压力随即升高。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p71:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - A
+  - B
+  - S
+  - 工
+  - 作
+  - 、
+  - 压
+  - 力
+  - 升
+  - 高
+  - 状
+  - 态
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0025
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0606
+  predicate: has_pressure_regulation
+  object_id: null
+  value: 压力升高速度由「压力升高」与「压力保持」交替调节决定
+  statement: 压力升高状态时压力升高的速度，由「压力升高」和「压力保持」两种状态交替调节来决定。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p71:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - A
+  - B
+  - S
+  - 工
+  - 作
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0026
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0604
+  predicate: has_control_mode
+  object_id: null
+  value: 瞬时随机控制、循环往复
+  statement: ECU对ABS系统的工作实行瞬时随机控制，压力降低、压力保持、压力升高的上述过程循环往复。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p71:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - A
+  - B
+  - S
+  - 工
+  - 作
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0027
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0619
+  predicate: has_value
+  object_id: null
+  value: 20%附近
+  statement: 通过上述循环往复的调节，车轮滑移率S被控制在20%附近，使制动达到最佳制动状态。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p71:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - A
+  - B
+  - S
+  - 工
+  - 作
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0028
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0606
+  predicate: has_figure
+  object_id: null
+  value: 图2-29
+  statement: 图2-29给出ABS工作时压力升高制动状态的示意，OCR标注含进液孔开启、出液孔①关闭、出液孔②、单向阀、单向阀②、0A、12V、泵电机、电子控制器（ECU）、储液箱等（仅按图题与OCR标注登记，图未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p72:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图未目检；部分标注OCR作「单向阀?」，序号无法确认
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0029
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0620
+  predicate: applied_in
+  object_id: null
+  value: 以三通道三传感器ABS系统为例
+  statement: 采用二位二通（输入和输出）电磁阀的防抱死制动系统，书中以目前汽车装用较多的三通道三传感器ABS系统为例介绍其工作情况。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p72:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0030
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0621
+  predicate: has_value
+  object_id: null
+  value: 14000~18000kPa
+  statement: 没有施行制动且点火开关处在接通位置（ON）时，电动液压泵工作，使蓄压器压力保持在14000~18000kPa的正常范围内。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p72:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 未
+  - 施
+  - 行
+  - 制
+  - 动
+  - 、
+  - 点
+  - 火
+  - 开
+  - 关
+  - O
+  - N
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0031
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0622
+  predicate: has_state_when_no_braking
+  object_id: null
+  value: 进油孔关闭、回油孔开启
+  statement: 没有施行制动时，控制阀的进油孔处于关闭状态、回油孔处于开启状态，蓄压器压力无法进入总泵。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p72:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 未
+  - 施
+  - 行
+  - 制
+  - 动
+  - 、
+  - 点
+  - 火
+  - 开
+  - 关
+  - O
+  - N
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0032
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0624
+  predicate: has_value
+  object_id: null
+  value: 大气压力
+  statement: 没有施行制动时，制动管路内制动液的压力与储液箱内的压力相同，都等于大气压力。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p72:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 未
+  - 施
+  - 行
+  - 制
+  - 动
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0033
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0607
+  predicate: has_figure
+  object_id: null
+  value: 图2-30
+  statement: 图2-30给出采用二位二通电磁阀ABS系统无制动时的状态，OCR标注含油箱压力、动态压力、左前轮、右前轮、后轮等（仅按图题与OCR标注登记，图未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p73:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图未目检；OCR首条标注作「口油箱压力」，首字疑为噪声
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0034
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0607
+  predicate: figure_legend
+  object_id: null
+  value: 图2-30图注1-18
+  statement: 图2-30的图注编号对应为：1蓄压器、2控制阀、3液压助力装置的助力腔、4剪刀形传动杆、5制动踏板推杆、6助力活塞、7总泵活塞、8总泵一级活塞（供右前轮）、9总泵内部储液室、10助力液压球阀、11主电磁阀、12前轮制动液输入管路、13后轮制动液输入管路、14常开的输入电磁阀、15常闭的输出电磁阀、16总泵密封垫外缘、17复位套筒、18总泵二级活塞（供左前轮）（编号对应来自OCR文字层，图未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p73:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 编号与部件的对应关系未经图像目检确认
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0035
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0620
+  predicate: has_characteristic
+  object_id: null
+  value: 输入电磁阀常开；输出电磁阀常闭
+  statement: 没有施行制动时，每个控制通道中的输入电磁阀保持常开状态，输出电磁阀保持常闭状态。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p73:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 未
+  - 施
+  - 行
+  - 制
+  - 动
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0036
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0604
+  predicate: monitors
+  object_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0602
+  value: null
+  statement: 没有施行制动时，ABS的电子控制器（ECU）始终通过车轮速度传感器监测车轮速度，同时也监测自身和电磁阀是否正常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p73:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 未
+  - 施
+  - 行
+  - 制
+  - 动
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0037
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0622
+  predicate: has_state_in_normal_braking
+  object_id: null
+  value: 进液孔开启、回液孔关闭
+  statement: 常规制动（ABS没作用）时，制动踏板左移，经剪刀形传动杆带动控制阀一同向左移动，控制阀的进液孔随之开启、回液孔随之关闭。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p73:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 常
+  - 规
+  - 制
+  - 动
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 正文引用的图2-31在page:74，超出本范围；该小节后续内容延续至下一章范围
 edges:
 - id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0001
   from_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k10
@@ -7241,6 +8194,36 @@ edges:
   to_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0501
   predicate: protects
   claim_id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0041
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0169
+  from_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0602
+  to_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0603
+  predicate: outputs_signal_via
+  claim_id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0002
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0170
+  from_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0608
+  to_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0606
+  predicate: has_pressure_regulator
+  claim_id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0005
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0171
+  from_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0610
+  to_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0609
+  predicate: returns_fluid_to
+  claim_id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0012
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0172
+  from_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0604
+  to_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0606
+  predicate: controls
+  claim_id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0013
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0173
+  from_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0605
+  to_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0609
+  predicate: delivers_fluid_to
+  claim_id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0016
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0174
+  from_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0604
+  to_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0602
+  predicate: monitors
+  claim_id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0036
 evidence:
 - id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p38:e1
   source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
@@ -8162,6 +9145,236 @@ evidence:
   source_kind: BOOK_BODY_DIRECT
   observation_summary: 电路连接原则：各电路以ECU插接器为中心独立连线互为并联；插接器电源输入端子一个、接地端子三个；导线连接均采用插接器(未完，续至page:68)
   reader_model: glm-flash-free
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p68:e1
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 68
+  printed_page_label: '58'
+  section_id: c04a
+  asset_id: c04a-68-b01
+  locator: MD page:68（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 电路连接原则第(3)条收尾：插接器要保持清洁干燥，防止锈蚀、变形导致接触不良
+  reader_model: glm-flash-free
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p68:e2
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 68
+  printed_page_label: '58'
+  section_id: c04a
+  asset_id: c04a-68-b02
+  locator: MD page:68（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 电路连接原则第(4)条：轮速传感器信号输出线为屏蔽式专用导线，破损换同规格屏蔽线，焊接屏蔽时接地牢靠防电磁干扰
+  reader_model: glm-flash-free
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p68:e3
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 68
+  printed_page_label: '58'
+  section_id: c04a
+  asset_id: c04a-68-b03
+  locator: MD page:68（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 第五节标题与引言：各类ABS因压力调节电磁阀结构不同而工作不同，以三位三通与组合式电磁阀ABS为例介绍
+  reader_model: glm-flash-free
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p68:e4
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 68
+  printed_page_label: '58'
+  section_id: c04a
+  asset_id: c04a-68-b04
+  locator: MD page:68（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 波许ABS2S压力调节器由三位三通电磁阀构成，两前轮独立控制、两后轮低选同控，属三通道三传感器且装车最多
+  reader_model: glm-flash-free
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p68:e5
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 68
+  printed_page_label: '58'
+  section_id: c04a
+  asset_id: c04a-68-b05
+  locator: MD page:68（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 常规制动时线圈与泵不通电，进液孔开出液孔①关，总泵至分泵管路沟通、分泵至储液箱封闭，踏板踩下分泵压力随总泵升高
+  reader_model: glm-flash-free
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p69:e1
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 69
+  printed_page_label: '59'
+  section_id: c04a
+  asset_id: c04a-69-1
+  locator: MD page:69 图2-26（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图2-26常规制动工作示意图，OCR标注含总泵、进/出液孔、单向阀、泵电机、线圈、ECU、分泵、储液箱、前轮速度传感器
+  reader_model: glm-flash-free
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p69:e2
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 69
+  printed_page_label: '59'
+  section_id: c04a
+  asset_id: c04a-69-b02
+  locator: MD page:69（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 放松制动踏板时，分泵中的制动液经出液孔②、进液孔、单向阀③流回制动总泵
+  reader_model: glm-flash-free
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p69:e3
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 69
+  printed_page_label: '59'
+  section_id: c04a
+  asset_id: c04a-69-b03
+  locator: MD page:69（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 紧急制动时ECU判定任一轮即将抱死，即向该轮管路中的三位电磁阀发指令控制分泵制动液压力使制动最佳
+  reader_model: glm-flash-free
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p69:e4
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 69
+  printed_page_label: '59'
+  section_id: c04a
+  asset_id: c04a-69-b04
+  locator: MD page:69（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 压力降低时线圈通5~5.5A，衔铁上移使进液孔关、出液孔①②开，分泵制动液流入储液箱，同时ECU令电动液压泵把储液箱制动液送回总泵
+  reader_model: glm-flash-free
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p70:e1
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 70
+  printed_page_label: '60'
+  section_id: c04a
+  asset_id: c04a-70-b01
+  locator: MD page:70（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 压力降低使分泵制动液压力下降防止抱死；压力降低速率由「压力降低」与「压力保持」两状态交替调节决定
+  reader_model: glm-flash-free
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p70:e2
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 70
+  printed_page_label: '60'
+  section_id: c04a
+  asset_id: c04a-70-1
+  locator: MD page:70 图2-27（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图2-27压力降低制动状态示意图，OCR标注含进液孔关闭、出液孔①开启、单向阀、5A、12V、泵电机、线圈、ECU（有重复标注）
+  reader_model: glm-flash-free
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p70:e3
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 70
+  printed_page_label: '60'
+  section_id: c04a
+  asset_id: c04a-70-b03
+  locator: MD page:70（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 压力保持时轮速信号达预定值，ECU把线圈电流由5A减至2A，衔铁移中间位置使进液孔与出液孔①均关闭
+  reader_model: glm-flash-free
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p71:e1
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 71
+  printed_page_label: '61'
+  section_id: c04a
+  asset_id: c04a-71-1
+  locator: MD page:71 图2-28（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图2-28压力保持制动状态示意图，OCR标注含进液孔关闭、出液孔①关闭、2A、回位弹簧、泵电机、12V、ECU、储液箱
+  reader_model: glm-flash-free
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p71:e2
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 71
+  printed_page_label: '61'
+  section_id: c04a
+  asset_id: c04a-71-b02
+  locator: MD page:71（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 压力升高时ECU使该通道线圈断电，衔铁回位保持进液孔开出液孔①关，总泵制动液经进液孔、出液孔②入分泵使压力升高，升速由升高/保持交替调节
+  reader_model: glm-flash-free
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p71:e3
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 71
+  printed_page_label: '61'
+  section_id: c04a
+  asset_id: c04a-71-b03
+  locator: MD page:71（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: ECU对ABS工作瞬时随机控制、过程循环往复，把车轮滑移率S控制在20%附近使制动最佳
+  reader_model: glm-flash-free
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p72:e1
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 72
+  printed_page_label: '62'
+  section_id: c04a
+  asset_id: c04a-72-1
+  locator: MD page:72 图2-29（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图2-29压力升高制动状态示意图，OCR标注含进液孔开启、出液孔①关闭、单向阀②、0A、12V、泵电机、ECU、储液箱
+  reader_model: glm-flash-free
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p72:e2
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 72
+  printed_page_label: '62'
+  section_id: c04a
+  asset_id: c04a-72-b02
+  locator: MD page:72（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 小节二标题与引言：采用二位二通(输入和输出)电磁阀的ABS，以装用较多的三通道三传感器系统为例介绍
+  reader_model: glm-flash-free
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p72:e3
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 72
+  printed_page_label: '62'
+  section_id: c04a
+  asset_id: c04a-72-b03
+  locator: MD page:72（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 未制动时点火开关ON，电动液压泵使蓄压器压力保持14000~18000kPa，控制阀进油孔关回油孔开，蓄压器压力不进总泵
+  reader_model: glm-flash-free
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p72:e4
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 72
+  printed_page_label: '62'
+  section_id: c04a
+  asset_id: c04a-72-b04
+  locator: MD page:72（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 未制动时制动管路中的制动液压力与储液箱相同，均为大气压力
+  reader_model: glm-flash-free
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p73:e1
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 73
+  printed_page_label: '63'
+  section_id: c04a
+  asset_id: c04a-73-1
+  locator: MD page:73 图2-30（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图2-30无制动时的状态及图注1-18部件编号对应（蓄压器、控制阀、助力腔、剪刀形传动杆、输入/输出电磁阀等）
+  reader_model: glm-flash-free
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p73:e2
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 73
+  printed_page_label: '63'
+  section_id: c04a
+  asset_id: c04a-73-b02
+  locator: MD page:73（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 未制动时每个控制通道的输入电磁阀保持常开、输出电磁阀保持常闭
+  reader_model: glm-flash-free
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p73:e3
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 73
+  printed_page_label: '63'
+  section_id: c04a
+  asset_id: c04a-73-b03
+  locator: MD page:73（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 未制动时ECU始终经车轮速度传感器监测车速，并监测自身与电磁阀是否正常
+  reader_model: glm-flash-free
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p73:e4
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 73
+  printed_page_label: '63'
+  section_id: c04a
+  asset_id: c04a-73-b04
+  locator: MD page:73（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 常规制动时制动踏板左移，经剪刀形传动杆使控制阀左移，进液孔开启、回液孔关闭（图2-31在page:74超范围）
+  reader_model: glm-flash-free
 sections:
 - id: c02s1s2a
   label: 第二章 第一节 车轮速度传感器 + 第二节 制动压力调节器功用与类型
@@ -8188,21 +9401,26 @@ sections:
   start_pdf_page: 62
   end_pdf_page: 67
   section_status: EXTRACTED
+- id: c04a
+  label: 电路连接原则(3)收尾+(4)屏蔽线 + 第五节 波许ABS2S：常规制动电磁阀状态、ABS 工作判定、压力降低（5~5.5A）/保持（5A→2A）/升高、滑移率 S 20% + 二位二通阀小节（蓄压器 14000~18000kPa、图2-30 图注 1-18、输入常开/输出常闭；常规制动踏板-剪刀杆-控制阀续于 pdf 74）
+  start_pdf_page: 68
+  end_pdf_page: 73
+  section_status: EXTRACTED
 coverage_summary:
   pages_total: 290
-  pages_processed: 31
-  pages_blocked: 259
-  assets_total: 48
-  assets_processed: 37
-  sections_total: 5
-  sections_closed: 5
+  pages_processed: 37
+  pages_blocked: 253
+  assets_total: 71
+  assets_processed: 51
+  sections_total: 6
+  sections_closed: 6
 review_status: GENERATED_REVIEW_PENDING
 page_ledger_ref: page-ledger.yaml
 generation_receipt:
   writer: zcode-main-session:book-integrator
   extractors:
   - glm-flash-free
-  generated_utc: '2026-11-30T12:21:40+00:00'
+  generated_utc: '2026-11-30T12:30:17+00:00'
   source_pdf_sha256: ed17c5309131660bdaa2d8423004fcd003259bd7fb417c6e050a9e675da9cc24
   chapters:
   - c02s1s2a
@@ -8210,5 +9428,6 @@ generation_receipt:
   - c03a
   - c03b
   - c03c
+  - c04a
   observations: local-private (not committed); evidence observation_summary in graph
   rights_note: local processing only; no external API upload performed

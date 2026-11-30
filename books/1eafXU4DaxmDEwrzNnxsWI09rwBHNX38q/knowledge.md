@@ -2161,3 +2161,227 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p131:e1.  
 - **locks_together**: 锁定毂在锁定位置时把轮毂与半轴锁定在一起转动（锁定毂作用于轮毂与半轴外端之间）。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p131:e1.  
+- **has_role**: 车轮和轮胎属于汽车行驶系统的关键部件，汽车正是依靠它们与地面的接触来实现行驶与停车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p139:e1.  
+- **has_function**: 车轮与轮胎的功用之一是支承汽车的总重量。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p139:e1.  
+- **has_function**: 车轮与轮胎使轮胎与路面保持足够的附着性能，从而提升汽车的驱动力与制动力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p139:e1.  
+- **has_function**: 车轮与轮胎能缓和并吸收汽车行驶过程中受到的冲击与振动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p139:e1.  
+- **has_function**: 车轮与轮胎在转弯时产生用于平衡侧向力的能力，并借助轮胎形成自动回正力矩。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p139:e1.  
+- **has_part**: 车轮一般由轮毂、轮辐和轮辋三部分组成，轮毂为其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p139:e2.  
+- **has_part**: 车轮一般由轮毂、轮辐和轮辋三部分组成，轮辐为其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p139:e2.  
+- **has_part**: 车轮一般由轮毂、轮辐和轮辋三部分组成，轮辋为其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p139:e2.  
+- **mounted_via**: 轮毂借助圆锥滚柱轴承套装在车桥或转向节的轴颈上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p139:e2.  
+- **has_function**: 轮辋用于安装轮胎；轮辐与轮辋可以制成一个整体，也可以做成可拆卸式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p139:e2.  
+- **has_type**: 按轮辐的结构形式，车轮分为辐板式和辐条式两种，辐板式为其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p139:e2.  
+- **has_type**: 按轮辐的结构形式，车轮分为辐板式和辐条式两种，辐条式为其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p139:e2.  
+- **applied_on**: 辐板式车轮目前广泛应用于普通轿车以及轻、中型载货汽车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p139:e3.  
+- **has_structure**: 辐板式车轮中，辐板与轮辋经焊接或铆接固定为一个整体，再借助辐板上的大中心孔和周边螺栓孔安装到轮毂上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p139:e3.  
+- **has_feature**: 辐板式车轮的螺栓孔两端制成球面或锥面凹坑，与紧固螺母端部的凸起相配合，安装时便于对正中心且利于互换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p139:e3.  
+- **has_feature**: 在与轮辋相接处的辐板上开有若干半圆形通孔，既可减轻重量，也有助于制动鼓散热。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p139:e3.  
+- **depicts**: 图19-1（车轮总成）的图注列出部件：轮胎、平衡块、轮辋、装饰罩、螺栓、气门嘴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p139:e4.  
+- **has_configuration**: 货车后轴载荷大，后桥通常采用双式后轮，即在同一轮毂上背靠背地安装两个辐板式车轮（图19-3）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p140:e1.  
+- **has_effect**: 采用双式车轮能够有效避免后轮轮胎过载。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p140:e1.  
+- **has_feature**: 为防止行驶中车轮自行松脱，左、右两侧固定辐板的螺柱与螺母采用旋向不同的螺纹：左轮用左旋螺纹，右轮用右旋螺纹。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p140:e2.  
+- **has_feature**: 一些车轮采用球面弹簧垫圈来有效防止螺母自行松脱，因此左、右车轮都可以使用右旋螺纹连接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p140:e2.  
+- **has_structure**: 辐条式车轮借助辐条将轮辋与轮毂连接成一体。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p140:e3.  
+- **has_type**: 辐条分为铸造辐条和钢丝辐条，其中铸造辐条多用于重型载货汽车和轿车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p140:e3.  
+- **has_limit**: 钢丝辐条因价格昂贵且安装不便，只用于赛车和一些高级轿车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p140:e3.  
+- **has_type**: 轮辋用来安装和固定轮胎，按结构特点主要分为三种，深槽轮辋为其中之一（图19-4(a)）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p140:e4.  
+- **has_type**: 轮辋按结构特点主要分为三种，平底轮辋为其中之一（图19-4(b)）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p140:e4.  
+- **has_type**: 轮辋按结构特点主要分为三种，对开式轮辋为其中之一（图19-4(c)）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p140:e4.  
+- **has_structure**: 深槽轮辋是钢板冲压成形的整体结构，中部开有便于拆装轮胎的深凹槽，凹槽两侧的台阶略向中间倾斜。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p140:e4.  
+- **applied_on**: 深槽轮辋结构简单、刚度大、重量轻，适合安装尺寸小、弹性较大的轮胎，多用于轿车以及轻型越野汽车（例如上海桑塔纳轿车和北京切诺基吉普汽车）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p140:e4.  
+- **has_structure**: 平底轮辋底部为平环状，一侧自带凸缘，另一侧用可拆卸的挡圈充当凸缘；具有弹性的开口锁圈嵌在轮辋与挡圈之间的环槽内，可防止挡圈脱出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p140:e4.  
+- **applied_on**: 平底轮辋适合安装尺寸较大而弹性较小的轮胎，解放CA1092型与东风EQ1092型汽车使用的都是平底轮辋。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p140:e4.  
+- **has_structure**: 对开式轮辋由两部分组成，其中一部分与轮辐制成一体，两者用螺栓连接成整体；拆装轮胎时只需旋下螺栓上的螺母。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p140:e4.  
+- **applied_on**: 对开式轮辋只能安装单个轮胎，主要面向大中型越野汽车（如东风EQ2080型汽车）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p140:e4.  
+- **has_purpose**: 为保持车轮的动平衡，有些车轮在轮辋边缘夹装有平衡块（图19-1）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p140:e5.  
+- **depicts**: 图19-2（辐板式车轮）的图注列出部件：轮毂、挡圈、辐板、轮辋、气门嘴出口。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p140:e6.  
+- **depicts**: 图19-3（载货汽车双式车轮）的图注列出部件：调整螺母、锁止垫片、锁紧螺母、销钉。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p140:e6.  
+- **depicts**: 图19-4（轮辋的形式，含深槽、平底、对开三种）的图注列出部件：轮辐、挡圈、开口锁圈、轮辋、螺栓。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p140:e6.  
+- **has_procedure**: 拆装维修车轮会破坏车轮原有的平衡状态，因此应进行平衡试验，重新确定平衡块的质量和装夹位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p141:e1.  
+- **has_matching_rule**: 轮辋与轮胎装配时，原则上每种轮胎只配用一种标准轮辋；若配合不当会使轮胎过早损坏；实在不得已也可配用与标准轮辋相近似的允许轮辋。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p141:e2.  
+- **has_notation**: 国产轮辋规格中，轮辋名义宽度和名义直径代号以英寸为单位，一般取两位小数；若改用毫米表示，轮胎与轮辋的标注应保持一致。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p141:e3.  
+- **has_notation**: 轮辋规格的轮缘高度代号用一个或几个拉丁字母表示，例如C、D、E、F、JJ、JK、L、V等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p141:e3.  
+- **has_notation**: 轮辋结构形式代号表明轮辋由几个零件组成：符号「×」代表一件式轮辋，符号「—」代表多件式轮辋。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p141:e3.  
+- **has_notation**: 轮辋轮廓类型代号用字母表示：DC为深槽、WDC为深槽宽、SDC为半深槽、FB为平底、WFB为平底宽、另有全斜底、DT为对开式等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p141:e3.  
+- **has_notation**: 轮辋规格代号的排列顺序为：轮辋名义宽度代号、轮缘高度代号、轮辋结构形式代号、轮辋名义直径代号、轮辋轮廓类型代号，对应国标 GB/T2933—1995；不同形式的轮辋上述代号不一定同时出现。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p141:e4.  
+- **has_example**: 示例：上海桑塔纳轿车轮辋规格 5.5J×13，表示名义宽度5.5in、名义直径13in、轮缘高度17.27mm，为一件式轮辋；解放CA1092型汽车所用轮辋 6.5—20，为名义宽度6.5in、名义直径20in的多件轮辋。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p141:e4.  
+- **has_function**: 轮胎安装在轮辋上并支承汽车的全部重量；它直接与路面接触，需与路面保持良好附着以产生足够的驱动力与制动力，同时缓和吸收行驶中受到的冲击和振动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p141:e5.  
+- **has_type**: 现代汽车几乎全部采用充气轮胎；按组件不同充气轮胎分为两种，有内胎轮胎为其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p141:e5.  
+- **has_type**: 现代汽车几乎全部采用充气轮胎；按组件不同充气轮胎分为两种，无内胎轮胎为其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p141:e5.  
+- **has_type**: 按胎体结构不同，充气轮胎可分为斜交轮胎和子午线轮胎，斜交轮胎（普通斜交轮胎）为其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p141:e5.  
+- **has_type**: 按胎体结构不同，充气轮胎可分为斜交轮胎和子午线轮胎，子午线轮胎为其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p141:e5.  
+- **has_type**: 充气轮胎按工作气压大小分为三种，高压胎为其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p141:e6.  
+- **has_type**: 充气轮胎按工作气压大小分为三种，低压胎为其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p141:e6.  
+- **has_type**: 充气轮胎按工作气压大小分为三种，超低压胎为其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p141:e6.  
+- **has_value**: 高压胎的工作气压为0.5～0.7MPa，其滚动阻力小、节省燃料。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p141:e6.  
+- **has_value**: 低压胎的工作气压为0.15～0.5MPa，胎面较宽、附着力大且弹性好，吸收振动的能力较强；目前汽车上广泛应用的正是低压胎。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p141:e6.  
+- **has_value**: 超低压胎的工作气压在0.15MPa以下，断面宽度大，在松软路面上具有良好的通过性，多应用于越野车上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p141:e6.  
+- **has_type**: 为保持轮胎与路面间的附着性能，胎面上制有各种凹凸花纹；按花纹不同轮胎分为三类（图19-5），普通花纹轮胎为其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p141:e7.  
+- **has_type**: 按胎面花纹不同轮胎分为三类（图19-5），越野花纹轮胎为其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p141:e7.  
+- **has_type**: 按胎面花纹不同轮胎分为三类（图19-5），混合花纹轮胎为其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p141:e7.  
+- **has_feature**: 普通花纹轮胎的花纹沟槽细而浅、花纹块接地面积较大，适合在较好路面上使用；它有纵向花纹和横向花纹两种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p141:e7.  
+- **has_feature**: 横向花纹轮胎耐磨性好、不易夹石子，但散热性能差、工作噪声较大，不宜用于高速行驶。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p141:e7.  
+- **has_feature**: 纵向花纹轮胎的滚动阻力小、噪声低，防侧滑与散热性能良好，高速行驶表现好；不足是甩石和排水能力较差。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p141:e7.  
+- **has_feature**: 越野花纹轮胎的花纹沟槽深而宽、花纹块接地面积较小，防滑性能好；安装人字形花纹轮胎时，应让人字尖端指向汽车前进方向，以提高排泥性能。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p141:e7.  
+- **has_feature**: 混合花纹轮胎的特点介于普通花纹与越野花纹轮胎之间：胎冠中部花纹多为菱形或纵向锯齿形，两侧为横向大块越野花纹；其缺点是耐磨性能较差、行车噪声大、胎面磨损不均匀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p142:e1.  
+- **has_part**: 有内胎轮胎由外胎、内胎和垫带三部分组成（图19-6），外胎为其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p142:e2.  
+- **has_part**: 有内胎轮胎由外胎、内胎和垫带三部分组成（图19-6），内胎为其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p142:e2.  
+- **has_part**: 有内胎轮胎由外胎、内胎和垫带三部分组成（图19-6），垫带为其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p142:e2.  
+- **has_feature**: 内胎是一根环形橡胶管，上面装有气门嘴以便充气或排气；为避免充气状态下产生折皱，其尺寸做得稍小于外胎内壁尺寸。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p142:e2.  
+- **has_structure**: 气门嘴的金属座筒内装有带密封衬套的气门芯，衬套的环形槽内嵌有橡胶密封圈；拧紧螺母时密封圈被压紧在座筒的锥形凹座上；座筒外面旋有带橡胶密封罩的盖，盖的柄部可当作拧气门芯螺母的扳手（图19-7）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p142:e3.  
+- **has_structure**: 气门嘴衬套下方设有橡胶阀门：轮胎充气时阀门被空气压力压下，充气完毕后由套在杆上的弹簧将其紧密压回阀座；气门嘴底部的凸缘穿过内胎上的狭孔，由螺母夹紧在两个垫片之间使气门嘴密封地装在内胎上；轮胎装到车轮上时，气门嘴被固定在轮辋的孔内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p142:e3.  
+- **has_function**: 垫带是一条环形橡胶带，垫在内胎与轮辋之间，既保护内胎不被轮辋和胎圈擦伤，又能防止尘土及水汽侵入胎内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p142:e4.  
+- **depicts**: 图19-5（轮胎花纹）示出各类胎面花纹形态，承接普通、越野、混合花纹的分类（本页可见(c)越野花纹轮胎图题）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p142:e5.  
+- **depicts**: 图19-6（有内胎轮胎）的图注列出部件：外胎、内胎、垫带。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p142:e5.  
+- **depicts**: 图19-7（气门嘴）的图注列出部件：盖、螺母、衬套、阀门、杆、弹簧、座筒、夹紧螺母、垫片、凸缘。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p142:e5.  
+- **has_function**: 外胎是套在内胎之外、强度较高且有一定弹性的外壳，由耐磨橡胶制成，直接与地面接触。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p143:e1.  
+- **has_structure**: 无内胎轮胎外观与普通轮胎相近，但没有内胎及垫带；其气门嘴借助橡胶垫圈与螺母直接固定在轮辋上，空气直接充入外胎中，密封性由外胎和轮辋共同保证（图19-8）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p143:e2.  
+- **has_structure**: 无内胎轮胎的内壁设有一层橡胶密封层，有的还在该层之下加一层能自行粘合刺穿孔的自粘层；胎圈外侧同样设有橡胶密封层，以增强胎圈与轮辋之间的气密性；轮辋底部做成倾斜并涂有均匀的漆层。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p143:e2.  
+- **has_advantage**: 无内胎轮胎被刺破后穿孔不会扩大，漏气缓慢、胎压不会急剧下降，仍能继续行驶一定距离，从而可消除爆破危险。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p143:e3.  
+- **has_advantage**: 无内胎轮胎因没有内胎，摩擦生热少、散热快，适合高速行驶；同时结构简单、重量较轻、维修也方便。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p143:e3.  
+- **has_disadvantage**: 无内胎轮胎的缺点是密封层和自粘层容易漏气，且在途中修理也比较困难。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p143:e3.  
+- **has_requirement**: 无内胎轮胎必须配用深槽轮辋（OCR 文字作「深式轮辋」），目前在轿车上应用较多。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p143:e3.  
+- **has_part**: 普通斜交轮胎的外胎由胎面、帘布层、缓冲层和胎圈等组成（图19-9），胎面为其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p143:e4.  
+- **has_part**: 普通斜交轮胎的外胎由胎面、帘布层、缓冲层和胎圈等组成（图19-9），帘布层为其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p143:e4.  
+- **has_part**: 普通斜交轮胎的外胎由胎面、帘布层、缓冲层和胎圈等组成（图19-9），缓冲层为其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p143:e4.  
+- **has_part**: 普通斜交轮胎的外胎由胎面、帘布层、缓冲层和胎圈等组成（图19-9），胎圈为其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p143:e4.  
+- **has_part**: 胎面是外胎的最外表层，由胎冠、胎肩和胎侧三部分构成，胎冠为其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p143:e4.  
+- **has_part**: 胎面是外胎的最外表层，由胎冠、胎肩和胎侧三部分构成，胎肩为其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p143:e4.  
+- **has_part**: 胎面是外胎的最外表层，由胎冠、胎肩和胎侧三部分构成，胎侧为其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p143:e4.  
+- **has_function**: 胎冠直接与路面接触，承受冲击和摩擦并保护胎体不受机械损伤，故该部位橡胶层较厚，其上制有各种花纹以增大附着力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p143:e4.  
+- **has_function**: 胎肩位于较厚的胎冠与较薄的胎侧之间起过渡作用，除保护帘布层外一般也制有各种花纹，以利防滑和散热。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p143:e4.  
+- **has_function**: 胎侧是贴附在帘布层侧壁的薄橡胶层，用于保护帘布层免受机械损伤和水分侵蚀，并能承受较大的挠曲变形。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p143:e4.  
+- **has_function**: 帘布层是外胎的骨架（也称胎体），主要作用是承受负荷、保持外胎的形状和尺寸，并使外胎具有一定的强度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p143:e5.  
+- **has_structure**: 帘布层通常由多层挂胶帘线用橡胶粘合而成，各层帘线以一定角度交叉排布，帘线与轮胎横断面之间的交角通常为50°（图19-10(a)）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p143:e5.  
+- **has_feature**: 为使负荷分布均匀，帘布层数多取偶数；帘布层数越多强度越大，但弹性随之降低；帘布层数一般标注在外胎表面上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p143:e5.  
+- **depicts**: 图19-8（无内胎轮胎，含结构与气门嘴结构两视图）的图注列出部件：橡胶密封层、气门嘴总成、胎圈橡胶密封层、橡胶密封垫、气门螺母、轮辋。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p143:e6.  
+- **depicts**: 图19-9（外胎的结构，含普通斜交轮胎与子午线轮胎两视图）标注：胎冠(外胎面)、胎肩、橡胶层、轮胎缓冲层、胎侧、帘布层、内胎、胎缘钢丝圈、胎圈、轮辋、轮胎气门嘴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p143:e6.  
+- **depicts**: 图19-10 对比普通斜交轮胎与子午线轮胎的帘线排列方式，(a)为普通斜交轮胎、(b)为子午线轮胎。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p143:e6.  
+- **has_material**: 帘线材料一般有棉线、人造丝、尼龙和钢丝等；目前多采用聚酰胺纤维和金属丝作帘线，使帘布层数减至四层甚至两层，既减少橡胶消耗、提高轮胎质量，又降低滚动阻力、延长轮胎使用寿命。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p144:e1.  
+- **has_structure**: 缓冲层位于胎面和帘布层之间，质软而弹性大，通常以两层较稀疏的帘线加弹性较大的橡胶制成，相邻两层的帘线同样交叉排列。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p144:e2.  
+- **has_structure**: 胎圈为帘布层的根基，由钢丝圈、帘布层包边及胎圈包布构成，刚度和强度都较大，能使轮胎牢固地装在轮辋上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p144:e3.  
+- **has_structure**: 子午线轮胎的帘布层帘线排列方向与轮胎横断面一致，即垂直于轮胎圆周中心线，形如地球仪上的子午线（图19-10(b)）；这种排列可使帘线强度得到充分利用，帘布层数可比普通斜交轮胎减少一半。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p144:e4.  
+- **has_part**: 子午线轮胎圆周方向仅靠橡胶连接、承受不了行驶时较大的切向力，故在帘布层外增设带束层（又称刚性缓冲层）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p144:e4.  
+- **has_structure**: 带束层与轮胎圆周中心线的夹角很小、强度高、不易拉伸，用橡胶、高强度纤维线或钢丝把帘布层箍紧，从而增强胎面的刚度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p144:e4.  
+- **has_advantage**: 与普通斜交轮胎相比，子午线轮胎接地面积大、附着性能好、胎面滑移小、对地面单位压力小，所以滚动阻力小，能够降低油耗3%~8%。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p144:e5.  
+- **has_advantage**: 子午线轮胎胎冠较厚且有坚硬的带束层，胎面刚性大、承载时触地变形小（图19-11(a)）；高速行驶时不易出现驻波现象，也不易被刺穿，使用寿命更长。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p144:e5.  
+- **has_advantage**: 子午线轮胎因帘布层数少、胎侧薄，所以散热性能好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p144:e5.  
+- **has_advantage**: 子午线轮胎径向弹性大、缓冲性能好、负荷能力较大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p144:e5.  
+- **has_advantage**: 子午线轮胎的帘线横向排列，承受侧向力时接地面积基本不变，所以转向与高速行驶时的稳定性好（图19-11(b)）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p144:e5.  
+- **has_disadvantage**: 子午线轮胎的缺点是：胎侧较薄较柔软而胎冠较厚，胎冠与胎侧的过渡区易产生裂口；吸振能力弱、胎面噪声较大；制造技术要求高、成本也高；但因优点突出，近年来得到广泛使用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p144:e6.  
+- **has_constraint**: 子午线轮胎与普通斜交轮胎可以使用相同的轮辋，但两种轮胎不能混装在同一辆汽车上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p144:e7.  
+- **has_notation**: 制造轮胎时通常将轮胎规格标注在轮胎的侧壁上以方便选用；轮胎规格的表示方法有米制与英制两种，目前多数国家用英制，我国同样采用英制，但都在逐步向米制过渡。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p144:e8.  
+- **depicts**: 图19-11（轮胎的变形）对比子午线轮胎与普通斜交轮胎在垂直载荷（a）和横向力（b）两种工况下的变形，图中标注横向力。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p144:e9.  

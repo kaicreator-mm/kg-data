@@ -3552,6 +3552,138 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p109:e2.  
 - **captioned_as**: 书中图3-45的图题为“检查暗电流的操作”，同案例第3步断开12号熔丝后暗电流降至0.09A时引用；reader无图像输入，图形内容未目检。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p109:e3.  
+- **has_step**: 第4步：按图3-47用跨接线把冷凝器继电器插座短接后冷凝器风扇仍不转，据此判断继电器2号端子通往冷凝器风扇的电路存在断路或短路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e1.  
+- **has_step**: 第5步：断开冷凝器风扇2P插头，把试灯一端接蓄电池负极、另一端接风扇2号端子，试灯正常点亮说明电源线路正常，可能是1号端子搭铁故障或电动风扇故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e1.  
+- **has_step**: 第6步：按图3-48用万用表测冷凝器风扇插头1号端子与车身之间导通，说明1号端子的车身搭铁没有故障，故障只可能存在于冷凝器风扇电动机。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e1.  
+- **root_cause**: 第7步进一步确认：给冷凝器风扇电动机2号端子接蓄电池正极、1号端子接蓄电池负极，电动机没有任何反应，确定故障点在冷凝器风扇电动机。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e1.  
+- **has_fix**: 第8步：换上新的冷凝器风扇电动机，随后起动发动机并开启空调，制冷系统工作恢复正常，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e1.  
+- **has_symptom**: 2007年款广州本田雅阁2.4L轿车刚开启空调时一切正常，使用一段时间后制冷效果变差，检查发现冷凝器烫手、散热效果变差。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e1.  
+- **has_step**: 第1步：检查冷凝器发现很脏、灰尘很多，先用自来水把冷凝器上的灰尘清理干净。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e1.  
+- **has_step**: 第2步：重新开空调后制冷效果有所变化，说明故障由冷凝器散热不好导致；再查散热系统发现冷凝器风扇一直在低速运转，故障点明确为冷凝器风扇系统。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e1.  
+- **has_step**: 第3步：检查发现仪表熔断器/继电器盒内30号熔丝没有异常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e1.  
+- **has_step**: 第4步：怀疑风扇控制继电器故障，将其更换后故障依旧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e1.  
+- **has_step**: 第5-6步：把点火开关置于ON（Ⅱ）位置，按图3-49用万用表测得风扇继电器5号端子对车身搭铁电压为12.5V。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e1.  
+- **has_step**: 第7步：关闭点火开关，按图3-50检查风扇控制继电器2号端子与车身之间导通，说明风扇继电器的车身搭铁导线良好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e1.  
+- **has_step**: 第8步：按图3-51测量风扇控制继电器的3号端子与散热器风扇继电器的4号端子，两者之间不导通，说明散热风扇继电器通往ECM/PCM的E7端子的控制线路存在断路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e1, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p111:e1.  
+- **has_fix**: 第9步：拆下ECM/PCM后找到E7端子导线，发现该导线连接松动，重新处理后空调系统不再出现工作一段时间后制冷效果变差的故障，风扇也恢复正常工作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p111:e1.  
+- **root_cause**: 故障点为ECM/PCM的E7端子连接导线松动，造成风扇控制继电器3号端子至散热器风扇继电器4号端子的控制线路断路，冷凝器风扇无法进入高速运转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p111:e1.  
+- **has_symptom**: 2006年款广州本田雅阁2.4L轿车已运行12万km，某天打开音响没有反应，用随车附带的音响防盗码解锁后装入CD片，显示屏出现CDPEO字样，2s后自动退片。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p112:e2.  
+- **has_note**: 背景说明：本田车系音响大多设有防盗码，液晶板上有ANTITHEFT（防盗）字样，其下方附近的红色指示灯不停闪烁以示该音响带防盗码；防盗码一般由5位数字组成，正确输入5个数字并听到提示音后即可使用音响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p112:e2.  
+- **has_step**: 第1-2步：检修电气故障时曾误将音响熔丝拆除，电气故障修好后音响因断电而自锁；自锁后必须输入随车密码卡片上的防盗密码，新款本田雅阁的密码由4位1～6的自然数组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p112:e2.  
+- **has_step**: 第3步：把防盗卡片上的密码1342顺序输入，听到提示音后打开音响并放入CD片，屏显CDPEO字样、2s后自动退片；该现象说明激光头没有读到CD片，据此判定为CD激光头故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p112:e2.  
+- **root_cause**: 故障点为CD机激光头表面太脏，导致激光头读不到碟片。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p112:e2.  
+- **has_fix**: 第4-5步：将音响解体，用丝绸和酒精把激光头擦拭干净，装复后试验音响一切正常，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p112:e2.  
+- **has_symptom**: 2008年款广州本田雅阁2.0L（带导航系统）轿车行驶了5万km，打开音响系统没有任何反应，无信息显示并且没有声音。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p112:e2.  
+- **has_step**: 第1-3步：把点火开关转到LOCK（0）位置；先查电源系统，发动机舱盖下熔断器/继电器盒内15号（10A）熔丝与驾驶人侧仪表板下熔断器/继电器盒内18号（7.5A）熔丝均无异常；拆下导航单元检查插接器插头完好、没有松脱。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p112:e2.  
+- **has_step**: 第4-5步：断开音响系统插接器插头A（24P），把点火开关转到ON（Ⅱ）位置，按图3-52用万用表分别测得A（24P）14号、24号端子对车身搭铁电压为12.4V，说明电源供给正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p112:e2, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p113:e1.  
+- **has_step**: 第6步：按图3-53检查音响系统插接器A（24P）12号端子对车身搭铁电压，正常时应低于0.5V，而实测值与标准值不符，说明12号端子线路存在故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p113:e1.  
+- **root_cause**: 第7步：查音响系统插接器A（24P）12号端子的连接线路图，得知该端子的搭铁点为G401，现场检查发现G401连接松动、甚至接近松脱。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p113:e1.  
+- **has_fix**: 把G401搭铁点重新紧固后故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p113:e1.  
+- **has_symptom**: 2008年款广州本田雅阁2.4L（带导航系统）轿车行驶了7.5万km，早上打开音响系统，音响界面显示正常但没有声音。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p113:e1.  
+- **has_step**: 第1-3步：点火开关转到ON（Ⅱ）位置并确认音量按钮设置在合适位置；进入扬声器检查模式的方法：点火开关ON（Ⅱ）且音响关闭时按住1号和3号按钮，同时把VOL PUSH PWR旋钮推至ON位置，松开按钮即进入该模式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p113:e1.  
+- **has_step**: 第3-4步：按下SKIP按钮后按SPKFR-L→SPKFR-R→SPKRR-R→SPKSUBW→SPKRR-L→SPKALL的顺序测试扬声器，均没有声音，说明扬声器不可能全部损坏，而且系统没有音频信号；关闭音响单元或把点火开关转到LOCK（0）位置时，扬声器检查模式终止。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p113:e1.  
+- **has_step**: 第5-6步：查音响控制线路得知立体声放大器插接器B18号端子是立体声放大器的电源端子；按图3-54测得立体声放大器插接器B（18针）18号端子与车身搭铁之间没有电压，说明乘客侧仪表板下熔断器/继电器盒内15号（20A）熔丝到立体声放大器插接器B18号端子之间的线束存在断路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p113:e1, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p114:e1.  
+- **has_fix**: 第7步：检查15号熔丝正常；对18号端子的白色导线仔细检查，发现从仪表板下熔断器/继电器盒接往立体声放大器18号端子的白色导线已经断开，重新连接并包扎好后故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p114:e1.  
+- **has_note**: 维修小结：维修汽车音响系统时借助电路图做故障分析，可以更快找出故障点并有效排除故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p114:e1.  
+- **has_symptom**: 2008年款广州本田雅阁3.5L轿车（配置J35Z2发动机）行驶了8.5万km，发现音响/导航开关面板的按钮指示灯没有显示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p114:e1.  
+- **has_step**: 第1步确认故障：把点火开关转到ON（Ⅱ）位置、组合灯开关转到驻车灯位置，按下音响/导航开关后面板指示灯无显示，而与音响/导航开关无关的其他按钮指示灯都正常点亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p114:e1.  
+- **has_step**: 第2-3步：点火开关转到LOCK（0）位置，断开音响/导航开关面板24针插接器与仪表控制单元32针插接器；查线路图得知指示灯控制与仪表控制单元有关；按图3-55测量，面板24针12号端子与仪表控制单元32针1号端子之间导通，而面板24针11号端子与仪表控制单元32针2号端子之间不导通，说明这两个端子之间的线路断路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p114:e1.  
+- **root_cause**: 故障点：用抽取法抽取该回路的橙色导线时很容易就能抽出，说明这根橙色导线已经断路；断路点位于音响/导航开关面板24针插接器11号端子与仪表控制单元32针插接器2号端子之间。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p114:e1.  
+- **has_fix**: 第4步：把断路的橙色导线重新连接并用绝缘胶布包扎好，故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p114:e1.  
+- **has_symptom**: 2007年款广州本田雅阁3.0L轿车在行车过程中SRS指示灯突然点亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p115:e1.  
+- **has_finding**: 第1步：用HDS读取故障码，显示DTC 41-11，含义为左前碰撞传感器无信号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p115:e1.  
+- **has_step**: 第2-3步：关闭点火开关，检查SRS控制单元与发动机室线束2P插接器和左前碰撞传感器之间的线束连接正常；随后断开蓄电池负极并等待3min以上（注意：断开蓄电池之前必须记住音响的所有密码设置）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p115:e1.  
+- **has_step**: 第4步：断开左前碰撞传感器2P插头与SRS控制单元28P插头，按图3-57用万用表测得SRS控制单元28P插头15号端子与27号端子之间为断路，说明这两根导线之间不存在短路故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p115:e1.  
+- **root_cause**: 第5步：左前碰撞传感器没有信号，而线路检查没有异常，据此判定故障在左前碰撞传感器本身，将其更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p115:e1.  
+- **has_fix**: 第6步：重新接好蓄电池负极与连接插头，并清除故障码（换件后的指示灯验证步骤在下一页，超出本范围）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p115:e1.  
+- **has_note**: 检查SRS控制单元的注意事项之一：车辆发生碰撞使气囊引爆膨开后，该车的SRS控制单元不能继续使用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p114:e1.  
+- **has_note**: 检查SRS控制单元的注意事项之二：连接或拆下SRS控制单元上的插接器插头时，应先把SRS控制单元安装固定好再进行操作，否则防护传感器起不到防护作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p114:e1, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p115:e1.  
+- **has_note**: 检查SRS控制单元的注意事项之三：拆卸SRS控制单元之前，必须先把点火开关转到OFF位置，并在拆下蓄电池负极电缆端子3min以上之后才开始作业。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p115:e1.  
+- **has_note**: 检查插接器与线束的注意事项：安装转向盘时位置必须正确（装在转向柱管上）并使螺旋弹簧处于中间位置，否则会导致螺旋电缆脱落或发生故障；SRS线束套在特殊颜色（一般为黄色）的塑料波纹管内并与车身线束和地板连成一体，所有线束插接器也用特殊颜色（一般为黄色）以便区分，事故造成SRS线束脱开或插接器破损时应更换新导线；禁止维修SRS导线或对其修改；安装线束时确保导线、插头不被其他零部件挤压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p115:e1.  
+- **may_indicate**: 表3-4中故障现象为整个音响系统无法工作时列出的可能原因与主要部件共5项：音响装置插接器连接不良或插头损坏、音响装置故障、汽车导航故障（带音响系统）、音响熔丝烧断、音响电源线束断路或短路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p111:e2.  
+- **may_indicate**: 表3-4中故障现象为所有扬声器无声音时列出的可能原因与主要部件共5项：扬声器故障、音频放大器故障、音频放大器与扬声器之间的线束断路或短路、音频放大器与汽车导航装置之间的线束断路或短路、音响/汽车导航装置或音响功放的连接插头连接不良或损坏。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p111:e2.  
+- **may_indicate**: 表3-4中故障现象为扬声器破声或音质差时列出的可能原因与主要部件共5项：扬声器故障、扬声器安装不正确、音频装置故障、汽车导航装置故障（带音响系统）、车门饰板或组件振动。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p111:e2.  
+- **may_indicate**: 表3-4中故障现象为收音机发出噪声时列出的可能原因与主要部件共8项（跨页续表）：车辆上的电器系统发出噪声、蓄电池故障、充电系统故障、音响装置故障、天线插头连接不良、天线馈线故障、广播电台无线电电波恶劣条件的电子干扰、天线安装松动。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p111:e2, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p112:e1.  
+- **may_indicate**: 表3-4中故障现象为无线接收频率错乱时列出的可能原因与主要部件共3项：广播电台无线电电波恶劣条件的电子干扰、音频装置故障、汽车导航装置故障（带音响系统）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p112:e1.  
+- **may_indicate**: 表3-4中故障现象为音响CD跳音时列出的可能原因与主要部件共3项：音响设备出现故障、CD存在破裂、严重弯曲、边缘粗糙、刮花、脏污等故障、音响设备安装不正确。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p112:e1.  
+- **captioned_as**: 书中图3-46的图题为“检查冷凝器风扇继电器插座1号端子”，冷凝器风扇电路故障案例中检测继电器插座1号端子的步骤引用该图；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e2.  
+- **captioned_as**: 书中图3-47的图题为“使用跨接线将继电器短接”，冷凝器风扇电路故障案例第4步短接冷凝器继电器插座时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e3.  
+- **captioned_as**: 书中图3-48的图题为“检查冷凝器1号端子与车身搭铁”，冷凝器风扇电路故障案例第6步检测风扇插头1号端子与车身导通时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e4.  
+- **captioned_as**: 书中图3-49的图题为“测量风扇继电器5号端子与车身搭铁电压”，冷凝器风扇高速电路故障案例第6步测5号端子电压时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p110:e5.  
+- **captioned_as**: 书中图3-50的图题为“测量风扇控制继电器2号端子与车身搭铁”，冷凝器风扇高速电路故障案例第7步检查2号端子搭铁时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p111:e3.  
+- **captioned_as**: 书中图3-51的图题为“测量风扇控制继电器3号端子与散热器风扇继电器4号端子导通情况”，冷凝器风扇高速电路故障案例第8步测两端子导通时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p111:e4.  
+- **captioned_as**: 书中图3-52的图题为“检查音响系统的连接插头A（24P）14号、24号端子电压”，音响电源开关无法打开案例第5步测电压时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p113:e2.  
+- **captioned_as**: 书中图3-53的图题为“检查音响系统的连接插头A（24P）12号端子电压”，音响电源开关无法打开案例第6步检查12号端子时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p113:e3.  
+- **captioned_as**: 书中图3-54的图题为“立体声放大器插接器B（18针）插头”，音响喇叭无声音案例第6步测18号端子电压时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p113:e4.  
+- **captioned_as**: 书中图3-55的图题为“音响/导航开关与仪表控制单元连接端子”，面板按钮指示灯不工作案例第3步测两端子导通时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p114:e2.  
+- **captioned_as**: 书中图3-56的图题为“SRS故障诊断流程”，第七节以该流程图给出SRS故障诊断步骤；reader无图像输入，流程图内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p115:e2.  
+- **captioned_as**: 书中图3-57的图题为“检查SRS控制单元15号与27号端子之间导通情况”，左前碰撞传感器故障案例第4步测28P插头两端子时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p115:e3.  
 - **lists_dtc**: 表 1-2 中故障码 P0301 对应的检测项目是「检测到1号气缸缺火」，MIL 状态为点亮。  
   Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
 - **lists_dtc**: 表 1-2 中故障码 P0302 对应的检测项目是「检测到2号气缸缺火」，MIL 状态为点亮。  

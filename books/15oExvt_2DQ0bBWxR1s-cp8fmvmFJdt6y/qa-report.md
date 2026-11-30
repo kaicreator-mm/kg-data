@@ -1,10 +1,10 @@
-# QA report — book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y (revision 10)
+# QA report — book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y (revision 11)
 
-- Scope: c01q0509, c01q1014, c01q1417, c01q18up, c01q22up, c02q01up, c02q01c, c02q05up, c02q09up, c02q11up; whole-book status BOOK_IN_PROGRESS (partial, not complete).
-- Pages: 59/206 processed (blocked/pending 147 honestly PENDING in ledger).
+- Scope: c01q0509, c01q1014, c01q1417, c01q18up, c01q22up, c02q01up, c02q01c, c02q05up, c02q09up, c02q11up, c02q15up; whole-book status BOOK_IN_PROGRESS (partial, not complete).
+- Pages: 65/206 processed (blocked/pending 141 honestly PENDING in ledger).
 - Assets: 59/65 INTERPRETED_SCOPED.
-- Claims: 905 total = 891 book-direct + 14 model-inference; all EXTRACTED_UNCHECKED (no self-promotion).
-- Evidence records: 145; every direct claim carries matching-kind evidence registered in page ledger.
+- Claims: 941 total = 927 book-direct + 14 model-inference; all EXTRACTED_UNCHECKED (no self-promotion).
+- Evidence records: 161; every direct claim carries matching-kind evidence registered in page ledger.
 - Open questions (unknowns carried, not fabricated): see chapter bundles / graph claims.
 - External API upload: NONE (local processing only). Rights: UNKNOWN, recorded not assumed.
 
@@ -1731,6 +1731,88 @@
 - edge book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0012 -> book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0595 (cross-chapter id dedup)
 - edge book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0013 -> book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0596 (cross-chapter id dedup)
 - edge book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0014 -> book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0597 (cross-chapter id dedup)
+- entity book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k01 -> book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1101 (cross-chapter id dedup, chapter serial 11)
+- entity book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k02 -> book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1102 (cross-chapter id dedup, chapter serial 11)
+- entity book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k03 -> book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1103 (cross-chapter id dedup, chapter serial 11)
+- entity book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k04 -> book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1104 (cross-chapter id dedup, chapter serial 11)
+- entity book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k05 -> book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1105 (cross-chapter id dedup, chapter serial 11)
+- entity book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k06 -> book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1106 (cross-chapter id dedup, chapter serial 11)
+- entity book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k07 -> book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1107 (cross-chapter id dedup, chapter serial 11)
+- entity book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k08 -> book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1108 (cross-chapter id dedup, chapter serial 11)
+- entity book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k09 -> book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1109 (cross-chapter id dedup, chapter serial 11)
+- entity book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k10 -> book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1110 (cross-chapter id dedup, chapter serial 11)
+- entity book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k11 -> book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1111 (cross-chapter id dedup, chapter serial 11)
+- entity book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k12 -> book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1112 (cross-chapter id dedup, chapter serial 11)
+- entity book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k13 -> book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1113 (cross-chapter id dedup, chapter serial 11)
+- entity book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k14 -> book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1114 (cross-chapter id dedup, chapter serial 11)
+- entity book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k15 -> book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1115 (cross-chapter id dedup, chapter serial 11)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0001: string applicability moved to conditions (not a vehicle tuple)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0002: string applicability moved to conditions (not a vehicle tuple)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0002: no object and no value -> value set to the statement text (honest duplicate)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0003: string applicability moved to conditions (not a vehicle tuple)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0003: no object and no value -> value set to the statement text (honest duplicate)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0004: string applicability moved to conditions (not a vehicle tuple)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0005: string applicability moved to conditions (not a vehicle tuple)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0005: no object and no value -> value set to the statement text (honest duplicate)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0006: string applicability moved to conditions (not a vehicle tuple)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0006: no object and no value -> value set to the statement text (honest duplicate)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0007: string applicability moved to conditions (not a vehicle tuple)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0007: no object and no value -> value set to the statement text (honest duplicate)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0008: string applicability moved to conditions (not a vehicle tuple)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0009: string applicability moved to conditions (not a vehicle tuple)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0009: no object and no value -> value set to the statement text (honest duplicate)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0010: string applicability moved to conditions (not a vehicle tuple)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0010: no object and no value -> value set to the statement text (honest duplicate)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0011: string applicability moved to conditions (not a vehicle tuple)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0011: no object and no value -> value set to the statement text (honest duplicate)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0012: string applicability moved to conditions (not a vehicle tuple)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0012: no object and no value -> value set to the statement text (honest duplicate)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0013: string applicability moved to conditions (not a vehicle tuple)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0013: no object and no value -> value set to the statement text (honest duplicate)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0014: string applicability moved to conditions (not a vehicle tuple)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0015: string applicability moved to conditions (not a vehicle tuple)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0015: no object and no value -> value set to the statement text (honest duplicate)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0016: string applicability moved to conditions (not a vehicle tuple)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0016: no object and no value -> value set to the statement text (honest duplicate)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0017: string applicability moved to conditions (not a vehicle tuple)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0017: no object and no value -> value set to the statement text (honest duplicate)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0018: string applicability moved to conditions (not a vehicle tuple)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0019: string applicability moved to conditions (not a vehicle tuple)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0019: no object and no value -> value set to the statement text (honest duplicate)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0020: string applicability moved to conditions (not a vehicle tuple)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0020: no object and no value -> value set to the statement text (honest duplicate)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0021: string applicability moved to conditions (not a vehicle tuple)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0022: string applicability moved to conditions (not a vehicle tuple)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0023: string applicability moved to conditions (not a vehicle tuple)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0023: no object and no value -> value set to the statement text (honest duplicate)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0024: string applicability moved to conditions (not a vehicle tuple)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0025: string applicability moved to conditions (not a vehicle tuple)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0025: no object and no value -> value set to the statement text (honest duplicate)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0026: string applicability moved to conditions (not a vehicle tuple)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0026: no object and no value -> value set to the statement text (honest duplicate)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0027: string applicability moved to conditions (not a vehicle tuple)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0028: string applicability moved to conditions (not a vehicle tuple)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0028: no object and no value -> value set to the statement text (honest duplicate)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0029: string applicability moved to conditions (not a vehicle tuple)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0030: string applicability moved to conditions (not a vehicle tuple)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0030: no object and no value -> value set to the statement text (honest duplicate)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0031: string applicability moved to conditions (not a vehicle tuple)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0032: string applicability moved to conditions (not a vehicle tuple)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0033: string applicability moved to conditions (not a vehicle tuple)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0033: no object and no value -> value set to the statement text (honest duplicate)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0034: string applicability moved to conditions (not a vehicle tuple)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0035: string applicability moved to conditions (not a vehicle tuple)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0036: string applicability moved to conditions (not a vehicle tuple)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0036: no object and no value -> value set to the statement text (honest duplicate)
+- edge book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0001 -> book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0598 (cross-chapter id dedup)
+- edge book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0002 -> book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0599 (cross-chapter id dedup)
+- edge book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0003 -> book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0600 (cross-chapter id dedup)
+- edge book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0004 -> book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0601 (cross-chapter id dedup)
+- edge book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0005 -> book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0602 (cross-chapter id dedup)
+- edge book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0006 -> book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0603 (cross-chapter id dedup)
+- edge book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0007 -> book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0604 (cross-chapter id dedup)
+- edge book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0008 -> book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0605 (cross-chapter id dedup)
+- edge book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0009 -> book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0606 (cross-chapter id dedup)
 - evidence book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e1: asset c02q01c-50-b01 is a reading-order block -> registered as a TEXT asset
 - evidence book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e3: asset c02q01c-50-b04 is a reading-order block -> registered as a TEXT asset
 - evidence book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e4: asset c02q01c-50-b05 is a reading-order block -> registered as a TEXT asset
@@ -1753,6 +1835,15 @@
 - claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c01q0509:0079: narrowed mixed-kind citations to BOOK_BODY_DIRECT (dropped redundant ['book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p20:e1'])
 - claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c01q0509:0080: narrowed mixed-kind citations to BOOK_BODY_DIRECT (dropped redundant ['book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p22:e2'])
 - claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c01q0509:0081: narrowed mixed-kind citations to BOOK_BODY_DIRECT (dropped redundant ['book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p22:e2'])
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0002: narrowed mixed-kind citations to BOOK_BODY_DIRECT (dropped redundant ['book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p74:e2'])
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0010: narrowed mixed-kind citations to BOOK_BODY_DIRECT (dropped redundant ['book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p75:e2'])
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0015: narrowed mixed-kind citations to BOOK_BODY_DIRECT (dropped redundant ['book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p76:e2'])
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0016: narrowed mixed-kind citations to BOOK_BODY_DIRECT (dropped redundant ['book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p76:e3'])
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0017: narrowed mixed-kind citations to BOOK_FIGURE_DIRECT (dropped redundant ['book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p76:e1'])
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0019: narrowed mixed-kind citations to BOOK_BODY_DIRECT (dropped redundant ['book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p77:e2'])
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0023: source_kind BOOK_FIGURE_DIRECT -> BOOK_BODY_DIRECT (follows cited evidence)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0026: source_kind BOOK_FIGURE_DIRECT -> BOOK_BODY_DIRECT (follows cited evidence)
+- claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q15up:0030: source_kind BOOK_FIGURE_DIRECT -> BOOK_BODY_DIRECT (follows cited evidence)
 - edge book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0005: linked claim claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c01q0509:0005 has no object_id -> edge dropped (claim keeps the statement)
 
 ## Residual risks / unfinished
@@ -1768,8 +1859,9 @@
 - 第一篇（基础知识篇）问 1-23 已全部抽取；第二篇问 1-10 已抽取（问 11 飞轮检修在 pdf 67 末刚开始，续于 pdf 68）；pdf 68 起 PENDING
 - c02q09up（pdf 62-67）由主会话抽取：pdf 63、65 为纯文字页只读文字层；图2-21、2-23、2-24 只按文字层图题登记未开页图；Q9 圆度/圆柱度误差定义原文措辞前后交叉，按原文记录未自行改写
 - c02q11up（pdf 68-73）由主会话按文字层抽取，六页均未开页图：图2-28~2-35 只按图题/图注登记；凸轮轴轴向间隙同页两组数值（0.10/0.25mm 与 0.05～0.20mm）书中未说明适用机型，分别照录；Q14 压紧弹簧检修在 pdf 73 末截断，续于 pdf 74
+- c02q15up（pdf 74-79）由主会话按文字层抽取，六页均未开页图：图2-35~2-46 只按图题/图注登记；Q19 制动踏板自由行程检查项列举在 pdf 79 末截断，续于 pdf 80
 - 第二篇问 6 侧隙数值的第一档（0.02～0.05mm、极限 0.15mm）书中未写明对应的环型；问 7 原文「拉力计的标准力矩为 22.5～36.5N·m」单位与所测量不符，照录
 - 第二篇问 5-8 一章（c02q05up）：pdf 55-56 由 glm-flash-free 子智能体抽取（其后因配额中断），pdf 57-61 由主会话接着抽取
 - 图 2-1 中字母 A、B 的含义书内无文字说明（按箭头方向判读为轴向/径向）；图中两处「10」尺寸线未注单位与基准
 - 图 2-12 的圆圈①②书内无图注文字，所指部件系按图形判读（PARTIAL）；pdf 54 原文「新活塞表面粗糙度 Ra」按上下文理解为活塞销，已在 claim 注明；头部裙部直径差、活塞-气缸配合间隙、连杆变形使用极限书未给数值
-- RIGHTS GATE PASS: no published text field shares >= 25 identical characters with the book text (1578 fields checked against pdf text-layer dump).
+- RIGHTS GATE PASS: no published text field shares >= 25 identical characters with the book text (1671 fields checked against pdf text-layer dump).
