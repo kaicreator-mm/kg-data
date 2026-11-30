@@ -1911,3 +1911,151 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p40:e2.  
 - **shown_in_figure**: 图 2-12 为拆开气门室盖的操作照片，图 2-13 为拆卸气门摇臂紧固螺栓的操作照片。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p43:e2.  
+- **lists_dtc**: 表 1-2 中故障码 P0301 对应的检测项目是「检测到1号气缸缺火」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P0302 对应的检测项目是「检测到2号气缸缺火」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P0303 对应的检测项目是「检测到3号气缸缺火」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P0304 对应的检测项目是「检测到4号气缸缺火」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P0325 对应的检测项目是「爆燃传感器电路故障」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P0335 对应的检测项目是「曲轴位置（CKP）传感器无信号」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P0339 对应的检测项目是「曲轴位置（CKP）传感器电路间歇性中断」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P0351 对应的检测项目是「1号气缸点火线圈电路故障」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P0352 对应的检测项目是「2号气缸点火线圈电路故障」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P0353 对应的检测项目是「3号气缸点火线圈电路故障」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P0354 对应的检测项目是「4号气缸点火线圈电路故障」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P0365 对应的检测项目是「凸轮轴位置（CMP）传感器无信号」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P0369 对应的检测项目是「凸轮轴位置（CMP）传感器间歇性中断」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P0401 对应的检测项目是「废气再循环（EGR）流量不足」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P0404 对应的检测项目是「废气再循环（EGR）阀电路量程／性能故障」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P0406 对应的检测项目是「废气再循环（EGR）阀位置传感器电路电压高」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P0420 对应的检测项目是「催化剂系统效率低于阈值」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P0443 对应的检测项目是「蒸发排放（EVAP）炭罐净化阀电路故障」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P0522 对应的检测项目是「发动机机油压力（EOP）传感器电路电压低」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P0523 对应的检测项目是「发动机机油压力（EOP）传感器电路电压高」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P0532 对应的检测项目是「空调压力传感器电路电压低」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P0533 对应的检测项目是「空调压力传感器电路电压高」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P0562 对应的检测项目是「充电系统电压低」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P0563 对应的检测项目是「ECM／PCM 电源电路电压异常」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P0602 对应的检测项目是「ECM／PCM 程序错误」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P0606 对应的检测项目是「ECM／PCM 处理器故障」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P060A 对应的检测项目是「PCM（A／T系统）内部控制单元故障」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P062F 对应的检测项目是「ECM／PCM 内部控制单元保持存储器（KAM）故障」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P0630 对应的检测项目是「VIN 未编程或不匹配」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P0685 对应的检测项目是「ECM／PCM 动力控制电路／内部电路故障」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P0720 对应的检测项目是「输出轴（副轴）速度传感器电路故障」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P1077 对应的检测项目是「进气歧管调节（IMT）阀持续处于高转速位置」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P1078 对应的检测项目是「进气歧管调节（IMT）阀持续处于低转速位置」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P1109 对应的检测项目是「大气压力（BARO）传感器电路超出范围过高」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P1157 对应的检测项目是「空燃比（A／F）传感器（S1）电路电压高」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P1297 对应的检测项目是「电气负载检测器（ELD）电路电压低」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P1298 对应的检测项目是「电气负载检测器（ELD）电路电压高」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P1549 对应的检测项目是「充电系统电压高」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P1658 对应的检测项目是「ETCS（电子节气门控制系统）控制继电器接通故障」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P1659 对应的检测项目是「ETCS（电子节气门控制系统）控制继电器断开故障」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P1683 对应的检测项目是「节气门默认位置弹簧性能故障」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P1684 对应的检测项目是「节气门回位弹簧性能故障」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P16BB 对应的检测项目是「交流发电机 B 端子电路电压低」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P16BC 对应的检测项目是「交流发电机 FR 端子电路／IGP 电路电压低」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P2101 对应的检测项目是「电子节气门控制系统（ETCS）故障」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P2118 对应的检测项目是「节气门执行器电流量程／性能故障」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P2122 对应的检测项目是「APP 传感器 A（TP 传感器 D）电路电压低」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P2123 对应的检测项目是「APP 传感器 A（TP 传感器 D）电路电压高」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P2127 对应的检测项目是「APP 传感器 B（TP 传感器 E）电路电压低」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P2128 对应的检测项目是「APP 传感器 B（TP 传感器 E）电路电压高」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P2135 对应的检测项目是「节气门位置（TP）传感器 A／B 相关电压不正常」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P2138 对应的检测项目是「APP 传感器 A／B（TP 传感器 D／E）相关电压不正常」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P2176 对应的检测项目是「节气门执行器控制系统怠速未学习」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P2184 对应的检测项目是「发动机冷却液温度（ECT）传感器 2 电路电压低」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P2185 对应的检测项目是「发动机冷却液温度（ECT）传感器 2 电路电压高」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P2228 对应的检测项目是「大气压力（BARO）传感器电路电压低」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P2229 对应的检测项目是「大气压力（BARO）传感器电路电压高」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P2238 对应的检测项目是「空燃比（A／F）传感器（S1）AFS＋电路低电压」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P2252 对应的检测项目是「空燃比（A／F）传感器（S1）AFS－电路低电压」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P2271 对应的检测项目是「副热氧传感器（副 HO2S（S2））电路信号过强」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P2413 对应的检测项目是「废气再循环（EGR）系统量程／性能故障」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P2610 对应的检测项目是「ECM／PCM 点火关闭内部定时器性能故障」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P2646 对应的检测项目是「VTEC 系统保持开启状态，无法开启」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P2647 对应的检测项目是「VTEC 系统保持关闭状态，无法关闭」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P2648 对应的检测项目是「摇臂轴控制阀电路电压低」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P2649 对应的检测项目是「摇臂轴控制阀电路电压高」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1.  
+- **lists_dtc**: 表 1-2 中故障码 P2A00 对应的检测项目是「空燃比（A／F）传感器（S1）电路范围／性能故障」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1.  
+- **lists_dtc**: 表 1-2 中故障码 U0028（或U0029） 对应的检测项目是「F-CAN 故障（ECM／PCM）」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1.  
+- **lists_dtc**: 表 1-2 中故障码 U0121 对应的检测项目是「F-CAN 故障（ECM／PCM－ABS 调制器控制单元）」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1.  
+- **lists_dtc**: 表 1-2 中故障码 U0131 对应的检测项目是「F-CAN 故障（仪表控制模块－ECM／PCM－EPS 控制单元）」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p34:e1.  
+- **lists_dtc**: 表 1-2 中故障码 U0155 对应的检测项目是「F-CAN 故障（ECM／PCM－仪表控制模块）」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p34:e1.  
+- **lists_dtc**: 表 1-2 中故障码 U0300 对应的检测项目是「PGM-FI 系统与 A／T 系统程序版本不匹配」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p34:e1.  
+- **has_note**: 表 1-2 注意①说明：用 HDS 诊断时在 PGM-FI 系统下会显示表中这些故障码；某些自动变速器故障码同样会点亮 MIL，所以 MIL 已点亮而 PGM-FI 系统读不到 DTC 时，要改选 A／T 系统去查自动变速器故障码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p34:e2.  
+- **has_note**: 表 1-2 注意②说明：新款本田各车系的 DTC 大体相同，仅个别车系存在差异，遇到差异要查对应车型的故障码表。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p34:e2.  

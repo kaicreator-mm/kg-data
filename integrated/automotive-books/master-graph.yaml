@@ -31,8 +31,8 @@ source_books:
   revision: 1
   review_status: GENERATED_REVIEW_PENDING
 - book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
-  book_graph_sha256: defaa768cbb90e40fe361c5055f947d141ce35e5b7e7f2e2b4b55861c4f29347
-  revision: 4
+  book_graph_sha256: d6bf9b857cd3025c95912bf8348e543b14e7cbb6081e5212557a148af99f7489
+  revision: 5
   review_status: GENERATED_REVIEW_PENDING
 - book_id: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz
   book_graph_sha256: 09c5484c39fb5854870de49158f43577bc36c6fb924fbcb34ff5c8df26e9143b
@@ -6849,61 +6849,9 @@ entities:
     model: 本田车系
     engine: null
 - id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
-  label: 案例 上一案例末段：曲轴触发轮损坏导致无法起动
-  kind: Case
-  applicability: 车型信息在本页范围之外
-- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0402
-  label: 案例 5：发动机怠速发抖
-  kind: Case
-  applicability: 2008 年款广州本田飞度 1.3L，行驶 3.5 万 km
-- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0403
-  label: 案例 6：发动机加速无力
-  kind: Case
-  applicability: 2008 年款广州本田飞度 1.5L
-- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0404
-  label: 案例 7：车身发抖
-  kind: Case
-  applicability: 2006 年款广州本田飞度 1.3L，行驶 6 万 km
-- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0405
-  label: 案例 8：燃油泵烧毁
-  kind: Case
-  applicability: 2008 年款广州本田飞度 1.5L，行驶 4.6 万 km
-- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0406
-  label: 案例 9：发动机喷油器故障
-  kind: Case
-  applicability: 2008 年款广州本田飞度 1.5L
-- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0407
-  label: 案例 10：发动机燃油系统故障
-  kind: Case
-  applicability: 2006 年款广州本田飞度 1.5L，自动变速器
-- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0408
-  label: 案例 11：发动机怠速不稳
-  kind: Case
-  applicability: 2008 年款广州本田飞度，L15A7 发动机，行驶 4.9 万 km
-- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0409
-  label: 案例 12：蓄电池接线柱氧化
-  kind: Case
-  applicability: 2014 年款广州本田飞度 1.5L
-- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0410
-  label: 案例 13：发动机加速无力
-  kind: Case
-  applicability: 2011 年款广州本田飞度 1.5L
-- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0411
-  label: 案例 14：发动机急加速时发抖
-  kind: Case
-  applicability: 2011 年款广州本田飞度 1.5L
-- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0412
-  label: 案例 二-1：气门摇臂弹簧异响
-  kind: Case
-  applicability: 2011 年款广州本田飞度 1.5L
-- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0413
-  label: 蓄电池接线柱氧化处理（图2-1、图2-2）
-  kind: Method
-  applicability: ''
-- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0414
-  label: 气门摇臂弹簧异响的拆装图（图2-12、图2-13）
+  label: 本田发动机 PGM-FI 系统故障码表（表1-2）
   kind: Document
-  applicability: ''
+  applicability: 本田 PGM-FI 系统
 - id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k05
   label: 进气主摇臂
   kind: component
@@ -6911,6 +6859,62 @@ entities:
     make: Honda
     model: 本田车系
     engine: null
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0501
+  label: 案例 上一案例末段：曲轴触发轮损坏导致无法起动
+  kind: Case
+  applicability: 车型信息在本页范围之外
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0502
+  label: 案例 5：发动机怠速发抖
+  kind: Case
+  applicability: 2008 年款广州本田飞度 1.3L，行驶 3.5 万 km
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0503
+  label: 案例 6：发动机加速无力
+  kind: Case
+  applicability: 2008 年款广州本田飞度 1.5L
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0504
+  label: 案例 7：车身发抖
+  kind: Case
+  applicability: 2006 年款广州本田飞度 1.3L，行驶 6 万 km
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0505
+  label: 案例 8：燃油泵烧毁
+  kind: Case
+  applicability: 2008 年款广州本田飞度 1.5L，行驶 4.6 万 km
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0506
+  label: 案例 9：发动机喷油器故障
+  kind: Case
+  applicability: 2008 年款广州本田飞度 1.5L
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0507
+  label: 案例 10：发动机燃油系统故障
+  kind: Case
+  applicability: 2006 年款广州本田飞度 1.5L，自动变速器
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0508
+  label: 案例 11：发动机怠速不稳
+  kind: Case
+  applicability: 2008 年款广州本田飞度，L15A7 发动机，行驶 4.9 万 km
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0509
+  label: 案例 12：蓄电池接线柱氧化
+  kind: Case
+  applicability: 2014 年款广州本田飞度 1.5L
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0510
+  label: 案例 13：发动机加速无力
+  kind: Case
+  applicability: 2011 年款广州本田飞度 1.5L
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0511
+  label: 案例 14：发动机急加速时发抖
+  kind: Case
+  applicability: 2011 年款广州本田飞度 1.5L
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0512
+  label: 案例 二-1：气门摇臂弹簧异响
+  kind: Case
+  applicability: 2011 年款广州本田飞度 1.5L
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0513
+  label: 蓄电池接线柱氧化处理（图2-1、图2-2）
+  kind: Method
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0514
+  label: 气门摇臂弹簧异响的拆装图（图2-12、图2-13）
+  kind: Document
+  applicability: ''
 - id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k06
   label: 进气辅摇臂
   kind: component
@@ -77396,7 +77400,7 @@ claims:
   unknowns:
   - 书中只说明是本田公司专用，具体车型和年款没有指明
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0001
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0501
   predicate: has_symptom
   object_id: null
   value: 本页开头是上一案例的末尾：正常情况下曲轴位置传感器与曲轴触发轮之间留有间隙，不应磨损；本案例的完整故障现象和前半诊断在 pdf 37。
@@ -77411,7 +77415,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0002
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0501
   predicate: has_diagnosis_step
   object_id: null
   value: 抬起车辆后发现油底壳曾碰撞并重新焊过；拆下油底壳后看到曲轴触发轮已经裂成三块，两块掉进油底壳，余下部分能提供给传感器的转速信号过低，发动机因此无法起动。
@@ -77426,7 +77430,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0003
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0501
   predicate: has_outcome
   object_id: null
   value: 更换触发轮后发动机能够起动，HDS 数据流正常，故障排除。
@@ -77441,7 +77445,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0004
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0501
   predicate: has_note
   object_id: null
   value: 本案例只抽到末段，车型、初始症状和前面的检查过程需从 pdf 37 补齐。
@@ -77456,7 +77460,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0005
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0402
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0502
   predicate: has_symptom
   object_id: null
   value: 发动机怠速发抖；无负荷时实测怠速为 550r/min，而书列标准值为 700r/min±50r/min，明显偏低。
@@ -77471,7 +77475,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0006
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0402
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0502
   predicate: has_diagnosis_step
   object_id: null
   value: 检修怠速控制系统后故障没有根本解决；进一步排查发现曲轴箱强制通风盖和油底壳后部有漏油痕迹，书中据此把原因归为相关密封件质量达不到使用要求。
@@ -77486,7 +77490,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0007
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0402
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0502
   predicate: has_outcome
   object_id: null
   value: 更换新件并做适当处理后，故障排除。
@@ -77501,7 +77505,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0008
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0403
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0503
   predicate: has_symptom
   object_id: null
   value: 怠速正常，但开空调后怠速不稳，行驶中加速无力。
@@ -77516,7 +77520,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0009
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0403
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0503
   predicate: has_diagnosis_step
   object_id: null
   value: 常规检查发现节气门体和喷油器过脏；拆下手动清洗并用故障诊断仪重新匹配节气门，再用免拆清洗机清洗发动机油路。
@@ -77531,7 +77535,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0010
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0403
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0503
   predicate: has_outcome
   object_id: null
   value: 清洗后起动发动机，怠速恢复正常，故障排除。
@@ -77546,7 +77550,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0011
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0403
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0503
   predicate: has_note
   object_id: null
   value: 维修小结指出：节气门体重置后，需让发动机怠速运转 10min。
@@ -77561,7 +77565,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0012
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0404
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0504
   predicate: has_symptom
   object_id: null
   value: 车速 40～60km/h 时车身抖动，高速行驶正常；此前因打滑大修变速器并更换全部离合器片和压板。
@@ -77576,7 +77580,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0013
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0404
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0504
   predicate: has_diagnosis_step
   object_id: null
   value: HDS 检查发动机和 CVT 均无 DTC；各离合器无打滑，但 40～70km/h 时车速明显波动，TP 正常而发动机转速波动，主动带轮和从动带轮电磁阀数据也明显异常，书中据此按电磁干扰方向排查。
@@ -77591,7 +77595,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0014
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0404
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0504
   predicate: has_diagnosis_step
   object_id: null
   value: 重点检查火花塞和点火线圈，更换火花塞后故障排除。
@@ -77606,7 +77610,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0015
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0404
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0504
   predicate: has_outcome
   object_id: null
   value: 更换火花塞后故障排除。
@@ -77621,7 +77625,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0016
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0404
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0504
   predicate: has_note
   object_id: null
   value: 维修小结认为故障由副厂火花塞造成电磁干扰；无 DTC 而电磁阀数据在特定区间持续波动时，可从排除电磁干扰入手。
@@ -77636,7 +77640,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0017
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0405
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0505
   predicate: has_symptom
   object_id: null
   value: 行驶中突然熄火后发动机再也无法起动；此前一个月做过油电路保养。
@@ -77651,7 +77655,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0018
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0405
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0505
   predicate: has_diagnosis_step
   object_id: null
   value: HDS 未读出发动机故障码，蓄电池电压正常；点火开关 ON（II）时喷油器 2P 插头电压为 12V，喷油器控制线路正常；燃油表测得系统没有油压。
@@ -77666,7 +77670,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0019
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0405
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0505
   predicate: has_diagnosis_step
   object_id: null
   value: 拆燃油泵插头时发现插头松动，汽油滤清器上的插座粘有大量胶水，滤清器曾破裂并被人用胶粘接；燃油泵侧电源正常，泵总成插头已有烧蚀痕迹，书中据此判定燃油泵已烧毁。
@@ -77681,7 +77685,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0020
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0405
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0505
   predicate: has_outcome
   object_id: null
   value: 更换燃油泵和汽油滤清器后，发动机工作正常。
@@ -77696,7 +77700,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0021
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0405
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0505
   predicate: has_note
   object_id: null
   value: 维修小结提醒：接头松动、接触不良会烧毁燃油泵；出现异常要严格按维修程序处理，不能盲目应急。
@@ -77711,7 +77715,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0022
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0406
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0506
   predicate: has_symptom
   object_id: null
   value: 低速行驶正常，高速时加速不良；路试到 85km/h 时发动机转速很难提高。
@@ -77726,7 +77730,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0023
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0406
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0506
   predicate: has_diagnosis_step
   object_id: null
   value: 燃油管路无损坏或外部泄漏，发动机室各导线插头无松动或接触不良；怠速时用听诊器比较，3 缸喷油器工作声明显小于其他三个缸。
@@ -77741,7 +77745,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0024
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0406
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0506
   predicate: has_diagnosis_step
   object_id: null
   value: 3 缸喷油器 1 号与 2 号端子之间电阻为 12Ω，阻值正常，但工作声异常，书中据此怀疑针阀卡滞；4 个喷油器在超声波清洗机上检测喷油量，确认 3 缸喷油量不足。
@@ -77756,7 +77760,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0025
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0406
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0506
   predicate: has_outcome
   object_id: null
   value: 更换 3 缸喷油器后故障排除。
@@ -77771,7 +77775,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0026
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0407
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0507
   predicate: has_symptom
   object_id: null
   value: 踩加速踏板时感觉踏板沉重、加速困难。
@@ -77786,7 +77790,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0027
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0407
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0507
   predicate: has_diagnosis_step
   object_id: null
   value: 检查自动变速器电磁阀未见故障，清洗装复后试车故障依旧。
@@ -77801,7 +77805,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0028
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0407
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0507
   predicate: has_diagnosis_step
   object_id: null
   value: 拆下火花塞见有胶质物，清洁后起动发动机又自行熄火，再拆下发现又积一层胶质物，书中据此判定为汽油质量差所致；对发动机进行油电路清洗。
@@ -77816,7 +77820,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0029
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0407
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0507
   predicate: has_outcome
   object_id: null
   value: 清洗后自行熄火故障排除，建议车主用尽现油后改用 97 号汽油。
@@ -77831,7 +77835,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0030
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0407
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0507
   predicate: has_note
   object_id: null
   value: 维修小结强调汽油质量对发动机工作性能影响很大。
@@ -77846,7 +77850,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0031
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0408
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0508
   predicate: has_symptom
   object_id: null
   value: 早上着车后发动机怠速抖动；多次起动检查均正常，停放一夜后故障再现。
@@ -77861,7 +77865,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0032
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0408
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0508
   predicate: has_diagnosis_step
   object_id: null
   value: 发动机室线路插头无接触不良或未插，油压正常；HDS 未显示发动机故障码，但数据流显示 2 缸缺火。
@@ -77876,7 +77880,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0033
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0408
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0508
   predicate: has_diagnosis_step
   object_id: null
   value: 互换 2 缸与 3 缸点火线圈后，2 缸缺火消失而 3 缸开始缺火，书中据此判断 2 缸点火线圈在冷态下工作不良。
@@ -77891,7 +77895,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0034
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0408
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0508
   predicate: has_outcome
   object_id: null
   value: 更换 2 缸点火线圈后怠速抖动消失，故障排除。
@@ -77906,7 +77910,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0035
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0409
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0509
   predicate: has_symptom
   object_id: null
   value: 发动机起动时起动机运转无力。
@@ -77921,7 +77925,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0036
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0409
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0509
   predicate: has_diagnosis_step
   object_id: null
   value: 打开机舱检查蓄电池外观，发现负极接线柱覆盖一层氧化物（图 2-1）；清洁负极接线柱后涂抹润滑脂（图 2-2）。
@@ -77936,7 +77940,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0037
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0409
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0509
   predicate: has_diagnosis_step
   object_id: null
   value: 处理后再次起动发动机，运转正常。
@@ -77951,7 +77955,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0038
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0409
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0509
   predicate: has_outcome
   object_id: null
   value: 故障彻底排除。
@@ -77966,7 +77970,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0039
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0410
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0510
   predicate: has_symptom
   object_id: null
   value: 怠速正常，但开空调后怠速不稳，行驶中加速无力。
@@ -77981,7 +77985,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0040
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0410
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0510
   predicate: has_diagnosis_step
   object_id: null
   value: 常规检查发现节气门体和喷油器过脏；拆下手动清洗（图 2-3），按相反顺序装回，再用免拆清洗机清洗燃油系统（图 2-4）。
@@ -77996,7 +78000,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0041
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0410
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0510
   predicate: has_diagnosis_step
   object_id: null
   value: 最后用 HDS 对节气门体进行匹配，起动后读取数据流（图 2-5），怠速正常。
@@ -78011,7 +78015,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0042
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0410
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0510
   predicate: has_outcome
   object_id: null
   value: 故障彻底排除。
@@ -78026,7 +78030,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0043
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0410
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0510
   predicate: has_note
   object_id: null
   value: 维修小结同样指出：此车型节气门体重置后需让发动机怠速运转 10min。
@@ -78041,7 +78045,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0044
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0411
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0511
   predicate: has_symptom
   object_id: null
   value: 急加速时发动机发抖，低速驾驶正常。
@@ -78056,7 +78060,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0045
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0411
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0511
   predicate: has_diagnosis_step
   object_id: null
   value: 接燃油压力表测试，急加速时燃油压力反而下降，怀疑燃油滤清器堵塞；拆开燃油泵总成盖板（图 2-6），泄压后从油箱取出燃油泵总成（图 2-7），放在托盘内避免燃油洒入车内（图 2-8）。
@@ -78071,7 +78075,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0046
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0411
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0511
   predicate: has_diagnosis_step
   object_id: null
   value: 分解燃油滤清器（图 2-9），按相反顺序安装新的滤清器（图 2-10），再把燃油泵总成装回油箱并确认线束插头与燃油管路连接可靠（图 2-11）。
@@ -78086,7 +78090,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0047
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0411
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0511
   predicate: has_diagnosis_step
   object_id: null
   value: 起动发动机后路试，故障彻底排除。
@@ -78101,7 +78105,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0048
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0411
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0511
   predicate: has_outcome
   object_id: null
   value: 故障彻底排除。
@@ -78116,7 +78120,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0049
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0411
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0511
   predicate: has_note
   object_id: null
   value: 维修小结认为燃油滤清器堵塞造成瞬间供油不畅，从而出现急加速发抖。
@@ -78131,7 +78135,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0050
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0412
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0512
   predicate: has_symptom
   object_id: null
   value: 发动机工作时气门摇臂发出敲击的“嗒嗒”声。
@@ -78146,7 +78150,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0051
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0412
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0512
   predicate: has_diagnosis_step
   object_id: null
   value: 起动发动机确认噪声来自气门摇臂后，拆开气门室盖（图 2-12），再拆下气门摇臂紧固螺栓（图 2-13）。
@@ -78161,7 +78165,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0052
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0412
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0512
   predicate: has_finding
   object_id: null
   value: 检查气门摇臂时发现其弹簧有折断痕迹（图 2-14），书中随后选择新的气门摇臂弹簧进行更换（图 2-15）。
@@ -78176,7 +78180,7 @@ claims:
   counterexamples: ''
   unknowns: 后续安装步骤与结果在 pdf 44，超出本章页范围
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0053
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0413
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0513
   predicate: shown_in_figure
   object_id: null
   value: 图 2-1 为检查蓄电池外观的照片，图 2-2 为向接线柱添加润滑脂的照片。
@@ -78191,7 +78195,7 @@ claims:
   counterexamples: ''
   unknowns: ''
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases01:0054
-  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0414
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0514
   predicate: shown_in_figure
   object_id: null
   value: 图 2-12 为拆开气门室盖的操作照片，图 2-13 为拆卸气门摇臂紧固螺栓的操作照片。
@@ -78203,6 +78207,1143 @@ claims:
   applicability: null
   conditions:
   - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0001
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P0301
+  statement: 表 1-2 中故障码 P0301 对应的检测项目是「检测到1号气缸缺火」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0002
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P0302
+  statement: 表 1-2 中故障码 P0302 对应的检测项目是「检测到2号气缸缺火」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0003
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P0303
+  statement: 表 1-2 中故障码 P0303 对应的检测项目是「检测到3号气缸缺火」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0004
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P0304
+  statement: 表 1-2 中故障码 P0304 对应的检测项目是「检测到4号气缸缺火」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0005
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P0325
+  statement: 表 1-2 中故障码 P0325 对应的检测项目是「爆燃传感器电路故障」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0006
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P0335
+  statement: 表 1-2 中故障码 P0335 对应的检测项目是「曲轴位置（CKP）传感器无信号」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0007
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P0339
+  statement: 表 1-2 中故障码 P0339 对应的检测项目是「曲轴位置（CKP）传感器电路间歇性中断」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0008
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P0351
+  statement: 表 1-2 中故障码 P0351 对应的检测项目是「1号气缸点火线圈电路故障」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0009
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P0352
+  statement: 表 1-2 中故障码 P0352 对应的检测项目是「2号气缸点火线圈电路故障」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0010
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P0353
+  statement: 表 1-2 中故障码 P0353 对应的检测项目是「3号气缸点火线圈电路故障」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0011
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P0354
+  statement: 表 1-2 中故障码 P0354 对应的检测项目是「4号气缸点火线圈电路故障」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0012
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P0365
+  statement: 表 1-2 中故障码 P0365 对应的检测项目是「凸轮轴位置（CMP）传感器无信号」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0013
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P0369
+  statement: 表 1-2 中故障码 P0369 对应的检测项目是「凸轮轴位置（CMP）传感器间歇性中断」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0014
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P0401
+  statement: 表 1-2 中故障码 P0401 对应的检测项目是「废气再循环（EGR）流量不足」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0015
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P0404
+  statement: 表 1-2 中故障码 P0404 对应的检测项目是「废气再循环（EGR）阀电路量程／性能故障」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0016
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P0406
+  statement: 表 1-2 中故障码 P0406 对应的检测项目是「废气再循环（EGR）阀位置传感器电路电压高」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0017
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P0420
+  statement: 表 1-2 中故障码 P0420 对应的检测项目是「催化剂系统效率低于阈值」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0018
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P0443
+  statement: 表 1-2 中故障码 P0443 对应的检测项目是「蒸发排放（EVAP）炭罐净化阀电路故障」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0019
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P0522
+  statement: 表 1-2 中故障码 P0522 对应的检测项目是「发动机机油压力（EOP）传感器电路电压低」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0020
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P0523
+  statement: 表 1-2 中故障码 P0523 对应的检测项目是「发动机机油压力（EOP）传感器电路电压高」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0021
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P0532
+  statement: 表 1-2 中故障码 P0532 对应的检测项目是「空调压力传感器电路电压低」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0022
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P0533
+  statement: 表 1-2 中故障码 P0533 对应的检测项目是「空调压力传感器电路电压高」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0023
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P0562
+  statement: 表 1-2 中故障码 P0562 对应的检测项目是「充电系统电压低」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0024
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P0563
+  statement: 表 1-2 中故障码 P0563 对应的检测项目是「ECM／PCM 电源电路电压异常」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0025
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P0602
+  statement: 表 1-2 中故障码 P0602 对应的检测项目是「ECM／PCM 程序错误」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0026
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P0606
+  statement: 表 1-2 中故障码 P0606 对应的检测项目是「ECM／PCM 处理器故障」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0027
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P060A
+  statement: 表 1-2 中故障码 P060A 对应的检测项目是「PCM（A／T系统）内部控制单元故障」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0028
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P062F
+  statement: 表 1-2 中故障码 P062F 对应的检测项目是「ECM／PCM 内部控制单元保持存储器（KAM）故障」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0029
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P0630
+  statement: 表 1-2 中故障码 P0630 对应的检测项目是「VIN 未编程或不匹配」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0030
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P0685
+  statement: 表 1-2 中故障码 P0685 对应的检测项目是「ECM／PCM 动力控制电路／内部电路故障」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0031
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P0720
+  statement: 表 1-2 中故障码 P0720 对应的检测项目是「输出轴（副轴）速度传感器电路故障」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0032
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P1077
+  statement: 表 1-2 中故障码 P1077 对应的检测项目是「进气歧管调节（IMT）阀持续处于高转速位置」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0033
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P1078
+  statement: 表 1-2 中故障码 P1078 对应的检测项目是「进气歧管调节（IMT）阀持续处于低转速位置」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0034
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P1109
+  statement: 表 1-2 中故障码 P1109 对应的检测项目是「大气压力（BARO）传感器电路超出范围过高」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0035
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P1157
+  statement: 表 1-2 中故障码 P1157 对应的检测项目是「空燃比（A／F）传感器（S1）电路电压高」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0036
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P1297
+  statement: 表 1-2 中故障码 P1297 对应的检测项目是「电气负载检测器（ELD）电路电压低」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0037
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P1298
+  statement: 表 1-2 中故障码 P1298 对应的检测项目是「电气负载检测器（ELD）电路电压高」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0038
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P1549
+  statement: 表 1-2 中故障码 P1549 对应的检测项目是「充电系统电压高」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0039
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P1658
+  statement: 表 1-2 中故障码 P1658 对应的检测项目是「ETCS（电子节气门控制系统）控制继电器接通故障」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0040
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P1659
+  statement: 表 1-2 中故障码 P1659 对应的检测项目是「ETCS（电子节气门控制系统）控制继电器断开故障」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0041
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P1683
+  statement: 表 1-2 中故障码 P1683 对应的检测项目是「节气门默认位置弹簧性能故障」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0042
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P1684
+  statement: 表 1-2 中故障码 P1684 对应的检测项目是「节气门回位弹簧性能故障」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0043
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P16BB
+  statement: 表 1-2 中故障码 P16BB 对应的检测项目是「交流发电机 B 端子电路电压低」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0044
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P16BC
+  statement: 表 1-2 中故障码 P16BC 对应的检测项目是「交流发电机 FR 端子电路／IGP 电路电压低」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0045
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P2101
+  statement: 表 1-2 中故障码 P2101 对应的检测项目是「电子节气门控制系统（ETCS）故障」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0046
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P2118
+  statement: 表 1-2 中故障码 P2118 对应的检测项目是「节气门执行器电流量程／性能故障」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0047
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P2122
+  statement: 表 1-2 中故障码 P2122 对应的检测项目是「APP 传感器 A（TP 传感器 D）电路电压低」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0048
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P2123
+  statement: 表 1-2 中故障码 P2123 对应的检测项目是「APP 传感器 A（TP 传感器 D）电路电压高」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0049
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P2127
+  statement: 表 1-2 中故障码 P2127 对应的检测项目是「APP 传感器 B（TP 传感器 E）电路电压低」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0050
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P2128
+  statement: 表 1-2 中故障码 P2128 对应的检测项目是「APP 传感器 B（TP 传感器 E）电路电压高」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0051
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P2135
+  statement: 表 1-2 中故障码 P2135 对应的检测项目是「节气门位置（TP）传感器 A／B 相关电压不正常」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0052
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P2138
+  statement: 表 1-2 中故障码 P2138 对应的检测项目是「APP 传感器 A／B（TP 传感器 D／E）相关电压不正常」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0053
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P2176
+  statement: 表 1-2 中故障码 P2176 对应的检测项目是「节气门执行器控制系统怠速未学习」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0054
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P2184
+  statement: 表 1-2 中故障码 P2184 对应的检测项目是「发动机冷却液温度（ECT）传感器 2 电路电压低」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0055
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P2185
+  statement: 表 1-2 中故障码 P2185 对应的检测项目是「发动机冷却液温度（ECT）传感器 2 电路电压高」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0056
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P2228
+  statement: 表 1-2 中故障码 P2228 对应的检测项目是「大气压力（BARO）传感器电路电压低」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0057
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P2229
+  statement: 表 1-2 中故障码 P2229 对应的检测项目是「大气压力（BARO）传感器电路电压高」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0058
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P2238
+  statement: 表 1-2 中故障码 P2238 对应的检测项目是「空燃比（A／F）传感器（S1）AFS＋电路低电压」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0059
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P2252
+  statement: 表 1-2 中故障码 P2252 对应的检测项目是「空燃比（A／F）传感器（S1）AFS－电路低电压」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0060
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P2271
+  statement: 表 1-2 中故障码 P2271 对应的检测项目是「副热氧传感器（副 HO2S（S2））电路信号过强」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0061
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P2413
+  statement: 表 1-2 中故障码 P2413 对应的检测项目是「废气再循环（EGR）系统量程／性能故障」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0062
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P2610
+  statement: 表 1-2 中故障码 P2610 对应的检测项目是「ECM／PCM 点火关闭内部定时器性能故障」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0063
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P2646
+  statement: 表 1-2 中故障码 P2646 对应的检测项目是「VTEC 系统保持开启状态，无法开启」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0064
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P2647
+  statement: 表 1-2 中故障码 P2647 对应的检测项目是「VTEC 系统保持关闭状态，无法关闭」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0065
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P2648
+  statement: 表 1-2 中故障码 P2648 对应的检测项目是「摇臂轴控制阀电路电压低」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0066
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P2649
+  statement: 表 1-2 中故障码 P2649 对应的检测项目是「摇臂轴控制阀电路电压高」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0067
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: P2A00
+  statement: 表 1-2 中故障码 P2A00 对应的检测项目是「空燃比（A／F）传感器（S1）电路范围／性能故障」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0068
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: U0028（或U0029）
+  statement: 表 1-2 中故障码 U0028（或U0029） 对应的检测项目是「F-CAN 故障（ECM／PCM）」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0069
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: U0121
+  statement: 表 1-2 中故障码 U0121 对应的检测项目是「F-CAN 故障（ECM／PCM－ABS 调制器控制单元）」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0070
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: U0131
+  statement: 表 1-2 中故障码 U0131 对应的检测项目是「F-CAN 故障（仪表控制模块－ECM／PCM－EPS 控制单元）」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p34:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0071
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: U0155
+  statement: 表 1-2 中故障码 U0155 对应的检测项目是「F-CAN 故障（ECM／PCM－仪表控制模块）」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p34:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: 原书此行括号层级有冗余（PCM）后多一个右括号，按 F-CAN 故障两端为 ECM／PCM 与仪表控制模块照录
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0072
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: lists_dtc
+  object_id: null
+  value: U0300
+  statement: 表 1-2 中故障码 U0300 对应的检测项目是「PGM-FI 系统与 A／T 系统程序版本不匹配」，MIL 状态为点亮。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p34:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0073
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: has_note
+  object_id: null
+  value: 注意①
+  statement: 表 1-2 注意①说明：用 HDS 诊断时在 PGM-FI 系统下会显示表中这些故障码；某些自动变速器故障码同样会点亮 MIL，所以 MIL 已点亮而 PGM-FI 系统读不到 DTC 时，要改选 A／T 系统去查自动变速器故障码。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p34:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - M
+  - I
+  - L
+  - ' '
+  - 点
+  - 亮
+  - 而
+  - ' '
+  - P
+  - G
+  - M
+  - '-'
+  - F
+  - I
+  - ' '
+  - 系
+  - 统
+  - 中
+  - 无
+  - ' '
+  - D
+  - T
+  - C
+  - ' '
+  - 显
+  - 示
+  - 时
+  - '适用对象: 本田 PGM-FI 系统'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0074
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
+  predicate: has_note
+  object_id: null
+  value: 注意②
+  statement: 表 1-2 注意②说明：新款本田各车系的 DTC 大体相同，仅个别车系存在差异，遇到差异要查对应车型的故障码表。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p34:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 新款本田车系'
   counterexamples: ''
   unknowns: ''
 - id: claim:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:c01s1s2:0001
@@ -156401,6 +157542,46 @@ evidence:
   source_kind: BOOK_TABLE_DIRECT
   observation_summary: 表1-2 故障码（DTC）表首页：DTC、检测项目、MIL 三列，共 22 行（P0300 行附带 P0301-P0304）
   reader_model: main-session (GLM-5.4)
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 32
+  printed_page_label: '28'
+  section_id: c04dtc
+  asset_id: c04dtc-32-1
+  locator: MD page:32 + 源PDF文字层逐词坐标重建（sha8=9d5b28c5；页面图未打开，reader 不支持图像输入）
+  source_kind: BOOK_TABLE_DIRECT
+  observation_summary: 表 1-2 续表首页共 35 行，故障码从 P0301 到 P1157，每行给出检测项目短语，MIL 列全部为点亮
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 33
+  printed_page_label: '29'
+  section_id: c04dtc
+  asset_id: c04dtc-33-1
+  locator: MD page:33 + 源PDF文字层逐词坐标重建（sha8=9d5b28c5；页面图未打开，reader 不支持图像输入）
+  source_kind: BOOK_TABLE_DIRECT
+  observation_summary: 表 1-2 续表第二页共 34 行，故障码从 P1297 到 U0121（U0028 与 U0029 合写一行），MIL 列全部为点亮
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p34:e1
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 34
+  printed_page_label: '30'
+  section_id: c04dtc
+  asset_id: c04dtc-34-1
+  locator: MD page:34 + 源PDF文字层逐词坐标重建（sha8=9d5b28c5；页面图未打开，reader 不支持图像输入）
+  source_kind: BOOK_TABLE_DIRECT
+  observation_summary: 表 1-2 续表末页共 3 行（U0131、U0155、U0300），MIL 均为点亮，表格在此页结束
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p34:e2
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 34
+  printed_page_label: '30'
+  section_id: c04dtc
+  asset_id: c04dtc-34-1
+  locator: MD page:34 + 源PDF文字层逐词坐标重建（sha8=9d5b28c5；页面图未打开，reader 不支持图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 表下注意框两条：HDS 中 PGM-FI 系统显示表中故障码、MIL 亮而无码时改查 A/T 系统；各车系故障码大体相同、个别有差异需查具体车型表
+  reader_model: kimi-executor
 - id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p38:e1
   source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
   pdf_page_index: 38

@@ -1,0 +1,41 @@
+evidence:
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 32
+  printed_page_label: '28'
+  section_id: c04dtc
+  asset_id: c04dtc-32-1
+  locator: MD page:32 + 源PDF文字层逐词坐标重建（sha8=9d5b28c5；页面图未打开，reader 不支持图像输入）
+  source_kind: BOOK_TABLE_DIRECT
+  observation_summary: 表 1-2 续表首页共 35 行，故障码从 P0301 到 P1157，每行给出检测项目短语，MIL 列全部为点亮
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p33:e1
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 33
+  printed_page_label: '29'
+  section_id: c04dtc
+  asset_id: c04dtc-33-1
+  locator: MD page:33 + 源PDF文字层逐词坐标重建（sha8=9d5b28c5；页面图未打开，reader 不支持图像输入）
+  source_kind: BOOK_TABLE_DIRECT
+  observation_summary: 表 1-2 续表第二页共 34 行，故障码从 P1297 到 U0121（U0028 与 U0029 合写一行），MIL 列全部为点亮
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p34:e1
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 34
+  printed_page_label: '30'
+  section_id: c04dtc
+  asset_id: c04dtc-34-1
+  locator: MD page:34 + 源PDF文字层逐词坐标重建（sha8=9d5b28c5；页面图未打开，reader 不支持图像输入）
+  source_kind: BOOK_TABLE_DIRECT
+  observation_summary: 表 1-2 续表末页共 3 行（U0131、U0155、U0300），MIL 均为点亮，表格在此页结束
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p34:e2
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 34
+  printed_page_label: '30'
+  section_id: c04dtc
+  asset_id: c04dtc-34-1
+  locator: MD page:34 + 源PDF文字层逐词坐标重建（sha8=9d5b28c5；页面图未打开，reader 不支持图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 表下注意框两条：HDS 中 PGM-FI 系统显示表中故障码、MIL 亮而无码时改查 A/T 系统；各车系故障码大体相同、个别有差异需查具体车型表
+  reader_model: kimi-executor
