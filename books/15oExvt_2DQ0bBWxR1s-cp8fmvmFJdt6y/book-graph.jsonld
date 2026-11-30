@@ -35,7 +35,7 @@
     {
       "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
       "@type": "auto:KnowledgeGraph",
-      "canonicalJson": "{\"book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"coverage_summary\":{\"assets_processed\":49,\"assets_total\":55,\"pages_blocked\":165,\"pages_processed\":41,\"pages_total\":206,\"sections_closed\":7,\"sections_total\":7},\"generation_receipt\":{\"chapters\":[\"c01q0509\",\"c01q1014\",\"c01q1417\",\"c01q18up\",\"c01q22up\",\"c02q01up\",\"c02q01c\"],\"extractors\":[\"glm-flash-free\",\"glm-flash-user\"],\"generated_utc\":\"2026-11-30T00:55:06+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"986e74c6fe6e58806013f27efe2fa3b39b5d7245c0df67970513210bc6d67d60\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":7,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":22,\"id\":\"c01q0509\",\"label\":\"第一篇 基础知识篇 Q5-Q9（起动/点火/燃油电控/润滑/冷却）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":16},{\"end_pdf_page\":29,\"id\":\"c01q1014\",\"label\":\"第一篇 基础知识篇 Q10-Q14（传动系组成、离合器结构、离合器气压助力/液压操作机构、长安微型三轴式变速器）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":23},{\"end_pdf_page\":35,\"id\":\"c01q1417\",\"label\":\"第一篇 基础知识篇 图1-20 图注后半（编号 27-61）+ Q15 万向传动装置 + Q16 驱动桥 + Q17 转向系统（图1-21 至图1-24）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":30},{\"end_pdf_page\":40,\"id\":\"c01q18up\",\"label\":\"第一篇 基础知识篇 Q18 东风 EQ1118GA 主减速器与差速器 + Q19/Q20 五菱微型车前、后悬架 + Q21 制动系统组成与 EQ2102 排气制动（图1-25 至图1-29）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":35},{\"end_pdf_page\":43,\"id\":\"c01q22up\",\"label\":\"第一篇 基础知识篇 图1-30 东风 EQ2102 排气制动系统电路图 + Q22 五菱微型车 ABS 组成及部件功能（图1-31）+ Q23 蓄电池的组成及功用（图1-32）——第一篇至此完\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":41},{\"end_pdf_page\":49,\"id\":\"c02q01up\",\"label\":\"第二篇 使用维修篇 Q1 如何检修气缸的圆度、圆柱度误差（测量位置、量具与步骤 1)-8)、注意事项、读数方法、表 2-1；图 2-1~2-9）——答案在 pdf 49 末截断，第 (5) 条修理尺寸计算公式由下一章接续\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":44},{\"end_pdf_page\":55,\"id\":\"c02q01c\",\"label\":\"第二篇 Q1 收尾（气缸修理尺寸与镗削量计算公式、修理级数）+ Q2 选配与检修活塞 + Q3 检修连杆 + Q4 选配活塞销与连杆衬套（图 2-10~2-13）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":50}],\"source\":{\"drive_file_id\":\"15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"edition\":\"第2版\",\"isbn\":null,\"pdf_page_count\":206,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"986e74c6fe6e58806013f27efe2fa3b39b5d7245c0df67970513210bc6d67d60\",\"title\":\"汽车简单维修百问百答（第2版）\"}}",
+      "canonicalJson": "{\"book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"coverage_summary\":{\"assets_processed\":55,\"assets_total\":61,\"pages_blocked\":159,\"pages_processed\":47,\"pages_total\":206,\"sections_closed\":8,\"sections_total\":8},\"generation_receipt\":{\"chapters\":[\"c01q0509\",\"c01q1014\",\"c01q1417\",\"c01q18up\",\"c01q22up\",\"c02q01up\",\"c02q01c\",\"c02q05up\"],\"extractors\":[\"glm-flash-free\",\"glm-flash-user\",\"main-session (GLM-5.4)\"],\"generated_utc\":\"2026-11-30T01:10:50+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"986e74c6fe6e58806013f27efe2fa3b39b5d7245c0df67970513210bc6d67d60\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":8,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":22,\"id\":\"c01q0509\",\"label\":\"第一篇 基础知识篇 Q5-Q9（起动/点火/燃油电控/润滑/冷却）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":16},{\"end_pdf_page\":29,\"id\":\"c01q1014\",\"label\":\"第一篇 基础知识篇 Q10-Q14（传动系组成、离合器结构、离合器气压助力/液压操作机构、长安微型三轴式变速器）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":23},{\"end_pdf_page\":35,\"id\":\"c01q1417\",\"label\":\"第一篇 基础知识篇 图1-20 图注后半（编号 27-61）+ Q15 万向传动装置 + Q16 驱动桥 + Q17 转向系统（图1-21 至图1-24）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":30},{\"end_pdf_page\":40,\"id\":\"c01q18up\",\"label\":\"第一篇 基础知识篇 Q18 东风 EQ1118GA 主减速器与差速器 + Q19/Q20 五菱微型车前、后悬架 + Q21 制动系统组成与 EQ2102 排气制动（图1-25 至图1-29）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":35},{\"end_pdf_page\":43,\"id\":\"c01q22up\",\"label\":\"第一篇 基础知识篇 图1-30 东风 EQ2102 排气制动系统电路图 + Q22 五菱微型车 ABS 组成及部件功能（图1-31）+ Q23 蓄电池的组成及功用（图1-32）——第一篇至此完\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":41},{\"end_pdf_page\":49,\"id\":\"c02q01up\",\"label\":\"第二篇 使用维修篇 Q1 如何检修气缸的圆度、圆柱度误差（测量位置、量具与步骤 1)-8)、注意事项、读数方法、表 2-1；图 2-1~2-9）——答案在 pdf 49 末截断，第 (5) 条修理尺寸计算公式由下一章接续\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":44},{\"end_pdf_page\":55,\"id\":\"c02q01c\",\"label\":\"第二篇 Q1 收尾（气缸修理尺寸与镗削量计算公式、修理级数）+ Q2 选配与检修活塞 + Q3 检修连杆 + Q4 选配活塞销与连杆衬套（图 2-10~2-13）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":50},{\"end_pdf_page\":61,\"id\":\"c02q05up\",\"label\":\"第二篇 Q5 如何刮配连杆轴瓦 + Q6 选配、安装活塞环及测量“三隙”（弹力、漏光度、端隙、侧隙、背隙；图 2-14~2-17）+ Q7 活塞与缸壁间隙的测量（图 2-18）+ Q8 如何选配轴承（1-5 条；图 2-19；第 5 条末句在 pdf 61 截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":55}],\"source\":{\"drive_file_id\":\"15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"edition\":\"第2版\",\"isbn\":null,\"pdf_page_count\":206,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"986e74c6fe6e58806013f27efe2fa3b39b5d7245c0df67970513210bc6d67d60\",\"title\":\"汽车简单维修百问百答（第2版）\"}}",
       "ontologyVersion": "automotive-books-kg-ontology-1.0",
       "reviewStatus": "GENERATED_REVIEW_PENDING",
       "schemaVersion": "1.0.0"
@@ -3799,6 +3799,316 @@
       "domain": "",
       "kind": "component",
       "label": "保持线圈"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0801",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0801\",\"kind\":\"Question\",\"label\":\"第二篇问5：如何刮配连杆轴瓦\"}",
+      "domain": "",
+      "kind": "Question",
+      "label": "第二篇问5：如何刮配连杆轴瓦"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802\",\"kind\":\"Method\",\"label\":\"连杆轴瓦刮配工艺\"}",
+      "domain": "",
+      "kind": "Method",
+      "label": "连杆轴瓦刮配工艺"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0803",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0803\",\"kind\":\"Material\",\"label\":\"红丹油\"}",
+      "domain": "",
+      "kind": "Material",
+      "label": "红丹油"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0804",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0804\",\"kind\":\"Tool\",\"label\":\"刮刀\"}",
+      "domain": "",
+      "kind": "Tool",
+      "label": "刮刀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0805",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0805\",\"kind\":\"Material\",\"label\":\"巴氏合金轴瓦\"}",
+      "domain": "",
+      "kind": "Material",
+      "label": "巴氏合金轴瓦"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0806",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0806\",\"kind\":\"Question\",\"label\":\"第二篇问6：如何选配、安装活塞环及测量活塞环三隙\"}",
+      "domain": "",
+      "kind": "Question",
+      "label": "第二篇问6：如何选配、安装活塞环及测量活塞环三隙"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0807",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0807\",\"kind\":\"Method\",\"label\":\"活塞环选配、安装与三隙检验工艺\"}",
+      "domain": "",
+      "kind": "Method",
+      "label": "活塞环选配、安装与三隙检验工艺"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0808",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0808\",\"kind\":\"Component\",\"label\":\"活塞环\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "活塞环"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0809",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0809\",\"kind\":\"Parameter\",\"label\":\"活塞环弹力\"}",
+      "domain": "",
+      "kind": "Parameter",
+      "label": "活塞环弹力"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0810",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0810\",\"kind\":\"Tool\",\"label\":\"弹力仪\"}",
+      "domain": "",
+      "kind": "Tool",
+      "label": "弹力仪"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0811",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0811\",\"kind\":\"Parameter\",\"label\":\"活塞环漏光度\"}",
+      "domain": "",
+      "kind": "Parameter",
+      "label": "活塞环漏光度"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0812",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0812\",\"kind\":\"Parameter\",\"label\":\"活塞环端隙\"}",
+      "domain": "",
+      "kind": "Parameter",
+      "label": "活塞环端隙"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0813",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0813\",\"kind\":\"Parameter\",\"label\":\"活塞环侧隙\"}",
+      "domain": "",
+      "kind": "Parameter",
+      "label": "活塞环侧隙"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0814",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0814\",\"kind\":\"Parameter\",\"label\":\"活塞环背隙\"}",
+      "domain": "",
+      "kind": "Parameter",
+      "label": "活塞环背隙"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0815",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0815\",\"kind\":\"Tool\",\"label\":\"塞尺\"}",
+      "domain": "",
+      "kind": "Tool",
+      "label": "塞尺"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0816",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0816\",\"kind\":\"Tool\",\"label\":\"深度游标卡尺\"}",
+      "domain": "",
+      "kind": "Tool",
+      "label": "深度游标卡尺"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0817",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0817\",\"kind\":\"Component\",\"label\":\"撑簧油环\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "撑簧油环"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0818",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0818\",\"kind\":\"Component\",\"label\":\"钢带组合油环\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "钢带组合油环"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0819",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0819\",\"kind\":\"Component\",\"label\":\"气环\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "气环"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0820",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0820\",\"kind\":\"Tool\",\"label\":\"活塞环卡箍\"}",
+      "domain": "",
+      "kind": "Tool",
+      "label": "活塞环卡箍"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0821",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0821\",\"kind\":\"Question\",\"label\":\"第二篇问7：如何测量活塞与缸壁的间隙\"}",
+      "domain": "",
+      "kind": "Question",
+      "label": "第二篇问7：如何测量活塞与缸壁的间隙"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0822",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0822\",\"kind\":\"Parameter\",\"label\":\"活塞与气缸壁的间隙\"}",
+      "domain": "",
+      "kind": "Parameter",
+      "label": "活塞与气缸壁的间隙"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0823",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0823\",\"kind\":\"Method\",\"label\":\"活塞与缸壁间隙的塞尺拉力测量法\"}",
+      "domain": "",
+      "kind": "Method",
+      "label": "活塞与缸壁间隙的塞尺拉力测量法"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0824",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0824\",\"kind\":\"Tool\",\"label\":\"弹簧秤（拉力计）\"}",
+      "domain": "",
+      "kind": "Tool",
+      "label": "弹簧秤（拉力计）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0825",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0825\",\"kind\":\"Question\",\"label\":\"第二篇问8：如何选配轴承\"}",
+      "domain": "",
+      "kind": "Question",
+      "label": "第二篇问8：如何选配轴承"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0826",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0826\",\"kind\":\"Method\",\"label\":\"轴承选配工艺\"}",
+      "domain": "",
+      "kind": "Method",
+      "label": "轴承选配工艺"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0827",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0827\",\"kind\":\"Parameter\",\"label\":\"轴承高出量\"}",
+      "domain": "",
+      "kind": "Parameter",
+      "label": "轴承高出量"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0828",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0828\",\"kind\":\"Component\",\"label\":\"轴承定位凸点\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "轴承定位凸点"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0829",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0829\",\"kind\":\"Parameter\",\"label\":\"轴承弹开量\"}",
+      "domain": "",
+      "kind": "Parameter",
+      "label": "轴承弹开量"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0830",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0830\",\"kind\":\"Component\",\"label\":\"活塞环槽\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "活塞环槽"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0831",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0831\",\"kind\":\"Concept\",\"label\":\"活塞环的泵油作用\"}",
+      "domain": "",
+      "kind": "Concept",
+      "label": "活塞环的泵油作用"
     },
     {
       "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k09",
@@ -24100,6 +24410,1646 @@
       "unknowns": ""
     },
     {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0001",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e3\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0001\",\"object_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802\",\"predicate\":\"has_answer\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第二篇问5提出如何刮配连杆轴瓦；其答案为一套五步刮配作业方法及对应的合格判据，见连杆轴瓦刮配工艺实体。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0801\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802",
+      "predicate": "has_answer",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第二篇问5提出如何刮配连杆轴瓦；其答案为一套五步刮配作业方法及对应的合格判据，见连杆轴瓦刮配工艺实体。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0801",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0002",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e3\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0002\",\"object_id\":null,\"predicate\":\"has_purpose\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"连杆轴瓦刮配作业要达成的目标是：轴瓦与轴颈之间既有良好的接触面，又有正常的配合间隙。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802\",\"unknowns\":\"\",\"value\":\"让每片轴瓦与轴颈之间获得足够的接触面并恢复正常的配合间隙\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_purpose",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "连杆轴瓦刮配作业要达成的目标是：轴瓦与轴颈之间既有良好的接触面，又有正常的配合间隙。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802",
+      "unknowns": "",
+      "value": "让每片轴瓦与轴颈之间获得足够的接触面并恢复正常的配合间隙"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0003",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e3\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0003\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"新轴瓦与服役过的旧轴瓦在刮配上走的是同一套流程；区别在于旧瓦表面合金已经硬化、还可能嵌进不少硬粒杂质，所以刮配时要先把这层旧合金刮掉。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802\",\"unknowns\":\"\",\"value\":\"新、旧轴瓦刮配路数基本相同；旧瓦表层合金已硬化且可能嵌有较多硬粒杂质，刮配前应把表层旧合金层刮除\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "新轴瓦与服役过的旧轴瓦在刮配上走的是同一套流程；区别在于旧瓦表面合金已经硬化、还可能嵌进不少硬粒杂质，所以刮配时要先把这层旧合金刮掉。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802",
+      "unknowns": "",
+      "value": "新、旧轴瓦刮配路数基本相同；旧瓦表层合金已硬化且可能嵌有较多硬粒杂质，刮配前应把表层旧合金层刮除"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0004",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e3\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0004\",\"object_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0805\",\"predicate\":\"applies_to\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"刮削对象按书的限定通常仅限巴氏合金材质的轴瓦。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802\",\"unknowns\":\"\",\"value\":\"书限定通常只对巴氏合金轴瓦进行刮削\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0805",
+      "predicate": "applies_to",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "刮削对象按书的限定通常仅限巴氏合金材质的轴瓦。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802",
+      "unknowns": "",
+      "value": "书限定通常只对巴氏合金轴瓦进行刮削"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0005",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"工\",\"装\",\"：\",\"专\",\"用\",\"支\",\"架\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e4\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0005\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"刮配第1步：先将曲轴放置在专用的支架上。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802\",\"unknowns\":\"\",\"value\":\"第1步：把曲轴架到专用支架上\"}",
+      "conditions": [
+        "工",
+        "装",
+        "：",
+        "专",
+        "用",
+        "支",
+        "架",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "刮配第1步：先将曲轴放置在专用的支架上。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802",
+      "unknowns": "",
+      "value": "第1步：把曲轴架到专用支架上"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0006",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e4\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0006\",\"object_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0803\",\"predicate\":\"uses_material\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"刮配第2步要在连杆轴颈表面抹上薄薄一层红丹油，也可以改用其他有色涂料做显色层。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802\",\"unknowns\":\"\",\"value\":\"在连杆轴颈表面薄涂一层作为显色剂\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e4"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0803",
+      "predicate": "uses_material",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "刮配第2步要在连杆轴颈表面抹上薄薄一层红丹油，也可以改用其他有色涂料做显色层。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802",
+      "unknowns": "",
+      "value": "在连杆轴颈表面薄涂一层作为显色剂"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0007",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"螺\",\"栓\",\"紧\",\"度\",\"判\",\"据\",\"：\",\"转\",\"动\",\"连\",\"杆\",\"稍\",\"有\",\"阻\",\"力\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e4\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0007\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第2步续：把连杆按正确的位置和方向装配到轴颈上，对角均匀拧紧连杆螺栓；松紧程度以用手能转动连杆且略有阻力为合适。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802\",\"unknowns\":\"\",\"value\":\"第2步：轴颈涂显色涂料后按正确位置方向把连杆装上，均匀拧紧连杆螺栓，以转动连杆略有阻力为紧度标准\"}",
+      "conditions": [
+        "螺",
+        "栓",
+        "紧",
+        "度",
+        "判",
+        "据",
+        "：",
+        "转",
+        "动",
+        "连",
+        "杆",
+        "稍",
+        "有",
+        "阻",
+        "力",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第2步续：把连杆按正确的位置和方向装配到轴颈上，对角均匀拧紧连杆螺栓；松紧程度以用手能转动连杆且略有阻力为合适。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802",
+      "unknowns": "",
+      "value": "第2步：轴颈涂显色涂料后按正确位置方向把连杆装上，均匀拧紧连杆螺栓，以转动连杆略有阻力为紧度标准"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0008",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e5\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0008\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第3步：让连杆转几圈，再松开螺栓将其拆下，察看瓦面与轴颈的接触着色状态；若着色深浅不一而且不均匀处位于轴瓦两端，应把染有色迹的凸出部位刮除。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802\",\"unknowns\":\"\",\"value\":\"第3步：转动连杆数圈后松栓拆下，检查轴瓦与轴颈着色接触；着色不均且部位在瓦两端时，刮去带色迹的凸起处\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e5"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第3步：让连杆转几圈，再松开螺栓将其拆下，察看瓦面与轴颈的接触着色状态；若着色深浅不一而且不均匀处位于轴瓦两端，应把染有色迹的凸出部位刮除。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802",
+      "unknowns": "",
+      "value": "第3步：转动连杆数圈后松栓拆下，检查轴瓦与轴颈着色接触；着色不均且部位在瓦两端时，刮去带色迹的凸起处"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0009",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"两\",\"刀\",\"方\",\"向\",\"均\",\"与\",\"轴\",\"瓦\",\"轴\",\"线\",\"成\",\"3\",\"0\",\"°\",\"且\",\"互\",\"为\",\"反\",\"向\",\"；\",\"刀\",\"具\",\"：\",\"刮\",\"刀\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e6\",\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0009\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第4步刮削手法：左手握稳连杆盖或连杆，右手拿刮刀并保持平正，借腕部力量驱动刮刀从外向内刮；刮削方向要不断变换——第一刀与轴瓦轴线呈30°，第二刀同样呈30°但偏向另一边；全程保持刮刀锐利、施力适中，用力过头会产生波纹；掌握刮大留小、刮重留轻、重迹重刮、轻迹轻刮的原则，起刀与落刀做到准、轻、稳。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802\",\"unknowns\":\"\",\"value\":\"第4步：左手把持连杆盖或连杆，右手持刮刀持平，靠腕力使刀由外向里走刀；方向常换，第1刀与轴瓦轴线成30°，第2刀亦成30°但换向另一侧；刀须锋利、用力适当，力过大起波纹；刮大留小、刮重留轻、重迹重刮、轻迹轻刮，起落刀要准、轻、稳\"}",
+      "conditions": [
+        "两",
+        "刀",
+        "方",
+        "向",
+        "均",
+        "与",
+        "轴",
+        "瓦",
+        "轴",
+        "线",
+        "成",
+        "3",
+        "0",
+        "°",
+        "且",
+        "互",
+        "为",
+        "反",
+        "向",
+        "；",
+        "刀",
+        "具",
+        "：",
+        "刮",
+        "刀",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e6",
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第4步刮削手法：左手握稳连杆盖或连杆，右手拿刮刀并保持平正，借腕部力量驱动刮刀从外向内刮；刮削方向要不断变换——第一刀与轴瓦轴线呈30°，第二刀同样呈30°但偏向另一边；全程保持刮刀锐利、施力适中，用力过头会产生波纹；掌握刮大留小、刮重留轻、重迹重刮、轻迹轻刮的原则，起刀与落刀做到准、轻、稳。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802",
+      "unknowns": "",
+      "value": "第4步：左手把持连杆盖或连杆，右手持刮刀持平，靠腕力使刀由外向里走刀；方向常换，第1刀与轴瓦轴线成30°，第2刀亦成30°但换向另一侧；刀须锋利、用力适当，力过大起波纹；刮大留小、刮重留轻、重迹重刮、轻迹轻刮，起落刀要准、轻、稳"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0010",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e6\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0010\",\"object_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0804\",\"predicate\":\"requires_tool\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"刮削环节以刮刀为作业刀具，并要求刀刃保持锋利。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802\",\"unknowns\":\"\",\"value\":\"第4步刮削作业的持刀与走刀要求\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e6"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0804",
+      "predicate": "requires_tool",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "刮削环节以刮刀为作业刀具，并要求刀刃保持锋利。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802",
+      "unknowns": "",
+      "value": "第4步刮削作业的持刀与走刀要求"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0011",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e2\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0011\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第5步为刮配质量验收：接触面积与接触点分布、轴瓦圆度圆柱度、配合间隙是否达标，以及曲轴转动力矩或连杆甩动转动的圈数是否在限值内。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802\",\"unknowns\":\"\",\"value\":\"第5步：刮配后按接触面积、接触点分布、圆度圆柱度、配合间隙及转动力矩（或连杆甩动圈数）逐项验收\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第5步为刮配质量验收：接触面积与接触点分布、轴瓦圆度圆柱度、配合间隙是否达标，以及曲轴转动力矩或连杆甩动转动的圈数是否在限值内。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802",
+      "unknowns": "",
+      "value": "第5步：刮配后按接触面积、接触点分布、圆度圆柱度、配合间隙及转动力矩（或连杆甩动圈数）逐项验收"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0012",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e2\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0012\",\"object_id\":null,\"predicate\":\"has_limit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"验收指标一：刮好的轴瓦与轴颈接触面积须达到75%以上，接触点还要分布均匀。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802\",\"unknowns\":\"\",\"value\":\"刮配后轴瓦与轴颈接触面积应不低于75%，且接触点分布均匀\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_limit",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "验收指标一：刮好的轴瓦与轴颈接触面积须达到75%以上，接触点还要分布均匀。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802",
+      "unknowns": "",
+      "value": "刮配后轴瓦与轴颈接触面积应不低于75%，且接触点分布均匀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0013",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e2\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0013\",\"object_id\":null,\"predicate\":\"has_limit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"验收指标二：刮配完成后轴瓦的圆度与圆柱度应控制在0.02～0.03mm。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802\",\"unknowns\":\"\",\"value\":\"刮配后轴瓦圆度和圆柱度应为0.02～0.03mm\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_limit",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "验收指标二：刮配完成后轴瓦的圆度与圆柱度应控制在0.02～0.03mm。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802",
+      "unknowns": "",
+      "value": "刮配后轴瓦圆度和圆柱度应为0.02～0.03mm"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0014",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"前\",\"提\",\"：\",\"单\",\"道\",\"主\",\"轴\",\"承\",\"配\",\"合\",\"间\",\"隙\",\"符\",\"合\",\"标\",\"准\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e2\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0014\",\"object_id\":null,\"predicate\":\"has_limit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"验收指标三：配合间隙以技术说明书的规定为准；在单道主轴承配合间隙合格的前提下，曲轴的转动力矩不得超过10N·m。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802\",\"unknowns\":\"\",\"value\":\"配合间隙按技术说明书规定；单道主轴承间隙达标时，曲轴转动力矩不大于10N·m\"}",
+      "conditions": [
+        "前",
+        "提",
+        "：",
+        "单",
+        "道",
+        "主",
+        "轴",
+        "承",
+        "配",
+        "合",
+        "间",
+        "隙",
+        "符",
+        "合",
+        "标",
+        "准",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_limit",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "验收指标三：配合间隙以技术说明书的规定为准；在单道主轴承配合间隙合格的前提下，曲轴的转动力矩不得超过10N·m。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802",
+      "unknowns": "",
+      "value": "配合间隙按技术说明书规定；单道主轴承间隙达标时，曲轴转动力矩不大于10N·m"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0015",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"前\",\"提\",\"：\",\"连\",\"杆\",\"轴\",\"承\",\"配\",\"合\",\"间\",\"隙\",\"符\",\"合\",\"标\",\"准\",\"值\",\"；\",\"操\",\"作\",\"：\",\"连\",\"杆\",\"按\",\"规\",\"定\",\"装\",\"在\",\"轴\",\"颈\",\"上\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e2\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0015\",\"object_id\":null,\"predicate\":\"has_limit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"验收指标四：连杆轴承的配合间隙达到标准值、连杆按规定装到轴颈上以后，用手甩一下连杆的小头，连杆应当能转上 1.25～1.75 圈。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802\",\"unknowns\":\"\",\"value\":\"连杆轴承间隙达标并按规定装复后，手甩连杆小头应能使连杆转动1.25～1.75圈\"}",
+      "conditions": [
+        "前",
+        "提",
+        "：",
+        "连",
+        "杆",
+        "轴",
+        "承",
+        "配",
+        "合",
+        "间",
+        "隙",
+        "符",
+        "合",
+        "标",
+        "准",
+        "值",
+        "；",
+        "操",
+        "作",
+        "：",
+        "连",
+        "杆",
+        "按",
+        "规",
+        "定",
+        "装",
+        "在",
+        "轴",
+        "颈",
+        "上",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_limit",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "验收指标四：连杆轴承的配合间隙达到标准值、连杆按规定装到轴颈上以后，用手甩一下连杆的小头，连杆应当能转上 1.25～1.75 圈。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802",
+      "unknowns": "",
+      "value": "连杆轴承间隙达标并按规定装复后，手甩连杆小头应能使连杆转动1.25～1.75圈"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0016",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e3\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0016\",\"object_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0807\",\"predicate\":\"has_answer\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第二篇问6提出如何选配、安装活塞环以及测量活塞环三隙；答案对应活塞环选配、安装与三隙检验工艺实体，下分选配、检验、安装三部分。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0806\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0807",
+      "predicate": "has_answer",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第二篇问6提出如何选配、安装活塞环以及测量活塞环三隙；答案对应活塞环选配、安装与三隙检验工艺实体，下分选配、检验、安装三部分。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0806",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0017",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e3\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0017\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"选配规则：活塞环直径尺寸与活塞一样分标准尺寸和加大修理尺寸，但没有分组尺寸；标准尺寸的气缸和活塞用标准活塞环，加大尺寸的气缸和活塞则选同一修理尺寸级别的活塞环。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0807\",\"unknowns\":\"\",\"value\":\"选配：活塞环直径只有标准尺寸和加大修理尺寸两档、不分组；标准气缸与活塞配标准环，加大尺寸的气缸与活塞配同一修理级别的环\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "选配规则：活塞环直径尺寸与活塞一样分标准尺寸和加大修理尺寸，但没有分组尺寸；标准尺寸的气缸和活塞用标准活塞环，加大尺寸的气缸和活塞则选同一修理尺寸级别的活塞环。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0807",
+      "unknowns": "",
+      "value": "选配：活塞环直径只有标准尺寸和加大修理尺寸两档、不分组；标准气缸与活塞配标准环，加大尺寸的气缸与活塞配同一修理级别的环"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0018",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"工\",\"况\",\"：\",\"两\",\"次\",\"大\",\"修\",\"之\",\"间\",\"、\",\"二\",\"级\",\"维\",\"护\",\"；\",\"判\",\"据\",\"：\",\"气\",\"缸\",\"最\",\"大\",\"圆\",\"柱\",\"度\",\"误\",\"差\",\"0\",\".\",\"0\",\"9\",\"～\",\"0\",\".\",\"1\",\"1\",\"m\",\"m\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e4\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0018\",\"object_id\":null,\"predicate\":\"applies_when\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"换环时机：发动机处于两次大修之间做二级维护时，若测得气缸最大圆柱度误差已到0.09～0.11mm，可采用更换活塞环的办法改善发动机性能，从而拉长下次大修的间隔里程。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0807\",\"unknowns\":\"\",\"value\":\"两次大修之间的二级维护中，气缸最大圆柱度误差达0.09～0.11mm时可换活塞环\"}",
+      "conditions": [
+        "工",
+        "况",
+        "：",
+        "两",
+        "次",
+        "大",
+        "修",
+        "之",
+        "间",
+        "、",
+        "二",
+        "级",
+        "维",
+        "护",
+        "；",
+        "判",
+        "据",
+        "：",
+        "气",
+        "缸",
+        "最",
+        "大",
+        "圆",
+        "柱",
+        "度",
+        "误",
+        "差",
+        "0",
+        ".",
+        "0",
+        "9",
+        "～",
+        "0",
+        ".",
+        "1",
+        "1",
+        "m",
+        "m",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e4"
+      ],
+      "measurement": null,
+      "predicate": "applies_when",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "换环时机：发动机处于两次大修之间做二级维护时，若测得气缸最大圆柱度误差已到0.09～0.11mm，可采用更换活塞环的办法改善发动机性能，从而拉长下次大修的间隔里程。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0807",
+      "unknowns": "",
+      "value": "两次大修之间的二级维护中，气缸最大圆柱度误差达0.09～0.11mm时可换活塞环"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0019",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e5\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0019\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"活塞环弹力的意义：它是气缸获得密封的必要条件；弹力偏大会加重气缸磨损，偏小则密封性能下降。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0809\",\"unknowns\":\"\",\"value\":\"弹力是保证气缸密封性的必要条件；弹力过大会加剧气缸磨损，过小则密封性变差\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e5"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "活塞环弹力的意义：它是气缸获得密封的必要条件；弹力偏大会加重气缸磨损，偏小则密封性能下降。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0809",
+      "unknowns": "",
+      "value": "弹力是保证气缸密封性的必要条件；弹力过大会加剧气缸磨损，过小则密封性变差"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0020",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"量\",\"具\",\"：\",\"弹\",\"力\",\"仪\",\"、\",\"量\",\"块\",\"；\",\"操\",\"作\",\"要\",\"点\",\"：\",\"环\",\"开\",\"口\",\"置\",\"水\",\"平\",\"、\",\"端\",\"隙\",\"压\",\"至\",\"标\",\"准\",\"值\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e5\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0020\",\"object_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0810\",\"predicate\":\"measured_by\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"弹力检验操作：把环放到弹力仪上并让环的开口处于水平位置，移动量块将活塞环端隙压缩到标准值，此时从量块刻度位置读出作用在环上的力，该数值就是活塞环的弹力。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0809\",\"unknowns\":\"\",\"value\":\"环置于弹力仪上、开口保持水平，移动量块把端隙压到标准值，由量块位置读出的力即弹力\"}",
+      "conditions": [
+        "量",
+        "具",
+        "：",
+        "弹",
+        "力",
+        "仪",
+        "、",
+        "量",
+        "块",
+        "；",
+        "操",
+        "作",
+        "要",
+        "点",
+        "：",
+        "环",
+        "开",
+        "口",
+        "置",
+        "水",
+        "平",
+        "、",
+        "端",
+        "隙",
+        "压",
+        "至",
+        "标",
+        "准",
+        "值",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e5"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0810",
+      "predicate": "measured_by",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "弹力检验操作：把环放到弹力仪上并让环的开口处于水平位置，移动量块将活塞环端隙压缩到标准值，此时从量块刻度位置读出作用在环上的力，该数值就是活塞环的弹力。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0809",
+      "unknowns": "",
+      "value": "环置于弹力仪上、开口保持水平，移动量块把端隙压到标准值，由量块位置读出的力即弹力"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0021",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0021\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"漏光度的简易检查办法：把环平着装进气缸上部，再用活塞头部把它推到缸内；在环的上方盖一块比缸径略小的遮光板，缸的下方放置灯光，从上面观察环与缸壁之间是否透光；漏光程度用塞尺配合量角器量出来。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0807\",\"unknowns\":\"\",\"value\":\"环平装入缸上部，用活塞推入，上盖遮光板，下方放灯，从上方观察，塞尺加量角器测量\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "漏光度的简易检查办法：把环平着装进气缸上部，再用活塞头部把它推到缸内；在环的上方盖一块比缸径略小的遮光板，缸的下方放置灯光，从上面观察环与缸壁之间是否透光；漏光程度用塞尺配合量角器量出来。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0807",
+      "unknowns": "",
+      "value": "环平装入缸上部，用活塞推入，上盖遮光板，下方放灯，从上方观察，塞尺加量角器测量"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0022",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0022\",\"object_id\":null,\"predicate\":\"has_limit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"对漏光度的第一项要求：环开口左右各约 30° 的范围内不能有透光。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0811\",\"unknowns\":\"\",\"value\":\"环端口左右约 30° 范围内不允许漏光\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_limit",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "对漏光度的第一项要求：环开口左右各约 30° 的范围内不能有透光。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0811",
+      "unknowns": "",
+      "value": "环端口左右约 30° 范围内不允许漏光"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0023",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0023\",\"object_id\":null,\"predicate\":\"has_limit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"对漏光度的第二项要求：同一道环上透光处不得超过两处，而且每一处透光弧长所对应的圆心角不能大于 25°。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0811\",\"unknowns\":\"\",\"value\":\"同一道环漏光不多于两处；每处圆心角不超过 25°\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_limit",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "对漏光度的第二项要求：同一道环上透光处不得超过两处，而且每一处透光弧长所对应的圆心角不能大于 25°。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0811",
+      "unknowns": "",
+      "value": "同一道环漏光不多于两处；每处圆心角不超过 25°"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0024",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0024\",\"object_id\":null,\"predicate\":\"has_limit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"对漏光度的第三项要求：同一道环上各处透光弧长对应的圆心角加在一起，不能超过 45°。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0811\",\"unknowns\":\"\",\"value\":\"同一道环各处漏光圆心角之和不超过 45°\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_limit",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "对漏光度的第三项要求：同一道环上各处透光弧长对应的圆心角加在一起，不能超过 45°。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0811",
+      "unknowns": "",
+      "value": "同一道环各处漏光圆心角之和不超过 45°"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0025",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0025\",\"object_id\":null,\"predicate\":\"has_limit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"对漏光度的第四项要求：透光缝隙不得大于 0.03mm；如果缝隙小于 0.015mm，圆心角之和可以放宽到 120°。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0811\",\"unknowns\":\"\",\"value\":\"漏光缝隙不大于 0.03mm；缝隙小于 0.015mm 时圆心角之和可放宽至 120°\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_limit",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "对漏光度的第四项要求：透光缝隙不得大于 0.03mm；如果缝隙小于 0.015mm，圆心角之和可以放宽到 120°。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0811",
+      "unknowns": "",
+      "value": "漏光缝隙不大于 0.03mm；缝隙小于 0.015mm 时圆心角之和可放宽至 120°"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0026",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e2\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0026\",\"object_id\":null,\"predicate\":\"shown_in_figure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图 2-14 画出了漏光度检查的布置：一块遮光板盖在缸内的活塞环上方，灯泡放在气缸下面往上照。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0811\",\"unknowns\":\"\",\"value\":\"图2-14：遮光板压在活塞环上方，灯泡在气缸下方\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e2"
+      ],
+      "measurement": null,
+      "predicate": "shown_in_figure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图 2-14 画出了漏光度检查的布置：一块遮光板盖在缸内的活塞环上方，灯泡放在气缸下面往上照。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0811",
+      "unknowns": "",
+      "value": "图2-14：遮光板压在活塞环上方，灯泡在气缸下方"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0027",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e3\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0027\",\"object_id\":null,\"predicate\":\"has_definition\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"端隙的定义：环平装到气缸里以后两端之间留出的间隙，这一间隙通常在 0.25～0.50mm 之间。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0812\",\"unknowns\":\"\",\"value\":\"端隙一般为 0.25～0.50mm\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_definition",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "端隙的定义：环平装到气缸里以后两端之间留出的间隙，这一间隙通常在 0.25～0.50mm 之间。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0812",
+      "unknowns": "",
+      "value": "端隙一般为 0.25～0.50mm"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0028",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e3\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0028\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"检查端隙时要把环送进气缸，书中特别提醒：送入时应借助活塞的头部。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0812\",\"unknowns\":\"\",\"value\":\"用活塞的头部把活塞环推入气缸\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "检查端隙时要把环送进气缸，书中特别提醒：送入时应借助活塞的头部。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0812",
+      "unknowns": "",
+      "value": "用活塞的头部把活塞环推入气缸"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0029",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e4\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0029\",\"object_id\":null,\"predicate\":\"shown_in_figure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图 2-15 画的是端隙检查：在气缸内用塞尺测量活塞环开口的间隙。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0812\",\"unknowns\":\"\",\"value\":\"图2-15：塞尺量端隙\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e4"
+      ],
+      "measurement": null,
+      "predicate": "shown_in_figure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图 2-15 画的是端隙检查：在气缸内用塞尺测量活塞环开口的间隙。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0812",
+      "unknowns": "",
+      "value": "图2-15：塞尺量端隙"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0030",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e5\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0030\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"侧隙的滚动手感检查：把环放进环槽，沿环槽滚一整圈，环应当滚动顺畅，既不晃动，也没有卡滞。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0813\",\"unknowns\":\"\",\"value\":\"环放入环槽滚一圈，应滚动自如，既不松动也无阻滞\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e5"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "侧隙的滚动手感检查：把环放进环槽，沿环槽滚一整圈，环应当滚动顺畅，既不晃动，也没有卡滞。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0813",
+      "unknowns": "",
+      "value": "环放入环槽滚一圈，应滚动自如，既不松动也无阻滞"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0031",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0031\",\"object_id\":null,\"predicate\":\"has_limit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"用塞尺量侧隙得到的数值：通常落在 0.02～0.05mm 之间，最大允许到 0.15mm；其余各类环是 0.03～0.07mm；油环则是 0.025～0.07mm。书中没有点明第一档数值对应的是哪一类环。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0813\",\"unknowns\":\"第一档数值（0.02～0.05mm、极限 0.15mm）所指的环型书中未明示\",\"value\":\"塞尺测量：一般为 0.02～0.05mm，极限 0.15mm；其他环 0.03～0.07mm；油环 0.025～0.07mm\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_limit",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "用塞尺量侧隙得到的数值：通常落在 0.02～0.05mm 之间，最大允许到 0.15mm；其余各类环是 0.03～0.07mm；油环则是 0.025～0.07mm。书中没有点明第一档数值对应的是哪一类环。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0813",
+      "unknowns": "第一档数值（0.02～0.05mm、极限 0.15mm）所指的环型书中未明示",
+      "value": "塞尺测量：一般为 0.02～0.05mm，极限 0.15mm；其他环 0.03～0.07mm；油环 0.025～0.07mm"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0032",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0032\",\"object_id\":null,\"predicate\":\"has_consequence\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"侧隙偏大带来的后果：活塞环的泵油作用变得更厉害，活塞环岸也容易因疲劳而碎裂。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0813\",\"unknowns\":\"\",\"value\":\"过大：泵油作用加剧，环岸易疲劳破碎\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_consequence",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "侧隙偏大带来的后果：活塞环的泵油作用变得更厉害，活塞环岸也容易因疲劳而碎裂。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0813",
+      "unknowns": "",
+      "value": "过大：泵油作用加剧，环岸易疲劳破碎"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0033",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0033\",\"object_id\":null,\"predicate\":\"has_consequence\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"侧隙偏小带来的后果：环会被卡死在环槽里，结果造成拉缸。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0813\",\"unknowns\":\"\",\"value\":\"过小：环卡死在槽内，造成拉缸\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_consequence",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "侧隙偏小带来的后果：环会被卡死在环槽里，结果造成拉缸。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0813",
+      "unknowns": "",
+      "value": "过小：环卡死在槽内，造成拉缸"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0034",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0034\",\"object_id\":null,\"predicate\":\"has_remedy\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"侧隙过小时的处理：可以用车削的办法把活塞环槽加宽。现代汽车的活塞环一般经过表面喷钼之类的强化处理，所以不提倡用研磨环的办法来修整侧隙。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0813\",\"unknowns\":\"\",\"value\":\"过小时用车削法加宽活塞环槽；不宜用研磨环的办法修整\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_remedy",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "侧隙过小时的处理：可以用车削的办法把活塞环槽加宽。现代汽车的活塞环一般经过表面喷钼之类的强化处理，所以不提倡用研磨环的办法来修整侧隙。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0813",
+      "unknowns": "",
+      "value": "过小时用车削法加宽活塞环槽；不宜用研磨环的办法修整"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0035",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e2\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0035\",\"object_id\":null,\"predicate\":\"shown_in_figure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图 2-16 画的是侧隙检查：一只手把活塞持平，另一只手用塞尺在环与环槽之间测量。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0813\",\"unknowns\":\"\",\"value\":\"图2-16：塞尺在环槽处量侧隙\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e2"
+      ],
+      "measurement": null,
+      "predicate": "shown_in_figure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图 2-16 画的是侧隙检查：一只手把活塞持平，另一只手用塞尺在环与环槽之间测量。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0813",
+      "unknowns": "",
+      "value": "图2-16：塞尺在环槽处量侧隙"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0036",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e3\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0036\",\"object_id\":null,\"predicate\":\"has_definition\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"背隙的定义：活塞连同活塞环装进气缸之后，活塞环的外圆柱面与活塞环槽底面之间留出的间隙。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0814\",\"unknowns\":\"\",\"value\":\"活塞与环装入气缸后，环外圆柱面与环槽底之间的间隙\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_definition",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "背隙的定义：活塞连同活塞环装进气缸之后，活塞环的外圆柱面与活塞环槽底面之间留出的间隙。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0814",
+      "unknowns": "",
+      "value": "活塞与环装入气缸后，环外圆柱面与环槽底之间的间隙"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0037",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e3\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0037\",\"object_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0816\",\"predicate\":\"measured_by\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"为了测量方便，通常把环装进环槽后，取环槽深度与活塞环径向厚度之差作为背隙值：让环落到槽底，再用深度游标卡尺读出环的外圆柱面比环岸低多少。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0814\",\"unknowns\":\"\",\"value\":\"环槽深度与环径向厚度之差；环落入槽底后用深度游标卡尺读出环外圆面低于环岸的数值\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0816",
+      "predicate": "measured_by",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "为了测量方便，通常把环装进环槽后，取环槽深度与活塞环径向厚度之差作为背隙值：让环落到槽底，再用深度游标卡尺读出环的外圆柱面比环岸低多少。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0814",
+      "unknowns": "",
+      "value": "环槽深度与环径向厚度之差；环落入槽底后用深度游标卡尺读出环外圆面低于环岸的数值"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0038",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e3\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0038\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"另一种更准确的测法：把活塞环放进缸内测量环的内径，再测量活塞环槽的底径，然后计算得到背隙。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0814\",\"unknowns\":\"\",\"value\":\"另一法：缸内测环内径，再测活塞环槽底径，计算背隙\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "另一种更准确的测法：把活塞环放进缸内测量环的内径，再测量活塞环槽的底径，然后计算得到背隙。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0814",
+      "unknowns": "",
+      "value": "另一法：缸内测环内径，再测活塞环槽底径，计算背隙"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0039",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e3\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0039\",\"object_id\":null,\"predicate\":\"has_limit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"背隙通常在 0.5～1.0mm；如果偏小，应更换活塞环或者把环槽车深一些。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0814\",\"unknowns\":\"\",\"value\":\"背隙一般为 0.5～1.0mm；过小时换环或车深环槽\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_limit",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "背隙通常在 0.5～1.0mm；如果偏小，应更换活塞环或者把环槽车深一些。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0814",
+      "unknowns": "",
+      "value": "背隙一般为 0.5～1.0mm；过小时换环或车深环槽"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0040",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e4\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0040\",\"object_id\":null,\"predicate\":\"has_constraint\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"安装活塞环的一条禁令：不许把环硬性扭曲，也不许把它撑得过大。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0807\",\"unknowns\":\"\",\"value\":\"不得将活塞环强行扭曲或撑开过大\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_constraint",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "安装活塞环的一条禁令：不许把环硬性扭曲，也不许把它撑得过大。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0807",
+      "unknowns": "",
+      "value": "不得将活塞环强行扭曲或撑开过大"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0041",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e4\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0041\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"安装顺序：先在活塞环和环槽表面抹上润滑油，然后从最下面的油环装起。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0807\",\"unknowns\":\"\",\"value\":\"环及环槽表面涂润滑油；从最下部的油环开始装\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "安装顺序：先在活塞环和环槽表面抹上润滑油，然后从最下面的油环装起。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0807",
+      "unknowns": "",
+      "value": "环及环槽表面涂润滑油；从最下部的油环开始装"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0042",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e4\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0042\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"撑簧油环的装法：弹簧先装，环体后装，弹簧的接头要放在环体开口的正对面。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0817\",\"unknowns\":\"\",\"value\":\"先装弹簧，再装环体，弹簧接头位于环体开口对面\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "撑簧油环的装法：弹簧先装，环体后装，弹簧的接头要放在环体开口的正对面。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0817",
+      "unknowns": "",
+      "value": "先装弹簧，再装环体，弹簧接头位于环体开口对面"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0043",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e4\",\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p59:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0043\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"钢带组合油环的装法：衬簧先装，上下刮片后装；衬簧接头与上下刮片开口之间沿圆周方向要错开 3cm 以上。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0818\",\"unknowns\":\"\",\"value\":\"先装衬簧，再装上下刮片；衬簧接头与刮片开口沿圆周相隔 3cm 以上\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e4",
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p59:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "钢带组合油环的装法：衬簧先装，上下刮片后装；衬簧接头与上下刮片开口之间沿圆周方向要错开 3cm 以上。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0818",
+      "unknowns": "",
+      "value": "先装衬簧，再装上下刮片；衬簧接头与刮片开口沿圆周相隔 3cm 以上"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0044",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p59:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0044\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"气环的朝向：带有标记的一面要朝向活塞顶部；若没有标记，就把带内台阶或内倒角的那一面朝下，千万不能装反。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0819\",\"unknowns\":\"\",\"value\":\"有标记的一面朝活塞顶部；无标记则内台阶或内倒角的一面朝下，切勿装反\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p59:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "气环的朝向：带有标记的一面要朝向活塞顶部；若没有标记，就把带内台阶或内倒角的那一面朝下，千万不能装反。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0819",
+      "unknowns": "",
+      "value": "有标记的一面朝活塞顶部；无标记则内台阶或内倒角的一面朝下，切勿装反"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0045",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p59:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0045\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"各道环装进环槽之后，开口要彼此错开 90°～120°，并且开口部位不要正对活塞销。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0807\",\"unknowns\":\"\",\"value\":\"各道环开口互错 90°～120°，开口不对着活塞销\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p59:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "各道环装进环槽之后，开口要彼此错开 90°～120°，并且开口部位不要正对活塞销。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0807",
+      "unknowns": "",
+      "value": "各道环开口互错 90°～120°，开口不对着活塞销"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0046",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p59:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0046\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"用活塞环卡箍把各道环收紧，再把活塞连杆组平稳、小心地推入气缸；装配时注意活塞顶上的箭头要指向发动机前端。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0807\",\"unknowns\":\"\",\"value\":\"用活塞环卡箍收紧各环，活塞连杆组平稳推入气缸；活塞顶部箭头朝发动机前端\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p59:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "用活塞环卡箍把各道环收紧，再把活塞连杆组平稳、小心地推入气缸；装配时注意活塞顶上的箭头要指向发动机前端。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0807",
+      "unknowns": "",
+      "value": "用活塞环卡箍收紧各环，活塞连杆组平稳推入气缸；活塞顶部箭头朝发动机前端"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0047",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p59:e2\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0047\",\"object_id\":null,\"predicate\":\"shown_in_figure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图 2-17 分两幅：a）从活塞顶看，第 1 道压缩环、第 2 道压缩环、油环刮片 1 和刮片 2 的开口相互错开，箭头指向前端；b）活塞顶的前端标记以及把活塞向下推入的方向。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0807\",\"unknowns\":\"\",\"value\":\"图2-17a：四道开口相互错开、箭头指向前端；b：前端标记与下推方向\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p59:e2"
+      ],
+      "measurement": null,
+      "predicate": "shown_in_figure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图 2-17 分两幅：a）从活塞顶看，第 1 道压缩环、第 2 道压缩环、油环刮片 1 和刮片 2 的开口相互错开，箭头指向前端；b）活塞顶的前端标记以及把活塞向下推入的方向。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0807",
+      "unknowns": "",
+      "value": "图2-17a：四道开口相互错开、箭头指向前端；b：前端标记与下推方向"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0048",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p60:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0048\",\"object_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0823\",\"predicate\":\"has_answer\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第二篇问 7 问的是怎样测量活塞与缸壁的间隙；答案给出一种用塞尺加弹簧秤的拉力测量法，并提到用千分尺和量缸表计算的办法。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0821\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p60:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0823",
+      "predicate": "has_answer",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第二篇问 7 问的是怎样测量活塞与缸壁的间隙；答案给出一种用塞尺加弹簧秤的拉力测量法，并提到用千分尺和量缸表计算的办法。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0821",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0049",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p60:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0049\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"书中给出的活塞与气缸壁之间的间隙是 0.02～0.04mm。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0822\",\"unknowns\":\"\",\"value\":\"活塞与气缸壁的间隙 0.02～0.04mm\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p60:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "书中给出的活塞与气缸壁之间的间隙是 0.02～0.04mm。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0822",
+      "unknowns": "",
+      "value": "活塞与气缸壁的间隙 0.02～0.04mm"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0050",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p60:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0050\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"塞尺拉力法的准备：把气缸和活塞擦干净；把规格为长 200mm、宽 13mm、厚 0.03mm 的塞尺预先放在缸内承受侧压力较大的那一侧（发动机右侧）；活塞倒置且前后方向不变，让裙部大径方向对正塞尺后推入，直到下缘与气缸上平面齐平。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0823\",\"unknowns\":\"\",\"value\":\"200mm×13mm×0.03mm 塞尺预置于缸内受侧压力较大一侧（发动机右侧），倒置活塞推入至下缘与缸体上平面齐平\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p60:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "塞尺拉力法的准备：把气缸和活塞擦干净；把规格为长 200mm、宽 13mm、厚 0.03mm 的塞尺预先放在缸内承受侧压力较大的那一侧（发动机右侧）；活塞倒置且前后方向不变，让裙部大径方向对正塞尺后推入，直到下缘与气缸上平面齐平。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0823",
+      "unknowns": "",
+      "value": "200mm×13mm×0.03mm 塞尺预置于缸内受侧压力较大一侧（发动机右侧），倒置活塞推入至下缘与缸体上平面齐平"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0051",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p60:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0051\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"一手握住活塞，另一手用弹簧秤把塞尺拉出来；拉力应当符合规定，各缸之间的拉力差不得超过 9.8N，书中所列拉力计的标准值为 22.5～36.5N·m。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0823\",\"unknowns\":\"原文写作“拉力计的标准力矩为 22.5～36.5N·m”，单位是力矩而所测为拉力，疑为原文用词问题，照录\",\"value\":\"弹簧秤拉出塞尺；各缸拉力差不超过 9.8N；书中所列“标准力矩”22.5～36.5N·m\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p60:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "一手握住活塞，另一手用弹簧秤把塞尺拉出来；拉力应当符合规定，各缸之间的拉力差不得超过 9.8N，书中所列拉力计的标准值为 22.5～36.5N·m。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0823",
+      "unknowns": "原文写作“拉力计的标准力矩为 22.5～36.5N·m”，单位是力矩而所测为拉力，疑为原文用词问题，照录",
+      "value": "弹簧秤拉出塞尺；各缸拉力差不超过 9.8N；书中所列“标准力矩”22.5～36.5N·m"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0052",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p60:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0052\",\"object_id\":null,\"predicate\":\"measured_by\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"另一种做法：用外径千分尺测出活塞的最大直径，再用量缸表测出气缸的最大直径，两者相减即得到气缸与活塞的配合间隙。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0822\",\"unknowns\":\"\",\"value\":\"外径千分尺测活塞最大直径，量缸表测气缸最大直径，相减得配合间隙\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p60:e1"
+      ],
+      "measurement": null,
+      "predicate": "measured_by",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "另一种做法：用外径千分尺测出活塞的最大直径，再用量缸表测出气缸的最大直径，两者相减即得到气缸与活塞的配合间隙。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0822",
+      "unknowns": "",
+      "value": "外径千分尺测活塞最大直径，量缸表测气缸最大直径，相减得配合间隙"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0053",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p60:e2\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0053\",\"object_id\":null,\"predicate\":\"shown_in_figure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图 2-18 画的是配合间隙的测量：活塞倒置在气缸体内，拉力计勾住塞尺向上拉。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0823\",\"unknowns\":\"\",\"value\":\"图2-18：拉力计向上拉塞尺，活塞倒置在气缸体内\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p60:e2"
+      ],
+      "measurement": null,
+      "predicate": "shown_in_figure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图 2-18 画的是配合间隙的测量：活塞倒置在气缸体内，拉力计勾住塞尺向上拉。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0823",
+      "unknowns": "",
+      "value": "图2-18：拉力计向上拉塞尺，活塞倒置在气缸体内"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0054",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p60:e3\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0054\",\"object_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0826\",\"predicate\":\"has_answer\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第二篇问 8 问的是怎样选配轴承；答案从轴颈尺寸、圆弧长度、经验检查、定位凸点与瓦背、弹性五个方面提出要求。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0825\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p60:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0826",
+      "predicate": "has_answer",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第二篇问 8 问的是怎样选配轴承；答案从轴颈尺寸、圆弧长度、经验检查、定位凸点与瓦背、弹性五个方面提出要求。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0825",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0055",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p60:e3\",\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0055\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"按轴颈选配：连杆轴颈和主轴颈的修理尺寸每一级减小 0.25mm，并在数值前加“-”号表示轴颈缩小；轴承座孔的圆度和圆柱度误差不得大于 0.025mm。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0826\",\"unknowns\":\"\",\"value\":\"轴颈修理尺寸每级减小 0.25mm 并标“-”号；轴承座孔圆度、圆柱度误差不超过 0.025mm\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p60:e3",
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "按轴颈选配：连杆轴颈和主轴颈的修理尺寸每一级减小 0.25mm，并在数值前加“-”号表示轴颈缩小；轴承座孔的圆度和圆柱度误差不得大于 0.025mm。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0826",
+      "unknowns": "",
+      "value": "轴颈修理尺寸每级减小 0.25mm 并标“-”号；轴承座孔圆度、圆柱度误差不超过 0.025mm"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0056",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0056\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"轴承高出量通常在 0.03～0.05mm，连杆轴承的高出量为 0.035～0.06mm；柴油机的高出量比汽油机略大。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0827\",\"unknowns\":\"\",\"value\":\"轴承高出量一般 0.03～0.05mm；连杆轴承 0.035～0.06mm；柴油机略大于汽油机\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "轴承高出量通常在 0.03～0.05mm，连杆轴承的高出量为 0.035～0.06mm；柴油机的高出量比汽油机略大。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0827",
+      "unknowns": "",
+      "value": "轴承高出量一般 0.03～0.05mm；连杆轴承 0.035～0.06mm；柴油机略大于汽油机"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0057",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0057\",\"object_id\":null,\"predicate\":\"measured_by\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"高出量的一种测法：把轴承装进承孔，按规定力矩拧紧两个轴承螺栓，然后将其中的一个完全松开，用间隙规检查承孔剖分面处的间隙，这个间隙就是高出量。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0827\",\"unknowns\":\"\",\"value\":\"按规定力矩拧紧两螺栓后完全松开其中一个，用间隙规检查承孔剖分面间隙\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e1"
+      ],
+      "measurement": null,
+      "predicate": "measured_by",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "高出量的一种测法：把轴承装进承孔，按规定力矩拧紧两个轴承螺栓，然后将其中的一个完全松开，用间隙规检查承孔剖分面处的间隙，这个间隙就是高出量。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0827",
+      "unknowns": "",
+      "value": "按规定力矩拧紧两螺栓后完全松开其中一个，用间隙规检查承孔剖分面间隙"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0058",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e2\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0058\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"经验检查的做法：把轴承装好、扣上轴承盖，按规定力矩先拧紧一端的螺栓，再在另一端轴承座与盖之间的平面上插入一片 0.05mm 厚的垫片。把这一端的螺栓拧至 10～20N·m 时垫片仍抽不出来，说明轴承长度合适；能抽出来说明偏长；还没加力就已经抽不动，说明偏短，要重新选配。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0826\",\"unknowns\":\"\",\"value\":\"插入 0.05mm 垫片，螺栓拧到 10～20N·m 时抽不出为合适；抽得出为过长；未加力即抽不出为过短\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "经验检查的做法：把轴承装好、扣上轴承盖，按规定力矩先拧紧一端的螺栓，再在另一端轴承座与盖之间的平面上插入一片 0.05mm 厚的垫片。把这一端的螺栓拧至 10～20N·m 时垫片仍抽不出来，说明轴承长度合适；能抽出来说明偏长；还没加力就已经抽不动，说明偏短，要重新选配。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0826",
+      "unknowns": "",
+      "value": "插入 0.05mm 垫片，螺栓拧到 10～20N·m 时抽不出为合适；抽得出为过长；未加力即抽不出为过短"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0059",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e3\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0059\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"轴承定位凸点的作用：让轴承在座孔内沿圆周方向和轴向得到定位；凸点损坏失效后，轴承会发生走外圆。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0828\",\"unknowns\":\"\",\"value\":\"轴承在座孔内圆周方向和轴向的定位结构；失效后轴承走外圆\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "轴承定位凸点的作用：让轴承在座孔内沿圆周方向和轴向得到定位；凸点损坏失效后，轴承会发生走外圆。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0828",
+      "unknowns": "",
+      "value": "轴承在座孔内圆周方向和轴向的定位结构；失效后轴承走外圆"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0060",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e3\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0060\",\"object_id\":null,\"predicate\":\"has_remedy\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"凸点偏低的处理：可以用尖铣铣出一点来；修不好的就要重新选配轴承。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0828\",\"unknowns\":\"\",\"value\":\"凸点过低可用尖铣铣出些许；无法修复则重新选配\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_remedy",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "凸点偏低的处理：可以用尖铣铣出一点来；修不好的就要重新选配轴承。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0828",
+      "unknowns": "",
+      "value": "凸点过低可用尖铣铣出些许；无法修复则重新选配"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0061",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e3\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0061\",\"object_id\":null,\"predicate\":\"has_requirement\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"对瓦背的要求：背面应光滑且没有斑点，表面粗糙度 Ra 不得超过 1.25μm。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0826\",\"unknowns\":\"\",\"value\":\"瓦背光滑、无斑点，表面粗糙度 Ra 不大于 1.25μm\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_requirement",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "对瓦背的要求：背面应光滑且没有斑点，表面粗糙度 Ra 不得超过 1.25μm。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0826",
+      "unknowns": "",
+      "value": "瓦背光滑、无斑点，表面粗糙度 Ra 不大于 1.25μm"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0062",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e4\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0062\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"弹性方面的要求：新轴承的曲率半径要比轴承座孔的半径大，这样压入座孔后才能靠自身的弹力与座孔贴紧。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0829\",\"unknowns\":\"\",\"value\":\"新轴承曲率半径大于座孔半径，压入后靠自身弹力与座孔贴合紧密\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "弹性方面的要求：新轴承的曲率半径要比轴承座孔的半径大，这样压入座孔后才能靠自身的弹力与座孔贴紧。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0829",
+      "unknowns": "",
+      "value": "新轴承曲率半径大于座孔半径，压入后靠自身弹力与座孔贴合紧密"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0063",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e4\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0063\",\"object_id\":null,\"predicate\":\"has_requirement\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"其他要求：轴承合金表面不得有裂缝和砂眼；合金与瓦背之间要有一定的结合强度，用锤轻敲瓦背时声音应当清脆而不带嘶哑声。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0826\",\"unknowns\":\"本句在 pdf 61 页末截断，余文在 pdf 62\",\"value\":\"合金表面无裂缝、砂眼；合金与瓦背有一定结合强度，轻敲瓦背应清脆无嘶哑\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_requirement",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "其他要求：轴承合金表面不得有裂缝和砂眼；合金与瓦背之间要有一定的结合强度，用锤轻敲瓦背时声音应当清脆而不带嘶哑声。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0826",
+      "unknowns": "本句在 pdf 61 页末截断，余文在 pdf 62",
+      "value": "合金表面无裂缝、砂眼；合金与瓦背有一定结合强度，轻敲瓦背应清脆无嘶哑"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0064",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e5\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0064\",\"object_id\":null,\"predicate\":\"shown_in_figure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图 2-19 用两个尺寸 P、D 以及它们之间的差值来标注轴承的弹开量。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0829\",\"unknowns\":\"\",\"value\":\"图2-19：以尺寸 P、D 及其差值标注弹开量\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e5"
+      ],
+      "measurement": null,
+      "predicate": "shown_in_figure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图 2-19 用两个尺寸 P、D 以及它们之间的差值来标注轴承的弹开量。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0829",
+      "unknowns": "",
+      "value": "图2-19：以尺寸 P、D 及其差值标注弹开量"
+    },
+    {
       "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p16:e1",
       "@type": "auto:Evidence",
       "assetId": null,
@@ -25463,6 +27413,426 @@
       "printedPageLabel": "45",
       "sectionId": "c02q01c",
       "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e3",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e3\",\"locator\":\"MD page:55 + page image p0055_150dpi\",\"observation_summary\":\"本页给出问 5 的题干、刮配的目的、新旧轴瓦的差别以及只刮削巴氏合金轴瓦的限定\",\"pdf_page_index\":55,\"printed_page_label\":\"45\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c02q05up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:55 + page image p0055_150dpi",
+      "observationSummary": "本页给出问 5 的题干、刮配的目的、新旧轴瓦的差别以及只刮削巴氏合金轴瓦的限定",
+      "pdfPageIndex": 55,
+      "printedPageLabel": "45",
+      "sectionId": "c02q05up",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e4",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e4\",\"locator\":\"MD page:55 + page image p0055_150dpi\",\"observation_summary\":\"本页的刮配第 1、2 步：曲轴上架、轴颈涂显色涂料、连杆按规定位置方向装上并均匀拧紧螺栓\",\"pdf_page_index\":55,\"printed_page_label\":\"45\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c02q05up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:55 + page image p0055_150dpi",
+      "observationSummary": "本页的刮配第 1、2 步：曲轴上架、轴颈涂显色涂料、连杆按规定位置方向装上并均匀拧紧螺栓",
+      "pdfPageIndex": 55,
+      "printedPageLabel": "45",
+      "sectionId": "c02q05up",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e5",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e5\",\"locator\":\"MD page:55 + page image p0055_150dpi\",\"observation_summary\":\"本页的刮配第 3 步：转动连杆后拆下，观察接触着色并刮除染色凸出部位\",\"pdf_page_index\":55,\"printed_page_label\":\"45\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c02q05up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:55 + page image p0055_150dpi",
+      "observationSummary": "本页的刮配第 3 步：转动连杆后拆下，观察接触着色并刮除染色凸出部位",
+      "pdfPageIndex": 55,
+      "printedPageLabel": "45",
+      "sectionId": "c02q05up",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e6",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e6\",\"locator\":\"MD page:55 + page image p0055_150dpi\",\"observation_summary\":\"本页的刮配第 4 步起始：持刀与走刀手法（左手握连杆盖、右手持平刮刀、由外向里）\",\"pdf_page_index\":55,\"printed_page_label\":\"45\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c02q05up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:55 + page image p0055_150dpi",
+      "observationSummary": "本页的刮配第 4 步起始：持刀与走刀手法（左手握连杆盖、右手持平刮刀、由外向里）",
+      "pdfPageIndex": 55,
+      "printedPageLabel": "45",
+      "sectionId": "c02q05up",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e1\",\"locator\":\"MD page:56 + page image p0056_150dpi\",\"observation_summary\":\"本页开头承接刮配第 4 步：两刀各与轴瓦轴线成 30° 且方向相反、刮刀保持锋利、刮大留小等要领\",\"pdf_page_index\":56,\"printed_page_label\":\"46\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c02q05up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:56 + page image p0056_150dpi",
+      "observationSummary": "本页开头承接刮配第 4 步：两刀各与轴瓦轴线成 30° 且方向相反、刮刀保持锋利、刮大留小等要领",
+      "pdfPageIndex": 56,
+      "printedPageLabel": "46",
+      "sectionId": "c02q05up",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e2",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e2\",\"locator\":\"MD page:56 + page image p0056_150dpi\",\"observation_summary\":\"本页的刮配第 5 步：接触面积、圆度圆柱度、配合间隙、曲轴转动力矩与连杆甩动圈数等验收指标\",\"pdf_page_index\":56,\"printed_page_label\":\"46\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c02q05up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:56 + page image p0056_150dpi",
+      "observationSummary": "本页的刮配第 5 步：接触面积、圆度圆柱度、配合间隙、曲轴转动力矩与连杆甩动圈数等验收指标",
+      "pdfPageIndex": 56,
+      "printedPageLabel": "46",
+      "sectionId": "c02q05up",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e3",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e3\",\"locator\":\"MD page:56 + page image p0056_150dpi\",\"observation_summary\":\"本页给出问 6 的题干以及活塞环选配规则：标准与加大两档、不分组、按同一修理级别选环\",\"pdf_page_index\":56,\"printed_page_label\":\"46\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c02q05up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:56 + page image p0056_150dpi",
+      "observationSummary": "本页给出问 6 的题干以及活塞环选配规则：标准与加大两档、不分组、按同一修理级别选环",
+      "pdfPageIndex": 56,
+      "printedPageLabel": "46",
+      "sectionId": "c02q05up",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e4",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e4\",\"locator\":\"MD page:56 + page image p0056_150dpi\",\"observation_summary\":\"本页关于更换活塞环的时机：两次大修之间的二级维护中，气缸最大圆柱度误差达到给定数值时可换环\",\"pdf_page_index\":56,\"printed_page_label\":\"46\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c02q05up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:56 + page image p0056_150dpi",
+      "observationSummary": "本页关于更换活塞环的时机：两次大修之间的二级维护中，气缸最大圆柱度误差达到给定数值时可换环",
+      "pdfPageIndex": 56,
+      "printedPageLabel": "46",
+      "sectionId": "c02q05up",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e5",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e5\",\"locator\":\"MD page:56 + page image p0056_150dpi\",\"observation_summary\":\"本页的活塞环弹力检验：弹力对密封的意义，以及在弹力仪上把端隙压到标准值后读力的操作\",\"pdf_page_index\":56,\"printed_page_label\":\"46\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c02q05up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:56 + page image p0056_150dpi",
+      "observationSummary": "本页的活塞环弹力检验：弹力对密封的意义，以及在弹力仪上把端隙压到标准值后读力的操作",
+      "pdfPageIndex": 56,
+      "printedPageLabel": "46",
+      "sectionId": "c02q05up",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e1\",\"locator\":\"MD page:57 + page image p0057_150dpi\",\"observation_summary\":\"本页的活塞环漏光度简易检查法（环推入缸内、上盖遮光板、下方放灯）及四项漏光技术要求\",\"pdf_page_index\":57,\"printed_page_label\":\"47\",\"reader_model\":\"main-session (GLM-5.4)\",\"section_id\":\"c02q05up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:57 + page image p0057_150dpi",
+      "observationSummary": "本页的活塞环漏光度简易检查法（环推入缸内、上盖遮光板、下方放灯）及四项漏光技术要求",
+      "pdfPageIndex": 57,
+      "printedPageLabel": "47",
+      "sectionId": "c02q05up",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c02q05up-57-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"c02q05up-57-1\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e2\",\"locator\":\"MD page:57 图2-14 + page image p0057_150dpi\",\"observation_summary\":\"漏光度检验示意图：标出遮光板、活塞环、气缸与灯泡\",\"pdf_page_index\":57,\"printed_page_label\":\"47\",\"reader_model\":\"main-session (GLM-5.4)\",\"section_id\":\"c02q05up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:57 图2-14 + page image p0057_150dpi",
+      "observationSummary": "漏光度检验示意图：标出遮光板、活塞环、气缸与灯泡",
+      "pdfPageIndex": 57,
+      "printedPageLabel": "47",
+      "sectionId": "c02q05up",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e3",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e3\",\"locator\":\"MD page:57 + page image p0057_150dpi\",\"observation_summary\":\"本页的端隙定义、数值范围，以及用活塞头部把环推入气缸的提醒\",\"pdf_page_index\":57,\"printed_page_label\":\"47\",\"reader_model\":\"main-session (GLM-5.4)\",\"section_id\":\"c02q05up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:57 + page image p0057_150dpi",
+      "observationSummary": "本页的端隙定义、数值范围，以及用活塞头部把环推入气缸的提醒",
+      "pdfPageIndex": 57,
+      "printedPageLabel": "47",
+      "sectionId": "c02q05up",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e4",
+      "@type": "auto:Evidence",
+      "assetId": "c02q05up-57-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"c02q05up-57-2\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e4\",\"locator\":\"MD page:57 图2-15 + page image p0057_150dpi\",\"observation_summary\":\"端隙检查方法示意图：在气缸内用塞尺测量，标出塞尺与活塞环\",\"pdf_page_index\":57,\"printed_page_label\":\"47\",\"reader_model\":\"main-session (GLM-5.4)\",\"section_id\":\"c02q05up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:57 图2-15 + page image p0057_150dpi",
+      "observationSummary": "端隙检查方法示意图：在气缸内用塞尺测量，标出塞尺与活塞环",
+      "pdfPageIndex": 57,
+      "printedPageLabel": "47",
+      "sectionId": "c02q05up",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e5",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e5\",\"locator\":\"MD page:57 + page image p0057_150dpi\",\"observation_summary\":\"本页末的侧隙滚动手感检查起始句（续于下页）\",\"pdf_page_index\":57,\"printed_page_label\":\"47\",\"reader_model\":\"main-session (GLM-5.4)\",\"section_id\":\"c02q05up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:57 + page image p0057_150dpi",
+      "observationSummary": "本页末的侧隙滚动手感检查起始句（续于下页）",
+      "pdfPageIndex": 57,
+      "printedPageLabel": "47",
+      "sectionId": "c02q05up",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e1\",\"locator\":\"MD page:58 + page image p0058_150dpi\",\"observation_summary\":\"本页的侧隙数值、过大与过小的后果、加宽环槽与不研磨环的处置\",\"pdf_page_index\":58,\"printed_page_label\":\"48\",\"reader_model\":\"main-session (GLM-5.4)\",\"section_id\":\"c02q05up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:58 + page image p0058_150dpi",
+      "observationSummary": "本页的侧隙数值、过大与过小的后果、加宽环槽与不研磨环的处置",
+      "pdfPageIndex": 58,
+      "printedPageLabel": "48",
+      "sectionId": "c02q05up",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c02q05up-58-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"c02q05up-58-1\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e2\",\"locator\":\"MD page:58 图2-16 + page image p0058_150dpi\",\"observation_summary\":\"侧隙检验示意图：手持活塞与环，用塞尺测量\",\"pdf_page_index\":58,\"printed_page_label\":\"48\",\"reader_model\":\"main-session (GLM-5.4)\",\"section_id\":\"c02q05up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:58 图2-16 + page image p0058_150dpi",
+      "observationSummary": "侧隙检验示意图：手持活塞与环，用塞尺测量",
+      "pdfPageIndex": 58,
+      "printedPageLabel": "48",
+      "sectionId": "c02q05up",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e3",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e3\",\"locator\":\"MD page:58 + page image p0058_150dpi\",\"observation_summary\":\"本页的背隙定义、两种测量方法、数值范围与过小时的处置\",\"pdf_page_index\":58,\"printed_page_label\":\"48\",\"reader_model\":\"main-session (GLM-5.4)\",\"section_id\":\"c02q05up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:58 + page image p0058_150dpi",
+      "observationSummary": "本页的背隙定义、两种测量方法、数值范围与过小时的处置",
+      "pdfPageIndex": 58,
+      "printedPageLabel": "48",
+      "sectionId": "c02q05up",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e4",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e4\",\"locator\":\"MD page:58 + page image p0058_150dpi\",\"observation_summary\":\"本页的活塞环安装开头：不强行扭曲撑开、涂油、从油环装起、撑簧油环与钢带组合油环的装配顺序\",\"pdf_page_index\":58,\"printed_page_label\":\"48\",\"reader_model\":\"main-session (GLM-5.4)\",\"section_id\":\"c02q05up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:58 + page image p0058_150dpi",
+      "observationSummary": "本页的活塞环安装开头：不强行扭曲撑开、涂油、从油环装起、撑簧油环与钢带组合油环的装配顺序",
+      "pdfPageIndex": 58,
+      "printedPageLabel": "48",
+      "sectionId": "c02q05up",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p59:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p59:e1\",\"locator\":\"MD page:59 + page image p0059_150dpi\",\"observation_summary\":\"本页的安装续：衬簧接头与刮片开口的间隔、气环朝向、开口互错、卡箍收紧与活塞箭头方向\",\"pdf_page_index\":59,\"printed_page_label\":\"49\",\"reader_model\":\"main-session (GLM-5.4)\",\"section_id\":\"c02q05up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:59 + page image p0059_150dpi",
+      "observationSummary": "本页的安装续：衬簧接头与刮片开口的间隔、气环朝向、开口互错、卡箍收紧与活塞箭头方向",
+      "pdfPageIndex": 59,
+      "printedPageLabel": "49",
+      "sectionId": "c02q05up",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p59:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c02q05up-59-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"c02q05up-59-1\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p59:e2\",\"locator\":\"MD page:59 图2-17 + page image p0059_150dpi\",\"observation_summary\":\"活塞环与活塞安装图：a）各道开口相互错开的位置示意 b）前端标记与下推方向\",\"pdf_page_index\":59,\"printed_page_label\":\"49\",\"reader_model\":\"main-session (GLM-5.4)\",\"section_id\":\"c02q05up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:59 图2-17 + page image p0059_150dpi",
+      "observationSummary": "活塞环与活塞安装图：a）各道开口相互错开的位置示意 b）前端标记与下推方向",
+      "pdfPageIndex": 59,
+      "printedPageLabel": "49",
+      "sectionId": "c02q05up",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p60:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p60:e1\",\"locator\":\"MD page:60 + page image p0060_150dpi\",\"observation_summary\":\"本页的问 7 全文：间隙值、塞尺拉力法的步骤与拉力要求、千分尺与量缸表计算法\",\"pdf_page_index\":60,\"printed_page_label\":\"50\",\"reader_model\":\"main-session (GLM-5.4)\",\"section_id\":\"c02q05up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:60 + page image p0060_150dpi",
+      "observationSummary": "本页的问 7 全文：间隙值、塞尺拉力法的步骤与拉力要求、千分尺与量缸表计算法",
+      "pdfPageIndex": 60,
+      "printedPageLabel": "50",
+      "sectionId": "c02q05up",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p60:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c02q05up-60-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"c02q05up-60-1\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p60:e2\",\"locator\":\"MD page:60 图2-18 + page image p0060_150dpi\",\"observation_summary\":\"配合间隙测量图：倒置活塞、拉力计与塞尺\",\"pdf_page_index\":60,\"printed_page_label\":\"50\",\"reader_model\":\"main-session (GLM-5.4)\",\"section_id\":\"c02q05up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:60 图2-18 + page image p0060_150dpi",
+      "observationSummary": "配合间隙测量图：倒置活塞、拉力计与塞尺",
+      "pdfPageIndex": 60,
+      "printedPageLabel": "50",
+      "sectionId": "c02q05up",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p60:e3",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p60:e3\",\"locator\":\"MD page:60 + page image p0060_150dpi\",\"observation_summary\":\"本页的问 8 题干与第 1）条起始：按轴颈修理尺寸选配、座孔圆度圆柱度要求（数值续于下页）\",\"pdf_page_index\":60,\"printed_page_label\":\"50\",\"reader_model\":\"main-session (GLM-5.4)\",\"section_id\":\"c02q05up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:60 + page image p0060_150dpi",
+      "observationSummary": "本页的问 8 题干与第 1）条起始：按轴颈修理尺寸选配、座孔圆度圆柱度要求（数值续于下页）",
+      "pdfPageIndex": 60,
+      "printedPageLabel": "50",
+      "sectionId": "c02q05up",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e1\",\"locator\":\"MD page:61 + page image p0061_150dpi\",\"observation_summary\":\"本页的问 8 第 1）条数值与第 2）条：轴承高出量的数值与测法\",\"pdf_page_index\":61,\"printed_page_label\":\"51\",\"reader_model\":\"main-session (GLM-5.4)\",\"section_id\":\"c02q05up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:61 + page image p0061_150dpi",
+      "observationSummary": "本页的问 8 第 1）条数值与第 2）条：轴承高出量的数值与测法",
+      "pdfPageIndex": 61,
+      "printedPageLabel": "51",
+      "sectionId": "c02q05up",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e2",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e2\",\"locator\":\"MD page:61 + page image p0061_150dpi\",\"observation_summary\":\"本页的问 8 第 3）条：垫片经验检查法及三种判断结果\",\"pdf_page_index\":61,\"printed_page_label\":\"51\",\"reader_model\":\"main-session (GLM-5.4)\",\"section_id\":\"c02q05up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:61 + page image p0061_150dpi",
+      "observationSummary": "本页的问 8 第 3）条：垫片经验检查法及三种判断结果",
+      "pdfPageIndex": 61,
+      "printedPageLabel": "51",
+      "sectionId": "c02q05up",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e3",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e3\",\"locator\":\"MD page:61 + page image p0061_150dpi\",\"observation_summary\":\"本页的问 8 第 4）条：定位凸点的作用、过低处理、瓦背与粗糙度要求\",\"pdf_page_index\":61,\"printed_page_label\":\"51\",\"reader_model\":\"main-session (GLM-5.4)\",\"section_id\":\"c02q05up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:61 + page image p0061_150dpi",
+      "observationSummary": "本页的问 8 第 4）条：定位凸点的作用、过低处理、瓦背与粗糙度要求",
+      "pdfPageIndex": 61,
+      "printedPageLabel": "51",
+      "sectionId": "c02q05up",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e4",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e4\",\"locator\":\"MD page:61 + page image p0061_150dpi\",\"observation_summary\":\"本页的问 8 第 5）条：新轴承曲率半径、合金表面与结合强度（末句截断）\",\"pdf_page_index\":61,\"printed_page_label\":\"51\",\"reader_model\":\"main-session (GLM-5.4)\",\"section_id\":\"c02q05up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:61 + page image p0061_150dpi",
+      "observationSummary": "本页的问 8 第 5）条：新轴承曲率半径、合金表面与结合强度（末句截断）",
+      "pdfPageIndex": 61,
+      "printedPageLabel": "51",
+      "sectionId": "c02q05up",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e5",
+      "@type": "auto:Evidence",
+      "assetId": "c02q05up-61-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"c02q05up-61-1\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e5\",\"locator\":\"MD page:61 图2-19 + page image p0061_150dpi\",\"observation_summary\":\"轴承弹开量示意图：标出尺寸 P、D 与弹开量\",\"pdf_page_index\":61,\"printed_page_label\":\"51\",\"reader_model\":\"main-session (GLM-5.4)\",\"section_id\":\"c02q05up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:61 图2-19 + page image p0061_150dpi",
+      "observationSummary": "轴承弹开量示意图：标出尺寸 P、D 与弹开量",
+      "pdfPageIndex": 61,
+      "printedPageLabel": "51",
+      "sectionId": "c02q05up",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
     },
     {
       "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0001",
@@ -31143,6 +33513,96 @@
       "predicate": "has_answer",
       "status": null,
       "to": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0725"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0570",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0001\",\"from_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0801\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0570\",\"predicate\":\"has_answer\",\"to_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0001",
+      "from": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0801",
+      "predicate": "has_answer",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0571",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0004\",\"from_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0571\",\"predicate\":\"applies_to\",\"to_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0805\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0004",
+      "from": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802",
+      "predicate": "applies_to",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0805"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0572",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0006\",\"from_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0572\",\"predicate\":\"uses_material\",\"to_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0803\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0006",
+      "from": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802",
+      "predicate": "uses_material",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0803"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0573",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0010\",\"from_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0573\",\"predicate\":\"requires_tool\",\"to_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0804\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0010",
+      "from": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0802",
+      "predicate": "requires_tool",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0804"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0574",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0016\",\"from_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0806\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0574\",\"predicate\":\"has_answer\",\"to_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0807\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0016",
+      "from": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0806",
+      "predicate": "has_answer",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0807"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0575",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0020\",\"from_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0809\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0575\",\"predicate\":\"measured_by\",\"to_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0810\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0020",
+      "from": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0809",
+      "predicate": "measured_by",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0810"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0576",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0037\",\"from_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0814\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0576\",\"predicate\":\"measured_by\",\"to_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0816\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0037",
+      "from": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0814",
+      "predicate": "measured_by",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0816"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0577",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0048\",\"from_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0821\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0577\",\"predicate\":\"has_answer\",\"to_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0823\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0048",
+      "from": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0821",
+      "predicate": "has_answer",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0823"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0578",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0054\",\"from_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0825\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0578\",\"predicate\":\"has_answer\",\"to_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0826\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q05up:0054",
+      "from": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0825",
+      "predicate": "has_answer",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0826"
     }
   ]
 }

@@ -1512,3 +1512,131 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e1.  
 - **has_answer**: 问1所问的圆柱度误差部分，答案落在同一批断面直径数据的整理与按表2-1计算圆柱度这一环节。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p49:e1.  
+- **has_answer**: 第二篇问5提出如何刮配连杆轴瓦；其答案为一套五步刮配作业方法及对应的合格判据，见连杆轴瓦刮配工艺实体。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e3.  
+- **has_purpose**: 连杆轴瓦刮配作业要达成的目标是：轴瓦与轴颈之间既有良好的接触面，又有正常的配合间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e3.  
+- **has_value**: 新轴瓦与服役过的旧轴瓦在刮配上走的是同一套流程；区别在于旧瓦表面合金已经硬化、还可能嵌进不少硬粒杂质，所以刮配时要先把这层旧合金刮掉。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e3.  
+- **applies_to**: 刮削对象按书的限定通常仅限巴氏合金材质的轴瓦。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e3.  
+- **has_step**: 刮配第1步：先将曲轴放置在专用的支架上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e4.  
+- **uses_material**: 刮配第2步要在连杆轴颈表面抹上薄薄一层红丹油，也可以改用其他有色涂料做显色层。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e4.  
+- **has_step**: 第2步续：把连杆按正确的位置和方向装配到轴颈上，对角均匀拧紧连杆螺栓；松紧程度以用手能转动连杆且略有阻力为合适。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e4.  
+- **has_step**: 第3步：让连杆转几圈，再松开螺栓将其拆下，察看瓦面与轴颈的接触着色状态；若着色深浅不一而且不均匀处位于轴瓦两端，应把染有色迹的凸出部位刮除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e5.  
+- **has_step**: 第4步刮削手法：左手握稳连杆盖或连杆，右手拿刮刀并保持平正，借腕部力量驱动刮刀从外向内刮；刮削方向要不断变换——第一刀与轴瓦轴线呈30°，第二刀同样呈30°但偏向另一边；全程保持刮刀锐利、施力适中，用力过头会产生波纹；掌握刮大留小、刮重留轻、重迹重刮、轻迹轻刮的原则，起刀与落刀做到准、轻、稳。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e6, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e1.  
+- **requires_tool**: 刮削环节以刮刀为作业刀具，并要求刀刃保持锋利。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e6.  
+- **has_step**: 第5步为刮配质量验收：接触面积与接触点分布、轴瓦圆度圆柱度、配合间隙是否达标，以及曲轴转动力矩或连杆甩动转动的圈数是否在限值内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e2.  
+- **has_limit**: 验收指标一：刮好的轴瓦与轴颈接触面积须达到75%以上，接触点还要分布均匀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e2.  
+- **has_limit**: 验收指标二：刮配完成后轴瓦的圆度与圆柱度应控制在0.02～0.03mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e2.  
+- **has_limit**: 验收指标三：配合间隙以技术说明书的规定为准；在单道主轴承配合间隙合格的前提下，曲轴的转动力矩不得超过10N·m。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e2.  
+- **has_limit**: 验收指标四：连杆轴承的配合间隙达到标准值、连杆按规定装到轴颈上以后，用手甩一下连杆的小头，连杆应当能转上 1.25～1.75 圈。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e2.  
+- **has_answer**: 第二篇问6提出如何选配、安装活塞环以及测量活塞环三隙；答案对应活塞环选配、安装与三隙检验工艺实体，下分选配、检验、安装三部分。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e3.  
+- **has_step**: 选配规则：活塞环直径尺寸与活塞一样分标准尺寸和加大修理尺寸，但没有分组尺寸；标准尺寸的气缸和活塞用标准活塞环，加大尺寸的气缸和活塞则选同一修理尺寸级别的活塞环。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e3.  
+- **applies_when**: 换环时机：发动机处于两次大修之间做二级维护时，若测得气缸最大圆柱度误差已到0.09～0.11mm，可采用更换活塞环的办法改善发动机性能，从而拉长下次大修的间隔里程。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e4.  
+- **has_value**: 活塞环弹力的意义：它是气缸获得密封的必要条件；弹力偏大会加重气缸磨损，偏小则密封性能下降。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e5.  
+- **measured_by**: 弹力检验操作：把环放到弹力仪上并让环的开口处于水平位置，移动量块将活塞环端隙压缩到标准值，此时从量块刻度位置读出作用在环上的力，该数值就是活塞环的弹力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p56:e5.  
+- **has_step**: 漏光度的简易检查办法：把环平着装进气缸上部，再用活塞头部把它推到缸内；在环的上方盖一块比缸径略小的遮光板，缸的下方放置灯光，从上面观察环与缸壁之间是否透光；漏光程度用塞尺配合量角器量出来。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e1.  
+- **has_limit**: 对漏光度的第一项要求：环开口左右各约 30° 的范围内不能有透光。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e1.  
+- **has_limit**: 对漏光度的第二项要求：同一道环上透光处不得超过两处，而且每一处透光弧长所对应的圆心角不能大于 25°。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e1.  
+- **has_limit**: 对漏光度的第三项要求：同一道环上各处透光弧长对应的圆心角加在一起，不能超过 45°。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e1.  
+- **has_limit**: 对漏光度的第四项要求：透光缝隙不得大于 0.03mm；如果缝隙小于 0.015mm，圆心角之和可以放宽到 120°。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e1.  
+- **shown_in_figure**: 图 2-14 画出了漏光度检查的布置：一块遮光板盖在缸内的活塞环上方，灯泡放在气缸下面往上照。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e2.  
+- **has_definition**: 端隙的定义：环平装到气缸里以后两端之间留出的间隙，这一间隙通常在 0.25～0.50mm 之间。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e3.  
+- **has_step**: 检查端隙时要把环送进气缸，书中特别提醒：送入时应借助活塞的头部。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e3.  
+- **shown_in_figure**: 图 2-15 画的是端隙检查：在气缸内用塞尺测量活塞环开口的间隙。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e4.  
+- **has_step**: 侧隙的滚动手感检查：把环放进环槽，沿环槽滚一整圈，环应当滚动顺畅，既不晃动，也没有卡滞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p57:e5.  
+- **has_limit**: 用塞尺量侧隙得到的数值：通常落在 0.02～0.05mm 之间，最大允许到 0.15mm；其余各类环是 0.03～0.07mm；油环则是 0.025～0.07mm。书中没有点明第一档数值对应的是哪一类环。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e1.  
+- **has_consequence**: 侧隙偏大带来的后果：活塞环的泵油作用变得更厉害，活塞环岸也容易因疲劳而碎裂。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e1.  
+- **has_consequence**: 侧隙偏小带来的后果：环会被卡死在环槽里，结果造成拉缸。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e1.  
+- **has_remedy**: 侧隙过小时的处理：可以用车削的办法把活塞环槽加宽。现代汽车的活塞环一般经过表面喷钼之类的强化处理，所以不提倡用研磨环的办法来修整侧隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e1.  
+- **shown_in_figure**: 图 2-16 画的是侧隙检查：一只手把活塞持平，另一只手用塞尺在环与环槽之间测量。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e2.  
+- **has_definition**: 背隙的定义：活塞连同活塞环装进气缸之后，活塞环的外圆柱面与活塞环槽底面之间留出的间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e3.  
+- **measured_by**: 为了测量方便，通常把环装进环槽后，取环槽深度与活塞环径向厚度之差作为背隙值：让环落到槽底，再用深度游标卡尺读出环的外圆柱面比环岸低多少。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e3.  
+- **has_step**: 另一种更准确的测法：把活塞环放进缸内测量环的内径，再测量活塞环槽的底径，然后计算得到背隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e3.  
+- **has_limit**: 背隙通常在 0.5～1.0mm；如果偏小，应更换活塞环或者把环槽车深一些。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e3.  
+- **has_constraint**: 安装活塞环的一条禁令：不许把环硬性扭曲，也不许把它撑得过大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e4.  
+- **has_step**: 安装顺序：先在活塞环和环槽表面抹上润滑油，然后从最下面的油环装起。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e4.  
+- **has_step**: 撑簧油环的装法：弹簧先装，环体后装，弹簧的接头要放在环体开口的正对面。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e4.  
+- **has_step**: 钢带组合油环的装法：衬簧先装，上下刮片后装；衬簧接头与上下刮片开口之间沿圆周方向要错开 3cm 以上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p58:e4, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p59:e1.  
+- **has_step**: 气环的朝向：带有标记的一面要朝向活塞顶部；若没有标记，就把带内台阶或内倒角的那一面朝下，千万不能装反。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p59:e1.  
+- **has_step**: 各道环装进环槽之后，开口要彼此错开 90°～120°，并且开口部位不要正对活塞销。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p59:e1.  
+- **has_step**: 用活塞环卡箍把各道环收紧，再把活塞连杆组平稳、小心地推入气缸；装配时注意活塞顶上的箭头要指向发动机前端。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p59:e1.  
+- **shown_in_figure**: 图 2-17 分两幅：a）从活塞顶看，第 1 道压缩环、第 2 道压缩环、油环刮片 1 和刮片 2 的开口相互错开，箭头指向前端；b）活塞顶的前端标记以及把活塞向下推入的方向。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p59:e2.  
+- **has_answer**: 第二篇问 7 问的是怎样测量活塞与缸壁的间隙；答案给出一种用塞尺加弹簧秤的拉力测量法，并提到用千分尺和量缸表计算的办法。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p60:e1.  
+- **has_value**: 书中给出的活塞与气缸壁之间的间隙是 0.02～0.04mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p60:e1.  
+- **has_step**: 塞尺拉力法的准备：把气缸和活塞擦干净；把规格为长 200mm、宽 13mm、厚 0.03mm 的塞尺预先放在缸内承受侧压力较大的那一侧（发动机右侧）；活塞倒置且前后方向不变，让裙部大径方向对正塞尺后推入，直到下缘与气缸上平面齐平。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p60:e1.  
+- **has_step**: 一手握住活塞，另一手用弹簧秤把塞尺拉出来；拉力应当符合规定，各缸之间的拉力差不得超过 9.8N，书中所列拉力计的标准值为 22.5～36.5N·m。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p60:e1.  
+- **measured_by**: 另一种做法：用外径千分尺测出活塞的最大直径，再用量缸表测出气缸的最大直径，两者相减即得到气缸与活塞的配合间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p60:e1.  
+- **shown_in_figure**: 图 2-18 画的是配合间隙的测量：活塞倒置在气缸体内，拉力计勾住塞尺向上拉。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p60:e2.  
+- **has_answer**: 第二篇问 8 问的是怎样选配轴承；答案从轴颈尺寸、圆弧长度、经验检查、定位凸点与瓦背、弹性五个方面提出要求。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p60:e3.  
+- **has_step**: 按轴颈选配：连杆轴颈和主轴颈的修理尺寸每一级减小 0.25mm，并在数值前加“-”号表示轴颈缩小；轴承座孔的圆度和圆柱度误差不得大于 0.025mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p60:e3, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e1.  
+- **has_value**: 轴承高出量通常在 0.03～0.05mm，连杆轴承的高出量为 0.035～0.06mm；柴油机的高出量比汽油机略大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e1.  
+- **measured_by**: 高出量的一种测法：把轴承装进承孔，按规定力矩拧紧两个轴承螺栓，然后将其中的一个完全松开，用间隙规检查承孔剖分面处的间隙，这个间隙就是高出量。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e1.  
+- **has_step**: 经验检查的做法：把轴承装好、扣上轴承盖，按规定力矩先拧紧一端的螺栓，再在另一端轴承座与盖之间的平面上插入一片 0.05mm 厚的垫片。把这一端的螺栓拧至 10～20N·m 时垫片仍抽不出来，说明轴承长度合适；能抽出来说明偏长；还没加力就已经抽不动，说明偏短，要重新选配。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e2.  
+- **has_function**: 轴承定位凸点的作用：让轴承在座孔内沿圆周方向和轴向得到定位；凸点损坏失效后，轴承会发生走外圆。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e3.  
+- **has_remedy**: 凸点偏低的处理：可以用尖铣铣出一点来；修不好的就要重新选配轴承。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e3.  
+- **has_requirement**: 对瓦背的要求：背面应光滑且没有斑点，表面粗糙度 Ra 不得超过 1.25μm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e3.  
+- **has_value**: 弹性方面的要求：新轴承的曲率半径要比轴承座孔的半径大，这样压入座孔后才能靠自身的弹力与座孔贴紧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e4.  
+- **has_requirement**: 其他要求：轴承合金表面不得有裂缝和砂眼；合金与瓦背之间要有一定的结合强度，用锤轻敲瓦背时声音应当清脆而不带嘶哑声。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e4.  
+- **shown_in_figure**: 图 2-19 用两个尺寸 P、D 以及它们之间的差值来标注轴承的弹开量。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e5.  
