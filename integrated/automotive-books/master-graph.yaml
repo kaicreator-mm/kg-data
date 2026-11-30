@@ -31,8 +31,8 @@ source_books:
   revision: 1
   review_status: GENERATED_REVIEW_PENDING
 - book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
-  book_graph_sha256: 23edfc5e5d81286f665765669b121c59c45fc1412ab5008556d524290f9765f3
-  revision: 8
+  book_graph_sha256: 13789d2f5e5e4e0f1534657d369a9707770a238277be39d9e1ee48d91c101555
+  revision: 9
   review_status: GENERATED_REVIEW_PENDING
 - book_id: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz
   book_graph_sha256: 09c5484c39fb5854870de49158f43577bc36c6fb924fbcb34ff5c8df26e9143b
@@ -7850,14 +7850,110 @@ entities:
   label: 缸体
   kind: Component
   applicability: null
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1001
+  label: 维修案例：喷油器过脏故障（第三章案例3，本章承接其步骤7-9与小结）
+  kind: Document
+  applicability: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1002
+  label: 喷油器
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1003
+  label: 维修案例：蓄电池漏电故障
+  kind: Document
+  applicability: 2008年款广州本田雅阁2.4L轿车（K24Z2发动机）
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1004
+  label: 左前照灯插头
+  kind: Connector
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1005
+  label: 维修案例：燃油泵滤网堵塞故障
+  kind: Document
+  applicability: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1006
+  label: 燃油泵滤网
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1007
+  label: 维修案例：曲轴位置（CKP）传感器故障
+  kind: Document
+  applicability: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1008
+  label: 曲轴位置（CKP）传感器
+  kind: Sensor
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1009
+  label: 点火线圈继电器
+  kind: Relay
+  applicability: ''
 - id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k101
   label: 缸盖
   kind: Component
   applicability: null
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1010
+  label: 维修案例：燃油泵继电器烧蚀故障
+  kind: Document
+  applicability: 2008年款广州本田雅阁3.5L轿车（J35Z2发动机）
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1011
+  label: 燃油泵继电器（PGM-FI主继电器2）
+  kind: Relay
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1012
+  label: 维修案例：燃油泵内部故障
+  kind: Document
+  applicability: 2008年款广州本田雅阁2.4L轿车（K24Z2发动机）
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1013
+  label: 燃油泵
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1014
+  label: 维修案例：三元催化转化器故障
+  kind: Document
+  applicability: 2008年款广州本田雅阁2.4L轿车
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1015
+  label: 三元催化转化器
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1016
+  label: 维修案例：MAP传感器故障（起动困难且起动后易熄火）
+  kind: Document
+  applicability: 2014年款广州本田雅阁2.4L轿车
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1017
+  label: MAP传感器
+  kind: Sensor
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1018
+  label: 维修案例：发动机不能起动故障（碰撞事故整体拆装后）
+  kind: Document
+  applicability: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1019
+  label: CKP传感器脉冲板
+  kind: Component
+  applicability: ''
 - id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k102
   label: 气缸盖密封垫
   kind: Component
   applicability: null
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1020
+  label: 维修案例：不着车故障（高速行驶中故障灯点亮、1缸失火）
+  kind: Document
+  applicability: 2008年款广州本田雅阁2.0L轿车
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1021
+  label: 1缸喷油器控制线（2号棕色线）
+  kind: Wire
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1022
+  label: DTC P0335（CKP传感器无信号）
+  kind: FaultCode
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1023
+  label: DTC P0365（CMP传感器无信号）
+  kind: FaultCode
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1024
+  label: DTC P0133（A/F传感器（传感器1）响应迟缓）
+  kind: FaultCode
+  applicability: ''
 - id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k103
   label: 冷却液排放螺栓、排气螺钉、加热器等出现泄漏
   kind: FailureMode
@@ -86906,6 +87002,1252 @@ claims:
   - '适用对象: '
   counterexamples: ''
   unknowns: 图3-1、图3-2流程图内部诊断步骤文字因reader无图像输入未读取
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0001
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1001
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第7步：清洗节气门体并装复后，用HDS做发动机怠速匹配。
+  statement: 案例3第7步：把节气门体清洗装复，随后用HDS完成发动机怠速匹配。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0002
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1001
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第8步：打开起动开关，发动机正常起动，怠速正常。
+  statement: 案例3第8步：打开起动开关后发动机能正常起动，怠速运转正常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0003
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1001
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第9步：路试加速正常、动力性增强，故障排除。
+  statement: 案例3第9步：路试时车辆加速正常、动力性增强，故障排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0004
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1001
+  predicate: has_finding
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1002
+  value: null
+  statement: 案例3维修小结判定的故障原因：喷油器内积存异物使其雾化变差，导致发动机加速不正常；清洗后雾化恢复良好。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0005
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1001
+  predicate: has_outcome
+  object_id: null
+  value: 处理结果：清洗节气门体并做怠速匹配后，发动机起动与怠速正常，路试加速正常、动力增强，故障排除。
+  statement: 案例3处理结果：清洗节气门体并用HDS怠速匹配后，发动机起动、怠速与路试加速均正常，故障排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0006
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1001
+  predicate: has_note
+  object_id: null
+  value: 维修小结要点：喷油器内异物会恶化雾化从而引起加速异常，清洗恢复雾化后即可排除该类故障。
+  statement: 案例3维修小结技术要点：喷油器内部积存的异物会使雾化不良，造成发动机加速不正常；清洗后雾化转好，故障即可排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0007
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1003
+  predicate: has_symptom
+  object_id: null
+  value: 故障现象：车辆在车库停放3天后发动机不能起动，换用外接蓄电池即可起动。
+  statement: 案例4故障现象：2008年款广州本田雅阁2.4L（K24Z2发动机）在车库停放3天后无法起动，接外接蓄电池则能起动。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L轿车（K24Z2发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0008
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1003
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第1步：按故障特点诊断为蓄电池电量不足故障。
+  statement: 案例4第1步：根据故障特点，先诊断为蓄电池电量不足。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L轿车（K24Z2发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0009
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1003
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第2步：万用表测蓄电池电压为10.5V，判定电量过低导致无法起动。
+  statement: 案例4第2步：用万用表测得蓄电池电压10.5V，说明电量过低，致使发动机无法起动。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L轿车（K24Z2发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0010
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1003
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第3步：起动后测发电机发电量13.5～14.5V，发电正常，说明蓄电池存在故障。
+  statement: 案例4第3步：发动机起动后测得发电机发电量在13.5～14.5V之间，发电正常，因而指向蓄电池本身有故障。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L轿车（K24Z2发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0011
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1003
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第4步：蓄电池测试为正常状态；车主称电池刚在4S店更换不久，判定为蓄电池漏电。
+  statement: 案例4第4步：对蓄电池测试结果为正常状态，询问得知车主刚在4S店换过蓄电池，书中据此判定存在漏电。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L轿车（K24Z2发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0012
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1003
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第5步：拆下蓄电池负极电缆并串联万用表，测得电流200mA（正常约60mA），明显偏大，表明漏电。
+  statement: 案例4第5步：拆下蓄电池负极电缆，把万用表串联在负极上测得电流200mA（正常约60mA），明显偏大，确认蓄电池在漏电。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L轿车（K24Z2发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0013
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1003
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第6步：用拔熔丝法排查，拔下前照灯熔丝后电流恢复正常，判断前照灯控制线路短路导致亏电。
+  statement: 案例4第6步：采用逐个拔仪表熔丝的方法查漏电，拔到前照灯熔丝时电流恢复正ade常，说明前照灯控制线路存在短路，导致蓄电池亏电。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L轿车（K24Z2发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0014
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1003
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第7步：拆下左前照灯插头，发现插头曾更换且胶布已脱开，判断该处存在短路。
+  statement: 案例4第7步：拆检左前照灯插头，发现该插头被更换过且包扎胶布已经脱开，判断此处存在短路故障。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L轿车（K24Z2发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0015
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1003
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第8步：重新连接插头后电流回到规定范围，故障排除。
+  statement: 案例4第8步：把该插头重新连接后，检查电流在规定范围内，故障排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L轿车（K24Z2发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0016
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1003
+  predicate: has_finding
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1004
+  value: null
+  statement: 案例4书中判定的漏电点：左前照灯插头处短路——该插头曾更换且胶布脱开，拔下前照灯熔丝后漏电电流即恢复正常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L轿车（K24Z2发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0017
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1003
+  predicate: has_outcome
+  object_id: null
+  value: 处理结果：重新连接左前照灯插头后漏电电流恢复正常，故障排除。
+  statement: 案例4处理结果：重新连接左前照灯插头后，电流回到规定范围内，故障排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L轿车（K24Z2发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0018
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1005
+  predicate: has_symptom
+  object_id: null
+  value: 故障现象：行驶4.6万km后发动机不能起动，油箱内有燃油，打开点火开关能听到油泵工作声。
+  statement: 案例5故障现象：2008年款广州本田雅阁2.0L（R20A3发动机）行驶4.6万km后出现不能起动；维修人员确认燃油箱内有油，打开点火开关能听到油泵运转的声音。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0019
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1005
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第1步：根据故障现象判断油泵控制线路正常。
+  statement: 案例5第1步：依据故障现象（能听到油泵工作声），判断油泵控制线路正常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0020
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1005
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第2步：串接燃油压力表测得油压180kPa（标准值380～430kPa），明显偏低；检查燃油管路无压扁或折弯。
+  statement: 案例5第2步：把燃油压力表接入油路测得油压180kPa，低于标准值380～430kPa；按经验先查燃油管路，未见压扁或折弯。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0021
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1005
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第3步：拆下燃油泵总成，发现油泵过滤器内有泥沙并附在滤网上，说明滤网堵塞。
+  statement: 案例5第3步：拆下燃油泵总成后仔细检查，发现油泵过滤器内有泥沙并附着在油泵滤网上，判定滤网堵塞。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0022
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1005
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第4步：更换油泵滤网并清理油箱内泥沙、重新加油后，发动机正常起动，油压340kPa在标准范围内，故障排除。
+  statement: 案例5第4步：更换油泵滤网，抽出多余汽油并清理油箱内泥沙后重新加注，发动机正常起动，实测油压340kPa回到标准技术范围，故障排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0023
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1005
+  predicate: has_finding
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1006
+  value: null
+  statement: 案例5书中判定的故障原因：燃油泵滤网被泥沙堵塞，导致油压偏低、发动机不能起动。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0024
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1005
+  predicate: has_outcome
+  object_id: null
+  value: 处理结果：更换滤网并清理油箱后起动正常，油压340kPa在标准范围内，故障排除。
+  statement: 案例5处理结果：更换油泵滤网并清理油箱后，发动机正常起动，油压340kPa处于标准范围，故障排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0025
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1005
+  predicate: has_note
+  object_id: null
+  value: 维修小结要点：车主曾用未清洁的油桶购油自行加注，异物随汽油进入油箱引发堵塞；维修时了解车主用车状况很重要。
+  statement: 案例5维修小结技术要点：该车曾出现没油情况，车主用未清洁的油桶在加油站买油后自行加入油箱，当时就有异物随油进入；本故障由此引起，维修过程中了解车主用车状况对排故非常重要。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0026
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1007
+  predicate: has_symptom
+  object_id: null
+  value: 故障现象：行驶超过11万km，发动机熄火后无法再起动。
+  statement: 案例6故障现象：2007年款广州本田雅阁2.4L（K24A4发动机）行驶里程超过11万km，发动机熄火后再也无法起动。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0027
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1007
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第1步：按症状判断多为油路或点火系统故障；点火开关置ON（Ⅱ）测油压370kPa，正常。
+  statement: 案例6第1步：根据症状判断，熄火后无法起动一般为油路或点火系统故障；打开点火开关至ON（Ⅱ）位置测得油压370kPa，压力正常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0028
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1007
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第2步：检查点火系统发现没有高压火花，说明点火系统故障。
+  statement: 案例6第2步：检查发动机点火系统时发现无高压火花，判断点火系统存在故障。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0029
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1007
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第3步：打开点火开关用试灯检查点火线圈插头1号端子，试灯不亮，说明点火系统供电线路故障。
+  statement: 案例6第3步：打开点火开关，用试灯检查点火线圈插头1号端子，试灯不亮，判断点火系统供电线路有故障。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0030
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1007
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第4步：仪表熔丝盒下2号（15A）熔丝完好；拆下点火线圈测试，发现点火线圈继电器有故障。
+  statement: 案例6第4步：检查仪表熔丝盒下方的2号（15A）熔丝完好；拆下点火线圈测试，发现点火线圈继电器存在故障。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0031
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1007
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第5步：更换点火线圈继电器后，起动有着车征兆但无法起动。
+  statement: 案例6第5步：更换点火线圈继电器后起动发动机，有着车的征兆，但仍然无法起动。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0032
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1007
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第6步：用HDS读取发动机故障码，显示DTC P0335：CKP传感器无信号。
+  statement: 案例6第6步：用HDS读取发动机故障码，显示DTC P0335，内容为CKP传感器无信号。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0033
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1007
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第7步：关闭点火开关至OFF，断开CKP传感器3芯插头。
+  statement: 案例6第7步：把点火开关关闭至OFF位置，断开CKP传感器的3芯插头。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0034
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1007
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第8步：点火开关置ON（Ⅱ），按图3-3测得3芯插头1号端子对车身搭铁为蓄电池电压、2号端子对搭铁为5V、1号与3号端子之间为蓄电池电压；说明线路正常，故障在传感器内部。
+  statement: 案例6第8步：点火开关转至ON（Ⅱ），参照图3-3分别测量CKP传感器3芯插头：1号端子与车身搭铁间为蓄电池电压，2号端子与车身搭铁间为5V，1号与3号端子间为蓄电池电压；说明传感器线路正常，故障在传感器内部。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）'
+  counterexamples: ''
+  unknowns: 图3-3仅登记图题，插座导线细节未读取（reader无图像输入）
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0035
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1007
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第9步：更换CKP传感器，用HDS清除故障码并重新设置ECM/PCM后，发动机正常起动，故障排除。
+  statement: 案例6第9步：更换CKP传感器并用HDS清除故障码、重新设置ECM/PCM后，发动机正常起动，故障排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0036
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1007
+  predicate: has_finding
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1022
+  value: null
+  statement: 案例6的HDS诊断发现：读取到故障码P0335（CKP传感器无信号），检查方向据此指向CKP传感器及其线路。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0037
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1007
+  predicate: has_finding
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1008
+  value: null
+  statement: 案例6书中判定的故障原因：CKP传感器内部故障——其3芯插头各端子电压测量均正常，说明外部线路无问题。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0038
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1007
+  predicate: has_finding
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1009
+  value: null
+  statement: 案例6排查中的中间发现：点火线圈继电器存在故障；更换后发动机有着车征兆但仍无法起动，故非最终故障点。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0039
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1007
+  predicate: has_outcome
+  object_id: null
+  value: 处理结果：更换CKP传感器、清码并重设ECM/PCM后，发动机正常起动，故障排除。
+  statement: 案例6处理结果：更换CKP传感器并用HDS清除故障码、重新设置ECM/PCM后，发动机正常起动，故障排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0040
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1007
+  predicate: has_note
+  object_id: null
+  value: 维修小结要点：排故前准备好相关车型的维修资料，便于维修过程中查找，可提高排故效率。
+  statement: 案例6维修小结技术要点：排除故障前应先准备好对应车型的维修资料，以便维修过程中随时查找，从而提高排故效率。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0041
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1010
+  predicate: has_symptom
+  object_id: null
+  value: 故障现象：行驶3.2万km，行驶中发动机自动熄火；再次起动行驶一段时间后重新自行熄火，之后无法起动。
+  statement: 案例7故障现象：2008年款广州本田雅阁3.5L（J35Z2发动机）行驶3.2万km，行驶中发动机自动熄火；熄火后起动车辆行驶一段时间又自行熄火，此后无法起动，车主向4S店求援。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁3.5L轿车（J35Z2发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0042
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1010
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第1步：救援人员赶到现场，用万用表测蓄电池电压12.5V，为正常工作电压。
+  statement: 案例7第1步：维修人员接到急救任务到场后，先用万用表测得蓄电池电压12.5V，属正常工作电压。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁3.5L轿车（J35Z2发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0043
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1010
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第2步：HDS读取发动机故障码无显示；检查线路插头连接，无脱落或断路。
+  statement: 案例7第2步：用HDS读取发动机故障码没有显示；检查各线路插头连接情况，未见脱落或断路。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁3.5L轿车（J35Z2发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0044
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1010
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第3步：拔下点火线圈插头，测1号端子为蓄电池电压，说明点火线圈供电正常。
+  statement: 案例7第3步：拔下点火线圈插头，用万用表测得插头1号端子为蓄电池电压，说明点火线圈供电正常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁3.5L轿车（J35Z2发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0045
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1010
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第4步：跳火检查有高压火花且较强，排除点火系统无火的可能（书中提醒跳火操作需谨慎，防止引发其他故障）。
+  statement: 案例7第4步：对发动机做跳火检查，有高压火花且火花较强，排除点火系统无火的可能；书中特别提示跳火时需谨慎操作，防止产生其他故障。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁3.5L轿车（J35Z2发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0046
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1010
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第5步：点火系统正常且无故障码，按维修经验判断故障多在油路，应重点检查燃油系统。
+  statement: 案例7第5步：点火系统正常、读故障码又无显示，按维修经验此类故障一般在油路，应重点检查燃油系统。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁3.5L轿车（J35Z2发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0047
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1010
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第6步：关闭点火开关拆下燃油泵接线插头，再打开点火开关测燃油泵供电电压为0V，说明燃油泵控制线路断路。
+  statement: 案例7第6步：关闭点火开关，拆下燃油泵接线插头后再打开点火开关，测得燃油泵供电电压为0V，判断燃油泵控制线路存在断路故障。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁3.5L轿车（J35Z2发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0048
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1010
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第7步：拆下燃油泵继电器（图3-4），用跨接线短接PGM-FI主继电器2（燃油泵）4芯插头的1号与2号端子后，重测燃油泵接线端电压为11.8V，判断燃油泵继电器故障。
+  statement: 案例7第7步：拆下燃油泵继电器（见图3-4），用一根跨接线把PGM-FI主继电器2（燃油泵）的4芯插头1号端子与2号端子短接，重新测得燃油泵接线端电压为11.8V，说明燃油泵继电器有故障。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁3.5L轿车（J35Z2发动机）'
+  counterexamples: ''
+  unknowns: 图3-4仅登记图题，继电器插座端子布置未读取（reader无图像输入）
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0049
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1010
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第8步：因未带继电器无法更换，打开继电器发现内部触点锈蚀，清除氧化物后发动机正常起动，故障排除。
+  statement: 案例7第8步：维修人员未随身携带继电器无法更换，于是打开燃油泵继电器，发现内部触点锈蚀；清除氧化物后发动机能正常起动，故障排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁3.5L轿车（J35Z2发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0050
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1010
+  predicate: has_finding
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1011
+  value: null
+  statement: 案例7书中判定的故障原因：燃油泵继电器（PGM-FI主继电器2）内部触点锈蚀；短接其4芯插头1、2号端子后燃油泵端电压恢复到11.8V，证实继电器故障。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁3.5L轿车（J35Z2发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0051
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1010
+  predicate: has_outcome
+  object_id: null
+  value: 处理结果：清除继电器触点氧化物后发动机正常起动，故障排除。
+  statement: 案例7处理结果：清除燃油泵继电器触点上的氧化物后，发动机能正常起动，故障排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁3.5L轿车（J35Z2发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0052
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1012
+  predicate: has_symptom
+  object_id: null
+  value: 故障现象：行驶7.9万km后，点火开关置起动位置无法正常起动，有时打几次起动机才能起动，起动后也常熄火；已在维修厂检修数天未排除。
+  statement: 案例8故障现象：2008年款广州本田雅阁2.4L（K24Z2发动机）行驶7.9万km后，点火开关打到起动位置时发动机无法正常起动，有时要打几次起动机才能着车，起动后也经常熄火；已在维修厂检修数日仍未排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L轿车（K24Z2发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0053
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1012
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第1步：检查油压、火花塞、点火火花，均无异常。
+  statement: 案例8第1步：先后检查油压、火花塞与点火火花，均未见异常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L轿车（K24Z2发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0054
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1012
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第2步：读取故障码，无任何显示。
+  statement: 案例8第2步：读取发动机故障码，没有任何显示。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L轿车（K24Z2发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0055
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1012
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第3步：怀疑气缸压缩比过低，实测气缸压力约900kPa，未表现过低。
+  statement: 案例8第3步：怀疑气缸压缩比过低，实测气缸压力约900kPa，没有过低的表现。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L轿车（K24Z2发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0056
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1012
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第4步：考虑点火性能不佳，更换全部4个点火线圈后故障有所减轻但依然出现，判断故障根源不在点火线圈。
+  statement: 案例8第4步：考虑可能点火性能不佳，将4个点火线圈全部更换后故障情况有所减轻，但依然出现，判断故障根源不在点火线圈。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L轿车（K24Z2发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0057
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1012
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第5步：换装另一辆车的燃油泵总成后，点火开关置起动档发动机立即起动。
+  statement: 案例8第5步：把另一辆车的燃油泵总成拆来替换后，点火开关置于起动档时发动机立即起动。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L轿车（K24Z2发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0058
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1012
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第6步：路试加速良好、不再自动熄火，确定故障点后更换新燃油泵，故障排除。
+  statement: 案例8第6步：路试加速良好且不再出现自动熄火，故障点找到；最后更换新的燃油泵，故障排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L轿车（K24Z2发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0059
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1012
+  predicate: has_finding
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1013
+  value: null
+  statement: 案例8书中判定的故障点：燃油泵内部故障——替换燃油泵总成后故障消失；维修小结指出车主未定期更换汽油滤清器，沙粒进入燃油泵内部加速了内部零件磨损。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L轿车（K24Z2发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0060
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1012
+  predicate: has_outcome
+  object_id: null
+  value: 处理结果：更换新燃油泵后起动与路试均正常，故障排除。
+  statement: 案例8处理结果：更换新的燃油泵后，发动机起动正常、路试加速良好且不再熄火，故障排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L轿车（K24Z2发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0061
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1012
+  predicate: has_note
+  object_id: null
+  value: 维修小结要点：车主保养意识不强、未定期更换汽油滤清器，沙粒进入燃油泵内部加速磨损，造成上述故障。
+  statement: 案例8维修小结技术要点：车主保养意识不足，汽油滤清器没有按期更换，沙粒于是进入燃油泵内部，加速泵内零件磨损，最终引发本故障。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L轿车（K24Z2发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0062
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1014
+  predicate: has_symptom
+  object_id: null
+  value: 故障现象：行驶6.5万km，车辆停放车库后第二天无法起动。
+  statement: 案例9故障现象：2008年款广州本田雅阁2.4L行驶6.5万km，车主将车停放车库，第二天车辆无法起动。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0063
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1014
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第1步：测蓄电池电压12.2V，为正常状态。
+  statement: 案例9第1步：先检查蓄电池电压，测得12.2V，属正常状态。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0064
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1014
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第2步：点火开关置起动档，起动机与发动机曲轴均运转，但发动机无法起动。
+  statement: 案例9第2步：把点火开关置于起动档，起动机运转、发动机曲轴也运转，但发动机就是无法起动。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0065
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1014
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第3步：HDS进入防起动系统未见可疑情况；读取故障码为DTC P0133：A/F传感器（传感器1）响应故障/反应迟缓。
+  statement: 案例9第3步：用HDS进入防起动系统检查，未发现可疑情况；读取故障码显示DTC P0133，即A/F传感器（传感器1）响应故障、反应迟缓。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0066
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1014
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第4步：书中判断该传感器不是决定起动的信号，不致影响正常起动，应由其他原因引起；常规检查插头无松动，蓄电池与起动机搭铁均无异常。
+  statement: 案例9第4步：书中分析该A/F传感器并非点火起动的决定信号，不至于影响发动机正常起动，故障应由其他原因引起；对发动机做常规检查，各插头无松动，蓄电池、起动机搭铁均无异常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0067
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1014
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第5步：再次起动时发动机偶尔能起动，但怠速不稳、抖动严重且很快熄火，排出气体有严重刺激性气味。
+  statement: 案例9第5步：再次起动发动机，偶尔能起动，但怠速不稳、抖动严重，很快又熄火，且排出的气体有严重刺激性气味。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0068
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1014
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第6步：结合维修经验、排气特点及A/F传感器反应迟缓的故障码，怀疑三元催化转化器有故障。
+  statement: 案例9第6步：根据以往维修经验和排气特点，并结合故障码所示A/F传感器反应迟缓的情况，怀疑三元催化转化器存在故障。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0069
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1014
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第7步：拆下三元催化转化器后发动机能正常起动，但出现较多黑炭，说明排气系统堵塞。
+  statement: 案例9第7步：把三元催化转化器拆下后发动机能正常起动，但排出较多黑炭，说明排气系统存在堵塞。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p65:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0070
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1014
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第8步：三元催化转化器内有较多烧结硬物，无法维修而更换总成，并拆掉车主在排气管尾部自行加装的排气保护器。
+  statement: 案例9第8步：检查三元催化转化器，内部出现较多烧结的硬物，因无法维修而更换总成，同时拆掉车主在排气管尾部自行加装的排气保护器。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p65:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0071
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1014
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第9步：HDS清除故障码后起动发动机，读取A/F传感器数据流显示正常，故障排除。
+  statement: 案例9第9步：用HDS清除发动机故障码后起动发动机，读取A/F传感器数据流显示正常，故障排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p65:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0072
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1014
+  predicate: has_finding
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1024
+  value: null
+  statement: 案例9的HDS诊断发现：读取到故障码P0133（A/F传感器（传感器1）响应迟缓）；书中认为该传感器不是起动的决定信号，故障另有原因。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0073
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1014
+  predicate: has_finding
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1015
+  value: null
+  statement: 案例9书中判定的故障原因：三元催化转化器被烧结硬物堵塞——拆下后发动机可正常起动；诱因是车主在排气管尾部自行加装排气保护器，日久导致排气不畅。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p65:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0074
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1014
+  predicate: has_outcome
+  object_id: null
+  value: 处理结果：更换三元催化转化器总成并拆除自装排气保护器，清码后A/F传感器数据流正常，故障排除。
+  statement: 案例9处理结果：更换三元催化转化器总成、拆除车主自行加装的排气保护器并用HDS清码后，A/F传感器数据流正常，故障排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p65:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0075
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1014
+  predicate: has_note
+  object_id: null
+  value: 维修小结要点：车主在排气管后加装排气附件，时间久了导致排气不畅并引起三元催化转化器堵塞；用车时不宜随意加装附件。
+  statement: 案例9维修小结技术要点：车主在汽车排气管后面加装排气附件，时间一长导致排气不畅，引起三元催化转化器堵塞；使用车辆时尽量不要随意加装其他附件，以免引发故障。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p65:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0076
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1016
+  predicate: has_symptom
+  object_id: null
+  value: 故障现象：行驶1200km，发动机起动困难且起动后易熄火。
+  statement: 案例10故障现象：2014年款广州本田雅阁2.4L轿车行驶1200km，发动机起动困难且起动后容易熄火。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p65:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2014年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0077
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1016
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第1步：用HDS读取故障码，没有任何故障码。
+  statement: 案例10第1步：先用HDS读取故障码，没有任何故障码显示。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p65:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2014年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0078
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1016
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第2步：检查发动机防盗锁止，允许正常使用（图3-5）。
+  statement: 案例10第2步：检查发动机防盗锁止系统，允许正常使用（见图3-5）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p65:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2014年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: 图3-5仅登记图题，防盗检查画面未读取（reader无图像输入）
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0079
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1016
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第3步：起动时HDS检测到MAP传感器真空数值偏高：点火开关Ⅱ档时MAP为4.25V（正常3V），起动时为2.96V（正常1.27V），说明MAP传感器或电路可能故障。
+  statement: 案例10第3步：起动发动机时用HDS检测到MAP传感器真空数值偏高——点火开关在Ⅱ档时MAP为4.25V（正常为3V），起动时为2.96V（正常为1.27V），说明MAP传感器或其电路可能存在故障。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p65:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2014年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0080
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1016
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第4步：断开MAP传感器插接器，点火开关置Ⅱ档，测线束侧2号、3号端子电压分别为5V、5V，1号端子对搭铁导通；说明传感器电路无故障，最可能的故障为MAP传感器。
+  statement: 案例10第4步：断开MAP传感器插接器，点火开关置Ⅱ档，测得线束侧2号与3号端子电压分别为5V、5V，1号端子对搭铁导通；说明传感器电路没有故障，最可能的故障件为MAP传感器本身。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p65:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2014年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0081
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1016
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 第5步：更换MAP传感器后，故障彻底排除。
+  statement: 案例10第5步：更换MAP传感器后，故障彻底排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2014年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0082
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1016
+  predicate: has_finding
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1017
+  value: null
+  statement: 案例10书中判定的故障件：MAP传感器本身——线束侧各端子电压与搭铁导通均正常，而传感器信号电压（Ⅱ档4.25V、起动时2.96V）明显高于正常值（3V、1.27V）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p65:e2
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2014年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0083
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1016
+  predicate: has_outcome
+  object_id: null
+  value: 处理结果：更换MAP传感器后故障彻底排除。
+  statement: 案例10处理结果：更换MAP传感器后，故障彻底排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2014年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: 本案例书中未附维修小结
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0001
   subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
   predicate: lists_dtc
@@ -160874,6 +162216,61 @@ edges:
   to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0947
   predicate: may_indicate
   claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0043
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0722
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1001
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1002
+  predicate: has_finding
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0004
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0723
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1003
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1004
+  predicate: has_finding
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0016
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0724
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1005
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1006
+  predicate: has_finding
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0023
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0725
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1007
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1022
+  predicate: has_finding
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0036
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0726
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1007
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1008
+  predicate: has_finding
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0037
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0727
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1007
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1009
+  predicate: has_finding
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0038
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0728
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1010
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1011
+  predicate: has_finding
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0050
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0729
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1012
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1013
+  predicate: has_finding
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0059
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0730
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1014
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1024
+  predicate: has_finding
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0072
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0731
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1014
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1015
+  predicate: has_finding
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0073
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0732
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1016
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1017
+  predicate: has_finding
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0082
 - id: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:edg:0001
   from_id: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k02
   to_id: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k03
@@ -177122,6 +178519,116 @@ evidence:
   source_kind: BOOK_BODY_DIRECT
   observation_summary: 案例11（页末截断）：2007款雅阁2.4L（K24A4，8.5万km）动力差、冷车起动难；无故障码、油压340kPa、火花塞间隙1.0mm；2个喷油器附胶状物，超声波清洗后恢复，HDS怠速匹配后续内容在下一页
   reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e1
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 62
+  printed_page_label: '58'
+  section_id: c03cases02
+  asset_id: ''
+  locator: MD page:62 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 案例 11 喷油器过脏的清洗、HDS 怠速匹配、路试与维修小结。
+  reader_model: main-session (evidence reconstruction; claims by kimi-executor)
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e2
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 62
+  printed_page_label: '58'
+  section_id: c03cases02
+  asset_id: ''
+  locator: MD page:62 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 案例 11 喷油器过脏的清洗、HDS 怠速匹配、路试与维修小结。
+  reader_model: main-session (evidence reconstruction; claims by kimi-executor)
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e3
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 62
+  printed_page_label: '58'
+  section_id: c03cases02
+  asset_id: ''
+  locator: MD page:62 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 案例 11 喷油器过脏的清洗、HDS 怠速匹配、路试与维修小结。
+  reader_model: main-session (evidence reconstruction; claims by kimi-executor)
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e1
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 63
+  printed_page_label: '59'
+  section_id: c03cases02
+  asset_id: ''
+  locator: MD page:63 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本章前段案例的症状、检查与处理。
+  reader_model: main-session (evidence reconstruction; claims by kimi-executor)
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e2
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 63
+  printed_page_label: '59'
+  section_id: c03cases02
+  asset_id: ''
+  locator: MD page:63 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本章前段案例的症状、检查与处理。
+  reader_model: main-session (evidence reconstruction; claims by kimi-executor)
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e1
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 64
+  printed_page_label: '60'
+  section_id: c03cases02
+  asset_id: ''
+  locator: MD page:64 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本章中段案例的症状、检查与处理。
+  reader_model: main-session (evidence reconstruction; claims by kimi-executor)
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e2
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 64
+  printed_page_label: '60'
+  section_id: c03cases02
+  asset_id: ''
+  locator: MD page:64 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本章中段案例的症状、检查与处理。
+  reader_model: main-session (evidence reconstruction; claims by kimi-executor)
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e3
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 64
+  printed_page_label: '60'
+  section_id: c03cases02
+  asset_id: ''
+  locator: MD page:64 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本章中段案例的症状、检查与处理。
+  reader_model: main-session (evidence reconstruction; claims by kimi-executor)
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p65:e1
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 65
+  printed_page_label: '61'
+  section_id: c03cases02
+  asset_id: ''
+  locator: MD page:65 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本章后段案例的检查数据、故障判定与处理。
+  reader_model: main-session (evidence reconstruction; claims by kimi-executor)
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p65:e2
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 65
+  printed_page_label: '61'
+  section_id: c03cases02
+  asset_id: ''
+  locator: MD page:65 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本章后段案例的检查数据、故障判定与处理。
+  reader_model: main-session (evidence reconstruction; claims by kimi-executor)
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e1
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 66
+  printed_page_label: '62'
+  section_id: c03cases02
+  asset_id: ''
+  locator: MD page:66 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: MAP 传感器相关案例的测量数据、原因判定与更换结果。
+  reader_model: main-session (evidence reconstruction; claims by kimi-executor)
 - id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p6:e1
   source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
   pdf_page_index: 6

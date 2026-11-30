@@ -2389,6 +2389,172 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e3.  
 - **has_note**: 书中将发动机起动困难分为曲轴不能转动或转动很慢、曲轴转动正常但不能起动两大类，并分别给出诊断流程（图3-1、图3-2，流程图内部文字本次无法读取）。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e3.  
+- **has_diagnosis_step**: 案例3第7步：把节气门体清洗装复，随后用HDS完成发动机怠速匹配。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e1.  
+- **has_diagnosis_step**: 案例3第8步：打开起动开关后发动机能正常起动，怠速运转正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e1.  
+- **has_diagnosis_step**: 案例3第9步：路试时车辆加速正常、动力性增强，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e1.  
+- **has_finding**: 案例3维修小结判定的故障原因：喷油器内积存异物使其雾化变差，导致发动机加速不正常；清洗后雾化恢复良好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e1.  
+- **has_outcome**: 案例3处理结果：清洗节气门体并用HDS怠速匹配后，发动机起动、怠速与路试加速均正常，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e1.  
+- **has_note**: 案例3维修小结技术要点：喷油器内部积存的异物会使雾化不良，造成发动机加速不正常；清洗后雾化转好，故障即可排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e1.  
+- **has_symptom**: 案例4故障现象：2008年款广州本田雅阁2.4L（K24Z2发动机）在车库停放3天后无法起动，接外接蓄电池则能起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e2.  
+- **has_diagnosis_step**: 案例4第1步：根据故障特点，先诊断为蓄电池电量不足。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e2.  
+- **has_diagnosis_step**: 案例4第2步：用万用表测得蓄电池电压10.5V，说明电量过低，致使发动机无法起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e2.  
+- **has_diagnosis_step**: 案例4第3步：发动机起动后测得发电机发电量在13.5～14.5V之间，发电正常，因而指向蓄电池本身有故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e2.  
+- **has_diagnosis_step**: 案例4第4步：对蓄电池测试结果为正常状态，询问得知车主刚在4S店换过蓄电池，书中据此判定存在漏电。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e2.  
+- **has_diagnosis_step**: 案例4第5步：拆下蓄电池负极电缆，把万用表串联在负极上测得电流200mA（正常约60mA），明显偏大，确认蓄电池在漏电。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e2.  
+- **has_diagnosis_step**: 案例4第6步：采用逐个拔仪表熔丝的方法查漏电，拔到前照灯熔丝时电流恢复正ade常，说明前照灯控制线路存在短路，导致蓄电池亏电。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e2.  
+- **has_diagnosis_step**: 案例4第7步：拆检左前照灯插头，发现该插头被更换过且包扎胶布已经脱开，判断此处存在短路故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e2.  
+- **has_diagnosis_step**: 案例4第8步：把该插头重新连接后，检查电流在规定范围内，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e2.  
+- **has_finding**: 案例4书中判定的漏电点：左前照灯插头处短路——该插头曾更换且胶布脱开，拔下前照灯熔丝后漏电电流即恢复正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e2.  
+- **has_outcome**: 案例4处理结果：重新连接左前照灯插头后，电流回到规定范围内，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e2.  
+- **has_symptom**: 案例5故障现象：2008年款广州本田雅阁2.0L（R20A3发动机）行驶4.6万km后出现不能起动；维修人员确认燃油箱内有油，打开点火开关能听到油泵运转的声音。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e3.  
+- **has_diagnosis_step**: 案例5第1步：依据故障现象（能听到油泵工作声），判断油泵控制线路正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e3.  
+- **has_diagnosis_step**: 案例5第2步：把燃油压力表接入油路测得油压180kPa，低于标准值380～430kPa；按经验先查燃油管路，未见压扁或折弯。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e3.  
+- **has_diagnosis_step**: 案例5第3步：拆下燃油泵总成后仔细检查，发现油泵过滤器内有泥沙并附着在油泵滤网上，判定滤网堵塞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e3.  
+- **has_diagnosis_step**: 案例5第4步：更换油泵滤网，抽出多余汽油并清理油箱内泥沙后重新加注，发动机正常起动，实测油压340kPa回到标准技术范围，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e3.  
+- **has_finding**: 案例5书中判定的故障原因：燃油泵滤网被泥沙堵塞，导致油压偏低、发动机不能起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e3.  
+- **has_outcome**: 案例5处理结果：更换油泵滤网并清理油箱后，发动机正常起动，油压340kPa处于标准范围，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e3.  
+- **has_note**: 案例5维修小结技术要点：该车曾出现没油情况，车主用未清洁的油桶在加油站买油后自行加入油箱，当时就有异物随油进入；本故障由此引起，维修过程中了解车主用车状况对排故非常重要。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p62:e3.  
+- **has_symptom**: 案例6故障现象：2007年款广州本田雅阁2.4L（K24A4发动机）行驶里程超过11万km，发动机熄火后再也无法起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e1.  
+- **has_diagnosis_step**: 案例6第1步：根据症状判断，熄火后无法起动一般为油路或点火系统故障；打开点火开关至ON（Ⅱ）位置测得油压370kPa，压力正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e1.  
+- **has_diagnosis_step**: 案例6第2步：检查发动机点火系统时发现无高压火花，判断点火系统存在故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e1.  
+- **has_diagnosis_step**: 案例6第3步：打开点火开关，用试灯检查点火线圈插头1号端子，试灯不亮，判断点火系统供电线路有故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e1.  
+- **has_diagnosis_step**: 案例6第4步：检查仪表熔丝盒下方的2号（15A）熔丝完好；拆下点火线圈测试，发现点火线圈继电器存在故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e1.  
+- **has_diagnosis_step**: 案例6第5步：更换点火线圈继电器后起动发动机，有着车的征兆，但仍然无法起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e1.  
+- **has_diagnosis_step**: 案例6第6步：用HDS读取发动机故障码，显示DTC P0335，内容为CKP传感器无信号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e1.  
+- **has_diagnosis_step**: 案例6第7步：把点火开关关闭至OFF位置，断开CKP传感器的3芯插头。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e1.  
+- **has_diagnosis_step**: 案例6第8步：点火开关转至ON（Ⅱ），参照图3-3分别测量CKP传感器3芯插头：1号端子与车身搭铁间为蓄电池电压，2号端子与车身搭铁间为5V，1号与3号端子间为蓄电池电压；说明传感器线路正常，故障在传感器内部。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e1.  
+- **has_diagnosis_step**: 案例6第9步：更换CKP传感器并用HDS清除故障码、重新设置ECM/PCM后，发动机正常起动，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e1.  
+- **has_finding**: 案例6的HDS诊断发现：读取到故障码P0335（CKP传感器无信号），检查方向据此指向CKP传感器及其线路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e1.  
+- **has_finding**: 案例6书中判定的故障原因：CKP传感器内部故障——其3芯插头各端子电压测量均正常，说明外部线路无问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e1.  
+- **has_finding**: 案例6排查中的中间发现：点火线圈继电器存在故障；更换后发动机有着车征兆但仍无法起动，故非最终故障点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e1.  
+- **has_outcome**: 案例6处理结果：更换CKP传感器并用HDS清除故障码、重新设置ECM/PCM后，发动机正常起动，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e1.  
+- **has_note**: 案例6维修小结技术要点：排除故障前应先准备好对应车型的维修资料，以便维修过程中随时查找，从而提高排故效率。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e1.  
+- **has_symptom**: 案例7故障现象：2008年款广州本田雅阁3.5L（J35Z2发动机）行驶3.2万km，行驶中发动机自动熄火；熄火后起动车辆行驶一段时间又自行熄火，此后无法起动，车主向4S店求援。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e2.  
+- **has_diagnosis_step**: 案例7第1步：维修人员接到急救任务到场后，先用万用表测得蓄电池电压12.5V，属正常工作电压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e2.  
+- **has_diagnosis_step**: 案例7第2步：用HDS读取发动机故障码没有显示；检查各线路插头连接情况，未见脱落或断路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e2.  
+- **has_diagnosis_step**: 案例7第3步：拔下点火线圈插头，用万用表测得插头1号端子为蓄电池电压，说明点火线圈供电正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e2.  
+- **has_diagnosis_step**: 案例7第4步：对发动机做跳火检查，有高压火花且火花较强，排除点火系统无火的可能；书中特别提示跳火时需谨慎操作，防止产生其他故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e2.  
+- **has_diagnosis_step**: 案例7第5步：点火系统正常、读故障码又无显示，按维修经验此类故障一般在油路，应重点检查燃油系统。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p63:e2.  
+- **has_diagnosis_step**: 案例7第6步：关闭点火开关，拆下燃油泵接线插头后再打开点火开关，测得燃油泵供电电压为0V，判断燃油泵控制线路存在断路故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e1.  
+- **has_diagnosis_step**: 案例7第7步：拆下燃油泵继电器（见图3-4），用一根跨接线把PGM-FI主继电器2（燃油泵）的4芯插头1号端子与2号端子短接，重新测得燃油泵接线端电压为11.8V，说明燃油泵继电器有故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e1.  
+- **has_diagnosis_step**: 案例7第8步：维修人员未随身携带继电器无法更换，于是打开燃油泵继电器，发现内部触点锈蚀；清除氧化物后发动机能正常起动，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e1.  
+- **has_finding**: 案例7书中判定的故障原因：燃油泵继电器（PGM-FI主继电器2）内部触点锈蚀；短接其4芯插头1、2号端子后燃油泵端电压恢复到11.8V，证实继电器故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e1.  
+- **has_outcome**: 案例7处理结果：清除燃油泵继电器触点上的氧化物后，发动机能正常起动，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e1.  
+- **has_symptom**: 案例8故障现象：2008年款广州本田雅阁2.4L（K24Z2发动机）行驶7.9万km后，点火开关打到起动位置时发动机无法正常起动，有时要打几次起动机才能着车，起动后也经常熄火；已在维修厂检修数日仍未排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e2.  
+- **has_diagnosis_step**: 案例8第1步：先后检查油压、火花塞与点火火花，均未见异常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e2.  
+- **has_diagnosis_step**: 案例8第2步：读取发动机故障码，没有任何显示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e2.  
+- **has_diagnosis_step**: 案例8第3步：怀疑气缸压缩比过低，实测气缸压力约900kPa，没有过低的表现。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e2.  
+- **has_diagnosis_step**: 案例8第4步：考虑可能点火性能不佳，将4个点火线圈全部更换后故障情况有所减轻，但依然出现，判断故障根源不在点火线圈。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e2.  
+- **has_diagnosis_step**: 案例8第5步：把另一辆车的燃油泵总成拆来替换后，点火开关置于起动档时发动机立即起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e2.  
+- **has_diagnosis_step**: 案例8第6步：路试加速良好且不再出现自动熄火，故障点找到；最后更换新的燃油泵，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e2.  
+- **has_finding**: 案例8书中判定的故障点：燃油泵内部故障——替换燃油泵总成后故障消失；维修小结指出车主未定期更换汽油滤清器，沙粒进入燃油泵内部加速了内部零件磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e2.  
+- **has_outcome**: 案例8处理结果：更换新的燃油泵后，发动机起动正常、路试加速良好且不再熄火，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e2.  
+- **has_note**: 案例8维修小结技术要点：车主保养意识不足，汽油滤清器没有按期更换，沙粒于是进入燃油泵内部，加速泵内零件磨损，最终引发本故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e2.  
+- **has_symptom**: 案例9故障现象：2008年款广州本田雅阁2.4L行驶6.5万km，车主将车停放车库，第二天车辆无法起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e3.  
+- **has_diagnosis_step**: 案例9第1步：先检查蓄电池电压，测得12.2V，属正常状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e3.  
+- **has_diagnosis_step**: 案例9第2步：把点火开关置于起动档，起动机运转、发动机曲轴也运转，但发动机就是无法起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e3.  
+- **has_diagnosis_step**: 案例9第3步：用HDS进入防起动系统检查，未发现可疑情况；读取故障码显示DTC P0133，即A/F传感器（传感器1）响应故障、反应迟缓。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e3.  
+- **has_diagnosis_step**: 案例9第4步：书中分析该A/F传感器并非点火起动的决定信号，不至于影响发动机正常起动，故障应由其他原因引起；对发动机做常规检查，各插头无松动，蓄电池、起动机搭铁均无异常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e3.  
+- **has_diagnosis_step**: 案例9第5步：再次起动发动机，偶尔能起动，但怠速不稳、抖动严重，很快又熄火，且排出的气体有严重刺激性气味。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e3.  
+- **has_diagnosis_step**: 案例9第6步：根据以往维修经验和排气特点，并结合故障码所示A/F传感器反应迟缓的情况，怀疑三元催化转化器存在故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e3.  
+- **has_diagnosis_step**: 案例9第7步：把三元催化转化器拆下后发动机能正常起动，但排出较多黑炭，说明排气系统存在堵塞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p65:e1.  
+- **has_diagnosis_step**: 案例9第8步：检查三元催化转化器，内部出现较多烧结的硬物，因无法维修而更换总成，同时拆掉车主在排气管尾部自行加装的排气保护器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p65:e1.  
+- **has_diagnosis_step**: 案例9第9步：用HDS清除发动机故障码后起动发动机，读取A/F传感器数据流显示正常，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p65:e1.  
+- **has_finding**: 案例9的HDS诊断发现：读取到故障码P0133（A/F传感器（传感器1）响应迟缓）；书中认为该传感器不是起动的决定信号，故障另有原因。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p64:e3.  
+- **has_finding**: 案例9书中判定的故障原因：三元催化转化器被烧结硬物堵塞——拆下后发动机可正常起动；诱因是车主在排气管尾部自行加装排气保护器，日久导致排气不畅。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p65:e1.  
+- **has_outcome**: 案例9处理结果：更换三元催化转化器总成、拆除车主自行加装的排气保护器并用HDS清码后，A/F传感器数据流正常，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p65:e1.  
+- **has_note**: 案例9维修小结技术要点：车主在汽车排气管后面加装排气附件，时间一长导致排气不畅，引起三元催化转化器堵塞；使用车辆时尽量不要随意加装其他附件，以免引发故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p65:e1.  
+- **has_symptom**: 案例10故障现象：2014年款广州本田雅阁2.4L轿车行驶1200km，发动机起动困难且起动后容易熄火。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p65:e2.  
+- **has_diagnosis_step**: 案例10第1步：先用HDS读取故障码，没有任何故障码显示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p65:e2.  
+- **has_diagnosis_step**: 案例10第2步：检查发动机防盗锁止系统，允许正常使用（见图3-5）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p65:e2.  
+- **has_diagnosis_step**: 案例10第3步：起动发动机时用HDS检测到MAP传感器真空数值偏高——点火开关在Ⅱ档时MAP为4.25V（正常为3V），起动时为2.96V（正常为1.27V），说明MAP传感器或其电路可能存在故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p65:e2.  
+- **has_diagnosis_step**: 案例10第4步：断开MAP传感器插接器，点火开关置Ⅱ档，测得线束侧2号与3号端子电压分别为5V、5V，1号端子对搭铁导通；说明传感器电路没有故障，最可能的故障件为MAP传感器本身。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p65:e2.  
+- **has_diagnosis_step**: 案例10第5步：更换MAP传感器后，故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e1.  
+- **has_finding**: 案例10书中判定的故障件：MAP传感器本身——线束侧各端子电压与搭铁导通均正常，而传感器信号电压（Ⅱ档4.25V、起动时2.96V）明显高于正常值（3V、1.27V）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p65:e2, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e1.  
+- **has_outcome**: 案例10处理结果：更换MAP传感器后，故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e1.  
 - **lists_dtc**: 表 1-2 中故障码 P0301 对应的检测项目是「检测到1号气缸缺火」，MIL 状态为点亮。  
   Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
 - **lists_dtc**: 表 1-2 中故障码 P0302 对应的检测项目是「检测到2号气缸缺火」，MIL 状态为点亮。  
