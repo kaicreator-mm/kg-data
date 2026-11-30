@@ -902,3 +902,167 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p81:e1.  
 - **may_cause**: 原因四：油面高度过低，造成工作油压过低。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p81:e1.  
+- **has_role**: 不论是一般的液控液力式自动变速器，还是更先进的电控液力式自动变速器，本质上都属于液压机械，工作介质就是自动变速器油液，因此必须有一个油液流动的源头——自动变速器油泵（图 4-1）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p84:e1.  
+- **located_at**: 油泵是自动变速器的主要总成之一，一般装在液力变矩器和齿轮变速机构中间，由液力变矩器直接带动（图 4-2），转速与发动机一致；发动机一熄火，油泵也跟着停。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p84:e1.  
+- **has_function**: 油泵的作用是产生一定压力的液压油，供给液力变矩器、执行元件、控制系统和阀体，同时向变速器内部需要润滑的部件供油；它的技术状况好坏，对自动变速器的性能和使用寿命影响很大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p84:e1, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e2.  
+- **has_source**: 油泵工作时输出的就是主油压；主油压经过调节后产生各种不同作用的分支油压，而这些分支油压的压力都不会超过主油压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e2.  
+- **has_design_characteristic**: 油泵通过集滤器从油底壳中吸取自动变速器油液。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e2.  
+- **has_type**: 自动变速器常用的油泵有三类：内啮合齿轮泵、转子泵和叶片泵；叶片泵里又分定量与变量两种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e2.  
+- **has_limit**: 自动变速器的液压系统属于低压系统，工作油压通常不超过 2MPa，所以应用最广泛的仍然是内啮合齿轮泵。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e2.  
+- **has_component**: 这种泵又叫月牙形齿轮泵（见图 4-3），是自动变速器里用得最普遍的一种。它的主要零件有：主动齿轮（外齿）、从动齿轮（内齿）、月牙形隔板，以及泵壳和泵盖。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e3.  
+- **has_part**: 图 4-3 的结构图标注中包含「泵壳」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e3.  
+- **has_part**: 图 4-3 的结构图标注中包含「从动齿轮」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e3.  
+- **has_part**: 图 4-3 的结构图标注中包含「主动齿轮」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e3.  
+- **has_part**: 图 4-3 的结构图标注中包含「泵盖」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e3.  
+- **has_part**: 图 4-3 的结构图标注中包含「螺栓」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e3.  
+- **has_design_characteristic**: 主、从动齿轮紧密地装在泵体的内腔里，月牙形隔板把主、从动齿轮不啮合的部分分隔开，形成吸油腔和出油腔两个工作腔；主、从动齿轮都紧靠月牙形隔板，三者相互之间只有微小间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e3.  
+- **has_process**: 工作原理（图 4-4）：发动机运转时，主动齿轮由液力变矩器壳体驱动做顺时针旋转（本田车系除外），从动齿轮也被主动齿轮带着做顺时针旋转。在吸油腔一侧，主从动齿轮不断退出啮合，空腔容积不断增大而形成局部真空，工作液从进油口被吸入；随着齿轮旋转，齿间的油液被带到出油腔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e3, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e1.  
+- **shown_in_figure**: 图 4-4 的工作原理图标出了月牙形隔板、主动齿轮、从动齿轮以及进油口、出油口。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e2.  
+- **has_process**: 在出油腔内，主从动齿轮不断进入啮合，空腔容积不断减小而产生挤压，工作液被迫从出油口排出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e1.  
+- **has_design_characteristic**: 内啮合齿轮泵属于容积型泵：油泵的理论泵油量等于排量与转速的乘积；它的排量取决于外齿轮的齿数、模数及齿宽。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e1.  
+- **has_limitation**: 实际泵油量会小于理论泵油量，因为各密封间隙处总有一定的泄漏；泄漏量与间隙的大小和输出压力有关——间隙越大、压力越高，泄漏量就越大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e1.  
+- **has_definition**: 端隙：主、从动齿轮的端面与油泵体端面之间的间隙，可用塞尺和钢板尺测量（图 4-5）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e3.  
+- **has_definition**: 侧隙：从动齿轮外缘与油泵体之间的间隙，可用塞尺测量（图 4-6）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e3.  
+- **has_definition**: 齿隙指的是主、从动齿轮各自与月牙形隔板之间的间隙，用塞尺量（图 4-7）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e3.  
+- **has_effect**: 决定油泵使用性能的主要是上述三个工作间隙，其中齿轮端面间隙对性能的影响最大；但不论哪一处间隙，总有一定的工作液泄漏。如果因装配或磨损使工作间隙过大，泄漏量就会增加，严重时输出的工作液压力过低，影响系统正常工作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e3.  
+- **shown_in_figure**: 图 4-5、图 4-6、图 4-7 分别是端隙、侧隙、齿隙的测量方法示意图（在泵体上用塞尺等量具测量）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e4.  
+- **has_advantage**: 内啮合齿轮泵的特点是结构紧凑、尺寸小、自吸能力强、重量轻、噪声低、流量波动小，在自动变速器中应用最广泛。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e5.  
+- **has_component**: 转子泵见图 4-8，它是从内啮合齿轮泵演变出来的一种泵，主要零件包括内转子、外转子、泵壳和泵盖。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e5.  
+- **has_design_characteristic**: 转子泵的内转子是外齿轮，外转子是内齿轮，内外转子不同心、有一定的偏心距；内转子的齿数一般为 6、8、9、10 等，外转子比内转子多一个齿；内转子齿数越多，出油脉动就越小；自动变速器上所用转子泵的内转子通常都是 10 个齿。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e5.  
+- **has_process**: 发动机运转时，内转子作为主动齿轮带动外转子，内外转子朝相同方向旋转，但外转子的转速每周比内转子慢一个齿。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e5, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p87:e1.  
+- **has_design_characteristic**: 内转子的齿廓与外转子的齿廓是一对共轭曲线，它保证油泵旋转时不论内外转子转到什么位置，各齿都处于啮合状态——内转子每个齿的齿廓曲线都与外转子每个齿的齿廓曲线相接触，从而在内外转子之间形成数目与内转子齿数相同的工作腔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p87:e1.  
+- **has_process**: 工作原理（图 4-9）：工作腔从进油口一侧通过时，内外转子不断退出啮合，空腔容积不断增大而形成局部真空，工作液被从进油口吸入，并随旋转被带到另一个工作腔；在那另一个工作腔内，内外转子不断进入啮合，容积不断减小而产生挤压，工作液被迫从出油口排出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p87:e1.  
+- **has_design_characteristic**: 转子泵的排量取决于内转子的齿数、齿形、齿宽以及内外转子的偏心距：齿数越多，齿宽及偏心距越大，排量就越大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p87:e1.  
+- **has_advantage**: 转子泵的优点是结构简单、尺寸紧凑、运转平稳、噪声低、高速性能良好；缺点是流量脉动大、加工精度要求高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p87:e1.  
+- **has_component**: 叶片泵（图 4-10）由定子、转子、叶片、定位环等组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p87:e2.  
+- **has_design_characteristic**: 定子固定不动，转子则由液力变矩器带着转，两者中心不重合，相距一个偏心距。定子的内表面是圆柱面；转子上开有一圈等分的径向狭槽，矩形叶片就装在这些槽里，能在槽中来回滑动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p87:e2.  
+- **has_process**: 工作原理：转子一转，离心力就把叶片向外抛，叶片紧贴着定子内壁，一边随转子转动一边在槽里来回滑动，于是一片片相邻的叶片之间便隔出许多工作腔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p87:e2, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e1.  
+- **has_process**: 叶片沿定子内壁的轮廓滑动时，工作腔的容积不断增大和减小：容积逐渐增大的一侧形成真空，把工作液从进油口吸入；容积逐渐减小的一侧不断挤压工作液，迫使它从出油口排出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e1.  
+- **has_design_characteristic**: 定量叶片泵的排量取决于转子直径、转子宽度以及定子与转子之间的偏心距：转子直径越大、宽度越宽、偏心距越大，排量就越大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e1.  
+- **has_advantage**: 定量叶片泵的优点是泵油量均匀、运转平稳、容积效率高、噪声小；但它结构复杂，对工作液的污染比较敏感。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e1.  
+- **has_reference**: 内啮合齿轮泵、转子泵和定量叶片泵这三种油泵的排量都固定不变，称为定量泵；其特点是泵油量随着转速的增大而成正比例增加。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e2.  
+- **has_limitation**: 油泵排量必须够大，发动机怠速那样的低速工况下才能给变速器各处送上流量和压力都够用的油液，变速器才能正常工作。可是到了中高转速，泵出来的油远远多于实际所需，多余的大部分只能经油压调节阀流回油底壳。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e2.  
+- **has_limitation**: 油泵泵油量越大，运转阻力也越大，因此定量泵在高转速时增加了发动机的负荷和油耗，造成一定的动力损失。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e2.  
+- **has_purpose**: 高转速时泵油量过剩会带来动力损失；为避免这一点，现在汽车自动变速器用的叶片泵多数做成排量可以改变的变量叶片泵，福特、马自达、大宇等轿车上用的就是这种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e2.  
+- **has_design_characteristic**: 变量叶片泵的定子不是固定在泵壳上，而是可以绕一个销轴做一定的摆动，以改变定子与转子之间的偏心距，也就是改变工作腔的容积，油泵的排量随之变化。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e2.  
+- **has_component**: 变量叶片泵（图 4-11）由泵体、叶片、定位环、定位销、回位弹簧、转子和滑动定子等组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e3.  
+- **has_advantage**: 变量泵输出多少油，看的是自动变速器需要多少，而不是发动机转得多快，所以它比定量泵更省能量。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e3.  
+- **has_design_characteristic**: 泵运转时，定子处在什么位置，由定子侧面控制腔里的反馈油压决定，这股油压来自调压阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e3.  
+- **has_process**: 工作原理见图 4-12：转速低的时候泵油量不大，调压阀会把反馈油道关小，反馈压力随之下落；回位弹簧于是把定子绕定位销朝顺时针推摆一个角度，定子与转子间的偏心距变大，排量也就上去了。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e3, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e1.  
+- **has_process**: 转速升高以后，泵油量和出油压力一同上升，调压阀被推开、反馈油道开大，控制腔里的反馈油压随之升高；这股油压顶住定子，让它绕定位销朝逆时针摆回，偏心距变小，排量和泵油量一并降下来。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e1.  
+- **has_part**: 图 4-12 的结构图标注中包含「反馈油道」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e1.  
+- **has_part**: 图 4-12 的结构图标注中包含「出油口」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e1.  
+- **has_part**: 图 4-12 的结构图标注中包含「定位销」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e1.  
+- **has_part**: 图 4-12 的结构图标注中包含「转子」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e1.  
+- **has_part**: 图 4-12 的结构图标注中包含「叶片」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e1.  
+- **has_part**: 图 4-12 的结构图标注中包含「定位环」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e1.  
+- **has_part**: 图 4-12 的结构图标注中包含「滑动定子」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e1.  
+- **has_part**: 图 4-12 的结构图标注中包含「回位弹簧」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e1.  
+- **has_part**: 图 4-12 的结构图标注中包含「进油口」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e1.  
+- **shown_in_figure**: 图 4-13 把两类泵的泵油曲线画在一起：定量泵那条线随发动机转速一路上升，二者成正比；变量泵则在转速高过某个点以后不再增加，稳定在刚好够维持油路压力的数值上——高转速下油泵的运转阻力因此变小，车的燃油经济性也随之改善。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e2.  
+- **has_warning**: 手动车起动系统坏了，可以推车、溜车把发动机带着转起来；自动变速器的车不能这么干（图 4-14）。因为发动机不转时油泵也不转，变速器里建立不起油压，齿轮变速机构得不到有压力的油液——就算变速杆挂在动力档，齿轮机构依然处于空档，输出轴的动力传不回发动机。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e3.  
+- **has_warning**: 开自动变速器的车，千万别挂着空档滑行，熄火后挂空档滑行更是不行。原因在于滑行时输出轴转得极快，齿轮变速机构跟着高速空转，油泵却不工作或者泵油很少，变速器里那些高速旋转的零件得不到润滑（或润滑不够），就会磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e3.  
+- **has_warning**: 故障车辆被牵引时发动机不工作，油泵也不工作，变速器内没有润滑油压；若被高速或长距离牵引，各旋转部件上的保护润滑油膜就会消失，造成变速器磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e3.  
+- **has_limit**: 因此拖车时的车速要控制在 50km/h 以内，而且每拖一段不得超过 50km。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e3.  
+- **has_warning**: 如果变速器本身有故障或者开始严重漏油，牵引时应悬空驱动轮，或者把整车放在拖车上整体拉走。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e3.  
+- **has_step**: 检修第一步：把油泵从变速器壳体上拆下来——可用专用工具拉出（图 4-15），或用惯性锤拉出（图 4-16）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p90:e1.  
+- **has_step**: 分解（图 4-17）第 1 步：拆下油泵后端轴颈上的密封环（图 4-18、图 4-19）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p90:e1.  
+- **has_step**: 分解第 2 步：按照对称交叉的顺序依次松开油泵螺栓，打开油泵。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p90:e1.  
+- **has_step**: 分解第 3 步：用记号笔在主动齿轮和从动齿轮上各作一个记号，然后取出主、从动齿轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p90:e1.  
+- **has_step**: 分解第 4 步：拆下泵壳上的油封。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p90:e1.  
+- **has_warning**: 分解时注意保护泵体内的各个密封面，别碰伤；也不许拿冲子在齿轮或泵壳上打记号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p90:e1.  
+- **has_step**: 检验零件的第 1 项：拿塞尺量三个间隙——从动齿轮外缘与泵体之间的侧隙，主、从动齿轮各自与月牙形隔板之间的齿隙，以及主、从动齿轮端面与泵体端面之间的端隙；量出的数值查表 4-1，超出标准的就要换齿轮、泵壳或者油泵总成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p90:e2.  
+- **has_step**: 零件检验第 2 项：检查主动齿轮、从动齿轮和泵壳端面有无肉眼可见的磨损痕迹，如有应更换新件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p90:e2.  
+- **shown_in_figure**: 图 4-18 是密封环的安装位置，图 4-19 表示密封环的接口相互钩住。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p91:e1.  
+- **has_specification_note**: 表 4-1 油泵测量标准：侧隙的标准间隙为 0.07～0.15mm，最大间隙 0.3mm。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p91:e2.  
+- **has_specification_note**: 表 4-1 油泵测量标准：齿隙的标准间隙为 0.11～0.14mm，最大间隙 0.3mm。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p91:e2.  
+- **has_specification_note**: 表 4-1 油泵测量标准：端隙的标准间隙为 0.02～0.05mm，最大间隙 0.1mm。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p91:e2.  
+- **has_step**: 组装之前，先用干净的煤油或汽油把油泵的全部零件洗一遍，洗完在各零件上抹少量自动变速器油，再按下面的步骤装配。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p91:e3.  
+- **has_step**: 组装第 1 步：在泵壳上装入新的油封。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p91:e3.  
+- **has_step**: 组装第 2 步：把 O 形密封圈全部换成新的，新圈上要抹自动变速器油。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p91:e3.  
+- **has_step**: 组装第 3 步：按与分解时相反的顺序组装油泵各零件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p91:e3.  
+- **has_step**: 组装第 4 步：按照对称交叉的顺序依次拧紧油泵螺栓，拧紧力矩为 10N·m。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p91:e3.  
+- **has_step**: 组装第 5 步：先在油泵后端轴颈的密封环槽里抹一层凡士林，再装上新的密封环。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p91:e3.  
+- **has_step**: 组装第 6 步：检查油泵的运转性能——把组装后的油泵插入变矩器中并转动油泵，油泵齿轮的转动应平顺、无异响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p91:e3.  

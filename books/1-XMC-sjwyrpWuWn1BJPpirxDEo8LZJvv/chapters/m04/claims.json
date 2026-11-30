@@ -1,0 +1,2107 @@
+{
+ "book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+ "chapter_id": "m04",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0501",
+   "label": "自动变速器油泵",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0502",
+   "label": "主油压",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0503",
+   "label": "内啮合齿轮泵（月牙形齿轮泵）",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0504",
+   "label": "泵壳",
+   "kind": "Component",
+   "applicability": "内啮合齿轮泵"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0505",
+   "label": "从动齿轮",
+   "kind": "Component",
+   "applicability": "内啮合齿轮泵"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0506",
+   "label": "主动齿轮",
+   "kind": "Component",
+   "applicability": "内啮合齿轮泵"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0507",
+   "label": "泵盖",
+   "kind": "Component",
+   "applicability": "内啮合齿轮泵"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0508",
+   "label": "螺栓",
+   "kind": "Component",
+   "applicability": "内啮合齿轮泵"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0509",
+   "label": "端隙（油泵齿轮）",
+   "kind": "Parameter",
+   "applicability": "内啮合齿轮泵"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0510",
+   "label": "侧隙（油泵齿轮）",
+   "kind": "Parameter",
+   "applicability": "内啮合齿轮泵"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0511",
+   "label": "齿隙（油泵齿轮）",
+   "kind": "Parameter",
+   "applicability": "内啮合齿轮泵"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0512",
+   "label": "转子泵",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0513",
+   "label": "定量叶片泵",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0514",
+   "label": "定量泵",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0515",
+   "label": "变量叶片泵",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0516",
+   "label": "反馈油道",
+   "kind": "Component",
+   "applicability": "变量叶片泵"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0517",
+   "label": "出油口",
+   "kind": "Component",
+   "applicability": "变量叶片泵"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0518",
+   "label": "定位销",
+   "kind": "Component",
+   "applicability": "变量叶片泵"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0519",
+   "label": "转子",
+   "kind": "Component",
+   "applicability": "变量叶片泵"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0520",
+   "label": "叶片",
+   "kind": "Component",
+   "applicability": "变量叶片泵"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0521",
+   "label": "定位环",
+   "kind": "Component",
+   "applicability": "变量叶片泵"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0522",
+   "label": "滑动定子",
+   "kind": "Component",
+   "applicability": "变量叶片泵"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0523",
+   "label": "回位弹簧",
+   "kind": "Component",
+   "applicability": "变量叶片泵"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0524",
+   "label": "进油口",
+   "kind": "Component",
+   "applicability": "变量叶片泵"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0525",
+   "label": "自动变速器油泵使用的注意事项",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0526",
+   "label": "自动变速器油泵的检修（以内啮合齿轮泵为例）",
+   "kind": "Method",
+   "applicability": "内啮合齿轮泵"
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0001",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0501",
+   "predicate": "has_role",
+   "object_id": null,
+   "value": "不论是一般的液控液力式自动变速器，还是更先进的电控液力式自动变速器，本质上都属于液压机械，工作介质就是自动变速器油液，因此必须有一个油液流动的源头——自动变速器油泵（图 4-1）。",
+   "statement": "不论是一般的液控液力式自动变速器，还是更先进的电控液力式自动变速器，本质上都属于液压机械，工作介质就是自动变速器油液，因此必须有一个油液流动的源头——自动变速器油泵（图 4-1）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p84:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0002",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0501",
+   "predicate": "located_at",
+   "object_id": null,
+   "value": "油泵是自动变速器的主要总成之一，一般装在液力变矩器和齿轮变速机构中间，由液力变矩器直接带动（图 4-2），转速与发动机一致；发动机一熄火，油泵也跟着停。",
+   "statement": "油泵是自动变速器的主要总成之一，一般装在液力变矩器和齿轮变速机构中间，由液力变矩器直接带动（图 4-2），转速与发动机一致；发动机一熄火，油泵也跟着停。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p84:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0003",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0501",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "油泵的作用是产生一定压力的液压油，供给液力变矩器、执行元件、控制系统和阀体，同时向变速器内部需要润滑的部件供油；它的技术状况好坏，对自动变速器的性能和使用寿命影响很大。",
+   "statement": "油泵的作用是产生一定压力的液压油，供给液力变矩器、执行元件、控制系统和阀体，同时向变速器内部需要润滑的部件供油；它的技术状况好坏，对自动变速器的性能和使用寿命影响很大。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p84:e1",
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0004",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0502",
+   "predicate": "has_source",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0501",
+   "value": null,
+   "statement": "油泵工作时输出的就是主油压；主油压经过调节后产生各种不同作用的分支油压，而这些分支油压的压力都不会超过主油压。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0005",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0501",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "油泵通过集滤器从油底壳中吸取自动变速器油液。",
+   "statement": "油泵通过集滤器从油底壳中吸取自动变速器油液。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0006",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0501",
+   "predicate": "has_type",
+   "object_id": null,
+   "value": "三种形式",
+   "statement": "自动变速器常用的油泵有三类：内啮合齿轮泵、转子泵和叶片泵；叶片泵里又分定量与变量两种。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0007",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0501",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "工作油压通常不超过 2MPa",
+   "statement": "自动变速器的液压系统属于低压系统，工作油压通常不超过 2MPa，所以应用最广泛的仍然是内啮合齿轮泵。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0008",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0503",
+   "predicate": "has_component",
+   "object_id": null,
+   "value": "这种泵又叫月牙形齿轮泵（见图 4-3），是自动变速器里用得最普遍的一种。它的主要零件有：主动齿轮（外齿）、从动齿轮（内齿）、月牙形隔板，以及泵壳和泵盖。",
+   "statement": "这种泵又叫月牙形齿轮泵（见图 4-3），是自动变速器里用得最普遍的一种。它的主要零件有：主动齿轮（外齿）、从动齿轮（内齿）、月牙形隔板，以及泵壳和泵盖。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0009",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0503",
+   "predicate": "has_part",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0504",
+   "value": null,
+   "statement": "图 4-3 的结构图标注中包含「泵壳」。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内啮合齿轮泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0010",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0503",
+   "predicate": "has_part",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0505",
+   "value": null,
+   "statement": "图 4-3 的结构图标注中包含「从动齿轮」。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内啮合齿轮泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0011",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0503",
+   "predicate": "has_part",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0506",
+   "value": null,
+   "statement": "图 4-3 的结构图标注中包含「主动齿轮」。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内啮合齿轮泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0012",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0503",
+   "predicate": "has_part",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0507",
+   "value": null,
+   "statement": "图 4-3 的结构图标注中包含「泵盖」。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内啮合齿轮泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0013",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0503",
+   "predicate": "has_part",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0508",
+   "value": null,
+   "statement": "图 4-3 的结构图标注中包含「螺栓」。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内啮合齿轮泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0014",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0503",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "主、从动齿轮紧密地装在泵体的内腔里，月牙形隔板把主、从动齿轮不啮合的部分分隔开，形成吸油腔和出油腔两个工作腔；主、从动齿轮都紧靠月牙形隔板，三者相互之间只有微小间隙。",
+   "statement": "主、从动齿轮紧密地装在泵体的内腔里，月牙形隔板把主、从动齿轮不啮合的部分分隔开，形成吸油腔和出油腔两个工作腔；主、从动齿轮都紧靠月牙形隔板，三者相互之间只有微小间隙。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内啮合齿轮泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0015",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0503",
+   "predicate": "has_process",
+   "object_id": null,
+   "value": "工作原理（图 4-4）：发动机运转时，主动齿轮由液力变矩器壳体驱动做顺时针旋转（本田车系除外），从动齿轮也被主动齿轮带着做顺时针旋转。在吸油腔一侧，主从动齿轮不断退出啮合，空腔容积不断增大而形成局部真空，工作液从进油口被吸入；随着齿轮旋转，齿间的油液被带到出油腔。",
+   "statement": "工作原理（图 4-4）：发动机运转时，主动齿轮由液力变矩器壳体驱动做顺时针旋转（本田车系除外），从动齿轮也被主动齿轮带着做顺时针旋转。在吸油腔一侧，主从动齿轮不断退出啮合，空腔容积不断增大而形成局部真空，工作液从进油口被吸入；随着齿轮旋转，齿间的油液被带到出油腔。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e3",
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内啮合齿轮泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0016",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0503",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 4-4 的工作原理图标出了月牙形隔板、主动齿轮、从动齿轮以及进油口、出油口。",
+   "statement": "图 4-4 的工作原理图标出了月牙形隔板、主动齿轮、从动齿轮以及进油口、出油口。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内啮合齿轮泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0017",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0503",
+   "predicate": "has_process",
+   "object_id": null,
+   "value": "在出油腔内，主从动齿轮不断进入啮合，空腔容积不断减小而产生挤压，工作液被迫从出油口排出。",
+   "statement": "在出油腔内，主从动齿轮不断进入啮合，空腔容积不断减小而产生挤压，工作液被迫从出油口排出。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内啮合齿轮泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0018",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0503",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "内啮合齿轮泵属于容积型泵：油泵的理论泵油量等于排量与转速的乘积；它的排量取决于外齿轮的齿数、模数及齿宽。",
+   "statement": "内啮合齿轮泵属于容积型泵：油泵的理论泵油量等于排量与转速的乘积；它的排量取决于外齿轮的齿数、模数及齿宽。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内啮合齿轮泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0019",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0503",
+   "predicate": "has_limitation",
+   "object_id": null,
+   "value": "实际泵油量会小于理论泵油量，因为各密封间隙处总有一定的泄漏；泄漏量与间隙的大小和输出压力有关——间隙越大、压力越高，泄漏量就越大。",
+   "statement": "实际泵油量会小于理论泵油量，因为各密封间隙处总有一定的泄漏；泄漏量与间隙的大小和输出压力有关——间隙越大、压力越高，泄漏量就越大。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内啮合齿轮泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0020",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0509",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "端隙：主、从动齿轮的端面与油泵体端面之间的间隙，可用塞尺和钢板尺测量（图 4-5）。",
+   "statement": "端隙：主、从动齿轮的端面与油泵体端面之间的间隙，可用塞尺和钢板尺测量（图 4-5）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内啮合齿轮泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0021",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0510",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "侧隙：从动齿轮外缘与油泵体之间的间隙，可用塞尺测量（图 4-6）。",
+   "statement": "侧隙：从动齿轮外缘与油泵体之间的间隙，可用塞尺测量（图 4-6）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内啮合齿轮泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0022",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0511",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "齿隙指的是主、从动齿轮各自与月牙形隔板之间的间隙，用塞尺量（图 4-7）。",
+   "statement": "齿隙指的是主、从动齿轮各自与月牙形隔板之间的间隙，用塞尺量（图 4-7）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内啮合齿轮泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0023",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0509",
+   "predicate": "has_effect",
+   "object_id": null,
+   "value": "决定油泵使用性能的主要是上述三个工作间隙，其中齿轮端面间隙对性能的影响最大；但不论哪一处间隙，总有一定的工作液泄漏。如果因装配或磨损使工作间隙过大，泄漏量就会增加，严重时输出的工作液压力过低，影响系统正常工作。",
+   "statement": "决定油泵使用性能的主要是上述三个工作间隙，其中齿轮端面间隙对性能的影响最大；但不论哪一处间隙，总有一定的工作液泄漏。如果因装配或磨损使工作间隙过大，泄漏量就会增加，严重时输出的工作液压力过低，影响系统正常工作。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内啮合齿轮泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0024",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0503",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 4-5、图 4-6、图 4-7 分别是端隙、侧隙、齿隙的测量方法示意图（在泵体上用塞尺等量具测量）。",
+   "statement": "图 4-5、图 4-6、图 4-7 分别是端隙、侧隙、齿隙的测量方法示意图（在泵体上用塞尺等量具测量）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内啮合齿轮泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0025",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0503",
+   "predicate": "has_advantage",
+   "object_id": null,
+   "value": "内啮合齿轮泵的特点是结构紧凑、尺寸小、自吸能力强、重量轻、噪声低、流量波动小，在自动变速器中应用最广泛。",
+   "statement": "内啮合齿轮泵的特点是结构紧凑、尺寸小、自吸能力强、重量轻、噪声低、流量波动小，在自动变速器中应用最广泛。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内啮合齿轮泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0026",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0512",
+   "predicate": "has_component",
+   "object_id": null,
+   "value": "转子泵见图 4-8，它是从内啮合齿轮泵演变出来的一种泵，主要零件包括内转子、外转子、泵壳和泵盖。",
+   "statement": "转子泵见图 4-8，它是从内啮合齿轮泵演变出来的一种泵，主要零件包括内转子、外转子、泵壳和泵盖。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 转子泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0027",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0512",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "内转子常见齿数 6、8、9、10；自动变速器上通常为 10 齿，外转子多 1 齿",
+   "statement": "转子泵的内转子是外齿轮，外转子是内齿轮，内外转子不同心、有一定的偏心距；内转子的齿数一般为 6、8、9、10 等，外转子比内转子多一个齿；内转子齿数越多，出油脉动就越小；自动变速器上所用转子泵的内转子通常都是 10 个齿。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 转子泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0028",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0512",
+   "predicate": "has_process",
+   "object_id": null,
+   "value": "发动机运转时，内转子作为主动齿轮带动外转子，内外转子朝相同方向旋转，但外转子的转速每周比内转子慢一个齿。",
+   "statement": "发动机运转时，内转子作为主动齿轮带动外转子，内外转子朝相同方向旋转，但外转子的转速每周比内转子慢一个齿。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e5",
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p87:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 转子泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0029",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0512",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "内转子的齿廓与外转子的齿廓是一对共轭曲线，它保证油泵旋转时不论内外转子转到什么位置，各齿都处于啮合状态——内转子每个齿的齿廓曲线都与外转子每个齿的齿廓曲线相接触，从而在内外转子之间形成数目与内转子齿数相同的工作腔。",
+   "statement": "内转子的齿廓与外转子的齿廓是一对共轭曲线，它保证油泵旋转时不论内外转子转到什么位置，各齿都处于啮合状态——内转子每个齿的齿廓曲线都与外转子每个齿的齿廓曲线相接触，从而在内外转子之间形成数目与内转子齿数相同的工作腔。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p87:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 转子泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0030",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0512",
+   "predicate": "has_process",
+   "object_id": null,
+   "value": "工作原理（图 4-9）：工作腔从进油口一侧通过时，内外转子不断退出啮合，空腔容积不断增大而形成局部真空，工作液被从进油口吸入，并随旋转被带到另一个工作腔；在那另一个工作腔内，内外转子不断进入啮合，容积不断减小而产生挤压，工作液被迫从出油口排出。",
+   "statement": "工作原理（图 4-9）：工作腔从进油口一侧通过时，内外转子不断退出啮合，空腔容积不断增大而形成局部真空，工作液被从进油口吸入，并随旋转被带到另一个工作腔；在那另一个工作腔内，内外转子不断进入啮合，容积不断减小而产生挤压，工作液被迫从出油口排出。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p87:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 转子泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0031",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0512",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "转子泵的排量取决于内转子的齿数、齿形、齿宽以及内外转子的偏心距：齿数越多，齿宽及偏心距越大，排量就越大。",
+   "statement": "转子泵的排量取决于内转子的齿数、齿形、齿宽以及内外转子的偏心距：齿数越多，齿宽及偏心距越大，排量就越大。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p87:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 转子泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0032",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0512",
+   "predicate": "has_advantage",
+   "object_id": null,
+   "value": "转子泵的优点是结构简单、尺寸紧凑、运转平稳、噪声低、高速性能良好；缺点是流量脉动大、加工精度要求高。",
+   "statement": "转子泵的优点是结构简单、尺寸紧凑、运转平稳、噪声低、高速性能良好；缺点是流量脉动大、加工精度要求高。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p87:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 转子泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0033",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0513",
+   "predicate": "has_component",
+   "object_id": null,
+   "value": "叶片泵（图 4-10）由定子、转子、叶片、定位环等组成。",
+   "statement": "叶片泵（图 4-10）由定子、转子、叶片、定位环等组成。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p87:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 定量叶片泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0034",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0513",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "定子固定不动，转子则由液力变矩器带着转，两者中心不重合，相距一个偏心距。定子的内表面是圆柱面；转子上开有一圈等分的径向狭槽，矩形叶片就装在这些槽里，能在槽中来回滑动。",
+   "statement": "定子固定不动，转子则由液力变矩器带着转，两者中心不重合，相距一个偏心距。定子的内表面是圆柱面；转子上开有一圈等分的径向狭槽，矩形叶片就装在这些槽里，能在槽中来回滑动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p87:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 定量叶片泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0035",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0513",
+   "predicate": "has_process",
+   "object_id": null,
+   "value": "工作原理：转子一转，离心力就把叶片向外抛，叶片紧贴着定子内壁，一边随转子转动一边在槽里来回滑动，于是一片片相邻的叶片之间便隔出许多工作腔。",
+   "statement": "工作原理：转子一转，离心力就把叶片向外抛，叶片紧贴着定子内壁，一边随转子转动一边在槽里来回滑动，于是一片片相邻的叶片之间便隔出许多工作腔。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p87:e2",
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 定量叶片泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0036",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0513",
+   "predicate": "has_process",
+   "object_id": null,
+   "value": "叶片沿定子内壁的轮廓滑动时，工作腔的容积不断增大和减小：容积逐渐增大的一侧形成真空，把工作液从进油口吸入；容积逐渐减小的一侧不断挤压工作液，迫使它从出油口排出。",
+   "statement": "叶片沿定子内壁的轮廓滑动时，工作腔的容积不断增大和减小：容积逐渐增大的一侧形成真空，把工作液从进油口吸入；容积逐渐减小的一侧不断挤压工作液，迫使它从出油口排出。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 定量叶片泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0037",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0513",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "定量叶片泵的排量取决于转子直径、转子宽度以及定子与转子之间的偏心距：转子直径越大、宽度越宽、偏心距越大，排量就越大。",
+   "statement": "定量叶片泵的排量取决于转子直径、转子宽度以及定子与转子之间的偏心距：转子直径越大、宽度越宽、偏心距越大，排量就越大。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 定量叶片泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0038",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0513",
+   "predicate": "has_advantage",
+   "object_id": null,
+   "value": "定量叶片泵的优点是泵油量均匀、运转平稳、容积效率高、噪声小；但它结构复杂，对工作液的污染比较敏感。",
+   "statement": "定量叶片泵的优点是泵油量均匀、运转平稳、容积效率高、噪声小；但它结构复杂，对工作液的污染比较敏感。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 定量叶片泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0039",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0514",
+   "predicate": "has_reference",
+   "object_id": null,
+   "value": "内啮合齿轮泵、转子泵和定量叶片泵这三种油泵的排量都固定不变，称为定量泵；其特点是泵油量随着转速的增大而成正比例增加。",
+   "statement": "内啮合齿轮泵、转子泵和定量叶片泵这三种油泵的排量都固定不变，称为定量泵；其特点是泵油量随着转速的增大而成正比例增加。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 定量泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0040",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0514",
+   "predicate": "has_limitation",
+   "object_id": null,
+   "value": "油泵排量必须够大，发动机怠速那样的低速工况下才能给变速器各处送上流量和压力都够用的油液，变速器才能正常工作。可是到了中高转速，泵出来的油远远多于实际所需，多余的大部分只能经油压调节阀流回油底壳。",
+   "statement": "油泵排量必须够大，发动机怠速那样的低速工况下才能给变速器各处送上流量和压力都够用的油液，变速器才能正常工作。可是到了中高转速，泵出来的油远远多于实际所需，多余的大部分只能经油压调节阀流回油底壳。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 定量泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0041",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0514",
+   "predicate": "has_limitation",
+   "object_id": null,
+   "value": "油泵泵油量越大，运转阻力也越大，因此定量泵在高转速时增加了发动机的负荷和油耗，造成一定的动力损失。",
+   "statement": "油泵泵油量越大，运转阻力也越大，因此定量泵在高转速时增加了发动机的负荷和油耗，造成一定的动力损失。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 定量泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0042",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0515",
+   "predicate": "has_purpose",
+   "object_id": null,
+   "value": "高转速时泵油量过剩会带来动力损失；为避免这一点，现在汽车自动变速器用的叶片泵多数做成排量可以改变的变量叶片泵，福特、马自达、大宇等轿车上用的就是这种。",
+   "statement": "高转速时泵油量过剩会带来动力损失；为避免这一点，现在汽车自动变速器用的叶片泵多数做成排量可以改变的变量叶片泵，福特、马自达、大宇等轿车上用的就是这种。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 福特、马自达、大宇等轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0043",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0515",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "变量叶片泵的定子不是固定在泵壳上，而是可以绕一个销轴做一定的摆动，以改变定子与转子之间的偏心距，也就是改变工作腔的容积，油泵的排量随之变化。",
+   "statement": "变量叶片泵的定子不是固定在泵壳上，而是可以绕一个销轴做一定的摆动，以改变定子与转子之间的偏心距，也就是改变工作腔的容积，油泵的排量随之变化。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 变量叶片泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0044",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0515",
+   "predicate": "has_component",
+   "object_id": null,
+   "value": "变量叶片泵（图 4-11）由泵体、叶片、定位环、定位销、回位弹簧、转子和滑动定子等组成。",
+   "statement": "变量叶片泵（图 4-11）由泵体、叶片、定位环、定位销、回位弹簧、转子和滑动定子等组成。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 变量叶片泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0045",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0515",
+   "predicate": "has_advantage",
+   "object_id": null,
+   "value": "变量泵输出多少油，看的是自动变速器需要多少，而不是发动机转得多快，所以它比定量泵更省能量。",
+   "statement": "变量泵输出多少油，看的是自动变速器需要多少，而不是发动机转得多快，所以它比定量泵更省能量。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 变量叶片泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0046",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0515",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "泵运转时，定子处在什么位置，由定子侧面控制腔里的反馈油压决定，这股油压来自调压阀。",
+   "statement": "泵运转时，定子处在什么位置，由定子侧面控制腔里的反馈油压决定，这股油压来自调压阀。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 变量叶片泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0047",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0515",
+   "predicate": "has_process",
+   "object_id": null,
+   "value": "工作原理见图 4-12：转速低的时候泵油量不大，调压阀会把反馈油道关小，反馈压力随之下落；回位弹簧于是把定子绕定位销朝顺时针推摆一个角度，定子与转子间的偏心距变大，排量也就上去了。",
+   "statement": "工作原理见图 4-12：转速低的时候泵油量不大，调压阀会把反馈油道关小，反馈压力随之下落；回位弹簧于是把定子绕定位销朝顺时针推摆一个角度，定子与转子间的偏心距变大，排量也就上去了。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e3",
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 变量叶片泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0048",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0515",
+   "predicate": "has_process",
+   "object_id": null,
+   "value": "转速升高以后，泵油量和出油压力一同上升，调压阀被推开、反馈油道开大，控制腔里的反馈油压随之升高；这股油压顶住定子，让它绕定位销朝逆时针摆回，偏心距变小，排量和泵油量一并降下来。",
+   "statement": "转速升高以后，泵油量和出油压力一同上升，调压阀被推开、反馈油道开大，控制腔里的反馈油压随之升高；这股油压顶住定子，让它绕定位销朝逆时针摆回，偏心距变小，排量和泵油量一并降下来。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 变量叶片泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0049",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0515",
+   "predicate": "has_part",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0516",
+   "value": null,
+   "statement": "图 4-12 的结构图标注中包含「反馈油道」。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 变量叶片泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0050",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0515",
+   "predicate": "has_part",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0517",
+   "value": null,
+   "statement": "图 4-12 的结构图标注中包含「出油口」。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 变量叶片泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0051",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0515",
+   "predicate": "has_part",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0518",
+   "value": null,
+   "statement": "图 4-12 的结构图标注中包含「定位销」。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 变量叶片泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0052",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0515",
+   "predicate": "has_part",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0519",
+   "value": null,
+   "statement": "图 4-12 的结构图标注中包含「转子」。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 变量叶片泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0053",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0515",
+   "predicate": "has_part",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0520",
+   "value": null,
+   "statement": "图 4-12 的结构图标注中包含「叶片」。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 变量叶片泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0054",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0515",
+   "predicate": "has_part",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0521",
+   "value": null,
+   "statement": "图 4-12 的结构图标注中包含「定位环」。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 变量叶片泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0055",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0515",
+   "predicate": "has_part",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0522",
+   "value": null,
+   "statement": "图 4-12 的结构图标注中包含「滑动定子」。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 变量叶片泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0056",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0515",
+   "predicate": "has_part",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0523",
+   "value": null,
+   "statement": "图 4-12 的结构图标注中包含「回位弹簧」。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 变量叶片泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0057",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0515",
+   "predicate": "has_part",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0524",
+   "value": null,
+   "statement": "图 4-12 的结构图标注中包含「进油口」。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 变量叶片泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0058",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0515",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 4-13 把两类泵的泵油曲线画在一起：定量泵那条线随发动机转速一路上升，二者成正比；变量泵则在转速高过某个点以后不再增加，稳定在刚好够维持油路压力的数值上——高转速下油泵的运转阻力因此变小，车的燃油经济性也随之改善。",
+   "statement": "图 4-13 把两类泵的泵油曲线画在一起：定量泵那条线随发动机转速一路上升，二者成正比；变量泵则在转速高过某个点以后不再增加，稳定在刚好够维持油路压力的数值上——高转速下油泵的运转阻力因此变小，车的燃油经济性也随之改善。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0059",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0525",
+   "predicate": "has_warning",
+   "object_id": null,
+   "value": "手动车起动系统坏了，可以推车、溜车把发动机带着转起来；自动变速器的车不能这么干（图 4-14）。因为发动机不转时油泵也不转，变速器里建立不起油压，齿轮变速机构得不到有压力的油液——就算变速杆挂在动力档，齿轮机构依然处于空档，输出轴的动力传不回发动机。",
+   "statement": "手动车起动系统坏了，可以推车、溜车把发动机带着转起来；自动变速器的车不能这么干（图 4-14）。因为发动机不转时油泵也不转，变速器里建立不起油压，齿轮变速机构得不到有压力的油液——就算变速杆挂在动力档，齿轮机构依然处于空档，输出轴的动力传不回发动机。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0060",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0525",
+   "predicate": "has_warning",
+   "object_id": null,
+   "value": "开自动变速器的车，千万别挂着空档滑行，熄火后挂空档滑行更是不行。原因在于滑行时输出轴转得极快，齿轮变速机构跟着高速空转，油泵却不工作或者泵油很少，变速器里那些高速旋转的零件得不到润滑（或润滑不够），就会磨损。",
+   "statement": "开自动变速器的车，千万别挂着空档滑行，熄火后挂空档滑行更是不行。原因在于滑行时输出轴转得极快，齿轮变速机构跟着高速空转，油泵却不工作或者泵油很少，变速器里那些高速旋转的零件得不到润滑（或润滑不够），就会磨损。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0061",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0525",
+   "predicate": "has_warning",
+   "object_id": null,
+   "value": "故障车辆被牵引时发动机不工作，油泵也不工作，变速器内没有润滑油压；若被高速或长距离牵引，各旋转部件上的保护润滑油膜就会消失，造成变速器磨损。",
+   "statement": "故障车辆被牵引时发动机不工作，油泵也不工作，变速器内没有润滑油压；若被高速或长距离牵引，各旋转部件上的保护润滑油膜就会消失，造成变速器磨损。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0062",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0525",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "≤50km/h；每次 ≤50km",
+   "statement": "因此拖车时的车速要控制在 50km/h 以内，而且每拖一段不得超过 50km。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0063",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0525",
+   "predicate": "has_warning",
+   "object_id": null,
+   "value": "如果变速器本身有故障或者开始严重漏油，牵引时应悬空驱动轮，或者把整车放在拖车上整体拉走。",
+   "statement": "如果变速器本身有故障或者开始严重漏油，牵引时应悬空驱动轮，或者把整车放在拖车上整体拉走。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0064",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0526",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "检修第一步：把油泵从变速器壳体上拆下来——可用专用工具拉出（图 4-15），或用惯性锤拉出（图 4-16）。",
+   "statement": "检修第一步：把油泵从变速器壳体上拆下来——可用专用工具拉出（图 4-15），或用惯性锤拉出（图 4-16）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p90:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内啮合齿轮泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0065",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0526",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "分解（图 4-17）第 1 步：拆下油泵后端轴颈上的密封环（图 4-18、图 4-19）。",
+   "statement": "分解（图 4-17）第 1 步：拆下油泵后端轴颈上的密封环（图 4-18、图 4-19）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p90:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内啮合齿轮泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0066",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0526",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "分解第 2 步：按照对称交叉的顺序依次松开油泵螺栓，打开油泵。",
+   "statement": "分解第 2 步：按照对称交叉的顺序依次松开油泵螺栓，打开油泵。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p90:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内啮合齿轮泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0067",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0526",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "分解第 3 步：用记号笔在主动齿轮和从动齿轮上各作一个记号，然后取出主、从动齿轮。",
+   "statement": "分解第 3 步：用记号笔在主动齿轮和从动齿轮上各作一个记号，然后取出主、从动齿轮。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p90:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内啮合齿轮泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0068",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0526",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "分解第 4 步：拆下泵壳上的油封。",
+   "statement": "分解第 4 步：拆下泵壳上的油封。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p90:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内啮合齿轮泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0069",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0526",
+   "predicate": "has_warning",
+   "object_id": null,
+   "value": "分解时注意保护泵体内的各个密封面，别碰伤；也不许拿冲子在齿轮或泵壳上打记号。",
+   "statement": "分解时注意保护泵体内的各个密封面，别碰伤；也不许拿冲子在齿轮或泵壳上打记号。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p90:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内啮合齿轮泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0070",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0526",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "检验零件的第 1 项：拿塞尺量三个间隙——从动齿轮外缘与泵体之间的侧隙，主、从动齿轮各自与月牙形隔板之间的齿隙，以及主、从动齿轮端面与泵体端面之间的端隙；量出的数值查表 4-1，超出标准的就要换齿轮、泵壳或者油泵总成。",
+   "statement": "检验零件的第 1 项：拿塞尺量三个间隙——从动齿轮外缘与泵体之间的侧隙，主、从动齿轮各自与月牙形隔板之间的齿隙，以及主、从动齿轮端面与泵体端面之间的端隙；量出的数值查表 4-1，超出标准的就要换齿轮、泵壳或者油泵总成。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p90:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内啮合齿轮泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0071",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0526",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "零件检验第 2 项：检查主动齿轮、从动齿轮和泵壳端面有无肉眼可见的磨损痕迹，如有应更换新件。",
+   "statement": "零件检验第 2 项：检查主动齿轮、从动齿轮和泵壳端面有无肉眼可见的磨损痕迹，如有应更换新件。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p90:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内啮合齿轮泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0072",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0526",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 4-18 是密封环的安装位置，图 4-19 表示密封环的接口相互钩住。",
+   "statement": "图 4-18 是密封环的安装位置，图 4-19 表示密封环的接口相互钩住。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p91:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内啮合齿轮泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0073",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0510",
+   "predicate": "has_specification_note",
+   "object_id": null,
+   "value": "标准 0.07～0.15mm；最大 0.3mm",
+   "statement": "表 4-1 油泵测量标准：侧隙的标准间隙为 0.07～0.15mm，最大间隙 0.3mm。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p91:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内啮合齿轮泵"
+   ],
+   "counterexamples": "",
+   "unknowns": "书中未写明该标准适用的具体变速器型号"
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0074",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0511",
+   "predicate": "has_specification_note",
+   "object_id": null,
+   "value": "标准 0.11～0.14mm；最大 0.3mm",
+   "statement": "表 4-1 油泵测量标准：齿隙的标准间隙为 0.11～0.14mm，最大间隙 0.3mm。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p91:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内啮合齿轮泵"
+   ],
+   "counterexamples": "",
+   "unknowns": "书中未写明该标准适用的具体变速器型号"
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0075",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0509",
+   "predicate": "has_specification_note",
+   "object_id": null,
+   "value": "标准 0.02～0.05mm；最大 0.1mm",
+   "statement": "表 4-1 油泵测量标准：端隙的标准间隙为 0.02～0.05mm，最大间隙 0.1mm。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p91:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内啮合齿轮泵"
+   ],
+   "counterexamples": "",
+   "unknowns": "书中未写明该标准适用的具体变速器型号"
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0076",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0526",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "组装之前，先用干净的煤油或汽油把油泵的全部零件洗一遍，洗完在各零件上抹少量自动变速器油，再按下面的步骤装配。",
+   "statement": "组装之前，先用干净的煤油或汽油把油泵的全部零件洗一遍，洗完在各零件上抹少量自动变速器油，再按下面的步骤装配。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p91:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内啮合齿轮泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0077",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0526",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "组装第 1 步：在泵壳上装入新的油封。",
+   "statement": "组装第 1 步：在泵壳上装入新的油封。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p91:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内啮合齿轮泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0078",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0526",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "组装第 2 步：把 O 形密封圈全部换成新的，新圈上要抹自动变速器油。",
+   "statement": "组装第 2 步：把 O 形密封圈全部换成新的，新圈上要抹自动变速器油。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p91:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内啮合齿轮泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0079",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0526",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "组装第 3 步：按与分解时相反的顺序组装油泵各零件。",
+   "statement": "组装第 3 步：按与分解时相反的顺序组装油泵各零件。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p91:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内啮合齿轮泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0080",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0526",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "10N·m",
+   "statement": "组装第 4 步：按照对称交叉的顺序依次拧紧油泵螺栓，拧紧力矩为 10N·m。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p91:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内啮合齿轮泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0081",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0526",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "组装第 5 步：先在油泵后端轴颈的密封环槽里抹一层凡士林，再装上新的密封环。",
+   "statement": "组装第 5 步：先在油泵后端轴颈的密封环槽里抹一层凡士林，再装上新的密封环。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p91:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内啮合齿轮泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0082",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0526",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "组装第 6 步：检查油泵的运转性能——把组装后的油泵插入变矩器中并转动油泵，油泵齿轮的转动应平顺、无异响。",
+   "statement": "组装第 6 步：检查油泵的运转性能——把组装后的油泵插入变矩器中并转动油泵，油泵齿轮的转动应平顺、无异响。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p91:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 内啮合齿轮泵"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0185",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0502",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0501",
+   "predicate": "has_source",
+   "claim_id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0004"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0186",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0503",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0504",
+   "predicate": "has_part",
+   "claim_id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0009"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0187",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0503",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0505",
+   "predicate": "has_part",
+   "claim_id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0010"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0188",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0503",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0506",
+   "predicate": "has_part",
+   "claim_id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0011"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0189",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0503",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0507",
+   "predicate": "has_part",
+   "claim_id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0012"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0190",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0503",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0508",
+   "predicate": "has_part",
+   "claim_id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0013"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0191",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0515",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0516",
+   "predicate": "has_part",
+   "claim_id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0049"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0192",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0515",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0517",
+   "predicate": "has_part",
+   "claim_id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0050"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0193",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0515",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0518",
+   "predicate": "has_part",
+   "claim_id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0051"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0194",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0515",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0519",
+   "predicate": "has_part",
+   "claim_id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0052"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0195",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0515",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0520",
+   "predicate": "has_part",
+   "claim_id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0053"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0196",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0515",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0521",
+   "predicate": "has_part",
+   "claim_id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0054"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0197",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0515",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0522",
+   "predicate": "has_part",
+   "claim_id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0055"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0198",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0515",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0523",
+   "predicate": "has_part",
+   "claim_id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0056"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0199",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0515",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0524",
+   "predicate": "has_part",
+   "claim_id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m04:0057"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p84:e1",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 84,
+   "printed_page_label": "76",
+   "section_id": "m04",
+   "asset_id": "",
+   "locator": "MD page:84 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：学习目标与知识要点（体例），以及油泵作为液压源、安装位置与驱动的两段",
+   "reader_model": "main-session (GLM-5.4)"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e1",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 85,
+   "printed_page_label": "77",
+   "section_id": "m04",
+   "asset_id": "m04-85-1",
+   "locator": "MD page:85 图4-1、4-2 + page image p0085_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图4-1 途锐 09D 油泵；图4-2 液力变矩器与油泵主动齿轮的连接",
+   "reader_model": "main-session (GLM-5.4)"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e2",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 85,
+   "printed_page_label": "77",
+   "section_id": "m04",
+   "asset_id": "",
+   "locator": "MD page:85 + page image p0085_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：油泵的作用、主油压与分支油压、三种形式、2MPa、集滤器",
+   "reader_model": "main-session (GLM-5.4)"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p85:e3",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 85,
+   "printed_page_label": "77",
+   "section_id": "m04",
+   "asset_id": "",
+   "locator": "MD page:85 + page image p0085_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页「1. 内啮合齿轮泵」：组成（图4-3）、工作腔与工作原理起始",
+   "reader_model": "main-session (GLM-5.4)"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e1",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 86,
+   "printed_page_label": "78",
+   "section_id": "m04",
+   "asset_id": "",
+   "locator": "MD page:86 + page image p0086_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：工作原理收尾、容积型泵与泄漏、三个工作间隙的定义与影响",
+   "reader_model": "main-session (GLM-5.4)"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e2",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 86,
+   "printed_page_label": "78",
+   "section_id": "m04",
+   "asset_id": "m04-86-1",
+   "locator": "MD page:86 图4-4 + page image p0086_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图4-4 内啮合齿轮泵工作原理图（标注月牙形隔板、主从动齿轮、进出口）",
+   "reader_model": "main-session (GLM-5.4)"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e3",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 86,
+   "printed_page_label": "78",
+   "section_id": "m04",
+   "asset_id": "",
+   "locator": "MD page:86 + page image p0086_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页中部：端隙、侧隙、齿隙的定义与测量方法（图4-5 至图4-7）",
+   "reader_model": "main-session (GLM-5.4)"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e4",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 86,
+   "printed_page_label": "78",
+   "section_id": "m04",
+   "asset_id": "m04-86-2",
+   "locator": "MD page:86 图4-5~4-7 + page image p0086_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图4-5 端隙的测量、图4-6 侧隙的测量、图4-7 齿隙的测量",
+   "reader_model": "main-session (GLM-5.4)"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p86:e5",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 86,
+   "printed_page_label": "78",
+   "section_id": "m04",
+   "asset_id": "",
+   "locator": "MD page:86 + page image p0086_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页下部：内啮合齿轮泵的特点；2. 转子泵的组成与齿数",
+   "reader_model": "main-session (GLM-5.4)"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p87:e1",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 87,
+   "printed_page_label": "79",
+   "section_id": "m04",
+   "asset_id": "",
+   "locator": "MD page:87 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：转子泵的啮合特点、工作原理（图4-9）、排量与优缺点；3. 定量叶片泵（图4-10）的组成与工作原理起始",
+   "reader_model": "main-session (GLM-5.4)"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p87:e2",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 87,
+   "printed_page_label": "79",
+   "section_id": "m04",
+   "asset_id": "",
+   "locator": "MD page:87 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页定量叶片泵的组成与结构",
+   "reader_model": "main-session (GLM-5.4)"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e1",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 88,
+   "printed_page_label": "80",
+   "section_id": "m04",
+   "asset_id": "",
+   "locator": "MD page:88 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：叶片泵工作原理收尾、排量与优缺点",
+   "reader_model": "main-session (GLM-5.4)"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e2",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 88,
+   "printed_page_label": "80",
+   "section_id": "m04",
+   "asset_id": "",
+   "locator": "MD page:88 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：定量泵的特性与高转速时的能量损失，变量叶片泵的由来与定子摆动原理",
+   "reader_model": "main-session (GLM-5.4)"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p88:e3",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 88,
+   "printed_page_label": "80",
+   "section_id": "m04",
+   "asset_id": "",
+   "locator": "MD page:88 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：变量叶片泵的组成（图4-11）、节能、反馈油压控制与工作原理起始（图4-12）",
+   "reader_model": "main-session (GLM-5.4)"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e1",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 89,
+   "printed_page_label": "81",
+   "section_id": "m04",
+   "asset_id": "",
+   "locator": "MD page:89 + page image p0089_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页首段：变量叶片泵转速增高时的调节过程；图4-12 标注",
+   "reader_model": "main-session (GLM-5.4)"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e2",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 89,
+   "printed_page_label": "81",
+   "section_id": "m04",
+   "asset_id": "m04-89-1",
+   "locator": "MD page:89 图4-12、4-13、4-14 + page image p0089_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图4-13 泵油量曲线图（1 定量泵、2 变量泵）；图4-14 人拉无法起动发动机",
+   "reader_model": "main-session (GLM-5.4)"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p89:e3",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 89,
+   "printed_page_label": "81",
+   "section_id": "m04",
+   "asset_id": "",
+   "locator": "MD page:89 + page image p0089_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页「二、自动变速器油泵使用的注意事项」1）至 3）",
+   "reader_model": "main-session (GLM-5.4)"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p90:e1",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 90,
+   "printed_page_label": "82",
+   "section_id": "m04",
+   "asset_id": "",
+   "locator": "MD page:90 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页「三、油泵的检修」：拆卸（图4-15、4-16）、分解步骤（图4-17）与分解注意事项",
+   "reader_model": "main-session (GLM-5.4)"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p90:e2",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 90,
+   "printed_page_label": "82",
+   "section_id": "m04",
+   "asset_id": "",
+   "locator": "MD page:90 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页「2. 油泵零件的检验」两项",
+   "reader_model": "main-session (GLM-5.4)"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p91:e1",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 91,
+   "printed_page_label": "83",
+   "section_id": "m04",
+   "asset_id": "m04-91-1",
+   "locator": "MD page:91 图4-18、4-19 + page image p0091_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图4-18 密封环的安装位置；图4-19 密封环接口相互钩住",
+   "reader_model": "main-session (GLM-5.4)"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p91:e2",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 91,
+   "printed_page_label": "83",
+   "section_id": "m04",
+   "asset_id": "m04-91-2",
+   "locator": "MD page:91 + page image p0091_150dpi",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "observation_summary": "表4-1 油泵测量标准：侧隙、齿隙、端隙的标准间隙与最大间隙",
+   "reader_model": "main-session (GLM-5.4)"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p91:e3",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 91,
+   "printed_page_label": "83",
+   "section_id": "m04",
+   "asset_id": "",
+   "locator": "MD page:91 + page image p0091_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页「3. 油泵的组装」：清洗与六步组装；回顾与总结 9 条（仅登记）",
+   "reader_model": "main-session (GLM-5.4)"
+  }
+ ],
+ "open_questions": [
+  "pdf 84 为模块首页，未印页码，printed 按偏移记 76",
+  "图 4-8 至 4-11、图 4-15 至 4-17 只按图题登记，未开页图",
+  "表 4-1 未写明适用的具体变速器型号",
+  "pdf 92 起为模块四的思考与练习，未处理"
+ ]
+}
