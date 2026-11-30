@@ -2101,6 +2101,156 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e2.  
 - **has_note**: 表2-4 对“单边制动蹄与支承销配合过紧或锈蚀”给出的排除方法：修理或更换支承销。  
   Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e2.  
+- **may_indicate**: 表 2-4：制动拖滞（松开制动踏板后全部或个别车轮的制动作用不能完全解除，使车辆起步、加速行驶困难）的可能原因包括踏板无自由行程、主缸回位弹簧失效、回油孔堵塞卡死、轮缸油管破裂或堵塞、制动盘与制动钳密封圈故障等；对应排除方法为调整踏板自由行程或换踏板总成、修理或更换制动主缸、更换密封圈、更换轮缸油管、修理或更换制动盘与制动轮缸。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p50:e1.  
+- **may_indicate**: 表 2-4：行车制动不良（拉紧驻车制动器汽车很容易起步，或在斜坡上停车时拉紧制动器汽车不能停止）的可能原因有驻车操纵机构自由行程过大、驻车制动器间隙过大、驻车制动鼓磨损失圆或有沟槽且与制动片接触面积过小；排除方法为调整操纵机构自由行程、调整驻车制动器间隙、修理或更换驻车制动鼓。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p50:e1.  
+- **may_indicate**: 表 2-4：制动失效（踩下制动踏板时一点儿制动效果也没有）的原因列为主缸无油或缺油、管道破裂或接头严重漏油、制动机件脱落或损坏等；排除时先检查各管道和接头是否漏油、各机件连接部位有无松脱损坏、主缸与轮缸技术状况是否良好，发现故障应及时修理或更换。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p50:e1.  
+- **may_indicate**: 表 2-4：制动发咬（踩下制动踏板后汽车起步和加速困难，行驶一定里程后制动盘或制动鼓发热）的原因包括踏板无自由行程、回油孔堵塞、制动液过脏黏度大、皮碗与橡胶圈老化变形、回位弹簧过软或活塞卡滞；排除方法分两种情形：全车发咬时检查并调整踏板自由行程，打开储液室盖连续踩踏板观察回油，回油缓慢或不回油时检查制动液是否太脏或黏度过大并更换；个别车轮发咬时支起该轮拧松排气阀，若制动液急喷出后制动回位则检查油管是否堵塞，放液后制动蹄仍不能回位则检查制动器间隙，以上均正常则检修或更换制动轮缸。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p50:e1.  
+- **may_indicate**: 表 2-4：ABS 指示灯亮起的原因列为调制器控制装置故障、ABS 电磁阀故障、轮速传感器故障、前轮轴承或后毂轴承装置故障及相关线路故障等；对应排除方法为更换调制器控制装置、更换轮速传感器、更换前轮轴承或后毂轴承装置、排除相关线路断路短路或接触不良故障。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p50:e1.  
+- **may_indicate**: 表 2-5：驾驶人侧和乘客侧出风口温度变化超过规定（空调制冷性能不良，输出高压与吸入低压压力均低）时，可能原因是空调内制冷剂不足；排除方法为回收制冷剂、重新抽真空、添加制冷剂。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p52:e3.  
+- **may_indicate**: 表 2-5：高压压力异常偏高，若空调压缩机停止压缩后压力迅速降至 196kPa 然后逐渐下降，可能原因是系统中有空气；排除方法为回收制冷剂、重新抽真空、添加制冷剂。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p52:e3.  
+- **may_indicate**: 表 2-5：高压压力异常偏高，当用水冷却空调冷凝器时观察孔玻璃上未出现气泡，可能原因是系统中制冷剂过量；排除方法为回收多余的制冷剂、重新抽真空、按规定量重新加注。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p52:e3.  
+- **may_indicate**: 表 2-5：高压压力异常偏高，若通过空调冷凝器的气流减少或无气流流过，可能原因是冷凝器或散热器散热片堵塞、或空调冷凝器或散热器风扇运转不正常；排除方法为将异物清理干净、检查电压和风扇转速、检查风扇旋转方向。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p52:e3.  
+- **may_indicate**: 表 2-5：高压压力异常偏高，若至空调冷凝器的管路过热，可能原因是系统中制冷剂无法流动；该行排除方法栏原文仅写“管路堵塞”。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p52:e3.  
+- **may_indicate**: 表 2-5：输出压力异常偏高，若空调压缩机停止工作时高压侧和低压侧压力保持平衡、低压压力比正常偏高，可能原因是空调压缩机高压阀故障或密封垫故障；排除方法为更换空调压缩机。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p53:e1.  
+- **may_indicate**: 表 2-5：吸入（低压端）压力异常偏低，若膨胀阀出口无霜冻且低压表指示真空，可能原因是膨胀阀故障或系统内有水分；排除方法为更换膨胀阀，或回收、抽真空以及按规定量重新充加注。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p53:e1.  
+- **may_indicate**: 表 2-5：吸入（低压端）压力异常偏低，若膨胀阀无霜冻且低压管路不冷、低压表指示真空，可能原因是膨胀阀冻住（系统中有湿气）或膨胀阀故障；排除方法为更换膨胀阀，或回收、抽真空以及按规定量重新充加注。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p53:e1.  
+- **may_indicate**: 表 2-5：吸入（低压端）压力异常偏低，若排放温度低、通风口气流受阻，可能原因是蒸发器冻结；排除方法为在空调压缩机关闭的条件下运转风扇，然后检查蒸发器温度传感器。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p53:e1.  
+- **may_indicate**: 表 2-5：吸入（低压端）压力异常偏低，若膨胀阀霜冻，可能原因是膨胀阀堵塞；排除方法为清理或更换。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p53:e1.  
+- **may_indicate**: 表 2-5：吸入（低压端）压力异常偏低，若储液箱/干燥器出口冷而进口热（运行过程中必须是热的），可能原因是储液箱/干燥器堵塞；排除方法为更换储液箱/干燥器。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p53:e1.  
+- **may_indicate**: 表 2-5：吸入（低压端）压力异常偏低，若观察孔玻璃上出现过量气泡且空调冷凝器不热，可能原因是系统中制冷剂不足；排除方法为排除泄漏故障，回收、抽真空以及按规定量重新充注，并按需要充注。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p53:e1.  
+- **may_indicate**: 表 2-5：吸入压力异常高，若低压软管和维修接口比蒸发器周围温度低，可能原因是膨胀阀开启时间过长；排除方法为修理或更换膨胀阀。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p53:e1.  
+- **may_indicate**: 表 2-5：吸入压力异常高，当用水冷却空调冷凝器时吸入压力下降，可能原因是系统中制冷剂过量；排除方法为回收制冷剂、重新抽真空、添加制冷剂。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p53:e1.  
+- **may_indicate**: 表 2-5：吸入压力异常高，若空调压缩机停止工作时高低压迅速平衡、运行时高低压指示均来回波动，可能原因是密封垫故障、高压阀故障或异物黏附在高压阀上；排除方法为更换空调压缩机。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p53:e1.  
+- **may_indicate**: 表 2-5：吸入和输出压力过高，若空调冷凝器中流过的气流减小，可能原因是冷凝器或散热器散热片堵塞、或冷凝器或散热器风扇运转不正常；排除方法为将异物清理干净、检查电压和风扇转速、检查风扇旋转方向。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p53:e1.  
+- **may_indicate**: 表 2-5：吸入和输出压力过高，当用水冷却空调冷凝器时观察孔玻璃上未出现气泡，可能原因是系统中制冷剂过量；排除方法为排放、抽真空以及按规定量重新充注。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p53:e1.  
+- **may_indicate**: 表 2-5：吸入和输出压力过低，若低压软管及金属接头比蒸发器温度低，可能原因是低压软管部件堵塞或扭结；排除方法为修理或更换低压软管部件。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p53:e1.  
+- **may_indicate**: 表 2-5：吸入和输出压力过低，若与储液箱/干燥器周围相比膨胀阀周围的温度过低，可能原因是高压管路堵塞；排除方法为修理或更换高压管路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p53:e1.  
+- **may_indicate**: 表 2-5：制冷剂泄漏，若空调压缩机离合器脏，可能原因是空调压缩机轴封泄漏；排除方法为更换空调压缩机。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p54:e1.  
+- **may_indicate**: 表 2-5：制冷剂泄漏，若空调压缩机螺栓脏，可能原因是螺栓周围泄漏；排除方法为拧紧螺栓或更换空调压缩机。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p54:e1.  
+- **may_indicate**: 表 2-5：制冷剂泄漏，若空调压缩机密封垫被油浸湿，可能原因是密封垫泄漏；排除方法为更换空调压缩机。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p54:e1.  
+- **may_indicate**: 表 2-5：制冷剂泄漏，若空调管路接头脏，可能原因是 O 形密封圈泄漏；排除方法为清洁空调安装部件并更换 O 形密封圈。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p54:e1.  
+- **has_symptom**: 案例 1：该车前两天因行驶噪声大检查并更换了左前轮轴承，试车噪声问题解决，但 ABS 灯点亮；更换轴承时把左前轮 ABS 传感器搞坏，更换传感器后故障仍不能排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p51:e1.  
+- **has_diagnosis_step**: 案例 1 诊断步骤 1：用本田专用检测仪 HDS 读取 ABS 系统故障码和数据流，结果指示左前磁性编码器故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p51:e1.  
+- **has_diagnosis_step**: 案例 1 诊断步骤 2：在举升机上起动发动机并挂入 D 位让前轮空转，观察数据流时右前轮速度随轮速变化，而左前轮无信号输出，书中由此判断 ABS 灯点亮是左前轮问题造成的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p51:e1.  
+- **has_finding**: 案例 1 诊断步骤 3：询问客户得知刚换过左前轮轴承，拆解后发现是轴承装反，导致轮速传感器无法获取磁脉冲信号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p51:e1.  
+- **has_outcome**: 案例 1 处理结果：重新正确安装轴承，清除故障码，试车后故障现象消失。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p51:e1.  
+- **has_note**: 案例 1 维修小结：书中说明广州本田采用的此种新型 ABS 传感器与传统脉冲传感器完全不同，其内部集成 IC 芯片，磁性编码器是由磁性材料制成的磁环、外形类似轴承防尘套、安装在轴承上起防尘作用；更换轴承时务必注意不得装反、不得使磁性编码器变形。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p51:e1.  
+- **has_symptom**: 案例 2：该车行驶了 8.7 万 km 后，紧急制动时制动出现异响，并且伴随着车身发抖。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p51:e2.  
+- **has_diagnosis_step**: 案例 2 诊断步骤 1：首先检查制动液，发现制动液位低于规定位置，于是添加制动液到指定位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p51:e2.  
+- **has_finding**: 案例 2 诊断步骤 2（部分）：拆下 4 个轮胎检查制动皮，厚度均为 5.5mm 以上，大于维修极限 1.6mm，属正常状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p51:e2.  
+- **has_finding**: 案例 2 诊断步骤 2（部分）：发现前面 2 个制动盘表面有凹凸不平的槽，书中说明这是制动盘表面不平整导致制动发抖。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p51:e2.  
+- **has_finding**: 案例 2 诊断步骤 3：检查前制动盘厚度为 20.2mm，大于维修极限，于是建议车主对制动盘进行处理。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p51:e2.  
+- **has_diagnosis_step**: 案例 2 诊断步骤 4-5：制动盘处理完毕后，拿砂纸把前制动皮与制动盘贴合的接触面磨平，再装回制动盘与制动片；试车时制动已比较平稳，可是抖动依旧存在。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p51:e2.  
+- **has_finding**: 案例 2 诊断步骤 6：经过仔细检查发现右前减振器有油迹。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p51:e2.  
+- **has_outcome**: 案例 2 处理结果：换上新的右前减振器后再试车，抖动等症状不再出现，故障被彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p51:e2.  
+- **has_note**: 案例 2 维修小结：书中认为该车因制动盘不平整，踩制动过程中振动较大、导致车身不稳定，更换减振器后故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p51:e2.  
+- **has_symptom**: 案例 3：该车制动不灵敏，甚至有时出现抖动的现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p51:e3.  
+- **has_diagnosis_step**: 案例 3 诊断步骤 1：先试驾确认故障，车速到 60km/h 后进行紧急制动，ABS 能够正常工作，书中据此说明是常规制动失效。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p51:e3.  
+- **has_finding**: 案例 3 诊断步骤 2：制动管路、制动皮、制动盘等检查下来均无异常；把制动轮缸拆下细看，见左前一只带有油渍，表明该轮缸工作不正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p51:e3.  
+- **has_diagnosis_step**: 案例 3 诊断步骤 3：分解该轮缸，将其清洗干净后重新组装，安装时更换所有的密封件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p52:e1.  
+- **has_outcome**: 案例 3 处理结果：更换制动液并进行排空后，试车一切正常，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p52:e1.  
+- **has_note**: 案例 3 维修小结：书中认为轮缸内比较脏导致轮缸工作时发生卡滞；并强调添加制动液时一定要使用原厂指定的制动液、不能与其他品牌混合使用，否则将会影响制动效果。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p52:e1.  
+- **has_symptom**: 案例 4：该车行驶了 6.3 万 km，制动不均匀，有跑偏的现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p52:e2.  
+- **has_diagnosis_step**: 案例 4 诊断步骤 1：首先检查制动软管，没有出现扭结或损坏，制动液正常，制动钳活塞也没有卡滞或工作不正常的情况。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p52:e2.  
+- **has_diagnosis_step**: 案例 4 诊断步骤 2：检查制动钳构件和制动片，没有松动、损坏或严重磨损的现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p52:e2.  
+- **has_finding**: 案例 4 诊断步骤 3：试车时发现右前悬架有异常响声，停车检查发现右前上摆臂安装螺栓松动，以规定力矩拧紧后试车，故障有所缓解。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p52:e2.  
+- **has_finding**: 案例 4 诊断步骤 4：把左前制动钳表面的泥巴清理掉之后，看到钳体存在开裂的异常，据此判定该制动钳已经损坏，随后将其换新。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p52:e2.  
+- **has_outcome**: 案例 4 处理结果：更换制动钳后进行重新排空、添加制动液，试车一切正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p52:e2.  
+- **has_note**: 案例 4 维修小结：书中认为驾驶人驾驶不小心，使该制动钳受到石头冲击导致开裂，从而引起制动性能下降。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p52:e2.  
+- **has_symptom**: 案例 5：该车空调有时制冷有时不制冷（间歇性制冷），之前已换过压缩机电磁离合器，但故障仍旧存在。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p54:e2.  
+- **has_diagnosis_step**: 案例 5 诊断步骤 1：先查空调冷凝器风扇和管路压力，两者都正常，由此判断空调系统的高压保护与热保护均无故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p54:e2.  
+- **has_diagnosis_step**: 案例 5 诊断步骤 2：对压缩机离合器、蒸发器温度传感器线路等逐一检查未发现异常；此时空调不制冷，且散热器风扇运转正常、电磁离合器电源正常，于是怀疑电磁线圈故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p54:e2.  
+- **has_finding**: 案例 5 诊断步骤 3：给压缩机离合器接上蓄电池电压，用一字螺钉旋具靠近试磁力，旋具立刻被吸到压缩机带轮上，可见电磁线圈是正常的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p54:e2.  
+- **has_finding**: 案例 5 诊断步骤 4：断电情况下用塞尺检查离合器间隙约为 0.75mm（书中图 2-25 示意），不在规定的技术范围内（标准间隙 0.3～0.65mm），说明离合器间隙不正确，应进行调整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p54:e2.  
+- **has_outcome**: 案例 5 处理结果：将离合器压盘拆下，更换调整垫片（书中图 2-26 示意），使间隙在规定技术范围内，安装压缩机后起动车辆，压缩机正常制冷。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p54:e2.  
+- **has_note**: 案例 5 维修小结：书中指出离合器间隙过大引起的空调系统间歇性制冷现象比较少见，所以维修过程中要对所有存在的故障疑点进行逐一检查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p54:e2.  
+- **has_symptom**: 案例 6：该车空调制冷效果变差，而且出风口风量变小。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p55:e1.  
+- **has_finding**: 案例 6 诊断步骤 1：首先将空调格拆下，发现滤芯附有厚厚的一层灰尘；更换空调滤芯后检查风量明显变大，但空调还是不冷。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p55:e1.  
+- **has_finding**: 案例 6 诊断步骤 2：检查制冷系统管路没有发现泄漏痕迹，但发现冷凝器过脏，使用压缩风枪将灰尘和泥沙吹干净。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p55:e1.  
+- **has_finding**: 案例 6 诊断步骤 3：将空调压力歧管连接至制冷管路，发动机怠速时打开 A/C 开关，发现低压压力为 120kPa，书中据此说明制冷剂不足。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p55:e1.  
+- **has_diagnosis_step**: 案例 6 诊断步骤 4：给空调制冷系统添加制冷剂，当发动机转速为 2000r/min 时，歧管压力表低压侧为 220kPa、高压侧为 1550kPa，并且空调明显变凉。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p55:e1.  
+- **has_outcome**: 案例 6 处理结果：关闭所有的门窗，将温度计放置中央出风口，5min 后温度计显示为 6℃，说明空调制冷正常，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p55:e1.  
+- **has_symptom**: 案例 7：该车空调制冷系统不能起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p55:e2.  
+- **has_diagnosis_step**: 案例 7 诊断步骤 1：先确认故障现象，将点火开关转至 ON（Ⅱ）位置，在所有转速位置检查鼓风机，发现鼓风机电动机在所有转速位置都能正常工作，但两个风扇和空调压缩机都不工作，书中据此说明空调控制单元可能存在故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p55:e2.  
+- **has_diagnosis_step**: 案例 7 诊断步骤 2：将点火开关转至 LOCK（0）位置，断开空调控制单元 36 针插接器，再将点火开关转至 ON（Ⅱ）位置，测量空调控制单元 36 针插接器 26 号端子和车身搭铁之间的电压，结果没有电压，说明该线路存在断路或空调压力开关故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p55:e2.  
+- **has_diagnosis_step**: 案例 7 诊断步骤 3：将点火开关转至 LOCK（0）位置，断开空调压力开关 2 针插接器，再将点火开关转至 ON（Ⅱ）位置，测量该插接器 1 号端子（红色）和车身搭铁之间的电压为 12V，说明 MICU 供电正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p55:e2.  
+- **has_finding**: 案例 7 诊断步骤 4：使用万用表检查空调压力开关 1 号和 2 号端子之间没有导通，说明该压力开关存在故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p55:e2.  
+- **has_outcome**: 案例 7 处理结果：换上新的空调压力开关再起动空调系统，压缩机恢复工作，故障完全消除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p55:e2.  
 - **lists_dtc**: 表 1-2 中故障码 P0301 对应的检测项目是「检测到1号气缸缺火」，MIL 状态为点亮。  
   Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
 - **lists_dtc**: 表 1-2 中故障码 P0302 对应的检测项目是「检测到2号气缸缺火」，MIL 状态为点亮。  

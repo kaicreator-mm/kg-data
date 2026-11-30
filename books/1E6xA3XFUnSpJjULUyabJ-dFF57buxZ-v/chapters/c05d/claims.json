@@ -1,0 +1,966 @@
+{
+ "book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+ "chapter_id": "c05d",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1001",
+   "label": "线性电磁阀",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1002",
+   "label": "爱信09G自动变速器",
+   "kind": "System",
+   "applicability": "爱信09G"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1003",
+   "label": "丰田U660E自动变速器",
+   "kind": "System",
+   "applicability": "丰田U660E"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1005",
+   "label": "K1离合器控制阀",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1006",
+   "label": "K1中继阀",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1007",
+   "label": "N92电磁阀",
+   "kind": "Component",
+   "applicability": "爱信09G"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1008",
+   "label": "EDS电磁阀",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1009",
+   "label": "PWM电磁阀（脉宽调制型电磁阀）",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1010",
+   "label": "ZF6HP系列自动变速器",
+   "kind": "System",
+   "applicability": "ZF6HP系列"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1011",
+   "label": "通用6T40自动变速器",
+   "kind": "System",
+   "applicability": "通用6T40"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1012",
+   "label": "福特6R80自动变速器",
+   "kind": "System",
+   "applicability": "福特6R80"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1015",
+   "label": "压力开关（变速器电控单元用）",
+   "kind": "Sensor",
+   "applicability": "通用6T30/40/45/50/70/75"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1018",
+   "label": "TCM（变速器电控单元）",
+   "kind": "ECU",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1021",
+   "label": "K1离合器",
+   "kind": "Component",
+   "applicability": ""
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05d:0001",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1001",
+   "predicate": "has_working_principle",
+   "object_id": null,
+   "value": "内部控制阀芯通电后被推动，阀芯位移大小与电信号（电流）大小呈线性关系；阀芯位移决定进出电磁阀各油路的开口大小，因此改变供给电流即可精确控制电磁阀的液体输出流量。",
+   "statement": "线性电磁阀内部有一个控制阀芯，通电时阀芯被推动，其位移与电流大小成线性关系；阀芯移动距离决定各油路开口大小，故通过调节电流就能精确控制电磁阀的输出流量。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p95:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "电",
+    "磁",
+    "阀",
+    "通",
+    "电",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05d:0002",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1001",
+   "predicate": "used_in",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1002",
+   "value": null,
+   "statement": "丰田和爱信系列自动变速器广泛使用线性电磁阀，爱信09G 即为一例：线性电磁阀在09G 中用于控制流向离合器的液体流量。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p95:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 爱信09G、丰田/爱信系列自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05d:0003",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1001",
+   "predicate": "used_in",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1003",
+   "value": null,
+   "statement": "丰田U660E 也使用线性电磁阀控制流向离合器的液体流量，但其对流量的控制方式与09G 不同。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p95:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 丰田U660E"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05d:0004",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1002",
+   "predicate": "has_design_feature",
+   "object_id": null,
+   "value": "在09G、09D、TF-80、TF-81 上，K1、K2、K3、B1 四个离合器各自配有一个独立的线性电磁阀。",
+   "statement": "09G、09D、TF-80、TF-81 这几种变速器均为 K1、K2、K3、B1 每个离合器各配一个独立的线性电磁阀。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p95:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 爱信09G、09D、TF-80、TF-81"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05d:0005",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1002",
+   "predicate": "oil_supply_path",
+   "object_id": null,
+   "value": "ATF 先经电磁阀调压阀作线压调节后进入电磁阀，从电磁阀输出时已成为流量较低的油压；该油压被传到各离合器控制阀以调节其位置，离合器控制阀的位置决定通向离合器的油压和离合器接合速度。",
+   "statement": "在09G 的油路中，ATF 先由电磁阀调压阀把线压调好再进入线性电磁阀，电磁阀输出一股低压油去推动离合器控制阀，由控制阀的位置决定送往离合器的油压与接合速度。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p95:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 爱信09G、09D、TF-80、TF-81"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05d:0006",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1007",
+   "predicate": "controls",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1005",
+   "value": null,
+   "statement": "09G 中 N92 电磁阀的输出油压推动 K1 离合器控制阀左移，使该阀通往单向阀的油路被切断，于是来自手控阀的主油压被完全导向 K1 中继阀，再流向 K1 离合器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p96:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "N",
+    "9",
+    "2",
+    " ",
+    "电",
+    "磁",
+    "阀",
+    "输",
+    "出",
+    "油",
+    "压",
+    "作",
+    "用",
+    "时",
+    "适用对象: 爱信09G"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05d:0007",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1007",
+   "predicate": "controls",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1006",
+   "value": null,
+   "statement": "N92 电磁阀的输出油压同时作用于 K1 中继阀并把它推向左边，使来自手控阀的主油压得以经中继阀油路流向 K1 离合器，而该油路原先是不通的。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p96:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "N",
+    "9",
+    "2",
+    " ",
+    "电",
+    "磁",
+    "阀",
+    "输",
+    "出",
+    "油",
+    "压",
+    "作",
+    "用",
+    "时",
+    "适用对象: 爱信09G"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05d:0008",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1021",
+   "predicate": "engagement_process",
+   "object_id": null,
+   "value": "K1 离合器接合过程中，供油先来自经单向阀节流的小油压，随后转变为流经 K1 中继阀的系统主油压，离合器于是达到完全接合状态。",
+   "statement": "09G 的 K1 离合器接合时，供油先从单向阀节流的小油压开始，再切换为经 K1 中继阀输送的系统主油压，由此实现完全接合。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p96:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "K",
+    "1",
+    " ",
+    "离",
+    "合",
+    "器",
+    "接",
+    "合",
+    "过",
+    "程",
+    "适用对象: 爱信09G"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05d:0009",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1002",
+   "predicate": "has_common_wear_point",
+   "object_id": null,
+   "value": "09G 这些油路中常见的磨损泄漏位置：电磁阀调压阀泄漏导致电磁阀供油不正常；线性电磁阀内部泄漏导致电磁阀输出油压不正常；K1 离合器控制阀阀孔磨损导致电磁阀输出油压泄漏。",
+   "statement": "09G 油路有三处常见磨损泄漏点：电磁阀调压阀（泄漏使电磁阀供油异常）、线性电磁阀内部（泄漏使输出油压异常）、K1 离合器控制阀阀孔（磨损使电磁阀输出油压外泄）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p96:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 爱信09G"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05d:0010",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1007",
+   "predicate": "failure_mode",
+   "object_id": null,
+   "value": "老款09G 电磁阀内部的电枢铜套容易在高温下卡滞，造成电磁阀内部阀芯运动不顺畅；这些原因导致各种09G 换档故障、触发故障码或烧毁离合器片。",
+   "statement": "老款09G 电磁阀的电枢铜套在高温下容易卡滞，使内部阀芯动作不畅，由此引发多种换档故障，并可能触发故障码或烧毁离合器片。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p96:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "高",
+    "温",
+    "环",
+    "境",
+    "适用对象: 老款爱信09G"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05d:0011",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1003",
+   "predicate": "has_design_feature",
+   "object_id": null,
+   "value": "U660E 的线性电磁阀属于高流量电磁阀（内部阀芯比09G 的粗很多），通过的 ATF 流量比09G 电磁阀大得多；它把主油压经内部阀芯调节后直接导向 K1 离合器，由变速器电控单元以改变输入信号占空比的方式直接调节输出油压；这一设计大大简化了阀体的阀芯与油路。",
+   "statement": "U660E 采用高流量线性电磁阀：阀芯比09G 的粗、流量大得多，主油压经阀芯调节后直接送往 K1 离合器，电控单元靠调占空比直接控制输出油压，因而阀体设计大为简化。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p96:e3",
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p97:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 丰田U660E"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05d:0012",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1003",
+   "predicate": "has_common_wear_point",
+   "object_id": null,
+   "value": "U660E 电磁阀内部阀芯对电磁阀鼻突内壁造成的磨损，会更多地导致电磁阀输出油压降低。",
+   "statement": "U660E 电磁阀的阀芯与鼻突内壁之间的磨损更容易拉低电磁阀的输出油压。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p97:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 丰田U660E"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05d:0013",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1005",
+   "predicate": "is_driven_by",
+   "object_id": null,
+   "value": "U660E 中 K1 离合器控制阀与序列阀装在 K1 离合器和 K1 电磁阀之间，受三股油压驱动：经过节流孔的系统主油压、电磁阀调压阀油压、SLT 油压；电磁阀调压阀、主调压阀、次级调压阀任一磨损都会引发大量换档故障（SLT 油压来自次级调压阀）。",
+   "statement": "U660E 的 K1 离合器控制阀与序列阀靠三股油压驱动：过节流孔后的系统主油压、电磁阀调压阀油压和 SLT 油压；所以电磁阀调压阀、主调压阀、次级调压阀（与 SLT 油压相关）磨损都会引发大量换档故障。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p97:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 丰田U660E"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05d:0014",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1008",
+   "predicate": "is_a",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1009",
+   "value": null,
+   "statement": "EDS 电磁阀实际上是受 TCM 占空比控制的 PWM（脉宽调制型）电磁阀，属于低流量电磁阀；ZF6HP 系列、通用6T40/70 以及福特6F35/50 系列变速器普遍采用它。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p97:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: ZF6HP系列、通用6T40/70、福特6F35/50"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05d:0015",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1008",
+   "predicate": "has_working_principle",
+   "object_id": null,
+   "value": "电信号激发后，EDS 电磁阀内部的单向锁球脱离球座，经过调制的低流量油被导向离合器控制阀或离合器增压阀，而这些阀通过移动位置把主油压导向离合器。",
+   "statement": "EDS 电磁阀受电信号激发时内部单向锁球离开球座，让调制后的低流量油流向离合器控制阀或增压阀，再由这些阀移位把主油压引入离合器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p97:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "电",
+    "信",
+    "号",
+    "激",
+    "发",
+    "后",
+    "适用对象: ZF6HP系列、通用6T40/70、福特6F35/50"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05d:0016",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1011",
+   "predicate": "oil_supply_path",
+   "object_id": null,
+   "value": "6T40 前进档离合器油路中，电磁阀输出油压先作用于离合器增压阀与离合器控制阀，手控阀 D 档来的主油压经这两阀调定后进入 1-2-3-4 档离合器。",
+   "statement": "通用6T40 的前进档离合器供油路径为：电磁阀输出油压先推动离合器增压阀与离合器控制阀，手控阀 D 档主油压再经这两阀调节后进入 1-2-3-4 档离合器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p97:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "前",
+    "进",
+    "档",
+    "（",
+    "D",
+    " ",
+    "档",
+    "）",
+    "适用对象: 通用6T40"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05d:0017",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1008",
+   "predicate": "failure_mode",
+   "object_id": null,
+   "value": "EDS 电磁阀本身容易因污染物而失效，这是比较常见的问题。",
+   "statement": "EDS 电磁阀自身容易受污染物影响而失效，属于较常见的问题。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p98:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "存",
+    "在",
+    "污",
+    "染",
+    "物",
+    "时",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05d:0018",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1008",
+   "predicate": "has_repair_method",
+   "object_id": null,
+   "value": "清洗 EDS 电磁阀的滤网，并清洗线圈内部的零件，均有助于故障排除。",
+   "statement": "清洗 EDS 电磁阀的滤网以及线圈内部零件，有助于排除相关故障。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p98:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05d:0019",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1008",
+   "predicate": "has_common_wear_point",
+   "object_id": null,
+   "value": "EDS 电磁阀输出的是可变油压，其触发的控制阀始终处于运动状态，因此这些变速器中离合器控制阀、离合器增压阀、离合器保持阀都是常见磨损部位；这些部位的泄压会使电磁阀对离合器油压失控，导致各种换档故障。",
+   "statement": "由于 EDS 输出可变油压、被驱动的控制阀长期运动，离合器控制阀、离合器增压阀、离合器保持阀成为 ZF6HP 和 6T40 等变速器的常见磨损点；这些部位一旦泄压，电磁阀便失去对离合器油压的控制，引发多种换档故障。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p98:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: ZF6HP系列、通用6T40"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05d:0020",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1008",
+   "predicate": "has_design_feature",
+   "object_id": null,
+   "value": "通用和福特在这些新款变速器中采用了按不同流量控制的 EDS 电磁阀：电磁阀的流量范围被分成几个波段，不同波段的电磁阀安装在阀体的不同位置上。",
+   "statement": "通用与福特的新款变速器把 EDS 电磁阀按流量分成若干波段，不同波段的电磁阀装在阀体不同位置。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p98:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 通用、福特新款变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05d:0021",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1008",
+   "predicate": "interchangeability",
+   "object_id": null,
+   "value": "通用、福特这些 EDS 电磁阀外表完全一样，但实际提供的流量不同，因此同一阀体中外观相同的电磁阀通常不可互换，否则 TCM 自适应学习很可能无法适应它们。",
+   "statement": "通用、福特新款变速器中外观相同的 EDS 电磁阀实际流量可能不同，同一阀体内一般不可互换，否则 TCM 自适应学习很可能无法适应。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p98:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "同",
+    "一",
+    "阀",
+    "体",
+    "内",
+    "互",
+    "换",
+    "适用对象: 通用、福特新款变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05d:0022",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1010",
+   "predicate": "interchangeability",
+   "object_id": null,
+   "value": "ZF6HP 系列按颜色区分控制流量：同色电磁阀的控制流量一致，故颜色相同的电磁阀可在不同变速器之间互换使用。",
+   "statement": "ZF6HP 系列按颜色区分电磁阀控制流量：颜色相同即流量相同，因而可在不同变速器之间互换。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p98:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "电",
+    "磁",
+    "阀",
+    "颜",
+    "色",
+    "相",
+    "同",
+    "适用对象: ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05d:0023",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1010",
+   "predicate": "interchangeability",
+   "object_id": null,
+   "value": "在同一 ZF6HP 变速器阀体内互换电磁阀位置并不总是行得通：虽然理论上同色电磁阀一样，但系统对主油压电磁阀的性能要求高于其他离合器油压电磁阀，而各阀成色往往不同，因此即便同一颜色的 ZF 电磁阀，互换也不能保证排除故障。",
+   "statement": "同一 ZF6HP 阀体内对调电磁阀位置未必可行：主油压电磁阀的性能要求高于其余离合器油压电磁阀，且各阀新旧成色不一，所以即使颜色相同的 ZF 电磁阀互换后也不保证故障消除。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p98:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "同",
+    "一",
+    "阀",
+    "体",
+    "内",
+    "互",
+    "换",
+    "适用对象: ZF6HP系列"
+   ],
+   "counterexamples": "颜色相同的 ZF 电磁阀在不同变速器之间可以互换",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05d:0024",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1012",
+   "predicate": "has_design_feature",
+   "object_id": null,
+   "value": "福特6R80 虽也是 ZF6HP 的一种，但其电磁阀有多种不同的控制流量，不同流量决定油压变化的快慢；控制流量不同的电磁阀传给 TCM 的正时信号也不同。",
+   "statement": "福特6R80 属于 ZF6HP 系列，但其电磁阀具有多种控制流量，流量大小决定油压变化快慢，并对应向 TCM 传递不同的正时信号。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p99:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 福特6R80"
+   ],
+   "counterexamples": "",
+   "unknowns": "图5-59 中各电磁阀的具体测试数值无法读取（reader 无图像输入）"
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05d:0025",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1018",
+   "predicate": "monitors",
+   "object_id": null,
+   "value": "当电磁阀输出油压进入相应离合器调压阀或离合器保持阀的油路时，其充油速度由 TCM 监测；1-2-3-4 档调压阀与 2-6 调压阀各有一条油路接到自己的压力开关，由压力开关把正时信息上报 TCM。",
+   "statement": "TCM 通过压力开关监测充油正时：1-2-3-4 档调压阀与 2-6 调压阀各有油路接到自己的压力开关，压力开关把正时信息上报 TCM。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p99:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 福特6R80、ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05d:0026",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1018",
+   "predicate": "adaptation_limit",
+   "object_id": null,
+   "value": "以往有修理工扩大阀体隔板上的电磁阀供油节流孔来增加电磁阀供油、补偿阀体内部泄漏；这种方法在以前液控变速器上或许能提供暂时修复，但在这些新款变速器中不再起作用——改变供油流量或更换不同流量的电磁阀都会造成电控单元无法适应。",
+   "statement": "扩大阀体隔板上电磁阀供油节流孔以补偿内漏的老办法，只在以前的液控变速器上可能暂时有效；对新款变速器无效，因为供油流量一旦被改变或换用不同流量的电磁阀，电控单元就无法适应。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p99:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "新",
+    "款",
+    "电",
+    "控",
+    "自",
+    "动",
+    "变",
+    "速",
+    "器",
+    "适用对象: "
+   ],
+   "counterexamples": "以前的液控变速器或许能靠此法暂时修复",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05d:0027",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1015",
+   "predicate": "mounted_on",
+   "object_id": null,
+   "value": "通用别克和雪佛兰的6 档前驱变速器采用 6T30/40/45/50/70/75 等型号，其变速器电控单元与阀体连成一体，电控单元上装有压力开关；压力开关属于此类电控单元的常见故障点之一。",
+   "statement": "通用别克、雪佛兰 6 档前驱变速器（6T30/40/45/50/70/75 等）的电控单元与阀体做成一体，压力开关装在电控单元上，是这类电控单元的常见故障点之一。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p100:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 通用别克/雪佛兰 6T30/40/45/50/70/75"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05d:0028",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1015",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "这些压力开关在设计上有两项用途：向变速器电控单元报告目前所选的档位；向电控单元提供离合器换档的正时信息。",
+   "statement": "压力开关承担两项功能：向电控单元报告当前所选档位，并提供离合器换档的正时信息。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p100:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 通用6T30/40/45/50/70/75"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05d:0029",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1015",
+   "predicate": "has_design_feature",
+   "object_id": null,
+   "value": "输入电控单元的档位信息由每个压力开关的状态决定；每个压力开关各与一个离合器及一个离合器调压阀相连；电控单元监视压力开关动作并结合输入速度传感器的变化，测定离合器接合与释放的正时。",
+   "statement": "每个压力开关连接一个离合器及其调压阀，其状态决定档位信息；电控单元结合压力开关动作与输入速度传感器变化来判定离合器接合、释放的正时。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p100:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 通用6T30/40/45/50/70/75"
+   ],
+   "counterexamples": "",
+   "unknowns": "本页末尾句子（关于离合器作用油压的调节）在页末截断，后续内容在 pdf 101 起，属下一章范围"
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0113",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1001",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1002",
+   "predicate": "used_in",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05d:0002"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0114",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1001",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1003",
+   "predicate": "used_in",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05d:0003"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0115",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1007",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1005",
+   "predicate": "controls",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05d:0006"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0116",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1007",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1006",
+   "predicate": "controls",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05d:0007"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0117",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1008",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1009",
+   "predicate": "is_a",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05d:0014"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p95:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 95,
+   "printed_page_label": "87",
+   "section_id": "c05d",
+   "asset_id": "c05d-95-b02",
+   "locator": "MD page:95 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "线性电磁阀的工作原理（阀芯位移与电流呈线性、决定油路开口从而控制流量）及其在丰田/爱信系列（09G、U660E）中的应用",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p95:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 95,
+   "printed_page_label": "87",
+   "section_id": "c05d",
+   "asset_id": "c05d-95-b05",
+   "locator": "MD page:95 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "09G/09D/TF-80/TF-81 为每个离合器单独配线性电磁阀，以及 ATF 经调压阀、电磁阀到离合器控制阀的供油路径",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p96:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 96,
+   "printed_page_label": "88",
+   "section_id": "c05d",
+   "asset_id": "c05d-96-b02",
+   "locator": "MD page:96 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "09G 中 N92 电磁阀推动 K1 离合器控制阀与 K1 中继阀、使 K1 离合器供油由单向阀小油压切换为主油压的过程",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p96:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 96,
+   "printed_page_label": "88",
+   "section_id": "c05d",
+   "asset_id": "c05d-96-b03",
+   "locator": "MD page:96 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "09G 油路三处常见磨损泄漏位置，以及老款09G 电枢铜套高温卡滞引发的换档故障后果",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p96:e3",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 96,
+   "printed_page_label": "88",
+   "section_id": "c05d",
+   "asset_id": "c05d-96-b04",
+   "locator": "MD page:96 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "U660E 线性电磁阀流量远大于09G，主油压经阀芯调节后直接导向 K1 离合器，电控单元以占空比直接控制",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p97:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 97,
+   "printed_page_label": "89",
+   "section_id": "c05d",
+   "asset_id": "c05d-97-b02",
+   "locator": "MD page:97 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "U660E 高流量阀芯更粗、鼻突内壁磨损影响输出油压，以及 K1 离合器控制阀与序列阀的驱动油压和相关调压阀磨损后果",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p97:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 97,
+   "printed_page_label": "89",
+   "section_id": "c05d",
+   "asset_id": "c05d-97-b03",
+   "locator": "MD page:97 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "EDS 电磁阀的本质（TCM 占空比控制的 PWM 低流量电磁阀）、应用变速器系列及其单向锁球工作原理",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p97:e3",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 97,
+   "printed_page_label": "89",
+   "section_id": "c05d",
+   "asset_id": "c05d-97-b05",
+   "locator": "MD page:97 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "通用6T40 前进档离合器油路：电磁阀输出油压推动增压阀与控制阀，手控阀 D 档主油压经两阀流向 1-2-3-4 档离合器",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p98:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 98,
+   "printed_page_label": "90",
+   "section_id": "c05d",
+   "asset_id": "c05d-98-b02",
+   "locator": "MD page:98 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "EDS 电磁阀易受污染物失效，清洗滤网与线圈内部零件有助于排除故障",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p98:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 98,
+   "printed_page_label": "90",
+   "section_id": "c05d",
+   "asset_id": "c05d-98-b03",
+   "locator": "MD page:98 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "EDS 输出可变油压使控制阀持续运动，离合器控制阀/增压阀/保持阀成为常见磨损部位，泄压导致油压失控与换档故障",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p98:e3",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 98,
+   "printed_page_label": "90",
+   "section_id": "c05d",
+   "asset_id": "c05d-98-b07",
+   "locator": "MD page:98 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "通用/福特 EDS 按流量分波段不可互换，ZF6HP 同色电磁阀跨变速器可互换但同阀体内互换未必可靠",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p99:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 99,
+   "printed_page_label": "91",
+   "section_id": "c05d",
+   "asset_id": "c05d-99-b02",
+   "locator": "MD page:99 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "福特6R80 电磁阀有多种控制流量决定油压变化快慢，TCM 经压力开关监测充油正时，不同流量对应不同正时信号",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p99:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 99,
+   "printed_page_label": "91",
+   "section_id": "c05d",
+   "asset_id": "c05d-99-b03",
+   "locator": "MD page:99 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "扩大电磁阀供油节流孔补偿内漏的做法在新款变速器中无效，改变流量或换不同流量电磁阀使电控单元无法适应",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p100:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 100,
+   "printed_page_label": "92",
+   "section_id": "c05d",
+   "asset_id": "c05d-100-b02",
+   "locator": "MD page:100 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "通用6T30/40/45/50/70/75 电控单元与阀体一体，其上压力开关是常见故障点",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p100:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 100,
+   "printed_page_label": "92",
+   "section_id": "c05d",
+   "asset_id": "c05d-100-b04",
+   "locator": "MD page:100 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "压力开关的两大功能（档位信息、换档正时）及其与离合器/调压阀的连接和电控单元的正时测量方式",
+   "reader_model": "kimi-executor"
+  }
+ ],
+ "open_questions": [
+  "pdf 100（印刷页92）起为第六章《通用6档变速器的压力开关》，本章 c05d 只覆盖其第一页；该页末句“由于离合器的作用油压是在调节……”截断，后续内容属下一章派发范围。",
+  "图5-51、5-52、5-53、5-54、5-55、5-56、5-57、5-58、5-59、6-1 仅按文字层登记图题，reader 无图像输入，图内结构、油路走向与测试数值均未读取；其中图5-59 的 6R80/ZF 电磁阀测试数据数值缺失。",
+  "“序列阀”（pdf 97）在书中仅此一处提及，未给出更多结构信息。"
+ ]
+}

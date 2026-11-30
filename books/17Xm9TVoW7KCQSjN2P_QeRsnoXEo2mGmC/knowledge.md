@@ -2058,3 +2058,83 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p179:e2.  
 - **works_with**: 在电控自动变速器中，电子控制系统与液压控制系统两者配合使用。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p179:e2.  
+- **is_composed_of**: 电控液力自动变速器中，液压控制系统与电子控制系统配合使用，二者合称为电液控制系统。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p180:e1.  
+- **has_component**: 电子控制系统主要由电子控制单元、各类传感器和执行器等部分组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p180:e1.  
+- **controls**: 电子控制系统中的传感器和各种控制开关把发动机工况、车速等信号传给电子控制单元，电子控制单元据此向执行器发出指令，执行器与液压系统按一定规律控制换档执行机构工作，使电控自动变速器实现自动换档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p180:e1.  
+- **receives_signal_from**: 电控液力自动变速器一边用传感器和开关监视汽车与发动机的运行状态，一边接收驾驶人的指令；它把发动机转速、节气门开度、车速、冷却液温度以及变速器油温等参数转换成电信号，送给电控单元（ECU）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p181:e1.  
+- **controls**: ECU依据输入的各信号，按预先设定的换档规律，向换档电磁阀和油压电磁阀等输出电子控制信号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p181:e1.  
+- **actuates**: ECU 的信号经换档电磁阀和油压电磁阀转成液压控制信号，阀板上的各个控制阀再据此驱动换档执行机构，完成自动换档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p181:e1.  
+- **has_type**: 自动变速器换档元件分按钮式和拉杆式两种类型，驾驶人通过其进行档位选择；按钮式一般装在仪表板上，拉杆式就是换档操纵手柄，其安装位置可选在转向柱上，也可选在驾驶室地板上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p181:e1.  
+- **has_value**: 自动变速器的换档操纵手柄通常设有4～7个位置，不同车系的档位数量与排列各不相同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1.  
+- **has_position**: 本田车系的换档操纵手柄有7个位置，分别为P、R、N、D4、D3、2、1。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1.  
+- **has_position**: 丰田车系的换档操纵手柄位置为P、R、N、D、2、L。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1.  
+- **has_position**: 日产车系的换档操纵手柄位置为P、R、N、D、2、1。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1.  
+- **has_position**: 欧美部分车系的换档手柄排列有 P、R、N、D、S、L，也有 P、R、N、D、3、2、1 等形式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1.  
+- **has_function**: P位为停车档，手柄挂入P位后，停车锁止机构会把变速器输出轴锁住。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1.  
+- **has_function**: R位为倒档，操纵杆置于此位时液压系统的倒档油路被接通，驱动轮反转，实现倒档行驶。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1.  
+- **has_function**: N位为空档，此时行星齿轮系统空转，不能输出动力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1.  
+- **has_function**: 发动机只有在换档操纵手柄位于P位或N位时汽车才能起动，此功能靠空档起动开关实现。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1.  
+- **has_function**: D（D4）位为前进档：手柄处在该位置时，液压系统的控制装置依据节气门开度信号与车速信号自动接合相应的前进档油路，使行星齿轮系统在执行机构作用下获得对应传动比；随行驶条件改变，前进档范围内会自动升档或降档，从而实现自动变速。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1.  
+- **has_function**: 3（D3）位为高速发动机制动档：手柄位于该位时，液压控制系统仅接通前进档里一、二、三档的油路，自动变速器便只在这三个档位之间自动换档，升不到四档，汽车因此获得发动机制动效果。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1.  
+- **has_function**: 2（S）位是中速的发动机制动档。手柄放在这里时，液压系统只接通前进档中的一档和二档油路，变速器也就在这两档之间自行切换，不能再往上升，于是车子可以利用发动机来制动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1.  
+- **has_function**: L位（也称1位）为低速发动机制动档：挂入该位后发动机被锁止在前进档一档，车辆只能以这个档位行驶而升不到高档，发动机制动效果更强；此档位多用于山区行驶、上坡加速或下坡时有效稳定车速等特殊行驶情况，可避免频繁换档、提高使用寿命。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1.  
+- **has_alias**: 「2」位和「L」位又称为闭锁档；另外有些车型的「3」「2」「1」或「S」位也为闭锁档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1.  
+- **has_alias**: 双离合器式自动变速器也叫DSG，即直接换档变速器；其英文名称为Dual Clutch Transmission，缩写DCT。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e2.  
+- **working_principle**: 双离合器式自动变速器在手动变速器基础上发展而来：把变速器各档位按奇数与偶数分成两组布置，各接一只离合器，换档时通过切换这两只离合器的工作状态来完成换档动作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e2.  
+- **has_component**: 大众迈腾的六档 02E DSG 变速器，核心部分包括 K1、K2 两个湿式离合器，以及与它们分别相连的齿轮组：奇数档齿轮组接一边，偶数档齿轮组接另一边。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e2.  
+- **is_connected_to**: 在02E DSG变速器中，一、三、五档和R档与离合器K1连接在一起。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e2.  
+- **is_connected_to**: 在02E DSG变速器中，二、四、六档连接在离合器K2上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e2.  
+- **shift_process**: 车辆以某一档位运行时，下一个即将投入运行的档位可始终处于啮合状态；到达该档位的换档点时，只需将正接合的离合器分离、将原分离的离合器接合，即切换两个离合器的工作状态，便可完成换档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e2.  
+- **achieves**: 两个离合器交替工作时，发动机动力只是短暂减弱，并不需要彻底中断，所以 DCT 能实现动力换档；整个换档过程与 AT 基本相似。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p183:e1.  
+- **applied_in**: 一汽大众生产的奥迪A6轿车上装有代号01J的电控机械无级变速器，该变速器采用带/链传动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p183:e1.  
+- **has_advantage**: 与电控液力自动变速器相比，电控机械无级变速器的传动效率更高，发动机的动力能更充分地利用起来，整车燃油经济性也更好；按书中的说法，它可以让发动机始终处于经济工况。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p183:e1.  
+- **transmits_power_to**: 01J变速器中，发动机动力通过飞轮减振装置或双质量飞轮传给变速器输入轴，输入轴动力经行星齿轮机构、一对辅助变速齿轮传动组传到传动链轮机构，由传动链轮无级变速后，再经主减速器和差速器传到驱动轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p183:e1.  
+- **has_key_component**: 01J 电控机械无级变速器的关键部分，是一套靠传动链工作的无级变速机构；它的变速比可以在最小值和最大值之间连续改变。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p184:e1.  
+- **is_composed_of**: 该无级变速器由两只带锥面盘体的链轮装置——主链轮装置（即链轮装置1）与副链轮装置（即链轮装置2）——再加上在它们锥形轮之间V形槽里运转的专用传动链构成；其中传动链承担动力传动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p184:e1.  
+- **transmits_power_to**: 链轮装置1由发动机经辅助减速齿轮来驱动，发动机转矩再经传动链传至链轮装置2，随后传给主减速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p184:e1.  
+- **adjusts**: 每个链轮装置中的一个链轮可沿轴向移动，以调整传动链的跨度尺寸、改变传动比；两组链轮装置必须同时进行调整，保证传动链始终处于张紧状态并具有足够的盘间接触压力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p184:e1.  
+- **has_function**: 01J的行星齿轮传动机构采用一个双行星排，其主要作用是实现前进档和倒档的转换，不改变传动比。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p184:e1.  
+- **has_layout**: 01J变速器的电子液压控制单元和变速器控制单元集成为一体，布置在变速器壳体内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p184:e1.  
+- **is_composed_of**: 万向传动装置通常由万向节与传动轴构成，部分场合还需加装中间支承。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p185:e1.  
+- **has_function**: 万向传动装置的功用是实现变角度的动力传递。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p185:e1.  
+- **applied_in**: 万向传动装置在汽车上的应用包括：变速器与驱动桥之间、变速器与分动器之间、转向驱动桥上，以及汽车的转向操纵机构中。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p185:e1.  

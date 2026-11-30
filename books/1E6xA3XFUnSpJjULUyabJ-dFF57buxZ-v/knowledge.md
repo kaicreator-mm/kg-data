@@ -1229,3 +1229,63 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p94:e1.  
 - **has_significance**: 新款自动变速器里，离合器中的流量控制与压力控制一样重要：离合器不仅要达到所需油压，油压变化的快慢决定接合速度。供油流量不正常时，离合器得不到或维持不了足够油压、接合快慢异常，就无法正常换档，从而引起一系列换档故障。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p94:e2.  
+- **has_working_principle**: 线性电磁阀内部有一个控制阀芯，通电时阀芯被推动，其位移与电流大小成线性关系；阀芯移动距离决定各油路开口大小，故通过调节电流就能精确控制电磁阀的输出流量。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p95:e1.  
+- **used_in**: 丰田和爱信系列自动变速器广泛使用线性电磁阀，爱信09G 即为一例：线性电磁阀在09G 中用于控制流向离合器的液体流量。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p95:e1.  
+- **used_in**: 丰田U660E 也使用线性电磁阀控制流向离合器的液体流量，但其对流量的控制方式与09G 不同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p95:e1.  
+- **has_design_feature**: 09G、09D、TF-80、TF-81 这几种变速器均为 K1、K2、K3、B1 每个离合器各配一个独立的线性电磁阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p95:e2.  
+- **oil_supply_path**: 在09G 的油路中，ATF 先由电磁阀调压阀把线压调好再进入线性电磁阀，电磁阀输出一股低压油去推动离合器控制阀，由控制阀的位置决定送往离合器的油压与接合速度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p95:e2.  
+- **controls**: 09G 中 N92 电磁阀的输出油压推动 K1 离合器控制阀左移，使该阀通往单向阀的油路被切断，于是来自手控阀的主油压被完全导向 K1 中继阀，再流向 K1 离合器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p96:e1.  
+- **controls**: N92 电磁阀的输出油压同时作用于 K1 中继阀并把它推向左边，使来自手控阀的主油压得以经中继阀油路流向 K1 离合器，而该油路原先是不通的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p96:e1.  
+- **engagement_process**: 09G 的 K1 离合器接合时，供油先从单向阀节流的小油压开始，再切换为经 K1 中继阀输送的系统主油压，由此实现完全接合。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p96:e1.  
+- **has_common_wear_point**: 09G 油路有三处常见磨损泄漏点：电磁阀调压阀（泄漏使电磁阀供油异常）、线性电磁阀内部（泄漏使输出油压异常）、K1 离合器控制阀阀孔（磨损使电磁阀输出油压外泄）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p96:e2.  
+- **failure_mode**: 老款09G 电磁阀的电枢铜套在高温下容易卡滞，使内部阀芯动作不畅，由此引发多种换档故障，并可能触发故障码或烧毁离合器片。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p96:e2.  
+- **has_design_feature**: U660E 采用高流量线性电磁阀：阀芯比09G 的粗、流量大得多，主油压经阀芯调节后直接送往 K1 离合器，电控单元靠调占空比直接控制输出油压，因而阀体设计大为简化。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p96:e3, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p97:e1.  
+- **has_common_wear_point**: U660E 电磁阀的阀芯与鼻突内壁之间的磨损更容易拉低电磁阀的输出油压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p97:e1.  
+- **is_driven_by**: U660E 的 K1 离合器控制阀与序列阀靠三股油压驱动：过节流孔后的系统主油压、电磁阀调压阀油压和 SLT 油压；所以电磁阀调压阀、主调压阀、次级调压阀（与 SLT 油压相关）磨损都会引发大量换档故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p97:e1.  
+- **is_a**: EDS 电磁阀实际上是受 TCM 占空比控制的 PWM（脉宽调制型）电磁阀，属于低流量电磁阀；ZF6HP 系列、通用6T40/70 以及福特6F35/50 系列变速器普遍采用它。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p97:e2.  
+- **has_working_principle**: EDS 电磁阀受电信号激发时内部单向锁球离开球座，让调制后的低流量油流向离合器控制阀或增压阀，再由这些阀移位把主油压引入离合器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p97:e2.  
+- **oil_supply_path**: 通用6T40 的前进档离合器供油路径为：电磁阀输出油压先推动离合器增压阀与离合器控制阀，手控阀 D 档主油压再经这两阀调节后进入 1-2-3-4 档离合器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p97:e3.  
+- **failure_mode**: EDS 电磁阀自身容易受污染物影响而失效，属于较常见的问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p98:e1.  
+- **has_repair_method**: 清洗 EDS 电磁阀的滤网以及线圈内部零件，有助于排除相关故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p98:e1.  
+- **has_common_wear_point**: 由于 EDS 输出可变油压、被驱动的控制阀长期运动，离合器控制阀、离合器增压阀、离合器保持阀成为 ZF6HP 和 6T40 等变速器的常见磨损点；这些部位一旦泄压，电磁阀便失去对离合器油压的控制，引发多种换档故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p98:e2.  
+- **has_design_feature**: 通用与福特的新款变速器把 EDS 电磁阀按流量分成若干波段，不同波段的电磁阀装在阀体不同位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p98:e3.  
+- **interchangeability**: 通用、福特新款变速器中外观相同的 EDS 电磁阀实际流量可能不同，同一阀体内一般不可互换，否则 TCM 自适应学习很可能无法适应。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p98:e3.  
+- **interchangeability**: ZF6HP 系列按颜色区分电磁阀控制流量：颜色相同即流量相同，因而可在不同变速器之间互换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p98:e3.  
+- **interchangeability**: 同一 ZF6HP 阀体内对调电磁阀位置未必可行：主油压电磁阀的性能要求高于其余离合器油压电磁阀，且各阀新旧成色不一，所以即使颜色相同的 ZF 电磁阀互换后也不保证故障消除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p98:e3.  
+  Counterexamples: 颜；色；相；同；的； ；Z；F； ；电；磁；阀；在；不；同；变；速；器；之；间；可；以；互；换
+- **has_design_feature**: 福特6R80 属于 ZF6HP 系列，但其电磁阀具有多种控制流量，流量大小决定油压变化快慢，并对应向 TCM 传递不同的正时信号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p99:e1.  
+- **monitors**: TCM 通过压力开关监测充油正时：1-2-3-4 档调压阀与 2-6 调压阀各有油路接到自己的压力开关，压力开关把正时信息上报 TCM。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p99:e1.  
+- **adaptation_limit**: 扩大阀体隔板上电磁阀供油节流孔以补偿内漏的老办法，只在以前的液控变速器上可能暂时有效；对新款变速器无效，因为供油流量一旦被改变或换用不同流量的电磁阀，电控单元就无法适应。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p99:e2.  
+  Counterexamples: 以；前；的；液；控；变；速；器；或；许；能；靠；此；法；暂；时；修；复
+- **mounted_on**: 通用别克、雪佛兰 6 档前驱变速器（6T30/40/45/50/70/75 等）的电控单元与阀体做成一体，压力开关装在电控单元上，是这类电控单元的常见故障点之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p100:e1.  
+- **has_function**: 压力开关承担两项功能：向电控单元报告当前所选档位，并提供离合器换档的正时信息。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p100:e2.  
+- **has_design_feature**: 每个压力开关连接一个离合器及其调压阀，其状态决定档位信息；电控单元结合压力开关动作与输入速度传感器变化来判定离合器接合、释放的正时。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p100:e2.  

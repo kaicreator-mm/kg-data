@@ -35,7 +35,7 @@
     {
       "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
       "@type": "auto:KnowledgeGraph",
-      "canonicalJson": "{\"book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"coverage_summary\":{\"assets_processed\":80,\"assets_total\":97,\"pages_blocked\":245,\"pages_processed\":55,\"pages_total\":300,\"sections_closed\":7,\"sections_total\":7},\"generation_receipt\":{\"chapters\":[\"c07\",\"c06s2\",\"c08\",\"c08b\",\"c08c\",\"c08d\",\"c08e\"],\"extractors\":[\"glm-flash-free\",\"glm-flash-user\",\"kimi-executor\",\"main-session (GLM-5.4)\"],\"generated_utc\":\"2026-11-30T03:30:13+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"dcb4645196ba230f157282899851b8c4a5d1de8d11bcbee7e1b67cac5df7c862\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":7,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":146,\"id\":\"c07\",\"label\":\"第七章 发动机点火系与起动系\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":139},{\"end_pdf_page\":138,\"id\":\"c06s2\",\"label\":\"第六章第二节 发动机润滑系\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":128},{\"end_pdf_page\":155,\"id\":\"c08\",\"label\":\"第八章 汽车传动系：第一节 概述 + 第二节 手动传动装置（前段，至离合器）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":147},{\"end_pdf_page\":161,\"id\":\"c08b\",\"label\":\"第八章第二节（续）手动变速器：图 8-18 至图 8-28、传动比公式、五条动力传递路线（pdf 156-161）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":156},{\"end_pdf_page\":167,\"id\":\"c08c\",\"label\":\"第八章第二节（续）输入轴/输出轴分解图（图8-30、8-31）、表 8-1 桑塔纳 2000 轿车变速器动力传动路线、（四）三轴式变速器的变速传动机构（CA1092 六档变速器，图8-32）、（五）同步器：锁环式惯性同步器的构造（图8-33、8-34）与工作原理（图8-35）；锁销式开头（页末截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":162},{\"end_pdf_page\":173,\"id\":\"c08d\",\"label\":\"第八章第二节（续）锁销式惯性同步器（EQ1092 四、五档，图8-36）+（六）变速器操纵机构：直接操纵式（CA1092，图8-37）、远距离操纵式（桑塔纳 2000，图8-38、8-39）、换档锁装置（自锁 图8-40、互锁 图8-41/8-42、倒档锁 图8-43）+（七）分动器：齿轮传动机构（行星齿轮式两输出轴，图8-44）与操纵机构\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":168},{\"end_pdf_page\":179,\"id\":\"c08e\",\"label\":\"第八章（七）分动器操纵机构收尾（图8-45）+ 第三节 自动传动装置：AT/MT/DCT/CVT/ECVT、电控液力自动变速器五大组成、液力变矩器与锁止控制、齿轮变速机构与特征方程、换档执行机构（表8-2）、液压与电子控制系统开头\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":174}],\"source\":{\"drive_file_id\":\"17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"edition\":\"第2版\",\"isbn\":null,\"pdf_page_count\":300,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"dcb4645196ba230f157282899851b8c4a5d1de8d11bcbee7e1b67cac5df7c862\",\"title\":\"汽车构造（第2版）\"}}",
+      "canonicalJson": "{\"book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"coverage_summary\":{\"assets_processed\":87,\"assets_total\":115,\"pages_blocked\":239,\"pages_processed\":61,\"pages_total\":300,\"sections_closed\":8,\"sections_total\":8},\"generation_receipt\":{\"chapters\":[\"c07\",\"c06s2\",\"c08\",\"c08b\",\"c08c\",\"c08d\",\"c08e\",\"c08f\"],\"extractors\":[\"glm-flash-free\",\"glm-flash-user\",\"kimi-executor\",\"main-session (GLM-5.4)\"],\"generated_utc\":\"2026-11-30T03:48:46+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"dcb4645196ba230f157282899851b8c4a5d1de8d11bcbee7e1b67cac5df7c862\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":8,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":146,\"id\":\"c07\",\"label\":\"第七章 发动机点火系与起动系\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":139},{\"end_pdf_page\":138,\"id\":\"c06s2\",\"label\":\"第六章第二节 发动机润滑系\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":128},{\"end_pdf_page\":155,\"id\":\"c08\",\"label\":\"第八章 汽车传动系：第一节 概述 + 第二节 手动传动装置（前段，至离合器）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":147},{\"end_pdf_page\":161,\"id\":\"c08b\",\"label\":\"第八章第二节（续）手动变速器：图 8-18 至图 8-28、传动比公式、五条动力传递路线（pdf 156-161）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":156},{\"end_pdf_page\":167,\"id\":\"c08c\",\"label\":\"第八章第二节（续）输入轴/输出轴分解图（图8-30、8-31）、表 8-1 桑塔纳 2000 轿车变速器动力传动路线、（四）三轴式变速器的变速传动机构（CA1092 六档变速器，图8-32）、（五）同步器：锁环式惯性同步器的构造（图8-33、8-34）与工作原理（图8-35）；锁销式开头（页末截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":162},{\"end_pdf_page\":173,\"id\":\"c08d\",\"label\":\"第八章第二节（续）锁销式惯性同步器（EQ1092 四、五档，图8-36）+（六）变速器操纵机构：直接操纵式（CA1092，图8-37）、远距离操纵式（桑塔纳 2000，图8-38、8-39）、换档锁装置（自锁 图8-40、互锁 图8-41/8-42、倒档锁 图8-43）+（七）分动器：齿轮传动机构（行星齿轮式两输出轴，图8-44）与操纵机构\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":168},{\"end_pdf_page\":179,\"id\":\"c08e\",\"label\":\"第八章（七）分动器操纵机构收尾（图8-45）+ 第三节 自动传动装置：AT/MT/DCT/CVT/ECVT、电控液力自动变速器五大组成、液力变矩器与锁止控制、齿轮变速机构与特征方程、换档执行机构（表8-2）、液压与电子控制系统开头\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":174},{\"end_pdf_page\":185,\"id\":\"c08f\",\"label\":\"第八章 电控液力自动变速器：电液控制系统组成与控制过程、控制原理、档位介绍（P/R/N/D/3/2/L 与闭锁档）、三、双离合器自动变速器（迈腾 02E K1/K2 与动力换档）、四、电控机械无级自动变速器（奥迪 A6 01J 传动路线与链式关键部件）+ 第四节 万向传动装置：一、组成、功用及其应用\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":180}],\"source\":{\"drive_file_id\":\"17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"edition\":\"第2版\",\"isbn\":null,\"pdf_page_count\":300,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"dcb4645196ba230f157282899851b8c4a5d1de8d11bcbee7e1b67cac5df7c862\",\"title\":\"汽车构造（第2版）\"}}",
       "ontologyVersion": "automotive-books-kg-ontology-1.0",
       "reviewStatus": "GENERATED_REVIEW_PENDING",
       "schemaVersion": "1.0.0"
@@ -3969,6 +3969,306 @@
       "domain": "",
       "kind": "component",
       "label": "点火器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0801",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0801\",\"kind\":\"System\",\"label\":\"电液控制系统\"}",
+      "domain": "",
+      "kind": "System",
+      "label": "电液控制系统"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0802",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0802\",\"kind\":\"System\",\"label\":\"电控液力自动变速器电子控制系统\"}",
+      "domain": "",
+      "kind": "System",
+      "label": "电控液力自动变速器电子控制系统"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0803",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0803\",\"kind\":\"ECU\",\"label\":\"电子控制单元（ECU）\"}",
+      "domain": "",
+      "kind": "ECU",
+      "label": "电子控制单元（ECU）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0804",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0804\",\"kind\":\"System\",\"label\":\"液压控制系统\"}",
+      "domain": "",
+      "kind": "System",
+      "label": "液压控制系统"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0805",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0805\",\"kind\":\"Sensor\",\"label\":\"自动变速器传感器及控制开关\"}",
+      "domain": "",
+      "kind": "Sensor",
+      "label": "自动变速器传感器及控制开关"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0806",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0806\",\"kind\":\"Actuator\",\"label\":\"执行器\"}",
+      "domain": "",
+      "kind": "Actuator",
+      "label": "执行器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0807",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0807\",\"kind\":\"Component\",\"label\":\"换档执行机构\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "换档执行机构"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0808",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0808\",\"kind\":\"Actuator\",\"label\":\"换档电磁阀\"}",
+      "domain": "",
+      "kind": "Actuator",
+      "label": "换档电磁阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0809",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0809\",\"kind\":\"Actuator\",\"label\":\"油压电磁阀\"}",
+      "domain": "",
+      "kind": "Actuator",
+      "label": "油压电磁阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0810",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0810\",\"kind\":\"Component\",\"label\":\"自动变速器换档元件\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "自动变速器换档元件"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0811",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0811\",\"kind\":\"Component\",\"label\":\"换档操纵手柄\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "换档操纵手柄"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0812",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0812\",\"kind\":\"Component\",\"label\":\"空档起动开关\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "空档起动开关"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0813",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0813\",\"kind\":\"System\",\"label\":\"双离合器式自动变速器（DCT/DSG）\"}",
+      "domain": "",
+      "kind": "System",
+      "label": "双离合器式自动变速器（DCT/DSG）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0814",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "大众迈腾轿车",
+      "canonicalJson": "{\"applicability\":\"大众迈腾轿车\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0814\",\"kind\":\"System\",\"label\":\"六档02E DSG变速器\"}",
+      "domain": "",
+      "kind": "System",
+      "label": "六档02E DSG变速器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0815",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "大众迈腾轿车 02E DSG",
+      "canonicalJson": "{\"applicability\":\"大众迈腾轿车 02E DSG\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0815\",\"kind\":\"Component\",\"label\":\"离合器K1\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "离合器K1"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0816",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "大众迈腾轿车 02E DSG",
+      "canonicalJson": "{\"applicability\":\"大众迈腾轿车 02E DSG\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0816\",\"kind\":\"Component\",\"label\":\"离合器K2\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "离合器K2"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0817",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "一汽大众奥迪A6轿车",
+      "canonicalJson": "{\"applicability\":\"一汽大众奥迪A6轿车\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0817\",\"kind\":\"System\",\"label\":\"01J电控机械无级变速器\"}",
+      "domain": "",
+      "kind": "System",
+      "label": "01J电控机械无级变速器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0818",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "01J电控机械无级变速器",
+      "canonicalJson": "{\"applicability\":\"01J电控机械无级变速器\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0818\",\"kind\":\"Component\",\"label\":\"传动链\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "传动链"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0819",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "01J电控机械无级变速器",
+      "canonicalJson": "{\"applicability\":\"01J电控机械无级变速器\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0819\",\"kind\":\"Component\",\"label\":\"主链轮装置（链轮装置1）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "主链轮装置（链轮装置1）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0820",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "01J电控机械无级变速器",
+      "canonicalJson": "{\"applicability\":\"01J电控机械无级变速器\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0820\",\"kind\":\"Component\",\"label\":\"副链轮装置（链轮装置2）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "副链轮装置（链轮装置2）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0821",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "01J电控机械无级变速器",
+      "canonicalJson": "{\"applicability\":\"01J电控机械无级变速器\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0821\",\"kind\":\"Component\",\"label\":\"行星齿轮机构（01J）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "行星齿轮机构（01J）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0822",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0822\",\"kind\":\"Component\",\"label\":\"主减速器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "主减速器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0823",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0823\",\"kind\":\"Component\",\"label\":\"差速器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "差速器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0824",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "01J电控机械无级变速器",
+      "canonicalJson": "{\"applicability\":\"01J电控机械无级变速器\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0824\",\"kind\":\"Component\",\"label\":\"飞轮减振装置\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "飞轮减振装置"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0825",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0825\",\"kind\":\"System\",\"label\":\"万向传动装置\"}",
+      "domain": "",
+      "kind": "System",
+      "label": "万向传动装置"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0826",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0826\",\"kind\":\"Component\",\"label\":\"万向节\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "万向节"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0827",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0827\",\"kind\":\"Component\",\"label\":\"传动轴\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "传动轴"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0828",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0828\",\"kind\":\"Component\",\"label\":\"中间支承\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "中间支承"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0829",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0829\",\"kind\":\"Component\",\"label\":\"驱动轮\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "驱动轮"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0830",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0830\",\"kind\":\"Component\",\"label\":\"停车锁止机构\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "停车锁止机构"
     },
     {
       "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k09",
@@ -28817,6 +29117,939 @@
       "value": "在电控自动变速器中，电子控制系统与液压控制系统两者配合使用。"
     },
     {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0001",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p180:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0001\",\"object_id\":null,\"predicate\":\"is_composed_of\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"电控液力自动变速器中，液压控制系统与电子控制系统配合使用，二者合称为电液控制系统。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0801\",\"unknowns\":\"\",\"value\":\"液压控制系统与电子控制系统\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p180:e1"
+      ],
+      "measurement": null,
+      "predicate": "is_composed_of",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "电控液力自动变速器中，液压控制系统与电子控制系统配合使用，二者合称为电液控制系统。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0801",
+      "unknowns": "",
+      "value": "液压控制系统与电子控制系统"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0002",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p180:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0002\",\"object_id\":null,\"predicate\":\"has_component\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"电子控制系统主要由电子控制单元、各类传感器和执行器等部分组成。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0802\",\"unknowns\":\"\",\"value\":\"电子控制单元、各类传感器及执行器\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p180:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_component",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "电子控制系统主要由电子控制单元、各类传感器和执行器等部分组成。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0802",
+      "unknowns": "",
+      "value": "电子控制单元、各类传感器及执行器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0003",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p180:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0003\",\"object_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0807\",\"predicate\":\"controls\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"电子控制系统中的传感器和各种控制开关把发动机工况、车速等信号传给电子控制单元，电子控制单元据此向执行器发出指令，执行器与液压系统按一定规律控制换档执行机构工作，使电控自动变速器实现自动换档。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0802\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p180:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0807",
+      "predicate": "controls",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "电子控制系统中的传感器和各种控制开关把发动机工况、车速等信号传给电子控制单元，电子控制单元据此向执行器发出指令，执行器与液压系统按一定规律控制换档执行机构工作，使电控自动变速器实现自动换档。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0802",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0004",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p181:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0004\",\"object_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0805\",\"predicate\":\"receives_signal_from\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"电控液力自动变速器一边用传感器和开关监视汽车与发动机的运行状态，一边接收驾驶人的指令；它把发动机转速、节气门开度、车速、冷却液温度以及变速器油温等参数转换成电信号，送给电控单元（ECU）。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0803\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p181:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0805",
+      "predicate": "receives_signal_from",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "电控液力自动变速器一边用传感器和开关监视汽车与发动机的运行状态，一边接收驾驶人的指令；它把发动机转速、节气门开度、车速、冷却液温度以及变速器油温等参数转换成电信号，送给电控单元（ECU）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0803",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0005",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p181:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0005\",\"object_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0808\",\"predicate\":\"controls\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"ECU依据输入的各信号，按预先设定的换档规律，向换档电磁阀和油压电磁阀等输出电子控制信号。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0803\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p181:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0808",
+      "predicate": "controls",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "ECU依据输入的各信号，按预先设定的换档规律，向换档电磁阀和油压电磁阀等输出电子控制信号。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0803",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0006",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p181:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0006\",\"object_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0807\",\"predicate\":\"actuates\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"ECU 的信号经换档电磁阀和油压电磁阀转成液压控制信号，阀板上的各个控制阀再据此驱动换档执行机构，完成自动换档。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0808\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p181:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0807",
+      "predicate": "actuates",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "ECU 的信号经换档电磁阀和油压电磁阀转成液压控制信号，阀板上的各个控制阀再据此驱动换档执行机构，完成自动换档。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0808",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0007",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p181:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0007\",\"object_id\":null,\"predicate\":\"has_type\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"自动变速器换档元件分按钮式和拉杆式两种类型，驾驶人通过其进行档位选择；按钮式一般装在仪表板上，拉杆式就是换档操纵手柄，其安装位置可选在转向柱上，也可选在驾驶室地板上。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0810\",\"unknowns\":\"\",\"value\":\"按钮式、拉杆式\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p181:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_type",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "自动变速器换档元件分按钮式和拉杆式两种类型，驾驶人通过其进行档位选择；按钮式一般装在仪表板上，拉杆式就是换档操纵手柄，其安装位置可选在转向柱上，也可选在驾驶室地板上。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0810",
+      "unknowns": "",
+      "value": "按钮式、拉杆式"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0008",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0008\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"自动变速器的换档操纵手柄通常设有4～7个位置，不同车系的档位数量与排列各不相同。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0811\",\"unknowns\":\"\",\"value\":\"4～7个位置\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "自动变速器的换档操纵手柄通常设有4～7个位置，不同车系的档位数量与排列各不相同。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0811",
+      "unknowns": "",
+      "value": "4～7个位置"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0009",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 本田车系\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0009\",\"object_id\":null,\"predicate\":\"has_position\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"本田车系的换档操纵手柄有7个位置，分别为P、R、N、D4、D3、2、1。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0811\",\"unknowns\":\"\",\"value\":\"本田车系：P、R、N、D4、D3、2、1（共7个位置）\"}",
+      "conditions": [
+        "适用对象: 本田车系"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_position",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "本田车系的换档操纵手柄有7个位置，分别为P、R、N、D4、D3、2、1。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0811",
+      "unknowns": "",
+      "value": "本田车系：P、R、N、D4、D3、2、1（共7个位置）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0010",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 丰田车系\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0010\",\"object_id\":null,\"predicate\":\"has_position\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"丰田车系的换档操纵手柄位置为P、R、N、D、2、L。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0811\",\"unknowns\":\"\",\"value\":\"丰田车系：P、R、N、D、2、L\"}",
+      "conditions": [
+        "适用对象: 丰田车系"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_position",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "丰田车系的换档操纵手柄位置为P、R、N、D、2、L。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0811",
+      "unknowns": "",
+      "value": "丰田车系：P、R、N、D、2、L"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0011",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 日产车系\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0011\",\"object_id\":null,\"predicate\":\"has_position\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"日产车系的换档操纵手柄位置为P、R、N、D、2、1。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0811\",\"unknowns\":\"\",\"value\":\"日产车系：P、R、N、D、2、1\"}",
+      "conditions": [
+        "适用对象: 日产车系"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_position",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "日产车系的换档操纵手柄位置为P、R、N、D、2、1。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0811",
+      "unknowns": "",
+      "value": "日产车系：P、R、N、D、2、1"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0012",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 欧美部分车系\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0012\",\"object_id\":null,\"predicate\":\"has_position\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"欧美部分车系的换档手柄排列有 P、R、N、D、S、L，也有 P、R、N、D、3、2、1 等形式。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0811\",\"unknowns\":\"\",\"value\":\"欧美部分车系的换档手柄排列有 P、R、N、D、S、L，也有 P、R、N、D、3、2、1 等形式。\"}",
+      "conditions": [
+        "适用对象: 欧美部分车系"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_position",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "欧美部分车系的换档手柄排列有 P、R、N、D、S、L，也有 P、R、N、D、3、2、1 等形式。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0811",
+      "unknowns": "",
+      "value": "欧美部分车系的换档手柄排列有 P、R、N、D、S、L，也有 P、R、N、D、3、2、1 等形式。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0013",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0013\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"P位为停车档，手柄挂入P位后，停车锁止机构会把变速器输出轴锁住。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0811\",\"unknowns\":\"\",\"value\":\"P位（停车档）：停车锁止机构锁止变速器输出轴\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "P位为停车档，手柄挂入P位后，停车锁止机构会把变速器输出轴锁住。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0811",
+      "unknowns": "",
+      "value": "P位（停车档）：停车锁止机构锁止变速器输出轴"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0014",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0014\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"R位为倒档，操纵杆置于此位时液压系统的倒档油路被接通，驱动轮反转，实现倒档行驶。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0811\",\"unknowns\":\"\",\"value\":\"R位（倒档）：接通倒档油路，驱动轮反转\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "R位为倒档，操纵杆置于此位时液压系统的倒档油路被接通，驱动轮反转，实现倒档行驶。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0811",
+      "unknowns": "",
+      "value": "R位（倒档）：接通倒档油路，驱动轮反转"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0015",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0015\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"N位为空档，此时行星齿轮系统空转，不能输出动力。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0811\",\"unknowns\":\"\",\"value\":\"N位（空档）：行星齿轮系统空转，不能输出动力\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "N位为空档，此时行星齿轮系统空转，不能输出动力。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0811",
+      "unknowns": "",
+      "value": "N位（空档）：行星齿轮系统空转，不能输出动力"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0016",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"换\",\"档\",\"操\",\"纵\",\"手\",\"柄\",\"位\",\"于\",\"P\",\"位\",\"或\",\"N\",\"位\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0016\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"发动机只有在换档操纵手柄位于P位或N位时汽车才能起动，此功能靠空档起动开关实现。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0812\",\"unknowns\":\"\",\"value\":\"使发动机仅在手柄位于P位或N位时才能起动\"}",
+      "conditions": [
+        "换",
+        "档",
+        "操",
+        "纵",
+        "手",
+        "柄",
+        "位",
+        "于",
+        "P",
+        "位",
+        "或",
+        "N",
+        "位",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "发动机只有在换档操纵手柄位于P位或N位时汽车才能起动，此功能靠空档起动开关实现。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0812",
+      "unknowns": "",
+      "value": "使发动机仅在手柄位于P位或N位时才能起动"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0017",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0017\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"D（D4）位为前进档：手柄处在该位置时，液压系统的控制装置依据节气门开度信号与车速信号自动接合相应的前进档油路，使行星齿轮系统在执行机构作用下获得对应传动比；随行驶条件改变，前进档范围内会自动升档或降档，从而实现自动变速。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0811\",\"unknowns\":\"\",\"value\":\"D（D4）位（前进档）：按节气门开度与车速信号自动接通前进档油路并自动升降档\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "D（D4）位为前进档：手柄处在该位置时，液压系统的控制装置依据节气门开度信号与车速信号自动接合相应的前进档油路，使行星齿轮系统在执行机构作用下获得对应传动比；随行驶条件改变，前进档范围内会自动升档或降档，从而实现自动变速。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0811",
+      "unknowns": "",
+      "value": "D（D4）位（前进档）：按节气门开度与车速信号自动接通前进档油路并自动升降档"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0018",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0018\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"3（D3）位为高速发动机制动档：手柄位于该位时，液压控制系统仅接通前进档里一、二、三档的油路，自动变速器便只在这三个档位之间自动换档，升不到四档，汽车因此获得发动机制动效果。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0811\",\"unknowns\":\"\",\"value\":\"3（D3）位（高速发动机制动档）：仅限一、二、三档间自动换档，无法升入四档\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "3（D3）位为高速发动机制动档：手柄位于该位时，液压控制系统仅接通前进档里一、二、三档的油路，自动变速器便只在这三个档位之间自动换档，升不到四档，汽车因此获得发动机制动效果。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0811",
+      "unknowns": "",
+      "value": "3（D3）位（高速发动机制动档）：仅限一、二、三档间自动换档，无法升入四档"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0019",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0019\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"2（S）位是中速的发动机制动档。手柄放在这里时，液压系统只接通前进档中的一档和二档油路，变速器也就在这两档之间自行切换，不能再往上升，于是车子可以利用发动机来制动。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0811\",\"unknowns\":\"\",\"value\":\"2（S）位（中速发动机制动档）：仅限一、二档间自动换档\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "2（S）位是中速的发动机制动档。手柄放在这里时，液压系统只接通前进档中的一档和二档油路，变速器也就在这两档之间自行切换，不能再往上升，于是车子可以利用发动机来制动。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0811",
+      "unknowns": "",
+      "value": "2（S）位（中速发动机制动档）：仅限一、二档间自动换档"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0020",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0020\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"L位（也称1位）为低速发动机制动档：挂入该位后发动机被锁止在前进档一档，车辆只能以这个档位行驶而升不到高档，发动机制动效果更强；此档位多用于山区行驶、上坡加速或下坡时有效稳定车速等特殊行驶情况，可避免频繁换档、提高使用寿命。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0811\",\"unknowns\":\"\",\"value\":\"L位（也称1位，低速发动机制动档）：锁定在前进档一档\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "L位（也称1位）为低速发动机制动档：挂入该位后发动机被锁止在前进档一档，车辆只能以这个档位行驶而升不到高档，发动机制动效果更强；此档位多用于山区行驶、上坡加速或下坡时有效稳定车速等特殊行驶情况，可避免频繁换档、提高使用寿命。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0811",
+      "unknowns": "",
+      "value": "L位（也称1位，低速发动机制动档）：锁定在前进档一档"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0021",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0021\",\"object_id\":null,\"predicate\":\"has_alias\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"「2」位和「L」位又称为闭锁档；另外有些车型的「3」「2」「1」或「S」位也为闭锁档。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0811\",\"unknowns\":\"\",\"value\":\"「2」位和「L」位又称闭锁档\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_alias",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "「2」位和「L」位又称为闭锁档；另外有些车型的「3」「2」「1」或「S」位也为闭锁档。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0811",
+      "unknowns": "",
+      "value": "「2」位和「L」位又称闭锁档"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0022",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e2\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0022\",\"object_id\":null,\"predicate\":\"has_alias\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"双离合器式自动变速器也叫DSG，即直接换档变速器；其英文名称为Dual Clutch Transmission，缩写DCT。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0813\",\"unknowns\":\"\",\"value\":\"DSG（直接换档变速器）\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_alias",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "双离合器式自动变速器也叫DSG，即直接换档变速器；其英文名称为Dual Clutch Transmission，缩写DCT。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0813",
+      "unknowns": "",
+      "value": "DSG（直接换档变速器）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0023",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e2\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0023\",\"object_id\":null,\"predicate\":\"working_principle\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"双离合器式自动变速器在手动变速器基础上发展而来：把变速器各档位按奇数与偶数分成两组布置，各接一只离合器，换档时通过切换这两只离合器的工作状态来完成换档动作。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0813\",\"unknowns\":\"\",\"value\":\"奇、偶数档位分开布置并分别连接两个离合器，切换两离合器工作状态完成换档\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e2"
+      ],
+      "measurement": null,
+      "predicate": "working_principle",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "双离合器式自动变速器在手动变速器基础上发展而来：把变速器各档位按奇数与偶数分成两组布置，各接一只离合器，换档时通过切换这两只离合器的工作状态来完成换档动作。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0813",
+      "unknowns": "",
+      "value": "奇、偶数档位分开布置并分别连接两个离合器，切换两离合器工作状态完成换档"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0024",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 大众迈腾轿车 六档02E DSG\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e2\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0024\",\"object_id\":null,\"predicate\":\"has_component\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"大众迈腾的六档 02E DSG 变速器，核心部分包括 K1、K2 两个湿式离合器，以及与它们分别相连的齿轮组：奇数档齿轮组接一边，偶数档齿轮组接另一边。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0814\",\"unknowns\":\"\",\"value\":\"K1、K2两个湿式离合器及按奇、偶数档位分别与两离合器连接的变速器齿轮组\"}",
+      "conditions": [
+        "适用对象: 大众迈腾轿车 六档02E DSG"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_component",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "大众迈腾的六档 02E DSG 变速器，核心部分包括 K1、K2 两个湿式离合器，以及与它们分别相连的齿轮组：奇数档齿轮组接一边，偶数档齿轮组接另一边。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0814",
+      "unknowns": "",
+      "value": "K1、K2两个湿式离合器及按奇、偶数档位分别与两离合器连接的变速器齿轮组"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0025",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 大众迈腾轿车 六档02E DSG\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e2\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0025\",\"object_id\":null,\"predicate\":\"is_connected_to\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"在02E DSG变速器中，一、三、五档和R档与离合器K1连接在一起。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0815\",\"unknowns\":\"\",\"value\":\"一、三、五档及R档\"}",
+      "conditions": [
+        "适用对象: 大众迈腾轿车 六档02E DSG"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e2"
+      ],
+      "measurement": null,
+      "predicate": "is_connected_to",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "在02E DSG变速器中，一、三、五档和R档与离合器K1连接在一起。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0815",
+      "unknowns": "",
+      "value": "一、三、五档及R档"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0026",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 大众迈腾轿车 六档02E DSG\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e2\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0026\",\"object_id\":null,\"predicate\":\"is_connected_to\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"在02E DSG变速器中，二、四、六档连接在离合器K2上。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0816\",\"unknowns\":\"\",\"value\":\"二、四、六档\"}",
+      "conditions": [
+        "适用对象: 大众迈腾轿车 六档02E DSG"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e2"
+      ],
+      "measurement": null,
+      "predicate": "is_connected_to",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "在02E DSG变速器中，二、四、六档连接在离合器K2上。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0816",
+      "unknowns": "",
+      "value": "二、四、六档"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0027",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 大众迈腾轿车 六档02E DSG\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e2\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0027\",\"object_id\":null,\"predicate\":\"shift_process\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"车辆以某一档位运行时，下一个即将投入运行的档位可始终处于啮合状态；到达该档位的换档点时，只需将正接合的离合器分离、将原分离的离合器接合，即切换两个离合器的工作状态，便可完成换档。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0813\",\"unknowns\":\"\",\"value\":\"下一档位保持啮合，换档点切换两离合器工作状态\"}",
+      "conditions": [
+        "适用对象: 大众迈腾轿车 六档02E DSG"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e2"
+      ],
+      "measurement": null,
+      "predicate": "shift_process",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "车辆以某一档位运行时，下一个即将投入运行的档位可始终处于啮合状态；到达该档位的换档点时，只需将正接合的离合器分离、将原分离的离合器接合，即切换两个离合器的工作状态，便可完成换档。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0813",
+      "unknowns": "",
+      "value": "下一档位保持啮合，换档点切换两离合器工作状态"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0028",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p183:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0028\",\"object_id\":null,\"predicate\":\"achieves\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"两个离合器交替工作时，发动机动力只是短暂减弱，并不需要彻底中断，所以 DCT 能实现动力换档；整个换档过程与 AT 基本相似。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0813\",\"unknowns\":\"\",\"value\":\"动力换档\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p183:e1"
+      ],
+      "measurement": null,
+      "predicate": "achieves",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "两个离合器交替工作时，发动机动力只是短暂减弱，并不需要彻底中断，所以 DCT 能实现动力换档；整个换档过程与 AT 基本相似。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0813",
+      "unknowns": "",
+      "value": "动力换档"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0029",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 一汽大众奥迪A6轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p183:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0029\",\"object_id\":null,\"predicate\":\"applied_in\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"一汽大众生产的奥迪A6轿车上装有代号01J的电控机械无级变速器，该变速器采用带/链传动。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0817\",\"unknowns\":\"\",\"value\":\"一汽大众奥迪A6轿车；采用带/链传动\"}",
+      "conditions": [
+        "适用对象: 一汽大众奥迪A6轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p183:e1"
+      ],
+      "measurement": null,
+      "predicate": "applied_in",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "一汽大众生产的奥迪A6轿车上装有代号01J的电控机械无级变速器，该变速器采用带/链传动。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0817",
+      "unknowns": "",
+      "value": "一汽大众奥迪A6轿车；采用带/链传动"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0030",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 一汽大众奥迪A6轿车 01J\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p183:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0030\",\"object_id\":null,\"predicate\":\"has_advantage\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"与电控液力自动变速器相比，电控机械无级变速器的传动效率更高，发动机的动力能更充分地利用起来，整车燃油经济性也更好；按书中的说法，它可以让发动机始终处于经济工况。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0817\",\"unknowns\":\"\",\"value\":\"传动效率高，提高燃油经济性，可使发动机始终在经济工况运行\"}",
+      "conditions": [
+        "适用对象: 一汽大众奥迪A6轿车 01J"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p183:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_advantage",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "与电控液力自动变速器相比，电控机械无级变速器的传动效率更高，发动机的动力能更充分地利用起来，整车燃油经济性也更好；按书中的说法，它可以让发动机始终处于经济工况。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0817",
+      "unknowns": "",
+      "value": "传动效率高，提高燃油经济性，可使发动机始终在经济工况运行"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0031",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 一汽大众奥迪A6轿车 01J\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p183:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0031\",\"object_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0829\",\"predicate\":\"transmits_power_to\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"01J变速器中，发动机动力通过飞轮减振装置或双质量飞轮传给变速器输入轴，输入轴动力经行星齿轮机构、一对辅助变速齿轮传动组传到传动链轮机构，由传动链轮无级变速后，再经主减速器和差速器传到驱动轮。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0817\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 一汽大众奥迪A6轿车 01J"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p183:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0829",
+      "predicate": "transmits_power_to",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "01J变速器中，发动机动力通过飞轮减振装置或双质量飞轮传给变速器输入轴，输入轴动力经行星齿轮机构、一对辅助变速齿轮传动组传到传动链轮机构，由传动链轮无级变速后，再经主减速器和差速器传到驱动轮。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0817",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0032",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 一汽大众奥迪A6轿车 01J\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p184:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0032\",\"object_id\":null,\"predicate\":\"has_key_component\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"01J 电控机械无级变速器的关键部分，是一套靠传动链工作的无级变速机构；它的变速比可以在最小值和最大值之间连续改变。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0817\",\"unknowns\":\"\",\"value\":\"由传动链实现的无级变速器，变速比可在最小与最大之间无级调节\"}",
+      "conditions": [
+        "适用对象: 一汽大众奥迪A6轿车 01J"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p184:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_key_component",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "01J 电控机械无级变速器的关键部分，是一套靠传动链工作的无级变速机构；它的变速比可以在最小值和最大值之间连续改变。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0817",
+      "unknowns": "",
+      "value": "由传动链实现的无级变速器，变速比可在最小与最大之间无级调节"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0033",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 一汽大众奥迪A6轿车 01J\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p184:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0033\",\"object_id\":null,\"predicate\":\"is_composed_of\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"该无级变速器由两只带锥面盘体的链轮装置——主链轮装置（即链轮装置1）与副链轮装置（即链轮装置2）——再加上在它们锥形轮之间V形槽里运转的专用传动链构成；其中传动链承担动力传动。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0818\",\"unknowns\":\"\",\"value\":\"主链轮装置（链轮装置1）、副链轮装置（链轮装置2）及V形槽内专用传动链\"}",
+      "conditions": [
+        "适用对象: 一汽大众奥迪A6轿车 01J"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p184:e1"
+      ],
+      "measurement": null,
+      "predicate": "is_composed_of",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "该无级变速器由两只带锥面盘体的链轮装置——主链轮装置（即链轮装置1）与副链轮装置（即链轮装置2）——再加上在它们锥形轮之间V形槽里运转的专用传动链构成；其中传动链承担动力传动。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0818",
+      "unknowns": "",
+      "value": "主链轮装置（链轮装置1）、副链轮装置（链轮装置2）及V形槽内专用传动链"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0034",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 一汽大众奥迪A6轿车 01J\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p184:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0034\",\"object_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0822\",\"predicate\":\"transmits_power_to\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"链轮装置1由发动机经辅助减速齿轮来驱动，发动机转矩再经传动链传至链轮装置2，随后传给主减速器。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0819\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 一汽大众奥迪A6轿车 01J"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p184:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0822",
+      "predicate": "transmits_power_to",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "链轮装置1由发动机经辅助减速齿轮来驱动，发动机转矩再经传动链传至链轮装置2，随后传给主减速器。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0819",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0035",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 一汽大众奥迪A6轿车 01J\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p184:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0035\",\"object_id\":null,\"predicate\":\"adjusts\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"每个链轮装置中的一个链轮可沿轴向移动，以调整传动链的跨度尺寸、改变传动比；两组链轮装置必须同时进行调整，保证传动链始终处于张紧状态并具有足够的盘间接触压力。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0819\",\"unknowns\":\"\",\"value\":\"一个链轮沿轴向移动，调整传动链跨度尺寸以改变传动比\"}",
+      "conditions": [
+        "适用对象: 一汽大众奥迪A6轿车 01J"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p184:e1"
+      ],
+      "measurement": null,
+      "predicate": "adjusts",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "每个链轮装置中的一个链轮可沿轴向移动，以调整传动链的跨度尺寸、改变传动比；两组链轮装置必须同时进行调整，保证传动链始终处于张紧状态并具有足够的盘间接触压力。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0819",
+      "unknowns": "",
+      "value": "一个链轮沿轴向移动，调整传动链跨度尺寸以改变传动比"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0036",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 一汽大众奥迪A6轿车 01J\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p184:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0036\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"01J的行星齿轮传动机构采用一个双行星排，其主要作用是实现前进档和倒档的转换，不改变传动比。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0821\",\"unknowns\":\"\",\"value\":\"采用双行星排，实现前进档与倒档转换，不改变传动比\"}",
+      "conditions": [
+        "适用对象: 一汽大众奥迪A6轿车 01J"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p184:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "01J的行星齿轮传动机构采用一个双行星排，其主要作用是实现前进档和倒档的转换，不改变传动比。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0821",
+      "unknowns": "",
+      "value": "采用双行星排，实现前进档与倒档转换，不改变传动比"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0037",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 一汽大众奥迪A6轿车 01J\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p184:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0037\",\"object_id\":null,\"predicate\":\"has_layout\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"01J变速器的电子液压控制单元和变速器控制单元集成为一体，布置在变速器壳体内。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0817\",\"unknowns\":\"\",\"value\":\"电子液压控制单元与变速器控制单元集成为一体，位于变速器壳体内\"}",
+      "conditions": [
+        "适用对象: 一汽大众奥迪A6轿车 01J"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p184:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_layout",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "01J变速器的电子液压控制单元和变速器控制单元集成为一体，布置在变速器壳体内。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0817",
+      "unknowns": "",
+      "value": "电子液压控制单元与变速器控制单元集成为一体，位于变速器壳体内"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0038",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p185:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0038\",\"object_id\":null,\"predicate\":\"is_composed_of\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"万向传动装置通常由万向节与传动轴构成，部分场合还需加装中间支承。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0825\",\"unknowns\":\"\",\"value\":\"万向节、传动轴，有时加装中间支承\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p185:e1"
+      ],
+      "measurement": null,
+      "predicate": "is_composed_of",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "万向传动装置通常由万向节与传动轴构成，部分场合还需加装中间支承。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0825",
+      "unknowns": "",
+      "value": "万向节、传动轴，有时加装中间支承"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0039",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p185:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0039\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"万向传动装置的功用是实现变角度的动力传递。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0825\",\"unknowns\":\"\",\"value\":\"实现变角度的动力传递\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p185:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "万向传动装置的功用是实现变角度的动力传递。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0825",
+      "unknowns": "",
+      "value": "实现变角度的动力传递"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0040",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p185:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0040\",\"object_id\":null,\"predicate\":\"applied_in\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"万向传动装置在汽车上的应用包括：变速器与驱动桥之间、变速器与分动器之间、转向驱动桥上，以及汽车的转向操纵机构中。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0825\",\"unknowns\":\"\",\"value\":\"变速器与驱动桥之间；变速器与分动器之间；转向驱动桥上；转向操纵机构中\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p185:e1"
+      ],
+      "measurement": null,
+      "predicate": "applied_in",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "万向传动装置在汽车上的应用包括：变速器与驱动桥之间、变速器与分动器之间、转向驱动桥上，以及汽车的转向操纵机构中。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0825",
+      "unknowns": "",
+      "value": "变速器与驱动桥之间；变速器与分动器之间；转向驱动桥上；转向操纵机构中"
+    },
+    {
       "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p128:e1",
       "@type": "auto:Evidence",
       "assetId": null,
@@ -32729,6 +33962,111 @@
       "pdfPageIndex": 179,
       "printedPageLabel": "173",
       "sectionId": "c08e",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p180:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c08f-180-b03",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c08f-180-b03\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p180:e1\",\"locator\":\"MD page:180 + PDF 文本层（reader 无图像输入）\",\"observation_summary\":\"正文说明液压控制系统与电子控制系统合称电液控制系统，电子控制系统由电子控制单元、传感器、执行器组成，并给出传感器—ECU—执行器—液压系统—换档执行机构的自动换档控制过程\",\"pdf_page_index\":180,\"printed_page_label\":\"174\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c08f\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:180 + PDF 文本层（reader 无图像输入）",
+      "observationSummary": "正文说明液压控制系统与电子控制系统合称电液控制系统，电子控制系统由电子控制单元、传感器、执行器组成，并给出传感器—ECU—执行器—液压系统—换档执行机构的自动换档控制过程",
+      "pdfPageIndex": 180,
+      "printedPageLabel": "174",
+      "sectionId": "c08f",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p181:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c08f-181-b02",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c08f-181-b02\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p181:e1\",\"locator\":\"MD page:181 + PDF 文本层（reader 无图像输入）\",\"observation_summary\":\"正文给出电控液力自动变速器控制原理：传感器/开关采集发动机转速、节气门开度、车速、冷却液温度、液压油温等参数转电信号送ECU，ECU按换档规律控制换档电磁阀与油压电磁阀，再转液压信号操纵换档执行机构；并说明换档元件分按钮式与拉杆式及其布置位置\",\"pdf_page_index\":181,\"printed_page_label\":\"175\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c08f\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:181 + PDF 文本层（reader 无图像输入）",
+      "observationSummary": "正文给出电控液力自动变速器控制原理：传感器/开关采集发动机转速、节气门开度、车速、冷却液温度、液压油温等参数转电信号送ECU，ECU按换档规律控制换档电磁阀与油压电磁阀，再转液压信号操纵换档执行机构；并说明换档元件分按钮式与拉杆式及其布置位置",
+      "pdfPageIndex": 181,
+      "printedPageLabel": "175",
+      "sectionId": "c08f",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c08f-182-b02",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c08f-182-b02\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1\",\"locator\":\"MD page:182 + PDF 文本层（reader 无图像输入）\",\"observation_summary\":\"正文列出换档操纵手柄通常4～7个位置及本田、丰田、日产、欧美车系的位置排列，并逐一说明P、R、N、D(D4)、3(D3)、2(S)、L(1）各档功能与空档起动开关作用、闭锁档称谓\",\"pdf_page_index\":182,\"printed_page_label\":\"176\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c08f\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:182 + PDF 文本层（reader 无图像输入）",
+      "observationSummary": "正文列出换档操纵手柄通常4～7个位置及本田、丰田、日产、欧美车系的位置排列，并逐一说明P、R、N、D(D4)、3(D3)、2(S)、L(1）各档功能与空档起动开关作用、闭锁档称谓",
+      "pdfPageIndex": 182,
+      "printedPageLabel": "176",
+      "sectionId": "c08f",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c08f-182-b04",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c08f-182-b04\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e2\",\"locator\":\"MD page:182 + PDF 文本层（reader 无图像输入）\",\"observation_summary\":\"正文介绍双离合器式自动变速器（DCT/DSG）的定义、基于手动变速器按奇偶档分接两离合器的工作原理，以及大众迈腾六档02E DSG的K1/K2湿式离合器档位分配与换档切换过程\",\"pdf_page_index\":182,\"printed_page_label\":\"176\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c08f\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:182 + PDF 文本层（reader 无图像输入）",
+      "observationSummary": "正文介绍双离合器式自动变速器（DCT/DSG）的定义、基于手动变速器按奇偶档分接两离合器的工作原理，以及大众迈腾六档02E DSG的K1/K2湿式离合器档位分配与换档切换过程",
+      "pdfPageIndex": 182,
+      "printedPageLabel": "176",
+      "sectionId": "c08f",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p183:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c08f-183-b02",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c08f-183-b02\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p183:e1\",\"locator\":\"MD page:183 + PDF 文本层（reader 无图像输入）\",\"observation_summary\":\"正文给出DCT动力换档结论（切换中动力只减弱不切断），并介绍01J电控机械无级变速器：奥迪A6装备、带/链传动、传动效率与经济性优点，以及发动机动力经飞轮减振装置、行星齿轮机构、辅助变速齿轮、传动链轮、主减速器与差速器到驱动轮的传递路线\",\"pdf_page_index\":183,\"printed_page_label\":\"177\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c08f\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:183 + PDF 文本层（reader 无图像输入）",
+      "observationSummary": "正文给出DCT动力换档结论（切换中动力只减弱不切断），并介绍01J电控机械无级变速器：奥迪A6装备、带/链传动、传动效率与经济性优点，以及发动机动力经飞轮减振装置、行星齿轮机构、辅助变速齿轮、传动链轮、主减速器与差速器到驱动轮的传递路线",
+      "pdfPageIndex": 183,
+      "printedPageLabel": "177",
+      "sectionId": "c08f",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p184:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c08f-184-b02",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c08f-184-b02\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p184:e1\",\"locator\":\"MD page:184 + PDF 文本层（reader 无图像输入）\",\"observation_summary\":\"正文说明01J关键部件为传动链式无级变速器，由主/副链轮装置与V形槽内专用传动链组成，链轮装置1经辅助减速齿轮由发动机驱动、转矩经链条传到链轮装置2再至主减速器；链轮轴向移动调整传动比且两组须同时调整；行星排为双行星排仅切换前进/倒档；两控制单元集成于变速器壳体内\",\"pdf_page_index\":184,\"printed_page_label\":\"178\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c08f\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:184 + PDF 文本层（reader 无图像输入）",
+      "observationSummary": "正文说明01J关键部件为传动链式无级变速器，由主/副链轮装置与V形槽内专用传动链组成，链轮装置1经辅助减速齿轮由发动机驱动、转矩经链条传到链轮装置2再至主减速器；链轮轴向移动调整传动比且两组须同时调整；行星排为双行星排仅切换前进/倒档；两控制单元集成于变速器壳体内",
+      "pdfPageIndex": 184,
+      "printedPageLabel": "178",
+      "sectionId": "c08f",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p185:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c08f-185-b03",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c08f-185-b03\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p185:e1\",\"locator\":\"MD page:185 + PDF 文本层（reader 无图像输入）\",\"observation_summary\":\"正文说明万向传动装置由万向节和传动轴组成、有时加中间支承，功用是实现变角度动力传递，并列出四处应用部位（变速器与驱动桥间、变速器与分动器间、转向驱动桥上、转向操纵机构中）\",\"pdf_page_index\":185,\"printed_page_label\":\"179\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c08f\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:185 + PDF 文本层（reader 无图像输入）",
+      "observationSummary": "正文说明万向传动装置由万向节和传动轴组成、有时加中间支承，功用是实现变角度动力传递，并列出四处应用部位（变速器与驱动桥间、变速器与分动器间、转向驱动桥上、转向操纵机构中）",
+      "pdfPageIndex": 185,
+      "printedPageLabel": "179",
+      "sectionId": "c08f",
       "sourceKind": "BOOK_BODY_DIRECT"
     },
     {
@@ -37770,6 +39108,66 @@
       "predicate": "fixes",
       "status": null,
       "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0716"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0517",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0003\",\"from_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0802\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0517\",\"predicate\":\"controls\",\"to_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0807\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0003",
+      "from": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0802",
+      "predicate": "controls",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0807"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0518",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0004\",\"from_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0803\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0518\",\"predicate\":\"receives_signal_from\",\"to_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0805\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0004",
+      "from": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0803",
+      "predicate": "receives_signal_from",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0805"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0519",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0005\",\"from_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0803\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0519\",\"predicate\":\"controls\",\"to_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0808\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0005",
+      "from": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0803",
+      "predicate": "controls",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0808"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0520",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0006\",\"from_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0808\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0520\",\"predicate\":\"actuates\",\"to_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0807\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0006",
+      "from": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0808",
+      "predicate": "actuates",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0807"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0521",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0031\",\"from_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0817\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0521\",\"predicate\":\"transmits_power_to\",\"to_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0829\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0031",
+      "from": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0817",
+      "predicate": "transmits_power_to",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0829"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0522",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0034\",\"from_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0819\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0522\",\"predicate\":\"transmits_power_to\",\"to_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0822\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0034",
+      "from": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0819",
+      "predicate": "transmits_power_to",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0822"
     }
   ]
 }

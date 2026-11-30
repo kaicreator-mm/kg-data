@@ -6046,6 +6046,86 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p179:e2.  
 - **works_with**: 在电控自动变速器中，电子控制系统与液压控制系统两者配合使用。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p179:e2.  
+- **is_composed_of**: 电控液力自动变速器中，液压控制系统与电子控制系统配合使用，二者合称为电液控制系统。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p180:e1.  
+- **has_component**: 电子控制系统主要由电子控制单元、各类传感器和执行器等部分组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p180:e1.  
+- **controls**: 电子控制系统中的传感器和各种控制开关把发动机工况、车速等信号传给电子控制单元，电子控制单元据此向执行器发出指令，执行器与液压系统按一定规律控制换档执行机构工作，使电控自动变速器实现自动换档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p180:e1.  
+- **receives_signal_from**: 电控液力自动变速器一边用传感器和开关监视汽车与发动机的运行状态，一边接收驾驶人的指令；它把发动机转速、节气门开度、车速、冷却液温度以及变速器油温等参数转换成电信号，送给电控单元（ECU）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p181:e1.  
+- **controls**: ECU依据输入的各信号，按预先设定的换档规律，向换档电磁阀和油压电磁阀等输出电子控制信号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p181:e1.  
+- **actuates**: ECU 的信号经换档电磁阀和油压电磁阀转成液压控制信号，阀板上的各个控制阀再据此驱动换档执行机构，完成自动换档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p181:e1.  
+- **has_type**: 自动变速器换档元件分按钮式和拉杆式两种类型，驾驶人通过其进行档位选择；按钮式一般装在仪表板上，拉杆式就是换档操纵手柄，其安装位置可选在转向柱上，也可选在驾驶室地板上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p181:e1.  
+- **has_value**: 自动变速器的换档操纵手柄通常设有4～7个位置，不同车系的档位数量与排列各不相同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1.  
+- **has_position**: 本田车系的换档操纵手柄有7个位置，分别为P、R、N、D4、D3、2、1。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1.  
+- **has_position**: 丰田车系的换档操纵手柄位置为P、R、N、D、2、L。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1.  
+- **has_position**: 日产车系的换档操纵手柄位置为P、R、N、D、2、1。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1.  
+- **has_position**: 欧美部分车系的换档手柄排列有 P、R、N、D、S、L，也有 P、R、N、D、3、2、1 等形式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1.  
+- **has_function**: P位为停车档，手柄挂入P位后，停车锁止机构会把变速器输出轴锁住。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1.  
+- **has_function**: R位为倒档，操纵杆置于此位时液压系统的倒档油路被接通，驱动轮反转，实现倒档行驶。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1.  
+- **has_function**: N位为空档，此时行星齿轮系统空转，不能输出动力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1.  
+- **has_function**: 发动机只有在换档操纵手柄位于P位或N位时汽车才能起动，此功能靠空档起动开关实现。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1.  
+- **has_function**: D（D4）位为前进档：手柄处在该位置时，液压系统的控制装置依据节气门开度信号与车速信号自动接合相应的前进档油路，使行星齿轮系统在执行机构作用下获得对应传动比；随行驶条件改变，前进档范围内会自动升档或降档，从而实现自动变速。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1.  
+- **has_function**: 3（D3）位为高速发动机制动档：手柄位于该位时，液压控制系统仅接通前进档里一、二、三档的油路，自动变速器便只在这三个档位之间自动换档，升不到四档，汽车因此获得发动机制动效果。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1.  
+- **has_function**: 2（S）位是中速的发动机制动档。手柄放在这里时，液压系统只接通前进档中的一档和二档油路，变速器也就在这两档之间自行切换，不能再往上升，于是车子可以利用发动机来制动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1.  
+- **has_function**: L位（也称1位）为低速发动机制动档：挂入该位后发动机被锁止在前进档一档，车辆只能以这个档位行驶而升不到高档，发动机制动效果更强；此档位多用于山区行驶、上坡加速或下坡时有效稳定车速等特殊行驶情况，可避免频繁换档、提高使用寿命。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1.  
+- **has_alias**: 「2」位和「L」位又称为闭锁档；另外有些车型的「3」「2」「1」或「S」位也为闭锁档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e1.  
+- **has_alias**: 双离合器式自动变速器也叫DSG，即直接换档变速器；其英文名称为Dual Clutch Transmission，缩写DCT。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e2.  
+- **working_principle**: 双离合器式自动变速器在手动变速器基础上发展而来：把变速器各档位按奇数与偶数分成两组布置，各接一只离合器，换档时通过切换这两只离合器的工作状态来完成换档动作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e2.  
+- **has_component**: 大众迈腾的六档 02E DSG 变速器，核心部分包括 K1、K2 两个湿式离合器，以及与它们分别相连的齿轮组：奇数档齿轮组接一边，偶数档齿轮组接另一边。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e2.  
+- **is_connected_to**: 在02E DSG变速器中，一、三、五档和R档与离合器K1连接在一起。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e2.  
+- **is_connected_to**: 在02E DSG变速器中，二、四、六档连接在离合器K2上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e2.  
+- **shift_process**: 车辆以某一档位运行时，下一个即将投入运行的档位可始终处于啮合状态；到达该档位的换档点时，只需将正接合的离合器分离、将原分离的离合器接合，即切换两个离合器的工作状态，便可完成换档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p182:e2.  
+- **achieves**: 两个离合器交替工作时，发动机动力只是短暂减弱，并不需要彻底中断，所以 DCT 能实现动力换档；整个换档过程与 AT 基本相似。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p183:e1.  
+- **applied_in**: 一汽大众生产的奥迪A6轿车上装有代号01J的电控机械无级变速器，该变速器采用带/链传动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p183:e1.  
+- **has_advantage**: 与电控液力自动变速器相比，电控机械无级变速器的传动效率更高，发动机的动力能更充分地利用起来，整车燃油经济性也更好；按书中的说法，它可以让发动机始终处于经济工况。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p183:e1.  
+- **transmits_power_to**: 01J变速器中，发动机动力通过飞轮减振装置或双质量飞轮传给变速器输入轴，输入轴动力经行星齿轮机构、一对辅助变速齿轮传动组传到传动链轮机构，由传动链轮无级变速后，再经主减速器和差速器传到驱动轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p183:e1.  
+- **has_key_component**: 01J 电控机械无级变速器的关键部分，是一套靠传动链工作的无级变速机构；它的变速比可以在最小值和最大值之间连续改变。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p184:e1.  
+- **is_composed_of**: 该无级变速器由两只带锥面盘体的链轮装置——主链轮装置（即链轮装置1）与副链轮装置（即链轮装置2）——再加上在它们锥形轮之间V形槽里运转的专用传动链构成；其中传动链承担动力传动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p184:e1.  
+- **transmits_power_to**: 链轮装置1由发动机经辅助减速齿轮来驱动，发动机转矩再经传动链传至链轮装置2，随后传给主减速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p184:e1.  
+- **adjusts**: 每个链轮装置中的一个链轮可沿轴向移动，以调整传动链的跨度尺寸、改变传动比；两组链轮装置必须同时进行调整，保证传动链始终处于张紧状态并具有足够的盘间接触压力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p184:e1.  
+- **has_function**: 01J的行星齿轮传动机构采用一个双行星排，其主要作用是实现前进档和倒档的转换，不改变传动比。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p184:e1.  
+- **has_layout**: 01J变速器的电子液压控制单元和变速器控制单元集成为一体，布置在变速器壳体内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p184:e1.  
+- **is_composed_of**: 万向传动装置通常由万向节与传动轴构成，部分场合还需加装中间支承。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p185:e1.  
+- **has_function**: 万向传动装置的功用是实现变角度的动力传递。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p185:e1.  
+- **applied_in**: 万向传动装置在汽车上的应用包括：变速器与驱动桥之间、变速器与分动器之间、转向驱动桥上，以及汽车的转向操纵机构中。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p185:e1.  
 - **defined_as**: 二冲程汽油机的换气过程指：燃烧后的废气先靠自身压力从排气孔排出，随后换气孔开启，曲轴箱内已预压的混合气进入气缸并把残余废气扫出；该过程一直持续到下一行程活塞再次上行、重新关闭换气孔和排气孔时才结束。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e1.  
 - **has_property**: 二冲程汽油机两个行程的分工：第一行程中活塞上方进行换气和压缩、活塞下方进行进气；第二行程中活塞上方进行作功和换气、活塞下方预压混合气；换气过程跨越两个行程。  
@@ -8695,6 +8775,156 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e2.  
 - **has_note**: 表2-4 对“单边制动蹄与支承销配合过紧或锈蚀”给出的排除方法：修理或更换支承销。  
   Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p49:e2.  
+- **may_indicate**: 表 2-4：制动拖滞（松开制动踏板后全部或个别车轮的制动作用不能完全解除，使车辆起步、加速行驶困难）的可能原因包括踏板无自由行程、主缸回位弹簧失效、回油孔堵塞卡死、轮缸油管破裂或堵塞、制动盘与制动钳密封圈故障等；对应排除方法为调整踏板自由行程或换踏板总成、修理或更换制动主缸、更换密封圈、更换轮缸油管、修理或更换制动盘与制动轮缸。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p50:e1.  
+- **may_indicate**: 表 2-4：行车制动不良（拉紧驻车制动器汽车很容易起步，或在斜坡上停车时拉紧制动器汽车不能停止）的可能原因有驻车操纵机构自由行程过大、驻车制动器间隙过大、驻车制动鼓磨损失圆或有沟槽且与制动片接触面积过小；排除方法为调整操纵机构自由行程、调整驻车制动器间隙、修理或更换驻车制动鼓。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p50:e1.  
+- **may_indicate**: 表 2-4：制动失效（踩下制动踏板时一点儿制动效果也没有）的原因列为主缸无油或缺油、管道破裂或接头严重漏油、制动机件脱落或损坏等；排除时先检查各管道和接头是否漏油、各机件连接部位有无松脱损坏、主缸与轮缸技术状况是否良好，发现故障应及时修理或更换。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p50:e1.  
+- **may_indicate**: 表 2-4：制动发咬（踩下制动踏板后汽车起步和加速困难，行驶一定里程后制动盘或制动鼓发热）的原因包括踏板无自由行程、回油孔堵塞、制动液过脏黏度大、皮碗与橡胶圈老化变形、回位弹簧过软或活塞卡滞；排除方法分两种情形：全车发咬时检查并调整踏板自由行程，打开储液室盖连续踩踏板观察回油，回油缓慢或不回油时检查制动液是否太脏或黏度过大并更换；个别车轮发咬时支起该轮拧松排气阀，若制动液急喷出后制动回位则检查油管是否堵塞，放液后制动蹄仍不能回位则检查制动器间隙，以上均正常则检修或更换制动轮缸。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p50:e1.  
+- **may_indicate**: 表 2-4：ABS 指示灯亮起的原因列为调制器控制装置故障、ABS 电磁阀故障、轮速传感器故障、前轮轴承或后毂轴承装置故障及相关线路故障等；对应排除方法为更换调制器控制装置、更换轮速传感器、更换前轮轴承或后毂轴承装置、排除相关线路断路短路或接触不良故障。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p50:e1.  
+- **may_indicate**: 表 2-5：驾驶人侧和乘客侧出风口温度变化超过规定（空调制冷性能不良，输出高压与吸入低压压力均低）时，可能原因是空调内制冷剂不足；排除方法为回收制冷剂、重新抽真空、添加制冷剂。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p52:e3.  
+- **may_indicate**: 表 2-5：高压压力异常偏高，若空调压缩机停止压缩后压力迅速降至 196kPa 然后逐渐下降，可能原因是系统中有空气；排除方法为回收制冷剂、重新抽真空、添加制冷剂。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p52:e3.  
+- **may_indicate**: 表 2-5：高压压力异常偏高，当用水冷却空调冷凝器时观察孔玻璃上未出现气泡，可能原因是系统中制冷剂过量；排除方法为回收多余的制冷剂、重新抽真空、按规定量重新加注。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p52:e3.  
+- **may_indicate**: 表 2-5：高压压力异常偏高，若通过空调冷凝器的气流减少或无气流流过，可能原因是冷凝器或散热器散热片堵塞、或空调冷凝器或散热器风扇运转不正常；排除方法为将异物清理干净、检查电压和风扇转速、检查风扇旋转方向。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p52:e3.  
+- **may_indicate**: 表 2-5：高压压力异常偏高，若至空调冷凝器的管路过热，可能原因是系统中制冷剂无法流动；该行排除方法栏原文仅写“管路堵塞”。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p52:e3.  
+- **may_indicate**: 表 2-5：输出压力异常偏高，若空调压缩机停止工作时高压侧和低压侧压力保持平衡、低压压力比正常偏高，可能原因是空调压缩机高压阀故障或密封垫故障；排除方法为更换空调压缩机。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p53:e1.  
+- **may_indicate**: 表 2-5：吸入（低压端）压力异常偏低，若膨胀阀出口无霜冻且低压表指示真空，可能原因是膨胀阀故障或系统内有水分；排除方法为更换膨胀阀，或回收、抽真空以及按规定量重新充加注。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p53:e1.  
+- **may_indicate**: 表 2-5：吸入（低压端）压力异常偏低，若膨胀阀无霜冻且低压管路不冷、低压表指示真空，可能原因是膨胀阀冻住（系统中有湿气）或膨胀阀故障；排除方法为更换膨胀阀，或回收、抽真空以及按规定量重新充加注。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p53:e1.  
+- **may_indicate**: 表 2-5：吸入（低压端）压力异常偏低，若排放温度低、通风口气流受阻，可能原因是蒸发器冻结；排除方法为在空调压缩机关闭的条件下运转风扇，然后检查蒸发器温度传感器。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p53:e1.  
+- **may_indicate**: 表 2-5：吸入（低压端）压力异常偏低，若膨胀阀霜冻，可能原因是膨胀阀堵塞；排除方法为清理或更换。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p53:e1.  
+- **may_indicate**: 表 2-5：吸入（低压端）压力异常偏低，若储液箱/干燥器出口冷而进口热（运行过程中必须是热的），可能原因是储液箱/干燥器堵塞；排除方法为更换储液箱/干燥器。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p53:e1.  
+- **may_indicate**: 表 2-5：吸入（低压端）压力异常偏低，若观察孔玻璃上出现过量气泡且空调冷凝器不热，可能原因是系统中制冷剂不足；排除方法为排除泄漏故障，回收、抽真空以及按规定量重新充注，并按需要充注。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p53:e1.  
+- **may_indicate**: 表 2-5：吸入压力异常高，若低压软管和维修接口比蒸发器周围温度低，可能原因是膨胀阀开启时间过长；排除方法为修理或更换膨胀阀。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p53:e1.  
+- **may_indicate**: 表 2-5：吸入压力异常高，当用水冷却空调冷凝器时吸入压力下降，可能原因是系统中制冷剂过量；排除方法为回收制冷剂、重新抽真空、添加制冷剂。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p53:e1.  
+- **may_indicate**: 表 2-5：吸入压力异常高，若空调压缩机停止工作时高低压迅速平衡、运行时高低压指示均来回波动，可能原因是密封垫故障、高压阀故障或异物黏附在高压阀上；排除方法为更换空调压缩机。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p53:e1.  
+- **may_indicate**: 表 2-5：吸入和输出压力过高，若空调冷凝器中流过的气流减小，可能原因是冷凝器或散热器散热片堵塞、或冷凝器或散热器风扇运转不正常；排除方法为将异物清理干净、检查电压和风扇转速、检查风扇旋转方向。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p53:e1.  
+- **may_indicate**: 表 2-5：吸入和输出压力过高，当用水冷却空调冷凝器时观察孔玻璃上未出现气泡，可能原因是系统中制冷剂过量；排除方法为排放、抽真空以及按规定量重新充注。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p53:e1.  
+- **may_indicate**: 表 2-5：吸入和输出压力过低，若低压软管及金属接头比蒸发器温度低，可能原因是低压软管部件堵塞或扭结；排除方法为修理或更换低压软管部件。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p53:e1.  
+- **may_indicate**: 表 2-5：吸入和输出压力过低，若与储液箱/干燥器周围相比膨胀阀周围的温度过低，可能原因是高压管路堵塞；排除方法为修理或更换高压管路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p53:e1.  
+- **may_indicate**: 表 2-5：制冷剂泄漏，若空调压缩机离合器脏，可能原因是空调压缩机轴封泄漏；排除方法为更换空调压缩机。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p54:e1.  
+- **may_indicate**: 表 2-5：制冷剂泄漏，若空调压缩机螺栓脏，可能原因是螺栓周围泄漏；排除方法为拧紧螺栓或更换空调压缩机。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p54:e1.  
+- **may_indicate**: 表 2-5：制冷剂泄漏，若空调压缩机密封垫被油浸湿，可能原因是密封垫泄漏；排除方法为更换空调压缩机。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p54:e1.  
+- **may_indicate**: 表 2-5：制冷剂泄漏，若空调管路接头脏，可能原因是 O 形密封圈泄漏；排除方法为清洁空调安装部件并更换 O 形密封圈。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p54:e1.  
+- **has_symptom**: 案例 1：该车前两天因行驶噪声大检查并更换了左前轮轴承，试车噪声问题解决，但 ABS 灯点亮；更换轴承时把左前轮 ABS 传感器搞坏，更换传感器后故障仍不能排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p51:e1.  
+- **has_diagnosis_step**: 案例 1 诊断步骤 1：用本田专用检测仪 HDS 读取 ABS 系统故障码和数据流，结果指示左前磁性编码器故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p51:e1.  
+- **has_diagnosis_step**: 案例 1 诊断步骤 2：在举升机上起动发动机并挂入 D 位让前轮空转，观察数据流时右前轮速度随轮速变化，而左前轮无信号输出，书中由此判断 ABS 灯点亮是左前轮问题造成的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p51:e1.  
+- **has_finding**: 案例 1 诊断步骤 3：询问客户得知刚换过左前轮轴承，拆解后发现是轴承装反，导致轮速传感器无法获取磁脉冲信号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p51:e1.  
+- **has_outcome**: 案例 1 处理结果：重新正确安装轴承，清除故障码，试车后故障现象消失。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p51:e1.  
+- **has_note**: 案例 1 维修小结：书中说明广州本田采用的此种新型 ABS 传感器与传统脉冲传感器完全不同，其内部集成 IC 芯片，磁性编码器是由磁性材料制成的磁环、外形类似轴承防尘套、安装在轴承上起防尘作用；更换轴承时务必注意不得装反、不得使磁性编码器变形。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p51:e1.  
+- **has_symptom**: 案例 2：该车行驶了 8.7 万 km 后，紧急制动时制动出现异响，并且伴随着车身发抖。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p51:e2.  
+- **has_diagnosis_step**: 案例 2 诊断步骤 1：首先检查制动液，发现制动液位低于规定位置，于是添加制动液到指定位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p51:e2.  
+- **has_finding**: 案例 2 诊断步骤 2（部分）：拆下 4 个轮胎检查制动皮，厚度均为 5.5mm 以上，大于维修极限 1.6mm，属正常状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p51:e2.  
+- **has_finding**: 案例 2 诊断步骤 2（部分）：发现前面 2 个制动盘表面有凹凸不平的槽，书中说明这是制动盘表面不平整导致制动发抖。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p51:e2.  
+- **has_finding**: 案例 2 诊断步骤 3：检查前制动盘厚度为 20.2mm，大于维修极限，于是建议车主对制动盘进行处理。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p51:e2.  
+- **has_diagnosis_step**: 案例 2 诊断步骤 4-5：制动盘处理完毕后，拿砂纸把前制动皮与制动盘贴合的接触面磨平，再装回制动盘与制动片；试车时制动已比较平稳，可是抖动依旧存在。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p51:e2.  
+- **has_finding**: 案例 2 诊断步骤 6：经过仔细检查发现右前减振器有油迹。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p51:e2.  
+- **has_outcome**: 案例 2 处理结果：换上新的右前减振器后再试车，抖动等症状不再出现，故障被彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p51:e2.  
+- **has_note**: 案例 2 维修小结：书中认为该车因制动盘不平整，踩制动过程中振动较大、导致车身不稳定，更换减振器后故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p51:e2.  
+- **has_symptom**: 案例 3：该车制动不灵敏，甚至有时出现抖动的现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p51:e3.  
+- **has_diagnosis_step**: 案例 3 诊断步骤 1：先试驾确认故障，车速到 60km/h 后进行紧急制动，ABS 能够正常工作，书中据此说明是常规制动失效。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p51:e3.  
+- **has_finding**: 案例 3 诊断步骤 2：制动管路、制动皮、制动盘等检查下来均无异常；把制动轮缸拆下细看，见左前一只带有油渍，表明该轮缸工作不正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p51:e3.  
+- **has_diagnosis_step**: 案例 3 诊断步骤 3：分解该轮缸，将其清洗干净后重新组装，安装时更换所有的密封件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p52:e1.  
+- **has_outcome**: 案例 3 处理结果：更换制动液并进行排空后，试车一切正常，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p52:e1.  
+- **has_note**: 案例 3 维修小结：书中认为轮缸内比较脏导致轮缸工作时发生卡滞；并强调添加制动液时一定要使用原厂指定的制动液、不能与其他品牌混合使用，否则将会影响制动效果。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p52:e1.  
+- **has_symptom**: 案例 4：该车行驶了 6.3 万 km，制动不均匀，有跑偏的现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p52:e2.  
+- **has_diagnosis_step**: 案例 4 诊断步骤 1：首先检查制动软管，没有出现扭结或损坏，制动液正常，制动钳活塞也没有卡滞或工作不正常的情况。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p52:e2.  
+- **has_diagnosis_step**: 案例 4 诊断步骤 2：检查制动钳构件和制动片，没有松动、损坏或严重磨损的现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p52:e2.  
+- **has_finding**: 案例 4 诊断步骤 3：试车时发现右前悬架有异常响声，停车检查发现右前上摆臂安装螺栓松动，以规定力矩拧紧后试车，故障有所缓解。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p52:e2.  
+- **has_finding**: 案例 4 诊断步骤 4：把左前制动钳表面的泥巴清理掉之后，看到钳体存在开裂的异常，据此判定该制动钳已经损坏，随后将其换新。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p52:e2.  
+- **has_outcome**: 案例 4 处理结果：更换制动钳后进行重新排空、添加制动液，试车一切正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p52:e2.  
+- **has_note**: 案例 4 维修小结：书中认为驾驶人驾驶不小心，使该制动钳受到石头冲击导致开裂，从而引起制动性能下降。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p52:e2.  
+- **has_symptom**: 案例 5：该车空调有时制冷有时不制冷（间歇性制冷），之前已换过压缩机电磁离合器，但故障仍旧存在。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p54:e2.  
+- **has_diagnosis_step**: 案例 5 诊断步骤 1：先查空调冷凝器风扇和管路压力，两者都正常，由此判断空调系统的高压保护与热保护均无故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p54:e2.  
+- **has_diagnosis_step**: 案例 5 诊断步骤 2：对压缩机离合器、蒸发器温度传感器线路等逐一检查未发现异常；此时空调不制冷，且散热器风扇运转正常、电磁离合器电源正常，于是怀疑电磁线圈故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p54:e2.  
+- **has_finding**: 案例 5 诊断步骤 3：给压缩机离合器接上蓄电池电压，用一字螺钉旋具靠近试磁力，旋具立刻被吸到压缩机带轮上，可见电磁线圈是正常的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p54:e2.  
+- **has_finding**: 案例 5 诊断步骤 4：断电情况下用塞尺检查离合器间隙约为 0.75mm（书中图 2-25 示意），不在规定的技术范围内（标准间隙 0.3～0.65mm），说明离合器间隙不正确，应进行调整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p54:e2.  
+- **has_outcome**: 案例 5 处理结果：将离合器压盘拆下，更换调整垫片（书中图 2-26 示意），使间隙在规定技术范围内，安装压缩机后起动车辆，压缩机正常制冷。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p54:e2.  
+- **has_note**: 案例 5 维修小结：书中指出离合器间隙过大引起的空调系统间歇性制冷现象比较少见，所以维修过程中要对所有存在的故障疑点进行逐一检查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p54:e2.  
+- **has_symptom**: 案例 6：该车空调制冷效果变差，而且出风口风量变小。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p55:e1.  
+- **has_finding**: 案例 6 诊断步骤 1：首先将空调格拆下，发现滤芯附有厚厚的一层灰尘；更换空调滤芯后检查风量明显变大，但空调还是不冷。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p55:e1.  
+- **has_finding**: 案例 6 诊断步骤 2：检查制冷系统管路没有发现泄漏痕迹，但发现冷凝器过脏，使用压缩风枪将灰尘和泥沙吹干净。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p55:e1.  
+- **has_finding**: 案例 6 诊断步骤 3：将空调压力歧管连接至制冷管路，发动机怠速时打开 A/C 开关，发现低压压力为 120kPa，书中据此说明制冷剂不足。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p55:e1.  
+- **has_diagnosis_step**: 案例 6 诊断步骤 4：给空调制冷系统添加制冷剂，当发动机转速为 2000r/min 时，歧管压力表低压侧为 220kPa、高压侧为 1550kPa，并且空调明显变凉。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p55:e1.  
+- **has_outcome**: 案例 6 处理结果：关闭所有的门窗，将温度计放置中央出风口，5min 后温度计显示为 6℃，说明空调制冷正常，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p55:e1.  
+- **has_symptom**: 案例 7：该车空调制冷系统不能起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p55:e2.  
+- **has_diagnosis_step**: 案例 7 诊断步骤 1：先确认故障现象，将点火开关转至 ON（Ⅱ）位置，在所有转速位置检查鼓风机，发现鼓风机电动机在所有转速位置都能正常工作，但两个风扇和空调压缩机都不工作，书中据此说明空调控制单元可能存在故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p55:e2.  
+- **has_diagnosis_step**: 案例 7 诊断步骤 2：将点火开关转至 LOCK（0）位置，断开空调控制单元 36 针插接器，再将点火开关转至 ON（Ⅱ）位置，测量空调控制单元 36 针插接器 26 号端子和车身搭铁之间的电压，结果没有电压，说明该线路存在断路或空调压力开关故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p55:e2.  
+- **has_diagnosis_step**: 案例 7 诊断步骤 3：将点火开关转至 LOCK（0）位置，断开空调压力开关 2 针插接器，再将点火开关转至 ON（Ⅱ）位置，测量该插接器 1 号端子（红色）和车身搭铁之间的电压为 12V，说明 MICU 供电正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p55:e2.  
+- **has_finding**: 案例 7 诊断步骤 4：使用万用表检查空调压力开关 1 号和 2 号端子之间没有导通，说明该压力开关存在故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p55:e2.  
+- **has_outcome**: 案例 7 处理结果：换上新的空调压力开关再起动空调系统，压缩机恢复工作，故障完全消除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p55:e2.  
 - **lists_dtc**: 表 1-2 中故障码 P0301 对应的检测项目是「检测到1号气缸缺火」，MIL 状态为点亮。  
   Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
 - **lists_dtc**: 表 1-2 中故障码 P0302 对应的检测项目是「检测到2号气缸缺火」，MIL 状态为点亮。  
@@ -10692,6 +10922,66 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p94:e1.  
 - **has_significance**: 新款自动变速器里，离合器中的流量控制与压力控制一样重要：离合器不仅要达到所需油压，油压变化的快慢决定接合速度。供油流量不正常时，离合器得不到或维持不了足够油压、接合快慢异常，就无法正常换档，从而引起一系列换档故障。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p94:e2.  
+- **has_working_principle**: 线性电磁阀内部有一个控制阀芯，通电时阀芯被推动，其位移与电流大小成线性关系；阀芯移动距离决定各油路开口大小，故通过调节电流就能精确控制电磁阀的输出流量。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p95:e1.  
+- **used_in**: 丰田和爱信系列自动变速器广泛使用线性电磁阀，爱信09G 即为一例：线性电磁阀在09G 中用于控制流向离合器的液体流量。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p95:e1.  
+- **used_in**: 丰田U660E 也使用线性电磁阀控制流向离合器的液体流量，但其对流量的控制方式与09G 不同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p95:e1.  
+- **has_design_feature**: 09G、09D、TF-80、TF-81 这几种变速器均为 K1、K2、K3、B1 每个离合器各配一个独立的线性电磁阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p95:e2.  
+- **oil_supply_path**: 在09G 的油路中，ATF 先由电磁阀调压阀把线压调好再进入线性电磁阀，电磁阀输出一股低压油去推动离合器控制阀，由控制阀的位置决定送往离合器的油压与接合速度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p95:e2.  
+- **controls**: 09G 中 N92 电磁阀的输出油压推动 K1 离合器控制阀左移，使该阀通往单向阀的油路被切断，于是来自手控阀的主油压被完全导向 K1 中继阀，再流向 K1 离合器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p96:e1.  
+- **controls**: N92 电磁阀的输出油压同时作用于 K1 中继阀并把它推向左边，使来自手控阀的主油压得以经中继阀油路流向 K1 离合器，而该油路原先是不通的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p96:e1.  
+- **engagement_process**: 09G 的 K1 离合器接合时，供油先从单向阀节流的小油压开始，再切换为经 K1 中继阀输送的系统主油压，由此实现完全接合。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p96:e1.  
+- **has_common_wear_point**: 09G 油路有三处常见磨损泄漏点：电磁阀调压阀（泄漏使电磁阀供油异常）、线性电磁阀内部（泄漏使输出油压异常）、K1 离合器控制阀阀孔（磨损使电磁阀输出油压外泄）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p96:e2.  
+- **failure_mode**: 老款09G 电磁阀的电枢铜套在高温下容易卡滞，使内部阀芯动作不畅，由此引发多种换档故障，并可能触发故障码或烧毁离合器片。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p96:e2.  
+- **has_design_feature**: U660E 采用高流量线性电磁阀：阀芯比09G 的粗、流量大得多，主油压经阀芯调节后直接送往 K1 离合器，电控单元靠调占空比直接控制输出油压，因而阀体设计大为简化。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p96:e3, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p97:e1.  
+- **has_common_wear_point**: U660E 电磁阀的阀芯与鼻突内壁之间的磨损更容易拉低电磁阀的输出油压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p97:e1.  
+- **is_driven_by**: U660E 的 K1 离合器控制阀与序列阀靠三股油压驱动：过节流孔后的系统主油压、电磁阀调压阀油压和 SLT 油压；所以电磁阀调压阀、主调压阀、次级调压阀（与 SLT 油压相关）磨损都会引发大量换档故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p97:e1.  
+- **is_a**: EDS 电磁阀实际上是受 TCM 占空比控制的 PWM（脉宽调制型）电磁阀，属于低流量电磁阀；ZF6HP 系列、通用6T40/70 以及福特6F35/50 系列变速器普遍采用它。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p97:e2.  
+- **has_working_principle**: EDS 电磁阀受电信号激发时内部单向锁球离开球座，让调制后的低流量油流向离合器控制阀或增压阀，再由这些阀移位把主油压引入离合器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p97:e2.  
+- **oil_supply_path**: 通用6T40 的前进档离合器供油路径为：电磁阀输出油压先推动离合器增压阀与离合器控制阀，手控阀 D 档主油压再经这两阀调节后进入 1-2-3-4 档离合器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p97:e3.  
+- **failure_mode**: EDS 电磁阀自身容易受污染物影响而失效，属于较常见的问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p98:e1.  
+- **has_repair_method**: 清洗 EDS 电磁阀的滤网以及线圈内部零件，有助于排除相关故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p98:e1.  
+- **has_common_wear_point**: 由于 EDS 输出可变油压、被驱动的控制阀长期运动，离合器控制阀、离合器增压阀、离合器保持阀成为 ZF6HP 和 6T40 等变速器的常见磨损点；这些部位一旦泄压，电磁阀便失去对离合器油压的控制，引发多种换档故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p98:e2.  
+- **has_design_feature**: 通用与福特的新款变速器把 EDS 电磁阀按流量分成若干波段，不同波段的电磁阀装在阀体不同位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p98:e3.  
+- **interchangeability**: 通用、福特新款变速器中外观相同的 EDS 电磁阀实际流量可能不同，同一阀体内一般不可互换，否则 TCM 自适应学习很可能无法适应。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p98:e3.  
+- **interchangeability**: ZF6HP 系列按颜色区分电磁阀控制流量：颜色相同即流量相同，因而可在不同变速器之间互换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p98:e3.  
+- **interchangeability**: 同一 ZF6HP 阀体内对调电磁阀位置未必可行：主油压电磁阀的性能要求高于其余离合器油压电磁阀，且各阀新旧成色不一，所以即使颜色相同的 ZF 电磁阀互换后也不保证故障消除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p98:e3.  
+  Counterexamples: 颜；色；相；同；的； ；Z；F； ；电；磁；阀；在；不；同；变；速；器；之；间；可；以；互；换
+- **has_design_feature**: 福特6R80 属于 ZF6HP 系列，但其电磁阀具有多种控制流量，流量大小决定油压变化快慢，并对应向 TCM 传递不同的正时信号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p99:e1.  
+- **monitors**: TCM 通过压力开关监测充油正时：1-2-3-4 档调压阀与 2-6 调压阀各有油路接到自己的压力开关，压力开关把正时信息上报 TCM。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p99:e1.  
+- **adaptation_limit**: 扩大阀体隔板上电磁阀供油节流孔以补偿内漏的老办法，只在以前的液控变速器上可能暂时有效；对新款变速器无效，因为供油流量一旦被改变或换用不同流量的电磁阀，电控单元就无法适应。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p99:e2.  
+  Counterexamples: 以；前；的；液；控；变；速；器；或；许；能；靠；此；法；暂；时；修；复
+- **mounted_on**: 通用别克、雪佛兰 6 档前驱变速器（6T30/40/45/50/70/75 等）的电控单元与阀体做成一体，压力开关装在电控单元上，是这类电控单元的常见故障点之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p100:e1.  
+- **has_function**: 压力开关承担两项功能：向电控单元报告当前所选档位，并提供离合器换档的正时信息。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p100:e2.  
+- **has_design_feature**: 每个压力开关连接一个离合器及其调压阀，其状态决定档位信息；电控单元结合压力开关动作与输入速度传感器变化来判定离合器接合、释放的正时。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p100:e2.  
 - **part_of**: 冷却系统（冷却系）是发动机的组成系统；本书第四章研究对象为『发动机冷却系统的构造与维修』。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p37:e1.  
 - **has_component**: 冷却系统的组成包括冷却装置（知识网络『组成』分支之一）。  
