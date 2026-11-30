@@ -876,6 +876,96 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p70:e3.  
 - **shown_in_figure**: 图 4-35 标出了铰刀、阀体夹具和压缩空气。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p70:e4.  
+- **has_design_characteristic**: 上页吹气法的后半句：切削量设定得很小，对延长铰刀寿命的效果很好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p71:e1.  
+- **has_step**: 本书强烈推荐手工铰孔：可以用快速曲柄手摇（图 4-36），也可用高转矩、低转速的气钻（图 4-37）；这种气钻不易买到时，也可用转速较低的电钻。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p71:e1.  
+- **has_design_characteristic**: 用气钻最佳，因为可以在气钻上加装进气调节阀来有效调节转速；一般把转速控制在 200r/min 以内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p71:e1.  
+- **has_design_characteristic**: 电钻的动力也足以驱动铰刀；如果电钻驱动有困难，需要检查铰刀是否对齐。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p71:e1.  
+- **has_advantage**: 手工铰孔的一大好处是：铰刀到底时，手上会明显感到它已不再切削，即使再用更大力气推，它也不再往前走，这就说明铰孔结束了。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p71:e1.  
+- **shown_in_figure**: 图 4-36 是快速曲柄，图 4-37 是低速气钻。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p71:e2.  
+- **has_function**: 电磁阀把变速器电脑发出的电信号转化为液压变化；它调节出的油压作用在各油压调节阀上，进而控制各离合器的工作油压，所以电磁阀是否正常直接关系到变速器的换档品质。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p72:e1.  
+- **has_reference**: 电磁阀的供油来自阀体油路；阀体供油不正常时，电磁阀调出的油压也会不正常，因此维修人员常把电磁阀故障与阀体油路故障混为一谈，最后只能更换阀体电磁阀总成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p72:e1.  
+- **has_rule**: 正确做法是把阀体油路和电磁阀分开测试：只有确定电磁阀失效后才能更换或维修它，盲目更换整套电磁阀会使维修成本过高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p72:e1.  
+- **has_type**: 电磁阀的失效分为机械部分和电路部分；过去常用的测电阻方法只能检查电路问题，面对新型电磁阀远远不够。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p72:e1.  
+- **has_failure_mode**: 图 5-1 是一款脉宽调制电磁阀：前部突出的阀芯频繁往复运动，常会磨损与之配合的鼻突内壁，造成卡滞和泄压，影响电磁阀调节油压的效果。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p72:e2.  
+- **has_failure_mode**: 图 5-2 展示电磁阀的主要失效点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p72:e3.  
+- **has_failure_mode**: 线圈部分是电路问题的主要失效点：线圈过热会导致漆包线短路或断路，使电磁阀电阻发生变化，这就是需要测量电阻的原因。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p73:e1.  
+- **has_reference**: 实际上线圈出问题只占电磁阀失效的一小部分，绝大部分是污染物和磨损导致的机械问题；图 5-3 至图 5-6 展示常见机械失效点：鼻突内壁、外圆和内部阀芯都会磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p73:e1.  
+- **has_failure_mode**: 图 5-6 中这类电磁阀的塑料盖子容易被内部单向球打坏：早期脉宽调制电磁阀工作频率低，单向球不断撞击底盖上的球座，使底盖开裂变形。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p73:e2.  
+- **has_failure_mode**: 图 5-7 展示各种电路故障点：电磁阀的接头连线经常断路，检查时必须摇晃连接线看接触是否良好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p73:e3.  
+- **has_function**: 电磁阀插入阀体的鼻突上往往有密封圈，用来把电磁阀油路与其他油路隔开；很多旧电磁阀的密封圈已经变形，会造成电磁阀油压泄漏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p73:e3.  
+- **has_rule**: 如果不准备更换电磁阀，这里的密封圈应在每次维修时换成新品，例如宝马 ZF6HP 系列变速器上的这些密封圈都应更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p73:e3.  
+- **has_failure_mode**: 电路板上的搭铁线路常因腐蚀而接触不良，直接影响电磁阀的工作电路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p73:e3.  
+- **has_reference**: 电磁阀的供油油压是否正常非常关键：供油不正常时，不能指望输出油压正常；供油油路可用前面各章介绍的方法检查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p73:e4.  
+- **has_limitation**: 用欧姆表测量电磁阀电阻往往只能查出约 15% 的电磁阀故障（本句在下页接续）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p73:e4.  
+- **has_step**: 为了更好地检测电磁阀，除了摇摆连接线，还需要加热电磁阀：加热时它的电学表现和机械运动不同于常温，而大多数电磁阀失效都发生在高温状态下。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p74:e1.  
+- **shown_in_figure**: 图 5-7 的图内标注列出：线圈过热、连接线失效、有脏物、焊接点虚脱，电路板搭铁不良，电线或接头腐蚀，以及 O 形圈变小导致底座漏油。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p74:e2.  
+- **has_design_characteristic**: 开关电磁阀（图 5-8）运动频率低、电阻值较高，平均电阻为 15～28Ω；脉宽调制电磁阀为 8～16Ω，新式线性电磁阀为 4～8Ω，频率更高的电磁阀则为 1.5～5Ω。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p74:e1.  
+- **has_failure_mode**: 开关电磁阀阻值偏高，线圈若长时间通过大电流就会过热，进而损伤线圈和焊点。书中举的例子是通用 4T65E 里的 1-2 档电磁阀：堵车时它一直通电，所以很容易烧掉。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p74:e1.  
+- **has_requirement**: 开关电磁阀需要良好稳定的电压供应以及好的搭铁线路，否则工作不正常；这些电磁阀以外的失效点需要认真检查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p74:e1.  
+- **has_failure_mode**: 机械失效方面，单向球撞击塑料底座使底座变形；底座变形后电磁阀内电枢的运动增大，电枢轴会运动到超出正常磁场范围之外，使电磁阀失效。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p74:e1.  
+- **has_failure_mode**: 另一个液压问题是进油压力过高，单向锁球无法密封；泄漏使输出压力下降，阀体里由这只电磁阀驱动的滑阀也就推不到应有位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p74:e1.  
+- **has_test**: 测试开关电磁阀最好的方法是用电磁阀测试仪；没有测试仪时，可先用阻抗值低的欧姆表测电阻，否则会影响阻值测试精度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p74:e1.  
+- **has_test**: 其次用欧姆表测量此开关电磁阀是否单向导通二极管：这种电磁阀内部一般有内置二极管，如果双向都能导通，说明电磁阀已损坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p74:e1.  
+- **shown_in_figure**: 图 5-8 是典型的换档电磁阀照片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p74:e3.  
+- **has_design_characteristic**: 电磁阀的电阻值会随温度升高而升高，所以在不同温度环境下测量会影响测得的阻值。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p75:e1.  
+- **has_limitation**: 仅使用欧姆表本身只能检测到 15% 的失效线圈或连接问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p75:e1.  
+- **has_test**: 对开关电磁阀还要对底座上的单向球做气压测试：通气并达到某个临界压力时，单向球会克服弹簧作用脱离底座；但在达到那个临界点以前，单向球不应该泄漏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p75:e1.  
+- **has_test**: 也可以用示波器观察开关电磁阀线圈的波形：图 5-9 是好波形，电磁阀达到瞬间高电压后通过搭铁线路迅速放电；图 5-10 的波形有问题，表明电磁阀搭铁线路有问题。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p75:e2.  
+- **has_test**: 图 5-11 显示某款变速器中 4 个开关电磁阀的示波图形：超速档和低速档电磁阀波形良好，而 2-4 档和低速/倒档电磁阀的波形显示电路接触不良或搭铁线路有问题。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p75:e3.  
+- **has_reference**: 很多福特和克莱斯勒的变速器把多个电磁阀和线路板组合成一体的电磁阀组；图 5-12 是福特/捷豹 5R55N 变速器的电磁阀组，由线性电磁阀和开关电磁阀组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p76:e1.  
+- **has_failure_mode**: 这类电磁阀组的线性电磁阀内部，电枢铜套、鼻突及其内部阀芯经常磨损，但最大的问题是线路板上的焊点和连接问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p76:e1.  
+- **shown_in_figure**: 图 5-12 为福特/捷豹 5R55N 的电磁阀组照片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p76:e2.  
+- **has_reference**: 20 世纪 80 年代中期，自动变速器开始嵌入电子系统：先是最简单的压力开关，然后是开关型电磁阀、电脑和各种传感器，接着某些型号引入脉宽调制型电磁阀来调控油压；现在许多这种电磁阀正升级到更先进的线性电磁阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p76:e3.  
+- **applies_to**: 线性电磁阀在欧系车上用得很多：沃尔沃装爱信 5 档 AW55-50SN/AW55-51SN，大众新款车装爱信 6 档 09G，蒙迪欧与沃尔沃则装爱信 6 档 AW TF80SC、TF-81SC。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p76:e3.  
+- **has_design_characteristic**: 脉宽调制电磁阀接收的是周期性方波；改变占空比就能改变平均电流的大小，电磁阀因此能给出高低不同的输出油压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p76:e4.  
+- **has_design_characteristic**: 脉宽调制电磁阀的电阻为 8～16Ω，工作信号频率为 150～300Hz；很多变速器的锁止电磁阀都是这种类型。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p76:e4.  
+- **has_failure_mode**: 脉宽调制电磁阀运动频率比开关型电磁阀更频繁，内部零件也更多，因此污染是一个主要问题；污染物来自不断流动的 ATF。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p76:e4.  
+- **has_test**: 这类电磁阀需要用热油冲刷来清洁；一般的电磁阀测试仪都有这种功能，可以在检测的同时用热的 ATF 进行自动冲洗（句子续于下页）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p76:e4.  
 - **has_cleaning_method**: PWM 电磁阀的清洗可采用加热后的 ATF 进行自动冲洗。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p77:e1.  
 - **has_limit**: PWM 电磁阀的供油在进入电磁阀之前必须先被限制在规定的油压之下，一般为 60~90 lbf/in²。  
@@ -1068,3 +1158,74 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p88:e4.  
 - **has_value**: 大众01M/01N阀体中也有电磁阀调压阀；维修这款变速器时大多数维修人员会更换一些电磁阀，却很少人注意阀体中的这个小阀，其实这个阀很重要。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p88:e5.  
+- **causes**: 大众01M/01N阀体中，电磁阀调压阀小直径一侧（图中左侧）的阀孔若被磨出间隙，电磁阀的供油压力会偏高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p90:e1.  
+- **causes**: 该调压阀大直径一侧（图中右侧）的阀孔磨损时，电磁阀供油会从磨损处漏失。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p90:e1.  
+- **may_indicate**: 该调压阀磨损后可能出现的一系列症状：2-3挫车（两个档位同时起作用）、2-3换档滞后、3-4换档滞后、某个档位缺失、主油压增压不足、起动档位错误等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p90:e1.  
+- **has_limit**: 这个阀孔常被忽略的原因之一是磨损不好观察：此处油路带有一个上下方向的通孔，不先挪动阀芯位置就用不了真空测试法。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p90:e1.  
+- **has_significance**: 关注并修复这个电磁阀调压阀，阀体维修成功率会明显提高，而不是只靠频繁更换电磁阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p90:e1.  
+- **has_component**: 新款奔驰722.9阀体电控程度很高，装有2个电磁阀调压阀（图5-39），这2处的阀孔都是容易磨损的部位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p90:e2.  
+- **has_failure_mode**: 这种阀体强度较软，耐磨程度远低于阳极电镀的阀芯，因此这2处阀孔在里程数不大时就会严重磨损；对新款722.9阀体这是必须检查的部位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p90:e2.  
+- **supplies_pressure_to**: 5HP19/5HP19FL/5HP19FLA中小阀板上的降压阀（即通常说的电磁阀调压阀）负责为EDS1、EDS2、EDS3、EDS4提供恒定的供油油压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p90:e3.  
+- **has_failure_mode**: 这块小阀板是5HP19系列常见故障点之一：阀孔磨损与滑阀工作面上的磨损都会让电磁阀的供油油压偏高或偏低，具体症状随磨损位置和程度不同而变化。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p90:e3.  
+- **causes**: 磨损若发生在平衡油路一端（图5-40中左侧），会使油压过高并产生换档冲击。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p90:e3.  
+- **causes**: 磨损若发生在调压和限压油路一端（图5-40中右侧），则会导致离合器打滑乃至失效。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p90:e3.  
+- **may_indicate**: 此处磨损对应的具体症状有：离合器片烧毁、换档和啮合时的感觉不稳定、出现换档正时故障码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p91:e1.  
+- **is_diagnosed_by**: 此处磨损都会使电磁阀输出油压不正常，因此直接换图中的黄色电磁阀有时正确、有时浪费；正确做法是先用真空测试法判别阀孔磨损状态，再依磨损状态决定修复还是更换阀体。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p91:e1.  
+- **has_repair_note**: 这种小阀板很难从市场上采购到全新件；决定用拆车件替换时，先用真空测试法测量该阀孔的磨损程度是明智做法，可节省大量维修成本和时间。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p91:e1.  
+- **coexists_with**: 09G阀体共用了两个电磁阀调压阀，一个装在主阀板上，另一个在#2小阀板上（图5-42），这两处都会磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p91:e2.  
+- **wears_before**: 按维修实践，09G主阀板上的电磁阀调压阀一定是最先失效（最先磨损）的部位；要保证修后阀体的质保期，这个部位必须修复和改良。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p91:e2.  
+- **has_failure_mode**: 该处磨损一般发生在阀孔上而不是滑阀本身；若只做铰孔再配一只增大阀，阀孔可能很快又磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p92:e1.  
+- **prevents**: 要保证09G阀体使用寿命，须采用图5-42那种带阀套的电磁阀调压阀：加了特殊设计的阀套后阀孔壁不再与阀芯接触，阀套与阀芯间的特殊设计可防止阀芯偏载并提供更好的润滑，因此阀体报废前此处可不再磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p92:e1.  
+- **has_limit**: 阀套式设计的难点在安装：各种09G阀体的油路间隙尺寸并不固定，阀套装好后它的油槽必须与油路板上的油槽对齐，因此涉及一些安装技巧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p92:e1.  
+- **has_advantage**: 爱信5档（AW55-50SN、AW55-51SN）与6档（VW 09G/AWTF-60SN、TF-80SC、TF-81SC）自动变速器使用线性电磁阀，这类阀对油压的控制非常精密且稳定，比传统4速变速器用的PWM电磁阀在设计上领先不少。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p92:e2.  
+- **has_limit**: 维修市场的难点在于：原厂（日本爱信公司）并不提供替换的电磁阀，只能找旧阀来换，而旧阀性能不稳定、从外表难以判别能否正常使用；国外一些维修厂已较成熟地再制造这类线性电磁阀，可大幅节省成本、免于购买昂贵的新阀体总成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p92:e2.  
+- **has_failure_mode**: 爱信6速变速器线性电磁阀（图5-43）的主要失效点在线圈内两个铜套：铜套磨损后，工作温度下电枢的柱塞会被铜套卡滞或运动不顺滑，使电磁阀对油压的调节响应速度受影响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p92:e3.  
+- **has_failure_mode**: 电枢上有一个垫圈，该垫圈也容易变形，会导致电枢开裂；另外电磁阀内部容易堆积很多杂质，会影响电枢的移动和行程。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p92:e3.  
+- **has_value**: 分解电磁阀前应先检查其性能：有些阀在工作温度下会形成开路、室温下测却正常；还要检查电磁阀接头接触是否良好，并必须测线性电磁阀电阻——室温下电阻值一般是5.0～5.6Ω。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p92:e3.  
+  Counterexamples: 有；的；阀；在；工；作；温；度；下；开；路；、；室；温；下；测；试；正；常
+- **has_step**: 分解步骤：用专用拆卸工具（图5-44）配合压床把电磁阀外壳压开，让管头从外壳上分解出来；然后把电枢和垫圈从线圈上拆下。管头里装有滑阀和弹簧，以及位于顶端的调节头。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p92:e3.  
+- **has_step**: 在拆解调节头之前，必须先记录它原来所处的位置（图5-45）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p92:e3.  
+- **has_repair_note**: 接下来要更换线圈内的两个铜套——大多数电磁阀故障都来自这两个铜套。后市场买替换铜套一般带拆卸工具，也可用细长的冲头来拆；难点在装新铜套时两个铜套需要精确定位，铜套若装偏会引发电枢卡滞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p93:e1.  
+- **has_step**: 用铜套安装工具（图5-46）装套：先把一只铜套放在工具中间的定位销上，将电磁阀线圈插到定位销上，让线圈中心孔对准下面的铜套；再把第2只铜套放到定位销上并对准线圈中心。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p93:e1.  
+- **has_step**: 压入铜套时，把专用工具的上半部分（图5-48）套进下半部分（图5-47），工具两端的两个定位销可保证铜套压入时保持垂直，然后用压床把工具上下两部分压合在一起。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p93:e1.  
+- **has_limit**: 替换铜套的材质与尺寸精度非常关键：材质或尺寸精度不合格的铜套，会在高温下让电枢卡滞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p93:e1.  
+- **has_step**: 压合管头时要注意它与外壳的相对位置：外壳塑料接头处的小凸起必须对准管头上的定位线（图5-49）。拿开铜套安装工具上半部分后，电枢应能在自动作用下自由滑动；管头与外壳压合后要保持足够紧密度，不能有任何松动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p93:e2.  
+- **has_failure_mode**: 拆卸电磁阀外壳管头时可能把外壳弄弯；这种弯曲虽可用一个矫正工具修正，但效果不如直接换新外壳——外壳任何变形都会造成电磁阀的压力波动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p93:e2, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p94:e1.  
+- **has_failure_mode**: 拆卸部分爱信5档和6档线性电磁阀时，塑料接头容易断裂；此处连接锁一旦断掉，线束就不能保持稳固连接，通常这个部位损坏后整个电磁阀就报废了。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p94:e1.  
+- **has_use**: 图5-50的小修复件（索奈克斯零件号59947-60）可修复这类接头破损的电磁阀：无需拆开电磁阀，把修复件直接扣在接头上即可；它可用于所有爱信5档和6档电磁阀，包括AW55-50/AW55-51、AWTF-60SN/TF-61SN、TF-80SC/TF-81SC线性电磁阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p94:e1.  
+- **has_significance**: 新款自动变速器里，离合器中的流量控制与压力控制一样重要：离合器不仅要达到所需油压，油压变化的快慢决定接合速度。供油流量不正常时，离合器得不到或维持不了足够油压、接合快慢异常，就无法正常换档，从而引起一系列换档故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p94:e2.  

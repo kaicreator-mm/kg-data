@@ -1,0 +1,1147 @@
+{
+ "book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+ "chapter_id": "c04d",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0601",
+   "label": "铰孔吹气法（续）",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0602",
+   "label": "手工铰孔",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0603",
+   "label": "变速器电磁阀",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0604",
+   "label": "电磁阀线圈",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0605",
+   "label": "电磁阀鼻突上的密封圈",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0606",
+   "label": "开关电磁阀",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0607",
+   "label": "电磁阀组",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0608",
+   "label": "脉宽调制电磁阀",
+   "kind": "Component",
+   "applicability": ""
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0001",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0601",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "上页吹气法的后半句：切削量设定得很小，对延长铰刀寿命的效果很好。",
+   "statement": "上页吹气法的后半句：切削量设定得很小，对延长铰刀寿命的效果很好。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p71:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0002",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0602",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "本书强烈推荐手工铰孔：可以用快速曲柄手摇（图 4-36），也可用高转矩、低转速的气钻（图 4-37）；这种气钻不易买到时，也可用转速较低的电钻。",
+   "statement": "本书强烈推荐手工铰孔：可以用快速曲柄手摇（图 4-36），也可用高转矩、低转速的气钻（图 4-37）；这种气钻不易买到时，也可用转速较低的电钻。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p71:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0003",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0602",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "≤200r/min",
+   "statement": "用气钻最佳，因为可以在气钻上加装进气调节阀来有效调节转速；一般把转速控制在 200r/min 以内。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p71:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0004",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0602",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "电钻的动力也足以驱动铰刀；如果电钻驱动有困难，需要检查铰刀是否对齐。",
+   "statement": "电钻的动力也足以驱动铰刀；如果电钻驱动有困难，需要检查铰刀是否对齐。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p71:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0005",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0602",
+   "predicate": "has_advantage",
+   "object_id": null,
+   "value": "手工铰孔的一大好处是：铰刀到底时，手上会明显感到它已不再切削，即使再用更大力气推，它也不再往前走，这就说明铰孔结束了。",
+   "statement": "手工铰孔的一大好处是：铰刀到底时，手上会明显感到它已不再切削，即使再用更大力气推，它也不再往前走，这就说明铰孔结束了。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p71:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0006",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0602",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 4-36 是快速曲柄，图 4-37 是低速气钻。",
+   "statement": "图 4-36 是快速曲柄，图 4-37 是低速气钻。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p71:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0007",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0603",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "电磁阀把变速器电脑发出的电信号转化为液压变化；它调节出的油压作用在各油压调节阀上，进而控制各离合器的工作油压，所以电磁阀是否正常直接关系到变速器的换档品质。",
+   "statement": "电磁阀把变速器电脑发出的电信号转化为液压变化；它调节出的油压作用在各油压调节阀上，进而控制各离合器的工作油压，所以电磁阀是否正常直接关系到变速器的换档品质。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p72:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0008",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0603",
+   "predicate": "has_reference",
+   "object_id": null,
+   "value": "电磁阀的供油来自阀体油路；阀体供油不正常时，电磁阀调出的油压也会不正常，因此维修人员常把电磁阀故障与阀体油路故障混为一谈，最后只能更换阀体电磁阀总成。",
+   "statement": "电磁阀的供油来自阀体油路；阀体供油不正常时，电磁阀调出的油压也会不正常，因此维修人员常把电磁阀故障与阀体油路故障混为一谈，最后只能更换阀体电磁阀总成。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p72:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0009",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0603",
+   "predicate": "has_rule",
+   "object_id": null,
+   "value": "正确做法是把阀体油路和电磁阀分开测试：只有确定电磁阀失效后才能更换或维修它，盲目更换整套电磁阀会使维修成本过高。",
+   "statement": "正确做法是把阀体油路和电磁阀分开测试：只有确定电磁阀失效后才能更换或维修它，盲目更换整套电磁阀会使维修成本过高。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p72:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0010",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0603",
+   "predicate": "has_type",
+   "object_id": null,
+   "value": "电磁阀的失效分为机械部分和电路部分；过去常用的测电阻方法只能检查电路问题，面对新型电磁阀远远不够。",
+   "statement": "电磁阀的失效分为机械部分和电路部分；过去常用的测电阻方法只能检查电路问题，面对新型电磁阀远远不够。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p72:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0011",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0603",
+   "predicate": "has_failure_mode",
+   "object_id": null,
+   "value": "图 5-1 是一款脉宽调制电磁阀：前部突出的阀芯频繁往复运动，常会磨损与之配合的鼻突内壁，造成卡滞和泄压，影响电磁阀调节油压的效果。",
+   "statement": "图 5-1 是一款脉宽调制电磁阀：前部突出的阀芯频繁往复运动，常会磨损与之配合的鼻突内壁，造成卡滞和泄压，影响电磁阀调节油压的效果。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p72:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0012",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0603",
+   "predicate": "has_failure_mode",
+   "object_id": null,
+   "value": "图 5-2 展示电磁阀的主要失效点。",
+   "statement": "图 5-2 展示电磁阀的主要失效点。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p72:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0013",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0604",
+   "predicate": "has_failure_mode",
+   "object_id": null,
+   "value": "线圈部分是电路问题的主要失效点：线圈过热会导致漆包线短路或断路，使电磁阀电阻发生变化，这就是需要测量电阻的原因。",
+   "statement": "线圈部分是电路问题的主要失效点：线圈过热会导致漆包线短路或断路，使电磁阀电阻发生变化，这就是需要测量电阻的原因。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p73:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0014",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0603",
+   "predicate": "has_reference",
+   "object_id": null,
+   "value": "实际上线圈出问题只占电磁阀失效的一小部分，绝大部分是污染物和磨损导致的机械问题；图 5-3 至图 5-6 展示常见机械失效点：鼻突内壁、外圆和内部阀芯都会磨损。",
+   "statement": "实际上线圈出问题只占电磁阀失效的一小部分，绝大部分是污染物和磨损导致的机械问题；图 5-3 至图 5-6 展示常见机械失效点：鼻突内壁、外圆和内部阀芯都会磨损。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p73:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0015",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0603",
+   "predicate": "has_failure_mode",
+   "object_id": null,
+   "value": "图 5-6 中这类电磁阀的塑料盖子容易被内部单向球打坏：早期脉宽调制电磁阀工作频率低，单向球不断撞击底盖上的球座，使底盖开裂变形。",
+   "statement": "图 5-6 中这类电磁阀的塑料盖子容易被内部单向球打坏：早期脉宽调制电磁阀工作频率低，单向球不断撞击底盖上的球座，使底盖开裂变形。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p73:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0016",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0603",
+   "predicate": "has_failure_mode",
+   "object_id": null,
+   "value": "图 5-7 展示各种电路故障点：电磁阀的接头连线经常断路，检查时必须摇晃连接线看接触是否良好。",
+   "statement": "图 5-7 展示各种电路故障点：电磁阀的接头连线经常断路，检查时必须摇晃连接线看接触是否良好。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p73:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0017",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0605",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "电磁阀插入阀体的鼻突上往往有密封圈，用来把电磁阀油路与其他油路隔开；很多旧电磁阀的密封圈已经变形，会造成电磁阀油压泄漏。",
+   "statement": "电磁阀插入阀体的鼻突上往往有密封圈，用来把电磁阀油路与其他油路隔开；很多旧电磁阀的密封圈已经变形，会造成电磁阀油压泄漏。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p73:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0018",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0605",
+   "predicate": "has_rule",
+   "object_id": null,
+   "value": "如果不准备更换电磁阀，这里的密封圈应在每次维修时换成新品，例如宝马 ZF6HP 系列变速器上的这些密封圈都应更换。",
+   "statement": "如果不准备更换电磁阀，这里的密封圈应在每次维修时换成新品，例如宝马 ZF6HP 系列变速器上的这些密封圈都应更换。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p73:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 宝马 ZF6HP 系列变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0019",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0603",
+   "predicate": "has_failure_mode",
+   "object_id": null,
+   "value": "电路板上的搭铁线路常因腐蚀而接触不良，直接影响电磁阀的工作电路。",
+   "statement": "电路板上的搭铁线路常因腐蚀而接触不良，直接影响电磁阀的工作电路。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p73:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0020",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0603",
+   "predicate": "has_reference",
+   "object_id": null,
+   "value": "电磁阀的供油油压是否正常非常关键：供油不正常时，不能指望输出油压正常；供油油路可用前面各章介绍的方法检查。",
+   "statement": "电磁阀的供油油压是否正常非常关键：供油不正常时，不能指望输出油压正常；供油油路可用前面各章介绍的方法检查。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p73:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0021",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0603",
+   "predicate": "has_limitation",
+   "object_id": null,
+   "value": "约 15%",
+   "statement": "用欧姆表测量电磁阀电阻往往只能查出约 15% 的电磁阀故障（本句在下页接续）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p73:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0022",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0603",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "为了更好地检测电磁阀，除了摇摆连接线，还需要加热电磁阀：加热时它的电学表现和机械运动不同于常温，而大多数电磁阀失效都发生在高温状态下。",
+   "statement": "为了更好地检测电磁阀，除了摇摆连接线，还需要加热电磁阀：加热时它的电学表现和机械运动不同于常温，而大多数电磁阀失效都发生在高温状态下。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p74:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0023",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0603",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 5-7 的图内标注列出：线圈过热、连接线失效、有脏物、焊接点虚脱，电路板搭铁不良，电线或接头腐蚀，以及 O 形圈变小导致底座漏油。",
+   "statement": "图 5-7 的图内标注列出：线圈过热、连接线失效、有脏物、焊接点虚脱，电路板搭铁不良，电线或接头腐蚀，以及 O 形圈变小导致底座漏油。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p74:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0024",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0606",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "开关 15～28Ω；脉宽调制 8～16Ω；线性 4～8Ω；更高频 1.5～5Ω",
+   "statement": "开关电磁阀（图 5-8）运动频率低、电阻值较高，平均电阻为 15～28Ω；脉宽调制电磁阀为 8～16Ω，新式线性电磁阀为 4～8Ω，频率更高的电磁阀则为 1.5～5Ω。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p74:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0025",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0606",
+   "predicate": "has_failure_mode",
+   "object_id": null,
+   "value": "开关电磁阀阻值偏高，线圈若长时间通过大电流就会过热，进而损伤线圈和焊点。书中举的例子是通用 4T65E 里的 1-2 档电磁阀：堵车时它一直通电，所以很容易烧掉。",
+   "statement": "开关电磁阀阻值偏高，线圈若长时间通过大电流就会过热，进而损伤线圈和焊点。书中举的例子是通用 4T65E 里的 1-2 档电磁阀：堵车时它一直通电，所以很容易烧掉。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p74:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 通用 4T65E 变速器 1-2 档电磁阀"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0026",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0606",
+   "predicate": "has_requirement",
+   "object_id": null,
+   "value": "开关电磁阀需要良好稳定的电压供应以及好的搭铁线路，否则工作不正常；这些电磁阀以外的失效点需要认真检查。",
+   "statement": "开关电磁阀需要良好稳定的电压供应以及好的搭铁线路，否则工作不正常；这些电磁阀以外的失效点需要认真检查。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p74:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0027",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0606",
+   "predicate": "has_failure_mode",
+   "object_id": null,
+   "value": "机械失效方面，单向球撞击塑料底座使底座变形；底座变形后电磁阀内电枢的运动增大，电枢轴会运动到超出正常磁场范围之外，使电磁阀失效。",
+   "statement": "机械失效方面，单向球撞击塑料底座使底座变形；底座变形后电磁阀内电枢的运动增大，电枢轴会运动到超出正常磁场范围之外，使电磁阀失效。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p74:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0028",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0606",
+   "predicate": "has_failure_mode",
+   "object_id": null,
+   "value": "另一个液压问题是进油压力过高，单向锁球无法密封；泄漏使输出压力下降，阀体里由这只电磁阀驱动的滑阀也就推不到应有位置。",
+   "statement": "另一个液压问题是进油压力过高，单向锁球无法密封；泄漏使输出压力下降，阀体里由这只电磁阀驱动的滑阀也就推不到应有位置。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p74:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0029",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0606",
+   "predicate": "has_test",
+   "object_id": null,
+   "value": "测试开关电磁阀最好的方法是用电磁阀测试仪；没有测试仪时，可先用阻抗值低的欧姆表测电阻，否则会影响阻值测试精度。",
+   "statement": "测试开关电磁阀最好的方法是用电磁阀测试仪；没有测试仪时，可先用阻抗值低的欧姆表测电阻，否则会影响阻值测试精度。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p74:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0030",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0606",
+   "predicate": "has_test",
+   "object_id": null,
+   "value": "其次用欧姆表测量此开关电磁阀是否单向导通二极管：这种电磁阀内部一般有内置二极管，如果双向都能导通，说明电磁阀已损坏。",
+   "statement": "其次用欧姆表测量此开关电磁阀是否单向导通二极管：这种电磁阀内部一般有内置二极管，如果双向都能导通，说明电磁阀已损坏。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p74:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0031",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0606",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 5-8 是典型的换档电磁阀照片。",
+   "statement": "图 5-8 是典型的换档电磁阀照片。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p74:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0032",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0606",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "电磁阀的电阻值会随温度升高而升高，所以在不同温度环境下测量会影响测得的阻值。",
+   "statement": "电磁阀的电阻值会随温度升高而升高，所以在不同温度环境下测量会影响测得的阻值。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p75:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0033",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0606",
+   "predicate": "has_limitation",
+   "object_id": null,
+   "value": "15%",
+   "statement": "仅使用欧姆表本身只能检测到 15% 的失效线圈或连接问题。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p75:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0034",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0606",
+   "predicate": "has_test",
+   "object_id": null,
+   "value": "对开关电磁阀还要对底座上的单向球做气压测试：通气并达到某个临界压力时，单向球会克服弹簧作用脱离底座；但在达到那个临界点以前，单向球不应该泄漏。",
+   "statement": "对开关电磁阀还要对底座上的单向球做气压测试：通气并达到某个临界压力时，单向球会克服弹簧作用脱离底座；但在达到那个临界点以前，单向球不应该泄漏。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p75:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0035",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0606",
+   "predicate": "has_test",
+   "object_id": null,
+   "value": "也可以用示波器观察开关电磁阀线圈的波形：图 5-9 是好波形，电磁阀达到瞬间高电压后通过搭铁线路迅速放电；图 5-10 的波形有问题，表明电磁阀搭铁线路有问题。",
+   "statement": "也可以用示波器观察开关电磁阀线圈的波形：图 5-9 是好波形，电磁阀达到瞬间高电压后通过搭铁线路迅速放电；图 5-10 的波形有问题，表明电磁阀搭铁线路有问题。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p75:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0036",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0606",
+   "predicate": "has_test",
+   "object_id": null,
+   "value": "图 5-11 显示某款变速器中 4 个开关电磁阀的示波图形：超速档和低速档电磁阀波形良好，而 2-4 档和低速/倒档电磁阀的波形显示电路接触不良或搭铁线路有问题。",
+   "statement": "图 5-11 显示某款变速器中 4 个开关电磁阀的示波图形：超速档和低速档电磁阀波形良好，而 2-4 档和低速/倒档电磁阀的波形显示电路接触不良或搭铁线路有问题。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p75:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0037",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0607",
+   "predicate": "has_reference",
+   "object_id": null,
+   "value": "很多福特和克莱斯勒的变速器把多个电磁阀和线路板组合成一体的电磁阀组；图 5-12 是福特/捷豹 5R55N 变速器的电磁阀组，由线性电磁阀和开关电磁阀组成。",
+   "statement": "很多福特和克莱斯勒的变速器把多个电磁阀和线路板组合成一体的电磁阀组；图 5-12 是福特/捷豹 5R55N 变速器的电磁阀组，由线性电磁阀和开关电磁阀组成。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p76:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 福特/捷豹 5R55N 变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0038",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0607",
+   "predicate": "has_failure_mode",
+   "object_id": null,
+   "value": "这类电磁阀组的线性电磁阀内部，电枢铜套、鼻突及其内部阀芯经常磨损，但最大的问题是线路板上的焊点和连接问题。",
+   "statement": "这类电磁阀组的线性电磁阀内部，电枢铜套、鼻突及其内部阀芯经常磨损，但最大的问题是线路板上的焊点和连接问题。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p76:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 福特/捷豹 5R55N 变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0039",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0607",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 5-12 为福特/捷豹 5R55N 的电磁阀组照片。",
+   "statement": "图 5-12 为福特/捷豹 5R55N 的电磁阀组照片。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p76:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 福特/捷豹 5R55N 变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0040",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0608",
+   "predicate": "has_reference",
+   "object_id": null,
+   "value": "20 世纪 80 年代中期，自动变速器开始嵌入电子系统：先是最简单的压力开关，然后是开关型电磁阀、电脑和各种传感器，接着某些型号引入脉宽调制型电磁阀来调控油压；现在许多这种电磁阀正升级到更先进的线性电磁阀。",
+   "statement": "20 世纪 80 年代中期，自动变速器开始嵌入电子系统：先是最简单的压力开关，然后是开关型电磁阀、电脑和各种传感器，接着某些型号引入脉宽调制型电磁阀来调控油压；现在许多这种电磁阀正升级到更先进的线性电磁阀。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p76:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0041",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0608",
+   "predicate": "applies_to",
+   "object_id": null,
+   "value": "线性电磁阀在欧系车上用得很多：沃尔沃装爱信 5 档 AW55-50SN/AW55-51SN，大众新款车装爱信 6 档 09G，蒙迪欧与沃尔沃则装爱信 6 档 AW TF80SC、TF-81SC。",
+   "statement": "线性电磁阀在欧系车上用得很多：沃尔沃装爱信 5 档 AW55-50SN/AW55-51SN，大众新款车装爱信 6 档 09G，蒙迪欧与沃尔沃则装爱信 6 档 AW TF80SC、TF-81SC。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p76:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: AW55-50SN/AW55-51SN、09G、AW TF80SC、TF-81SC"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0042",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0608",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "脉宽调制电磁阀接收的是周期性方波；改变占空比就能改变平均电流的大小，电磁阀因此能给出高低不同的输出油压。",
+   "statement": "脉宽调制电磁阀接收的是周期性方波；改变占空比就能改变平均电流的大小，电磁阀因此能给出高低不同的输出油压。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p76:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0043",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0608",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "8～16Ω；150～300Hz",
+   "statement": "脉宽调制电磁阀的电阻为 8～16Ω，工作信号频率为 150～300Hz；很多变速器的锁止电磁阀都是这种类型。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p76:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0044",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0608",
+   "predicate": "has_failure_mode",
+   "object_id": null,
+   "value": "脉宽调制电磁阀运动频率比开关型电磁阀更频繁，内部零件也更多，因此污染是一个主要问题；污染物来自不断流动的 ATF。",
+   "statement": "脉宽调制电磁阀运动频率比开关型电磁阀更频繁，内部零件也更多，因此污染是一个主要问题；污染物来自不断流动的 ATF。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p76:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04d:0045",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0608",
+   "predicate": "has_test",
+   "object_id": null,
+   "value": "这类电磁阀需要用热油冲刷来清洁；一般的电磁阀测试仪都有这种功能，可以在检测的同时用热的 ATF 进行自动冲洗（句子续于下页）。",
+   "statement": "这类电磁阀需要用热油冲刷来清洁；一般的电磁阀测试仪都有这种功能，可以在检测的同时用热的 ATF 进行自动冲洗（句子续于下页）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p76:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "本句在 pdf 76 页末截断，余文在 pdf 77"
+  }
+ ],
+ "edges": [],
+ "evidence": [
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p71:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 71,
+   "printed_page_label": "63",
+   "section_id": "c04d",
+   "asset_id": "",
+   "locator": "MD page:71 + page image p0071_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：吹气法收尾句、手工铰孔的推荐工具、200r/min 转速限制、驱动困难时检查对齐、手到底感",
+   "reader_model": "main-session (k3.1-pro-highspeed)"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p71:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 71,
+   "printed_page_label": "63",
+   "section_id": "c04d",
+   "asset_id": "c04d-71-1",
+   "locator": "MD page:71 图4-36、4-37 + page image p0071_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图4-36 快速曲柄；图4-37 低速气钻",
+   "reader_model": "main-session (k3.1-pro-highspeed)"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p72:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 72,
+   "printed_page_label": "64",
+   "section_id": "c04d",
+   "asset_id": "",
+   "locator": "MD page:72 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页第五章开头：电磁阀的作用、与阀体油路故障的区别、分开测试的原则、机械/电路两类失效",
+   "reader_model": "main-session (k3.1-pro-highspeed)"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p72:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 72,
+   "printed_page_label": "64",
+   "section_id": "c04d",
+   "asset_id": "c04d-72-1",
+   "locator": "MD page:72 (text layer; page image not opened) 图5-1（仅按图题登记）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "图5-1 脉宽调制电磁阀",
+   "reader_model": "main-session (k3.1-pro-highspeed)"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p72:e3",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 72,
+   "printed_page_label": "64",
+   "section_id": "c04d",
+   "asset_id": "",
+   "locator": "MD page:72 (text layer; page image not opened) 图5-2（仅按图题登记）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "图5-2 电磁阀的主要失效点（仅按图题登记）",
+   "reader_model": "main-session (k3.1-pro-highspeed)"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p73:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 73,
+   "printed_page_label": "65",
+   "section_id": "c04d",
+   "asset_id": "",
+   "locator": "MD page:73 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：线圈过热、机械失效占多数、塑料盖被单向球打坏",
+   "reader_model": "main-session (k3.1-pro-highspeed)"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p73:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 73,
+   "printed_page_label": "65",
+   "section_id": "c04d",
+   "asset_id": "",
+   "locator": "MD page:73 (text layer; page image not opened) 图5-3~5-6（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图5-3 至图5-6 常见机械失效点（仅按图题登记）",
+   "reader_model": "main-session (k3.1-pro-highspeed)"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p73:e3",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 73,
+   "printed_page_label": "65",
+   "section_id": "c04d",
+   "asset_id": "",
+   "locator": "MD page:73 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：接头断路、密封圈变形与更换、搭铁腐蚀",
+   "reader_model": "main-session (k3.1-pro-highspeed)"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p73:e4",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 73,
+   "printed_page_label": "65",
+   "section_id": "c04d",
+   "asset_id": "",
+   "locator": "MD page:73 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页末：供油油压的重要性及欧姆表只能查出约 15% 的故障（句子续至下页）",
+   "reader_model": "main-session (k3.1-pro-highspeed)"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p74:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 74,
+   "printed_page_label": "66",
+   "section_id": "c04d",
+   "asset_id": "",
+   "locator": "MD page:74 + page image p0074_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：加热检测的必要性；1. 开关电磁阀的阻值、过热烧毁、供电搭铁、底座变形、输入油压过高、测试仪与欧姆表二极管检查",
+   "reader_model": "main-session (k3.1-pro-highspeed)"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p74:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 74,
+   "printed_page_label": "66",
+   "section_id": "c04d",
+   "asset_id": "c04d-74-1",
+   "locator": "MD page:74 图5-7 + page image p0074_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图5-7 各种电路问题（图内标注过热、连接线失效、脏物、焊点虚脱、搭铁不良、腐蚀、O 形圈变小）",
+   "reader_model": "main-session (k3.1-pro-highspeed)"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p74:e3",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 74,
+   "printed_page_label": "66",
+   "section_id": "c04d",
+   "asset_id": "c04d-74-2",
+   "locator": "MD page:74 图5-8 + page image p0074_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图5-8 典型的换档电磁阀",
+   "reader_model": "main-session (k3.1-pro-highspeed)"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p75:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 75,
+   "printed_page_label": "67",
+   "section_id": "c04d",
+   "asset_id": "",
+   "locator": "MD page:75 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：电阻随温度变化、欧姆表的 15% 限制、单向球气压测试",
+   "reader_model": "main-session (k3.1-pro-highspeed)"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p75:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 75,
+   "printed_page_label": "67",
+   "section_id": "c04d",
+   "asset_id": "",
+   "locator": "MD page:75 (text layer; page image not opened) 图5-9、5-10（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图5-9 好的换档电磁阀波形；图5-10 有问题的换档电磁阀（仅按图题登记）",
+   "reader_model": "main-session (k3.1-pro-highspeed)"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p75:e3",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 75,
+   "printed_page_label": "67",
+   "section_id": "c04d",
+   "asset_id": "",
+   "locator": "MD page:75 (text layer; page image not opened) 图5-11（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图5-11 开关电磁阀的示波器图形（仅按图题登记）",
+   "reader_model": "main-session (k3.1-pro-highspeed)"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p76:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 76,
+   "printed_page_label": "68",
+   "section_id": "c04d",
+   "asset_id": "",
+   "locator": "MD page:76 + page image p0076_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页「2. 电磁阀组的问题」：福特/捷豹 5R55N 电磁阀组及其失效",
+   "reader_model": "main-session (k3.1-pro-highspeed)"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p76:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 76,
+   "printed_page_label": "68",
+   "section_id": "c04d",
+   "asset_id": "c04d-76-1",
+   "locator": "MD page:76 图5-12 + page image p0076_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图5-12 福特/捷豹 5R55N 的电磁阀组",
+   "reader_model": "main-session (k3.1-pro-highspeed)"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p76:e3",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 76,
+   "printed_page_label": "68",
+   "section_id": "c04d",
+   "asset_id": "",
+   "locator": "MD page:76 + page image p0076_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页「3. 脉宽调制电磁阀」开头：电子控制的发展与线性阀应用车型",
+   "reader_model": "main-session (k3.1-pro-highspeed)"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p76:e4",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 76,
+   "printed_page_label": "68",
+   "section_id": "c04d",
+   "asset_id": "",
+   "locator": "MD page:76 + page image p0076_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：脉宽调制原理、阻值与频率、污染问题与热油冲洗（末句截断）",
+   "reader_model": "main-session (k3.1-pro-highspeed)"
+  }
+ ],
+ "open_questions": [
+  "脉宽调制电磁阀的热油冲洗句在 pdf 76 末截断，续于 pdf 77（c05a）",
+  "图5-2 至图5-6、图5-9 至图5-11 只按图题登记，未开页图"
+ ]
+}
