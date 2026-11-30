@@ -1,0 +1,1579 @@
+{
+ "book_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+ "chapter_id": "c03c",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0501",
+   "label": "ABS电子控制器（ECU）",
+   "kind": "ECU",
+   "applicability": ""
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0502",
+   "label": "数字中央处理器（CPU）",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0503",
+   "label": "车轮速度传感器",
+   "kind": "Sensor",
+   "applicability": ""
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0504",
+   "label": "ECU输出电路",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0505",
+   "label": "ECU电源控制电路",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0506",
+   "label": "监测电路",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0507",
+   "label": "主继电器",
+   "kind": "Relay",
+   "applicability": ""
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0508",
+   "label": "电动液压泵继电器",
+   "kind": "Relay",
+   "applicability": ""
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0509",
+   "label": "电磁阀继电器",
+   "kind": "Relay",
+   "applicability": ""
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0510",
+   "label": "制动故障警告灯（红色）",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0511",
+   "label": "ABS故障警告灯（黄色）",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0512",
+   "label": "ABS系统",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0514",
+   "label": "保护二极管",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0515",
+   "label": "熔断器",
+   "kind": "Fuse",
+   "applicability": ""
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0516",
+   "label": "电动液压泵（直流电动机）",
+   "kind": "Actuator",
+   "applicability": ""
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0517",
+   "label": "压力调节器电磁阀",
+   "kind": "Actuator",
+   "applicability": ""
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0518",
+   "label": "ECU插接器",
+   "kind": "Connector",
+   "applicability": ""
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0519",
+   "label": "压力调节器",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0525",
+   "label": "专用诊断工具",
+   "kind": "Tool",
+   "applicability": ""
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0526",
+   "label": "故障存储器",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0527",
+   "label": "继电器",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0528",
+   "label": "电磁阀控制电路",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0529",
+   "label": "电动液压泵电路",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0530",
+   "label": "电源电路",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0531",
+   "label": "传感器电路",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0532",
+   "label": "电路保护装置",
+   "kind": "Component",
+   "applicability": ""
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0001",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0502",
+   "predicate": "processes_signal_from",
+   "object_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0503",
+   "value": null,
+   "statement": "数字中央处理器接收车轮速度传感器送来的信号，并在内部完成逻辑运算。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p62:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0002",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0502",
+   "predicate": "converts_to",
+   "object_id": null,
+   "value": "10位数字",
+   "statement": "它把随车轮速度变化的频率方波信号变换成10位数字量，同时滤掉车桥振动等因素产生的异常信号。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p62:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0003",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0502",
+   "predicate": "computes_and_commands",
+   "object_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0517",
+   "value": null,
+   "statement": "依据该数字算出制动车轮的滑移率和车轮角速度变化量，再转化为发往压力调节器电磁阀的执行命令。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p62:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0004",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0501",
+   "predicate": "has_part",
+   "object_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0502",
+   "value": "两个CPU协同工作",
+   "statement": "ABS的电子控制器（ECU）一般由两个中央处理器（CPU）协同运行，因而其工作可靠性与安全性明显提高。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p62:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0005",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0501",
+   "predicate": "has_figure",
+   "object_id": null,
+   "value": "图2-22",
+   "statement": "图2-22展示了电子控制器（ECU）的外形（仅按图题登记，图未目检）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p62:e6"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "图2-22图形内容未目检（reader无图像输入）"
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0006",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0506",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "ECU的故障检测器与故障信号指示器",
+   "statement": "OCR残句表明，监测电路充当ECU的故障检测器与故障信号指示器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p62:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "该句在OCR中为孤立残句，所属小节不明，可能承接上一章ECU输入电路部分"
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0007",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0504",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "数字控制命令转模拟控制信号并放大输出",
+   "statement": "输出电路把微处理器发出的数字式控制命令变成减压、保压、增压制动三种模拟控制信号，放大后送往控制继电器、电磁阀、电动泵等执行器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p62:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0008",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0505",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "稳定ECU供电电压",
+   "statement": "电源控制电路使供给ECU的电压保持在稳定范围内，避免电压过高损坏ECU、或电压过低导致ABS系统工作失常。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p62:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0009",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0505",
+   "predicate": "detects_fault_of",
+   "object_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0512",
+   "value": null,
+   "statement": "该电路还具备故障监测、存储与警告功能：一旦察觉输入/输出电路、微处理器、电磁阀控制电路、电动液压泵等出现故障信号，便立即让ABS停止工作并转入常规制动状态。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p63:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "监",
+    "测",
+    "到",
+    "输",
+    "入",
+    "/",
+    "输",
+    "出",
+    "电",
+    "路",
+    "、",
+    "微",
+    "处",
+    "理",
+    "器",
+    "、",
+    "电",
+    "磁",
+    "阀",
+    "控",
+    "制",
+    "电",
+    "路",
+    "、",
+    "电",
+    "动",
+    "液",
+    "压",
+    "泵",
+    "等",
+    "故",
+    "障",
+    "信",
+    "号",
+    "时",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0010",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0505",
+   "predicate": "indicates_fault_of",
+   "object_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0511",
+   "value": null,
+   "statement": "与此同时故障被写入存储器，仪表盘上的ABS警告灯被点亮，用以提醒驾驶员系统存在异常。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p63:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0011",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0525",
+   "predicate": "reads_fault_codes_from",
+   "object_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0526",
+   "value": null,
+   "statement": "维修检查时，借助专用诊断工具可把存储器中保存的故障以代码形式显示出来。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p63:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "维",
+    "修",
+    "检",
+    "查",
+    "时",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0012",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0501",
+   "predicate": "has_characteristic",
+   "object_id": null,
+   "value": "控制过程随机变化",
+   "statement": "书中指出，ECU对ABS系统的控制——包括车轮速度信号的采集、运算以及指令的发出——都是随机变化的。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p63:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0013",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0527",
+   "predicate": "defined_as",
+   "object_id": null,
+   "value": "电磁式电路控制开关",
+   "statement": "继电器在本书中被定义为一种电磁式电路控制开关。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p63:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0014",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0512",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "主继电器、电动液压泵继电器、电磁阀继电器",
+   "statement": "ABS控制电路里一般配有主继电器、电动液压泵继电器与电磁阀继电器这三种继电器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p63:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0015",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0512",
+   "predicate": "has_variation",
+   "object_id": null,
+   "value": "继电器装用数量随车型而异",
+   "statement": "由于ABS类型不同，实际装用继电器的数量也不一样：有的车型只装主继电器与电动液压泵继电器，有的车型三种全装，还有的车型仅装后两种。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p63:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "随",
+    "车",
+    "型",
+    "/",
+    "A",
+    "B",
+    "S",
+    "类",
+    "型",
+    "而",
+    "异",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0016",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0507",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "控制ABS故障警告灯并为ECU提供工作电压",
+   "statement": "主继电器的功用是控制ABS故障警告灯，并向ABS系统的ECU提供工作电压（即蓄电池电压）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p63:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0017",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0508",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "控制泵电机电路通断",
+   "statement": "电动液压泵继电器用来控制液压泵直流电动机电路的接通与断开。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p63:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0018",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0508",
+   "predicate": "has_terminal",
+   "object_id": null,
+   "value": "86/85/87/30四个接线端子",
+   "statement": "日本车用ABS压力调节器采用普通开关继电器，共四个接线端子；在86号与85号端子间施加蓄电池电压时继电器触点闭合，87号与30号端子间随之导通。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p63:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 日本车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0019",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0508",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "87-30端子间电阻约0Ω",
+   "statement": "用万用表电阻档测量87号与30号端子之间的电阻应约为0Ω。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p63:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "OCR作“02”，按上下文判读为0Ω，未能目检原页确认"
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0020",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0508",
+   "predicate": "has_figure",
+   "object_id": null,
+   "value": "图2-23",
+   "statement": "图2-23给出了液压泵电动机继电器的图示（仅按图题登记，图未目检）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p64:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "图2-23图形内容未目检（reader无图像输入）"
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0021",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0508",
+   "predicate": "controls",
+   "object_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0516",
+   "value": null,
+   "statement": "点火开关接通后，蓄电池电流经压力控制开关流入电动液压泵继电器线圈，触点被吸合；随后蓄电池电流经30A熔断器和该继电器触点向液压泵直流电动机供电，使其运转。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p64:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "点",
+    "火",
+    "开",
+    "关",
+    "接",
+    "通",
+    "后",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0022",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0508",
+   "predicate": "failure_disables",
+   "object_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0516",
+   "value": null,
+   "statement": "该继电器一旦发生故障或损坏，电动液压泵会因缺少工作电流而停转，系统制动压力随之降低。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p64:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0023",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0509",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "控制电磁阀线圈电路与ABS故障警告灯电路通断",
+   "statement": "波许ABS系统装有电磁阀继电器，其功用是控制电磁阀线圈电路与ABS故障警告灯电路的通断。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p64:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 波许ABS系统"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0024",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0509",
+   "predicate": "has_terminal",
+   "object_id": null,
+   "value": "85号端子（线圈接地端）",
+   "statement": "该继电器线圈的一端（85号端子）在ECU的控制下接地。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p64:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 波许ABS系统"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0025",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0509",
+   "predicate": "failure_disables",
+   "object_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0517",
+   "value": null,
+   "statement": "电磁阀继电器一旦发生故障或损坏，压力调节器（电磁阀）即停止工作，ABS系统因失去调压功能而关闭。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p64:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0026",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0509",
+   "predicate": "has_figure",
+   "object_id": null,
+   "value": "图2-24",
+   "statement": "图2-24展示了电磁阀继电器的图示（仅按图题登记，图未目检）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p64:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "图2-24图形内容未目检（reader无图像输入）"
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0027",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0508",
+   "predicate": "removable_from",
+   "object_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0519",
+   "value": null,
+   "statement": "电动液压泵继电器与电磁阀继电器均可单独从压力调节器上拆下来检测和更换。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p65:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0028",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0519",
+   "predicate": "has_figure",
+   "object_id": null,
+   "value": "图2-25",
+   "statement": "图2-25给出了日本4WAS压力调节器的电路连接（仅按图题登记，图未目检）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p65:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 日本4WAS压力调节器"
+   ],
+   "counterexamples": "",
+   "unknowns": "图2-25图形内容未目检（reader无图像输入）"
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0029",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0512",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "红色制动故障警告灯、黄色（琥珀色）ABS故障警告灯",
+   "statement": "ABS系统设有两个故障警告灯，均位于仪表盘上：红色为制动故障警告灯，黄色（琥珀色）为ABS故障警告灯。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p65:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0030",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0511",
+   "predicate": "normal_illumination",
+   "object_id": null,
+   "value": "点火ON时与红灯几乎同亮，约3s",
+   "statement": "点火开关接通（ON）时，红色制动警告灯与黄色ABS警告灯几乎同时点亮，前者亮的时间较短，ABS警告灯约亮3s。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p65:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "点",
+    "火",
+    "开",
+    "关",
+    "接",
+    "通",
+    "（",
+    "O",
+    "N",
+    "）",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0031",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0511",
+   "predicate": "normal_illumination",
+   "object_id": null,
+   "value": "起动后建压泵转时两灯再亮，可达十几至几十秒",
+   "statement": "发动机起动后，蓄压器建立压力、电动液压泵投入工作时，两个警告灯会再次点亮，持续时间可达十几秒甚至几十秒。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p65:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "发",
+    "动",
+    "机",
+    "起",
+    "动",
+    "后",
+    "，",
+    "蓄",
+    "压",
+    "器",
+    "建",
+    "压",
+    "、",
+    "电",
+    "动",
+    "液",
+    "压",
+    "泵",
+    "工",
+    "作",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0032",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0510",
+   "predicate": "normal_illumination",
+   "object_id": null,
+   "value": "驻车制动并接通点火开关时应亮",
+   "statement": "停车时使用驻车制动器制动并接通点火开关，红色制动警告灯应当点亮。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p65:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "停",
+    "车",
+    "使",
+    "用",
+    "驻",
+    "车",
+    "制",
+    "动",
+    "器",
+    "制",
+    "动",
+    "并",
+    "接",
+    "通",
+    "点",
+    "火",
+    "开",
+    "关",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0033",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0510",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "警告灯灯泡（发光二极管）或其电路故障",
+   "statement": "在上述应亮工况下灯若不亮，说明故障警告灯的灯泡（发光二极管）或其电路存在故障，需要检查排除。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p66:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "应",
+    "亮",
+    "工",
+    "况",
+    "下",
+    "灯",
+    "不",
+    "亮",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0034",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0510",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "制动液不足或蓄压器压力过低",
+   "statement": "红色制动警告灯常亮，说明制动液不足（液面降得过低）或者蓄压器压力低于14000kPa；此时常规制动装置与ABS系统都无法正常工作，要及时检查排除。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p66:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "红",
+    "色",
+    "制",
+    "动",
+    "警",
+    "告",
+    "灯",
+    "常",
+    "亮",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0035",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0511",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "ECU检测到系统故障",
+   "statement": "黄色ABS警告灯常亮，说明ABS电子控制器（ECU）已检测到系统存在故障，须及时检查排除。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p66:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "黄",
+    "色",
+    "A",
+    "B",
+    "S",
+    "警",
+    "告",
+    "灯",
+    "常",
+    "亮",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0036",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0530",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "蓄电池、点火开关、熔断器等（部分系统含主继电器）",
+   "statement": "电源电路由蓄电池、点火开关和熔断器等组成；有些ABS系统的电源电路还装用主继电器，用于向ECU提供工作电压；该电路若出现断路（或接触不良）、短路、搭铁，会使整个系统工作不良或不能工作。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p66:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "书中注明“参见图5-19”，该图在本书后文，超出本章页范围"
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0037",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0531",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "把制动车轮速度信号（交流电压）传送到ECU",
+   "statement": "传感器电路的作用是把制动车轮的速度信号（交流电压）传送给ECU；书中图5-19里带虚线的导线为车轮速度传感器屏蔽线；该电路若出现断路（或接触不良）、短路、搭铁或屏蔽线接地不良，均会使ABS工作不良。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p66:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "书中注明“参见图5-19”，该图在本书后文，超出本章页范围"
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0038",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0528",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "在ECU控制下通断电磁阀线圈电路与ABS警告灯电路并供电",
+   "statement": "该电路由电磁阀、电磁阀继电器等组成，在ECU的控制下负责接通与断开电磁阀线圈电路及ABS警告灯电路，并向电磁阀与ABS警告灯供给工作电流。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p66:e4",
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p67:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0039",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0529",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "为泵电机提供工作电流",
+   "statement": "该电路主要由泵用直流电动机、电动泵继电器与熔断器等部分构成，作用是给泵电机供给工作电流；一旦存在断路（含接触不良）、短路或搭铁，泵将无法运转、制动系统制动液压力随之下降，ABS也就不能工作。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p67:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0040",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0532",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "保护二极管、电路保护熔断器",
+   "statement": "ABS电路的保护装置通常由ECU的保护二极管和电路保护熔断器组成。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p67:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0041",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0514",
+   "predicate": "protects",
+   "object_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0501",
+   "value": null,
+   "statement": "该二极管串接在主继电器与黄色ABS故障警告灯之间，其作用是阻止蓄电池电流从正极直接经主继电器灌入ECU，从而避免ECU损坏。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p67:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0042",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0515",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "防止电路短路过载烧损元件与线束",
+   "statement": "为避免电路短路过载烧坏电器元件与线束，各主要控制电路均装有熔断器（见图5-19）；某条电路出现断路故障时，应先检查该电路的熔断器是否烧断。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p67:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "书中注明“见图5-19”，该图在本书后文，超出本章页范围"
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0043",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0512",
+   "predicate": "wiring_principle",
+   "object_id": null,
+   "value": "以ECU插接器为中心独立连线、互为并联",
+   "statement": "电路连接原则之一：各条电路均以ECU插接器为中心独立走线，彼此之间呈并联关系。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p67:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0044",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0518",
+   "predicate": "has_pin",
+   "object_id": null,
+   "value": "电源输入端子1个、接地端子3个",
+   "statement": "为保证ECU工作可靠，其插接器配一个电源输入端子、三个接地端子。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p67:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0045",
+   "subject_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0518",
+   "predicate": "has_connector",
+   "object_id": null,
+   "value": "各电路导线连接均采用插接器",
+   "statement": "电路连接原则还包括：系统各电路导线的连接均采用插接器（该条后续要求及第（4）条延续至下一页，超出本章范围）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p67:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "连接原则第（3）条后半句与第（4）条在page:68，超出本范围，未抽取"
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0158",
+   "from_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0502",
+   "to_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0503",
+   "predicate": "processes_signal_from",
+   "claim_id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0001"
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0159",
+   "from_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0502",
+   "to_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0517",
+   "predicate": "computes_and_commands",
+   "claim_id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0003"
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0160",
+   "from_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0501",
+   "to_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0502",
+   "predicate": "has_part",
+   "claim_id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0004"
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0161",
+   "from_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0505",
+   "to_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0512",
+   "predicate": "detects_fault_of",
+   "claim_id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0009"
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0162",
+   "from_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0505",
+   "to_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0511",
+   "predicate": "indicates_fault_of",
+   "claim_id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0010"
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0163",
+   "from_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0525",
+   "to_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0526",
+   "predicate": "reads_fault_codes_from",
+   "claim_id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0011"
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0164",
+   "from_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0508",
+   "to_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0516",
+   "predicate": "controls",
+   "claim_id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0021"
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0165",
+   "from_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0508",
+   "to_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0516",
+   "predicate": "failure_disables",
+   "claim_id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0022"
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0166",
+   "from_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0509",
+   "to_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0517",
+   "predicate": "failure_disables",
+   "claim_id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0025"
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0167",
+   "from_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0508",
+   "to_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0519",
+   "predicate": "removable_from",
+   "claim_id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0027"
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0168",
+   "from_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0514",
+   "to_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0501",
+   "predicate": "protects",
+   "claim_id": "claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c03c:0041"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p62:e1",
+   "source_book_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+   "pdf_page_index": 62,
+   "printed_page_label": "52",
+   "section_id": "c03c",
+   "asset_id": "c03c-62-b01",
+   "locator": "MD page:62（OCR 文字层；reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "数字中央处理器接收轮速传感器信号做逻辑运算，把频率方波变成10位数字并滤除车桥振动干扰，再算滑移率与轮速变化并转成电磁阀执行命令",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p62:e2",
+   "source_book_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+   "pdf_page_index": 62,
+   "printed_page_label": "52",
+   "section_id": "c03c",
+   "asset_id": "c03c-62-b03",
+   "locator": "MD page:62（OCR 文字层；reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "ABS的ECU通常由两个CPU协同工作，可靠性与安全性因此提高",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p62:e3",
+   "source_book_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+   "pdf_page_index": 62,
+   "printed_page_label": "52",
+   "section_id": "c03c",
+   "asset_id": "c03c-62-b03",
+   "locator": "MD page:62（OCR 文字层；reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "OCR残句称监测电路是ECU的故障检测器和故障信号指示器，所属小节不明",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p62:e4",
+   "source_book_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+   "pdf_page_index": 62,
+   "printed_page_label": "52",
+   "section_id": "c03c",
+   "asset_id": "c03c-62-b04",
+   "locator": "MD page:62（OCR 文字层；reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "输出电路把微处理器的数字控制命令转为减压/保压/增压制动模拟信号，放大后送控制继电器、电磁阀、电动泵等执行器",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p62:e5",
+   "source_book_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+   "pdf_page_index": 62,
+   "printed_page_label": "52",
+   "section_id": "c03c",
+   "asset_id": "c03c-62-b05",
+   "locator": "MD page:62（OCR 文字层；reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "电源控制电路稳定供给ECU的电压，防电压过高损坏ECU或过低致ABS工作失常",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p62:e6",
+   "source_book_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+   "pdf_page_index": 62,
+   "printed_page_label": "52",
+   "section_id": "c03c",
+   "asset_id": "c03c-62-1",
+   "locator": "MD page:62 图2-22（OCR 文字层；reader 无图像输入）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图2-22为电子控制器(ECU)外形图，仅按图题登记，图未目检",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p63:e1",
+   "source_book_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+   "pdf_page_index": 63,
+   "printed_page_label": "53",
+   "section_id": "c03c",
+   "asset_id": "c03c-63-b01",
+   "locator": "MD page:63（OCR 文字层；reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "电源控制电路监测到各电路/微处理器/电磁阀控制电路/电动泵故障时停ABS转常规制动，故障存入存储器并点亮ABS警告灯，可用专用诊断工具读故障码",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p63:e2",
+   "source_book_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+   "pdf_page_index": 63,
+   "printed_page_label": "53",
+   "section_id": "c03c",
+   "asset_id": "c03c-63-b02",
+   "locator": "MD page:63（OCR 文字层；reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "ECU对轮速信号的采集、运算与指令发出都是随机变化的",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p63:e3",
+   "source_book_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+   "pdf_page_index": 63,
+   "printed_page_label": "53",
+   "section_id": "c03c",
+   "asset_id": "c03c-63-b04",
+   "locator": "MD page:63（OCR 文字层；reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "继电器是电磁式电路控制开关；ABS通常装主继电器/电动液压泵继电器/电磁阀继电器，装用数量随车型而异",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p63:e4",
+   "source_book_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+   "pdf_page_index": 63,
+   "printed_page_label": "53",
+   "section_id": "c03c",
+   "asset_id": "c03c-63-b05",
+   "locator": "MD page:63（OCR 文字层；reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "主继电器控制ABS故障警告灯并为ECU提供蓄电池工作电压",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p63:e5",
+   "source_book_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+   "pdf_page_index": 63,
+   "printed_page_label": "53",
+   "section_id": "c03c",
+   "asset_id": "c03c-63-b06",
+   "locator": "MD page:63（OCR 文字层；reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "电动液压泵继电器控制泵电机电路通断；日本车ABS用四端子普通开关继电器，86/85加蓄电池电压触点闭合、87/30导通，87-30间电阻约0Ω(OCR作02)",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p64:e1",
+   "source_book_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+   "pdf_page_index": 64,
+   "printed_page_label": "54",
+   "section_id": "c03c",
+   "asset_id": "c03c-64-1",
+   "locator": "MD page:64 图2-23（OCR 文字层；reader 无图像输入）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图2-23为液压泵电动机继电器图，仅按图题登记，图未目检",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p64:e2",
+   "source_book_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+   "pdf_page_index": 64,
+   "printed_page_label": "54",
+   "section_id": "c03c",
+   "asset_id": "c03c-64-b02",
+   "locator": "MD page:64（OCR 文字层；reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "点火开关接通后继电器线圈吸合触点，蓄电池经30A熔断器与继电器触点向泵电机供电使其运转",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p64:e3",
+   "source_book_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+   "pdf_page_index": 64,
+   "printed_page_label": "54",
+   "section_id": "c03c",
+   "asset_id": "c03c-64-b02",
+   "locator": "MD page:64（OCR 文字层；reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "泵继电器故障或损坏则泵电机无电流停转，系统制动压力降低",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p64:e4",
+   "source_book_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+   "pdf_page_index": 64,
+   "printed_page_label": "54",
+   "section_id": "c03c",
+   "asset_id": "c03c-64-b03",
+   "locator": "MD page:64（OCR 文字层；reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "波许ABS的电磁阀继电器控制电磁阀线圈电路与ABS警告灯电路通断，85号端子受ECU控制接地；其故障则电磁阀停工作、ABS失去调压而关闭",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p64:e5",
+   "source_book_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+   "pdf_page_index": 64,
+   "printed_page_label": "54",
+   "section_id": "c03c",
+   "asset_id": "c03c-64-2",
+   "locator": "MD page:64 图2-24（OCR 文字层；reader 无图像输入）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图2-24为电磁阀继电器图，仅按图题登记，图未目检",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p65:e1",
+   "source_book_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+   "pdf_page_index": 65,
+   "printed_page_label": "55",
+   "section_id": "c03c",
+   "asset_id": "c03c-65-b01",
+   "locator": "MD page:65（OCR 文字层；reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "电动液压泵继电器与电磁阀继电器均可单独从压力调节器拆下检测更换；日本4WAS压力调节器电路连接见图2-25",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p65:e2",
+   "source_book_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+   "pdf_page_index": 65,
+   "printed_page_label": "55",
+   "section_id": "c03c",
+   "asset_id": "c03c-65-1",
+   "locator": "MD page:65 图2-25（OCR 文字层；reader 无图像输入）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图2-25为4WAS压力调节器电路图，仅按图题登记，图未目检",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p65:e3",
+   "source_book_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+   "pdf_page_index": 65,
+   "printed_page_label": "55",
+   "section_id": "c03c",
+   "asset_id": "c03c-65-b03",
+   "locator": "MD page:65（OCR 文字层；reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "ABS有两个故障警告灯位于仪表盘：红色为制动故障警告灯，黄色(琥珀色)为ABS故障警告灯",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p65:e4",
+   "source_book_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+   "pdf_page_index": 65,
+   "printed_page_label": "55",
+   "section_id": "c03c",
+   "asset_id": "c03c-65-b04",
+   "locator": "MD page:65（OCR 文字层；reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "正常发亮三工况：点火ON两灯几乎同亮(ABS灯约3s)；起动后建压泵转两灯再亮可达十几至几十秒；驻车制动加点火ON红灯应亮",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p66:e1",
+   "source_book_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+   "pdf_page_index": 66,
+   "printed_page_label": "56",
+   "section_id": "c03c",
+   "asset_id": "c03c-66-b01",
+   "locator": "MD page:66（OCR 文字层；reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "应亮不亮为灯泡(发光二极管)或电路故障；红灯常亮=制动液不足或蓄压器压力低于14000kPa(常规制动与ABS均失效)；黄灯常亮=ECU检出系统故障",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p66:e2",
+   "source_book_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+   "pdf_page_index": 66,
+   "printed_page_label": "56",
+   "section_id": "c03c",
+   "asset_id": "c03c-66-b03",
+   "locator": "MD page:66（OCR 文字层；reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "电源电路由蓄电池、点火开关、熔断器等组成，有些装主继电器向ECU供电；断路/短路/搭铁致系统工作不良或不工作",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p66:e3",
+   "source_book_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+   "pdf_page_index": 66,
+   "printed_page_label": "56",
+   "section_id": "c03c",
+   "asset_id": "c03c-66-b04",
+   "locator": "MD page:66（OCR 文字层；reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "传感器电路把制动车轮速度信号(交流电压)传给ECU，虚线为传感器屏蔽线；断路/短路/搭铁/屏蔽接地不良致ABS工作不良",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p66:e4",
+   "source_book_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+   "pdf_page_index": 66,
+   "printed_page_label": "56",
+   "section_id": "c03c",
+   "asset_id": "c03c-66-b05",
+   "locator": "MD page:66（OCR 文字层；reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "电磁阀控制电路标题起于本页末，正文跨页至page:67",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p67:e1",
+   "source_book_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+   "pdf_page_index": 67,
+   "printed_page_label": "57",
+   "section_id": "c03c",
+   "asset_id": "c03c-67-b01",
+   "locator": "MD page:67（OCR 文字层；reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "电磁阀控制电路由电磁阀、电磁阀继电器组成，在ECU控制下通断电磁阀线圈电路与ABS警告灯电路并为其提供工作电流",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p67:e2",
+   "source_book_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+   "pdf_page_index": 67,
+   "printed_page_label": "57",
+   "section_id": "c03c",
+   "asset_id": "c03c-67-b02",
+   "locator": "MD page:67（OCR 文字层；reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "电动液压泵电路由泵电机、电动泵继电器、熔断器组成，为泵电机供电；故障则泵不转、制动液压力下降、ABS不工作",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p67:e3",
+   "source_book_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+   "pdf_page_index": 67,
+   "printed_page_label": "57",
+   "section_id": "c03c",
+   "asset_id": "c03c-67-b03",
+   "locator": "MD page:67（OCR 文字层；reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "电路保护装置由保护二极管(接主继电器与黄色ABS警告灯之间，防蓄电池电流直灌ECU)与各主要电路熔断器组成",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p67:e4",
+   "source_book_id": "book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+   "pdf_page_index": 67,
+   "printed_page_label": "57",
+   "section_id": "c03c",
+   "asset_id": "c03c-67-b04",
+   "locator": "MD page:67（OCR 文字层；reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "电路连接原则：各电路以ECU插接器为中心独立连线互为并联；插接器电源输入端子一个、接地端子三个；导线连接均采用插接器(未完，续至page:68)",
+   "reader_model": "glm-flash-free"
+  }
+ ],
+ "open_questions": [
+  "page:62监测电路残句（监测电路为ECU的故障检测器和故障信号指示器）所属小节不明，可能承接上一章ECU输入电路部分，待与c03b对照确认归属",
+  "page:64页脚印刷页码OCR作86，与pdf-10偏移（应为printed 54）冲突，按偏移取值54",
+  "page:63电动泵继电器87/30端子间电阻OCR作02，按上下文判读为0Ω，未经图像目检确认",
+  "图2-22、图2-23、图2-24、图2-25均未目检（reader无图像输入），仅按图题登记",
+  "正文三处引用图5-19（电源电路、传感器电路、熔断器），该图在本书后文，超出本章页范围，未抽取",
+  "电路连接原则第（3）条后半句与第（4）条（屏蔽线破损更换等）延续至page:68，超出本范围，未抽取"
+ ]
+}

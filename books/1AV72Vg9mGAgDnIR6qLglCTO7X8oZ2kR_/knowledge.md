@@ -3360,6 +3360,198 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p103:e3.  
 - **has_fix**: 表3-3最后一栏给出的排除方法：确认制动片是否为原厂件、是否已磨到极限，有异常就更换。  
   Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p103:e3.  
+- **has_symptom**: 2008年款广州本田雅阁3.5L轿车做完4轮保养后，路试发现制动效果比以前更差，踩制动踏板时有僵硬的感觉。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p104:e1.  
+- **has_diagnosis_step**: 第1步将车辆升起后用手转动4个车轮，未发现卡滞现象；同时检查制动管路，没有出现泄漏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p104:e1.  
+- **has_diagnosis_step**: 第2步因制动液刚更换且液位正常，于是怀疑制动系统内部进入了空气。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p104:e1.  
+- **has_diagnosis_step**: 第3步拧松各卡钳的排气螺钉，对4个车轮执行排空操作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p104:e1.  
+- **has_fix**: 第4步重新添加制动液后进行路试，制动感觉正常，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p104:e1.  
+- **root_cause**: 故障点为制动管路内存在空气，导致制动不灵活、踏板发僵；书中强调更换制动管路或零部件时务必执行排空操作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p104:e1.  
+- **has_symptom**: 2006年款广州本田雅阁2.4L轿车在平地上拉起驻车制动后，车辆仍然可以被推动，属驻车制动系统故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p104:e1.  
+- **has_diagnosis_step**: 第1～3步举升车辆后部并用安全架支撑在底盘大梁上；完全松开驻车制动拉杆；拆下中心控制台盖。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p104:e1.  
+- **has_diagnosis_step**: 第4步将驻车制动拉杆拉动一个齿轮（图3-41）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p104:e1.  
+- **has_diagnosis_step**: 第5步按图3-42拧紧调节螺母（A），直到后轮转动时驻车制动带有一点轻微卡滞为止。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p104:e1.  
+- **has_fix**: 第6步将驻车制动拉杆拉起至响6～7次后重新检查，驻车制动恢复正常，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p104:e1.  
+- **root_cause**: 故障点为驻车制动调整不当，需通过拧紧调节螺母重新调整驻车制动行程（案例标题即“驻车制动调整不当故障”）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p104:e1.  
+- **has_symptom**: 2007年款广州本田雅阁2.4L轿车遭水淹，维修后试车发现制动时没有助力，且制动不灵活。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p104:e1.  
+- **has_diagnosis_step**: 第1步检查制动液和制动管路，没有泄漏，且制动液都已更换过，说明这部分没有故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p104:e1.  
+- **has_diagnosis_step**: 第2步踩下制动踏板时感觉踏板位置有时偏高，于是重新排空，试车后故障依旧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p104:e1.  
+- **has_diagnosis_step**: 第3步检查助力泵真空软管、真空管路、单向阀、制动主缸等，均未发现异常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p105:e1.  
+- **has_finding**: 第4步确认制动系统无异常后，用同一款车的真空助力泵替换试车，制动正常，据此判定真空助力泵有故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p105:e1.  
+- **root_cause**: 故障点为真空助力泵损坏，导致制动时失去助力（通过同款件替换试车确认）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p105:e1.  
+- **has_fix**: 第5步更换真空助力泵后，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p105:e1.  
+- **has_symptom**: 2006年款广州本田雅阁2.4L轿车行驶了12万km，ABS故障指示灯点亮，急制动时ABS失效。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p105:e1.  
+- **has_diagnosis_step**: 第1步先关掉点火开关，查看发动机舱盖下熔断器/继电器盒里的18号熔丝（20A），未见异常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p105:e1.  
+- **has_finding**: 第2步用HDS将故障码清除后重新读取，显示DTC-54：失效保护继电器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p105:e1.  
+- **has_diagnosis_step**: 第3步查看电路图，确认8号端子是失效保护继电器的电源线，随后断开ABS调制器控制装置25芯插头。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p105:e1.  
+- **has_finding**: 第4步按图3-43测量ABS调制器控制装置25芯插头8号端子与车身之间的电压，为12.3V，属正常电压，说明线路没有问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p105:e1.  
+- **root_cause**: 故障点为ABS调制器控制装置本身：控制线路正常、插头无锈蚀或氧化，更换该控制装置后故障消失。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p105:e1.  
+- **has_fix**: 第5～6步更换ABS调制器控制装置后清除故障码并路试，ABS工作正常；再用HDS读取故障码不再显示，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p105:e1.  
+- **has_symptom**: 2006年款广州本田雅阁2.4L轿车的ABS故障指示灯点亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p105:e1.  
+- **has_finding**: 第1步用HDS读取ABS故障码，显示DTC-71：轮胎直径偏差。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p105:e1.  
+- **has_diagnosis_step**: 第2步按故障码提示检查全部轮胎，尺寸都正确，并将轮胎压力调节到一致；清除故障码后路试复检，仍然显示DTC-71。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p105:e1.  
+- **root_cause**: 故障点为4个车轮的轮速传感器安装不到位（安装不正确）：轮胎直径偏差信号来自轮速传感器，由此引发间歇性故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p105:e1.  
+- **has_fix**: 第3步重新安装轮速传感器后路试，故障指示灯恢复正常，故障排除；维修小结提示维修ABS时应先弄清系统工作原理再分析，不能盲目检修。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p105:e1.  
+- **has_symptom**: 2006年款广州本田雅阁2.4L轿车行驶了8.9万km后，ABS指示灯间歇性点亮，并伴随ABS工作不稳定的现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p105:e1.  
+- **has_diagnosis_step**: 第1步将点火开关打开至ON（Ⅱ）位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p105:e1.  
+- **has_finding**: 第2步用HDS检查DTC，显示DTC-83：ECM/PCM通信错误。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p106:e1.  
+- **has_diagnosis_step**: 第3步用HDS清除DTC，关闭点火开关，再重新打开至ON（Ⅱ）位置准备复检。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p106:e1.  
+- **has_finding**: 第4步复检仍显示DTC-83；检查VSA调制器控制装置37芯插头，端子无松动，G202搭铁也正常；换用运行良好的VSA调制器控制装置重新测试后，故障指示灯恢复正常，据此判定VSA调制器内部有故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p106:e1.  
+- **root_cause**: 故障点为VSA调制器控制装置内部故障（通过替换良好件后故障灯恢复正常确认）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p106:e1.  
+- **has_fix**: 第5步更换VSA调制器后，故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p106:e1.  
+- **has_symptom**: 2008年款广州本田雅阁2.4L轿车，用户反映空调不制冷，此前因压缩机损坏已更换新压缩机总成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p106:e1.  
+- **has_finding**: 第1步连接空调压力表测量制冷系统压力，发现制冷剂不足。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p106:e1.  
+- **has_diagnosis_step**: 第2步重新给空调系统加压到2.0MPa，保持30min左右，结果系统无泄漏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p106:e1.  
+- **has_diagnosis_step**: 第3步拆掉压力表接头，检查高、低压管气门芯的密封情况，未发现有泄漏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p106:e1.  
+- **has_finding**: 第4～5步拆下压缩机并取下电磁离合器检查：压缩机油不够且颜色发黑，离合器主动盘与从动盘之间可见烧损痕迹，说明离合器已明显打滑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p106:e1.  
+- **has_diagnosis_step**: 第6步更换压缩机离合器，并对整个空调系统做清洗（含冷凝器、蒸发器、膨胀阀及高低压管路），更换1个储液干燥罐后加注压缩机油约60mL，装复系统检漏无泄漏，然后抽真空。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p106:e1.  
+- **has_finding**: 第7步起动发动机加注制冷剂：加完第1瓶时低压约0.1MPa、高压表显示0.3MPa；加完第2瓶时压缩机突然发出很大的排气声，发动机随之严重抖动，压缩机传动带也开始打滑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p106:e1.  
+- **has_finding**: 第8步观察压力表：低压约0.15MPa、高压0.5～0.6MPa，同时发动机熄火；仔细观察可见制冷剂从压缩机上盖的泄压阀排出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p106:e1.  
+- **has_diagnosis_step**: 第9～10步拆下压缩机上盖检查未发现异常；更换上盖后装车试压正常，再加注压缩机油并重新起动发动机加注制冷剂，结果上次的故障重现。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p106:e1.  
+- **root_cause**: 故障点为高压侧异物堵塞：拆下冷凝器用压缩空气向内吹气，从冷凝器出口吹出1块黑色小塑料片，正是它造成压缩机至冷凝器间高压管路堵塞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p106:e1.  
+- **has_fix**: 第12步更换压缩机至冷凝器间的高压管，清洗冷凝器后重新加注压缩机油并添加700g制冷剂，此时低压表0.25MPa、高压表1.4MPa，故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p106:e1.  
+- **has_note**: 维修小结：充注一段时间后压缩机至冷凝器之间的实际压力已经很高，而高压表接口接在冷凝器到干燥罐之间的铝管上，读数并不是真实高压值；由于堵塞发生在接口之前，便出现冷凝器一端压力特高、另一端表显压力却不高的假象；压力达到一定程度后泄压阀开始泄压，离合器与空调传动带因压力过高而打滑，发动机因负荷过大而熄火。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p106:e1, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p107:e1.  
+- **has_symptom**: 2006年款广州本田雅阁2.4L轿车装有自动空调系统（具备故障自诊断功能），车主反映打开空调制冷开关时压缩机不能吸合，空调系统不制冷。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p107:e1.  
+- **has_finding**: 第1步起动发动机并打开空调制冷开关，压缩机吸合一下便立即断开；散热风扇都能正常运转，但空调鼓风机只能高速运转。据此分析压缩机及其线路正常，疑点落在空调系统的控制部分：可能是输入空调控制器的传感器、开关或其线路有故障，也可能是空调控制器本身有故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p107:e1.  
+- **has_diagnosis_step**: 第2步执行自诊断：点火开关置ON，温度调节键先转到MAX COOL位置、再转到MAX HOT位置，过1min后按住AUTO键，最后按下OFF键；结果系统温度显示屏上没有故障码，表明各传感器、开关及线路均无问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p107:e1.  
+- **has_diagnosis_step**: 第3步针对鼓风机只有高速档、无低速档的现象，对照电路图检查鼓风机系统：断开空调控制器与功率晶体管两侧的线束插接器，接通点火开关后将功率晶体管线束侧插接器的3号端子搭铁，鼓风机立即高速运转（正常）；再测功率晶体管插接器4号端子与搭铁、以及1号端子和2号端子分别与空调控制器插接器6号端子、5号端子的导通性，也都正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p107:e1.  
+- **has_finding**: 第4步恢复线路后起动发动机、开制冷开关，均匀转动鼓风机转速调节键，测得功率晶体管插接器2号端子的信号电压变化同样均匀，说明控制鼓风机转速的电压信号正常，问题疑似在功率晶体管上；因仓库无该型号备件而车主急用车，遂分别测量功率晶体管侧插接器1号、2号、4号端子与晶体管c、b、e极的导通性，发现2号端子与b极之间是断开的——仔细检查发现该2号端子与b极之间串联了一只2A的熔丝，且已烧断。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p107:e1.  
+- **root_cause**: 故障点为功率晶体管插接器2号端子与晶体管b极之间串联的2A熔丝烧断，使空调控制器输出的鼓风机转速控制信号无法送达功率晶体管b极。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p107:e1.  
+- **has_fix**: 更换烧断的熔丝并装复检查时拆下的部件后试车，鼓风机运转恢复正常，空调压缩机工作也正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p107:e1.  
+- **has_note**: 维修小结：鼓风机转速调节键处于某一位置时，空调控制器会向功率晶体管b极输出对应的控制信号；由于b极与其插接器2号端子之间断路，晶体管收不到该信号，鼓风机便不能正常工作，并使功率晶体管插接器1号端子的电压持续保持在13.92V左右；该端子与PCM的6号端子相通，PCM随即切断空调压缩机和冷却风扇的控制电路，于是出现上述故障现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p107:e1.  
+- **has_symptom**: 2008年款广州本田雅阁2.4L轿车空调制冷效果变差，并且出现间歇性的制冷。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p107:e1.  
+- **has_finding**: 第1步将空调歧管压力表接到制冷管路的高、低压管上，测得低压为120kPa、高压为1350kPa，说明系统压力偏低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p107:e1.  
+- **has_diagnosis_step**: 第2步检查制冷管路，没有出现油迹、也没有管路松动的现象，说明制冷系统泄漏的可能性不大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p107:e1.  
+- **has_finding**: 第3步分析：空调间歇性制冷一般是系统低压保护开关在起作用——因压力过低，低压保护开关自动切断离合器的工作，使制冷系统呈间歇性工作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p108:e1.  
+- **root_cause**: 故障点为制冷剂量不足导致系统压力偏低，低压保护开关随之切断离合器，外在表现为间歇性制冷（书中未指明具体泄漏点）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p107:e1, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p108:e1.  
+- **has_fix**: 第4步先放掉空调内的制冷剂，再次抽真空并加入450～500g制冷剂，之后制冷效果明显好转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p108:e1.  
+- **has_finding**: 第5步关闭所有车门窗，把温度计放入中央出风口，5min后温度计指示温度降到4℃，说明空调制冷正常，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p108:e1.  
+- **has_symptom**: 2008年款广州本田雅阁2.0L轿车行驶2万km，开空调时有时突然没有制冷效果，同时右前照灯自然点亮但远光灯亮度弱，仪表板上对应指示灯不显示，喷水器也不喷水。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p108:e1.  
+- **has_finding**: 第1步用HDS读取故障码，显示：U0155（驾驶人侧MICU与仪表控制模块失去通信）、U1203（驾驶人侧MICU与乘客侧MICU失去通信）、U1202（乘客侧MICU与驾驶人侧MICU失去通信）、U0155（与仪表控制模块失去通信）、U1202（与驾驶人侧MICU失去通信）等与车身通信相关的故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p108:e1.  
+- **has_diagnosis_step**: 第2步更换仪表和驾驶人侧MICU后检查，故障依旧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p108:e1.  
+- **has_diagnosis_step**: 第3步检查确认该车没有加装任何附加电子设备；第4步怀疑MICU遭电磁干扰，转而检查点火系统，其部件全部为原厂件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p108:e1.  
+- **has_diagnosis_step**: 第5步对各控制单元的连接插头逐一检查，没有发现接触不良或松动的现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p108:e1.  
+- **has_finding**: 第6步测量B-CAN通信线路导通，并测得B-CAN基准电压为2.5V左右。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p108:e1.  
+- **has_finding**: 第7步采用逐一隔离法：把车门多路控制器和HVAC控制单元、仪表、雨量传感器以及防起动控制单元逐个断开，断到HVAC控制单元时故障现象消失，据此判定故障在HVAC。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p108:e1.  
+- **root_cause**: 故障点为HVAC控制单元：逐一断开各总线节点时只有断开它故障现象才消失，更换后故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p108:e1.  
+- **has_fix**: 第8步更换HVAC控制单元并清除故障码，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p108:e1.  
+- **has_note**: 维修小结：总线通信类故障可分为四类——①HDS与车辆无法通信；②HDS与控制模块无法通信；③HDS通信正常但故障码显示有故障（如多个故障集中在同一个故障控制单元）；④MICU受点火的强电磁干扰等；一般采用逐一隔离的维修方法有助于确定故障部位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p108:e1.  
+- **has_symptom**: 2008年款广州本田雅阁2.4L轿车因空调不制冷入厂检修，充注完制冷剂后，压缩机仍然不吸合。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p108:e1.  
+- **has_diagnosis_step**: 第1步起动发动机后按下空调面板的冷气开关，散热器后方的冷却风扇与冷凝器风扇都能随之运转，唯独压缩机不吸合。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p108:e1.  
+- **has_finding**: 第2步检查压缩机电磁离合器继电器，短接其1号与2号端子时，离合器能够吸合。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p109:e1.  
+- **has_finding**: 第3步在该继电器座上的3号与4号端子之间串接一只试灯检查，发现故障的直接原因在于发动机控制单元ECM/PCM没有执行吸合指令。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p109:e1.  
+- **root_cause**: 故障点为ECM/PCM控制单元本身存在故障（位于前乘客脚底板下，经替换检查确认）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p109:e1.  
+- **has_fix**: 第5步换上新的ECM/PCM并完成匹配后，故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p109:e1.  
+- **has_symptom**: 2007年款广州本田雅阁2.4L轿车（配置K24A4发动机），因电池电量不足导致发动机无法起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p109:e1.  
+- **has_diagnosis_step**: 第1步蓄电池刚更换才一周，说明蓄电池本身没有故障，判断可能存在蓄电池放电现象，于是对蓄电池进行漏电检查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p109:e1.  
+- **has_finding**: 第2步断开蓄电池负极，将万用表调到直流电流档测量车辆静态下的电流（图3-44），结果显示暗电流为2.82A，超出正常范围，说明蓄电池放电严重。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p109:e1.  
+- **has_finding**: 第3步逐一断开熔丝并测量暗电流变化，以判断可能出现异常放电的用电设备；当断开发动机舱盖下熔断器/继电器盒内的12号熔丝（即压缩机熔丝）时，电流下降至0.09A（图3-45），该数值处于暗电流正常技术范围内，说明压缩机控制线路存在自放电故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p109:e1.  
+- **root_cause**: 故障点为压缩机继电器处于常闭状态，导致压缩机自放电，并波及其他用电设备一起消耗蓄电池电量。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p109:e1.  
+- **has_fix**: 第4步对压缩机供电电路检查后，更换压缩机继电器，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p109:e1.  
+- **has_symptom**: 2006年款广州本田雅阁2.4L轿车压缩机能正常起动，但空调不凉，且冷凝器风扇不工作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p109:e1.  
+- **has_diagnosis_step**: 第1步先查发动机舱盖下熔断器/继电器盒中的9号熔丝（20A）与30号熔丝（7.5A），两者均正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p109:e1.  
+- **has_diagnosis_step**: 第2步拆下冷凝器风扇继电器进行测试，没有发现异常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p109:e1.  
+- **has_finding**: 第3步按图3-46测量冷凝器风扇继电器4P插头1号端子与车身之间的电压，为12V（本页文字到此为止，后续判断、故障点与处理位于 page:110，超出本抽取范围）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p109:e1.  
+- **captioned_as**: 书中图3-41的图题为“驻车制动拉杆”，驻车制动调整案例第4步拉动拉杆时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p104:e2.  
+- **captioned_as**: 书中图3-42的图题为“驻车制动调节螺母”，同案例第5步拧紧调节螺母（A）时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p104:e3.  
+- **captioned_as**: 书中图3-43的图题为“测试ABS调制器控制装置8号端子电压”，ABS失效保护继电器案例第4步测25芯插头8号端子电压时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p105:e2.  
+- **captioned_as**: 书中图3-44的图题为“检查蓄电池放电操作”，压缩机异常放电案例第2步测静态暗电流时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p109:e2.  
+- **captioned_as**: 书中图3-45的图题为“检查暗电流的操作”，同案例第3步断开12号熔丝后暗电流降至0.09A时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p109:e3.  
 - **lists_dtc**: 表 1-2 中故障码 P0301 对应的检测项目是「检测到1号气缸缺火」，MIL 状态为点亮。  
   Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
 - **lists_dtc**: 表 1-2 中故障码 P0302 对应的检测项目是「检测到2号气缸缺火」，MIL 状态为点亮。  

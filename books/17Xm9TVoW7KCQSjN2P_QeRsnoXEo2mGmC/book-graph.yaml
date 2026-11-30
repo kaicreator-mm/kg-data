@@ -1,7 +1,7 @@
 book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
 schema_version: 1.0.0
 ontology_version: automotive-books-kg-ontology-1.0
-graph_revision: 12
+graph_revision: 13
 source:
   drive_file_id: 17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
   title: 汽车构造（第2版）
@@ -3312,6 +3312,118 @@ entities:
   label: 奥迪100型轿车后悬架
   kind: System
   applicability: 奥迪100
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1601
+  label: 多连杆式独立悬架
+  kind: System
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1602
+  label: 电控悬架
+  kind: System
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1603
+  label: 被动悬架（传统悬架）
+  kind: Concept
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1604
+  label: 主动悬架
+  kind: System
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1605
+  label: 半主动悬架
+  kind: System
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1606
+  label: 执行机构
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1607
+  label: 测量系统
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1608
+  label: 控制系统
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1609
+  label: 能源系统
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1610
+  label: 电子控制单元ECU
+  kind: ECU
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1611
+  label: 传感器
+  kind: Sensor
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1612
+  label: 电控空气主动悬架（A-ECS）
+  kind: System
+  applicability: 三菱GALANT
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1613
+  label: 电子控制悬架系统
+  kind: System
+  applicability: 丰田LEXUS LS400
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1614
+  label: 转向系（第十章）
+  kind: System
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1615
+  label: 机械转向系
+  kind: System
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1616
+  label: 动力转向系
+  kind: System
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1617
+  label: 转向中心
+  kind: Concept
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1618
+  label: 转弯半径
+  kind: Parameter
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1619
+  label: 转向盘自由行程
+  kind: Parameter
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1620
+  label: 内外转向轮偏转角理想关系公式
+  kind: Formula
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1621
+  label: 最小转弯半径公式
+  kind: Formula
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1622
+  label: 转向加力装置
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1623
+  label: 转向操纵机构
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1624
+  label: 转向器
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1625
+  label: 转向传动机构
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1626
+  label: 转向盘
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1627
+  label: 转向轴
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1628
+  label: 转向管柱
+  kind: Component
+  applicability: ''
 claims:
 - id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c07:0001
   subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k01
@@ -26522,6 +26634,756 @@ claims:
   - '适用对象: 捷达'
   counterexamples: ''
   unknowns: 图面未目检，仅登记图题与图注。
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0001
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1601
+  predicate: has_figure
+  object_id: null
+  value: 图9-48
+  statement: 图9-48为多连杆式独立悬架的结构图（本范围首页图题，承接上一章多连杆式正文）。文字层只有图题、没有图注零件表，图面未目检。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p228:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图面未目检，图注零件表未出现在文字层。
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0002
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1603
+  predicate: has_definition
+  object_id: null
+  value: 刚度阻尼行驶中不可调节的传统悬架
+  statement: 传统悬架的刚度与阻尼按经验或优化设计确定，汽车行驶过程中无法调节，行驶平顺性和乘坐舒适性会受一定影响，因此称为被动悬架。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p228:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0003
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1602
+  predicate: has_definition
+  object_id: null
+  value: 刚度阻尼可随行驶条件动态自适应调节
+  statement: 电控悬架的刚度与阻尼特性可随汽车行驶条件动态自适应调节，使悬架系统一直处于最佳减振状态。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p228:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0004
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1602
+  predicate: has_type
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1604
+  value: null
+  statement: 电控悬架分为主动悬架与半主动悬架两大类，主动悬架是其中之一。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p228:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0005
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1602
+  predicate: has_type
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1605
+  value: null
+  statement: 半主动悬架是电控悬架两大类中的另一类。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p228:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0006
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1604
+  predicate: has_definition
+  object_id: null
+  value: 按运动状态与路面状况适时调节刚度阻尼力
+  statement: 主动悬架按汽车的运动状态与路面状况，适时调整悬架的刚度与阻尼力，使悬架保持最佳减振状态。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p228:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0007
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1604
+  predicate: has_composition
+  object_id: null
+  value: 执行机构、测量系统、控制系统、能源系统
+  statement: 主动悬架在被动悬架（弹性元件、减振器、导向装置）基础上附加一个可控制作用力的装置，通常由测量系统、执行机构、控制系统、能源系统四个部分构成（图9-49）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p228:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0008
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1604
+  predicate: has_figure
+  object_id: null
+  value: 图9-49
+  statement: 图9-49为电控主动空气悬架。文字层只有图题、无图注，图面未目检。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p228:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图面未目检。
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0009
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1606
+  predicate: has_function
+  object_id: null
+  value: 执行控制系统指令，一般为力或转矩发生器
+  statement: 执行机构负责执行控制系统的指令，一般是力发生器或转矩发生器，例如液压缸、油气室、伺服电动机、电磁铁等。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p229:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0010
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1607
+  predicate: has_function
+  object_id: null
+  value: 测量系统各种状态，为控制系统提供依据
+  statement: 测量系统测定系统的各种状态量，为控制系统提供依据。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p229:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0011
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1607
+  predicate: has_part
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1611
+  value: null
+  statement: 测量系统包括各种传感器。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p229:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0012
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1608
+  predicate: has_function
+  object_id: null
+  value: 处理数据并发出控制指令
+  statement: 控制系统负责处理数据并发出各种控制指令。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p229:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0013
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1608
+  predicate: has_part
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1610
+  value: null
+  statement: 控制系统的核心部件是电子计算机ECU。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p229:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0014
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1609
+  predicate: has_function
+  object_id: null
+  value: 为其余各部分提供能量
+  statement: 能源系统为执行机构、测量系统、控制系统等以上各部分提供能量。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p229:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0015
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1612
+  predicate: has_feature
+  object_id: null
+  value: 主动调节阻尼力、车身高度、行驶姿态、弹性元件刚度
+  statement: 三菱GALANT轿车装备的电控空气主动悬架（A-ECS，图9-50）能按自身负载情况、行驶状态与路面情况等，主动调整悬架阻尼力、车身高度、行驶姿态和弹性元件刚度等多项参数，使汽车相关性能保持最佳状态。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p229:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 三菱GALANT'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0016
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1612
+  predicate: has_figure
+  object_id: null
+  value: 图9-50
+  statement: 图9-50为三菱电子控制主动悬架系统，图注按编号列出27个元件：前储气筒、回油泵继电器、空气压缩机继电器、电磁阀、ECS电源继电器、加速度计开关、节气门位置传感器、制动灯开关、车速传感器、转角传感器、右后车门开关、后电磁阀总成、电子控制单元ECU、阻尼力转换执行器、左后车门开关、后储气筒、后高度传感器、左前车门开关、ECS开关、阻尼力转换执行器（步进电动机型）、加速度计位置、空气压缩机总成、G传感器（横向加速度传感器）、前高度传感器、系统禁止开关、空气干燥器、流量控制电磁阀总成。图面未目检。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p229:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 三菱GALANT'
+  counterexamples: ''
+  unknowns: 图面未目检，仅登记图题与图注。
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0017
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1605
+  predicate: has_definition
+  object_id: null
+  value: 刚度或阻尼力之一或两者均可按需调节
+  statement: 半主动悬架指弹性元件刚度与减振器阻尼力之中的一项或两项都能按需要调节的悬架。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p229:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0018
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1605
+  predicate: has_advantage
+  object_id: null
+  value: 品质接近主动悬架，结构简单、损耗小、成本低
+  statement: 半主动悬架的控制品质接近主动悬架，同时结构简单、能量损耗小、成本低，因而有较好的应用前景。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p229:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0019
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1613
+  predicate: has_type
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1605
+  value: null
+  statement: 丰田LEXUS LS400轿车的电子控制悬架（图9-51）是一种典型的半主动悬架。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p229:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 丰田LEXUS LS400'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0020
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1613
+  predicate: has_feature
+  object_id: null
+  value: 综合控制车身高度、弹簧刚度、减振器阻尼力
+  statement: 该悬架可综合控制车身高度、弹簧刚度和减振器阻尼力，因而乘坐舒适性与操纵稳定性良好。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p229:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 丰田LEXUS LS400'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0021
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1613
+  predicate: has_composition
+  object_id: null
+  value: 阻尼力可调减振器、空气弹簧、悬架控制执行器、转向盘转角传感器、高度传感器、悬架控制开关、悬架电子控制单元、高度控制开关、高度控制阀、排气电磁阀、干燥器、空气压缩机、节气门位置传感器
+  statement: 该系统主要由阻尼力可调减振器、空气弹簧、悬架控制执行器、转向盘转角传感器、高度传感器、悬架控制开关、悬架电子控制单元、高度控制开关、高度控制阀、排气电磁阀、干燥器、空气压缩机及节气门位置传感器等组成。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p229:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 丰田LEXUS LS400'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0022
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1613
+  predicate: has_figure
+  object_id: null
+  value: 图9-51
+  statement: 图9-51为丰田LEXUS LS400轿车电控悬架系统主要元件的分布图，图注按编号列出20个元件：1号高度控制继电器、发电机调节器、干燥器及排气阀、悬架高度调节空气压缩机、1号高度控制阀、主节气门位置传感器、门灯开关、悬架控制ECU、2号高度控制继电器、后悬架高度调节执行（原文如此，疑脱'器'字）、高度调节信号接口、车高调节控制开关、2号高度控制阀及止回阀、后悬架高度传感器、LRC开关、悬架高度调节开关、转向角传感器、停车灯开关、前悬架高度调节执行器、前悬架高度传感器。图面未目检。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p230:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 丰田LEXUS LS400'
+  counterexamples: ''
+  unknowns: 图面未目检；图注第10项'后悬架高度调节执行'原文疑脱'器'字。
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0023
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1614
+  predicate: has_function
+  object_id: null
+  value: 按需要改变行驶方向并克服侧向干扰自行转向
+  statement: 转向系使汽车按驾驶人的需要改变行驶方向；当路面侧向干扰力使车轮自行转向时，转向系能克服这种自行转向，使汽车恢复原行驶方向（第十章第一节，本范围自page:231起进入第十章）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p231:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0024
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1614
+  predicate: has_type
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1615
+  value: null
+  statement: 按转向能源的不同，转向系可分成两大类，机械转向系为其中之一。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p231:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0025
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1614
+  predicate: has_type
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1616
+  value: null
+  statement: 动力转向系是按转向能源划分的两大类转向系中的另一类。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p231:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0026
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1615
+  predicate: has_definition
+  object_id: null
+  value: 以驾驶人体力为转向能源，又称人力转向系
+  statement: 机械转向系靠驾驶人的体力提供转向能源，故又称人力转向系（布置见图10-1和图10-2）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p231:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0027
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1615
+  predicate: has_figure
+  object_id: null
+  value: 图10-1
+  statement: 图10-1为货车机械转向系示意图，图注按编号列出13个零件：右转向节、转向梯形臂、转向横拉杆、左转向节、转向节臂、转向直拉杆、转向器摇臂、转向器、万向节、转向传动轴、转向柱、转向盘（其中转向梯形臂为2号和4号两件）。图面未目检。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p231:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图面未目检，仅登记图题与图注。
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0028
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1615
+  predicate: has_figure
+  object_id: null
+  value: 图10-2
+  statement: 图10-2为轿车机械转向系示意图，图注按编号列出8个零件：转向盘、安全转向柱、转向节、车轮、转向节臂、左横拉杆与右横拉杆、转向减振器、转向器。图面未目检。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p231:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图面未目检，仅登记图题与图注。
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0029
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1616
+  predicate: has_definition
+  object_id: null
+  value: 兼用驾驶人体力与发动机动力为转向能源
+  statement: 动力转向系兼用驾驶人体力与发动机动力作为转向能源；正常情况下，转向所需能量仅小部分来自驾驶人，大部分由发动机经转向加力装置提供。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p232:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 正
+  - 常
+  - 情
+  - 况
+  - 下
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0030
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1616
+  predicate: has_feature
+  object_id: null
+  value: 加力装置失效时驾驶人仍可独力转向
+  statement: 即使转向加力装置失效，一般仍要能让驾驶人单凭体力完成汽车转向任务。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p232:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 转
+  - 向
+  - 加
+  - 力
+  - 装
+  - 置
+  - 失
+  - 效
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0031
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1616
+  predicate: has_part
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1622
+  value: null
+  statement: 动力转向系由机械转向系加设一套转向加力装置构成（图10-3）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p232:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0032
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1616
+  predicate: has_figure
+  object_id: null
+  value: 图10-3
+  statement: 图10-3为动力转向系示意图，图注按编号列出12个零件：转向盘、转向轴、转向中间轴、转向油管、转向泵、转向油罐、转向节臂、转向横拉杆、转向摇臂、整体式转向器、转向横拉杆（另一处）、转向减振器。图面未目检。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p232:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图面未目检，仅登记图题与图注。
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0033
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1617
+  predicate: has_definition
+  object_id: null
+  value: 转向时所有车轮轴线的交点O
+  statement: 为避免转向时路面给汽车行驶带来附加阻力并加剧轮胎磨损，要求转向时全部车轮的轴线都相交于同一点，该交点O称为转向中心，可使各车轮均作纯滚动、阻力与轮胎磨损最小。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p232:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0034
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1620
+  predicate: has_formula
+  object_id: null
+  value: cotα=cotβ+B/L
+  statement: 在把车轮视为绝对刚体的假设下，内转向轮偏转角β应大于外转向轮偏转角α，两角的理想关系为 cotα=cotβ+B/L；式中B为轮距（两侧主销轴线与地面交点之间的距离），L为汽车轴距。
+  source_kind: BOOK_FORMULA_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p232:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 车
+  - 轮
+  - 为
+  - 绝
+  - 对
+  - 刚
+  - 体
+  - 的
+  - 假
+  - 设
+  - 条
+  - 件
+  - 下
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0035
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1618
+  predicate: has_definition
+  object_id: null
+  value: 转向中心O到外转向轮与地面接触点的距离R
+  statement: 由转向中心O至外转向轮与地面接触点的距离R称为汽车转弯半径；转弯半径越小，汽车转向所需场地越小，机动性能越好。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p232:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0036
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1618
+  predicate: has_figure
+  object_id: null
+  value: 图10-4
+  statement: 图10-4为汽车转向示意图，是说明转弯半径与转向中心关系的配图（图题在page:233）。文字层仅有图题、无图注，图面未目检。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p233:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图面未目检。
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0037
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1621
+  predicate: has_formula
+  object_id: null
+  value: Rmin=L/sinαmax
+  statement: 外转向轮偏转角取最大值αmax时转弯半径最小，此时 Rmin=L/sinαmax（Rmin为最小转弯半径，L为汽车轴距，αmax为外转向轮最大偏转角）。
+  source_kind: BOOK_FORMULA_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p233:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 外
+  - 转
+  - 向
+  - 轮
+  - 偏
+  - 转
+  - 角
+  - 达
+  - 最
+  - 大
+  - 值
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0038
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1619
+  predicate: has_definition
+  object_id: null
+  value: 转向盘空转阶段的角行程
+  statement: 转向盘自由行程指转向盘在空转阶段中的角行程。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p233:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0039
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1619
+  predicate: has_limit
+  object_id: null
+  value: 最好不超过10°～15°；超过25°～30°必须调整
+  statement: 转向盘自由行程能缓和路面冲击、避免驾驶人过度紧张，但过大会过分影响转向灵敏性；从对应汽车直线行驶的中间位置向任一方向，自由行程最好不超过10°～15°；零件磨损严重使其超过25°～30°时，必须进行调整。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p233:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0040
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1615
+  predicate: has_part
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1623
+  value: null
+  statement: 机械转向系由三大部分组成（第二节），转向操纵机构是其中之一。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p233:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0041
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1615
+  predicate: has_part
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1624
+  value: null
+  statement: 转向器是机械转向系三大组成部分之一。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p233:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0042
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1615
+  predicate: has_part
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1625
+  value: null
+  statement: 转向传动机构是机械转向系三大组成部分之一。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p233:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0043
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1623
+  predicate: has_part
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1626
+  value: null
+  statement: 转向操纵机构的主要部件包括转向盘（图10-5）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p233:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0044
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1623
+  predicate: has_part
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1627
+  value: null
+  statement: 转向操纵机构的主要部件包括转向轴。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p233:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0045
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1623
+  predicate: has_part
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1628
+  value: null
+  statement: 转向操纵机构的主要部件包括转向管柱。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p233:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0046
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1623
+  predicate: has_feature
+  object_id: null
+  value: 转向盘与转向器轴线相交成角度时用万向节和传动轴
+  statement: CA1091和EQ1090E型货车因总布置要求，转向盘与转向器的轴线相交成一定角度，结构上采用万向节和传动轴（图10-1）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p233:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 因
+  - 总
+  - 布
+  - 置
+  - 要
+  - 求
+  - '适用对象: CA1091、EQ1090E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0047
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1623
+  predicate: has_figure
+  object_id: null
+  value: 图10-5
+  statement: 图10-5为奥迪100型轿车转向操纵机构，图注按编号列出8个零件：安全支架、转向柱转换器、转向盘、喇叭接触板、转向角限制器外壳、转向柱套管、安全转向柱、法兰套管。图面未目检。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p233:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 奥迪100'
+  counterexamples: ''
+  unknowns: 图面未目检，仅登记图题与图注。
 edges:
 - id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0001
   from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k01
@@ -30028,6 +30890,76 @@ edges:
   to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1539
   predicate: has_part
   claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09e:0052
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0714
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1602
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1604
+  predicate: has_type
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0004
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0715
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1602
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1605
+  predicate: has_type
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0005
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0716
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1607
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1611
+  predicate: has_part
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0011
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0717
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1608
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1610
+  predicate: has_part
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0013
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0718
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1613
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1605
+  predicate: has_type
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0019
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0719
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1614
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1615
+  predicate: has_type
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0024
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0720
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1614
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1616
+  predicate: has_type
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0025
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0721
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1616
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1622
+  predicate: has_part
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0031
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0722
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1615
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1623
+  predicate: has_part
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0040
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0723
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1615
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1624
+  predicate: has_part
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0041
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0724
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1615
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1625
+  predicate: has_part
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0042
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0725
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1623
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1626
+  predicate: has_part
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0043
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0726
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1623
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1627
+  predicate: has_part
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0044
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0727
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1623
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1628
+  predicate: has_part
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09f:0045
 evidence:
 - id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p139:e1
   source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
@@ -34099,6 +35031,196 @@ evidence:
   source_kind: BOOK_BODY_DIRECT
   observation_summary: 支持多连杆式独立悬架定义（3～5根杆件）、折中原理及轮距前束变化小的优点
   reader_model: kimi-for-coding
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p228:e1
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 228
+  printed_page_label: '222'
+  section_id: c09f
+  asset_id: c09f-228-b03
+  locator: MD page:228 + PDF 文字层核对（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持被动悬架与电控悬架概念、电控悬架两大类划分、主动悬架定义及其四部分组成
+  reader_model: kimi-for-coding
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p228:e2
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 228
+  printed_page_label: '222'
+  section_id: c09f
+  asset_id: c09f-228-1
+  locator: MD page:228 图9-48（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 登记图9-48多连杆式独立悬架结构图题；文字层无图注零件表，图面未目检
+  reader_model: kimi-for-coding
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p228:e3
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 228
+  printed_page_label: '222'
+  section_id: c09f
+  asset_id: c09f-228-2
+  locator: MD page:228 图9-49（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 登记图9-49电控主动空气悬架图题；文字层无图注，图面未目检
+  reader_model: kimi-for-coding
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p229:e1
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 229
+  printed_page_label: '223'
+  section_id: c09f
+  asset_id: c09f-229-b01
+  locator: MD page:229 + PDF 文字层核对（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持主动悬架四部分各自作用、三菱GALANT A-ECS调节能力、半主动悬架定义与优点、LEXUS LS400半主动悬架类型、综合控制能力与组成部件
+  reader_model: kimi-for-coding
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p229:e2
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 229
+  printed_page_label: '223'
+  section_id: c09f
+  asset_id: c09f-229-1
+  locator: MD page:229 图9-50（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 登记图9-50三菱电子控制主动悬架系统图题及27项图注元件名，图面未目检
+  reader_model: kimi-for-coding
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p230:e1
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 230
+  printed_page_label: '224'
+  section_id: c09f
+  asset_id: c09f-230-1
+  locator: MD page:230 图9-51（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 登记图9-51丰田LEXUS LS400电控悬架元件分布图题及20项图注元件名，图面未目检
+  reader_model: kimi-for-coding
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p231:e1
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 231
+  printed_page_label: '225'
+  section_id: c09f
+  asset_id: c09f-231-b02
+  locator: MD page:231 + PDF 文字层核对（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持第十章开头转向系功用、按转向能源的两大类划分、机械转向系（人力转向系）定义
+  reader_model: kimi-for-coding
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p231:e2
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 231
+  printed_page_label: '225'
+  section_id: c09f
+  asset_id: c09f-231-1
+  locator: MD page:231 图10-1（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 登记图10-1货车机械转向系示意图图题及13项图注零件名，图面未目检
+  reader_model: kimi-for-coding
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p231:e3
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 231
+  printed_page_label: '225'
+  section_id: c09f
+  asset_id: c09f-231-2
+  locator: MD page:231 图10-2（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 登记图10-2轿车机械转向系示意图图题及8项图注零件名，图面未目检
+  reader_model: kimi-for-coding
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p232:e1
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 232
+  printed_page_label: '226'
+  section_id: c09f
+  asset_id: c09f-232-b01
+  locator: MD page:232 + PDF 文字层核对（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持动力转向系定义、正常工况下能量来源分配、加力装置失效时的驾驶人独力转向要求、由机械转向系加设转向加力装置构成
+  reader_model: kimi-for-coding
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p232:e2
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 232
+  printed_page_label: '226'
+  section_id: c09f
+  asset_id: c09f-232-1
+  locator: MD page:232 图10-3（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 登记图10-3动力转向系示意图图题及12项图注零件名，图面未目检
+  reader_model: kimi-for-coding
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p232:e3
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 232
+  printed_page_label: '226'
+  section_id: c09f
+  asset_id: c09f-232-b03
+  locator: MD page:232 + PDF 文字层核对（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持转向中心定义（所有车轮轴线交于一点O、纯滚动、阻力与磨损最小）
+  reader_model: kimi-for-coding
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p232:e4
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 232
+  printed_page_label: '226'
+  section_id: c09f
+  asset_id: c09f-232-2
+  locator: MD page:232 公式cotα=cotβ+B/L（文字层；reader 无图像输入）
+  source_kind: BOOK_FORMULA_DIRECT
+  observation_summary: 支持绝对刚体假设下内外转向轮偏转角理想关系式及B（轮距）、L（轴距）符号含义
+  reader_model: kimi-for-coding
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p232:e5
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 232
+  printed_page_label: '226'
+  section_id: c09f
+  asset_id: c09f-232-b05
+  locator: MD page:232 + PDF 文字层核对（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持转弯半径R的定义（转向中心O到外转向轮接地点距离）及越小越机动的结论
+  reader_model: kimi-for-coding
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p233:e1
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 233
+  printed_page_label: '227'
+  section_id: c09f
+  asset_id: c09f-233-2
+  locator: MD page:233 公式Rmin=L/sinαmax（文字层；reader 无图像输入）
+  source_kind: BOOK_FORMULA_DIRECT
+  observation_summary: 支持最小转弯半径公式及其成立条件（外转向轮偏转角达最大值αmax）
+  reader_model: kimi-for-coding
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p233:e2
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 233
+  printed_page_label: '227'
+  section_id: c09f
+  asset_id: c09f-233-b02
+  locator: MD page:233 + PDF 文字层核对（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持转向盘自由行程定义、利弊及10°～15°限值与25°～30°调整阈值
+  reader_model: kimi-for-coding
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p233:e3
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 233
+  printed_page_label: '227'
+  section_id: c09f
+  asset_id: c09f-233-1
+  locator: MD page:233 图10-4（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 登记图10-4汽车转向示意图图题；文字层无图注，图面未目检
+  reader_model: kimi-for-coding
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p233:e4
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 233
+  printed_page_label: '227'
+  section_id: c09f
+  asset_id: c09f-233-b05
+  locator: MD page:233 + PDF 文字层核对（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持机械转向系三大组成部分、转向操纵机构主要部件、CA1091/EQ1090E货车采用万向节和传动轴的布置
+  reader_model: kimi-for-coding
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p233:e5
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 233
+  printed_page_label: '227'
+  section_id: c09f
+  asset_id: c09f-233-3
+  locator: MD page:233 图10-5（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 登记图10-5奥迪100型轿车转向操纵机构图题及8项图注零件名，图面未目检
+  reader_model: kimi-for-coding
 sections:
 - id: c07
   label: 第七章 发动机点火系与起动系
@@ -34175,14 +35297,19 @@ sections:
   start_pdf_page: 222
   end_pdf_page: 227
   section_status: EXTRACTED
+- id: c09f
+  label: 第九章收尾（五、电控悬架：主动/半主动、三菱 GALANT A-ECS、LEXUS LS400；图9-48~9-51；思考题仅登记）+ 第十章 汽车转向系开头（功用、机械/动力转向系、转向中心 cotα=cotβ+B/L、Rmin=L/sinαmax、自由行程 10°～15°、转向操纵机构；图10-1~10-5）
+  start_pdf_page: 228
+  end_pdf_page: 233
+  section_status: EXTRACTED
 coverage_summary:
   pages_total: 300
-  pages_processed: 103
-  pages_blocked: 197
-  assets_total: 276
-  assets_processed: 180
-  sections_total: 15
-  sections_closed: 15
+  pages_processed: 109
+  pages_blocked: 191
+  assets_total: 295
+  assets_processed: 190
+  sections_total: 16
+  sections_closed: 16
 review_status: GENERATED_REVIEW_PENDING
 page_ledger_ref: page-ledger.yaml
 generation_receipt:
@@ -34193,7 +35320,7 @@ generation_receipt:
   - kimi-executor
   - kimi-for-coding
   - main-session (GLM-5.4)
-  generated_utc: '2026-11-30T12:08:27+00:00'
+  generated_utc: '2026-11-30T12:21:41+00:00'
   source_pdf_sha256: dcb4645196ba230f157282899851b8c4a5d1de8d11bcbee7e1b67cac5df7c862
   chapters:
   - c07
@@ -34211,5 +35338,6 @@ generation_receipt:
   - c09c
   - c09d
   - c09e
+  - c09f
   observations: local-private (not committed); evidence observation_summary in graph
   rights_note: local processing only; no external API upload performed

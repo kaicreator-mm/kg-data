@@ -1714,3 +1714,105 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p67:e1.  
 - **has_answer**: 问 11 的答案从飞轮外观检查开始：检查飞轮外表有无损伤、裂纹等缺陷（本页截断，后续在 pdf 68）。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p67:e1.  
+- **has_answer**: 问 11 的飞轮外观检查要求：发现裂纹的飞轮应更换；表面有损伤的部位要修复，修复后还要做动平衡检查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p68:e1.  
+- **has_part**: 飞轮检修的第二项是齿圈检修：先查看齿圈轮齿有无单面磨损、个别轮齿有无断裂、齿圈有无松动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p68:e1.  
+- **has_step**: 齿圈轮齿若只是单面磨损，可把齿圈翻面继续使用；拆装齿圈用温差法，加热到 165℃ 左右。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p68:e1.  
+- **has_step**: 个别轮齿损坏时也可翻面使用，但翻面后要在齿轮端头重新倒角。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p68:e1.  
+- **has_limit**: 轮齿连续损坏 3 齿以上，或轮齿磨损超过齿长的 30% 时，应更换齿圈。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p68:e1.  
+- **has_step**: 齿圈与飞轮之间出现松动时应更换新齿圈，装配仍采用温差法：把新齿圈加热到 350～400℃，齿圈与飞轮之间的过盈量为 0.25～0.60mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p68:e1.  
+- **has_part**: 飞轮检修的第三项是工作面检修。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p68:e1.  
+- **has_limit**: 工作面磨损或起槽深度超过 0.5mm 时应光磨，或精车后再光磨；加工后飞轮厚度不得减少 1.20mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p68:e1.  
+- **has_limit**: 工作面波形槽深度不得超过 0.5mm；允许存在不多于两道的环形沟槽，但毛刺必须消除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p68:e1.  
+- **has_part**: 飞轮检修的第四项是工作面端面圆跳动检测。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p68:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p69:e1.  
+- **has_step**: 检测时把飞轮装到曲轴上，用两个 V 形架支撑曲轴，慢慢转动飞轮，测量工作面的轴向圆跳动（图 2-28）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p68:e1.  
+- **has_limit**: 轴向圆跳动的极限：在半径 150mm 处测量工作面摆差，不得大于 0.10mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p68:e1.  
+- **has_step**: 圆跳动超过极限时应修磨工作面，修磨后的飞轮要做动平衡，最大不平衡量允许 25g·cm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p68:e1.  
+- **shown_in_figure**: 图 2-28 画出飞轮工作面轴向跳动的检测布置。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p69:e2.  
+- **has_answer**: 问 12 的答案第一项是凸轮轴弯曲检查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p69:e3.  
+- **has_step**: 把凸轮轴放在 V 形架上并置于平板平面，用百分表检测中间轴颈的弯曲（图 2-29）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p69:e3.  
+- **has_limit**: 中间轴颈径向圆跳动超过 0.10mm 时应进行校正。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p69:e3.  
+- **has_answer**: 问 12 的答案第二项是凸轮轴轴颈检查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p69:e3.  
+- **has_limit**: 凸轮轴各轴颈的轴线应保持一致，全部轴颈的圆柱度误差均不大于 0.01mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p69:e3.  
+- **has_limit**: 径向圆跳动量的限值分别为：中间各支承轴颈不大于 0.025mm，各凸轮的基圆部分不大于 0.04mm，装正时齿轮的轴颈不大于 0.02mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p69:e3.  
+- **has_answer**: 问 12 的答案第三项是凸轮升程检测。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p70:e1.  
+- **has_step**: 用千分尺测量凸轮顶尖与底部（基圆）的直径（图 2-30），两者之差即为凸角的升程。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p70:e1.  
+- **has_answer**: 问 12 的答案第四项是凸轮磨损检查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p70:e1.  
+- **has_step**: 用凸轮样板规或外径千分尺测量；凸轮顶端磨损超过 1mm 时应予堆焊修复，凸轮尖端的圆弧磨损不应超过允许限度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p70:e1.  
+- **has_limit**: 各凸轮顶端的斜度，即大小端尺寸相差 0.08～0.12mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p70:e1.  
+- **has_answer**: 问 12 的答案第五项是凸轮轴轴向间隙检查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p70:e1.  
+- **has_step**: 对用止推凸缘做轴向定位的发动机：把塞尺插入凸轮轴第一道轴颈前端面与止推凸缘之间（或正时齿轮轮毂端面与止推凸缘之间），塞尺厚度值即为轴向间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p70:e1.  
+- **has_limit**: 该间隙一般为 0.10mm，使用极限 0.25mm；不符合要求时可增减止推凸缘的厚度来调整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p70:e1.  
+- **has_limit**: 另一处给出的塞尺检查值：一般间隙 0.05～0.20mm，超过极限可更换带凸肩的凸轮轴轴承。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p70:e1.  
+- **has_step**: 用百分表法复查时应在不装液压挺柱的状态下进行：百分表触头顶住凸轮轴前端，轴向推拉凸轮轴，表的摆动量即轴向间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p70:e1.  
+- **has_answer**: 问 13 开头列出必备工具及设备：塞尺、楔形木棒或塑料棒。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p70:e2.  
+- **has_note**: 维修提示：液压挺柱不可修理；发动机起动时出现不规则的气门噪声属于正常现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p71:e1.  
+- **has_answer**: 问 13 的检修过程从热车开始。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p71:e1.  
+- **has_step**: 第 1 步：起动发动机并运转到冷却液温度约 80℃、风扇接通。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p71:e1.  
+- **has_step**: 第 2 步：把发动机转速提到约 2500r/min 并运转至少 2min，必要时路试；若不规则噪声消除但短期内复现，则必须更换机油单向阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p71:e1.  
+- **has_step**: 第 3 步：若挺柱仍有噪声，拆下气缸盖罩，顺时针转动曲轴使待查挺柱的凸轮朝上，再测量凸轮轴与挺柱的间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p71:e1.  
+- **has_limit**: 间隙大于 0.2mm 时更换挺柱；间隙小于 0.1mm 或无间隙时用楔形木棒或塑料棒压下挺柱（图 2-31），若凸轮与挺柱之间能放入 0.2mm 塞尺，则更换挺柱。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p71:e1.  
+- **shown_in_figure**: 图 2-31 示出用木棒或塑料楔向下压出挺柱的操作。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p71:e2.  
+- **has_step**: 第 4 步：挺柱直径的磨损用外径千分尺测定，圆柱度与弯曲度误差均不应超过 0.01mm，径向跳动量不得大于 0.05mm；气门挺柱孔内径用分球式内径百分表检测（图 2-32）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p72:e1.  
+- **has_limit**: 第 5 步：用塞尺测量液压挺柱与座孔的配合间隙，为 0.03～0.04mm，使用极限 0.12mm，超过后应更换液压挺柱。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p72:e1.  
+- **has_answer**: 问 13 最后还给出三条更换提示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p72:e1.  
+- **has_step**: 新挺柱装配前浸入干净机油，抽动柱塞若干次以去除氧化膜及杂质，经推杆座排出空气；漏降测试是在挺柱塞栓上施加 200N 压力，滑下 2mm 左右后测量 1mm 的漏降时间，20℃ 时应为 50s/mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p72:e1.  
+- **has_rule**: 安装新的液压挺柱后约 30min 内不允许起动发动机，否则气门可能撞到活塞，要等液压元件入位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p72:e1.  
+- **has_rule**: 气门传动机构工作后，应小心地至少用手转动发动机两圈，确保起动时不会顶气门。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p72:e1.  
+- **has_answer**: 问 14 先列出从动盘的常见损伤（图 2-33）：摩擦片烧蚀、硬化与破裂，花键套的键齿磨损，减振器弹簧过软或折断，铆钉松动，以及钢片变形破裂等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p73:e1.  
+- **shown_in_figure**: 图 2-33 为从动盘总成常见损伤示意图，图注标出 1—摩擦片表面烧蚀、2—摩擦片铆钉松动、3—花键磨损、4—摩擦片裂纹。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p73:e2.  
+- **has_part**: 从动盘检修的第一项是摩擦片磨损检修。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p73:e1.  
+- **has_step**: 用深度游标卡尺测量铆钉头的深度（图 2-34）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p73:e1.  
+- **has_limit**: 摩擦片工作面与铆钉头的深度极限为 0.30mm，磨损极限为 0.50mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p73:e1.  
+- **has_step**: 摩擦片轻微烧蚀、硬化时可用锉刀或粗砂布光磨后继续使用；磨损过薄或破裂的应更换摩擦片。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p73:e1.  
+- **has_part**: 从动盘检修的第二项是压紧弹簧检修：用游标卡尺测量膜片弹簧的磨损深度和宽度（图 2-35，本页截断，后续在 pdf 74）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p73:e1.  

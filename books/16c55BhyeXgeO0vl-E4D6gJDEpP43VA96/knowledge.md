@@ -609,3 +609,93 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p61:e1.  
 - **receives_signal_from**: 图2-21中电子控制器（ECU）的输入侧标注有左前轮、右前轮、左后轮、右后轮共四个车轮速度传感器，并标有蓄电池电压、交流发电机输出、泵电动机监控线路、内开关、制动等外围信号。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p61:e1.  
+- **processes_signal_from**: 数字中央处理器接收车轮速度传感器送来的信号，并在内部完成逻辑运算。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p62:e1.  
+- **converts_to**: 它把随车轮速度变化的频率方波信号变换成10位数字量，同时滤掉车桥振动等因素产生的异常信号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p62:e1.  
+- **computes_and_commands**: 依据该数字算出制动车轮的滑移率和车轮角速度变化量，再转化为发往压力调节器电磁阀的执行命令。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p62:e1.  
+- **has_part**: ABS的电子控制器（ECU）一般由两个中央处理器（CPU）协同运行，因而其工作可靠性与安全性明显提高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p62:e2.  
+- **has_figure**: 图2-22展示了电子控制器（ECU）的外形（仅按图题登记，图未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p62:e6.  
+- **has_function**: OCR残句表明，监测电路充当ECU的故障检测器与故障信号指示器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p62:e3.  
+- **has_function**: 输出电路把微处理器发出的数字式控制命令变成减压、保压、增压制动三种模拟控制信号，放大后送往控制继电器、电磁阀、电动泵等执行器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p62:e4.  
+- **has_function**: 电源控制电路使供给ECU的电压保持在稳定范围内，避免电压过高损坏ECU、或电压过低导致ABS系统工作失常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p62:e5.  
+- **detects_fault_of**: 该电路还具备故障监测、存储与警告功能：一旦察觉输入/输出电路、微处理器、电磁阀控制电路、电动液压泵等出现故障信号，便立即让ABS停止工作并转入常规制动状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p63:e1.  
+- **indicates_fault_of**: 与此同时故障被写入存储器，仪表盘上的ABS警告灯被点亮，用以提醒驾驶员系统存在异常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p63:e1.  
+- **reads_fault_codes_from**: 维修检查时，借助专用诊断工具可把存储器中保存的故障以代码形式显示出来。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p63:e1.  
+- **has_characteristic**: 书中指出，ECU对ABS系统的控制——包括车轮速度信号的采集、运算以及指令的发出——都是随机变化的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p63:e2.  
+- **defined_as**: 继电器在本书中被定义为一种电磁式电路控制开关。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p63:e3.  
+- **has_part**: ABS控制电路里一般配有主继电器、电动液压泵继电器与电磁阀继电器这三种继电器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p63:e3.  
+- **has_variation**: 由于ABS类型不同，实际装用继电器的数量也不一样：有的车型只装主继电器与电动液压泵继电器，有的车型三种全装，还有的车型仅装后两种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p63:e3.  
+- **has_function**: 主继电器的功用是控制ABS故障警告灯，并向ABS系统的ECU提供工作电压（即蓄电池电压）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p63:e4.  
+- **has_function**: 电动液压泵继电器用来控制液压泵直流电动机电路的接通与断开。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p63:e5.  
+- **has_terminal**: 日本车用ABS压力调节器采用普通开关继电器，共四个接线端子；在86号与85号端子间施加蓄电池电压时继电器触点闭合，87号与30号端子间随之导通。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p63:e5.  
+- **has_value**: 用万用表电阻档测量87号与30号端子之间的电阻应约为0Ω。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p63:e5.  
+- **has_figure**: 图2-23给出了液压泵电动机继电器的图示（仅按图题登记，图未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p64:e1.  
+- **controls**: 点火开关接通后，蓄电池电流经压力控制开关流入电动液压泵继电器线圈，触点被吸合；随后蓄电池电流经30A熔断器和该继电器触点向液压泵直流电动机供电，使其运转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p64:e2.  
+- **failure_disables**: 该继电器一旦发生故障或损坏，电动液压泵会因缺少工作电流而停转，系统制动压力随之降低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p64:e3.  
+- **has_function**: 波许ABS系统装有电磁阀继电器，其功用是控制电磁阀线圈电路与ABS故障警告灯电路的通断。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p64:e4.  
+- **has_terminal**: 该继电器线圈的一端（85号端子）在ECU的控制下接地。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p64:e4.  
+- **failure_disables**: 电磁阀继电器一旦发生故障或损坏，压力调节器（电磁阀）即停止工作，ABS系统因失去调压功能而关闭。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p64:e4.  
+- **has_figure**: 图2-24展示了电磁阀继电器的图示（仅按图题登记，图未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p64:e5.  
+- **removable_from**: 电动液压泵继电器与电磁阀继电器均可单独从压力调节器上拆下来检测和更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p65:e1.  
+- **has_figure**: 图2-25给出了日本4WAS压力调节器的电路连接（仅按图题登记，图未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p65:e2.  
+- **has_part**: ABS系统设有两个故障警告灯，均位于仪表盘上：红色为制动故障警告灯，黄色（琥珀色）为ABS故障警告灯。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p65:e3.  
+- **normal_illumination**: 点火开关接通（ON）时，红色制动警告灯与黄色ABS警告灯几乎同时点亮，前者亮的时间较短，ABS警告灯约亮3s。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p65:e4.  
+- **normal_illumination**: 发动机起动后，蓄压器建立压力、电动液压泵投入工作时，两个警告灯会再次点亮，持续时间可达十几秒甚至几十秒。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p65:e4.  
+- **normal_illumination**: 停车时使用驻车制动器制动并接通点火开关，红色制动警告灯应当点亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p65:e4.  
+- **may_indicate**: 在上述应亮工况下灯若不亮，说明故障警告灯的灯泡（发光二极管）或其电路存在故障，需要检查排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p66:e1.  
+- **may_indicate**: 红色制动警告灯常亮，说明制动液不足（液面降得过低）或者蓄压器压力低于14000kPa；此时常规制动装置与ABS系统都无法正常工作，要及时检查排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p66:e1.  
+- **may_indicate**: 黄色ABS警告灯常亮，说明ABS电子控制器（ECU）已检测到系统存在故障，须及时检查排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p66:e1.  
+- **has_part**: 电源电路由蓄电池、点火开关和熔断器等组成；有些ABS系统的电源电路还装用主继电器，用于向ECU提供工作电压；该电路若出现断路（或接触不良）、短路、搭铁，会使整个系统工作不良或不能工作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p66:e2.  
+- **has_function**: 传感器电路的作用是把制动车轮的速度信号（交流电压）传送给ECU；书中图5-19里带虚线的导线为车轮速度传感器屏蔽线；该电路若出现断路（或接触不良）、短路、搭铁或屏蔽线接地不良，均会使ABS工作不良。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p66:e3.  
+- **has_function**: 该电路由电磁阀、电磁阀继电器等组成，在ECU的控制下负责接通与断开电磁阀线圈电路及ABS警告灯电路，并向电磁阀与ABS警告灯供给工作电流。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p66:e4, book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p67:e1.  
+- **has_function**: 该电路主要由泵用直流电动机、电动泵继电器与熔断器等部分构成，作用是给泵电机供给工作电流；一旦存在断路（含接触不良）、短路或搭铁，泵将无法运转、制动系统制动液压力随之下降，ABS也就不能工作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p67:e2.  
+- **has_part**: ABS电路的保护装置通常由ECU的保护二极管和电路保护熔断器组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p67:e3.  
+- **protects**: 该二极管串接在主继电器与黄色ABS故障警告灯之间，其作用是阻止蓄电池电流从正极直接经主继电器灌入ECU，从而避免ECU损坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p67:e3.  
+- **has_function**: 为避免电路短路过载烧坏电器元件与线束，各主要控制电路均装有熔断器（见图5-19）；某条电路出现断路故障时，应先检查该电路的熔断器是否烧断。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p67:e3.  
+- **wiring_principle**: 电路连接原则之一：各条电路均以ECU插接器为中心独立走线，彼此之间呈并联关系。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p67:e4.  
+- **has_pin**: 为保证ECU工作可靠，其插接器配一个电源输入端子、三个接地端子。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p67:e4.  
+- **has_connector**: 电路连接原则还包括：系统各电路导线的连接均采用插接器（该条后续要求及第（4）条延续至下一页，超出本章范围）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p67:e4.  

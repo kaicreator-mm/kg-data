@@ -3057,3 +3057,97 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p226:e2.  
 - **has_figure**: 图9-47为捷达轿车的麦弗逊式独立悬架，图注按编号列出15个零件：连接板总成、带轴承的隔振块总成、螺旋弹簧上托盘、前缓冲块、防尘罩、螺旋弹簧、筒式减振器、转向节、转向拉杆内铰链、横摆臂内铰链、横向稳定器、横摆臂、橡胶缓冲块、传动轴、横摆臂球铰链。图面未目检。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p227:e1.  
+- **has_figure**: 图9-48为多连杆式独立悬架的结构图（本范围首页图题，承接上一章多连杆式正文）。文字层只有图题、没有图注零件表，图面未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p228:e2.  
+- **has_definition**: 传统悬架的刚度与阻尼按经验或优化设计确定，汽车行驶过程中无法调节，行驶平顺性和乘坐舒适性会受一定影响，因此称为被动悬架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p228:e1.  
+- **has_definition**: 电控悬架的刚度与阻尼特性可随汽车行驶条件动态自适应调节，使悬架系统一直处于最佳减振状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p228:e1.  
+- **has_type**: 电控悬架分为主动悬架与半主动悬架两大类，主动悬架是其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p228:e1.  
+- **has_type**: 半主动悬架是电控悬架两大类中的另一类。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p228:e1.  
+- **has_definition**: 主动悬架按汽车的运动状态与路面状况，适时调整悬架的刚度与阻尼力，使悬架保持最佳减振状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p228:e1.  
+- **has_composition**: 主动悬架在被动悬架（弹性元件、减振器、导向装置）基础上附加一个可控制作用力的装置，通常由测量系统、执行机构、控制系统、能源系统四个部分构成（图9-49）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p228:e1.  
+- **has_figure**: 图9-49为电控主动空气悬架。文字层只有图题、无图注，图面未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p228:e3.  
+- **has_function**: 执行机构负责执行控制系统的指令，一般是力发生器或转矩发生器，例如液压缸、油气室、伺服电动机、电磁铁等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p229:e1.  
+- **has_function**: 测量系统测定系统的各种状态量，为控制系统提供依据。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p229:e1.  
+- **has_part**: 测量系统包括各种传感器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p229:e1.  
+- **has_function**: 控制系统负责处理数据并发出各种控制指令。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p229:e1.  
+- **has_part**: 控制系统的核心部件是电子计算机ECU。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p229:e1.  
+- **has_function**: 能源系统为执行机构、测量系统、控制系统等以上各部分提供能量。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p229:e1.  
+- **has_feature**: 三菱GALANT轿车装备的电控空气主动悬架（A-ECS，图9-50）能按自身负载情况、行驶状态与路面情况等，主动调整悬架阻尼力、车身高度、行驶姿态和弹性元件刚度等多项参数，使汽车相关性能保持最佳状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p229:e1.  
+- **has_figure**: 图9-50为三菱电子控制主动悬架系统，图注按编号列出27个元件：前储气筒、回油泵继电器、空气压缩机继电器、电磁阀、ECS电源继电器、加速度计开关、节气门位置传感器、制动灯开关、车速传感器、转角传感器、右后车门开关、后电磁阀总成、电子控制单元ECU、阻尼力转换执行器、左后车门开关、后储气筒、后高度传感器、左前车门开关、ECS开关、阻尼力转换执行器（步进电动机型）、加速度计位置、空气压缩机总成、G传感器（横向加速度传感器）、前高度传感器、系统禁止开关、空气干燥器、流量控制电磁阀总成。图面未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p229:e2.  
+- **has_definition**: 半主动悬架指弹性元件刚度与减振器阻尼力之中的一项或两项都能按需要调节的悬架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p229:e1.  
+- **has_advantage**: 半主动悬架的控制品质接近主动悬架，同时结构简单、能量损耗小、成本低，因而有较好的应用前景。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p229:e1.  
+- **has_type**: 丰田LEXUS LS400轿车的电子控制悬架（图9-51）是一种典型的半主动悬架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p229:e1.  
+- **has_feature**: 该悬架可综合控制车身高度、弹簧刚度和减振器阻尼力，因而乘坐舒适性与操纵稳定性良好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p229:e1.  
+- **has_composition**: 该系统主要由阻尼力可调减振器、空气弹簧、悬架控制执行器、转向盘转角传感器、高度传感器、悬架控制开关、悬架电子控制单元、高度控制开关、高度控制阀、排气电磁阀、干燥器、空气压缩机及节气门位置传感器等组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p229:e1.  
+- **has_figure**: 图9-51为丰田LEXUS LS400轿车电控悬架系统主要元件的分布图，图注按编号列出20个元件：1号高度控制继电器、发电机调节器、干燥器及排气阀、悬架高度调节空气压缩机、1号高度控制阀、主节气门位置传感器、门灯开关、悬架控制ECU、2号高度控制继电器、后悬架高度调节执行（原文如此，疑脱'器'字）、高度调节信号接口、车高调节控制开关、2号高度控制阀及止回阀、后悬架高度传感器、LRC开关、悬架高度调节开关、转向角传感器、停车灯开关、前悬架高度调节执行器、前悬架高度传感器。图面未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p230:e1.  
+- **has_function**: 转向系使汽车按驾驶人的需要改变行驶方向；当路面侧向干扰力使车轮自行转向时，转向系能克服这种自行转向，使汽车恢复原行驶方向（第十章第一节，本范围自page:231起进入第十章）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p231:e1.  
+- **has_type**: 按转向能源的不同，转向系可分成两大类，机械转向系为其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p231:e1.  
+- **has_type**: 动力转向系是按转向能源划分的两大类转向系中的另一类。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p231:e1.  
+- **has_definition**: 机械转向系靠驾驶人的体力提供转向能源，故又称人力转向系（布置见图10-1和图10-2）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p231:e1.  
+- **has_figure**: 图10-1为货车机械转向系示意图，图注按编号列出13个零件：右转向节、转向梯形臂、转向横拉杆、左转向节、转向节臂、转向直拉杆、转向器摇臂、转向器、万向节、转向传动轴、转向柱、转向盘（其中转向梯形臂为2号和4号两件）。图面未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p231:e2.  
+- **has_figure**: 图10-2为轿车机械转向系示意图，图注按编号列出8个零件：转向盘、安全转向柱、转向节、车轮、转向节臂、左横拉杆与右横拉杆、转向减振器、转向器。图面未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p231:e3.  
+- **has_definition**: 动力转向系兼用驾驶人体力与发动机动力作为转向能源；正常情况下，转向所需能量仅小部分来自驾驶人，大部分由发动机经转向加力装置提供。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p232:e1.  
+- **has_feature**: 即使转向加力装置失效，一般仍要能让驾驶人单凭体力完成汽车转向任务。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p232:e1.  
+- **has_part**: 动力转向系由机械转向系加设一套转向加力装置构成（图10-3）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p232:e1.  
+- **has_figure**: 图10-3为动力转向系示意图，图注按编号列出12个零件：转向盘、转向轴、转向中间轴、转向油管、转向泵、转向油罐、转向节臂、转向横拉杆、转向摇臂、整体式转向器、转向横拉杆（另一处）、转向减振器。图面未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p232:e2.  
+- **has_definition**: 为避免转向时路面给汽车行驶带来附加阻力并加剧轮胎磨损，要求转向时全部车轮的轴线都相交于同一点，该交点O称为转向中心，可使各车轮均作纯滚动、阻力与轮胎磨损最小。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p232:e3.  
+- **has_formula**: 在把车轮视为绝对刚体的假设下，内转向轮偏转角β应大于外转向轮偏转角α，两角的理想关系为 cotα=cotβ+B/L；式中B为轮距（两侧主销轴线与地面交点之间的距离），L为汽车轴距。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p232:e4.  
+- **has_definition**: 由转向中心O至外转向轮与地面接触点的距离R称为汽车转弯半径；转弯半径越小，汽车转向所需场地越小，机动性能越好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p232:e5.  
+- **has_figure**: 图10-4为汽车转向示意图，是说明转弯半径与转向中心关系的配图（图题在page:233）。文字层仅有图题、无图注，图面未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p233:e3.  
+- **has_formula**: 外转向轮偏转角取最大值αmax时转弯半径最小，此时 Rmin=L/sinαmax（Rmin为最小转弯半径，L为汽车轴距，αmax为外转向轮最大偏转角）。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p233:e1.  
+- **has_definition**: 转向盘自由行程指转向盘在空转阶段中的角行程。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p233:e2.  
+- **has_limit**: 转向盘自由行程能缓和路面冲击、避免驾驶人过度紧张，但过大会过分影响转向灵敏性；从对应汽车直线行驶的中间位置向任一方向，自由行程最好不超过10°～15°；零件磨损严重使其超过25°～30°时，必须进行调整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p233:e2.  
+- **has_part**: 机械转向系由三大部分组成（第二节），转向操纵机构是其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p233:e4.  
+- **has_part**: 转向器是机械转向系三大组成部分之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p233:e4.  
+- **has_part**: 转向传动机构是机械转向系三大组成部分之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p233:e4.  
+- **has_part**: 转向操纵机构的主要部件包括转向盘（图10-5）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p233:e4.  
+- **has_part**: 转向操纵机构的主要部件包括转向轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p233:e4.  
+- **has_part**: 转向操纵机构的主要部件包括转向管柱。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p233:e4.  
+- **has_feature**: CA1091和EQ1090E型货车因总布置要求，转向盘与转向器的轴线相交成一定角度，结构上采用万向节和传动轴（图10-1）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p233:e4.  
+- **has_figure**: 图10-5为奥迪100型轿车转向操纵机构，图注按编号列出8个零件：安全支架、转向柱转换器、转向盘、喇叭接触板、转向角限制器外壳、转向柱套管、安全转向柱、法兰套管。图面未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p233:e5.  

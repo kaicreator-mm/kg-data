@@ -1234,3 +1234,184 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e8.  
 - **has_gear_config**: 汽车自动变速器的行星齿轮机构通常能形成4～9个传动比各不相同的前进档，以及1个或2个传动比的倒档。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p97:e8.  
+- **has_state**: 当行星齿轮机构中的元件既不受限制也不受约束时，该机构即处于空档状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p98:e1.  
+- **ratio_computation**: 单排行星齿轮机构的运动方程同样适用于多排机构：只要机构经限制或约束后的自由度为1，把各单排的运动方程联立成方程组求解，即可得到多排机构的传动比。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p98:e1.  
+- **has_steps**: 计算行星齿轮变速器传动比的要点：第一步列出两个行星排的运动方程式；第二步确定哪两个转速（输入转速和输出转速）的比值是所求传动比；第三步消去共用的速度项；第四步用乘积化交叉的方法求出传动比。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p98:e1.  
+- **symbol_convention**: 使用运动方程计算传动比时，式中第一个n必须是太阳轮转速、第二个n必须是内齿圈转速、第三个n必须是行星架转速，这与n的小脚标无关、只与所作假设有关；该方程对理解德国大众、宝马等自动变速器的传动原理很重要。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p98:e2.  
+- **sign_meaning**: 用运动方程计算传动比时可能出现负值，例如倒档传动比为-3.416；这里的负号没有实际意义，只与汽车的行驶方向有关。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p98:e2.  
+- **service_life_note**: 行星齿轮机构由于不承受换档冲击，行驶40万km以内通常不会出现问题；即使行驶超过40万km，汽车的太阳轮、内齿圈一般也不会出现问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p98:e3.  
+- **inspection_rule**: 检修时应检查太阳轮、行星齿轮、内齿圈的齿面，如发现有磨损或疲劳剥落，应更换整个行星排。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p98:e3.  
+- **has_limit**: 不同自动变速器的行星齿轮与行星架正常工作间隙略有区别：一种为0.20~0.70mm，另一种为0.20~0.60mm，但使用极限是一致的，均为0.80mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p98:e3.  
+- **over_limit_action**: 行星齿轮与行星架的间隙超过0.80mm时，工作时容易产生异响，因此应更换止推垫片或行星架及行星齿轮组件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p98:e3.  
+- **inspection_rule**: 对太阳轮、内齿圈与行星架等零件，要查看其轴颈部位以及滑动轴承处是否存在磨损；一旦发现异常，就换上新件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p98:e3.  
+- **has_figure**: 图5-7为检查行星齿轮与行星架间隙的配图；本图仅按图题登记，reader无图像输入，图面内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p98:e4.  
+- **defined_as**: 在行星齿轮变速器中，使传动比和旋转方向产生变化的元件称为换档执行元件；它与手动变速器不同，换档不是靠拨叉移动接合套，而是靠改变主、从动件关系以及改变固定元件，通过不同组合方案获得不同传动比和旋转方向。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p98:e5.  
+- **includes**: 换档执行元件包括离合器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p98:e5.  
+- **includes**: 换档执行元件包括制动器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p98:e5.  
+- **includes**: 换档执行元件包括单向离合器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p98:e5.  
+- **actuated_by**: 离合器工作时需要液压控制。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p98:e5.  
+- **actuated_by**: 制动器工作时需要液压控制。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p98:e5.  
+- **actuated_by**: 三种执行元件中，单向离合器属于纯机械结构，液压系统不参与其控制；它是否起作用，仅由内外圈各自的旋转方向或二者之间的转速差决定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p98:e5.  
+- **has_basic_functions**: 换档执行元件共有连接、固定、锁止三个基本作用。工作时它们按照一定规律作用于行星齿轮机构的某些基本元件，使机构得到各不相同的传动比，高低档的变换即借此实现。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p98:e5, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p99:e1.  
+- **defined_as**: 所谓连接，就是把行星排里某一个基本元件同变速器输入轴连在一起，让发动机的动力由此进入变速器内部；也可以是把前一个行星排与后一个行星排各自的一个基本元件连成一体。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p99:e1.  
+- **performs**: 在换档执行元件中，离合器起到连接作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p99:e1.  
+- **defined_as**: 所谓固定，就是把某个基本元件同自动变速器壳体连在一起并将其锁死，使其无法转动；这样在动力输入时，行星齿轮机构便能以固定不变的传动比向外输出动力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p99:e1.  
+- **performs**: 在换档执行元件中，制动器起到固定作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p99:e1.  
+- **defined_as**: 所谓锁止有两种情形：一是把某个基本元件接到自动变速器壳体上，使其只在一个方向上被固定；二是把同一行星排三个基本元件中的两个连在一起，让整个行星排被锁住，三个基本元件以同一转速共同旋转，形成直接传动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p99:e1.  
+- **performs**: 在换档执行元件中，单向离合器起到锁止作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p99:e1.  
+- **design_type**: 自动变速器里使用的离合器属于多片湿式离合器，整体结构可划分为主动部分、从动部分、压紧机构与分离机构这四大块（基本结构见图5-8）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p99:e2.  
+- **function**: 离合器的作用是把行星齿轮机构中某个基本元件与变速器的输入轴连接起来，以将发动机的动力传递至变速器内部；或者是把前一个行星排的某个基本元件与后一个行星排的某个基本元件连接在一起，使之成为一个整体。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p99:e2.  
+- **has_part**: 离合器由主动部分、从动部分、压紧机构和分离机构组成，其中主动部分是四大组成部分之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p99:e2.  
+- **has_part**: 离合器由主动部分、从动部分、压紧机构和分离机构组成，其中从动部分是四大组成部分之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p99:e2.  
+- **has_part**: 离合器由主动部分、从动部分、压紧机构和分离机构组成，其中压紧机构是四大组成部分之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p99:e2.  
+- **has_part**: 离合器由主动部分、从动部分、压紧机构和分离机构组成，其中分离机构是四大组成部分之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p99:e2.  
+- **has_figure**: 图5-8为离合器结构图；本图仅按图题登记，reader无图像输入，图面内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p99:e3.  
+- **includes**: 离合器的主动部分包括离合器鼓。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p99:e4.  
+- **includes**: 离合器的主动部分包括钢片。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p99:e4.  
+- **includes**: 离合器的主动部分包括卡环等零件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p99:e4.  
+- **joined_with**: 在主动部分中，钢片和离合器鼓通过渐开线花键或矩形键槽相连接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p99:e4.  
+- **includes**: 离合器的从动部分包括离合器毂。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p99:e5.  
+- **includes**: 离合器的从动部分包括摩擦片等零件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p99:e5.  
+- **material**: 摩擦片正反两面都覆有摩擦系数较大的铜基粉末冶金层或者合成纤维层，目前产品上绝大多数采用后者；离合器毂与摩擦片之间同样靠渐开线花键或矩形键槽相连。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p99:e5.  
+- **has_feature**: 摩擦片一片片夹在钢片中间。为使自动变速器油液顺畅地流经摩擦片，其表面一般设计有油槽；少数离合器还会在离合器鼓与离合器毂上开出几排油孔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p99:e5.  
+- **includes**: 离合器的压紧机构包括活塞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p99:e6.  
+- **includes**: 离合器的压紧机构包括油缸等零件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p99:e6.  
+- **design_note**: 离合器活塞通常用轻金属做成环状，装于离合器鼓内部；活塞内颈与外颈上各有一道O形密封圈负责密封，使它同离合器鼓围成一个封闭的环状油缸，该油缸经离合器鼓内圆轴颈处的进油孔与控制油道连通。工作时活塞在油缸里只能沿轴向移动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p99:e6, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p100:e1.  
+- **includes**: 离合器的分离机构包括回位弹簧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p100:e2.  
+- **includes**: 离合器的分离机构包括回位弹簧座等零件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p100:e2.  
+- **function**: 分离机构中，回位弹簧的一头顶住活塞端面，另一头支承在回位弹簧座上。一旦油缸内的压力消失，弹簧便把活塞推回原位，让原先压紧的摩擦片与钢片之间出现间隙，实现分离。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p100:e2.  
+- **has_variants**: 回位弹簧在离合器上常见的形式有四种，即中央螺旋大弹簧、圆周均布螺旋小弹簧、膜片弹簧与波形弹簧；其中用得最多的是螺旋弹簧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p100:e3.  
+- **has_figure**: 图5-9为圆周均布螺旋小弹簧的配图；本图仅按图题登记，reader无图像输入，图面内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p100:e4.  
+- **has_figure**: 图5-10为波形弹簧的配图；本图仅按图题登记，reader无图像输入，图面内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p100:e5.  
+- **has_figure**: 图5-11为中央螺旋大弹簧的配图；本图仅按图题登记，reader无图像输入，图面内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p100:e6.  
+- **has_figure**: 图5-12为膜片弹簧的配图；本图仅按图题登记，reader无图像输入，图面内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p100:e7.  
+- **function**: 部分离合器在活塞与钢片之间增设了一个碟形环，该环带有一定弹性，能在离合器接合时缓和冲击。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p100:e8.  
+- **arrangement**: 钢片同摩擦片一片隔一片地交错布置，二者合称为离合器片，靠卡环限位后装入离合器鼓内部。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p100:e8.  
+- **connected_to**: 钢片凭借自身的外花键齿挂到离合器鼓的内花键齿圈上：沿齿圈键槽方向可以轴向滑动，却无法相对转动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p100:e8.  
+- **connected_to**: 摩擦片则通过内花键齿与离合器毂的外花键齿相啮合，同样只许沿键槽作轴向滑动、不允许转动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p100:e8.  
+- **function**: 摩擦衬面所覆的铜基粉末冶金层或合成纤维层摩擦系数较大，且几乎不受压力与温度变化的影响；衬面上开有的油槽一方面能破坏油膜、使滑动摩擦时的摩擦系数得以提高，另一方面让工作液顺利通过，带走热量、冷却摩擦表面。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p100:e8.  
+- **engagement_principle**: 接合时，换档阀送来的工作液进入离合器油缸，油压超过活塞上单向球阀所受的离心力，球阀随之关闭；在油压作用下活塞顶住回位弹簧的弹力前移，把全部钢片与摩擦片相互压紧，离合器鼓与毂借钢片和摩擦片间的摩擦力连成一个整体，离合器进入接合状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p100:e9, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p101:e1.  
+- **has_figure**: 图5-13为离合器接合状态示意图；本图仅按图题登记，reader无图像输入，图面内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p100:e10.  
+- **release_principle**: 分离时，液压控制系统撤去油缸内的油压，单向球阀所受离心力转而大于液压力，球阀开启：油缸外缘的油经球阀排出，内缘的油则随回位弹簧推活塞回位而排出。钢片与摩擦片不再承受轴向力，自然分开，离合器鼓与毂便能各以不同方向或不同转速旋转，离合器处于分离状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p101:e2.  
+- **has_figure**: 图5-14为离合器分离状态示意图；本图仅按图题登记，reader无图像输入，图面内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p101:e3.  
+- **defined_as**: 离合器处在分离状态时，活塞与离合器片之间（或离合器片与卡环之间）保留着一段轴向间隙，用来确保钢片与摩擦片之间不承受任何轴向压力，这段间隙就叫作离合器的自由间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p101:e4.  
+- **has_value**: 自由间隙须用塞尺测量（见图5-15）。该间隙随摩擦片数量的不同而有差别，通常标准值在0.5~2.0mm之间；若需改变间隙大小，可换用不同厚度的卡环或钢片来实现。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p101:e4.  
+- **influenced_by**: 离合器自由间隙的大小取决于离合器的片数和工作条件：通常离合器片数越多、或该离合器的交替工作越频繁，其自由间隙就越大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p101:e4.  
+- **too_small_consequence**: 离合器自由间隙过小时，离合器分离不彻底。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p101:e5.  
+- **too_large_consequence**: 离合器自由间隙过大时，当回位弹簧已被压紧至极限状态而离合器仍未完全接合，离合器将严重打滑，不能传递动力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p101:e5.  
+- **capacity_factors**: 除去自由间隙这一因素，离合器能传递多大的动力主要看三点：摩擦片的面积、摩擦片的片数，以及钢片与摩擦片之间的压紧力。压紧力取决于作用在离合器活塞上的油压和活塞面积；压紧力一旦确定，传递能力就由摩擦片的片数与面积决定。同一台自动变速器里往往装有几个离合器，它们的直径和面积大体相同或接近，可各自能传递的动力却常常相差很大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p101:e5.  
+- **count_rule**: 为保证动力传递，各离合器配用的摩擦片数量并不相同：需要传递的动力越大，摩擦片就应越多，一般情况下摩擦片片数在2~6片之间；钢片的数量则要比摩擦片多，这样每一片摩擦片的正反两面才都有钢片。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p101:e6.  
+- **variant_note**: 同一厂家、同一类型的自动变速器，不必改动离合器的外形与尺寸，只要增减各离合器内摩擦片的数量，就能衍生出不同型号，去匹配不同排量的车型。增减摩擦片时必须同步增减钢片数量或改变调整垫片厚度，使自由间隙维持原值。正因如此，个别离合器会在相邻两片摩擦片之间放两片钢片——那是为改型留的灵活性，而不是漏装了摩擦片。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p101:e6.  
+- **has_figure**: 图5-15为离合器自由间隙检查的配图；本图仅按图题登记，reader无图像输入，图面内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p101:e7.  
+- **purpose**: 离合器内部通常只设一条油道，位于中心部位，进油与泄油都走这条通道。接合过程中，推动活塞的油在离心力作用下被甩往油缸外缘；分离之后缸内仍会留下少量油液难以排出。离合器鼓高速转动时，这些残油受离心力影响聚到外缘并形成一定油压；转速一高，该油压便可能把活塞推向离合器片，使离合器处于半接合状态，钢片与摩擦片因此相互接触摩擦，产生不该有的磨损，寿命随之缩短。在活塞上安装单向球阀就是为了避免这一现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p101:e8, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p102:e1.  
+- **working_principle**: 单向球阀装在离合器的活塞上：离合器接合时，液压力使单向球阀压紧在阀座上处于关闭状态，油缸成为密闭油腔，离合器可以传递转矩；离合器分离时，随着液压油排出、液压力下降，单向球阀在离心力作用下离开阀座处于开启状态，残留在油缸内的液压油在离心力作用下从单向球阀的阀孔中流出，保证离合器彻底分离。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p102:e1.  
+- **has_figure**: 图5-16为单向球阀工作情况的配图；本图仅按图题登记，reader无图像输入，图面内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p102:e2.  
+- **design_note**: 制动器的活塞上没有单向球阀，这是因为制动器的油缸不旋转，不会有由于离心力引起的残压作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p102:e3.  
+- **service_limit**: 摩擦片的使用极限为片厚的二分之一；摩擦片上的油槽用来存自动变速器油液，油槽磨平后油液就无法进入摩擦片与钢片之间，失去油液保护后磨损速度会急剧加快，因此油槽磨平后必须更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p102:e4.  
+- **inspection_rule**: 刚拆下的摩擦片要先用无毛布擦干表面，再用手轻轻按压：正常时应有较多自动变速器油液从片中渗出；若怎么按都不出油，表明含油层已被抛光、存不住油液，该摩擦片必须换掉。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p102:e4.  
+- **replacement_condition**: 更换判据还有：片面上的数字记号一旦磨没就必须更换；出现翘曲变形、表面发黑或烧蚀的必须更换；表面剥落、存在裂纹、内花键被拉毛或磨出倒角（这种情形容易引起卡滞）的同样必须更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p102:e4.  
+- **cleaning_rule**: 装配前清洗注意事项：仍可继续使用的摩擦片需单独进行清洗；离合器中其余零件可用工业酒精或化油器清洗剂清洗，除密封件外还可用煤油清洗，但不可以用汽油清洗；零件用清洗剂彻底清洗后需用清洁的水反复冲洗表面、不含残存清洗剂，再用干燥洁净的压缩空气吹干，涂一层自动变速器油液等待装配。摩擦片对清洗剂吸附能力强、沾上后很难清除，故应用清洁的自动变速器油液清洗，清洗后自然干燥等待装配。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p102:e5.  
+- **soaking_rule**: 装配前的浸泡要求：新摩擦片放进自动变速器油液里至少要泡2h，旧片至少泡15min，目的是让片子充分吸油膨胀。经浸泡，每片约膨胀0.03mm；投入工作后受高温影响还会再膨胀0.03mm。若不浸泡或泡的时间不够，装好后将无法准确测出自由间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p102:e6.  
+- **assembly_rule**: 使用旧摩擦片装配时要换位：装配时最里面和最外面的摩擦片最后换一次位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p103:e1.  
+- **assembly_rule**: 有的摩擦片花键上开有一个缺口，那是动平衡标记；装配时应让各片的缺口彼此对准。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p103:e1.  
+- **inspection_rule**: 离合器和制动器的回位弹簧里，最容易坏的是低速档、特别是倒档制动器活塞用的回位弹簧——它的工作行程最大、承受压力也最大。损坏时常见弹簧断掉、被压弯，不少弹簧散落在弹簧座之外，拆开一看便知；维修时要把整组回位弹簧一起换掉。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p103:e2.  
+- **inspection_rule**: 离合器活塞的回位弹簧工作行程小、承受油压也小，极少损坏。拆离合器时若外观上弹簧既没断也没散，就不必去动它的卡环——没有专用工具时拆装该卡环非常费劲，还容易把回位弹簧座压变形。检查这类弹簧主要看自由长度，发现变形、偏短或已折断的，一律换新。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p103:e2.  
+- **inspection_rule**: 对压盘与钢片，先确认上面的齿完整、没有拉毛——拉毛极易引发卡滞。若表面带有蓝色过热斑迹，要放到平台上用高度尺量高度，或者把两片叠起来看是否变形；凡已变形或表面出现裂纹的，都必须更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p103:e3.  
+- **inspection_rule**: 锥盘变形的检查方法：把锥盘放在平台上，检查它与平台之间是否漏进光线。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p103:e3.  
+- **assembly_rule**: 离合器片组的最里端是锥盘（低档、倒档制动器里有一部分用的是膜片弹簧）。多数变速器中锥盘凸出的一面朝向摩擦片；装配时还要留意：膜片弹簧的锥面、锥盘的锥面与活塞锥面，三者锥角朝向应当一致。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p103:e4.  
+- **assembly_tip**: 装配时有个技巧：把离合器鼓固定住不动，用手拧动离合器毂，一边转一边轻轻向里推压，离合器毂就能顺利装入到位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p103:e4.  
+- **assembly_rule**: 装压盘时一要留意朝向，二要选好厚度：绝大多数离合器压盘的平面一面朝向摩擦片，仅个别例外；为避免装反，拆卸前应先打上标记。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p103:e4.  
+  Counterexamples: 少；数；离；合；器；压；盘；平；面；不；朝；向；摩；擦；片
+- **assembly_rule**: 拆装离合器卡环一般用小型一字槽螺钉旋具，缝隙太窄时可把旋具磨尖再用。要牢记：整台自动变速器内的卡环没有互换性，哪怕同一个离合器壳里装了两组离合器也一样；装回时卡环的缺口须躲开离合器壳上的切口。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p103:e4.  
+- **service_tool_note**: 离合器活塞回位弹簧预紧力很大，拆装其固定卡环最好借助专用的离合器弹簧压缩器，有它一人即可完成。由于各离合器外形尺寸都有差别，这种压缩器实际上每种都是专用的。若手头没有专用工具，一般需要3个人协作：两人持杠子向下压，另一人拿卡簧钳拆装。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p103:e5.  
+- **may_cause**: 离合器易发生的故障之一是同一组离合器摩擦片反复烧蚀。可能原因在于蓄压器内部过脏，导致蓄压器活塞卡滞：接合时间被拉长（也叫上档过迟，往往伴随换档冲击、撞击声明显），或者离合器无法及时分离。升档过程中哪个档出现撞击声，就去检查负责该档升档离合器的蓄压器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p103:e6.  

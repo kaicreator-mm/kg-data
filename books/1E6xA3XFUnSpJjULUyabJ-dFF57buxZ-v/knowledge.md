@@ -1942,3 +1942,152 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p148:e1.  
 - **illustrated_by**: 图9-26展示第二代6HP阀体的快速修包ZF6-GEN2-ZIP（图未目检，仅按图题登记）  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p148:e2.  
+- **may_cause**: ZF6HP 阀体上的蓄能器老化，是引起升档与降档冲击的一个最常见原因。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p149:e1.  
+- **has_property**: 原厂蓄能器的活塞缓冲件用的是橡胶件而不是常见的缓冲弹簧，橡胶经高温 ATF 长期浸泡会失去弹性，所以蓄能器不能正常工作只是早晚的问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p149:e1.  
+- **has_solution**: 蓄能器老化的解决办法之一，是直接换用原厂的橡胶垫。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p149:e1.  
+- **repaired_by**: 办法之二是改用改良型蓄能器修包（图9-27）：弹簧式设计、活塞经表面硬化处理，缓冲效果能达到原厂规范且寿命大幅延长，属于较彻底的方案，但成本比原厂橡胶垫略高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p149:e1.  
+  Counterexamples: 成；本；较；原；厂；橡；胶；垫；略；高
+- **may_cause**: 阀体端塞是换档冲击的另一个常见故障点：端塞在滑阀、弹簧和液体压力的持续冲击下会磨损、变形，关键油压由此漏失，电磁阀的油压控制能力随之被削弱。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p149:e3.  
+- **may_be_misdiagnosed_as**: 端塞泄漏容易被忽视：有些情况下感觉像是电磁阀出了故障，真正的原因其实是端塞泄漏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p149:e3.  
+- **has_value**: 6HP 系列阀体所用端塞在表9-3 中共列出三种规格，其直径依次为 17mm、13mm 与 12mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p149:e3.  
+- **has_property**: 如图9-28 所示，直径 12mm 的端塞上装有 2 个 O 形密封圈，它被称为内端塞，作用是隔离滑阀油路与电磁阀油路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p149:e3.  
+- **tested_by**: 端塞是否泄压可以在阀体上用真空测试来检查；但书上建议，为保证阀体正常运行，还是把这些端塞更换掉为好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p149:e3.  
+- **has_value**: 表9-3：ZF 6HP19/26/32 阀体下阀板的 A 离合器调压阀，配套端塞直径 17mm，属于索奈克斯修包 95740-19K。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p149:e4.  
+- **has_value**: 表9-3：ZF 6HP19/26/32 阀体下阀板的 E 离合器调压阀，配套端塞直径 17mm，属于索奈克斯修包 95740-19K。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p149:e4.  
+- **has_value**: 表9-3：ZF 6HP19/26/32 阀体下阀板的 E 离合器保持阀，配套端塞直径 13mm，属于索奈克斯修包 95740-19K。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p149:e4.  
+- **has_value**: 表9-3：ZF 6HP19/26/32 阀体下阀板的旁路锁止调压阀，配套端塞直径 13mm，属于索奈克斯修包 95740-19K。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p149:e4.  
+- **has_value**: 表9-3：ZF 6HP19/26/32 阀体下阀板的锁止释放调压阀，配套端塞直径 13mm，属于索奈克斯修包 95740-19K。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p149:e4.  
+- **has_value**: 表9-3：ZF 6HP19/26/32 阀体下阀板的润滑控制阀，配套端塞直径 13mm，属于索奈克斯修包 95740-19K。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p149:e4.  
+- **has_value**: 表9-3：ZF 6HP19/26/32 阀体下阀板的延迟蓄能器，配套端塞直径 17mm，属于索奈克斯修包 95740-19K。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p149:e4.  
+- **has_value**: 表9-3：ZF 6HP19/26/32 阀体上阀板的 D1 离合器调压阀，配套端塞直径 17mm，属于索奈克斯修包 95740-19K。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p149:e4.  
+- **has_value**: 表9-3：ZF 6HP19/26/32 阀体上阀板的 C 离合器调压阀，配套端塞直径 17mm，属于索奈克斯修包 95740-19K。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p149:e4.  
+- **has_value**: 表9-3：ZF 6HP19/26/32 阀体上阀板的 D2 离合器保持阀，配套端塞直径 13mm，属于索奈克斯修包 95740-19K。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p149:e4.  
+- **has_value**: 表9-3：ZF 6HP19/26/32 阀体上阀板的 D2 离合器调压阀，配套端塞直径 13mm，属于索奈克斯修包 95740-19K。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p149:e4.  
+- **has_value**: 表9-3：ZF 6HP19/26/32 阀体上阀板的 B 离合器调压阀，配套端塞直径 17mm，属于索奈克斯修包 95740-19K。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p149:e4.  
+- **has_value**: 表9-3（续）：ZF 6HP19/26/32 阀体下阀板的电磁阀调压阀，配套端塞直径 12mm，属于索奈克斯修包 95740-25K。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p150:e1.  
+- **has_value**: 表9-3（续）：ZF 6HP19/26/32 阀体下阀板的 D1 离合器保持阀，配套端塞直径 12mm，属于索奈克斯修包 95740-25K。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p150:e1.  
+- **has_value**: 表9-3（续）：ZF 6HP19/26/32 阀体下阀板的前进档激活阀，配套端塞直径 12mm，属于索奈克斯修包 95740-25K。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p150:e1.  
+- **has_value**: 表9-3（续）：ZF 6HP19/26/32 阀体下阀板的电磁阀缓冲阀，配套端塞直径 12mm，属于索奈克斯修包 95740-25K。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p150:e1.  
+- **has_value**: 表9-3 给出 ZF 6HP19/26/32 阀体的端塞修包配置：17mm 与 13mm 端塞归入索奈克斯 95740-19K，12mm 端塞归入 95740-25K。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p149:e4, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p150:e1.  
+- **may_cause**: 锁止释放调压阀（变矩器释放调压阀）与锁止离合器控制阀这两个阀，既与变矩器的锁止故障有关，也与换档冲击有关。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p150:e3.  
+- **may_cause**: 锁止离合器控制阀与变矩器的锁止故障和换档冲击均相关联；每个换档过程中锁止离合器都要释放和接合一次，该阀动作频繁。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p150:e3.  
+- **has_property**: ZF6HP 的锁止控制在 1-2 换档之后就早早开始作用，并一直处于精密受调控的半打滑状态、几乎不完全锁止，发动机转速与输入轴转速几乎从来不会相等，所以这两个锁止阀的动作非常频繁，其阀孔也成为 6HP 系列阀体上常见的磨损部位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p150:e3.  
+- **has_function**: 锁止释放调压阀（图9-29）为润滑油路提供调压作用，并对锁止离合器接合与释放操作的正时性起重要作用：换档时锁止离合器要从锁止位置脱开、进入半打滑控制状态，主要依靠该阀调节锁止释放油路的油压来控制接合与释放。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p150:e3.  
+- **may_cause**: 锁止释放油压的控制必须非常精准：降档时若动作稍慢，本应处于锁止释放状态的时刻仍保持锁止，就会产生常见的降档冲击；此外在锁止接合与释放时还会产生冲击感，并使变矩器过热。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p150:e3.  
+- **has_function**: 锁止离合器控制阀（图9-30）决定锁止离合器在锁止与非锁止两个状态之间的切换：阀处于锁止工作位置时，油压经锁止油路进入变矩器，使锁止离合器接合；阀被推到非锁止位置时，进入变矩器的油压改走锁止释放油路，锁止离合器随之脱开。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p151:e1.  
+- **may_cause**: 锁止离合器控制阀的阀孔被磨损后，会影响锁止释放油压使其过低，导致变矩器过热、锁止滑差过大，并产生锁止故障以及换档冲击。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p151:e1.  
+- **tested_by**: 锁止离合器控制阀与锁止释放调压阀这两个阀孔的磨损状态，都可以通过真空测试法以及目测来进行判断。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p152:e1.  
+- **repaired_by**: 对于磨损严重的锁止阀孔，可以单独进行铰孔修复，并安装增大型的改良阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p152:e1.  
+- **has_property**: AUF-WK 端口（图9-31）在 ZF6HP 变速器上是独一无二的油压/流量测量口，测量对象为散热器油路与变矩器锁止油压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p152:e3.  
+- **can_detect**: AUF-WK 端口的一次测量可反映多项状态：滤网堵没堵、油泵工作是否正常、主调压阀工作好坏、变矩器油压调节与 TCC 控制系统是否正常，以及变矩器内锁止摩擦面的密封情况和流经流量的大小。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p152:e3.  
+- **may_cause**: 当锁止释放油压偏低时，变矩器怠速下会出现拖拽现象（锁止离合器无法彻底脱开），并伴随换档冲击；由于锁止油压还影响锁止感觉、换档感觉和散热器流量，这项检测十分重要。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p152:e3.  
+- **has_value**: 官方公布数据：TCC 锁止关闭/释放状态下，变矩器油压为 6 bar（1bar=10^5Pa，此时 6WK 电磁阀的电流为 800mA）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p152:e4.  
+- **has_value**: 官方公布数据：TCC 锁止打开/作用状态下，变矩器油压为 7 bar（此时 6WK 电磁阀的电流为 50mA）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p152:e4.  
+- **has_value**: AUF-WK 端口实测的锁止释放油压：怠速时为 1.8bar，节气门全开度时为 4.8bar。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p152:e4.  
+- **has_property**: 图9-31 里箱壳下方的那个端口，是把变矩器油液送往散热器的流量端口：AUF-WK 油压为 1.8bar 时 ZK 流量很小；一旦发生锁止，散热器流量就会出现明显变化。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p152:e4.  
+- **controls**: ZF 6HP19/26/32 变速器里，可变力电磁阀（VFS）掌管三类控制：离合器的接合/释放、锁止离合器的接合/释放，以及主油压的大小。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p152:e6.  
+- **has_function**: 电磁阀调压阀在设计上确保所有电磁阀在高温和低压状态下都能得到合适的流量和油压，同时对所有电磁阀供油的最高油压起限压作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p152:e6.  
+- **may_cause**: 怠速时如果电磁阀得到的供给油压过低，会产生入档延迟或错误的档位启动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p152:e6.  
+- **may_cause**: 供油油压一旦过大，电磁阀内的油量会溢出，随之出现传动比故障码、升/降档冲击以及主油压过高等故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p152:e6.  
+- **has_diagnostic_note**: 供油油压异常引起的故障容易被误当成电磁阀损坏，实际上是电磁阀供油油路出了问题导致电磁阀运行不良，因此检查时需要先检查油路板中的电磁阀供油油路（检测位置见图9-32）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p152:e6.  
+- **has_limit**: 按图9-32 所示测试点做真空测试时，若真空压维持不到 14inHg 以上，就必须修复。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p153:e1.  
+- **has_step**: 电磁阀调压阀修复的第 1 步（图9-33）：以专用铰刀 F-95740-TL17 铰削阀孔，把磨损区域修复。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p153:e1.  
+- **has_step**: 电磁阀调压阀修复的第 2 步：铰孔后配以增大型的电磁阀调压阀（零件号 95740-17K）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p153:e1.  
+- **has_step**: 电磁阀调压阀修复的第 3 步：滑阀端塞必须用带双层密封圈的端塞替换，以确保此处的密封效果。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p153:e1.  
+- **repaired_by**: 电磁阀调压阀阀孔铰孔修复后，需配套安装增大型的电磁阀调压阀 95740-17K。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p153:e1.  
+- **has_property**: 主调压阀是所有变速器阀体中都容易磨损失效的地方，一般表现为阀孔磨损；随着磨损位置不同，产生的故障现象也不同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p153:e3.  
+- **may_cause**: ZF6HP 系列阀体除了要查主调压阀孔，还得留意调压阀套内侧：该阀套内壁易被主调压阀磨出痕迹，主油路平衡端的油压便从这里泄漏，使主油压偏高、偏低，或忽高忽低、前后不一致。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p153:e3.  
+- **repaired_by**: 若只是阀套内壁磨损、主调压阀孔状况尚可，则不必铰孔，单独更换一只阀套即可解决——索奈克斯零件号为 95740-03。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p153:e3.  
+- **repaired_by**: 主调压阀孔内壁一旦磨损，唯一的办法是铰孔，并换用增大型的主调压阀与阀套来修复（图9-34）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p153:e3.  
+- **may_cause**: 主调压阀孔在弹簧一端（即内侧端）的磨损会导致主油压过低以及变矩器/润滑油泄漏，进而导致变矩器的锁止离合器烧毁以及铜套过早失效；遇到这些故障现象时一定要检查阀体中的主调压阀孔及阀套状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p153:e3.  
+- **tested_by**: 目测之外，真空测试法最为可靠；图9-35 给出的两个检测点，一个对准主调压阀孔内侧端，另一个对准外侧的阀套部位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p153:e4.  
+- **has_limit**: 对主调压阀孔内侧端的真空测试必须维持在 18inHg 以上，并且阀孔内侧端不能有目测即可看到的磨损印记。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p153:e4.  
+- **has_repair_rule**: 若内侧端真空压达标、外侧端却维持不到 16inHg，说明只需直接换掉 95740-03 阀套，不必铰孔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p153:e4.  
+- **has_repair_rule**: 若两个端口的真空测试双双不合格，就必须铰孔，并改用加大型主调压阀修包 95740-01K 修复。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p153:e4.  
+- **determined_by**: 离合器控制油压并非单一来源，而是由电磁阀与该离合器的控制阀共同决定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p154:e3.  
+- **may_cause**: ZF6HP19/26/32 上若 A 离合器工作不正常，会表现为升档打滑和降档冲击；图9-36 所示的控制阀正是给 A 离合器接合与释放提供控制油压的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p154:e3.  
+- **has_function**: 该阀依据变速器电控单元与电磁阀发来的信号，决定 A 离合器在发动机转矩变化时接合与释放的正时。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p154:e3.  
+- **may_cause**: 阀孔一旦磨损，控制阀动作会变慢、位置控制失准，离合器油压不是提前就是过晚泄压，错过最佳控制点：换档时要么两个离合器都不作用（出现空档或打滑），要么同时作用（降档冲击）；这种重叠既败坏换档品质、大幅缩短离合器寿命，还会让变速器报出压力超出可调范围的故障码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p154:e3.  
+- **has_part**: A 离合器控制阀系列（图9-36）由三部分组成，第一部分是控制滑阀；滑阀会磨损阀孔表面，从而产生上述各故障现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p154:e4.  
+- **has_part**: A 离合器控制阀系列的第二部分是带阀套的离合器增压阀；增压阀的阀套和阀芯容易卡滞或损坏，原配增压阀套是塑料件，拆卸阀套时容易开裂或破损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p154:e4.  
+- **has_part**: A 离合器控制阀系列的第三部分是端塞；滑阀端塞会因滑阀的撞击而变形并出现油压泄漏，使用带密封圈的改良端塞可确保这里的密封状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p154:e4.  
+- **may_cause**: 增压阀失效时会表现出一组特征故障：入前进档延迟或冲击、5-4 档打滑或变空档、没有 4-5 升档，以及 VFS 1/A 电磁阀控制故障码等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p154:e4.  
+- **repaired_by**: 离合器增压阀如破损或失效，可以单独更换（索奈克斯零件号 95740-21K）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p154:e4.  
+- **has_limit**: 图9-37 里靠阀体内侧的那个测试点，用来检查 A 离合器控制滑阀的油路；此处做真空测试时必须达到 18inHg。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p154:e5.  
+- **has_limit**: 图9-37 中靠外侧一端的测试点检测增压阀状态，此处必须达到 16inHg 的真空压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p154:e5.  
+- **has_repair_rule**: 若内侧端真空压已在 18inHg 以上、外侧端却不到 16inHg，说明阀孔状态尚好、只是增压阀磨损，此时单独更换增压阀 95740-21K 即可。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p154:e5.  
+- **repaired_by**: 若内侧端连 18inHg 都达不到，说明阀孔磨损已很严重，须用图9-37 所示的专用铰刀铰孔，然后安装改良修包——修包内含滑阀、增压阀与带密封圈的端塞共三部分。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p154:e5.  

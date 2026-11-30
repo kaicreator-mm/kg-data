@@ -2022,3 +2022,142 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p124:e1.  
 - **uses**: 托森式差速器利用蜗轮蜗杆传动的不可逆性原理和齿面高摩擦条件实现自动锁死或松开。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p125:e1.  
+- **has_structure**: 托森差速器中，每根蜗轮轴7的中部装有一个蜗轮8，轴的两端各装一个尺寸相同的直齿圆柱齿轮6；蜗轮与直齿圆柱齿轮借助蜗轮轴安装到差速器外壳上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p126:e1.  
+- **has_structure**: 托森差速器的六个蜗轮中，三个与前轴蜗杆9啮合，另外三个与后轴蜗杆5啮合；分别同前、后轴蜗杆啮合的蜗轮之间，再通过直齿圆柱齿轮相互啮合。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p126:e1.  
+- **integrated_with**: 前轴蜗杆与驱动前桥的差速器前齿轮轴1做成一体；后轴蜗杆与驱动后桥的差速器后齿轮轴4做成一体。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p126:e1.  
+- **power_flow**: 汽车被驱动时，发动机动力经空心轴送到差速器外壳，外壳再经蜗轮轴传给蜗轮、进而传给蜗杆；前轴蜗杆经差速器前齿轮轴把动力送往前桥，后轴蜗杆经差速器后齿轮轴把动力送往后桥，由此实现前、后驱动桥的驱动牵引。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p126:e1.  
+- **straight_line_behavior**: 汽车直线行驶、前、后轴蜗杆转速相等（n1=n2）时，蜗轮与蜗杆之间以及相互啮合的直齿圆柱齿轮之间都没有相对运动，差速器壳与两根蜗杆轴绕蜗杆轴线同步转动，即n1=n2=n0；设差速器壳输入转矩为M0，则前、后蜗杆轴驱动转矩满足M1+M2=M0，转矩平均分配。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p126:e1.  
+- **differential_behavior**: 汽车转弯或某侧车轮陷于泥泞路面（n1≠n2）时，前、后轴蜗杆仍随差速器壳同向旋转，两轴间的转速差依靠一对相互啮合的圆柱齿轮的相对转动来实现；由于蜗轮蜗杆传动副的传动逆效率极低，齿面间很大的摩擦力限制快转侧齿轮增速，结果转速低的半轴蜗杆比转速高的半轴蜗杆获得更大的驱动转矩；并且只有两轴转速差不大时才能起差速作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p126:e1.  
+- **has_property**: 托森差速器凭借结构与性能上的诸多优点，广泛用于全轮驱动轿车的中央轴间差速器和后驱动桥的轮间差速器，转矩分配一般能在25%～75%之间连续变化（锁紧系数0.7～0.8）；又因其在转速转矩差较大时会自动锁止，通常不用作转向驱动桥的轮间差速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p126:e1.  
+- **has_function**: 半轴是在差速器与驱动轮之间传递动力的实心轴：内端通过花键1与差速器的半轴齿轮连接，外端通过凸缘4与驱动轮的轮毂相连；半轴齿轮的轴颈支承在差速器壳两侧轴颈的孔内，差速器壳则通过自身两侧的轴颈、借助轴承直接支承到主减速器壳上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p127:e1.  
+- **classified_as**: 半轴与驱动轮轮毂在桥壳上的支承形式决定了半轴的受力状况；现代汽车基本上只用全浮式与半浮式两类半轴支承形式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p127:e1.  
+- **has_structure**: 东风EQ1090E型汽车的全浮式半轴外端锻出凸缘，用螺栓7与轮毂9连接；轮毂由一对间距较大的圆锥滚子轴承8、10支承在半轴套管1上；半轴套管与驱动桥壳12压配为整体，构成驱动桥壳总成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p127:e1.  
+- **adjusted_by**: 为避免轮毂连同半轴在侧向力下出现轴向窜动，轮毂内两个圆锥滚子轴承的安装方向必须能分别承受向内和向外的轴向力；轴承预紧度借助调整螺母2调整，再用锁紧垫圈4和锁紧螺母5锁紧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p127:e1.  
+- **load_characteristic**: 全浮式支承中，车轮承受的垂直力、纵向力与侧向力以及由这些力产生的弯矩，均经轮毂和轮毂轴承传给桥壳，因此全浮式半轴只承受传动系统的转矩而不承受弯矩；所谓浮，指的就是卸除了半轴的弯曲载荷。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p127:e1.  
+- **has_property**: 全浮式半轴的驱动桥外端结构较复杂，轮毂形状复杂且重量、尺寸较大，制造成本高，所以小型汽车及轿车一般不采用；但因工作可靠、半轴能从半轴套管中抽出、拆卸容易，被广泛用于轻型及中、重型载货汽车、越野汽车和客车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p127:e1.  
+  Counterexamples: 小；型；汽；车；及；轿；车；一；般；不；采；用
+- **has_structure**: 国产某轿车驱动桥的半浮式半轴2，其内端支承方法与全浮式相同，即内端不受力与弯矩；半轴外端做成锥形，锥面切有纵向键槽，最外端带螺纹；轮毂6以相应的锥形孔与半轴配合，并用键5连接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p127:e1.  
+- **load_characteristic**: 半浮式支承中车轮的各反力都必须经半轴传给驱动桥壳，这种支承只能让半轴内端免受弯矩、外端却承受全部弯矩，因此称为半浮式；半轴与桥壳之间的轴承一般只用一个，为防半轴和车轮被向外的侧向力拉出，该轴承必须能承受向外的轴向力；差速器行星齿轮轴中部浮套有推力块1，半轴内端恰好顶靠在推力块1的平面上，因而在朝内的侧向力作用下不会向内窜动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p128:e1.  
+- **has_property**: 半浮式半轴所承受的载荷比较复杂，但具有结构简单、重量小、尺寸紧凑、造价低廉等优点，因而适用于自重小、使用条件较好、承载负荷不大的轿车及微型客、货汽车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p128:e1.  
+- **has_function**: 驱动桥壳的功用：支承并保护主减速器、差速器和半轴等，把左、右驱动车轮的轴向相对位置固定下来；与从动桥一起支承车架及其上各总成的重量；汽车行驶时承受车轮传来的路面反作用力和力矩，并经过悬架传给车架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p128:e1.  
+- **has_requirement**: 桥壳的尺寸和重量一般都比较大、制造较困难，因此其结构形式应在满足使用要求的前提下尽可能便于制造。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p128:e1.  
+- **classified_as**: 驱动桥壳从结构上分为整体式桥壳和分段式桥壳两类。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p128:e1.  
+- **has_property**: 整体式桥壳的强度与刚度都较大，主减速器的装配、调整和维修也很方便，因而普遍应用于各类汽车；按制造方法可分为整体铸造、钢板冲压焊成、中段铸造后两端压入钢管、钢管扩张成形等多种形式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p128:e1.  
+- **has_structure**: 解放CA1091型汽车的整体铸造桥壳（图18-25）中部是一个环形空心梁7，用球墨铸铁铸成；两端压入钢制半轴套管8并用止动螺钉2限定位置，半轴套管外端用于安装轮毂轴承，凸缘盘1用来固定制动底板；主减速器和差速器预先装合在主减速器壳3内，再用螺钉4固定到空心梁中部的前端面上；空心梁中部后端面的大孔供检查驱动桥内主减速器和差速器的工作情况；后盖6上装有检查油面用的螺塞5，主减速器上还开有加油孔和放油孔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p128:e1.  
+- **has_property**: 整体铸造桥壳刚度大、强度高，容易铸成等强度梁的形状，但重量大、铸造品质不易保证，适合在中、重型汽车上使用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p129:e1.  
+- **applied_in**: 桑塔纳变速器驱动桥的桥壳为整体铸铝（图18-26），结构刚度好、重量小，现代轿车普遍采用这种结构形式的桥壳。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p129:e1.  
+- **has_property**: 钢板冲压焊接桥壳具有重量小、制造工艺简单、材料利用率高、抗冲击性能好、成本低等优点，并且适于大量生产，目前在轻型货车和轿车上得到广泛采用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p129:e1.  
+- **has_structure**: 北京BJ1040型汽车的钢板冲压焊接驱动桥壳（图18-27）由上下两件冲压成形的桥壳主件1、8，四块三角形镶块2，前、后各一个加强环5、6，一个后盖7以及两端各一根半轴套管4组焊而成；有的汽车为防桥壳内润滑油外溢，在桥壳轴管处加焊挡油环或加装油封。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p129:e1.  
+- **has_property**: 中段铸造、两端压入钢管的桥壳重量较小，工艺简单且容易成形，有利于批量生产，但刚度较差。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p129:e1.  
+- **has_property**: 用钢管扩张成形方法加工的桥壳称为钢管扩张成形桥壳，广泛用于轿车和微、轻型货车；其优点是材料利用率高、自重小、强度和刚度大、制造成本低，适于大量生产。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p129:e1.  
+- **has_structure**: 分段式桥壳一般分为两段，用螺栓1把两段连成一体；它由主减速器壳10、盖14以及两个半轴套管4和凸缘盘8等组成（图18-28）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p129:e1.  
+- **has_property**: 分段式桥壳比整体式桥壳容易铸造、加工简便，但维修不方便；拆检主减速器时必须把整个驱动桥从汽车上拆下来，所以目前采用得很少。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p130:e1.  
+- **has_function**: 四轮驱动系统把发动机动力送往四个车轮，用以增强汽车在路况较差时的行驶牵引力，并改善转弯时的操纵性能。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p130:e1.  
+- **has_composition**: 可转换四轮驱动系统能够在两轮驱动与四轮驱动之间转换，主要由变速器、前传动轴与后传动轴、前驱动桥与后驱动桥，以及分动器、轴间差速器等组成（图18-29）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p130:e1.  
+- **used_in**: 大多数四轮驱动的越野汽车使用了前轮锁定毂。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p130:e1.  
+- **has_function**: 分动器的作用是把变速器输出的动力分配到各驱动桥，其基本结构也是一套齿轮传动系统：输入轴直接或经万向传动装置与变速器第二轴相连，输出轴有若干个、分别经万向传动装置与各驱动桥连接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p130:e1.  
+- **has_feature**: 为了增大传动系统的最大传动比和挡数，目前绝大多数越野汽车都装用两挡分动器，使其兼起副变速器的作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p130:e1.  
+- **has_structure**: 北京BJ2020型越野汽车的分动器（图18-30）中，输入轴3前端的凸缘盘1经万向传动装置与变速器第二轴连接；后桥输出轴5的后端和前桥输出轴8的前端各通过一个凸缘盘连接后桥和前桥的万向传动装置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p130:e1.  
+- **operation**: 前桥输出轴8与后桥输出轴5之间装有接合套6：接合套不与花键齿轮7接合时只有后桥驱动、动力传不到前桥；接合套向左移动与花键齿轮接合后，前、后桥输出轴连成一体，前、后驱动桥便同时驱动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p130:e1.  
+- **gear_structure**: 分动器高、低速挡的变换靠拨动装在后桥输出轴5上的滑动齿轮10来实现；输入轴齿轮2、中间轴大齿轮（高速挡齿轮）11与输出轴高速挡齿轮9为常啮合齿轮；齿轮2经花键与输入轴3相连，齿轮11和齿轮9空套在轴上；中间轴小齿轮（低速挡齿轮）4与齿轮11制成一体。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p131:e1.  
+- **high_gear_operation**: 挂高速挡时把滑动齿轮10向左拨，让其内花键同齿轮9右端的接合齿圈啮合；动力经输入轴3、齿轮2、11、9、10和内花键齿轮送到后桥输出轴5，即处于高速挡驱动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p131:e1.  
+- **low_gear_operation**: 挂低速挡时须先把前桥接合套6向左拨、让前桥参加驱动，再把滑动齿轮10向右拨，使其外齿轮同齿轮4啮合；动力经输入轴3、齿轮2、11、4、10送到后桥输出轴5，再经前桥接合套6送到前桥输出轴8，前、后驱动桥同时处于低速挡驱动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p131:e1.  
+- **required_because**: 分动器挂入低速挡工作时输出转矩较大，为避免后桥超负荷，必须让前桥参加驱动、由前轮分担一部分载荷；因此分动器操纵机构必须保证：不先挂上前桥就不能挂入低速挡，不先退出低速挡就不能摘下前桥，这一要求由分动器的互锁装置来实现。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p131:e1.  
+- **working_mechanism**: 北京BJ2020分动器的球销式互锁装置（图18-31）在两根拨叉轴之间装有互锁销5：前桥未接合时受互锁销锁止，高、低速挡变速叉轴4只能向右移挂入高速挡、不能左移挂低速挡；前桥接合拨叉轴6右移挂上前桥后，其上方凹槽对准互锁销5，轴4左移时把互锁销从轴4长凹槽中挤出、推入轴6的凹槽，便可挂入低速挡，同时轴6被锁住不能摘下前桥；只有把轴4右移回空挡或高速挡位置、互锁销重新伸入轴4长凹槽，才能移动轴6摘下前桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p131:e1.  
+- **has_function**: 锁定毂是一种能使轮毂脱离半轴外端啮合的离合器：转到锁定位置时轮毂与半轴被锁定而一起转动；脱离锁定时半轴不转动，车轮在毂的轴承上自由运转，不再带动差速器、前传动轴等转动，从而减少这些部件的磨损、降低行驶阻力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p131:e1.  
+- **shows**: 图18-20为托森差速器的结构；图中：1差速器前齿轮轴、2空心轴、3差速器外壳、4差速器后齿轮轴、5后轴蜗杆、6直齿圆柱齿轮、7蜗轮轴、8蜗轮、9前轴蜗杆。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p126:e2.  
+- **shows**: 图18-21为托森差速器工作原理，分（a）n1=n2与（b）n1≠n2两种状态；图中：1前轴蜗杆、2后轴蜗杆、3前蜗轮轴上的圆柱齿轮、4后蜗轮轴上的圆柱齿轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p126:e3.  
+- **shows**: 图18-22为半轴；图中：1花键、2杆部、3垫圈、4凸缘、5半轴起拔螺栓、6半轴紧固螺栓。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p127:e2.  
+- **shows**: 图18-23为东风EQ1090E型汽车全浮式半轴支承；图中：1半轴套管、2调整螺母、3和11油封、4锁紧垫圈、5锁紧螺母、6半轴、7轮毂螺栓、8和10圆锥滚子轴承、9轮毂、12驱动桥壳。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p127:e3.  
+- **shows**: 图18-24为国产某轿车驱动桥及半浮式支承半轴；图中：1推力块、2半轴、3圆锥滚子轴承、4锁紧螺母、5键、6轮毂、7桥壳凸缘。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p128:e2.  
+- **shows**: 图18-25为解放CA1091型汽车驱动桥壳；图中：1凸缘盘、2止动螺钉、3主减速器壳、4固定螺钉、5螺塞、6后盖、7空心梁、8半轴套管。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p129:e2.  
+- **shows**: 图18-26为桑塔纳桥壳；图中：1差速器、2发动机安装面、3桥壳、4变速器安装面。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p129:e3.  
+- **shows**: 图18-27为北京BJ1040型汽车冲压焊接驱动桥壳；图中：1和8壳体主件、2三角镶块、3钢板弹簧座、4半轴套管、5前加强环、6后加强环、7后盖。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p129:e4.  
+- **shows**: 图18-28为分段式驱动桥壳；图中：1螺栓、2注油孔、3主减速器壳颈部、4半轴套管、5调整螺母、6止动垫片、7锁紧螺母、8凸缘盘、9弹簧座、10主减速器壳、11放油孔、12垫片、13油封、14盖。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p130:e2.  
+- **shows**: 图18-29为可转换四轮驱动系统；图中：1后传动轴、2变速器、3前驱动桥、4前传动轴、5分动器、6后驱动桥总成。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p130:e3.  
+- **shows**: 图18-30为北京BJ2020型越野汽车分动器；图中：1凸缘盘、2主动齿轮、3输入轴、4中间轴小齿轮、5后桥输出轴、6前桥接合套、7花键齿轮、8前桥输出轴、9常啮合高速挡齿轮、10变速滑动齿轮、11中间轴大齿轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p131:e2.  
+- **shows**: 图18-31为分动器球销式互锁装置；图中：1螺母、2弹簧、3钢球、4高、低速挡变速叉轴、5互锁销、6前桥接合拨叉轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p131:e3.  
+- **consists_of**: 托森差速器包含蜗轮（每根蜗轮轴中部一个，共六个）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p126:e1.  
+- **consists_of**: 托森差速器包含蜗轮轴（蜗轮与直齿圆柱齿轮经蜗轮轴装在差速器外壳上）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p126:e1.  
+- **consists_of**: 托森差速器包含直齿圆柱齿轮（每根蜗轮轴两端各一个、尺寸相同）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p126:e1.  
+- **connects_to**: 半轴内端用花键与差速器的半轴齿轮连接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p127:e1.  
+- **connects_to**: 半轴外端用凸缘与驱动轮的轮毂相连。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p127:e1.  
+- **is_a**: 全浮式半轴支承是半轴与驱动轮轮毂在桥壳上的一种支承形式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p127:e1.  
+- **is_a**: 半浮式半轴支承是半轴与驱动轮轮毂在桥壳上的一种支承形式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p127:e1.  
+- **is_a**: 整体式桥壳是驱动桥壳按结构分类的一类。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p128:e1.  
+- **is_a**: 分段式桥壳是驱动桥壳按结构分类的一类。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p128:e1.  
+- **is_a**: 可转换四轮驱动系统是四轮驱动系统的一种（可在两轮驱动与四轮驱动间转换）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p130:e1.  
+- **consists_of**: 可转换四轮驱动系统的组成中包含分动器（用于把动力分配到各驱动桥）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p130:e1.  
+- **has_part**: 北京BJ2020分动器在前桥输出轴与后桥输出轴之间装有前桥接合套。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p130:e1.  
+- **has_part**: 北京BJ2020分动器在后桥输出轴上装有滑动齿轮（用于高、低速挡变换）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p131:e1.  
+- **used_in**: 北京BJ2020型越野汽车分动器采用球销式互锁装置实现前桥接合与低速挡的互锁。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p131:e1.  
+- **locks_together**: 锁定毂在锁定位置时把轮毂与半轴锁定在一起转动（锁定毂作用于轮毂与半轴外端之间）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p131:e1.  
