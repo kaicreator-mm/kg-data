@@ -1,0 +1,2256 @@
+{
+ "book_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd",
+ "chapter_id": "c01q08up",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0401",
+   "label": "问8：可调角度转向柱的零件如何检查",
+   "kind": "Question",
+   "applicability": ""
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0402",
+   "label": "问8的转向柱零件检查步骤",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0403",
+   "label": "问9：可调角度的转向柱如何安装",
+   "kind": "Question",
+   "applicability": ""
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0404",
+   "label": "问9的转向柱安装步骤",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0405",
+   "label": "点火开关",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0406",
+   "label": "点火开关钥匙芯",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0407",
+   "label": "转向轴上部轴承",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0408",
+   "label": "转向轴下部轴承",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0409",
+   "label": "点火钥匙互锁线圈",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0413",
+   "label": "转向轴",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0415",
+   "label": "上柱套管",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0418",
+   "label": "上枢轴螺母",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0421",
+   "label": "压缩弹簧",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0423",
+   "label": "锥形头螺栓",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0427",
+   "label": "转向轴万向节",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0432",
+   "label": "问10：转向盘游动间隙如何检查",
+   "kind": "Question",
+   "applicability": ""
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0433",
+   "label": "问10的游动间隙检查方法",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0434",
+   "label": "转向盘游动间隙",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0435",
+   "label": "挠性联轴器",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0436",
+   "label": "转向传动杆系",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0437",
+   "label": "转向器",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0438",
+   "label": "转向盘游动间隙过大",
+   "kind": "Symptom",
+   "applicability": ""
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0439",
+   "label": "问11：转向柱的故障如何诊断",
+   "kind": "Question",
+   "applicability": ""
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0440",
+   "label": "表1-1 转向柱的故障诊断（自动变速）",
+   "kind": "Document",
+   "applicability": "自动变速车辆"
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0441",
+   "label": "症状：锁系统打不开",
+   "kind": "Symptom",
+   "applicability": "自动变速车辆"
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0442",
+   "label": "症状：锁系统需用力大",
+   "kind": "Symptom",
+   "applicability": "自动变速车辆"
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0443",
+   "label": "症状：off与off-lock之间转动需用力大",
+   "kind": "Symptom",
+   "applicability": "自动变速车辆"
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0444",
+   "label": "症状：start位置卡紧",
+   "kind": "Symptom",
+   "applicability": "自动变速车辆"
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0445",
+   "label": "症状：off-lock位置钥匙取不下",
+   "kind": "Symptom",
+   "applicability": "自动变速车辆"
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0446",
+   "label": "症状：未压下锁环就能拆下锁芯",
+   "kind": "Symptom",
+   "applicability": "自动变速车辆"
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0447",
+   "label": "症状：off-lock位置下锁紧螺钉撞击锁轴",
+   "kind": "Symptom",
+   "applicability": "自动变速车辆"
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0448",
+   "label": "症状：点火系统及起动不工作",
+   "kind": "Symptom",
+   "applicability": "自动变速车辆"
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0449",
+   "label": "症状：开关机械运动不灵",
+   "kind": "Symptom",
+   "applicability": "自动变速车辆"
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0450",
+   "label": "症状：开关设置不对",
+   "kind": "Symptom",
+   "applicability": "自动变速车辆"
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0451",
+   "label": "症状：转向柱有噪声",
+   "kind": "Symptom",
+   "applicability": "自动变速车辆"
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0001",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0401",
+   "predicate": "has_answer",
+   "object_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0402",
+   "value": null,
+   "statement": "问8问可调角度转向柱零件怎样检查，书中按四步回答：点火开关与钥匙芯、转向轴上轴承、下轴承、点火钥匙互锁线圈逐项查验。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p31:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0002",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0402",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "步骤①：钥匙插入后向每个档位转动，确认点火开关各位置工作正常；该开关除电路控制外还兼有锁止转向盘的功能。",
+   "statement": "检查第一步是验证点火开关各档位能否正常转动，并指出此开关同时起锁止转向盘的作用。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p31:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0003",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0402",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "步骤①（更换钥匙芯）：钥匙先转到ACC档，用小钢棒把钥匙芯底部的锁定销压下，从壳体抽出旧钥匙芯，新芯保持在ACC档装入。",
+   "statement": "需要换钥匙芯时，把钥匙停在ACC档并压下芯底锁定销即可抽出旧芯，新芯同样在ACC档状态下装入壳体。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p31:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "仅",
+    "当",
+    "点",
+    "火",
+    "钥",
+    "匙",
+    "芯",
+    "需",
+    "要",
+    "更",
+    "换",
+    "时",
+    "执",
+    "行",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0004",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0402",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "步骤②：转动转向轴上部轴承，查听有无噪声并检查松动与磨损，出现其中任一情况就更换该轴承。",
+   "statement": "上轴承的查验方式是用手转动，凭噪声、旷量和磨损迹象判断，异常即换新轴承。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p31:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0005",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0402",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "步骤③：检查转向轴下部轴承有无噪声、松动和磨损，必要时更换下部轴承。",
+   "statement": "第三步针对下部轴承做同样三类异常的查验，确认有问题的轴承要换新。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p31:e1",
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p32:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0006",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0402",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "步骤④：检查点火钥匙互锁线圈（起防盗作用）的导线有无破损、安装螺钉有无松动，必要时修理或更换线圈。",
+   "statement": "最后一步查看防盗用钥匙互锁线圈的导线与固定螺钉状态，损坏或松动时视情修复或换件。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p32:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0007",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0403",
+   "predicate": "has_answer",
+   "object_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0404",
+   "value": null,
+   "statement": "问9问可调角度转向柱的装配方法，书中给出从涂脂装衬套到装组合开关线束的一整串编号步骤作答。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p32:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0008",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0404",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "步骤①：所有抛光表面涂抹含二硫化钼的锂基脂，装上转向轴衬套和衬套弹簧锁环（书中指引参见第17页图1-34）。",
+   "statement": "装配从润滑开始：抛光面全部抹二硫化钼锂基脂，随后依次装入轴衬套与其弹簧锁环。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p32:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0009",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0404",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "步骤②：把转向轴装入下柱套管内（图1-40）。",
+   "statement": "第二步是将转向轴放进下柱套管中就位。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p32:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0010",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0405",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "图1-35",
+   "statement": "书中图1-35演示点火开关工作状况的检查操作。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p31:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0011",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0406",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "图1-36",
+   "statement": "书中图1-36演示压下锁定销取出点火开关钥匙芯的操作。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p31:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0012",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0407",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "图1-37",
+   "statement": "书中图1-37演示转向轴上部轴承的检查操作。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p32:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0013",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0408",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "图1-38",
+   "statement": "书中图1-38演示转向轴下部轴承的检查操作。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p32:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0014",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0409",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "图1-39",
+   "statement": "书中图1-39演示点火钥匙互锁线圈的检查部位。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p32:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0015",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0413",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "图1-40",
+   "statement": "书中图1-40演示把上转向轴装进下柱套管的操作。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p32:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0016",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0404",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "步骤③：装上柱套管、调角杆机构和两个平垫圈（书中指引参见第16页图1-32），并安上两个枢轴螺栓。",
+   "statement": "第三步把上柱套管与调角杆机构连同两枚平垫圈装好，再装入两颗枢轴螺栓。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p33:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0017",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0404",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "步骤④：安装上枢轴螺母并拧紧至规定力矩（图1-41）。",
+   "statement": "第四步装上枢轴螺母，按规定力矩拧紧。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p33:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "书中本页未给出该力矩的具体数值"
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0018",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0404",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "步骤⑤：用黄铜杆和手锤将转向轴轻轻敲进上柱套管（图1-42）。",
+   "statement": "第五步垫着黄铜杆用手锤把转向轴缓敲入上柱套管到位。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p33:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0019",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0404",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "步骤⑥：用圆冲子和手锤将上柱套管捼住（图1-43）。",
+   "statement": "第六步以圆冲子配手锤把上柱套管撬住固定。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p33:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0020",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0404",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "步骤⑦：将弹簧锁环安装在上柱套管的顶部（书中指引参见第15页图1-28）。",
+   "statement": "第七步在套管顶端装上弹簧锁环限位。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p33:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0021",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0404",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "步骤⑧：先装拉力弹簧（书中指引参见第15页图1-27）；把弹簧座与压缩弹簧、衬套等件预先组合到一起，再借虎钳完成压缩弹簧及相关件的安装（图1-44）。",
+   "statement": "第八步先挂拉力弹簧，再把压缩弹簧、衬套与弹簧座预组合，最后借虎钳完成压缩弹簧组件的装配。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p33:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0022",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0404",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "步骤⑨：用两个锥形头螺栓紧固支架，拧紧螺栓直到螺栓头断掉（图1-45）。",
+   "statement": "第九步以两颗锥形头螺栓固定支架，拧到螺栓头自行断裂即算紧固到位。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p33:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0023",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0404",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "步骤⑩⑪：装上护罩和电线固定卡，再装上转向减震器和点火钥匙照明器。",
+   "statement": "随后装护罩与线束固定卡，接着安装转向减震器及钥匙照明灯组件。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p33:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0024",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0404",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "步骤⑫⑬：在转向轴底部装上万向节并拧紧固定螺栓至规定力矩；装上组合开关和线束，将紧固螺钉拧至规定力矩。",
+   "statement": "接着在轴的下端接万向节并按力矩紧固，然后安装组合开关与线束，螺钉同样拧到规定力矩。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p33:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "书中本页未给出两处力矩的具体数值"
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0025",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0418",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "图1-41",
+   "statement": "书中图1-41演示上枢轴螺母的拧紧操作。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p33:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0026",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0413",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "图1-42",
+   "statement": "书中图1-42演示把转向轴轻轻敲入上柱套管的操作。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p33:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0027",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0415",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "图1-43",
+   "statement": "书中图1-43演示用圆冲子捼住上柱套管的操作。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p33:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0028",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0421",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "图1-44",
+   "statement": "书中图1-44演示借虎钳安装压缩弹簧的操作。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p33:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0029",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0404",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "步骤⑭：装上螺旋电缆、转向盘和气囊控制单元等。",
+   "statement": "最后一步装复螺旋电缆、转向盘以及气囊控制单元等部件；书原文对气囊部件未附操作警告，照原样登记。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0030",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0432",
+   "predicate": "has_answer",
+   "object_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0433",
+   "value": null,
+   "statement": "问10问转向盘游动间隙怎么查，书答：特定工况下左右轻转转向盘量取前轮始动前的空行程，并给出部分车辆30mm的参考上限。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0031",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0433",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "发动机不运转、前轮笔直向前，用手指的轻微力将转向盘向左右两侧转动，量取前轮开始转动前转向盘的移动量，该量即转向盘游动间隙。",
+   "statement": "测法要点：熄火、车轮摆正，以指尖轻微力气左右摇转转向盘，读出前轮刚要动之前转向盘走过的空行程。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "发",
+    "动",
+    "机",
+    "不",
+    "运",
+    "转",
+    "且",
+    "前",
+    "轮",
+    "笔",
+    "直",
+    "向",
+    "前",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0032",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0434",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "部分车辆规定不超过30mm",
+   "statement": "部分车辆把游动间隙上限定在30mm以内，实际限值应按所修车型查生产厂家规定。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "仅",
+    "适",
+    "用",
+    "于",
+    "书",
+    "中",
+    "所",
+    "说",
+    "的",
+    "一",
+    "些",
+    "车",
+    "辆",
+    "，",
+    "通",
+    "用",
+    "限",
+    "值",
+    "需",
+    "查",
+    "厂",
+    "家",
+    "规",
+    "定",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0033",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0438",
+   "predicate": "may_indicate",
+   "object_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0427",
+   "value": null,
+   "statement": "游隙过大可能与转向轴万向节的磨损有关，书中列为可能原因之一，未写成确定因果。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0034",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0438",
+   "predicate": "may_indicate",
+   "object_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0435",
+   "value": null,
+   "statement": "游隙过大也可能源于挠性联轴器磨损，书中以列举口吻给出，非确定性结论。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0035",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0438",
+   "predicate": "may_indicate",
+   "object_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0436",
+   "value": null,
+   "statement": "转向传动杆系的磨损同样被书列为游隙过大的可疑原因之一。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0036",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0438",
+   "predicate": "may_indicate",
+   "object_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0437",
+   "value": null,
+   "statement": "转向器磨损也在书列举的游隙过大可疑原因之列。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0037",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0439",
+   "predicate": "has_answer",
+   "object_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0440",
+   "value": null,
+   "statement": "问11答：转向柱型式因车辆类型、变速器类型和变速杆位置而异，诊断要按对应的典型步骤表进行，书中给出表1-1（自动变速）等三张诊断表供维修参考。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0038",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0423",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "图1-45",
+   "statement": "书中图1-45演示拧紧上支架内锥形头螺栓的操作。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0039",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0434",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "图1-46",
+   "statement": "书中图1-46示意转向盘游动间隙的测量位置，图内标注空行程达30mm或以上（图中印作≥30mm）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "图中≥30mm标注与正文不超过30mm的表述并存，图的标注含义未在文中说明"
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0040",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0441",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第1对：锁螺钉损坏；检修为更换锁螺钉",
+   "statement": "表1-1中锁系统打不开的第一项可疑原因是锁螺钉损坏，处置办法是换新锁螺钉。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0041",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0441",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第2对：锁芯有故障；检修为更换或修理锁芯",
+   "statement": "表1-1中锁系统打不开的第二项可疑原因是锁芯故障，处置为换新或修复锁芯。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0042",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0441",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第3对：壳体损坏；检修为更换壳体",
+   "statement": "表1-1中锁系统打不开的第三项可疑原因是壳体损坏，处置为整体换壳体。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0043",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0441",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第4对：扇形齿板被损坏；检修为更换扇形齿板",
+   "statement": "表1-1中锁系统打不开的第四项可疑原因是扇形齿板损坏，处置为换新齿板。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0044",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0441",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第5对：齿条损坏；检修为更换齿条",
+   "statement": "表1-1中锁系统打不开的第五项可疑原因是齿条损坏，处置为换新齿条。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0045",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0441",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第6对：扇形齿轮轴坍塌时凸缘撕裂；检修为更换",
+   "statement": "表1-1中锁系统打不开的第六项可疑原因是扇形齿轮轴坍塌连带凸缘撕裂，处置为更换。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0046",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0441",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第7对：锁螺钉弹簧断裂或损坏；检修为更换弹簧",
+   "statement": "表1-1中锁系统打不开的第七项可疑原因是锁螺钉弹簧断裂或损伤，处置为换弹簧。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0047",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0441",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第8对：扇形齿板损坏或安装不当；检修为更换或安装妥当",
+   "statement": "续表中锁系统打不开的第八项可疑原因是扇形齿板损坏或没装好，处置为换新或重装到位。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0048",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0441",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第9对：螺栓或壳体有毛刺或卡住；检修为去毛刺",
+   "statement": "第九项可疑原因是螺栓或壳体存在毛刺或卡滞，处置为修去毛刺。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0049",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0441",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第10对：传动机构调整不当；检修为重新调整",
+   "statement": "第十项可疑原因是传动机构调整失当，处置为重新调整。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0050",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0441",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第11对：联轴节和轴碗有干涉（可调角式）；检修为如有必要进行调整或更换",
+   "statement": "第十一项可疑原因是联轴节与轴碗相互干涉，该书注明此条适用于可调角式，处置为按需调整或换件。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "限",
+    "可",
+    "调",
+    "角",
+    "式",
+    "转",
+    "向",
+    "柱",
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0051",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0441",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第12对：点火开关卡紧；检修为调整或更换",
+   "statement": "第十二项可疑原因是点火开关卡滞，处置为调整或换新。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0052",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0441",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第13对：传动杆运动受限制或弯曲；检修为重新调整或更换",
+   "statement": "第十三项可疑原因是传动杆运动受阻或弯折，处置为重新调整或换件。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0053",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0442",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第1对：锁芯损坏；检修为更换锁芯",
+   "statement": "锁系统操作费力的第一项可疑原因是锁芯损坏，处置为换锁芯。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0054",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0442",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第2对：点火开关有故障；检修为更换开关",
+   "statement": "锁系统操作费力的第二项可疑原因是点火开关故障，处置为换开关。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0055",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0442",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第3对：齿条预加载弹簧断裂或变形；检修为更换弹簧",
+   "statement": "第三项可疑原因是齿条预加载弹簧断裂或变形，处置为换弹簧。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0056",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0442",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第4对：扇形齿板、齿条、壳体、支架、档位槽或传动杆联轴节有毛刺；检修为除去毛刺",
+   "statement": "第四项可疑原因是扇形齿板、齿条、壳体、支架、档位槽或传动杆联轴节任一处起毛刺，处置为清除毛刺。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0057",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0442",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第5对：扇形齿板轴弯曲；检修为换轴",
+   "statement": "第五项可疑原因是扇形齿板轴弯了，处置为换轴。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0058",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0442",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第6对：齿条变形；检修为换齿条",
+   "statement": "第六项可疑原因是齿条变形，处置为换齿条。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0059",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0442",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第7对：壳体与盖不对中（只限调角式）；检修为更换一个或全部",
+   "statement": "第七项可疑原因是壳体与盖错位，该书注明仅限调角式结构，处置为换其中之一或整体更换。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "限",
+    "调",
+    "角",
+    "式",
+    "转",
+    "向",
+    "柱",
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0060",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0442",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第8对：齿条内的连接槽变形（调角式）；检修为更换齿条",
+   "statement": "第八项可疑原因是齿条内连接槽变形，限调角式，处置为换齿条。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "限",
+    "调",
+    "角",
+    "式",
+    "转",
+    "向",
+    "柱",
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0061",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0442",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第9对：传动杆运动受限或弯曲；检修为校直，拆下受限处或更换",
+   "statement": "第九项可疑原因是传动杆运动受阻或弯折，处置为校直、解除受限部位或换件。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0062",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0442",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第10对：点火开关固定架弯曲；检修为校直或更换",
+   "statement": "第十项可疑原因是点火开关固定架弯了，处置为校直或换新。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0063",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0443",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第1对：档位槽有毛刺；检修为去毛刺",
+   "statement": "off与off-lock档位间转动费力的第一项可疑原因是档位槽起毛刺，处置为去毛刺。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0064",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0443",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第2对：齿条变形；检修为换齿条",
+   "statement": "该症状的第二项可疑原因是齿条变形，处置为换齿条。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0065",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0444",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第1对：传动杆变形；检修为校直或更换",
+   "statement": "start档卡紧的第一项可疑原因是传动杆变形，处置为校直或换件。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0066",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0444",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第2对：用力过大；检修为检查受力大的断面下的零件",
+   "statement": "该症状的第二项可疑原因是操作用力过猛，处置为检查受力集中断面下方的零件。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0067",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0445",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第1对：点火开关放置不对；检修为重新调整点火开关",
+   "statement": "off-lock档钥匙拔不出的第一项可疑原因是点火开关安装位置不对，处置为重新调整。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0068",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0445",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第2对：锁芯有故障；检修为更换锁芯",
+   "statement": "该症状的第二项可疑原因是锁芯故障，处置为换锁芯。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0069",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0446",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第1对：锁芯有损坏的锁环；检修为换锁芯",
+   "statement": "未按锁环就能取下锁芯的第一项可疑原因是锁芯带了损坏的锁环，处置为换锁芯。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0070",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0446",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第2对：锁芯无锁环；检修为换锁芯",
+   "statement": "该症状的第二项可疑原因是锁芯缺少锁环，处置为换锁芯。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0071",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0446",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第3对：壳体盖的连接有毛刺；检修为去毛刺",
+   "statement": "该症状的第三项可疑原因是壳体盖接合处起毛刺，处置为去毛刺。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0072",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0447",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1：点火开关安装不对；检修为重新调整点火开关",
+   "statement": "off-lock档位下锁紧螺钉敲击锁轴的可疑原因是点火开关安装不当，处置为重新调整。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0073",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0448",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第1对：辅助电路熔丝已坏；检修为换熔丝",
+   "statement": "点火与起动失灵的第一项可疑原因是辅助电路熔丝烧断，处置为换熔丝。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0074",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0448",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第2对：接头松动或损坏；检修为拧紧或更换",
+   "statement": "第二项可疑原因是接头松脱或损坏，处置为拧紧或换件。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0075",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0448",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第3对：电线损坏；检修为更换或维修",
+   "statement": "第三项可疑原因是线路导线损坏，处置为更换或修复。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0076",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0448",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第4对：点火开关已坏；检修为更换点火开关",
+   "statement": "第四项可疑原因是点火开关本身损坏，处置为换新开关。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0077",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0448",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第5对：点火开关调整不正确；检修为调整点火开关",
+   "statement": "第五项可疑原因是点火开关调整失准，处置为重新调整。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0078",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0449",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1：点火开关已坏；检修为更换点火开关",
+   "statement": "开关机械动作不顺的可疑原因是点火开关损坏，处置为换新。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0079",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0450",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第1对：开关传动杆变形；检修为修理或更换开关传动杆",
+   "statement": "开关档位设置错乱的第一项可疑原因是开关传动杆变形，处置为修复或换杆。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0080",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0450",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第2对：齿扇与齿条啮合不对（调角式）；检修为使齿扇与齿条啮合正确",
+   "statement": "第二项可疑原因是齿扇与齿条啮合失位，该书注明限调角式，处置是恢复二者正确啮合。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "限",
+    "调",
+    "角",
+    "式",
+    "转",
+    "向",
+    "柱",
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0081",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0451",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第1对：联轴节螺栓松动；检修为拧紧止动螺栓至规定力矩",
+   "statement": "转向柱异响的第一项可疑原因是联轴节螺栓松动，处置为按规定力矩拧紧止动螺栓。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0082",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0451",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第2对：转向柱不对中；检修为重新对中",
+   "statement": "第二项可疑原因是转向柱偏离中心，处置为重新对中。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0083",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0451",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第3对：联轴节脱开；检修为更换联轴节，转向柱重新定位",
+   "statement": "第三项可疑原因是联轴节脱开，处置为换联轴节并重新定位转向柱。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0084",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0451",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第4对：中间轴注塑销被切断；检修为更换或修理转向轴，转向柱重新定位",
+   "statement": "第四项可疑原因是中间轴的注塑销断了，处置为更换或修复转向轴并重新定位转向柱。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0085",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0451",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第5对：喇叭接触环未润滑；检修为用挡油板润滑",
+   "statement": "第五项可疑原因是喇叭接触环缺润滑，处置是借助挡油板施加润滑。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0086",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0451",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第6对：轴承或轴承表面缺润滑油；检修为给轴承润滑",
+   "statement": "第六项可疑原因是轴承或其摩擦面缺油，处置为对轴承补脂。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0087",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0451",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第7对：下轴轴承太紧或卡滞；检修为更换轴承，检查轴，如有擦伤应更换",
+   "statement": "第七项可疑原因是下轴轴承过紧或卡滞，处置为换轴承并检查轴，轴有擦伤也要换。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0088",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0451",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第8对：上轴太紧或卡滞；检修为更换壳体总成",
+   "statement": "第八项可疑原因是上轴过紧或卡滞，处置为换整个壳体总成。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0089",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0451",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第9对：轴锁板的盖松动；检修为拧紧三个螺钉，如有丢失则更换，需用专用螺钉（1.7N·m）",
+   "statement": "第九项可疑原因是轴锁板盖板松动，处置为拧紧三颗螺钉，缺失时换上力矩1.7N·m的专用螺钉。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "专",
+    "用",
+    "螺",
+    "钉",
+    "力",
+    "矩",
+    "1",
+    ".",
+    "7",
+    "N",
+    "·",
+    "m",
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0090",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0451",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第10对：锁板弹簧卡环没安牢；检修为更换弹簧卡环，检查环形槽内安装是否正确",
+   "statement": "第十项可疑原因是锁板弹簧卡环未装牢，处置为换卡环并确认其在环形槽内装正。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0091",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0451",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第11对：锁芯上蜂音器凸轮止动片已坏；检修为更换锁芯",
+   "statement": "第十一项可疑原因是锁芯上的蜂音器凸轮止动片损坏，处置为换锁芯。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0092",
+   "subject_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0451",
+   "predicate": "may_indicate",
+   "object_id": null,
+   "value": "表1-1第12对：转向盘转动且在off-lock位置时跳响；检修结论为正常状态，安牢锁螺栓",
+   "statement": "第十二项写明转向盘能转且在off-lock档出现跳响属正常现象，处置是把锁螺栓装牢。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 自动变速车辆"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:edg:0117",
+   "from_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0401",
+   "to_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0402",
+   "predicate": "has_answer",
+   "claim_id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0001"
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:edg:0118",
+   "from_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0403",
+   "to_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0404",
+   "predicate": "has_answer",
+   "claim_id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0007"
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:edg:0119",
+   "from_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0432",
+   "to_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0433",
+   "predicate": "has_answer",
+   "claim_id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0030"
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:edg:0120",
+   "from_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0438",
+   "to_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0427",
+   "predicate": "may_indicate",
+   "claim_id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0033"
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:edg:0121",
+   "from_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0438",
+   "to_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0435",
+   "predicate": "may_indicate",
+   "claim_id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0034"
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:edg:0122",
+   "from_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0438",
+   "to_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0436",
+   "predicate": "may_indicate",
+   "claim_id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0035"
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:edg:0123",
+   "from_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0438",
+   "to_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0437",
+   "predicate": "may_indicate",
+   "claim_id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0036"
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:edg:0124",
+   "from_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0439",
+   "to_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0440",
+   "predicate": "has_answer",
+   "claim_id": "claim:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:c01q08up:0037"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p31:e1",
+   "source_book_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd",
+   "pdf_page_index": 31,
+   "printed_page_label": "17",
+   "section_id": "c01q08up",
+   "asset_id": "c01q08up-31-1",
+   "locator": "MD page:31 + page image p0031_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "问8标题及其步骤①②③正文，支持开关检查、钥匙芯更换与上下轴承查验的方法描述",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p31:e2",
+   "source_book_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd",
+   "pdf_page_index": 31,
+   "printed_page_label": "17",
+   "section_id": "c01q08up",
+   "asset_id": "c01q08up-31-2",
+   "locator": "MD page:31 图1-35/图1-36 + page image p0031_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "两幅操作图及其图注，示出点火开关档位检查与压销取钥匙芯的动作",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p32:e1",
+   "source_book_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd",
+   "pdf_page_index": 32,
+   "printed_page_label": "18",
+   "section_id": "c01q08up",
+   "asset_id": "c01q08up-32-1",
+   "locator": "MD page:32 + page image p0032_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "问8步骤③收尾与步骤④互锁线圈查验，以及问9标题和安装步骤①②的正文",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p32:e2",
+   "source_book_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd",
+   "pdf_page_index": 32,
+   "printed_page_label": "18",
+   "section_id": "c01q08up",
+   "asset_id": "c01q08up-32-2",
+   "locator": "MD page:32 图1-37/图1-38/图1-39/图1-40 + page image p0032_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "四幅操作图及其图注，示出上下轴承检查、互锁线圈检查与轴装入下柱套管的动作",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p33:e1",
+   "source_book_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd",
+   "pdf_page_index": 33,
+   "printed_page_label": "19",
+   "section_id": "c01q08up",
+   "asset_id": "c01q08up-33-1",
+   "locator": "MD page:33 + page image p0033_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "问9步骤③至⑬的正文，支持上柱套管安装、敲轴、锁环、弹簧组装与螺栓断头紧固等步骤",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p33:e2",
+   "source_book_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd",
+   "pdf_page_index": 33,
+   "printed_page_label": "19",
+   "section_id": "c01q08up",
+   "asset_id": "c01q08up-33-3",
+   "locator": "MD page:33 图1-41/图1-42/图1-43/图1-44 + page image p0033_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "四幅操作图及其图注，示出拧枢轴螺母、敲轴入管、捼住套管与装压缩弹簧的动作",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e1",
+   "source_book_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd",
+   "pdf_page_index": 34,
+   "printed_page_label": "20",
+   "section_id": "c01q08up",
+   "asset_id": "c01q08up-34-1",
+   "locator": "MD page:34 + page image p0034_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "问9步骤⑭、问10游隙测法与30mm限值及游隙过大原因列举、问11诊断表引言的正文",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e2",
+   "source_book_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd",
+   "pdf_page_index": 34,
+   "printed_page_label": "20",
+   "section_id": "c01q08up",
+   "asset_id": "c01q08up-34-2",
+   "locator": "MD page:34 图1-45/图1-46 + page image p0034_150dpi + crop p0034_crop0_300dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "两图及图注，图1-46内印有≥30mm标注，经300dpi裁块核对",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e3",
+   "source_book_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd",
+   "pdf_page_index": 34,
+   "printed_page_label": "20",
+   "section_id": "c01q08up",
+   "asset_id": "c01q08up-34-3",
+   "locator": "MD page:34 表1-1 + page image p0034_150dpi + crop p0034_crop0_300dpi",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "observation_summary": "表1-1起始段，锁系统打不开状态下原因与检修方法共七对，小字经300dpi裁块核对",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1",
+   "source_book_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd",
+   "pdf_page_index": 35,
+   "printed_page_label": "21",
+   "section_id": "c01q08up",
+   "asset_id": "c01q08up-35-1",
+   "locator": "MD page:35 续表1-1 + page image p0035_150dpi",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "observation_summary": "续表1-1整页，含锁系统打不开第8至13对及锁费力等五个状态共25对原因与检修",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1",
+   "source_book_id": "book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd",
+   "pdf_page_index": 36,
+   "printed_page_label": "22",
+   "section_id": "c01q08up",
+   "asset_id": "c01q08up-36-1",
+   "locator": "MD page:36 续表1-1 + page image p0036_150dpi",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "observation_summary": "续表1-1收尾页，含撞击锁轴、起动不工作、开关不灵、设置不对与柱有噪声共21对原因检修，内有专用螺钉1.7N·m",
+   "reader_model": "glm-flash-free"
+  }
+ ],
+ "open_questions": [
+  "问11正文提到表1-2与表1-3两张转向柱故障诊断表，位于本章节页范围（pdf 36）之后，未抽取，需由后续章节任务接续",
+  "问9安装步骤中多处只写拧至规定力矩而未给数值（上枢轴螺母、万向节固定螺栓、组合开关紧固螺钉），本页范围内未见具体力矩表，数值待查"
+ ]
+}

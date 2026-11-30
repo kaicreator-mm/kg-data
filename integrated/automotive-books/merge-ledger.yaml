@@ -1,4 +1,4 @@
-merged_at_utc: '2026-11-30T00:12:08+00:00'
+merged_at_utc: '2026-11-30T00:25:34+00:00'
 writer: zcode-main-session:global-integrator (single-writer queue)
 inputs:
 - book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
@@ -210,21 +210,21 @@ inputs:
   evidence: 74
   graph_sha256: be5884c555f91a6b1494348ef305c051e4726d4a7a2f731cf07b02f465c8cc43
 - book_id: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd
-  graph_revision: 3
+  graph_revision: 4
   review_status: GENERATED_REVIEW_PENDING
   book_status:
     pages_total: 425
-    pages_processed: 20
-    pages_blocked: 405
-    assets_total: 37
-    assets_processed: 25
-    sections_total: 3
-    sections_closed: 3
-  claims: 206
-  entities: 114
-  edges: 116
-  evidence: 45
-  graph_sha256: 1f5c247c8615ecc322c7c96474e666074888c825dad6201f4c67738608ed7dc9
+    pages_processed: 26
+    pages_blocked: 399
+    assets_total: 53
+    assets_processed: 40
+    sections_total: 4
+    sections_closed: 4
+  claims: 298
+  entities: 165
+  edges: 124
+  evidence: 56
+  graph_sha256: 5e09d3f90dba84d018064cfef25c7b5bba95256097fbf98881038e2777c92e4d
 - book_id: book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe
   graph_revision: 2
   review_status: GENERATED_REVIEW_PENDING
@@ -307,13 +307,13 @@ inputs:
   graph_sha256: b73ee1533a34a1fe42055f2d4e2301deb5d0e0c24deb71721baf4955dc577eaf
 master:
   books: 19
-  entities: 3028
-  claims: 5950
-  edges: 3330
-  evidence: 1257
-  alignment_candidates: 92
+  entities: 3079
+  claims: 6042
+  edges: 3338
+  evidence: 1268
+  alignment_candidates: 93
 merge_status: PROVISIONAL_NO_ENTITY_COLLAPSE
-expected_base_head: 204e197e27389fcdf7858b3b01b70f1d5da84299
+expected_base_head: 49ebc16efc1ea2fefdec4967a6ee97d08fb2154b
 rights_gate_this_round:
   17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:
     gate: PASS

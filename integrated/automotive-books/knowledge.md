@@ -9359,6 +9359,190 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p30:e1.  
 - **has_step**: 第17步先用弹簧锁环钳子拆掉转向轴轴套上方的弹簧锁环，随后取下转向轴衬套，整套拆卸到此完成，参见图1-34。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p30:e1.  
+- **has_answer**: 问8问可调角度转向柱零件怎样检查，书中按四步回答：点火开关与钥匙芯、转向轴上轴承、下轴承、点火钥匙互锁线圈逐项查验。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p31:e1.  
+- **has_step**: 检查第一步是验证点火开关各档位能否正常转动，并指出此开关同时起锁止转向盘的作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p31:e1.  
+- **has_step**: 需要换钥匙芯时，把钥匙停在ACC档并压下芯底锁定销即可抽出旧芯，新芯同样在ACC档状态下装入壳体。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p31:e1.  
+- **has_step**: 上轴承的查验方式是用手转动，凭噪声、旷量和磨损迹象判断，异常即换新轴承。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p31:e1.  
+- **has_step**: 第三步针对下部轴承做同样三类异常的查验，确认有问题的轴承要换新。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p31:e1, book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p32:e1.  
+- **has_step**: 最后一步查看防盗用钥匙互锁线圈的导线与固定螺钉状态，损坏或松动时视情修复或换件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p32:e1.  
+- **has_answer**: 问9问可调角度转向柱的装配方法，书中给出从涂脂装衬套到装组合开关线束的一整串编号步骤作答。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p32:e1.  
+- **has_step**: 装配从润滑开始：抛光面全部抹二硫化钼锂基脂，随后依次装入轴衬套与其弹簧锁环。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p32:e1.  
+- **has_step**: 第二步是将转向轴放进下柱套管中就位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p32:e1.  
+- **has_value**: 书中图1-35演示点火开关工作状况的检查操作。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p31:e2.  
+- **has_value**: 书中图1-36演示压下锁定销取出点火开关钥匙芯的操作。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p31:e2.  
+- **has_value**: 书中图1-37演示转向轴上部轴承的检查操作。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p32:e2.  
+- **has_value**: 书中图1-38演示转向轴下部轴承的检查操作。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p32:e2.  
+- **has_value**: 书中图1-39演示点火钥匙互锁线圈的检查部位。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p32:e2.  
+- **has_value**: 书中图1-40演示把上转向轴装进下柱套管的操作。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p32:e2.  
+- **has_step**: 第三步把上柱套管与调角杆机构连同两枚平垫圈装好，再装入两颗枢轴螺栓。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p33:e1.  
+- **has_step**: 第四步装上枢轴螺母，按规定力矩拧紧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p33:e1.  
+- **has_step**: 第五步垫着黄铜杆用手锤把转向轴缓敲入上柱套管到位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p33:e1.  
+- **has_step**: 第六步以圆冲子配手锤把上柱套管撬住固定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p33:e1.  
+- **has_step**: 第七步在套管顶端装上弹簧锁环限位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p33:e1.  
+- **has_step**: 第八步先挂拉力弹簧，再把压缩弹簧、衬套与弹簧座预组合，最后借虎钳完成压缩弹簧组件的装配。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p33:e1.  
+- **has_step**: 第九步以两颗锥形头螺栓固定支架，拧到螺栓头自行断裂即算紧固到位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p33:e1.  
+- **has_step**: 随后装护罩与线束固定卡，接着安装转向减震器及钥匙照明灯组件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p33:e1.  
+- **has_step**: 接着在轴的下端接万向节并按力矩紧固，然后安装组合开关与线束，螺钉同样拧到规定力矩。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p33:e1.  
+- **has_value**: 书中图1-41演示上枢轴螺母的拧紧操作。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p33:e2.  
+- **has_value**: 书中图1-42演示把转向轴轻轻敲入上柱套管的操作。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p33:e2.  
+- **has_value**: 书中图1-43演示用圆冲子捼住上柱套管的操作。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p33:e2.  
+- **has_value**: 书中图1-44演示借虎钳安装压缩弹簧的操作。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p33:e2.  
+- **has_step**: 最后一步装复螺旋电缆、转向盘以及气囊控制单元等部件；书原文对气囊部件未附操作警告，照原样登记。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e1.  
+- **has_answer**: 问10问转向盘游动间隙怎么查，书答：特定工况下左右轻转转向盘量取前轮始动前的空行程，并给出部分车辆30mm的参考上限。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e1.  
+- **has_step**: 测法要点：熄火、车轮摆正，以指尖轻微力气左右摇转转向盘，读出前轮刚要动之前转向盘走过的空行程。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e1.  
+- **has_limit**: 部分车辆把游动间隙上限定在30mm以内，实际限值应按所修车型查生产厂家规定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e1.  
+- **may_indicate**: 游隙过大可能与转向轴万向节的磨损有关，书中列为可能原因之一，未写成确定因果。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e1.  
+- **may_indicate**: 游隙过大也可能源于挠性联轴器磨损，书中以列举口吻给出，非确定性结论。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e1.  
+- **may_indicate**: 转向传动杆系的磨损同样被书列为游隙过大的可疑原因之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e1.  
+- **may_indicate**: 转向器磨损也在书列举的游隙过大可疑原因之列。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e1.  
+- **has_answer**: 问11答：转向柱型式因车辆类型、变速器类型和变速杆位置而异，诊断要按对应的典型步骤表进行，书中给出表1-1（自动变速）等三张诊断表供维修参考。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e1.  
+- **has_value**: 书中图1-45演示拧紧上支架内锥形头螺栓的操作。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e2.  
+- **has_value**: 书中图1-46示意转向盘游动间隙的测量位置，图内标注空行程达30mm或以上（图中印作≥30mm）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e2.  
+- **may_indicate**: 表1-1中锁系统打不开的第一项可疑原因是锁螺钉损坏，处置办法是换新锁螺钉。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e3.  
+- **may_indicate**: 表1-1中锁系统打不开的第二项可疑原因是锁芯故障，处置为换新或修复锁芯。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e3.  
+- **may_indicate**: 表1-1中锁系统打不开的第三项可疑原因是壳体损坏，处置为整体换壳体。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e3.  
+- **may_indicate**: 表1-1中锁系统打不开的第四项可疑原因是扇形齿板损坏，处置为换新齿板。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e3.  
+- **may_indicate**: 表1-1中锁系统打不开的第五项可疑原因是齿条损坏，处置为换新齿条。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e3.  
+- **may_indicate**: 表1-1中锁系统打不开的第六项可疑原因是扇形齿轮轴坍塌连带凸缘撕裂，处置为更换。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e3.  
+- **may_indicate**: 表1-1中锁系统打不开的第七项可疑原因是锁螺钉弹簧断裂或损伤，处置为换弹簧。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p34:e3.  
+- **may_indicate**: 续表中锁系统打不开的第八项可疑原因是扇形齿板损坏或没装好，处置为换新或重装到位。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1.  
+- **may_indicate**: 第九项可疑原因是螺栓或壳体存在毛刺或卡滞，处置为修去毛刺。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1.  
+- **may_indicate**: 第十项可疑原因是传动机构调整失当，处置为重新调整。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1.  
+- **may_indicate**: 第十一项可疑原因是联轴节与轴碗相互干涉，该书注明此条适用于可调角式，处置为按需调整或换件。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1.  
+- **may_indicate**: 第十二项可疑原因是点火开关卡滞，处置为调整或换新。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1.  
+- **may_indicate**: 第十三项可疑原因是传动杆运动受阻或弯折，处置为重新调整或换件。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1.  
+- **may_indicate**: 锁系统操作费力的第一项可疑原因是锁芯损坏，处置为换锁芯。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1.  
+- **may_indicate**: 锁系统操作费力的第二项可疑原因是点火开关故障，处置为换开关。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1.  
+- **may_indicate**: 第三项可疑原因是齿条预加载弹簧断裂或变形，处置为换弹簧。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1.  
+- **may_indicate**: 第四项可疑原因是扇形齿板、齿条、壳体、支架、档位槽或传动杆联轴节任一处起毛刺，处置为清除毛刺。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1.  
+- **may_indicate**: 第五项可疑原因是扇形齿板轴弯了，处置为换轴。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1.  
+- **may_indicate**: 第六项可疑原因是齿条变形，处置为换齿条。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1.  
+- **may_indicate**: 第七项可疑原因是壳体与盖错位，该书注明仅限调角式结构，处置为换其中之一或整体更换。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1.  
+- **may_indicate**: 第八项可疑原因是齿条内连接槽变形，限调角式，处置为换齿条。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1.  
+- **may_indicate**: 第九项可疑原因是传动杆运动受阻或弯折，处置为校直、解除受限部位或换件。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1.  
+- **may_indicate**: 第十项可疑原因是点火开关固定架弯了，处置为校直或换新。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1.  
+- **may_indicate**: off与off-lock档位间转动费力的第一项可疑原因是档位槽起毛刺，处置为去毛刺。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1.  
+- **may_indicate**: 该症状的第二项可疑原因是齿条变形，处置为换齿条。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1.  
+- **may_indicate**: start档卡紧的第一项可疑原因是传动杆变形，处置为校直或换件。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1.  
+- **may_indicate**: 该症状的第二项可疑原因是操作用力过猛，处置为检查受力集中断面下方的零件。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1.  
+- **may_indicate**: off-lock档钥匙拔不出的第一项可疑原因是点火开关安装位置不对，处置为重新调整。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1.  
+- **may_indicate**: 该症状的第二项可疑原因是锁芯故障，处置为换锁芯。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1.  
+- **may_indicate**: 未按锁环就能取下锁芯的第一项可疑原因是锁芯带了损坏的锁环，处置为换锁芯。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1.  
+- **may_indicate**: 该症状的第二项可疑原因是锁芯缺少锁环，处置为换锁芯。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1.  
+- **may_indicate**: 该症状的第三项可疑原因是壳体盖接合处起毛刺，处置为去毛刺。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p35:e1.  
+- **may_indicate**: off-lock档位下锁紧螺钉敲击锁轴的可疑原因是点火开关安装不当，处置为重新调整。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1.  
+- **may_indicate**: 点火与起动失灵的第一项可疑原因是辅助电路熔丝烧断，处置为换熔丝。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1.  
+- **may_indicate**: 第二项可疑原因是接头松脱或损坏，处置为拧紧或换件。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1.  
+- **may_indicate**: 第三项可疑原因是线路导线损坏，处置为更换或修复。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1.  
+- **may_indicate**: 第四项可疑原因是点火开关本身损坏，处置为换新开关。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1.  
+- **may_indicate**: 第五项可疑原因是点火开关调整失准，处置为重新调整。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1.  
+- **may_indicate**: 开关机械动作不顺的可疑原因是点火开关损坏，处置为换新。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1.  
+- **may_indicate**: 开关档位设置错乱的第一项可疑原因是开关传动杆变形，处置为修复或换杆。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1.  
+- **may_indicate**: 第二项可疑原因是齿扇与齿条啮合失位，该书注明限调角式，处置是恢复二者正确啮合。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1.  
+- **may_indicate**: 转向柱异响的第一项可疑原因是联轴节螺栓松动，处置为按规定力矩拧紧止动螺栓。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1.  
+- **may_indicate**: 第二项可疑原因是转向柱偏离中心，处置为重新对中。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1.  
+- **may_indicate**: 第三项可疑原因是联轴节脱开，处置为换联轴节并重新定位转向柱。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1.  
+- **may_indicate**: 第四项可疑原因是中间轴的注塑销断了，处置为更换或修复转向轴并重新定位转向柱。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1.  
+- **may_indicate**: 第五项可疑原因是喇叭接触环缺润滑，处置是借助挡油板施加润滑。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1.  
+- **may_indicate**: 第六项可疑原因是轴承或其摩擦面缺油，处置为对轴承补脂。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1.  
+- **may_indicate**: 第七项可疑原因是下轴轴承过紧或卡滞，处置为换轴承并检查轴，轴有擦伤也要换。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1.  
+- **may_indicate**: 第八项可疑原因是上轴过紧或卡滞，处置为换整个壳体总成。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1.  
+- **may_indicate**: 第九项可疑原因是轴锁板盖板松动，处置为拧紧三颗螺钉，缺失时换上力矩1.7N·m的专用螺钉。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1.  
+- **may_indicate**: 第十项可疑原因是锁板弹簧卡环未装牢，处置为换卡环并确认其在环形槽内装正。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1.  
+- **may_indicate**: 第十一项可疑原因是锁芯上的蜂音器凸轮止动片损坏，处置为换锁芯。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1.  
+- **may_indicate**: 第十二项写明转向盘能转且在off-lock档出现跳响属正常现象，处置是把锁螺栓装牢。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p36:e1.  
 - **has_variant**: 三轴驱动的越野汽车中，中、后桥的驱动形式之一是贯通式  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e1.  
 - **has_variant**: 三轴驱动的越野汽车中，中、后桥的驱动形式之一是非贯通式  
