@@ -225,6 +225,158 @@ This is an original summary, not a reproduction of source text; scope and eviden
 - **tool_identity_with_honda_scanner**: 图1-13流程中使用的“HDS诊断仪”即本田专用故障诊断仪（HDS为Honda Diagnostic System的通行缩写），对应本书第一章第三节“本田专用故障诊断仪”的主题（模型推断，本书在本批范围内未给出HDS全称）。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p13:e1.  
   Applicability: `{"engine":null,"make":"Honda","model":"本田车系"}`  
+- **has_step**: 第一步：启动 HDS，软件界面上会显示当前软件的版本（图 1-15）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p26:e1.  
+- **shown_in_figure**: 图 1-15 是 HDS 的启动画面，画面底部显示的版本号为 3.002.032.CHS.WIN32（按图内显示的文字登记）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p26:e2.  
+- **has_step**: 第二步：单击软件界面的按钮启动在线帮助，按下后开始汽车诊断初始化（图 1-16）；按这个按钮之前，诊断仪应当在点火开关打开的状态下与车辆相连；新的车辆操作会显示“输入车辆详细资料”界面。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p26:e1.  
+- **has_step**: 第三步的 ①：在车辆详细资料界面（图 1-17）输入完整的 VIN，或者选一个以前用过的 VIN；做完后要填好型号和年份，并把光标移到里程表条目区——诊断仪没有键盘时，可以用下方的按钮区（那里能查到怎样输入 VIN 和里程表的详细信息）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p26:e1.  
+- **has_step**: 第三步的 ②：输入车辆的里程表读数。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p26:e1.  
+- **has_step**: 第三步的 ③：如果驱动器输入下拉框可见，就选它并挑出驱动位置（右座驾驶型或左座驾驶型）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p26:e1.  
+- **has_step**: 第三步的 ④：若能从 VIN 判定车辆的型号和年份，界面会把它们直接显示出来。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p26:e1.  
+- **has_step**: 第三步的 ⑤：型号和年份判定不出来时，下拉选择框里会列出型号和年份列表，这时要逐个打开每个下拉框，从中挑出正确的型号和年份。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p26:e1.  
+- **has_step**: 第三步的 ⑥：所有选项都选好后，界面右下角会出现回车按钮，按它就进入诊断系统的下一部分。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p26:e1.  
+- **has_step**: 第四步：选择模式（图 1-18）；做故障诊断时选 HONDA 就可以了。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p26:e1.  
+- **has_step**: 第五步：系统选择菜单（图 1-19）用一排按钮列出可选的车辆系统（例如 PGM-FI、AT 等），选择合适的诊断系统：用鼠标双击所需按钮，或者单击按钮再按界面右下角的回车按钮；之后诊断系统会把模式菜单界面突出显示出来。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p27:e1.  
+- **has_warning**: 切换到另一个车辆系统时可能弹出一个窗口，提示诊断仪正在与车辆通信、不能执行该功能；按下窗口里的回车按钮，系统会自动切换到正在与车辆通信的那个应用程序，最后要把这个应用程序终止，对其他车辆系统的选择才可用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p27:e1.  
+- **has_step**: 第六步：PGM-FI 工具选择（图 1-20）显示可用于 PGM-FI 车辆系统的功能和工具菜单；用鼠标双击文本，或者单击文本后按界面右下角的回车按钮来选择；选中的条目会高亮显示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p27:e1.  
+- **has_condition**: 功能和工具列表的内容，取决于诊断系统能否识别从 PGM-FI 模块读到的 ECM/PCM 标识符；标识符不在诊断系统的数据库里时，并非所有功能和工具都能使用，此时会出现一条警告消息。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p27:e1.  
+- **has_warning**: 选择 ECM/PCM 重新设置功能后，同样可能弹出“通信中不能执行”的窗口：按回车后系统切换到正在通信的应用程序，必须先终止它，ECM/PCM 重新设置功能才能被选择和运行。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p27:e1.  
+- **has_function**: DTC 工具每隔几秒就从所选的车辆系统读取 DTC，并把它显示在 DTC 显示屏的左侧界面（图 1-21）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p27:e2.  
+- **has_variation**: 如果车辆系统同时支持永久 DTC 和临时 DTC，显示屏会水平分成上下两层，上面放永久 DTC，下面放临时 DTC；默认格式是只显示永久 DTC 的单层界面。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p27:e2.  
+- **has_feature**: DTC 编号按设置详细资料界面（F12 标签）里选定的 HONDA 或 SAE 格式显示，同时显示 DTC 的简要描述、表示存在故障排除功能的状态图标，以及表示该 DTC 带有定格帧的图标。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p27:e2.  
+- **has_feature**: 选中一个 DTC，界面右侧会列出它的全部相关帮助；DTC 带有相关的故障排除功能时，故障排除按钮才可用；所有 DTC 显示界面都带滚动条。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p27:e2.  
+- **has_limitation**: 当工具是从独立模式启动的时候，就无法与车辆进行实时通信。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p27:e2.  
+- **has_feature**: 数据表工具（图 1-22）的全表显示列出所选车辆系统（ECM/PCM）保存的全部可用信号：左侧界面给出每个信号的描述、数值和测量单位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p27:e3.  
+- **has_feature**: 选择右侧的初始值按钮可以查看信号的极限值；任何一个信号超出当前极限值，它所在的行会以黄色高亮显示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p27:e3.  
+- **has_feature**: 选中某个信号行后，右侧界面显示该信号的全部相关帮助，该行变为蓝色高亮；显示的数值随 ECM/PCM 给出的当前值不断刷新。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p27:e3, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p28:e1.  
+- **has_feature**: 数值所用 的测量单位可以在设置单位换算界面（F12 标签）里更改；数据表显示界面也都带滚动条。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p28:e1.  
+- **has_type**: 快摄设置界面（图 1-23）里的快摄触发显示用来方便地设定快摄在什么时候产生触发点；触发方法有 3 种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p28:e1.  
+- **has_type**: 触发方法之一是手动：由用户选择触发按钮来激活触发点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p28:e1.  
+- **has_type**: 触发方法之二是参数：参数超出了定义的规则，触发点就被激活；可以给两个参数设定触发，在两个条件同时满足或只满足其中一个时触发；产生 DTC 或暂存 DTC 时也会激活触发点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p28:e1.  
+- **has_option**: 触发方法之三是记录时间：用列表框选择把一段信号数据记入快摄数据文件的时长，当前可选值有 30s（默认）、60s、2min、3min。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p28:e1.  
+- **has_use**: 触发点滚动条用来设定触发点之前和之后各记录多少数据：例如记录时间定为 30s 时，可以设成触发点前记 10s、触发点后记 20s，合起来正好 30s；设定好触发设置后要选择确认按钮，数据全部记录完毕，快摄工具会自动把它们写进数据文件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p28:e1.  
+- **has_function**: ECM/PCM 重新设置界面（图 1-24）的功能是重新设置当前所选车辆系统的 ECM/PCM；具体效果因 ECM/PCM 而异，通常是清除 DTC、定格帧数据和学习值。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p28:e2.  
+- **has_step**: 使用该功能时按界面上的指示操作，用“确认”或“取消”按钮回答全部问题，再按回车进入操作顺序的下一步；功能完成后诊断系统回到“工具选择”菜单。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p28:e2, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p29:e1.  
+- **has_step**: 读取故障的第 1 步：起动发动机并检查 MIL（故障指示灯）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p29:e2.  
+- **has_step**: 第 2 步：MIL 如果持续亮着，就把 HDS 接到驾驶人侧仪表板下方的数据传输插头（DLC）上（图 1-25）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p29:e2.  
+- **has_step**: 第 3 步：把点火开关转到 ON（II）位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p29:e2.  
+- **has_step**: 第 4 步（图 1-26）：开始读取故障信息，主要是检查并记下故障码（DTC）；同时查看冻结故障数据/仪表快摄数据，把所有测到的数据下载下来；然后对照故障码表执行相应的故障处理程序。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p29:e2.  
+- **has_reference**: 说明：冻结故障数据反映的是第一次测出故障（缺火，或者燃油微调出了故障）那一刻发动机的工况。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p29:e3.  
+- **has_reference**: HDS 可以读出 DTC、冻结故障数据、当前数据以及其他发动机控制模块（ECM）/动力系统控制模块（PCM）数据。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p29:e3.  
+- **has_step**: 第 5 步：如果没有测到 DTC，就做相应的 MIL 故障处理。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p29:e3.  
+- **shown_in_figure**: 图 1-25 是把 HDS 接到 DLC 上的照片，图 1-26 是开始读取故障信息时操作笔记本电脑的照片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p29:e4.  
+- **has_reference**: 即使断开电源（例如断开蓄电池负极或 19 号 FI 主熔丝（15A）），ECM/PCM 也能保存各类用于系统校正的具体数据；更换了部件之后，应当用 HDS 的“清除指令”把基于故障零部件存储的数据清掉。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p29:e5.  
+- **has_type**: HDS 有三种清除指令：DTC 清除指令、ECM/PCM 重新设置、曲轴模式数据清除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p29:e5.  
+- **has_function**: DTC 清除指令清除所存储的全部故障码、冻结故障数据和仪表快摄数据；故障处理过程中 DTC 若再次出现，必须通过 HDS 来清除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p29:e5, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p30:e1.  
+- **has_function**: ECM/PCM 重新设置指令清除全部故障码、冻结故障数据、仪表快摄数据，以及除曲轴模式数据之外所有用于系统校正的具体数据；ECM/PCM 中的曲轴模式数据被清除后，必须起动曲轴模式学习程序。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p30:e1.  
+- **has_function**: 曲轴模式清除指令只能清除曲轴模式数据，主要用于点火不良故障或曲轴传感器故障的检修。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p30:e1.  
+- **has_warning**: 一般扫描工具对 ECM/PCM 只提供一种清除设置，一执行就全部清掉——怠速学习、冻结故障数据、仪表快摄数据、曲轴模式学习，还有 DTC，一个不留；清完以后要按先后次序把 ECM/PCM 的怠速学习程序和曲轴模式学习程序各做一遍。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p30:e1.  
+- **has_step**: 用 HDS 清除 DTC 的步骤：发动机停止运行时通过 HDS 清除 DTC；关闭点火开关；把点火开关转到 ON（II）并等待 30s；关闭点火开关，断开 DLC 与 HDS 的连接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p30:e2.  
+- **has_step**: 用 HDS 重新设置 ECM/PCM 的步骤：发动机停止运转时通过 HDS 重新设置；关闭点火开关；转到 ON（II）等待 30s；关闭点火开关并断开 DLC 与 HDS 的连接；然后进行 ECM/PCM 怠速学习程序。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p30:e2.  
+- **has_step**: 用 HDS 清除曲轴模式/曲轴模式学习程序的步骤：把 HDS 接到驾驶人侧仪表板下方的 DLC 上；点火开关转到 ON（II）；确认 HDS 与 ECM/PCM 之间通信正常（不正常就进入 DLC 电路故障处理程序）；在调节菜单（Adjust Menu）里选择曲轴模式（Crank Pattern）；选择曲轴模式清除（Crank Pattern Clear）并按界面提示执行；CKP 模式学习程序完成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p30:e2.  
+- **has_step**: 不使用 HDS 的学习程序 ①：起动发动机，让它在空载（驻车或空档）下保持 3000r/min 运转，直到散热器风扇开始转动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p30:e2.  
+- **has_step**: ②：在平整道路上试车——自动变速器挂在“2”位或手动变速器挂在 1 档时，让发动机转速从 2500r/min 减到 1000r/min（节气门完全关闭）；③ 把第②步重复若干次。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p30:e2.  
+- **has_step**: ④ 关闭点火开关；⑤ 把点火开关转到 ON（II）等待 30s，曲轴模式学习程序即完成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p30:e2.  
+- **has_step**: 终止故障处理程序（必须在故障处理完成之后）：通过 HDS 重新设置 ECM/PCM；进行 ECM/PCM 怠速学习程序；关闭点火开关；断开 DLC 与 HDS 的连接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p30:e3, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p31:e1.  
+- **has_warning**: ECM/PCM 是防起动系统的一个组成部分；更换 ECM/PCM 时防起动装置代码会改变，要让发动机能够起动，必须用 HDS（防起动系统部分）改写防起动装置代码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p31:e1.  
+- **has_reference**: 表 1-2 列出的是本田发动机部分的故障诊断码（PGM-FI 系统），表中每行给出 DTC、检测项目和 MIL 状态。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p31:e2.  
+- **has_dtc**: 表 1-2 中故障码 P0102 对应的检测项目是「空气质量流量（MAF）传感器电路电压低」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p31:e2.  
+- **has_dtc**: 表 1-2 中故障码 P0103 对应的检测项目是「空气质量流量（MAF）传感器电路电压高」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p31:e2.  
+- **has_dtc**: 表 1-2 中故障码 P0107 对应的检测项目是「进气歧管绝对压力（MAP）传感器电路电压低」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p31:e2.  
+- **has_dtc**: 表 1-2 中故障码 P0108 对应的检测项目是「进气歧管绝对压力（MAP）传感器电路电压高」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p31:e2.  
+- **has_dtc**: 表 1-2 中故障码 P0112 对应的检测项目是「进气温度（IAT）传感器电路电压低」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p31:e2.  
+- **has_dtc**: 表 1-2 中故障码 P0113 对应的检测项目是「进气温度（IAT）传感器电路电压高」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p31:e2.  
+- **has_dtc**: 表 1-2 中故障码 P0117 对应的检测项目是「发动机冷却液温度（ECT）传感器 1 电路电压低」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p31:e2.  
+- **has_dtc**: 表 1-2 中故障码 P0118 对应的检测项目是「发动机冷却液温度（ECT）传感器 1 电路电压高」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p31:e2.  
+- **has_dtc**: 表 1-2 中故障码 P0122 对应的检测项目是「节气门位置（TP）传感器 A 电路电压低」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p31:e2.  
+- **has_dtc**: 表 1-2 中故障码 P0123 对应的检测项目是「节气门位置（TP）传感器 A 电路电压高」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p31:e2.  
+- **has_dtc**: 表 1-2 中故障码 P0133 对应的检测项目是「空燃比（A/F）传感器（S1）响应故障/反应迟缓」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p31:e2.  
+- **has_dtc**: 表 1-2 中故障码 P0134 对应的检测项目是「空燃比（A/F）传感器（S1）加热器系统故障」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p31:e2.  
+- **has_dtc**: 表 1-2 中故障码 P0135 对应的检测项目是「空燃比（A/F）传感器（S1）加热器电路故障」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p31:e2.  
+- **has_dtc**: 表 1-2 中故障码 P0137 对应的检测项目是「副热氧传感器（副 HO2S（S2））电路低电压」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p31:e2.  
+- **has_dtc**: 表 1-2 中故障码 P0138 对应的检测项目是「副热氧传感器（副 HO2S（S2））电路高电压」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p31:e2.  
+- **has_dtc**: 表 1-2 中故障码 P0139 对应的检测项目是「副热氧传感器（副 HO2S（S2））响应慢」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p31:e2.  
+- **has_dtc**: 表 1-2 中故障码 P0141 对应的检测项目是「副热氧传感器（副 HO2S（S2））加热器电路故障」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p31:e2.  
+- **has_dtc**: 表 1-2 中故障码 P0171 对应的检测项目是「燃油系统混合气过稀」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p31:e2.  
+- **has_dtc**: 表 1-2 中故障码 P0172 对应的检测项目是「燃油系统混合气过浓」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p31:e2.  
+- **has_dtc**: 表 1-2 中故障码 P0222 对应的检测项目是「节气门位置（TP）传感器 B 电路电压低」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p31:e2.  
+- **has_dtc**: 表 1-2 中故障码 P0223 对应的检测项目是「节气门位置（TP）传感器 B 电路电压高」，MIL 状态为点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p31:e2.  
+- **has_dtc**: 表 1-2 的最后一行：P0300 附带下列任何代码（P0301、P0302、P0303、P0304）时，检测项目为「检测到随机缺火」，MIL 点亮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p31:e2.  
 - **has_title**: 表1-1 的表题是“发动机系统常见故障与诊断方法”。  
   Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p14:e2.  
 - **has_column**: 表1-1 左栏的栏名为“故障现象”。  
