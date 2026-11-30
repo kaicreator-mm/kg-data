@@ -1314,6 +1314,110 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p43:e1.  
 - **located_at**: 性能观察孔布置在蓄电池顶部。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p43:e1.  
+- **has_value**: 书中问1末尾给出的修理尺寸算式：气缸修理尺寸等于气缸最大磨损直径与镗缸余量之和。式中气缸最大磨损直径指测得的缸径最大磨损值（mm），镗缸余量为预留的镗削加工量（mm），书中注明其一般取值0.10～0.20mm。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e1.  
+- **has_value**: 镗削量按四项代数和求出：取活塞最大直径，减去气缸最小直径，加上配合间隙，再减去磨缸余量。各量均为直径或间隙尺寸（mm）；书中注明磨缸余量一般取0.03～0.05mm。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e1.  
+- **has_value**: 算出的修理尺寸要和修理级数核对选用；气缸修理尺寸在标准尺寸之外，通常按每级加大0.25mm划分级差。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e2.  
+- **has_step**: 问1检测流程的收尾步骤（书中第6条）：把所有量具清洁干净、台面收拾妥当，并在千分尺和卡尺上涂抹防锈油防锈。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e2.  
+- **has_answer**: 问2（第二篇第2问）为“如何选配检修活塞？”其回答核心是活塞选配的五项要求（修理尺寸、与气缸加大级别一致、质量、裙部圆度圆柱度、头部裙部直径差）以及活塞清洁、圆度检验、直径测量等检修操作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e3.  
+- **has_value**: 活塞选配的总前提：凡遇发动机大修，或换装新气缸体、气缸套的场合，所有活塞都应一齐换新，不能只换部分。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e3.  
+- **has_value**: 活塞修理尺寸的含义：活塞直径在标准尺寸基础上加大一个或若干个级差，每级0.25mm；加大用“+”号表示，加大的数值一般标注在活塞顶面。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e3.  
+- **has_limit**: 选配时活塞的修理尺寸须与气缸的加大级别对应；同一台发动机应装用同一厂牌、同一组别的活塞，使材料、性能、质量、尺寸一致，且同组活塞间直径差不得大于0.02～0.025mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e3.  
+- **has_limit**: 同组各活塞的质量应基本一致，相互质量差不超过3%；对高速发动机此项要求还要更严格。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e3.  
+- **has_step**: 若同组活塞质量差超出允许值，可对活塞质量进行调整，书中给出的做法是在活塞裙部内壁上车削，加工范围从下部向上延伸至20mm处。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e3.  
+- **has_limit**: 活塞裙部的圆度与圆柱度须符合规定值：汽油机活塞裙部呈锥形时，其圆柱度应控制在0.005～0.015mm范围内，上限0.025mm；膨胀槽开到底的活塞取0.015～0.03mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e4.  
+- **has_limit**: 活塞圆度偏差的一般允许范围为0.10～0.20mm；对膨胀槽开到底的活塞，该偏差为0～0.075mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e4.  
+- **has_value**: 因活塞头部壁厚大、工作温度又明显高于其余部位，故对头部与裙部的直径差提出要求，以免顶部受热膨胀后头部外径过大，同时保障活塞环工作可靠。书中未给出该项直径差的具体数值。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e4, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p51:e1.  
+- **has_step**: 活塞检修第一步是清洁：顶部与环槽积炭先用煤油泡软，顶部以软刷或钝口刮刀除炭且不得留下刮痕；环槽内装入专用工具后夹紧手把，沿槽周旋转把积炭除净。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p51:e1.  
+- **has_value**: 活塞受侧压力作用会呈椭圆形，其圆度误差在圆度检验仪上按图2-10所示方式检验；测得值若超出标准范围，该活塞应报废换新。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p51:e1.  
+- **labelled_as**: 图2-10（活塞的圆度检查）中右侧带文字引出线的大圆标注为“活塞”，即被检工件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p51:e2.  
+- **labelled_as**: 图2-10左侧引出线标注为“百分表支柱”，即支承百分表的立柱。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p51:e2.  
+- **labelled_as**: 图2-10左下方引出线标注为“T形槽”，为固定百分表支柱用的槽座。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p51:e2.  
+- **labelled_as**: 图2-10右下方引出线标注为“V形架”，即承托活塞的V形支承块。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p51:e2.  
+- **has_step**: 圆度检验程序第一步：把百分表支柱装进检验仪的T形槽并加以固定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p51:e3.  
+- **has_step**: 圆度检验程序第二步：将待检活塞轻轻搁置到V形架上，避免磕碰。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p51:e3.  
+- **has_step**: 圆度检验程序第三步：把百分表装到支柱上，让量头与活塞圆柱表面保持垂直接触，转动刻度盘使指针停在“0”位，随后拧紧螺母把刻度盘锁定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p51:e3.  
+- **has_step**: 圆度检验程序第四步：缓缓转动活塞，每转过36°读一次数并做记录；旋转一整周回到起始位置后，核对指针是否仍停在原先的“0”位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p52:e1.  
+- **has_value**: 活塞直径测量前先明确配套原则：同一台发动机须装同一厂牌、同一规格且同组的活塞；活塞组别不是任选的，要依据实测出的气缸直径来选定对应组。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p52:e1.  
+- **has_step**: 测量部位按图2-11：用外径千分尺从活塞裙部底边缘向上约15mm的位置，测量活塞的横向直径。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p52:e1.  
+- **has_value**: 配合间隙由两项实测值求差得到：气缸直径减去活塞直径即活塞与气缸的配合间隙，结果应落在标准范围内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p52:e1.  
+- **has_value**: 图2-11（活塞直径测量）画出了双手持外径千分尺测量活塞裙部直径的操作姿势，图内仅有一个代号H，标示从裙部底边向上的测量高度位置，与正文“约15mm”对应。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p52:e3.  
+- **has_answer**: 问3（第二篇第3问）为“如何检修连杆？”其回答核心是连杆常见损伤形式、变形的成因与后果、大头内孔磨损的修复条件、大端止推间隙的限值与施焊处理，以及在校正器上检查弯曲扭曲变形的方法。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p52:e2.  
+- **has_value**: 连杆工作中承受复杂交变载荷，书中列出的常见损伤有：杆身弯曲、扭曲及双重弯曲，大小头内孔磨损，螺栓孔损坏，大端接触面损伤，以及连杆裂纹。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p52:e2.  
+- **has_value**: 书上将连杆弯曲、扭曲和双重弯曲归因于发动机超负荷、爆燃等原因；这些变形会使活塞在气缸内歪斜，进而造成活塞与气缸、连杆轴承与连杆轴颈的偏磨。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p52:e2.  
+- **has_limit**: 连杆大头内孔磨损后会出现失圆和锥形；当其圆度、圆柱度超过0.025mm时，书给出的两种处理途径是在轴承盖端面加垫调整，或用堆焊修复。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p52:e2.  
+- **has_limit**: 连杆大头端面与曲柄侧面之间通常留有0.10～0.35mm的间隙；该间隙值一旦超过0.50mm，就应在大头侧面施焊补救，测量方式见图2-12。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p52:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p53:e1.  
+- **has_step**: 变形检查做法：将连杆安装到连杆校正器上，配合三点规与塞尺测出弯曲和扭曲变形量，如图2-13所示（a图测弯曲变形量、b图测扭曲变形量）；变形超出使用极限的连杆应予更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p53:e1.  
+- **labelled_as**: 图2-13图注编号1对应连杆校正器，即a)图中带竖立立柱的测量夹持装置本体。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p53:e2.  
+- **labelled_as**: 图2-13图注编号2对应塞尺，即a)图中手持插入测隙的薄片量具。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p53:e2.  
+- **labelled_as**: 图2-13图注编号3对应三点规，即装卡在连杆小头上的三点检测规。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p53:e2.  
+- **labelled_as**: 图2-12下部圆圈编号①标在两个斜剖面曲柄侧壁之间的开档宽度处，即大端止推间隙所在的位置。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p53:e3.  
+- **labelled_as**: 图2-12上部圆圈编号②横跨一个带孔零件的宽度方向（两端为虚线轮廓），按图题推断为连杆大端宽度的测量部位。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p53:e3.  
+- **has_answer**: 问4（第二篇第4问）为“如何选配活塞销、连杆衬套？”其回答核心是活塞销的磨损与变形危害、大修时随活塞更换的原则、4级加大修理尺寸、新销选配质量要求、全浮式配合的过盈与间隙数据，以及连杆衬套过盈量选择与压装装配要点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p54:e1.  
+- **has_value**: 书中说明活塞销两种失效后果：磨损过大时会导致气缸偏磨并产生不正常的金属敲击声响；弯曲变形量过大时会在销座引起很大的应力集中，严重时销座可能破裂。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p54:e1.  
+- **has_value**: 更换原则：凡发动机大修，活塞销必须跟着活塞一起换新，不允许沿用旧销配新活塞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p54:e1.  
+- **has_value**: 活塞销修理尺寸共分4级加大，用于满足发动机两次大修之间的修理需要；从标准尺寸到第一级的级差为0.08mm，其余各级的级差均为0.04mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p54:e1.  
+- **has_limit**: 选配新活塞销的质量要求：表面粗糙度Ra的上限为0.63μm，表面不得有锈蚀斑点，圆度和圆柱度均不超过0.0025mm，同组内的质量差应控制在10g以内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p54:e1.  
+- **has_value**: 采用修理尺寸活塞销时的依据：一是原活塞销尺寸的加大量，二是连杆衬套与活塞销座孔的磨损程度，两者结合决定选用级别，且必须成组更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p54:e1.  
+- **has_limit**: 全浮式活塞销与销座孔的配合要求分机型给出：汽油机在常温下应有微量过盈，过盈量一般0.0025～0.0075mm，两者接触面积须达75%以上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p54:e1.  
+- **has_limit**: 同为全浮式活塞销，柴油机在常温下与销座孔采用过渡配合，允许存在轻微间隙，与汽油机的微量过盈要求不同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p54:e1.  
+- **has_limit**: 连杆衬套压入连杆小头座孔须有一定过盈，书中给出一般取0.045～0.150mm：过盈量过大会压装困难，甚至令衬套变形损坏；过小时衬套虽能压入，工作中易松动并加剧小头座孔磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p54:e2.  
+- **has_step**: 过盈量的测法：一般用游标卡尺分别量出新衬套外径与连杆小头内径，按两者差值得出的过盈量大小挑选合适的新衬套。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p54:e2.  
+- **has_limit**: 活塞销装入连杆衬套后，常温下的配合间隙应为0.02～0.05mm，两者的接触面积同样要求在75%以上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e1.  
+- **has_value**: 书中给出衬套与销配合松紧的经验判据：衬套若能勉强套上活塞销即属合适；套不进去说明加工余量偏大；套上后手感松旷则说明余量偏小——出现后两种情况都要重新选配。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e1.  
+- **has_step**: 更换衬套的第一步操作：压装新衬套之前先用冲子把旧衬套顶出，随后检查连杆小头座孔内部有无毛糙、卷边等缺陷，发现则先修整处理。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e2.  
+- **has_step**: 压装新衬套的装配要点：带倒角的一端要朝向连杆小头有倒角的一侧对正后压入；衬套油孔须与连杆上的油孔对准；若为两半截式衬套，应压到连杆小头油孔边缘以保证机油流通；最后把露出小头端面的部分用锉刀修平。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e2.  
 - **has_answer**: 第二篇问1问的是气缸圆度、圆柱度误差怎样检修；书中的回答是一套完整的气缸磨损测量流程，涵盖测量断面选取、量具准备、量缸表组装校对、进缸测量与读数计算。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e1.  
 - **has_step**: 测缸径时在活塞全行程范围内选①、②、③三个断面附近测取数据，这样才能正确测出气缸的最大磨损量以及圆度、圆柱度误差。  

@@ -1,4 +1,4 @@
-merged_at_utc: '2026-11-30T00:31:46+00:00'
+merged_at_utc: '2026-11-30T01:01:04+00:00'
 writer: zcode-main-session:global-integrator (single-writer queue)
 inputs:
 - book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
@@ -18,21 +18,21 @@ inputs:
   evidence: 211
   graph_sha256: 3be83550472227a34cf56551a7fe7727591c75ba2a8a8365bb8d2e724720cbdc
 - book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
-  graph_revision: 6
+  graph_revision: 7
   review_status: GENERATED_REVIEW_PENDING
   book_status:
     pages_total: 206
-    pages_processed: 35
-    pages_blocked: 171
-    assets_total: 39
-    assets_processed: 34
-    sections_total: 6
-    sections_closed: 6
-  claims: 701
-  entities: 496
-  edges: 556
-  evidence: 74
-  graph_sha256: c1ddab9837d97d22dcff214580bbdf7520623df3f78235ccb2ed2a31e89b2c0c
+    pages_processed: 41
+    pages_blocked: 165
+    assets_total: 55
+    assets_processed: 49
+    sections_total: 7
+    sections_closed: 7
+  claims: 753
+  entities: 523
+  edges: 568
+  evidence: 91
+  graph_sha256: 693046b6e13c50201041f2d679ce4738f8c05e1c1b53fa6dd9c6ab1aef9a1e47
 - book_id: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8
   graph_revision: 2
   review_status: GENERATED_REVIEW_PENDING
@@ -274,46 +274,46 @@ inputs:
   evidence: 29
   graph_sha256: ee77c3d335999cb4b00fadee4be97365bdaab5f8b8def048406bdfeeb39156cb
 - book_id: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q
-  graph_revision: 2
+  graph_revision: 3
   review_status: GENERATED_REVIEW_PENDING
   book_status:
     pages_total: 366
-    pages_processed: 15
-    pages_blocked: 351
-    assets_total: 26
-    assets_processed: 26
-    sections_total: 2
-    sections_closed: 2
-  claims: 658
-  entities: 271
-  edges: 231
-  evidence: 78
-  graph_sha256: 98127867d6f8c247d2968810ac6ab59ca27c34935a1ef7837b7db427b1c6494d
+    pages_processed: 21
+    pages_blocked: 345
+    assets_total: 36
+    assets_processed: 36
+    sections_total: 3
+    sections_closed: 3
+  claims: 786
+  entities: 345
+  edges: 291
+  evidence: 104
+  graph_sha256: ebb126a843d8f943ee22c0d925755644c82a5a91f35afeccbd6a26a72859a141
 - book_id: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN
-  graph_revision: 2
+  graph_revision: 3
   review_status: GENERATED_REVIEW_PENDING
   book_status:
     pages_total: 198
-    pages_processed: 10
-    pages_blocked: 188
-    assets_total: 14
-    assets_processed: 13
-    sections_total: 2
-    sections_closed: 2
-  claims: 263
-  entities: 148
-  edges: 140
-  evidence: 43
-  graph_sha256: 022da24676f25e13037c5ee9645193ab250c85d6d7448e39573df8aa9e75efba
+    pages_processed: 16
+    pages_blocked: 182
+    assets_total: 31
+    assets_processed: 29
+    sections_total: 3
+    sections_closed: 3
+  claims: 357
+  entities: 190
+  edges: 169
+  evidence: 59
+  graph_sha256: 45bd38bf32e073a5ff3ef1d4ee39736ccc52afeaac27a2f65ca6dd6c42ac243d
 master:
   books: 19
-  entities: 3144
-  claims: 6170
-  edges: 3371
-  evidence: 1305
-  alignment_candidates: 94
+  entities: 3287
+  claims: 6444
+  edges: 3472
+  evidence: 1364
+  alignment_candidates: 98
 merge_status: PROVISIONAL_NO_ENTITY_COLLAPSE
-expected_base_head: ce9954b896c947ee7c55ab36d6b254acc6cffb02
+expected_base_head: d937bb604e3a65a2a1f501f0a6910e6415ad98c8
 rights_gate_this_round:
   17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:
     gate: PASS

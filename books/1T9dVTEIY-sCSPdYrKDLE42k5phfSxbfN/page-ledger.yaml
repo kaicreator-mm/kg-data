@@ -335,41 +335,154 @@ pages:
   note: scanned page visual reading (markdown OCR layer + page image; formulas checked
     on a 300dpi crop)
 - pdf_index: 30
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_VISION
+  section_ids:
+  - c03
+  assets:
+  - asset_id: c03-30-1
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页面上部中央（图3.5 框图）
+    note: null
+  - asset_id: c03-30-0
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: page body text
+    note: null
+  evidence_ids:
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e2
+  note: scanned page visual reading (markdown OCR layer + page image; formulas checked
+    on a 300dpi crop)
 - pdf_index: 31
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_VISION
+  section_ids:
+  - c03
+  assets:
+  - asset_id: c03-31-1
+    asset_kind: PHOTO
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页面下部（图3.6 实物照片）
+    note: null
+  - asset_id: c03-31-0
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: page body text
+    note: null
+  evidence_ids:
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e2
+  note: scanned page visual reading (markdown OCR layer + page image; formulas checked
+    on a 300dpi crop)
 - pdf_index: 32
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_VISION
+  section_ids:
+  - c03
+  assets:
+  - asset_id: c03-32-1
+    asset_kind: PHOTO
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页面右上（图3.7 电磁阀体照片）
+    note: null
+  - asset_id: c03-32-2
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页面下部（图3.8 三状态剖面图）
+    note: null
+  - asset_id: c03-32-0
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: page body text
+    note: null
+  evidence_ids:
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e1
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e2
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e3
+  note: scanned page visual reading (markdown OCR layer + page image; formulas checked
+    on a 300dpi crop)
 - pdf_index: 33
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_VISION
+  section_ids:
+  - c03
+  assets:
+  - asset_id: c03-33-1
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页面上部（图3.9 三种电磁阀图）
+    note: null
+  - asset_id: c03-33-0
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: page body text
+    note: null
+  evidence_ids:
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e2
+  note: scanned page visual reading (markdown OCR layer + page image; formulas checked
+    on a 300dpi crop)
 - pdf_index: 34
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_VISION
+  section_ids:
+  - c03
+  assets:
+  - asset_id: c03-34-1
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页面中部左（图3.10）
+    note: null
+  - asset_id: c03-34-2
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页面中部右（图3.11）
+    note: null
+  - asset_id: c03-34-3
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页面右下（图3.12）
+    note: null
+  - asset_id: c03-34-0
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: page body text
+    note: null
+  evidence_ids:
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e1
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e2
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e3
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e4
+  note: scanned page visual reading (markdown OCR layer + page image; formulas checked
+    on a 300dpi crop)
 - pdf_index: 35
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_VISION
+  section_ids:
+  - c03
+  assets:
+  - asset_id: c03-35-1
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页面右上（图3.13）
+    note: null
+  - asset_id: c03-35-2
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox: 页面下部左（图3.14）
+    note: null
+  - asset_id: c03-35-3
+    asset_kind: DIAGRAM
+    asset_status: PARTIAL
+    bbox: 页面下部右（图3.15，含小字符号 V2/V1/p1）
+    note: 图3.15 内小字符号 V1 与 p1 的具体含义正文未定义
+  - asset_id: c03-35-0
+    asset_kind: TEXT
+    asset_status: INTERPRETED_SCOPED
+    bbox: page body text
+    note: 图3.15 内小字符号 V1 与 p1 的具体含义正文未定义
+  evidence_ids:
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p35:e1
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p35:e2
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p35:e3
+  note: scanned page visual reading (markdown OCR layer + page image; formulas checked
+    on a 300dpi crop)
 - pdf_index: 36
   page_status: PENDING
   section_ids: []

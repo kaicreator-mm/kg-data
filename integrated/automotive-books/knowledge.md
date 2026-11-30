@@ -2960,6 +2960,110 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p43:e1.  
 - **located_at**: 性能观察孔布置在蓄电池顶部。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p43:e1.  
+- **has_value**: 书中问1末尾给出的修理尺寸算式：气缸修理尺寸等于气缸最大磨损直径与镗缸余量之和。式中气缸最大磨损直径指测得的缸径最大磨损值（mm），镗缸余量为预留的镗削加工量（mm），书中注明其一般取值0.10～0.20mm。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e1.  
+- **has_value**: 镗削量按四项代数和求出：取活塞最大直径，减去气缸最小直径，加上配合间隙，再减去磨缸余量。各量均为直径或间隙尺寸（mm）；书中注明磨缸余量一般取0.03～0.05mm。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e1.  
+- **has_value**: 算出的修理尺寸要和修理级数核对选用；气缸修理尺寸在标准尺寸之外，通常按每级加大0.25mm划分级差。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e2.  
+- **has_step**: 问1检测流程的收尾步骤（书中第6条）：把所有量具清洁干净、台面收拾妥当，并在千分尺和卡尺上涂抹防锈油防锈。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e2.  
+- **has_answer**: 问2（第二篇第2问）为“如何选配检修活塞？”其回答核心是活塞选配的五项要求（修理尺寸、与气缸加大级别一致、质量、裙部圆度圆柱度、头部裙部直径差）以及活塞清洁、圆度检验、直径测量等检修操作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e3.  
+- **has_value**: 活塞选配的总前提：凡遇发动机大修，或换装新气缸体、气缸套的场合，所有活塞都应一齐换新，不能只换部分。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e3.  
+- **has_value**: 活塞修理尺寸的含义：活塞直径在标准尺寸基础上加大一个或若干个级差，每级0.25mm；加大用“+”号表示，加大的数值一般标注在活塞顶面。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e3.  
+- **has_limit**: 选配时活塞的修理尺寸须与气缸的加大级别对应；同一台发动机应装用同一厂牌、同一组别的活塞，使材料、性能、质量、尺寸一致，且同组活塞间直径差不得大于0.02～0.025mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e3.  
+- **has_limit**: 同组各活塞的质量应基本一致，相互质量差不超过3%；对高速发动机此项要求还要更严格。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e3.  
+- **has_step**: 若同组活塞质量差超出允许值，可对活塞质量进行调整，书中给出的做法是在活塞裙部内壁上车削，加工范围从下部向上延伸至20mm处。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e3.  
+- **has_limit**: 活塞裙部的圆度与圆柱度须符合规定值：汽油机活塞裙部呈锥形时，其圆柱度应控制在0.005～0.015mm范围内，上限0.025mm；膨胀槽开到底的活塞取0.015～0.03mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e4.  
+- **has_limit**: 活塞圆度偏差的一般允许范围为0.10～0.20mm；对膨胀槽开到底的活塞，该偏差为0～0.075mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e4.  
+- **has_value**: 因活塞头部壁厚大、工作温度又明显高于其余部位，故对头部与裙部的直径差提出要求，以免顶部受热膨胀后头部外径过大，同时保障活塞环工作可靠。书中未给出该项直径差的具体数值。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p50:e4, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p51:e1.  
+- **has_step**: 活塞检修第一步是清洁：顶部与环槽积炭先用煤油泡软，顶部以软刷或钝口刮刀除炭且不得留下刮痕；环槽内装入专用工具后夹紧手把，沿槽周旋转把积炭除净。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p51:e1.  
+- **has_value**: 活塞受侧压力作用会呈椭圆形，其圆度误差在圆度检验仪上按图2-10所示方式检验；测得值若超出标准范围，该活塞应报废换新。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p51:e1.  
+- **labelled_as**: 图2-10（活塞的圆度检查）中右侧带文字引出线的大圆标注为“活塞”，即被检工件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p51:e2.  
+- **labelled_as**: 图2-10左侧引出线标注为“百分表支柱”，即支承百分表的立柱。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p51:e2.  
+- **labelled_as**: 图2-10左下方引出线标注为“T形槽”，为固定百分表支柱用的槽座。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p51:e2.  
+- **labelled_as**: 图2-10右下方引出线标注为“V形架”，即承托活塞的V形支承块。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p51:e2.  
+- **has_step**: 圆度检验程序第一步：把百分表支柱装进检验仪的T形槽并加以固定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p51:e3.  
+- **has_step**: 圆度检验程序第二步：将待检活塞轻轻搁置到V形架上，避免磕碰。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p51:e3.  
+- **has_step**: 圆度检验程序第三步：把百分表装到支柱上，让量头与活塞圆柱表面保持垂直接触，转动刻度盘使指针停在“0”位，随后拧紧螺母把刻度盘锁定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p51:e3.  
+- **has_step**: 圆度检验程序第四步：缓缓转动活塞，每转过36°读一次数并做记录；旋转一整周回到起始位置后，核对指针是否仍停在原先的“0”位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p52:e1.  
+- **has_value**: 活塞直径测量前先明确配套原则：同一台发动机须装同一厂牌、同一规格且同组的活塞；活塞组别不是任选的，要依据实测出的气缸直径来选定对应组。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p52:e1.  
+- **has_step**: 测量部位按图2-11：用外径千分尺从活塞裙部底边缘向上约15mm的位置，测量活塞的横向直径。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p52:e1.  
+- **has_value**: 配合间隙由两项实测值求差得到：气缸直径减去活塞直径即活塞与气缸的配合间隙，结果应落在标准范围内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p52:e1.  
+- **has_value**: 图2-11（活塞直径测量）画出了双手持外径千分尺测量活塞裙部直径的操作姿势，图内仅有一个代号H，标示从裙部底边向上的测量高度位置，与正文“约15mm”对应。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p52:e3.  
+- **has_answer**: 问3（第二篇第3问）为“如何检修连杆？”其回答核心是连杆常见损伤形式、变形的成因与后果、大头内孔磨损的修复条件、大端止推间隙的限值与施焊处理，以及在校正器上检查弯曲扭曲变形的方法。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p52:e2.  
+- **has_value**: 连杆工作中承受复杂交变载荷，书中列出的常见损伤有：杆身弯曲、扭曲及双重弯曲，大小头内孔磨损，螺栓孔损坏，大端接触面损伤，以及连杆裂纹。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p52:e2.  
+- **has_value**: 书上将连杆弯曲、扭曲和双重弯曲归因于发动机超负荷、爆燃等原因；这些变形会使活塞在气缸内歪斜，进而造成活塞与气缸、连杆轴承与连杆轴颈的偏磨。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p52:e2.  
+- **has_limit**: 连杆大头内孔磨损后会出现失圆和锥形；当其圆度、圆柱度超过0.025mm时，书给出的两种处理途径是在轴承盖端面加垫调整，或用堆焊修复。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p52:e2.  
+- **has_limit**: 连杆大头端面与曲柄侧面之间通常留有0.10～0.35mm的间隙；该间隙值一旦超过0.50mm，就应在大头侧面施焊补救，测量方式见图2-12。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p52:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p53:e1.  
+- **has_step**: 变形检查做法：将连杆安装到连杆校正器上，配合三点规与塞尺测出弯曲和扭曲变形量，如图2-13所示（a图测弯曲变形量、b图测扭曲变形量）；变形超出使用极限的连杆应予更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p53:e1.  
+- **labelled_as**: 图2-13图注编号1对应连杆校正器，即a)图中带竖立立柱的测量夹持装置本体。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p53:e2.  
+- **labelled_as**: 图2-13图注编号2对应塞尺，即a)图中手持插入测隙的薄片量具。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p53:e2.  
+- **labelled_as**: 图2-13图注编号3对应三点规，即装卡在连杆小头上的三点检测规。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p53:e2.  
+- **labelled_as**: 图2-12下部圆圈编号①标在两个斜剖面曲柄侧壁之间的开档宽度处，即大端止推间隙所在的位置。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p53:e3.  
+- **labelled_as**: 图2-12上部圆圈编号②横跨一个带孔零件的宽度方向（两端为虚线轮廓），按图题推断为连杆大端宽度的测量部位。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p53:e3.  
+- **has_answer**: 问4（第二篇第4问）为“如何选配活塞销、连杆衬套？”其回答核心是活塞销的磨损与变形危害、大修时随活塞更换的原则、4级加大修理尺寸、新销选配质量要求、全浮式配合的过盈与间隙数据，以及连杆衬套过盈量选择与压装装配要点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p54:e1.  
+- **has_value**: 书中说明活塞销两种失效后果：磨损过大时会导致气缸偏磨并产生不正常的金属敲击声响；弯曲变形量过大时会在销座引起很大的应力集中，严重时销座可能破裂。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p54:e1.  
+- **has_value**: 更换原则：凡发动机大修，活塞销必须跟着活塞一起换新，不允许沿用旧销配新活塞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p54:e1.  
+- **has_value**: 活塞销修理尺寸共分4级加大，用于满足发动机两次大修之间的修理需要；从标准尺寸到第一级的级差为0.08mm，其余各级的级差均为0.04mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p54:e1.  
+- **has_limit**: 选配新活塞销的质量要求：表面粗糙度Ra的上限为0.63μm，表面不得有锈蚀斑点，圆度和圆柱度均不超过0.0025mm，同组内的质量差应控制在10g以内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p54:e1.  
+- **has_value**: 采用修理尺寸活塞销时的依据：一是原活塞销尺寸的加大量，二是连杆衬套与活塞销座孔的磨损程度，两者结合决定选用级别，且必须成组更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p54:e1.  
+- **has_limit**: 全浮式活塞销与销座孔的配合要求分机型给出：汽油机在常温下应有微量过盈，过盈量一般0.0025～0.0075mm，两者接触面积须达75%以上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p54:e1.  
+- **has_limit**: 同为全浮式活塞销，柴油机在常温下与销座孔采用过渡配合，允许存在轻微间隙，与汽油机的微量过盈要求不同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p54:e1.  
+- **has_limit**: 连杆衬套压入连杆小头座孔须有一定过盈，书中给出一般取0.045～0.150mm：过盈量过大会压装困难，甚至令衬套变形损坏；过小时衬套虽能压入，工作中易松动并加剧小头座孔磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p54:e2.  
+- **has_step**: 过盈量的测法：一般用游标卡尺分别量出新衬套外径与连杆小头内径，按两者差值得出的过盈量大小挑选合适的新衬套。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p54:e2.  
+- **has_limit**: 活塞销装入连杆衬套后，常温下的配合间隙应为0.02～0.05mm，两者的接触面积同样要求在75%以上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e1.  
+- **has_value**: 书中给出衬套与销配合松紧的经验判据：衬套若能勉强套上活塞销即属合适；套不进去说明加工余量偏大；套上后手感松旷则说明余量偏小——出现后两种情况都要重新选配。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e1.  
+- **has_step**: 更换衬套的第一步操作：压装新衬套之前先用冲子把旧衬套顶出，随后检查连杆小头座孔内部有无毛糙、卷边等缺陷，发现则先修整处理。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e2.  
+- **has_step**: 压装新衬套的装配要点：带倒角的一端要朝向连杆小头有倒角的一侧对正后压入；衬套油孔须与连杆上的油孔对准；若为两半截式衬套，应压到连杆小头油孔边缘以保证机油流通；最后把露出小头端面的部分用锉刀修平。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p55:e2.  
 - **has_answer**: 第二篇问1问的是气缸圆度、圆柱度误差怎样检修；书中的回答是一套完整的气缸磨损测量流程，涵盖测量断面选取、量具准备、量缸表组装校对、进缸测量与读数计算。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p44:e1.  
 - **has_step**: 测缸径时在活塞全行程范围内选①、②、③三个断面附近测取数据，这样才能正确测出气缸的最大磨损量以及圆度、圆柱度误差。  
@@ -9198,6 +9302,194 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e5.  
 - **has_value**: 图3.4 以车内透视图表示 G 传感器的安装位置：引线把「G传感器」标注在换挡操纵杆旁的中通道台面处；正文未另附文字说明具体安装部位。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e5.  
+- **has_structure**: ABS 电控单元本质为一台微型数字计算机，通常含两个微处理器及配套电路，构成整体单元，损坏后不拆解维修。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1.  
+- **receives_signal_from**: 电控单元的基本输入信号是装在四个车轮上的传感器所送出的轮速信号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1.  
+- **sends_signal_to**: ECU 的输出中包含发往液压控制单元（液压调节器）的控制信号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1.  
+- **outputs**: ECU 对外输出自诊断信号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1.  
+- **sends_signal_to**: ECU 还有一路输出信号送往 ABS 故障指示灯。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1.  
+- **sends_signal_to**: 图3.5 框图显示左前、右前、左后、右后四个轮速传感器各自用一条连线接入电子控制单元 ECU。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e2.  
+- **has_function**: 防抱死控制功能：电控单元持续读取四轮脉冲信号并换算成与轮速成正比的量值，比较各轮快慢，以四轮数据为依据执行防抱死控制。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1.  
+- **has_control_process**: 一旦判定车轮即将抱死，ECU 即转入防抱死控制，输出 12V 脉冲电压操纵液压调节器通断分泵油路，用油压增减调整制动力避免车轮彻底抱死，通断频率约每秒 3～12 次。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1.  
+- **has_fault_protection**: 故障保护功能：遇故障或短暂干扰，电控单元自动把 ABS 关停，行车制动仍由普通制动系统维持。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1.  
+- **has_control_process**: 自监控机制：双微处理器并行处理同样的输入，内外信号不断比对做连续校准，失步即认定电控单元故障并退出防抱死、保留普通制动，并要求修理人员检查整个 ABS 找原因。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1.  
+- **has_control_process**: ECU 还监视系统中其他部件：以程序化脉冲信号无动作地测试液压调节器电路与电磁阀功能，并在防抱死运行期间核查轮速信号的可信度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1.  
+- **has_fault_protection**: 出现制动液损失、液压压力下降或轮速信号消失等情况时，ECU 都会自动切换到普通制动并停用 ABS。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1.  
+- **has_control_process**: 对个别轮速传感器损坏后的信号输出，若仍在可接受极限内，或因强无线电高频干扰使传感器信号超限，ECU 视具体情形可选择停用 ABS 或维持其运行。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1.  
+- **has_function**: 执行元件部分开篇给出液压控制装置（制动压力调节装置，即液压调节器）的职责：听从 ECU 指令，借电磁阀动作调节分泵制动压力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1, book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_classification**: 汽车制动系统随车型不同有五大类形式：真空式、液压式、机械式、空气式以及空气液压加力式（AOH）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_working_principle**: 液压式调节器依靠电磁阀与液压泵建立的压力调控制动力，车轮或系统内部均设电磁阀，控压方式分直接与间接两种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_working_principle**: 术语界定：凡直接控制制动压力的形式，称为循环式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_working_principle**: 术语界定：凡间接控制制动压力的形式，称为可变容积式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_structure**: ABS 液压控制总成的由来：以普通制动液压装置为基础，经设计加装 ABS 液压调节器构成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_part**: 普通制动系统液压装置一般包含真空助力器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_part**: 普通制动系统液压装置一般包含双缸式制动总泵（主缸）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_part**: 普通制动系统液压装置一般包含储油箱。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_part**: 普通制动系统液压装置一般包含制动分泵（轮缸）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_part**: 普通制动系统液压装置一般包含双液压管路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_install_position**: ABS 液压调节器的安装位置位于制动总泵与分泵之间。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_classification**: 按与总泵是否一体安装，ABS 液压调节器分为整体式与非整体式两种布置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_structure**: 整体式布置下，液压控制装置在保留普通液压部件之外另装 ABS 液压调节器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_part**: ABS 液压调节器通常由电动泵等组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_part**: ABS 液压调节器通常包含蓄压器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_part**: ABS 液压调节器通常包含主控制阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_part**: ABS 液压调节器通常包含电磁控制阀体（三对控制阀）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_part**: ABS 液压调节器通常还包含一些控制开关。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_function**: 实质上 ABS 靠电磁控制阀体上的三对控制阀快速增减分泵油压，以此达成防抱死制动；故阀体是执行防抱死调节的关键。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_function**: 电动泵与蓄压器的任务是把制动液压力抬到很高水平，这种高压是 ABS 得以工作的前提。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_design_characteristic**: 电动泵属高压泵，能在短时间内把蓄压器中的制动液加压至 14～18 MPa 并向全系统供给高压油液，车辆起动后一分钟内即可完成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **works_independently_of**: 电动泵的工作独立于 ABS 电控单元：即使电控单元故障或接线出问题，电动泵仍能正常运转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_structure**: 蓄压器内部充氮气用于储能与向制动系统供高压，壳体内一块隔板将其分为上下两腔：上腔为氮气，下腔盛装电动泵送来的制动液且与泵油腔连通。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_restriction**: 安全约束（照原文抽取，不增删）：特别要注意禁止拆卸、分解蓄压器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_working_principle**: 蓄压器调压原理：泵油使隔板上升、氮气被压缩储能，压缩氮气的反推力再压隔板，从而让下腔制动液稳定维持 14～18 MPa。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_part**: 图3.6 实物照片在蓄压器上标注出其内部隔板，图例用两种填充区分氮气与制动液。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e2.  
+- **has_working_principle**: 供液路径随工况不同：常规制动阶段高压液只送后轮分泵，防抱死投入后加压制动液能同时进入前后轮分泵。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1, book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e1.  
+- **has_structure**: 管路密封件按压力等级区分：高压软管一律橡胶圈密封（举例如泵腔到总泵液压助力装置的那根），低压软管则用金属圈。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e1.  
+- **has_control_process**: 书上注意栏强调：ABS 投入工作时助力不来自真空助力器，高压由蓄压器提供（照原文抽取）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e1.  
+- **has_restriction**: 安全约束（照原文抽取）：电动泵故障会使油压大幅下降，必须修复后才允许行车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e1.  
+- **has_structure**: 主控制阀属于电操纵式开关阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e1.  
+- **has_function**: 主控制阀与电磁控制阀体在液压调节器内地位关键，防抱死制动控制通常由这两者完成（见图3.7）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e1.  
+- **has_part**: 图3.7 电磁阀体实物图上部以引线标注出主控制阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e2.  
+- **has_part**: 图3.7 实物图中下部标注出电磁控制阀体。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e2.  
+- **has_part**: 图3.7 实物图右下以引线标注出电磁阀连接器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e2.  
+- **has_working_principle**: 电磁阀依据电磁原理工作：通电螺线管中心建立磁场，其强度正比于匝数与电流的乘积；带铁芯时铁芯被强磁化并产生吸力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e1.  
+- **has_part**: 电磁阀结构主要包括螺线管。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e1.  
+- **has_part**: 电磁阀结构主要包括固定铁芯。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e1.  
+- **has_part**: 电磁阀结构主要包括可动铁芯，即柱塞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e1.  
+- **has_control_process**: 图3.8 给出 3 位 3 通电磁阀在电流为零、较小、较大三种工况下的剖面状态，并标注了固定铁芯、线圈、柱塞及三个油口走向。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e3.  
+- **has_control_process**: 柱塞位置由电磁吸力与弹簧力的对抗决定，而吸力随螺线管电流变化；柱塞自带液体通道，其位置直接决定通道开或闭。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e1.  
+- **has_control_process**: 3/3 型电磁阀有三个阀口、三个柱塞位置，靠电流大小切换阀口间的通断组合。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e1.  
+- **has_control_process**: 两位两通电磁阀的电流只有通断两个挡位，柱塞随之停在两个位置上，以此切换制动液通路（承接第 32 页被截断的句子）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1.  
+- **has_install_position**: 电磁控制阀体的安装部位：固定于制动总泵与液压助力装置旁边的一侧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1.  
+- **has_structure**: 就三通道 ABS 而言，阀体内部布置三对 2/2 电磁阀，前轮各占一对、后轮共用一对。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1.  
+- **has_structure**: 每对电磁阀由一只常开进液阀与一只常闭出液阀搭配组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1.  
+- **supplies_fluid_to**: 常规制动状态下，制动压力经处于常开状态的进液阀流向制动分泵。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1.  
+- **controls**: 系统进入防抱死制动状态后，ABS 电控单元发出指令，让进液与出液电磁阀适时开闭，使分泵压力快速增减以防车轮被完全抱死。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1.  
+- **has_design_characteristic**: 防抱死过程中电控单元开闭相应电磁阀的动作频率最高可达每秒 12 次。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1.  
+- **has_fault_protection**: ABS 发生故障时要求进液阀保持常开、出液阀保持常闭，普通制动照常工作而 ABS 停用，直至故障排除为止。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1.  
+- **has_structure**: 图3.9(a) 以线圈符号和两个油口表示 2/2 电磁阀，图上标注出液口、进液口。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e2.  
+- **has_structure**: 图3.9(b) 表示 2/3 电磁阀，图上标注出液口、进液口与回液口三个油口。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e2.  
+- **has_control_process**: 图3.9(c) 展示 3/3 电磁阀三种电流状态下的柱塞与阀口情形，图中标出储液室、回液口、分泵出液口、进液口、总泵。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e2.  
+- **has_install_position**: 压力控制开关随开关装置布置在电动泵旁，其常规位置在蓄压器下方。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1.  
+- **has_install_position**: 压力警告开关同样设在电动泵旁的开关装置内，属触点开关式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1.  
+- **has_install_position**: 液位指示开关安装在储液室的上方位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1.  
+- **has_function**: 压力控制开关监视蓄压器下腔油压，压力落到设定值即闭合触点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1.  
+- **controls**: 压力开关闭合后使电动泵继电器下端电路构成回路（继电器通电、触点闭合），电源经该电路驱动电动泵运转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1.  
+- **has_restriction**: 安全约束（照原文抽取）：该开关故障会拖垮系统压力，须停车排查修复后才可继续行车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1.  
+- **has_function**: 压力警告开关承担两项动作：压力跌破 14000 kPa 便先亮红色制动故障灯、紧接着亮琥珀色 ABS 故障灯，并借电控单元关停防抱死功能。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1, book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e1.  
+- **has_function**: 液位指示开关的职责是监测制动液液位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e1.  
+- **has_classification**: ABS 液压控制装置按工作方式归为循环式与可变容积式两类。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e1.  
+- **has_structure**: 循环式的实现方式：在原车制动管路中串入电磁阀，直接增减压力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e1.  
+- **has_control_process**: 循环式常规制动工况：电磁阀无电流、柱塞留在图示位，主缸直通轮缸随时调压，液压泵无需运转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e1.  
+- **has_control_process**: 循环式减压工况：大电流把柱塞推到上端切断主缸-轮缸通路，轮缸油液泄回储液室降压，同时电动机带动液压泵把回流油液加压送回主缸备用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e1.  
+- **has_control_process**: 图3.10 以常规人力制动工况画出循环式系统的组成与液流，共 12 处部件引线标注。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e2.  
+- **has_control_process**: 图3.11 画出循环式 ABS 减压过程的液流路径，部件引线标注与图3.10 相同。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e3.  
+- **has_control_process**: 循环式保压工况：小电流使柱塞占据截断位，全部通道关闭把制动压力锁住。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e1.  
+- **has_control_process**: 循环式增压工况：断电后柱塞复位、主缸轮缸复通，主缸高压油（含泵输出）再度进入轮缸加压；压力变化速率可由电磁阀进出油口直接调节。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e1.  
+- **has_control_process**: 图3.12 画出循环式 ABS 保压过程（通道全断）的系统状态与部件标注。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e4.  
+- **has_structure**: 可变容积式的构造思路：在原管路之外附加一套液压控制装置，靠管路容积增减压控压力，标志性部件是动力活塞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e1, book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p35:e1.  
+- **has_classification**: 按液压控制装置结构差异，可变容积式再分有踏板反应式与无踏板反应式两种，书中以动力活塞式为例展开说明。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p35:e1.  
+- **has_control_process**: 可变容积式常规制动工况：弹簧把动力活塞压到左端，顶部推杆顶开单向阀接通主缸-轮缸管路，压力由主缸直接调节；主缸输出接近 μB 峰值需求时，ABS 运行中也会出现该工况。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p35:e1.  
+- **has_part**: 动力活塞是可变容积式调节器的标志性部件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p35:e1.  
+- **has_part**: 可变容积式液压回路中设有储能器，减压时由其储存的高压液体推动动力活塞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p35:e1.  
+- **has_part**: 主缸与轮缸之间设单向阀，由动力活塞顶端的推杆控制其开闭。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p35:e1.  
+- **has_control_process**: 可变容积式减压工况：大电流令柱塞右移，储能器高压油进入活塞左腔对抗弹簧力使活塞右移，单向阀关闭切断主缸-轮缸通路；轮缸侧容积扩大 V2，降压幅度由该容积增量决定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p35:e1.  
+- **has_control_process**: 图3.14 以常规人力制动工况画出可变容积式系统的组成与部件标注。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p35:e2.  
+- **has_control_process**: 图3.15 画出可变容积式 ABS 减压过程与粗实线标出的轮缸侧管路，图内另有小字标注 V2、V1、p1。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p35:e3.  
+- **has_control_process**: 可变容积式保压工况起段：小电流使柱塞左移，活塞左侧油压保持、两端受力平衡，活塞不动管路容积不变；句子在页末被截断。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p35:e1.  
 - **has_function**: 第1章导语指出转向系统的功能是使汽车改变行驶方向，并引导参见图1-1、图1-2和图1-3。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ev:p15:e1.  
 - **relates_to**: 书中指出，转向系统不仅关乎行车安全，还影响到轮胎能否延长使用寿命以及燃油消耗能否降低。  
@@ -10536,6 +10828,262 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e4.  
 - **causes**: 传动轴在高速旋转时，由于离心力作用将产生剧烈振动  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e4.  
+- **has_part**: 图17-19传动轴结构图中，编号1所指部件为盖。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e2.  
+- **has_part**: 图17-19传动轴结构图中，编号2所指部件为盖板。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e2.  
+- **has_part**: 图17-19传动轴结构图中，编号3所指部件为轴承盖。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e2.  
+- **has_part**: 图17-19传动轴结构图中，编号4所指部件为万向节叉。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e2.  
+- **has_part**: 图17-19传动轴结构图中，编号5所指部件为注油嘴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e2.  
+- **has_part**: 图17-19传动轴结构图中，编号6所指部件为伸缩套。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e2.  
+- **has_part**: 图17-19传动轴结构图中，编号7所指部件为滑动花键。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e2.  
+- **has_part**: 图17-19传动轴结构图中，编号8所指部件为油封。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e2.  
+- **has_part**: 图17-19传动轴结构图中，编号9所指部件为油封盖。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e2.  
+- **has_part**: 图17-19传动轴结构图中，编号10所指部件为传动轴管。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e2.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号1对应凸缘叉。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号2对应万向节十字轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号3对应平衡片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号4对应中间传动轴（子图a）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号5对应中间支承油封。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号6对应中间支承轴承前盖。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号7对应橡胶垫环。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号8对应中间支承轴承支架。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号9对应中间支承轴承。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号10对应中间支承轴承后盖。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号11对应中间传动轴花键轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号12对应凸缘。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号13对应滑动叉堵盖。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号14对应滑动叉。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号15对应传动轴花键端。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号16对应防尘罩及毛毡油封总成。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号17对应传动轴（正文称主传动轴，属子图b）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号18对应锁片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号19对应万向节滚针轴承支承片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号20对应十字轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号21对应滚针轴承。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号22对应装配位置标记。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-21东风EQ1090E传动轴中间支承图中，编号1对应车架横梁。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e2.  
+- **has_part**: 图17-21东风EQ1090E传动轴中间支承图中，编号2对应轴承座。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e2.  
+- **has_part**: 图17-21东风EQ1090E传动轴中间支承图中，编号3对应轴承。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e2.  
+- **has_part**: 图17-21东风EQ1090E传动轴中间支承图中，编号4对应注油嘴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e2.  
+- **has_part**: 图17-21东风EQ1090E传动轴中间支承图中，编号5对应蜂窝形橡胶垫。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e2.  
+- **has_part**: 图17-21东风EQ1090E传动轴中间支承图中，编号6对应U形支架。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e2.  
+- **has_part**: 图17-21东风EQ1090E传动轴中间支承图中，编号7对应油封。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e2.  
+- **has_part**: 图17-22摆动式中间支承图中，编号1对应支架。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e3.  
+- **has_part**: 图17-22摆动式中间支承图中，编号2和5对应橡胶衬套（图注把两号归为同一名称）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e3.  
+- **has_part**: 图17-22摆动式中间支承图中，编号3对应支承轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e3.  
+- **has_part**: 图17-22摆动式中间支承图中，编号4对应摆臂。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e3.  
+- **has_part**: 图17-22摆动式中间支承图中，编号6对应注油嘴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e3.  
+- **has_part**: 图17-22摆动式中间支承图中，编号7对应轴承。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e3.  
+- **has_part**: 图17-22摆动式中间支承图中，编号8对应中间传动轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e3.  
+- **has_part**: 图17-22摆动式中间支承图中，编号9对应油封。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e3.  
+- **has_part**: 图17-22摆动式中间支承图中，编号10对应支承座。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e3.  
+- **has_part**: 图17-22摆动式中间支承图中，编号11对应卡环。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e3.  
+- **has_part**: 图17-22摆动式中间支承图中，编号12对应车架横梁。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e3.  
+- **requires_dynamic_balancing**: 本页正文承接上页半句后指出：传动轴（总成）装好之后必须达到动平衡方面的要求。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e1.  
+- **used_for**: 正文说明图17-20里编号3那个零件就是用来做平衡的平衡片。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e1.  
+- **requires_marking**: 做完平衡之后，要在滑动叉和主传动轴上刻出装配位置标记，目的在于拆开再装回时两件的相对角度位置保持原样。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e1.  
+- **has_design**: 传动轴做得太长时自振频率会下降而容易发生共振，因此常把传动轴分成两段并增设中间支承：前一段叫中间传动轴（图17-20a），后一段叫主传动轴（图17-20b）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e1.  
+- **has_design**: 为得到更高的强度与刚度，传动轴大多制成空心的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e4.  
+- **made_of**: 空心传动轴一般由厚度1.5～3.0mm的薄钢板卷制后焊接而成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e4.  
+- **made_of**: 超重型货车的传动轴则直接用无缝钢管制造。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e4.  
+- **has_structure**: 在转向驱动桥、断开式驱动桥以及微型汽车的万向传动装置里，传动轴一般做成实心。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e4.  
+- **has_treatment**: 为降低花键配合处轴向滑动的阻力并减轻磨损，可对花键做磷化处理，或者在表面喷覆尼龙层。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e4.  
+- **has_structure**: 有的传动轴在花键槽里加装滚动元件，书中举例：国外某些汽车的传动轴采用圆柱滚子式的滚动花键连接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e4.  
+- **used_in**: 部分轿车的断开式后驱动桥里，半轴采用了滚动花键连接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e4.  
+- **has_characteristic**: 滚动花键的优点是摩擦损失小、传动效率更高，缺点是结构比较复杂且造价高（此句跨pdf108/109两页）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e1.  
+- **has_function**: 传动轴分段时必须加设中间支承，它一般固定在车架横梁上，既要补偿装配造成的轴向与角度方向偏差，也要适应行车期间发动机窜动、车架变形等带来的位置变化。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e1.  
+- **has_working_principle**: 东风EQ1090E型汽车的中间传动轴借助蜂窝软垫式中间支承接到车架上：轴承能沿轴承座滑动，靠蜂窝形橡胶垫的弹性去适应装配偏差与行车中的位移，同时吸收振动、阻隔噪声；该结构简单、效果好、用得较多。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e4.  
+- **uses_center_support**: 解放CA1092型汽车采用的是双列圆锥滚子轴承式中间支承（即图17-20(a)所示结构）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e4.  
+- **has_characteristic**: 双列圆锥滚子轴承式中间支承的特点：圆锥滚子轴承能承受比较大的轴向力；把双列轴承两个内座圈之间的调整垫磨薄即可缩小间隙，调整容易，寿命较长。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e4.  
+- **has_working_principle**: 摆动式中间支承的工作方式：发动机沿轴向窜动时，整个支承能绕支承轴摆动，从而改善轴承的受力情况；另外依靠两个橡胶衬套，传动轴轴线在横向平面内的小幅位置变化也能被适应。书中称有的汽车采用此类支承。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e4.  
+- **has_failure_mechanism**: 任务4引言指出：万向传动装置用久了会出现多种损伤，尤其传动轴管较长、工况恶劣、润滑很差又常跑坏路的车，冲击载荷峰值往往比正常值高出一倍多，导致装置弯曲、扭转与磨损，出现振动异响，动平衡特性和速度特性遭破坏，技术状况恶化、传动效率下降，最终拖累整车动力性与经济性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e5.  
+- **has_maintenance_step**: 一级维护阶段要做润滑和紧固：给十字轴、滑动叉、中间支承轴承等部位补充润滑脂（一般用2号锂基脂），并复查全轴各处螺栓螺母，重点是万向节叉凸缘连接螺栓与中间支承支架固定螺栓，须按书规定力矩上紧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p110:e1.  
+- **has_maintenance_step**: 二级维护阶段按图17-23的方式查看十字轴轴承的间隙，合格的配合状态是用手察觉不到轴向窜动；同时对中间支承轴承查松旷、听运转声响，若径向松旷超限或拆检看到黏着磨损就换新轴承。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p110:e1.  
+- **has_step**: 拆传动轴之前先做车辆安全准备：把车举升起来，或者让车停在平坦路面上并把前后轮用楔块抵住，避免拆卸过程中车辆溜动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p110:e3.  
+- **has_step**: 按图17-24的做法，在每个万向节叉凸缘处画出对位记号，装回时按记号复位；若不照做，传动轴的动平衡会被打乱。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p110:e3.  
+- **has_marking_example**: 图17-24用四个子图分别示例打装配记号的位置：普通传动轴、万向节、球笼式万向节以及自由三枢轴式万向节，各子图中均以“记号”标出应做标记处。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p110:e2.  
+- **has_step**: 拆卸按书中顺序进行：从传动轴后端靠驱动桥那一头动手，先卸掉后桥凸缘的连接螺栓，再卸中间传动轴凸缘的螺栓并取下传动轴总成；随后松开中间支承支架同车架的固定螺栓，最后拆前端凸缘盘，取下中间传动轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p110:e3.  
+- **has_step**: 装复万向传动装置时总的原则是依照先前画好的记号对号入座地原位安装；书另列出若干注意点（见下页）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p110:e3.  
+- **has_step**: 装配第一条是洗净零件：所有待装件都要清洗干净，油道、轴颈和滚针轴承尤须如此，推荐先用干净煤油洗涤再以压缩空气吹干；操作中避免磕碰零件，同时留意平衡片有没有掉落。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e1.  
+- **has_step**: 装配第二条是复核对位记号：仔细查对万向节、伸缩节等部位的记号是否对应；装传动轴时要特别保证轴两端的两只万向节叉处在同一个平面里。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e1.  
+- **has_step**: 装配第三条关于十字轴：其加油孔口须对着传动轴一侧，方便日后打脂；如遇两只偏置的油嘴，安装时应让它们彼此错开180度，以维持轴的平衡；连接螺栓按书规定力矩上紧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e1.  
+- **has_step**: 装配第四条关于中间支承：先把支承轴承对准后压进中间传动轴的花键凸缘；上紧支承前后轴承盖螺栓时要把后轮架起，一边转动驱动轮一边施紧，让支承自行对中。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e1.  
+- **has_step**: 装配第五条是打脂：用黄油枪注入汽车通用的2号锂基脂或二硫化钼基脂，量上要打足但不可过多，判断标准是油封刃口或中间支承气孔处刚刚能冒出少量新脂即可。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e1.  
+- **has_failure_mode**: 传动轴最常见的损伤是轴体弯曲、表面凹陷或出现裂纹；检修标准是不允许带裂纹和凹陷继续使用，损伤严重即换新。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e2.  
+- **has_step**: 检查轴是否弯曲的办法（图17-25）：把传动轴架在V形铁上，用百分表顶在轴段中部读径向跳动值；条件允许的话再做一次动平衡试验。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e2.  
+- **has_limit**: 表17-1规定：轴长不足600mm的传动轴，全长径向全跳动公差为0.6mm。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e3.  
+- **has_limit**: 表17-1规定：轴长在600至1000mm之间的传动轴，全长径向全跳动公差放宽到0.8mm。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e3.  
+- **has_limit**: 表17-1规定：轴长超过1000mm的传动轴，全长径向全跳动公差最大可到1.0mm。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e3.  
+- **has_limit**: 正文在引出表17-1后补了一句：轿车的传动轴按表中公差相应减小2mm使用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e2.  
+- **has_limit**: 传动轴花键轴与滑动叉之间的侧隙标准：轿车不超过0.15mm，其余车型不超过0.30mm；装好之后花键应能顺畅滑动，达不到就换件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e4.  
+- **has_step**: 十字轴万向节检修第一步：把所有零件洗净并用压缩空气吹干。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e5.  
+- **has_step**: 第二步查看裂纹：万向节叉与十字轴上若发现裂纹一律换新。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e5.  
+- **has_step**: 第三步查看轴颈：十字轴轴颈表面出现疲劳剥落、磨出的沟槽，或者滚针压出的痕深超过0.1mm时，该十字轴报废换新。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e5.  
+- **has_step**: 第四步查轴承：看十字轴轴承有无磨损或损坏，坏了就换；并按图17-23的手法检查轴承的松旷与轴向间隙，限值是轿车小于0.05mm、货车小于0.25mm，超出即换轴承。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e5.  
+- **has_step**: 第五步核配合间隙：十字轴与轴承之间的最小间隙按原厂标准执行，最大间隙以表17-2为准。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e5.  
+- **has_limit**: 表17-2规定：轴颈直径不超过18mm时，十字轴与轴承的最大配合间隙按原厂规定执行。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e6.  
+- **has_limit**: 表17-2规定：轴颈直径在18到23mm之间时，十字轴与轴承的最大配合间隙为0.10mm。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e6.  
+- **has_limit**: 表17-2规定：轴颈直径大于23mm时，十字轴与轴承的最大配合间隙为0.14mm。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e6.  
+- **has_step**: 第六步查滚针轴承：油封老化失效、滚针断裂或轴承内圈出现疲劳剥落的，都换新件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e1.  
+- **has_step**: 第七步核配合性质：万向节叉的叉孔与轴承套筒外圆之间应保持过渡配合，不是这种配合状态就换轴承。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e1.  
+- **has_step**: 等速万向节检修第一步：全部零件清洗后用压缩空气吹干。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e2.  
+- **has_step**: 第二步查磨损：球形壳、星形套以及它们的滚道有磨损就换新。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e2.  
+- **has_step**: 第三步查球笼：内外球面有磨损、各孔口表面出现起伏不平、裂纹或碎裂的球笼一律更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e2.  
+- **has_step**: 第四步查钢球：球面上有麻点、裂纹、被磨亮或明显磨损的要处理，注意钢球表面呈暗淡无光状态属于正常，必要时换球。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e2.  
+- **has_step**: 第五步查防护罩：看橡胶罩有无刺破、撕裂，卡箍是否勒得过紧；借助排气孔能查出罩子上的裂纹，一旦发现问题尽快更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e2.  
+- **has_step**: 中间支承检修第一项：转动轴承看是否灵活、听有没有异响，再查油封与橡胶衬垫有无破损，不行就换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e3.  
+- **has_limit**: 中间支承拆下来之前，可以先在支承附近用手摇动传动轴来感受轴承松旷；分解之后再精确量间隙，要求轴向间隙不到0.5mm、径向间隙不到0.05mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e3.  
+- **has_step**: 传动轴管焊接组合件（含滑动套）一旦经过修理，原来的动平衡就没了，必须重新上动平衡试验。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e4.  
+- **has_limit**: 动平衡合格线按端计：传动轴任何一端的动不平衡量，轿车控制在10g·cm以内，其余车型按表17-3执行。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e4.  
+- **has_step**: 做平衡的手段是在轴管两头加焊平衡片，注意每端最多焊3片。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e4.  
+- **has_limit**: 表17-3规定：轴管外径不超过58mm的传动轴管焊接组合件，允许动不平衡量为30g·cm。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e5.  
+- **has_limit**: 表17-3规定：轴管外径在58至90mm之间的，允许动不平衡量为50g·cm。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e5.  
+- **has_limit**: 表17-3规定：轴管外径超过90mm的，允许动不平衡量放宽至100g·cm。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e5.  
+- **has_common_fault**: 万向传动装置用起来最常见的毛病有三类：传动轴振动并发噪声、起步瞬间撞击、滑行时发响；归结起来主要源于零件磨耗、动平衡遭破坏、材料质量差以及加工先天缺陷等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e6.  
+- **presents_as**: 该故障的表征：行车时传动轴先振，振动窜到车身上带动车身一起振并发响；其振动强弱大体随车速等比升降。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e6.  
+- **may_indicate**: 书上将万向节磨损严重列为传动轴振动和噪声的故障原因之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e6.  
+- **may_indicate**: 书上将传动轴弯曲或扭转变形列为传动轴振动和噪声的故障原因之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e6.  
+- **may_indicate**: 书上将传动轴不平衡或连接部件松动列为传动轴振动和噪声的故障原因之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e6.  
+- **may_indicate**: 书上将变速器输出轴花键齿的严重磨损列为传动轴振动和噪声的故障原因之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e6.  
+- **may_indicate**: 书上将中间支承轴承磨损或中间支承松动列为传动轴振动和噪声的故障原因之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e6.  
+- **has_remedy**: 对应原因①的处置：先查万向节磨到什么程度；若磨损厉害，普通十字轴式只换十字轴轴承即可，等速万向节则要整只换新。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e6.  
+- **has_remedy**: 对应原因②的处置：轴的弯扭变形不仅引发振动噪声，高速时甚至会让花键甩出；测直线度误差或径向跳动，一旦越过标准极限就换轴或校直。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e6, book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p113:e1.  
+- **has_remedy**: 对应原因③的处置：前面各项都排除后轴的表现仍不正常，就要给传动轴做动平衡检测，重新把平衡调好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p113:e1.  
+- **has_remedy**: 对应原因④的处置：若振动源自连接部位松动，把安装螺母拧紧即可消除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p113:e1.  
+- **has_remedy**: 对应原因⑤的处置：查看花键齿磨耗程度，过了规定极限就更换相应零件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p113:e1.  
+- **has_remedy**: 对应原因⑥的处置：中间支承的轴承磨了、缓冲橡胶垫坏了就换新；若是安装松了，按书规定力矩重新上紧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p113:e1.  
+- **presents_as**: 该故障的表征：起步的瞬间万向传动装置发出撞击声，滑行阶段同样可能出现异响；书按主要原因与排除方法逐条列出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p113:e2.  
+- **may_indicate**: 书把万向节的磨损或损伤列为起步撞击与滑行异响的主要原因之一，处理办法是更换零件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p113:e2.  
+- **may_indicate**: 书把变速器输出轴花键磨损列为该故障的原因之一，视磨损程度修理或更换相关零件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p113:e2.  
+- **may_indicate**: 书把滑动叉花键的磨损或损伤列为该故障的原因之一，处理办法是更换零件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p113:e2.  
+- **may_indicate**: 书把传动轴连接部位松动列为该故障的原因之一，处理办法是把螺栓紧固好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p113:e2.  
 - **has_property**: 锁柄位于锁定毂的中心位置。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e1.  
 - **used_for**: 转动锁柄可以把锁定毂置于锁定状态，或使其脱离锁定。  

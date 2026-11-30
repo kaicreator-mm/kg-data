@@ -1,0 +1,2821 @@
+{
+ "book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+ "chapter_id": "c03",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0301",
+   "label": "ABS ECU（电子控制单元）",
+   "kind": "ECU",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0302",
+   "label": "轮速传感器（左前/右前/左后/右后）",
+   "kind": "Sensor",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0303",
+   "label": "液压控制单元（液压调节器）",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0304",
+   "label": "ABS 故障指示灯",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0305",
+   "label": "自诊断输出信号",
+   "kind": "Signal",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0306",
+   "label": "ABS 系统",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0308",
+   "label": "制动分泵（轮缸）",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0309",
+   "label": "汽车制动系统",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0310",
+   "label": "液压式调节器",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0311",
+   "label": "循环式调节器",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0312",
+   "label": "可变容积式调节器",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0313",
+   "label": "ABS 液压控制总成",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0314",
+   "label": "普通制动系统液压装置",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0315",
+   "label": "真空助力器",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0316",
+   "label": "双缸式制动总泵（主缸）",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0317",
+   "label": "储油箱",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0318",
+   "label": "双液压管路",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0319",
+   "label": "ABS 液压调节器",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0320",
+   "label": "电动泵",
+   "kind": "Actuator",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0321",
+   "label": "蓄压器",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0322",
+   "label": "隔板（蓄压器内部）",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0323",
+   "label": "主控制阀",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0324",
+   "label": "电磁控制阀体（含三对控制阀）",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0325",
+   "label": "电磁阀连接器",
+   "kind": "Connector",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0326",
+   "label": "电磁阀（螺线管阀）",
+   "kind": "Actuator",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0327",
+   "label": "螺线管（线圈）",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0328",
+   "label": "固定铁芯",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0329",
+   "label": "可动铁芯（柱塞）",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0330",
+   "label": "控制开关",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0331",
+   "label": "3位3通电磁阀（3/3 电磁阀）",
+   "kind": "Actuator",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0332",
+   "label": "2/2 电磁阀（两位两通电磁阀）",
+   "kind": "Actuator",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0333",
+   "label": "常开进液阀",
+   "kind": "Actuator",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0335",
+   "label": "2/3 电磁阀（两位三通电磁阀）",
+   "kind": "Actuator",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0336",
+   "label": "压力控制开关",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0337",
+   "label": "压力警告开关",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0338",
+   "label": "液位指示开关",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0339",
+   "label": "电动泵继电器",
+   "kind": "Relay",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0340",
+   "label": "动力活塞",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0341",
+   "label": "单向阀（可变容积式管路）",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0342",
+   "label": "储能器（可变容积式）",
+   "kind": "Component",
+   "applicability": ""
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0001",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0301",
+   "predicate": "has_structure",
+   "object_id": null,
+   "value": "本质是微型数字计算机，一般由两个微处理器及其他必要电路组成，属于不可分解修理的整体单元",
+   "statement": "ABS 电控单元本质为一台微型数字计算机，通常含两个微处理器及配套电路，构成整体单元，损坏后不拆解维修。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0002",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0301",
+   "predicate": "receives_signal_from",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0302",
+   "value": null,
+   "statement": "电控单元的基本输入信号是装在四个车轮上的传感器所送出的轮速信号。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0003",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0301",
+   "predicate": "sends_signal_to",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0303",
+   "value": null,
+   "statement": "ECU 的输出中包含发往液压控制单元（液压调节器）的控制信号。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0004",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0301",
+   "predicate": "outputs",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0305",
+   "value": null,
+   "statement": "ECU 对外输出自诊断信号。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0005",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0301",
+   "predicate": "sends_signal_to",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0304",
+   "value": null,
+   "statement": "ECU 还有一路输出信号送往 ABS 故障指示灯。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0006",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0302",
+   "predicate": "sends_signal_to",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0301",
+   "value": null,
+   "statement": "图3.5 框图显示左前、右前、左后、右后四个轮速传感器各自用一条连线接入电子控制单元 ECU。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0007",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0301",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "连续检测全部四个车轮传感器的脉冲电信号，处理转换为与轮速成正比的数值，据以分辨各轮快慢并以四轮速度为控制基础实施防抱死制动控制",
+   "statement": "防抱死控制功能：电控单元持续读取四轮脉冲信号并换算成与轮速成正比的量值，比较各轮快慢，以四轮数据为依据执行防抱死控制。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0008",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0301",
+   "predicate": "has_control_process",
+   "object_id": null,
+   "value": "立刻进入防抱死控制状态，以幅值 12V 的脉冲电压驱动液压调节器，控制分泵（轮缸）油路的通断，靠分泵油压变化调节车轮制动力；油路通断频率一般为每秒 3～12 次",
+   "statement": "一旦判定车轮即将抱死，ECU 即转入防抱死控制，输出 12V 脉冲电压操纵液压调节器通断分泵油路，用油压增减调整制动力避免车轮彻底抱死，通断频率约每秒 3～12 次。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "判",
+    "断",
+    "出",
+    "车",
+    "轮",
+    "将",
+    "要",
+    "抱",
+    "死",
+    "时",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0009",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0301",
+   "predicate": "has_fault_protection",
+   "object_id": null,
+   "value": "系统出现故障或受暂时干扰时自动关闭 ABS 系统，让普通制动系统继续工作",
+   "statement": "故障保护功能：遇故障或短暂干扰，电控单元自动把 ABS 关停，行车制动仍由普通制动系统维持。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0010",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0301",
+   "predicate": "has_control_process",
+   "object_id": null,
+   "value": "两个微处理器同时接收并处理相同输入信号，把 ECU 内部信号与产生的外部信号持续比较校准；一旦不能同步即判定 ECU 自身有问题，自动中止防抱死过程、普通制动照常，此时修理人员必须对 ABS（含 ECU）检查以找出故障原因",
+   "statement": "自监控机制：双微处理器并行处理同样的输入，内外信号不断比对做连续校准，失步即认定电控单元故障并退出防抱死、保留普通制动，并要求修理人员检查整个 ABS 找原因。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0011",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0301",
+   "predicate": "has_control_process",
+   "object_id": null,
+   "value": "按程序向液压调节器电路系统及电磁阀输送脉冲检查信号，在不引起任何机械动作的情况下查验功能；ABS 工作过程中还监视并判断轮速信号是否正常",
+   "statement": "ECU 还监视系统中其他部件：以程序化脉冲信号无动作地测试液压调节器电路与电磁阀功能，并在防抱死运行期间核查轮速信号的可信度。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0012",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0301",
+   "predicate": "has_fault_protection",
+   "object_id": null,
+   "value": "自动发出指令让普通制动系统进入工作，ABS 停止工作",
+   "statement": "出现制动液损失、液压压力下降或轮速信号消失等情况时，ECU 都会自动切换到普通制动并停用 ABS。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "制",
+    "动",
+    "液",
+    "损",
+    "失",
+    "、",
+    "液",
+    "压",
+    "压",
+    "力",
+    "下",
+    "降",
+    "或",
+    "轮",
+    "速",
+    "信",
+    "号",
+    "消",
+    "失",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0013",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0301",
+   "predicate": "has_control_process",
+   "object_id": null,
+   "value": "由电控单元酌情决定：停用 ABS 或维持 ABS 运行",
+   "statement": "对个别轮速传感器损坏后的信号输出，若仍在可接受极限内，或因强无线电高频干扰使传感器信号超限，ECU 视具体情形可选择停用 ABS 或维持其运行。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "单",
+    "个",
+    "轮",
+    "速",
+    "传",
+    "感",
+    "器",
+    "损",
+    "坏",
+    "后",
+    "的",
+    "输",
+    "出",
+    "在",
+    "可",
+    "接",
+    "受",
+    "极",
+    "限",
+    "范",
+    "围",
+    "内",
+    "；",
+    "或",
+    "较",
+    "强",
+    "无",
+    "线",
+    "电",
+    "高",
+    "频",
+    "干",
+    "扰",
+    "使",
+    "传",
+    "感",
+    "器",
+    "发",
+    "出",
+    "超",
+    "限",
+    "信",
+    "号",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0014",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0303",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "接收 ECU 的指令，通过电磁阀的动作控制分泵制动压力的大小",
+   "statement": "执行元件部分开篇给出液压控制装置（制动压力调节装置，即液压调节器）的职责：听从 ECU 指令，借电磁阀动作调节分泵制动压力。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1",
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "该句从第 30 页跨到第 31 页才结束；书中'液压控制装置''液压控制单元''液压调节器'等称谓混指同一总成"
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0015",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0309",
+   "predicate": "has_classification",
+   "object_id": null,
+   "value": "真空式、液压式、机械式、空气式、空气液压加力式（AOH）",
+   "statement": "汽车制动系统随车型不同有五大类形式：真空式、液压式、机械式、空气式以及空气液压加力式（AOH）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0016",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0310",
+   "predicate": "has_working_principle",
+   "object_id": null,
+   "value": "以电磁阀与液压泵建立的压力调控制动力；电磁阀装在每个车轮或每个系统内部，控压方式分直接与间接两种",
+   "statement": "液压式调节器依靠电磁阀与液压泵建立的压力调控制动力，车轮或系统内部均设电磁阀，控压方式分直接与间接两种。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0017",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0311",
+   "predicate": "has_working_principle",
+   "object_id": null,
+   "value": "直接控制制动压力的形式",
+   "statement": "术语界定：凡直接控制制动压力的形式，称为循环式。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0018",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0312",
+   "predicate": "has_working_principle",
+   "object_id": null,
+   "value": "间接控制制动压力的形式",
+   "statement": "术语界定：凡间接控制制动压力的形式，称为可变容积式。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0019",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0313",
+   "predicate": "has_structure",
+   "object_id": null,
+   "value": "以普通制动液压装置为基础，经重新设计加装 ABS 液压调节器构成",
+   "statement": "ABS 液压控制总成的由来：以普通制动液压装置为基础，经设计加装 ABS 液压调节器构成。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0020",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0314",
+   "predicate": "has_part",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0315",
+   "value": null,
+   "statement": "普通制动系统液压装置一般包含真空助力器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0021",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0314",
+   "predicate": "has_part",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0316",
+   "value": null,
+   "statement": "普通制动系统液压装置一般包含双缸式制动总泵（主缸）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0022",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0314",
+   "predicate": "has_part",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0317",
+   "value": null,
+   "statement": "普通制动系统液压装置一般包含储油箱。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0023",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0314",
+   "predicate": "has_part",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0308",
+   "value": null,
+   "statement": "普通制动系统液压装置一般包含制动分泵（轮缸）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0024",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0314",
+   "predicate": "has_part",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0318",
+   "value": null,
+   "statement": "普通制动系统液压装置一般包含双液压管路。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0025",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0319",
+   "predicate": "has_install_position",
+   "object_id": null,
+   "value": "装在制动总泵与分泵之间",
+   "statement": "ABS 液压调节器的安装位置位于制动总泵与分泵之间。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0026",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0319",
+   "predicate": "has_classification",
+   "object_id": null,
+   "value": "与总泵装在一起的称为整体式，否则称为非整体式",
+   "statement": "按与总泵是否一体安装，ABS 液压调节器分为整体式与非整体式两种布置。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0027",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0313",
+   "predicate": "has_structure",
+   "object_id": null,
+   "value": "整体式布置：保留普通液压部件之外另行加装 ABS 液压调节器",
+   "statement": "整体式布置下，液压控制装置在保留普通液压部件之外另装 ABS 液压调节器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0028",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0319",
+   "predicate": "has_part",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0320",
+   "value": null,
+   "statement": "ABS 液压调节器通常由电动泵等组成。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0029",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0319",
+   "predicate": "has_part",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0321",
+   "value": null,
+   "statement": "ABS 液压调节器通常包含蓄压器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0030",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0319",
+   "predicate": "has_part",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0323",
+   "value": null,
+   "statement": "ABS 液压调节器通常包含主控制阀。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0031",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0319",
+   "predicate": "has_part",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0324",
+   "value": null,
+   "statement": "ABS 液压调节器通常包含电磁控制阀体（三对控制阀）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0032",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0319",
+   "predicate": "has_part",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0330",
+   "value": null,
+   "statement": "ABS 液压调节器通常还包含一些控制开关。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0033",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0324",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "通过阀体上的三对控制阀使分泵油压迅速变大或变小",
+   "statement": "实质上 ABS 靠电磁控制阀体上的三对控制阀快速增减分泵油压，以此达成防抱死制动；故阀体是执行防抱死调节的关键。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0034",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0320",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "把制动液压力抬得很高；这一高压是 ABS 投入工作的前提",
+   "statement": "电动泵与蓄压器的任务是把制动液压力抬到很高水平，这种高压是 ABS 得以工作的前提。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0035",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0320",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "高压泵；可在短时间内于蓄压器内把制动液加压至 14～18 MPa，向全液压系统供给高压油液；汽车起动后 1 min 内完成",
+   "statement": "电动泵属高压泵，能在短时间内把蓄压器中的制动液加压至 14～18 MPa 并向全系统供给高压油液，车辆起动后一分钟内即可完成。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "汽",
+    "车",
+    "起",
+    "动",
+    "后",
+    " ",
+    "1",
+    " ",
+    "m",
+    "i",
+    "n",
+    " ",
+    "内",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0036",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0320",
+   "predicate": "works_independently_of",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0301",
+   "value": null,
+   "statement": "电动泵的工作独立于 ABS 电控单元：即使电控单元故障或接线出问题，电动泵仍能正常运转。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0037",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0321",
+   "predicate": "has_structure",
+   "object_id": null,
+   "value": "内部充有氮气，可存储并向制动系统提供高压；被一个隔板分成上、下两个腔室，上腔充满氮气，下腔充满来自电动泵的制动液（下腔与电动泵泵油腔相通）",
+   "statement": "蓄压器内部充氮气用于储能与向制动系统供高压，壳体内一块隔板将其分为上下两腔：上腔为氮气，下腔盛装电动泵送来的制动液且与泵油腔连通。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0038",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0321",
+   "predicate": "has_restriction",
+   "object_id": null,
+   "value": "禁止拆卸、分解蓄压器",
+   "statement": "安全约束（照原文抽取，不增删）：特别要注意禁止拆卸、分解蓄压器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "蓄",
+    "压",
+    "器",
+    "中",
+    "的",
+    "氮",
+    "气",
+    "平",
+    "时",
+    "有",
+    "较",
+    "大",
+    "压",
+    "力",
+    "（",
+    "约",
+    " ",
+    "8",
+    " ",
+    "M",
+    "P",
+    "a",
+    "）",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0039",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0321",
+   "predicate": "has_working_principle",
+   "object_id": null,
+   "value": "电动泵向下腔泵入制动液推隔板上移，上腔氮气被压缩建立压力并反过来推隔板下移，使下腔制动液始终保持 14～18 MPa 压力",
+   "statement": "蓄压器调压原理：泵油使隔板上升、氮气被压缩储能，压缩氮气的反推力再压隔板，从而让下腔制动液稳定维持 14～18 MPa。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0040",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0321",
+   "predicate": "has_part",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0322",
+   "value": null,
+   "statement": "图3.6 实物照片在蓄压器上标注出其内部隔板，图例用两种填充区分氮气与制动液。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0041",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0321",
+   "predicate": "has_working_principle",
+   "object_id": null,
+   "value": "普通制动（ABS 未工作）时蓄压器即可把较大压力的制动液供到后轮制动分泵；ABS 工作时加压制动液可进入前、后轮制动分泵",
+   "statement": "供液路径随工况不同：常规制动阶段高压液只送后轮分泵，防抱死投入后加压制动液能同时进入前后轮分泵。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1",
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "普",
+    "通",
+    "制",
+    "动",
+    "系",
+    "统",
+    "工",
+    "作",
+    "时",
+    "（",
+    "防",
+    "抱",
+    "死",
+    "制",
+    "动",
+    "系",
+    "统",
+    "没",
+    "有",
+    "工",
+    "作",
+    "）",
+    "/",
+    "防",
+    "抱",
+    "死",
+    "制",
+    "动",
+    "系",
+    "统",
+    "工",
+    "作",
+    "时",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "该句跨第 31、32 页"
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0042",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0309",
+   "predicate": "has_structure",
+   "object_id": null,
+   "value": "所有高压软管均用橡胶圈密封（如电动泵泵腔与总泵液压助力装置之间的高压软管）；低压软管使用金属圈密封",
+   "statement": "管路密封件按压力等级区分：高压软管一律橡胶圈密封（举例如泵腔到总泵液压助力装置的那根），低压软管则用金属圈。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0043",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0306",
+   "predicate": "has_control_process",
+   "object_id": null,
+   "value": "ABS 投入工作时助力不取自真空助力器，所需高压改由蓄压器提供",
+   "statement": "书上注意栏强调：ABS 投入工作时助力不来自真空助力器，高压由蓄压器提供（照原文抽取）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "防",
+    "抱",
+    "死",
+    "制",
+    "动",
+    "系",
+    "统",
+    "工",
+    "作",
+    "时",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0044",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0320",
+   "predicate": "has_restriction",
+   "object_id": null,
+   "value": "电动泵故障会使制动液压力大幅跌落；必须修复后方可继续行车，否则禁止运行车辆",
+   "statement": "安全约束（照原文抽取）：电动泵故障会使油压大幅下降，必须修复后才允许行车。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "电",
+    "动",
+    "泵",
+    "出",
+    "现",
+    "故",
+    "障",
+    "、",
+    "制",
+    "动",
+    "液",
+    "压",
+    "力",
+    "下",
+    "降",
+    "很",
+    "多",
+    "时",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0045",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0323",
+   "predicate": "has_structure",
+   "object_id": null,
+   "value": "由电操纵的一种开关阀",
+   "statement": "主控制阀属于电操纵式开关阀。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0046",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0323",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "与电磁控制阀体同为液压调节器内最关键的部件，防抱死控制通常由二者共同实现",
+   "statement": "主控制阀与电磁控制阀体在液压调节器内地位关键，防抱死制动控制通常由这两者完成（见图3.7）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0047",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0319",
+   "predicate": "has_part",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0323",
+   "value": null,
+   "statement": "图3.7 电磁阀体实物图上部以引线标注出主控制阀。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0048",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0319",
+   "predicate": "has_part",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0324",
+   "value": null,
+   "statement": "图3.7 实物图中下部标注出电磁控制阀体。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0049",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0324",
+   "predicate": "has_part",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0325",
+   "value": null,
+   "statement": "图3.7 实物图右下以引线标注出电磁阀连接器。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0050",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0326",
+   "predicate": "has_working_principle",
+   "object_id": null,
+   "value": "螺线管通电后其中心建立磁场，磁场强弱正比于线圈匝数与电流的乘积；带铁芯时铁芯被强磁化并产生吸力",
+   "statement": "电磁阀依据电磁原理工作：通电螺线管中心建立磁场，其强度正比于匝数与电流的乘积；带铁芯时铁芯被强磁化并产生吸力。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0051",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0326",
+   "predicate": "has_part",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0327",
+   "value": null,
+   "statement": "电磁阀结构主要包括螺线管。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0052",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0326",
+   "predicate": "has_part",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0328",
+   "value": null,
+   "statement": "电磁阀结构主要包括固定铁芯。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0053",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0326",
+   "predicate": "has_part",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0329",
+   "value": null,
+   "statement": "电磁阀结构主要包括可动铁芯，即柱塞。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0054",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0331",
+   "predicate": "has_control_process",
+   "object_id": null,
+   "value": "图3.8 以三种电流状态示意同一阀体：（a）电流为 0、（b）电流小、（c）电流大；剖面标注固定铁芯、线圈、柱塞（可动铁芯），油口标注通主缸、向轮缸、通储液器",
+   "statement": "图3.8 给出 3 位 3 通电磁阀在电流为零、较小、较大三种工况下的剖面状态，并标注了固定铁芯、线圈、柱塞及三个油口走向。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0055",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0326",
+   "predicate": "has_control_process",
+   "object_id": null,
+   "value": "电流大小决定磁场力强弱，从而调节两铁芯间吸力；该吸力与弹簧力反向对抗，共同决定柱塞停驻的位置；柱塞自带液体通道，其停驻位置决定通道的开闭",
+   "statement": "柱塞位置由电磁吸力与弹簧力的对抗决定，而吸力随螺线管电流变化；柱塞自带液体通道，其位置直接决定通道开或闭。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0056",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0331",
+   "predicate": "has_control_process",
+   "object_id": null,
+   "value": "3/3 电磁阀（3 阀口 3 位置变换型）根据电流大小可把柱塞控制在三个位置，以改变三个阀口之间的通断",
+   "statement": "3/3 型电磁阀有三个阀口、三个柱塞位置，靠电流大小切换阀口间的通断组合。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "正文此处写'图3.9（c）所示为3/3电磁阀'，而三位置剖面示意实际画在图3.8，疑为书内图文互引笔误，照书登记"
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0057",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0332",
+   "predicate": "has_control_process",
+   "object_id": null,
+   "value": "电流分 ON 和 OFF 两个挡，把柱塞控制在两个位置，改变制动液通路",
+   "statement": "两位两通电磁阀的电流只有通断两个挡位，柱塞随之停在两个位置上，以此切换制动液通路（承接第 32 页被截断的句子）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0058",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0324",
+   "predicate": "has_install_position",
+   "object_id": null,
+   "value": "固定在制动总泵和液压助力装置的一侧",
+   "statement": "电磁控制阀体的安装部位：固定于制动总泵与液压助力装置旁边的一侧。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0059",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0324",
+   "predicate": "has_structure",
+   "object_id": null,
+   "value": "三通道 ABS 的阀体装三对 2/2 电磁阀：前轮各配一对，后轮两轮共用一对",
+   "statement": "就三通道 ABS 而言，阀体内部布置三对 2/2 电磁阀，前轮各占一对、后轮共用一对。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "三",
+    "通",
+    "道",
+    " ",
+    "A",
+    "B",
+    "S",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0060",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0324",
+   "predicate": "has_structure",
+   "object_id": null,
+   "value": "每对阀由一只常开进液阀搭配一只常闭出液阀组成",
+   "statement": "每对电磁阀由一只常开进液阀与一只常闭出液阀搭配组成。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0061",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0333",
+   "predicate": "supplies_fluid_to",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0308",
+   "value": null,
+   "statement": "常规制动状态下，制动压力经处于常开状态的进液阀流向制动分泵。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "普",
+    "通",
+    "制",
+    "动",
+    "系",
+    "统",
+    "的",
+    "工",
+    "作",
+    "状",
+    "态",
+    "下",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0062",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0301",
+   "predicate": "controls",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0326",
+   "value": null,
+   "statement": "系统进入防抱死制动状态后，ABS 电控单元发出指令，让进液与出液电磁阀适时开闭，使分泵压力快速增减以防车轮被完全抱死。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "系",
+    "统",
+    "进",
+    "入",
+    "防",
+    "抱",
+    "死",
+    "制",
+    "动",
+    "状",
+    "态",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0063",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0301",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "防抱死制动过程中开闭相应电磁阀的控制频率高达 12 次/秒",
+   "statement": "防抱死过程中电控单元开闭相应电磁阀的动作频率最高可达每秒 12 次。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "防",
+    "抱",
+    "死",
+    "制",
+    "动",
+    "过",
+    "程",
+    "中",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0064",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0306",
+   "predicate": "has_fault_protection",
+   "object_id": null,
+   "value": "进液阀保持常开、出液阀保持常闭；普通制动照常起作用、ABS 停用，直至故障排除",
+   "statement": "ABS 发生故障时要求进液阀保持常开、出液阀保持常闭，普通制动照常工作而 ABS 停用，直至故障排除为止。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "A",
+    "B",
+    "S",
+    " ",
+    "系",
+    "统",
+    "出",
+    "现",
+    "故",
+    "障",
+    "时",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0065",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0332",
+   "predicate": "has_structure",
+   "object_id": null,
+   "value": "图3.9(a) 画出 2/2 电磁阀图形符号，标注出液口与进液口",
+   "statement": "图3.9(a) 以线圈符号和两个油口表示 2/2 电磁阀，图上标注出液口、进液口。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0066",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0335",
+   "predicate": "has_structure",
+   "object_id": null,
+   "value": "图3.9(b) 画出 2/3 电磁阀图形符号，标注出液口、进液口、回液口",
+   "statement": "图3.9(b) 表示 2/3 电磁阀，图上标注出液口、进液口与回液口三个油口。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0067",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0331",
+   "predicate": "has_control_process",
+   "object_id": null,
+   "value": "图3.9(c) 给出 3/3 电磁阀在 i=0、i 小、i 大三种电流下的状态，标注储液室、回液口、分泵出液口、进液口、总泵",
+   "statement": "图3.9(c) 展示 3/3 电磁阀三种电流状态下的柱塞与阀口情形，图中标出储液室、回液口、分泵出液口、进液口、总泵。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "图内电流记号印作 i=0、i 小、i 大；正文未对本图三个状态逐一解说"
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0068",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0336",
+   "predicate": "has_install_position",
+   "object_id": null,
+   "value": "位于电动泵旁边装有开关的装置内（开关与泵相联系），一般处于蓄压器下面",
+   "statement": "压力控制开关随开关装置布置在电动泵旁，其常规位置在蓄压器下方。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0069",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0337",
+   "predicate": "has_install_position",
+   "object_id": null,
+   "value": "位于电动泵旁边装有开关的装置内（与泵相联系），为触点开关",
+   "statement": "压力警告开关同样设在电动泵旁的开关装置内，属触点开关式。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0070",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0338",
+   "predicate": "has_install_position",
+   "object_id": null,
+   "value": "装于储液室上方",
+   "statement": "液位指示开关安装在储液室的上方位置。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0071",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0336",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "监视蓄压器下腔的液压压力；液压压力下降到一定数值时压力开关闭合",
+   "statement": "压力控制开关监视蓄压器下腔油压，压力落到设定值即闭合触点。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "液",
+    "压",
+    "压",
+    "力",
+    "下",
+    "降",
+    "到",
+    "一",
+    "定",
+    "的",
+    "数",
+    "值",
+    "时",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0072",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0336",
+   "predicate": "controls",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0339",
+   "value": null,
+   "statement": "压力开关闭合后使电动泵继电器下端电路构成回路（继电器通电、触点闭合），电源经该电路驱动电动泵运转。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "液",
+    "压",
+    "压",
+    "力",
+    "下",
+    "降",
+    "到",
+    "一",
+    "定",
+    "数",
+    "值",
+    "、",
+    "压",
+    "力",
+    "开",
+    "关",
+    "闭",
+    "合",
+    "时",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0073",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0336",
+   "predicate": "has_restriction",
+   "object_id": null,
+   "value": "压力控制开关发生故障时最终会导致 ABS 液压系统压力下降，必须停车检查，待故障排除后再让汽车运行",
+   "statement": "安全约束（照原文抽取）：该开关故障会拖垮系统压力，须停车排查修复后才可继续行车。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "压",
+    "力",
+    "控",
+    "制",
+    "开",
+    "关",
+    "发",
+    "生",
+    "故",
+    "障",
+    "（",
+    "此",
+    "时",
+    "蓄",
+    "压",
+    "器",
+    "仍",
+    "能",
+    "提",
+    "供",
+    "较",
+    "大",
+    "压",
+    "力",
+    "）",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0074",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0337",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "压力跌破 14000 kPa 时先亮起红色制动故障灯，随后亮起琥珀色 ABS 故障灯；同时经电控单元关停防抱死功能",
+   "statement": "压力警告开关承担两项动作：压力跌破 14000 kPa 便先亮红色制动故障灯、紧接着亮琥珀色 ABS 故障灯，并借电控单元关停防抱死功能。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1",
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "压",
+    "力",
+    "下",
+    "降",
+    "到",
+    " ",
+    "1",
+    "4",
+    "0",
+    "0",
+    "0",
+    " ",
+    "k",
+    "P",
+    "a",
+    " ",
+    "以",
+    "下",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "该条内容跨第 33、34 页（'系统的工作'四字在第 34 页页首）"
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0075",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0338",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "监测制动液液位",
+   "statement": "液位指示开关的职责是监测制动液液位。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0076",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0313",
+   "predicate": "has_classification",
+   "object_id": null,
+   "value": "分为循环式和可变容积式两大类",
+   "statement": "ABS 液压控制装置按工作方式归为循环式与可变容积式两类。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0077",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0311",
+   "predicate": "has_structure",
+   "object_id": null,
+   "value": "在原车制动管路中串入电磁阀，由其直接增减压力",
+   "statement": "循环式的实现方式：在原车制动管路中串入电磁阀，直接增减压力。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0078",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0311",
+   "predicate": "has_control_process",
+   "object_id": null,
+   "value": "电磁阀无电流，柱塞停在图3.10所示位置；主缸与轮缸保持连通，压力增减随时由主缸操控；此时液压泵无需运转",
+   "statement": "循环式常规制动工况：电磁阀无电流、柱塞留在图示位，主缸直通轮缸随时调压，液压泵无需运转。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "常",
+    "规",
+    "制",
+    "动",
+    "时",
+    "（",
+    "电",
+    "磁",
+    "阀",
+    "不",
+    "通",
+    "电",
+    "）",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0079",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0311",
+   "predicate": "has_control_process",
+   "object_id": null,
+   "value": "大电流使柱塞上行至上端，主缸-轮缸通路切断、轮缸改接储液室，轮缸油液流回储液室而降压；同时电动机带动液压泵，把回流到油箱的制动液加压送回主缸，为下一轮制动周期备液",
+   "statement": "循环式减压工况：大电流把柱塞推到上端切断主缸-轮缸通路，轮缸油液泄回储液室降压，同时电动机带动液压泵把回流油液加压送回主缸备用。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "电",
+    "磁",
+    "阀",
+    "通",
+    "入",
+    "较",
+    "大",
+    "电",
+    "流",
+    "时",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0080",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0311",
+   "predicate": "has_control_process",
+   "object_id": null,
+   "value": "图3.10 常规人力制动工况示意图；部件标注：主缸、踏板、液压部件、线圈、电动机、车轮、传感器、轮缸、电磁阀、柱塞、储液器、电控单元",
+   "statement": "图3.10 以常规人力制动工况画出循环式系统的组成与液流，共 12 处部件引线标注。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0081",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0311",
+   "predicate": "has_control_process",
+   "object_id": null,
+   "value": "图3.11 ABS调节—减压过程示意图；部件标注与图3.10 同套（主缸、踏板、液压部件、线圈、电动机、车轮、传感器、轮缸、电磁阀、储液器、电控单元）",
+   "statement": "图3.11 画出循环式 ABS 减压过程的液流路径，部件引线标注与图3.10 相同。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0082",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0311",
+   "predicate": "has_control_process",
+   "object_id": null,
+   "value": "给电磁阀通入较小的电流时，柱塞移至图3.12所示位置，所有的通道均被截断，以保持制动压力",
+   "statement": "循环式保压工况：小电流使柱塞占据截断位，全部通道关闭把制动压力锁住。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "给",
+    "电",
+    "磁",
+    "阀",
+    "通",
+    "入",
+    "较",
+    "小",
+    "的",
+    "电",
+    "流",
+    "时",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0083",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0311",
+   "predicate": "has_control_process",
+   "object_id": null,
+   "value": "电磁阀断电后柱塞回到初始位置，主缸和轮缸再次相通，主缸端高压制动液（包括液压泵输出的制动液）再次进入轮缸增加制动压力；增压和减压速度可直接通过电磁阀的进、出油口控制",
+   "statement": "循环式增压工况：断电后柱塞复位、主缸轮缸复通，主缸高压油（含泵输出）再度进入轮缸加压；压力变化速率可由电磁阀进出油口直接调节。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "电",
+    "磁",
+    "阀",
+    "断",
+    "电",
+    "后",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0084",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0311",
+   "predicate": "has_control_process",
+   "object_id": null,
+   "value": "图3.12 ABS调节—保压过程示意图；部件标注：主缸、踏板、线圈、电动机、车轮、传感器、轮缸、电磁阀、储液器、电控单元",
+   "statement": "图3.12 画出循环式 ABS 保压过程（通道全断）的系统状态与部件标注。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0085",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0312",
+   "predicate": "has_structure",
+   "object_id": null,
+   "value": "在原制动管路之外附加一套液压控制装置，借管路容积的增减来左右制动压力；标志性特征是设有一只动力活塞",
+   "statement": "可变容积式的构造思路：在原管路之外附加一套液压控制装置，靠管路容积增减压控压力，标志性部件是动力活塞。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e1",
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p35:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "该句从第 34 页跨到第 35 页"
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0086",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0312",
+   "predicate": "has_classification",
+   "object_id": null,
+   "value": "根据液压控制装置结构形式的不同，可分为有踏板反应式和无踏板反应式",
+   "statement": "按液压控制装置结构差异，可变容积式再分有踏板反应式与无踏板反应式两种，书中以动力活塞式为例展开说明。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p35:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0087",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0312",
+   "predicate": "has_control_process",
+   "object_id": null,
+   "value": "动力活塞被较大弹簧力推至左端，活塞顶端推杆顶开单向阀，使主缸和轮缸之间的管路接通，主缸直接控制制动压力增减；主缸输出压力与 μB 最大值所要求的压力基本相等时，ABS 工作过程中也会出现这种工况",
+   "statement": "可变容积式常规制动工况：弹簧把动力活塞压到左端，顶部推杆顶开单向阀接通主缸-轮缸管路，压力由主缸直接调节；主缸输出接近 μB 峰值需求时，ABS 运行中也会出现该工况。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p35:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "A",
+    "B",
+    "S",
+    " ",
+    "工",
+    "作",
+    "之",
+    "前",
+    "或",
+    "工",
+    "作",
+    "之",
+    "后",
+    "的",
+    "常",
+    "规",
+    "制",
+    "动",
+    "工",
+    "况",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "正文符号 μB（μ 带下标 B）的含义本书本页未定义"
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0088",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0312",
+   "predicate": "has_part",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0340",
+   "value": null,
+   "statement": "动力活塞是可变容积式调节器的标志性部件。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p35:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0089",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0312",
+   "predicate": "has_part",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0342",
+   "value": null,
+   "statement": "可变容积式液压回路中设有储能器，减压时由其储存的高压液体推动动力活塞。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p35:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0090",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0312",
+   "predicate": "has_part",
+   "object_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0341",
+   "value": null,
+   "statement": "主缸与轮缸之间设单向阀，由动力活塞顶端的推杆控制其开闭。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p35:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0091",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0312",
+   "predicate": "has_control_process",
+   "object_id": null,
+   "value": "动力活塞向右移、单向阀随之关闭，主缸与轮缸的通路断开；中部电磁阀通大电流使柱塞右移，储能器内储存的高压液体经管路压到动力活塞左侧，形成与弹簧力反向的推力；图中粗实线为轮缸侧管路容积，活塞右移使轮缸侧容积扩大 V2，压力降幅由这一容积增量决定",
+   "statement": "可变容积式减压工况：大电流令柱塞右移，储能器高压油进入活塞左腔对抗弹簧力使活塞右移，单向阀关闭切断主缸-轮缸通路；轮缸侧容积扩大 V2，降压幅度由该容积增量决定。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p35:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "电",
+    "磁",
+    "阀",
+    "通",
+    "入",
+    "较",
+    "大",
+    "电",
+    "流",
+    "时",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0092",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0312",
+   "predicate": "has_control_process",
+   "object_id": null,
+   "value": "图3.14 常规人力制动（可变容积式）示意图；部件标注：主缸、踏板、液压部件、单向阀、储能器、动力活塞、电磁阀、柱塞、线圈、泵、车轮、传感器、轮缸、储液缸、电控单元",
+   "statement": "图3.14 以常规人力制动工况画出可变容积式系统的组成与部件标注。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p35:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0093",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0312",
+   "predicate": "has_control_process",
+   "object_id": null,
+   "value": "图3.15 ABS调节—减压过程（可变容积式）示意图；部件标注同图3.14，另印小字符号 V2（单向阀旁）与 V1、p1（轮缸管路旁）",
+   "statement": "图3.15 画出可变容积式 ABS 减压过程与粗实线标出的轮缸侧管路，图内另有小字标注 V2、V1、p1。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p35:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "图内小字 V1、p1 的含义正文未定义，仅 V2 在正文中指轮缸侧管路容积增加量"
+  },
+  {
+   "id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0094",
+   "subject_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0312",
+   "predicate": "has_control_process",
+   "object_id": null,
+   "value": "小电流使电磁阀柱塞左移，活塞左侧液压进入保持状态；动力活塞两端受力相等而静止，管路容积不再变化……（本页截断）",
+   "statement": "可变容积式保压工况起段：小电流使柱塞左移，活塞左侧油压保持、两端受力平衡，活塞不动管路容积不变；句子在页末被截断。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p35:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "给",
+    "电",
+    "磁",
+    "阀",
+    "通",
+    "入",
+    "较",
+    "小",
+    "的",
+    "电",
+    "流",
+    "时",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "该句在第 35 页末'管路容积也不发…'处截断，后续在第 36 页，超出本次页范围"
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0141",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0301",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0302",
+   "predicate": "receives_signal_from",
+   "claim_id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0002"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0142",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0301",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0303",
+   "predicate": "sends_signal_to",
+   "claim_id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0003"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0143",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0301",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0305",
+   "predicate": "outputs",
+   "claim_id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0004"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0144",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0301",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0304",
+   "predicate": "sends_signal_to",
+   "claim_id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0005"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0145",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0302",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0301",
+   "predicate": "sends_signal_to",
+   "claim_id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0006"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0146",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0314",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0315",
+   "predicate": "has_part",
+   "claim_id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0020"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0147",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0314",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0316",
+   "predicate": "has_part",
+   "claim_id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0021"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0148",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0314",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0317",
+   "predicate": "has_part",
+   "claim_id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0022"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0149",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0314",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0308",
+   "predicate": "has_part",
+   "claim_id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0023"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0150",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0314",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0318",
+   "predicate": "has_part",
+   "claim_id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0024"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0151",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0319",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0320",
+   "predicate": "has_part",
+   "claim_id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0028"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0152",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0319",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0321",
+   "predicate": "has_part",
+   "claim_id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0029"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0153",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0319",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0323",
+   "predicate": "has_part",
+   "claim_id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0030"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0154",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0319",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0324",
+   "predicate": "has_part",
+   "claim_id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0031"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0155",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0319",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0330",
+   "predicate": "has_part",
+   "claim_id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0032"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0156",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0320",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0301",
+   "predicate": "works_independently_of",
+   "claim_id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0036"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0157",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0321",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0322",
+   "predicate": "has_part",
+   "claim_id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0040"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0158",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0319",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0323",
+   "predicate": "has_part",
+   "claim_id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0047"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0159",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0319",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0324",
+   "predicate": "has_part",
+   "claim_id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0048"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0160",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0324",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0325",
+   "predicate": "has_part",
+   "claim_id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0049"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0161",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0326",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0327",
+   "predicate": "has_part",
+   "claim_id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0051"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0162",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0326",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0328",
+   "predicate": "has_part",
+   "claim_id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0052"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0163",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0326",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0329",
+   "predicate": "has_part",
+   "claim_id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0053"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0164",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0333",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0308",
+   "predicate": "supplies_fluid_to",
+   "claim_id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0061"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0165",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0301",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0326",
+   "predicate": "controls",
+   "claim_id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0062"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0166",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0336",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0339",
+   "predicate": "controls",
+   "claim_id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0072"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0167",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0312",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0340",
+   "predicate": "has_part",
+   "claim_id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0088"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0168",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0312",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0342",
+   "predicate": "has_part",
+   "claim_id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0089"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:edg:0169",
+   "from_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0312",
+   "to_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0341",
+   "predicate": "has_part",
+   "claim_id": "claim:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:c03:0090"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1",
+   "source_book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+   "pdf_page_index": 30,
+   "printed_page_label": "026",
+   "section_id": "c03",
+   "asset_id": "c03-30-0",
+   "locator": "MD page:30 + page image p0030_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持ABS ECU组成、输入输出信号、防抱死控制与故障保护功能各条的正文证据",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e2",
+   "source_book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+   "pdf_page_index": 30,
+   "printed_page_label": "026",
+   "section_id": "c03",
+   "asset_id": "c03-30-1",
+   "locator": "MD page:30 图3.5 + page image p0030_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "框图显示四个轮速传感器接入ECU及三路输出，支持传感器连线关系条目",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1",
+   "source_book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+   "pdf_page_index": 31,
+   "printed_page_label": "027",
+   "section_id": "c03",
+   "asset_id": "c03-31-0",
+   "locator": "MD page:31 + page image p0031_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持制动系统分类、调节器组成、电动泵蓄压器参数与工作原理及安全警告各条",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e2",
+   "source_book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+   "pdf_page_index": 31,
+   "printed_page_label": "027",
+   "section_id": "c03",
+   "asset_id": "c03-31-1",
+   "locator": "MD page:31 图3.6 + page image p0031_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "实物照片标注蓄压器与内部隔板并以图例区分氮气制动液，支持部件组成条目",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e1",
+   "source_book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+   "pdf_page_index": 32,
+   "printed_page_label": "028",
+   "section_id": "c03",
+   "asset_id": "c03-32-0",
+   "locator": "MD page:32 + page image p0032_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持软管密封、蓄压器供液路径、真空助力器注意栏、主控制阀动作与电磁阀原理各条",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e2",
+   "source_book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+   "pdf_page_index": 32,
+   "printed_page_label": "028",
+   "section_id": "c03",
+   "asset_id": "c03-32-1",
+   "locator": "MD page:32 图3.7 + page image p0032_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "实物图标注主控制阀、电磁控制阀体、电磁阀连接器，支持三部件对应条目",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e3",
+   "source_book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+   "pdf_page_index": 32,
+   "printed_page_label": "028",
+   "section_id": "c03",
+   "asset_id": "c03-32-2",
+   "locator": "MD page:32 图3.8 + page image p0032_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "三位三通电磁阀三电流状态剖面及油口标注，支持状态示意条目",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1",
+   "source_book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+   "pdf_page_index": 33,
+   "printed_page_label": "029",
+   "section_id": "c03",
+   "asset_id": "c03-33-0",
+   "locator": "MD page:33 + page image p0033_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持2/2电磁阀挡位、阀体布置、三对阀配置、常规与故障阀位、压力开关各条",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e2",
+   "source_book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+   "pdf_page_index": 33,
+   "printed_page_label": "029",
+   "section_id": "c03",
+   "asset_id": "c03-33-1",
+   "locator": "MD page:33 图3.9 + page image p0033_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "三种电磁阀型式图及油口标注，支持2/2、2/3、3/3阀图形条目",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e1",
+   "source_book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+   "pdf_page_index": 34,
+   "printed_page_label": "030",
+   "section_id": "c03",
+   "asset_id": "c03-34-0",
+   "locator": "MD page:34 + page image p0034_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持液位开关功能、装置分类、循环式四过程各条正文证据",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e2",
+   "source_book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+   "pdf_page_index": 34,
+   "printed_page_label": "030",
+   "section_id": "c03",
+   "asset_id": "c03-34-1",
+   "locator": "MD page:34 图3.10 + page image p0034_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "常规人力制动示意图及12处部件标注，支持图示条目",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e3",
+   "source_book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+   "pdf_page_index": 34,
+   "printed_page_label": "030",
+   "section_id": "c03",
+   "asset_id": "c03-34-2",
+   "locator": "MD page:34 图3.11 + page image p0034_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "循环式减压过程示意图，支持减压图示条目",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e4",
+   "source_book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+   "pdf_page_index": 34,
+   "printed_page_label": "030",
+   "section_id": "c03",
+   "asset_id": "c03-34-3",
+   "locator": "MD page:34 图3.12 + page image p0034_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "循环式保压过程示意图，支持保压图示条目",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p35:e1",
+   "source_book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+   "pdf_page_index": 35,
+   "printed_page_label": "031",
+   "section_id": "c03",
+   "asset_id": "c03-35-0",
+   "locator": "MD page:35 + page image p0035_150dpi + p0035_crop0_300dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持可变容积式结构分类与常规减压保压过程，300dpi裁块确认μB与V2符号",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p35:e2",
+   "source_book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+   "pdf_page_index": 35,
+   "printed_page_label": "031",
+   "section_id": "c03",
+   "asset_id": "c03-35-2",
+   "locator": "MD page:35 图3.14 + page image p0035_150dpi + p0035_crop0_300dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "可变容积式常规制动示意图及部件标注，支持对应图示条目",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p35:e3",
+   "source_book_id": "book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN",
+   "pdf_page_index": 35,
+   "printed_page_label": "031",
+   "section_id": "c03",
+   "asset_id": "c03-35-3",
+   "locator": "MD page:35 图3.15 + page image p0035_150dpi + p0035_crop0_300dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "可变容积式减压示意图含小字V2、V1、p1标注，支持对应图示条目",
+   "reader_model": "glm-flash-free"
+  }
+ ],
+ "open_questions": [
+  "书中'液压控制装置''液压控制单元''液压调节器''制动压力调节装置'等称谓混指同一执行总成，本图谱暂合并为同一实体（k03 液压控制单元/k19 ABS 液压调节器），如需细分待全书统一裁定",
+  "第 32 页正文写'图3.9（c）所示为3/3电磁阀'，但三位置剖面示意实际绘于图3.8，疑为书内图文互引笔误，已照书登记",
+  "第 35 页正文中 μB（μ 带下标 B）符号的含义本书本页未定义，是否在前文（pdf 26–29，c02c 范围）定义过待查证",
+  "图3.15 内小字符号 V1、p1 的含义正文未定义（仅 V2 明确为轮缸侧管路容积增加量）",
+  "第 35 页末'③保压过程'（可变容积式）在'管路容积也不发…'处截断，其余内容在第 36 页，超出本次页范围，已按截断处登记"
+ ]
+}

@@ -168,6 +168,194 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e5.  
 - **has_value**: 图3.4 以车内透视图表示 G 传感器的安装位置：引线把「G传感器」标注在换挡操纵杆旁的中通道台面处；正文未另附文字说明具体安装部位。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p29:e5.  
+- **has_structure**: ABS 电控单元本质为一台微型数字计算机，通常含两个微处理器及配套电路，构成整体单元，损坏后不拆解维修。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1.  
+- **receives_signal_from**: 电控单元的基本输入信号是装在四个车轮上的传感器所送出的轮速信号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1.  
+- **sends_signal_to**: ECU 的输出中包含发往液压控制单元（液压调节器）的控制信号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1.  
+- **outputs**: ECU 对外输出自诊断信号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1.  
+- **sends_signal_to**: ECU 还有一路输出信号送往 ABS 故障指示灯。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1.  
+- **sends_signal_to**: 图3.5 框图显示左前、右前、左后、右后四个轮速传感器各自用一条连线接入电子控制单元 ECU。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e2.  
+- **has_function**: 防抱死控制功能：电控单元持续读取四轮脉冲信号并换算成与轮速成正比的量值，比较各轮快慢，以四轮数据为依据执行防抱死控制。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1.  
+- **has_control_process**: 一旦判定车轮即将抱死，ECU 即转入防抱死控制，输出 12V 脉冲电压操纵液压调节器通断分泵油路，用油压增减调整制动力避免车轮彻底抱死，通断频率约每秒 3～12 次。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1.  
+- **has_fault_protection**: 故障保护功能：遇故障或短暂干扰，电控单元自动把 ABS 关停，行车制动仍由普通制动系统维持。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1.  
+- **has_control_process**: 自监控机制：双微处理器并行处理同样的输入，内外信号不断比对做连续校准，失步即认定电控单元故障并退出防抱死、保留普通制动，并要求修理人员检查整个 ABS 找原因。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1.  
+- **has_control_process**: ECU 还监视系统中其他部件：以程序化脉冲信号无动作地测试液压调节器电路与电磁阀功能，并在防抱死运行期间核查轮速信号的可信度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1.  
+- **has_fault_protection**: 出现制动液损失、液压压力下降或轮速信号消失等情况时，ECU 都会自动切换到普通制动并停用 ABS。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1.  
+- **has_control_process**: 对个别轮速传感器损坏后的信号输出，若仍在可接受极限内，或因强无线电高频干扰使传感器信号超限，ECU 视具体情形可选择停用 ABS 或维持其运行。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1.  
+- **has_function**: 执行元件部分开篇给出液压控制装置（制动压力调节装置，即液压调节器）的职责：听从 ECU 指令，借电磁阀动作调节分泵制动压力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p30:e1, book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_classification**: 汽车制动系统随车型不同有五大类形式：真空式、液压式、机械式、空气式以及空气液压加力式（AOH）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_working_principle**: 液压式调节器依靠电磁阀与液压泵建立的压力调控制动力，车轮或系统内部均设电磁阀，控压方式分直接与间接两种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_working_principle**: 术语界定：凡直接控制制动压力的形式，称为循环式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_working_principle**: 术语界定：凡间接控制制动压力的形式，称为可变容积式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_structure**: ABS 液压控制总成的由来：以普通制动液压装置为基础，经设计加装 ABS 液压调节器构成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_part**: 普通制动系统液压装置一般包含真空助力器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_part**: 普通制动系统液压装置一般包含双缸式制动总泵（主缸）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_part**: 普通制动系统液压装置一般包含储油箱。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_part**: 普通制动系统液压装置一般包含制动分泵（轮缸）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_part**: 普通制动系统液压装置一般包含双液压管路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_install_position**: ABS 液压调节器的安装位置位于制动总泵与分泵之间。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_classification**: 按与总泵是否一体安装，ABS 液压调节器分为整体式与非整体式两种布置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_structure**: 整体式布置下，液压控制装置在保留普通液压部件之外另装 ABS 液压调节器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_part**: ABS 液压调节器通常由电动泵等组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_part**: ABS 液压调节器通常包含蓄压器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_part**: ABS 液压调节器通常包含主控制阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_part**: ABS 液压调节器通常包含电磁控制阀体（三对控制阀）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_part**: ABS 液压调节器通常还包含一些控制开关。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_function**: 实质上 ABS 靠电磁控制阀体上的三对控制阀快速增减分泵油压，以此达成防抱死制动；故阀体是执行防抱死调节的关键。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_function**: 电动泵与蓄压器的任务是把制动液压力抬到很高水平，这种高压是 ABS 得以工作的前提。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_design_characteristic**: 电动泵属高压泵，能在短时间内把蓄压器中的制动液加压至 14～18 MPa 并向全系统供给高压油液，车辆起动后一分钟内即可完成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **works_independently_of**: 电动泵的工作独立于 ABS 电控单元：即使电控单元故障或接线出问题，电动泵仍能正常运转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_structure**: 蓄压器内部充氮气用于储能与向制动系统供高压，壳体内一块隔板将其分为上下两腔：上腔为氮气，下腔盛装电动泵送来的制动液且与泵油腔连通。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_restriction**: 安全约束（照原文抽取，不增删）：特别要注意禁止拆卸、分解蓄压器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_working_principle**: 蓄压器调压原理：泵油使隔板上升、氮气被压缩储能，压缩氮气的反推力再压隔板，从而让下腔制动液稳定维持 14～18 MPa。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1.  
+- **has_part**: 图3.6 实物照片在蓄压器上标注出其内部隔板，图例用两种填充区分氮气与制动液。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e2.  
+- **has_working_principle**: 供液路径随工况不同：常规制动阶段高压液只送后轮分泵，防抱死投入后加压制动液能同时进入前后轮分泵。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p31:e1, book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e1.  
+- **has_structure**: 管路密封件按压力等级区分：高压软管一律橡胶圈密封（举例如泵腔到总泵液压助力装置的那根），低压软管则用金属圈。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e1.  
+- **has_control_process**: 书上注意栏强调：ABS 投入工作时助力不来自真空助力器，高压由蓄压器提供（照原文抽取）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e1.  
+- **has_restriction**: 安全约束（照原文抽取）：电动泵故障会使油压大幅下降，必须修复后才允许行车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e1.  
+- **has_structure**: 主控制阀属于电操纵式开关阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e1.  
+- **has_function**: 主控制阀与电磁控制阀体在液压调节器内地位关键，防抱死制动控制通常由这两者完成（见图3.7）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e1.  
+- **has_part**: 图3.7 电磁阀体实物图上部以引线标注出主控制阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e2.  
+- **has_part**: 图3.7 实物图中下部标注出电磁控制阀体。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e2.  
+- **has_part**: 图3.7 实物图右下以引线标注出电磁阀连接器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e2.  
+- **has_working_principle**: 电磁阀依据电磁原理工作：通电螺线管中心建立磁场，其强度正比于匝数与电流的乘积；带铁芯时铁芯被强磁化并产生吸力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e1.  
+- **has_part**: 电磁阀结构主要包括螺线管。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e1.  
+- **has_part**: 电磁阀结构主要包括固定铁芯。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e1.  
+- **has_part**: 电磁阀结构主要包括可动铁芯，即柱塞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e1.  
+- **has_control_process**: 图3.8 给出 3 位 3 通电磁阀在电流为零、较小、较大三种工况下的剖面状态，并标注了固定铁芯、线圈、柱塞及三个油口走向。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e3.  
+- **has_control_process**: 柱塞位置由电磁吸力与弹簧力的对抗决定，而吸力随螺线管电流变化；柱塞自带液体通道，其位置直接决定通道开或闭。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e1.  
+- **has_control_process**: 3/3 型电磁阀有三个阀口、三个柱塞位置，靠电流大小切换阀口间的通断组合。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p32:e1.  
+- **has_control_process**: 两位两通电磁阀的电流只有通断两个挡位，柱塞随之停在两个位置上，以此切换制动液通路（承接第 32 页被截断的句子）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1.  
+- **has_install_position**: 电磁控制阀体的安装部位：固定于制动总泵与液压助力装置旁边的一侧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1.  
+- **has_structure**: 就三通道 ABS 而言，阀体内部布置三对 2/2 电磁阀，前轮各占一对、后轮共用一对。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1.  
+- **has_structure**: 每对电磁阀由一只常开进液阀与一只常闭出液阀搭配组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1.  
+- **supplies_fluid_to**: 常规制动状态下，制动压力经处于常开状态的进液阀流向制动分泵。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1.  
+- **controls**: 系统进入防抱死制动状态后，ABS 电控单元发出指令，让进液与出液电磁阀适时开闭，使分泵压力快速增减以防车轮被完全抱死。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1.  
+- **has_design_characteristic**: 防抱死过程中电控单元开闭相应电磁阀的动作频率最高可达每秒 12 次。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1.  
+- **has_fault_protection**: ABS 发生故障时要求进液阀保持常开、出液阀保持常闭，普通制动照常工作而 ABS 停用，直至故障排除为止。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1.  
+- **has_structure**: 图3.9(a) 以线圈符号和两个油口表示 2/2 电磁阀，图上标注出液口、进液口。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e2.  
+- **has_structure**: 图3.9(b) 表示 2/3 电磁阀，图上标注出液口、进液口与回液口三个油口。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e2.  
+- **has_control_process**: 图3.9(c) 展示 3/3 电磁阀三种电流状态下的柱塞与阀口情形，图中标出储液室、回液口、分泵出液口、进液口、总泵。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e2.  
+- **has_install_position**: 压力控制开关随开关装置布置在电动泵旁，其常规位置在蓄压器下方。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1.  
+- **has_install_position**: 压力警告开关同样设在电动泵旁的开关装置内，属触点开关式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1.  
+- **has_install_position**: 液位指示开关安装在储液室的上方位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1.  
+- **has_function**: 压力控制开关监视蓄压器下腔油压，压力落到设定值即闭合触点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1.  
+- **controls**: 压力开关闭合后使电动泵继电器下端电路构成回路（继电器通电、触点闭合），电源经该电路驱动电动泵运转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1.  
+- **has_restriction**: 安全约束（照原文抽取）：该开关故障会拖垮系统压力，须停车排查修复后才可继续行车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1.  
+- **has_function**: 压力警告开关承担两项动作：压力跌破 14000 kPa 便先亮红色制动故障灯、紧接着亮琥珀色 ABS 故障灯，并借电控单元关停防抱死功能。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p33:e1, book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e1.  
+- **has_function**: 液位指示开关的职责是监测制动液液位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e1.  
+- **has_classification**: ABS 液压控制装置按工作方式归为循环式与可变容积式两类。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e1.  
+- **has_structure**: 循环式的实现方式：在原车制动管路中串入电磁阀，直接增减压力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e1.  
+- **has_control_process**: 循环式常规制动工况：电磁阀无电流、柱塞留在图示位，主缸直通轮缸随时调压，液压泵无需运转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e1.  
+- **has_control_process**: 循环式减压工况：大电流把柱塞推到上端切断主缸-轮缸通路，轮缸油液泄回储液室降压，同时电动机带动液压泵把回流油液加压送回主缸备用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e1.  
+- **has_control_process**: 图3.10 以常规人力制动工况画出循环式系统的组成与液流，共 12 处部件引线标注。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e2.  
+- **has_control_process**: 图3.11 画出循环式 ABS 减压过程的液流路径，部件引线标注与图3.10 相同。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e3.  
+- **has_control_process**: 循环式保压工况：小电流使柱塞占据截断位，全部通道关闭把制动压力锁住。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e1.  
+- **has_control_process**: 循环式增压工况：断电后柱塞复位、主缸轮缸复通，主缸高压油（含泵输出）再度进入轮缸加压；压力变化速率可由电磁阀进出油口直接调节。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e1.  
+- **has_control_process**: 图3.12 画出循环式 ABS 保压过程（通道全断）的系统状态与部件标注。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e4.  
+- **has_structure**: 可变容积式的构造思路：在原管路之外附加一套液压控制装置，靠管路容积增减压控压力，标志性部件是动力活塞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p34:e1, book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p35:e1.  
+- **has_classification**: 按液压控制装置结构差异，可变容积式再分有踏板反应式与无踏板反应式两种，书中以动力活塞式为例展开说明。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p35:e1.  
+- **has_control_process**: 可变容积式常规制动工况：弹簧把动力活塞压到左端，顶部推杆顶开单向阀接通主缸-轮缸管路，压力由主缸直接调节；主缸输出接近 μB 峰值需求时，ABS 运行中也会出现该工况。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p35:e1.  
+- **has_part**: 动力活塞是可变容积式调节器的标志性部件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p35:e1.  
+- **has_part**: 可变容积式液压回路中设有储能器，减压时由其储存的高压液体推动动力活塞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p35:e1.  
+- **has_part**: 主缸与轮缸之间设单向阀，由动力活塞顶端的推杆控制其开闭。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p35:e1.  
+- **has_control_process**: 可变容积式减压工况：大电流令柱塞右移，储能器高压油进入活塞左腔对抗弹簧力使活塞右移，单向阀关闭切断主缸-轮缸通路；轮缸侧容积扩大 V2，降压幅度由该容积增量决定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p35:e1.  
+- **has_control_process**: 图3.14 以常规人力制动工况画出可变容积式系统的组成与部件标注。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p35:e2.  
+- **has_control_process**: 图3.15 画出可变容积式 ABS 减压过程与粗实线标出的轮缸侧管路，图内另有小字标注 V2、V1、p1。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p35:e3.  
+- **has_control_process**: 可变容积式保压工况起段：小电流使柱塞左移，活塞左侧油压保持、两端受力平衡，活塞不动管路容积不变；句子在页末被截断。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p35:e1.  
 - **performs_function**: 教材给出驻车制动器的功用之一：汽车停驶后防止汽车滑溜。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ev:p20:e1.  
 - **performs_function**: 教材给出驻车制动器的功用之一：便于在坡道上起步。  

@@ -743,6 +743,262 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e4.  
 - **causes**: 传动轴在高速旋转时，由于离心力作用将产生剧烈振动  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p107:e4.  
+- **has_part**: 图17-19传动轴结构图中，编号1所指部件为盖。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e2.  
+- **has_part**: 图17-19传动轴结构图中，编号2所指部件为盖板。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e2.  
+- **has_part**: 图17-19传动轴结构图中，编号3所指部件为轴承盖。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e2.  
+- **has_part**: 图17-19传动轴结构图中，编号4所指部件为万向节叉。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e2.  
+- **has_part**: 图17-19传动轴结构图中，编号5所指部件为注油嘴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e2.  
+- **has_part**: 图17-19传动轴结构图中，编号6所指部件为伸缩套。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e2.  
+- **has_part**: 图17-19传动轴结构图中，编号7所指部件为滑动花键。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e2.  
+- **has_part**: 图17-19传动轴结构图中，编号8所指部件为油封。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e2.  
+- **has_part**: 图17-19传动轴结构图中，编号9所指部件为油封盖。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e2.  
+- **has_part**: 图17-19传动轴结构图中，编号10所指部件为传动轴管。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e2.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号1对应凸缘叉。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号2对应万向节十字轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号3对应平衡片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号4对应中间传动轴（子图a）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号5对应中间支承油封。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号6对应中间支承轴承前盖。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号7对应橡胶垫环。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号8对应中间支承轴承支架。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号9对应中间支承轴承。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号10对应中间支承轴承后盖。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号11对应中间传动轴花键轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号12对应凸缘。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号13对应滑动叉堵盖。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号14对应滑动叉。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号15对应传动轴花键端。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号16对应防尘罩及毛毡油封总成。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号17对应传动轴（正文称主传动轴，属子图b）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号18对应锁片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号19对应万向节滚针轴承支承片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号20对应十字轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号21对应滚针轴承。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-20解放CA1092传动轴与中间支承图中，编号22对应装配位置标记。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e3.  
+- **has_part**: 图17-21东风EQ1090E传动轴中间支承图中，编号1对应车架横梁。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e2.  
+- **has_part**: 图17-21东风EQ1090E传动轴中间支承图中，编号2对应轴承座。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e2.  
+- **has_part**: 图17-21东风EQ1090E传动轴中间支承图中，编号3对应轴承。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e2.  
+- **has_part**: 图17-21东风EQ1090E传动轴中间支承图中，编号4对应注油嘴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e2.  
+- **has_part**: 图17-21东风EQ1090E传动轴中间支承图中，编号5对应蜂窝形橡胶垫。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e2.  
+- **has_part**: 图17-21东风EQ1090E传动轴中间支承图中，编号6对应U形支架。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e2.  
+- **has_part**: 图17-21东风EQ1090E传动轴中间支承图中，编号7对应油封。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e2.  
+- **has_part**: 图17-22摆动式中间支承图中，编号1对应支架。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e3.  
+- **has_part**: 图17-22摆动式中间支承图中，编号2和5对应橡胶衬套（图注把两号归为同一名称）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e3.  
+- **has_part**: 图17-22摆动式中间支承图中，编号3对应支承轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e3.  
+- **has_part**: 图17-22摆动式中间支承图中，编号4对应摆臂。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e3.  
+- **has_part**: 图17-22摆动式中间支承图中，编号6对应注油嘴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e3.  
+- **has_part**: 图17-22摆动式中间支承图中，编号7对应轴承。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e3.  
+- **has_part**: 图17-22摆动式中间支承图中，编号8对应中间传动轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e3.  
+- **has_part**: 图17-22摆动式中间支承图中，编号9对应油封。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e3.  
+- **has_part**: 图17-22摆动式中间支承图中，编号10对应支承座。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e3.  
+- **has_part**: 图17-22摆动式中间支承图中，编号11对应卡环。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e3.  
+- **has_part**: 图17-22摆动式中间支承图中，编号12对应车架横梁。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e3.  
+- **requires_dynamic_balancing**: 本页正文承接上页半句后指出：传动轴（总成）装好之后必须达到动平衡方面的要求。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e1.  
+- **used_for**: 正文说明图17-20里编号3那个零件就是用来做平衡的平衡片。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e1.  
+- **requires_marking**: 做完平衡之后，要在滑动叉和主传动轴上刻出装配位置标记，目的在于拆开再装回时两件的相对角度位置保持原样。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e1.  
+- **has_design**: 传动轴做得太长时自振频率会下降而容易发生共振，因此常把传动轴分成两段并增设中间支承：前一段叫中间传动轴（图17-20a），后一段叫主传动轴（图17-20b）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e1.  
+- **has_design**: 为得到更高的强度与刚度，传动轴大多制成空心的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e4.  
+- **made_of**: 空心传动轴一般由厚度1.5～3.0mm的薄钢板卷制后焊接而成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e4.  
+- **made_of**: 超重型货车的传动轴则直接用无缝钢管制造。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e4.  
+- **has_structure**: 在转向驱动桥、断开式驱动桥以及微型汽车的万向传动装置里，传动轴一般做成实心。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e4.  
+- **has_treatment**: 为降低花键配合处轴向滑动的阻力并减轻磨损，可对花键做磷化处理，或者在表面喷覆尼龙层。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e4.  
+- **has_structure**: 有的传动轴在花键槽里加装滚动元件，书中举例：国外某些汽车的传动轴采用圆柱滚子式的滚动花键连接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e4.  
+- **used_in**: 部分轿车的断开式后驱动桥里，半轴采用了滚动花键连接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p108:e4.  
+- **has_characteristic**: 滚动花键的优点是摩擦损失小、传动效率更高，缺点是结构比较复杂且造价高（此句跨pdf108/109两页）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e1.  
+- **has_function**: 传动轴分段时必须加设中间支承，它一般固定在车架横梁上，既要补偿装配造成的轴向与角度方向偏差，也要适应行车期间发动机窜动、车架变形等带来的位置变化。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e1.  
+- **has_working_principle**: 东风EQ1090E型汽车的中间传动轴借助蜂窝软垫式中间支承接到车架上：轴承能沿轴承座滑动，靠蜂窝形橡胶垫的弹性去适应装配偏差与行车中的位移，同时吸收振动、阻隔噪声；该结构简单、效果好、用得较多。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e4.  
+- **uses_center_support**: 解放CA1092型汽车采用的是双列圆锥滚子轴承式中间支承（即图17-20(a)所示结构）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e4.  
+- **has_characteristic**: 双列圆锥滚子轴承式中间支承的特点：圆锥滚子轴承能承受比较大的轴向力；把双列轴承两个内座圈之间的调整垫磨薄即可缩小间隙，调整容易，寿命较长。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e4.  
+- **has_working_principle**: 摆动式中间支承的工作方式：发动机沿轴向窜动时，整个支承能绕支承轴摆动，从而改善轴承的受力情况；另外依靠两个橡胶衬套，传动轴轴线在横向平面内的小幅位置变化也能被适应。书中称有的汽车采用此类支承。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e4.  
+- **has_failure_mechanism**: 任务4引言指出：万向传动装置用久了会出现多种损伤，尤其传动轴管较长、工况恶劣、润滑很差又常跑坏路的车，冲击载荷峰值往往比正常值高出一倍多，导致装置弯曲、扭转与磨损，出现振动异响，动平衡特性和速度特性遭破坏，技术状况恶化、传动效率下降，最终拖累整车动力性与经济性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p109:e5.  
+- **has_maintenance_step**: 一级维护阶段要做润滑和紧固：给十字轴、滑动叉、中间支承轴承等部位补充润滑脂（一般用2号锂基脂），并复查全轴各处螺栓螺母，重点是万向节叉凸缘连接螺栓与中间支承支架固定螺栓，须按书规定力矩上紧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p110:e1.  
+- **has_maintenance_step**: 二级维护阶段按图17-23的方式查看十字轴轴承的间隙，合格的配合状态是用手察觉不到轴向窜动；同时对中间支承轴承查松旷、听运转声响，若径向松旷超限或拆检看到黏着磨损就换新轴承。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p110:e1.  
+- **has_step**: 拆传动轴之前先做车辆安全准备：把车举升起来，或者让车停在平坦路面上并把前后轮用楔块抵住，避免拆卸过程中车辆溜动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p110:e3.  
+- **has_step**: 按图17-24的做法，在每个万向节叉凸缘处画出对位记号，装回时按记号复位；若不照做，传动轴的动平衡会被打乱。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p110:e3.  
+- **has_marking_example**: 图17-24用四个子图分别示例打装配记号的位置：普通传动轴、万向节、球笼式万向节以及自由三枢轴式万向节，各子图中均以“记号”标出应做标记处。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p110:e2.  
+- **has_step**: 拆卸按书中顺序进行：从传动轴后端靠驱动桥那一头动手，先卸掉后桥凸缘的连接螺栓，再卸中间传动轴凸缘的螺栓并取下传动轴总成；随后松开中间支承支架同车架的固定螺栓，最后拆前端凸缘盘，取下中间传动轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p110:e3.  
+- **has_step**: 装复万向传动装置时总的原则是依照先前画好的记号对号入座地原位安装；书另列出若干注意点（见下页）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p110:e3.  
+- **has_step**: 装配第一条是洗净零件：所有待装件都要清洗干净，油道、轴颈和滚针轴承尤须如此，推荐先用干净煤油洗涤再以压缩空气吹干；操作中避免磕碰零件，同时留意平衡片有没有掉落。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e1.  
+- **has_step**: 装配第二条是复核对位记号：仔细查对万向节、伸缩节等部位的记号是否对应；装传动轴时要特别保证轴两端的两只万向节叉处在同一个平面里。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e1.  
+- **has_step**: 装配第三条关于十字轴：其加油孔口须对着传动轴一侧，方便日后打脂；如遇两只偏置的油嘴，安装时应让它们彼此错开180度，以维持轴的平衡；连接螺栓按书规定力矩上紧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e1.  
+- **has_step**: 装配第四条关于中间支承：先把支承轴承对准后压进中间传动轴的花键凸缘；上紧支承前后轴承盖螺栓时要把后轮架起，一边转动驱动轮一边施紧，让支承自行对中。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e1.  
+- **has_step**: 装配第五条是打脂：用黄油枪注入汽车通用的2号锂基脂或二硫化钼基脂，量上要打足但不可过多，判断标准是油封刃口或中间支承气孔处刚刚能冒出少量新脂即可。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e1.  
+- **has_failure_mode**: 传动轴最常见的损伤是轴体弯曲、表面凹陷或出现裂纹；检修标准是不允许带裂纹和凹陷继续使用，损伤严重即换新。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e2.  
+- **has_step**: 检查轴是否弯曲的办法（图17-25）：把传动轴架在V形铁上，用百分表顶在轴段中部读径向跳动值；条件允许的话再做一次动平衡试验。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e2.  
+- **has_limit**: 表17-1规定：轴长不足600mm的传动轴，全长径向全跳动公差为0.6mm。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e3.  
+- **has_limit**: 表17-1规定：轴长在600至1000mm之间的传动轴，全长径向全跳动公差放宽到0.8mm。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e3.  
+- **has_limit**: 表17-1规定：轴长超过1000mm的传动轴，全长径向全跳动公差最大可到1.0mm。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e3.  
+- **has_limit**: 正文在引出表17-1后补了一句：轿车的传动轴按表中公差相应减小2mm使用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e2.  
+- **has_limit**: 传动轴花键轴与滑动叉之间的侧隙标准：轿车不超过0.15mm，其余车型不超过0.30mm；装好之后花键应能顺畅滑动，达不到就换件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e4.  
+- **has_step**: 十字轴万向节检修第一步：把所有零件洗净并用压缩空气吹干。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e5.  
+- **has_step**: 第二步查看裂纹：万向节叉与十字轴上若发现裂纹一律换新。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e5.  
+- **has_step**: 第三步查看轴颈：十字轴轴颈表面出现疲劳剥落、磨出的沟槽，或者滚针压出的痕深超过0.1mm时，该十字轴报废换新。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e5.  
+- **has_step**: 第四步查轴承：看十字轴轴承有无磨损或损坏，坏了就换；并按图17-23的手法检查轴承的松旷与轴向间隙，限值是轿车小于0.05mm、货车小于0.25mm，超出即换轴承。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e5.  
+- **has_step**: 第五步核配合间隙：十字轴与轴承之间的最小间隙按原厂标准执行，最大间隙以表17-2为准。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e5.  
+- **has_limit**: 表17-2规定：轴颈直径不超过18mm时，十字轴与轴承的最大配合间隙按原厂规定执行。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e6.  
+- **has_limit**: 表17-2规定：轴颈直径在18到23mm之间时，十字轴与轴承的最大配合间隙为0.10mm。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e6.  
+- **has_limit**: 表17-2规定：轴颈直径大于23mm时，十字轴与轴承的最大配合间隙为0.14mm。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p111:e6.  
+- **has_step**: 第六步查滚针轴承：油封老化失效、滚针断裂或轴承内圈出现疲劳剥落的，都换新件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e1.  
+- **has_step**: 第七步核配合性质：万向节叉的叉孔与轴承套筒外圆之间应保持过渡配合，不是这种配合状态就换轴承。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e1.  
+- **has_step**: 等速万向节检修第一步：全部零件清洗后用压缩空气吹干。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e2.  
+- **has_step**: 第二步查磨损：球形壳、星形套以及它们的滚道有磨损就换新。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e2.  
+- **has_step**: 第三步查球笼：内外球面有磨损、各孔口表面出现起伏不平、裂纹或碎裂的球笼一律更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e2.  
+- **has_step**: 第四步查钢球：球面上有麻点、裂纹、被磨亮或明显磨损的要处理，注意钢球表面呈暗淡无光状态属于正常，必要时换球。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e2.  
+- **has_step**: 第五步查防护罩：看橡胶罩有无刺破、撕裂，卡箍是否勒得过紧；借助排气孔能查出罩子上的裂纹，一旦发现问题尽快更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e2.  
+- **has_step**: 中间支承检修第一项：转动轴承看是否灵活、听有没有异响，再查油封与橡胶衬垫有无破损，不行就换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e3.  
+- **has_limit**: 中间支承拆下来之前，可以先在支承附近用手摇动传动轴来感受轴承松旷；分解之后再精确量间隙，要求轴向间隙不到0.5mm、径向间隙不到0.05mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e3.  
+- **has_step**: 传动轴管焊接组合件（含滑动套）一旦经过修理，原来的动平衡就没了，必须重新上动平衡试验。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e4.  
+- **has_limit**: 动平衡合格线按端计：传动轴任何一端的动不平衡量，轿车控制在10g·cm以内，其余车型按表17-3执行。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e4.  
+- **has_step**: 做平衡的手段是在轴管两头加焊平衡片，注意每端最多焊3片。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e4.  
+- **has_limit**: 表17-3规定：轴管外径不超过58mm的传动轴管焊接组合件，允许动不平衡量为30g·cm。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e5.  
+- **has_limit**: 表17-3规定：轴管外径在58至90mm之间的，允许动不平衡量为50g·cm。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e5.  
+- **has_limit**: 表17-3规定：轴管外径超过90mm的，允许动不平衡量放宽至100g·cm。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e5.  
+- **has_common_fault**: 万向传动装置用起来最常见的毛病有三类：传动轴振动并发噪声、起步瞬间撞击、滑行时发响；归结起来主要源于零件磨耗、动平衡遭破坏、材料质量差以及加工先天缺陷等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e6.  
+- **presents_as**: 该故障的表征：行车时传动轴先振，振动窜到车身上带动车身一起振并发响；其振动强弱大体随车速等比升降。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e6.  
+- **may_indicate**: 书上将万向节磨损严重列为传动轴振动和噪声的故障原因之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e6.  
+- **may_indicate**: 书上将传动轴弯曲或扭转变形列为传动轴振动和噪声的故障原因之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e6.  
+- **may_indicate**: 书上将传动轴不平衡或连接部件松动列为传动轴振动和噪声的故障原因之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e6.  
+- **may_indicate**: 书上将变速器输出轴花键齿的严重磨损列为传动轴振动和噪声的故障原因之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e6.  
+- **may_indicate**: 书上将中间支承轴承磨损或中间支承松动列为传动轴振动和噪声的故障原因之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e6.  
+- **has_remedy**: 对应原因①的处置：先查万向节磨到什么程度；若磨损厉害，普通十字轴式只换十字轴轴承即可，等速万向节则要整只换新。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e6.  
+- **has_remedy**: 对应原因②的处置：轴的弯扭变形不仅引发振动噪声，高速时甚至会让花键甩出；测直线度误差或径向跳动，一旦越过标准极限就换轴或校直。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p112:e6, book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p113:e1.  
+- **has_remedy**: 对应原因③的处置：前面各项都排除后轴的表现仍不正常，就要给传动轴做动平衡检测，重新把平衡调好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p113:e1.  
+- **has_remedy**: 对应原因④的处置：若振动源自连接部位松动，把安装螺母拧紧即可消除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p113:e1.  
+- **has_remedy**: 对应原因⑤的处置：查看花键齿磨耗程度，过了规定极限就更换相应零件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p113:e1.  
+- **has_remedy**: 对应原因⑥的处置：中间支承的轴承磨了、缓冲橡胶垫坏了就换新；若是安装松了，按书规定力矩重新上紧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p113:e1.  
+- **presents_as**: 该故障的表征：起步的瞬间万向传动装置发出撞击声，滑行阶段同样可能出现异响；书按主要原因与排除方法逐条列出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p113:e2.  
+- **may_indicate**: 书把万向节的磨损或损伤列为起步撞击与滑行异响的主要原因之一，处理办法是更换零件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p113:e2.  
+- **may_indicate**: 书把变速器输出轴花键磨损列为该故障的原因之一，视磨损程度修理或更换相关零件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p113:e2.  
+- **may_indicate**: 书把滑动叉花键的磨损或损伤列为该故障的原因之一，处理办法是更换零件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p113:e2.  
+- **may_indicate**: 书把传动轴连接部位松动列为该故障的原因之一，处理办法是把螺栓紧固好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p113:e2.  
 - **has_property**: 锁柄位于锁定毂的中心位置。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p132:e1.  
 - **used_for**: 转动锁柄可以把锁定毂置于锁定状态，或使其脱离锁定。  
