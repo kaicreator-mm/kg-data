@@ -5525,6 +5525,252 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p167:e3.  
 - **applies_to**: 大、中型货车普遍采用锁销式惯性同步器；书中以东风 EQ1092 汽车五档变速器为例（说明在 pdf 168 起，本页截断）。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p167:e3.  
+- **has_component**: 两个带内锥面的摩擦锥盘靠内花键分别固定在带接合齿圈的两个斜齿轮上，并随齿轮一起转动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p168:e1.  
+- **has_component**: 两个带外锥面的摩擦锥环上，沿圆周均布着三个锁销；三个定位销与接合套装在一起。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p168:e1.  
+- **has_design_characteristic**: 定位销与接合套上相应的孔是滑动配合；定位销中部车出一小段环槽，接合套上钻有斜孔，孔内装的弹簧把钢球顶向定位销中部的环槽，使接合套保持在空档位置，定位销能随接合套一起做轴向移动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p168:e1.  
+- **has_design_characteristic**: 定位销两端伸进两个锥环内侧面的弧线形浅坑里，销与浅坑之间留有周向间隙，因此锥环相对接合套能在一定范围内做周向摆动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p168:e1.  
+- **has_design_characteristic**: 锁销中部环槽的两端与接合套上相应孔的两端切有相同的倒角；只有锁销与孔对中时接合套才能沿锁销轴向移动；锁销两端铆在锥环相应的孔中。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p168:e1.  
+- **has_component**: 两个摩擦锥环连同三个锁销、三个定位销和接合套组成一个整体部件，它套在花键毂的齿圈外。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p168:e1.  
+- **has_process**: 换档时接合套受到拨叉的轴向推力，经钢球和定位销推动摩擦锥环向前移动；由于摩擦锥环与锥盘之间有转速差，接触后产生的摩擦使锥环连同锁销相对接合套转过一定角度，此时锁销和接合套上相应孔的中心线不再重合，锁销中部的倒角顶在接合套孔端的锥面上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p168:e1.  
+- **has_process**: 在同步之前，作用在摩擦面上的摩擦力矩总是大于拨销力矩，接合套因此被锁止而不能前移，这就防止了同步之前接合套与齿圈进入啮合。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p168:e1.  
+- **has_process**: 同步之后摩擦力矩消失，拨销力矩使锁销、摩擦锥盘及相应齿轮相对接合套转过一个角度，锁销与接合套上的相应孔重新对中；接合套克服弹簧张力压下钢球并沿锁销向前移动，换档就此完成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p168:e1.  
+- **has_reference**: 书中说明锁销式惯性同步器的工作原理与锁环式惯性同步器类似，并以东风 EQ1092 汽车五档变速器的四、五档同步器为例（上一页末句的接续）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p168:e1.  
+- **labelled_as**: 图中编号 1 所指的零件是「一轴齿轮」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p168:e2.  
+- **labelled_as**: 图中编号 2 所指的零件是「摩擦锥盘」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p168:e2.  
+- **labelled_as**: 图中编号 3 所指的零件是「摩擦锥环」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p168:e2.  
+- **labelled_as**: 图中编号 4 所指的零件是「定位销」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p168:e2.  
+- **labelled_as**: 图中编号 5 所指的零件是「接合套」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p168:e2.  
+- **labelled_as**: 图中编号 6 所指的零件是「二轴四档齿轮」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p168:e2.  
+- **labelled_as**: 图中编号 7 所指的零件是「二轴」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p168:e2.  
+- **labelled_as**: 图中编号 8 所指的零件是「锁销」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p168:e2.  
+- **labelled_as**: 图中编号 9 所指的零件是「花键毂」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p168:e2.  
+- **labelled_as**: 图中编号 10 所指的零件是「钢球」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p168:e2.  
+- **labelled_as**: 图中编号 11 所指的零件是「弹簧」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p168:e2.  
+- **shown_in_figure**: 图 8-36 除主剖视图外还画出了 A—A 剖面，以及锁销与接合套孔端接触处的受力简图（标出力 N 及其两个分力）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p168:e2.  
+- **has_function**: 操纵机构的功用是：按照汽车的使用条件，保证驾驶人能准确、可靠地让变速器挂入所需的任一档位，并且能随时退回空档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p169:e1.  
+- **has_type**: 按变速操纵杆位置的不同，操纵机构分为直接操纵式和远距离操纵式两类。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p169:e1.  
+- **applies_to**: 直接操纵式的变速器布置在驾驶人座椅附近，变速杆从驾驶室底板伸出，驾驶人可以直接操纵；这种形式多用于发动机前置、后轮驱动的车辆。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p169:e2.  
+- **applies_to**: 解放 CA1092 中型货车的六档变速器操纵机构采用直接操纵式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p169:e2.  
+- **has_design_characteristic**: 四根拨叉轴的两端都支承在变速器盖相应的孔中，可以轴向滑动；所有拨叉和拨块都用弹性销固定在各自的拨叉轴上；三、四档拨叉的上端带有拨块。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p169:e2.  
+- **has_design_characteristic**: 拨叉和几个拨块的顶部都加工有凹槽；变速器在空档时各凹槽在横向平面内对齐，叉形拨杆下端的球头就伸进这些凹槽里。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p169:e2.  
+- **has_process**: 选档时变速杆绕其中部的球形支点横向摆动，下端推动叉形拨杆绕换档轴的轴线摆动，使拨杆下端的球头对准所选档位对应的拨块凹槽；随后变速杆纵向摆动，带动拨叉轴和拨叉向前或向后移动，实现挂档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p169:e2.  
+- **has_process**: 举例：横向摆动变速杆使叉形拨杆下端球头伸进一、二档拨块的凹槽，该拨块连同拨叉轴和一、二档拨叉沿纵向向前移动一定距离即挂入二档，向后移动一段距离则挂入一档；若球头伸进倒档拨块的凹槽并向前移动一段距离，便挂入倒档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p169:e2.  
+- **labelled_as**: 图中编号 1 所指的零件是「互锁销」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p169:e3.  
+- **labelled_as**: 图中编号 2 所指的零件是「自锁钢球」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p169:e3.  
+- **labelled_as**: 图中编号 3 所指的零件是「自锁弹簧」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p169:e3.  
+- **labelled_as**: 图中编号 4 所指的零件是「倒档拨块」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p169:e3.  
+- **labelled_as**: 图中编号 5 所指的零件是「叉形拨杆」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p169:e3.  
+- **labelled_as**: 图中编号 6 所指的零件是「变速杆」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p169:e3.  
+- **labelled_as**: 图中编号 7 所指的零件是「换档轴」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p169:e3.  
+- **labelled_as**: 图中编号 8 所指的零件是「倒档拨叉轴」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p169:e3.  
+- **labelled_as**: 图中编号 9 所指的零件是「一、二档拨叉轴」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p169:e3.  
+- **labelled_as**: 图中编号 10 所指的零件是「三、四档拨叉轴」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p169:e3.  
+- **labelled_as**: 图中编号 11 所指的零件是「五、六档拨叉轴」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p169:e3.  
+- **labelled_as**: 图中编号 12 所指的零件是「倒档拨叉」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p169:e3.  
+- **labelled_as**: 图中编号 13 所指的零件是「一、二档拨叉」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p169:e3.  
+- **labelled_as**: 图中编号 14 所指的零件是「五、六档拨块」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p169:e3.  
+- **labelled_as**: 图中编号 15 所指的零件是「一、二档拨块」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p169:e3.  
+- **labelled_as**: 图中编号 16 所指的零件是「三、四档拨叉」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p169:e3.  
+- **labelled_as**: 图中编号 17 所指的零件是「五、六档拨叉」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p169:e3.  
+- **has_design_characteristic**: 有些汽车上变速器离驾驶人座位较远，需要在变速杆与拨叉之间加装辅助杠杆或一套传动机构，这就构成远距离操纵机构；这种机构多用于发动机前置、前轮驱动的轿车，变速器壳体上另有类似于直接操纵式的内换档机构。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p170:e1.  
+- **labelled_as**: 图中编号 1 所指的零件是「换档杆接合器」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p170:e2.  
+- **labelled_as**: 图中编号 2 所指的零件是「外换档杆」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p170:e2.  
+- **labelled_as**: 图中编号 3 所指的零件是「换档手柄座」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p170:e2.  
+- **labelled_as**: 图中编号 4 所指的零件是「变速杆」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p170:e2.  
+- **labelled_as**: 图中编号 5 所指的零件是「倒档保险挡块」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p170:e2.  
+- **labelled_as**: 图中编号 6 所指的零件是「内换档杆」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p170:e2.  
+- **labelled_as**: 图中编号 7 所指的零件是「支撑杆」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p170:e2.  
+- **labelled_as**: 图中编号 8 所指的零件是「换档标记」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p170:e2.  
+- **shown_in_figure**: 图 8-38 的右上角画出了换档标记，即标有 R 和各数字档位的档位示意。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p170:e2.  
+- **labelled_as**: 图中编号 1 所指的零件是「五、倒档拨叉轴」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p170:e3.  
+- **labelled_as**: 图中编号 2 所指的零件是「三、四档拨叉轴」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p170:e3.  
+- **labelled_as**: 图中编号 3 所指的零件是「定位拨销」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p170:e3.  
+- **labelled_as**: 图中编号 4 所指的零件是「倒档保险挡块」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p170:e3.  
+- **labelled_as**: 图中编号 5 所指的零件是「内换档杆」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p170:e3.  
+- **labelled_as**: 图中编号 6 所指的零件是「定位弹簧」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p170:e3.  
+- **labelled_as**: 图中编号 7 所指的零件是「一、二档拨叉轴」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p170:e3.  
+- **has_design_characteristic**: 有些轿车和轻型货车把变速杆安装在转向柱管上，变速杆与变速器之间同样通过一系列传动件传动，这也属于远距离操纵方式；其优点是变速杆占用驾驶室空间小、乘坐方便。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p170:e4.  
+- **has_function**: 为了让变速器在任何情况下都能准确、安全、可靠地工作，操纵机构一般都带有换档锁装置，它包括自锁装置、互锁装置和倒档锁装置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p170:e4.  
+- **has_function**: 自锁装置用来防止变速器自动脱档或自动挂档，并保证轮齿以全齿宽啮合。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p170:e4.  
+- **has_design_characteristic**: 大多数变速器的自锁装置用自锁钢球对拨叉轴做轴向定位锁止：变速器盖上钻有三个深孔，孔内装有自锁钢球和自锁弹簧，位置正好在拨叉轴的上方；每根拨叉轴对着钢球的表面沿轴向开有三个凹槽，凹槽深度小于钢球半径。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p170:e4.  
+- **has_design_characteristic**: 中间的凹槽对正钢球时是空档位置，前边或后边的凹槽对正钢球时则是某个工作档位；相邻两个凹槽之间的距离，正好能让齿轮要么以全齿长啮合，要么完全脱开啮合。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p170:e4.  
+- **has_process**: 凹槽对正钢球时，钢球在自锁弹簧的压力下嵌入凹槽，拨叉轴的轴向位置即被固定，不会自行挂档或脱档；换档时驾驶人通过变速杆对拨叉轴施加一定的轴向力，克服弹簧压力把钢球从凹槽挤出推回孔中，拨叉轴便滑过钢球做轴向移动，并带动拨叉及相应的接合套或滑动齿轮移动；当拨叉轴移到另一个凹槽对正钢球时，钢球又被压入凹槽，给驾驶人很强的手感，接合套或滑动齿轮即被拨入空档或另一工作档位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p170:e4, book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p171:e1.  
+- **labelled_as**: 图中编号 1 所指的零件是「自锁钢球」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p171:e2.  
+- **labelled_as**: 图中编号 2 所指的零件是「自锁弹簧」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p171:e2.  
+- **labelled_as**: 图中编号 3 所指的零件是「变速器盖」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p171:e2.  
+- **labelled_as**: 图中编号 4 所指的零件是「互锁钢球」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p171:e2.  
+- **labelled_as**: 图中编号 5 所指的零件是「互锁销」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p171:e2.  
+- **labelled_as**: 图中编号 6 所指的零件是「拨叉轴」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p171:e2.  
+- **has_function**: 互锁装置用来防止同时挂上两个档位；它由互锁钢球和互锁销组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p171:e3.  
+- **has_process**: 变速器在空档时，所有拨叉轴侧面的凹槽与互锁钢球、互锁销处在同一条直线上；移动中间的拨叉轴 2 时，轴 2 两侧的内钢球从其侧凹槽中被挤出，两个外钢球则分别嵌入拨叉轴 1 和轴 3 的侧面凹槽，把轴 1 和轴 3 刚性地锁止在空档位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p171:e3.  
+- **has_process**: 若要移动拨叉轴 3，必须先把拨叉轴 2 退回空档；移动轴 3 时钢球从轴 3 的凹槽中被挤出，同时通过互锁销和其他钢球把轴 2 和轴 1 都锁止在空档位置；移动轴 1 时同理，轴 2 和轴 3 被锁止在空档位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p171:e3.  
+- **has_function**: 互锁装置的工作机理：驾驶人用变速杆推动某一根拨叉轴时，其余拨叉轴即被自动锁止，从而防止同时挂上两个档位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p171:e3.  
+- **labelled_as**: 图中编号 1 所指的零件是「拨叉轴」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p171:e4.  
+- **labelled_as**: 图中编号 2 所指的零件是「拨叉轴」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p171:e4.  
+- **labelled_as**: 图中编号 3 所指的零件是「拨叉轴」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p171:e4.  
+- **labelled_as**: 图中编号 4 所指的零件是「互锁钢球」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p171:e4.  
+- **labelled_as**: 图中编号 5 所指的零件是「互锁销」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p171:e4.  
+- **labelled_as**: 图中编号 6 所指的零件是「互锁钢球」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p171:e4.  
+- **shown_in_figure**: 图 8-41 用三幅分图 a、b、c 分别表示拨叉轴 2、拨叉轴 3、拨叉轴 1 移动时互锁装置的状态。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p171:e4.  
+- **applies_to**: 有的三档变速器把自锁和互锁装置合在一起，图中尺寸 a 与 b 相等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p172:e1.  
+- **labelled_as**: 图中编号 1 所指的零件是「锁销」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p172:e2.  
+- **labelled_as**: 图中编号 2 所指的零件是「锁止弹簧」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p172:e2.  
+- **labelled_as**: 图中编号 3 所指的零件是「拨叉轴」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p172:e2.  
+- **has_function**: 倒档锁装置用于防止误挂倒档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p172:e3.  
+- **has_process**: 图中所示是常见的锁销式倒档锁装置：驾驶人想挂倒档时必须用较大的力使变速杆下端压缩弹簧，把锁销推入锁销孔，变速杆下端才能进入倒档拨块的凹槽进行换档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p172:e3.  
+- **has_function**: 倒档锁的作用是让驾驶人必须对变速杆施加更大的力才能挂入倒档，从而起到警示注意的作用，防止误挂倒档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p172:e3.  
+- **labelled_as**: 图中编号 1 所指的零件是「倒档锁销」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p172:e4.  
+- **labelled_as**: 图中编号 2 所指的零件是「倒档锁弹簧」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p172:e4.  
+- **labelled_as**: 图中编号 3 所指的零件是「倒档拨块」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p172:e4.  
+- **labelled_as**: 图中编号 4 所指的零件是「变速杆」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p172:e4.  
+- **has_function**: 多轴驱动的越野汽车上都装有分动器，用来把变速器输出的动力分配到各驱动桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p173:e1.  
+- **has_design_characteristic**: 分动器的基本结构也是一套齿轮传动系统：输入轴直接或经万向传动装置与变速器输出轴相连，输出轴有若干个，分别经万向传动装置与各驱动桥连接；目前绝大多数越野汽车装用两档分动器，使其兼起副变速器的作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p173:e1.  
+- **has_component**: 分动器由齿轮传动机构和操纵机构两部分组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p173:e1.  
+- **has_design_characteristic**: 轻型越野汽车大多采用两输出轴式的分动器，用它分别带动前桥和后桥；这类分动器的齿轮机构分为普通齿轮式与行星齿轮式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p173:e1.  
+- **has_state**: 换档齿毂左移与太阳轮接合时换入高速档（传动比为 1）：动力由输入轴经太阳轮、换档齿毂传到后桥输出轴；此时齿圈固定在分动器壳上，行星轮和行星架空转。这是两轮驱动的高速档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p173:e2.  
+- **has_state**: 接合套右移与齿轮 9 接合、换档齿毂右移与行星架接合时，分动器处于四轮驱动低速档：动力由输入轴经太阳轮、行星轮、行星架、换档齿毂到后桥输出轴，再经花键毂、齿轮、锯齿式链条和另一个齿轮传到前桥输出轴；后桥的动力传递路线与两轮驱动相同，后桥输出轴与前桥输出轴转速相同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p173:e2.  
+- **labelled_as**: 图中编号 1 所指的零件是「输入轴」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p173:e3.  
+- **labelled_as**: 图中编号 2 所指的零件是「分动器壳」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p173:e3.  
+- **labelled_as**: 图中编号 3 所指的零件是「行星轮」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p173:e3.  
+- **labelled_as**: 图中编号 4 所指的零件是「齿圈」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p173:e3.  
+- **labelled_as**: 图中编号 5 所指的零件是「行星架」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p173:e3.  
+- **labelled_as**: 图中编号 6 所指的零件是「太阳轮」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p173:e3.  
+- **labelled_as**: 图中编号 7 所指的零件是「换档齿毂」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p173:e3.  
+- **labelled_as**: 图中编号 8 所指的零件是「接合套」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p173:e3.  
+- **labelled_as**: 图中编号 9 所指的零件是「齿轮」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p173:e3.  
+- **labelled_as**: 图中编号 10 所指的零件是「后桥输出轴」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p173:e3.  
+- **labelled_as**: 图中编号 11 所指的零件是「转子式油泵」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p173:e3.  
+- **labelled_as**: 图中编号 12 所指的零件是「里程表驱动齿轮」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p173:e3.  
+- **labelled_as**: 图中编号 13 所指的零件是「油封」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p173:e3.  
+- **labelled_as**: 图中编号 14 所指的零件是「齿轮」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p173:e3.  
+- **labelled_as**: 图中编号 15 所指的零件是「前桥输出轴」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p173:e3.  
+- **labelled_as**: 图中编号 16 所指的零件是「锯齿式链条」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p173:e3.  
+- **labelled_as**: 图中编号 17 所指的零件是「花键毂」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p173:e3.  
+- **has_component**: 分动器的操纵机构包含操纵杆、传动杆、摇臂以及轴等零件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p173:e4.  
+- **has_constraint**: 操纵分动器时若换入低速档，输出转矩较大；为避免后桥超载，前桥需要参加驱动以分担一部分载荷。因此操纵机构必须保证：接上前桥之前不得挂上低速档，低速档退出之前不得摘下前桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p173:e4.  
 - **defined_as**: 二冲程汽油机的换气过程指：燃烧后的废气先靠自身压力从排气孔排出，随后换气孔开启，曲轴箱内已预压的混合气进入气缸并把残余废气扫出；该过程一直持续到下一行程活塞再次上行、重新关闭换气孔和排气孔时才结束。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e1.  
 - **has_property**: 二冲程汽油机两个行程的分工：第一行程中活塞上方进行换气和压缩、活塞下方进行进气；第二行程中活塞上方进行作功和换气、活塞下方预压混合气；换气过程跨越两个行程。  
