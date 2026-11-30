@@ -1,0 +1,786 @@
+{
+ "book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+ "chapter_id": "c07a",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1301",
+   "label": "09G阀体",
+   "kind": "Component",
+   "applicability": "大众09G自动变速器"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1302",
+   "label": "真空测试台",
+   "kind": "Tool",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1303",
+   "label": "真空测试法",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1308",
+   "label": "TCC阀（小阀板）",
+   "kind": "Component",
+   "applicability": "大众09G自动变速器"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1309",
+   "label": "电磁阀调压阀（下阀板）",
+   "kind": "Component",
+   "applicability": "大众09G自动变速器"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1310",
+   "label": "K2离合器控制阀",
+   "kind": "Component",
+   "applicability": "大众09G自动变速器"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1311",
+   "label": "K3离合器控制阀",
+   "kind": "Component",
+   "applicability": "大众09G自动变速器"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1312",
+   "label": "B1离合器控制阀",
+   "kind": "Component",
+   "applicability": "大众09G自动变速器"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1313",
+   "label": "带阀套的电磁阀调压阀改良修复件",
+   "kind": "Component",
+   "applicability": "大众09G自动变速器"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1314",
+   "label": "阀孔铰孔专用工具",
+   "kind": "Tool",
+   "applicability": "大众09G自动变速器"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1315",
+   "label": "2号阀板固定夹具",
+   "kind": "Tool",
+   "applicability": "大众09G自动变速器"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1316",
+   "label": "阀孔磨损",
+   "kind": "Concept",
+   "applicability": "大众09G自动变速器"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1317",
+   "label": "降档打滑或降档冲击",
+   "kind": "Symptom",
+   "applicability": "大众09G自动变速器"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1318",
+   "label": "4、5、6档稳速行驶时打滑",
+   "kind": "Symptom",
+   "applicability": "大众09G自动变速器"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1319",
+   "label": "故障码P0734、P0735、P0729",
+   "kind": "FaultCode",
+   "applicability": "大众09G自动变速器"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1320",
+   "label": "电磁阀调压阀（2号上阀板）",
+   "kind": "Component",
+   "applicability": "大众09G自动变速器"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1321",
+   "label": "电磁阀调压阀阀孔磨损修复方法",
+   "kind": "Method",
+   "applicability": "大众09G自动变速器"
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c07a:0001",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1302",
+   "predicate": "has_requirement",
+   "object_id": null,
+   "value": "测试台必须保持干燥，不应到处是ATF",
+   "statement": "对09G阀体做真空测试时，真空测试台必须始终保持干燥，不能容忍台面上到处都是ATF的常见状态。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p113:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "前",
+    "提",
+    "是",
+    "阀",
+    "体",
+    "已",
+    "经",
+    "过",
+    "清",
+    "洗",
+    "和",
+    "吹",
+    "干",
+    "（",
+    "该",
+    "前",
+    "提",
+    "见",
+    "上",
+    "一",
+    "章",
+    "p",
+    "d",
+    "f",
+    "1",
+    "1",
+    "2",
+    "末",
+    "段",
+    "，",
+    "本",
+    "句",
+    "跨",
+    "页",
+    "接",
+    "续",
+    "）",
+    "适用对象: 大众09G自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c07a:0002",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1303",
+   "predicate": "supports",
+   "object_id": null,
+   "value": "反复测试并记录数据可归纳油路磨损规律，进而制定阀体维修菜单",
+   "statement": "图7-1至图7-3给出了09G四块阀板的真空测试位置；每次对09G阀体做真空测试时都把测量数据记录下来，积累一段时间后便能归纳出大致的油路磨损规律，据此可以设计一份09G阀体维修菜单，其中规定为了达到较长保质期而必须修复和使用改良件的位置。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p113:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 大众09G自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c07a:0003",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1301",
+   "predicate": "has_early_failure_point",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1308",
+   "value": null,
+   "statement": "位于小阀板上的TCC阀是09G阀体中最先出现问题（最早失效）的位置之一。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p114:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 大众09G自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c07a:0004",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1301",
+   "predicate": "has_early_failure_point",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1309",
+   "value": null,
+   "statement": "位于下阀板上的电磁阀调压阀是09G阀体中最先出现问题（最早失效）的位置之一。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p114:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 大众09G自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c07a:0005",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1301",
+   "predicate": "has_early_failure_point",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1310",
+   "value": null,
+   "statement": "位于下阀板上的K2离合器控制阀是09G阀体中最先出现问题（最早失效）的位置之一。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p114:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 大众09G自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c07a:0006",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1301",
+   "predicate": "has_early_failure_point",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1311",
+   "value": null,
+   "statement": "位于下阀板上的K3离合器控制阀是09G阀体中最先出现问题（最早失效）的位置之一。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p114:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 大众09G自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c07a:0007",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1301",
+   "predicate": "has_early_failure_point",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1312",
+   "value": null,
+   "statement": "位于下阀板上的B1离合器控制阀是09G阀体中最先出现问题（最早失效）的位置之一。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p114:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 大众09G自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c07a:0008",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1301",
+   "predicate": "maintenance_requirement",
+   "object_id": null,
+   "value": "最早失效位置必须保持良好状态或使用改良件",
+   "statement": "若要求09G阀体达到两三年的使用寿命，上述最早失效的位置（小阀板TCC阀、下阀板电磁阀调压阀、K2/K3/B1离合器控制阀）必须维持在良好状态，或者改用改良件来延长其使用寿命。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p114:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "以",
+    "保",
+    "证",
+    "两",
+    "三",
+    "年",
+    "使",
+    "用",
+    "寿",
+    "命",
+    "为",
+    "目",
+    "标",
+    "适用对象: 大众09G自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c07a:0009",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1316",
+   "predicate": "caused_by",
+   "object_id": null,
+   "value": "阀工作频繁；阀的设计本身容易磨损阀孔",
+   "statement": "上述位置之所以最先失效，一方面是因为这些阀动作频繁，另一方面是因为这些阀的结构设计本身就容易造成阀孔磨损。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p114:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 大众09G自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c07a:0010",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1309",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "对电磁阀的供油进行限压",
+   "statement": "下阀板上的电磁阀调压阀是该阀板上最早失效的部位，其作用是限制电磁阀的供油压力。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 大众09G自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c07a:0011",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1301",
+   "predicate": "equipped_with",
+   "object_id": null,
+   "value": "两个电磁阀调压阀（下阀板、2号上阀板各一）",
+   "statement": "09G阀体上总共装有两个电磁阀调压阀，一个在下阀板上，另一个在2号上阀板上，两者结构相同。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 大众09G自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c07a:0012",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1309",
+   "predicate": "limits_supply_for",
+   "object_id": null,
+   "value": "K2、B1、K3、N88、N89电磁阀",
+   "statement": "下阀板上的电磁阀调压阀负责为K2、B1、K3、N88、N89这些电磁阀限制供油压力，使它们能够正常工作。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 大众09G自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c07a:0013",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1320",
+   "predicate": "limits_supply_for",
+   "object_id": null,
+   "value": "K1电磁阀、TCC电磁阀、主油压电磁阀",
+   "statement": "2号上阀板上的另一个相同电磁阀调压阀，则为K1电磁阀、TCC电磁阀以及主油压电磁阀的供油限制压力。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 大众09G自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c07a:0014",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1309",
+   "predicate": "has_failure_pattern",
+   "object_id": null,
+   "value": "两处均为常见失效点，下阀板的失效更早、更频繁",
+   "statement": "两个电磁阀调压阀所在位置都属于常见失效点，其中下阀板上的电磁阀调压阀失效出现得更早、频次更高。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 大众09G自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c07a:0015",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1309",
+   "predicate": "has_failure_mode",
+   "object_id": null,
+   "value": "阀孔磨损导致电磁阀供油过高或过低",
+   "statement": "电磁阀调压阀的失效形式取决于阀孔被磨损的具体情况，表现为电磁阀供油压力过高或过低。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 大众09G自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c07a:0016",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1309",
+   "predicate": "may_cause",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1319",
+   "value": null,
+   "statement": "电磁阀调压阀失效可能引发的故障现象之一是出现故障码P0734、P0735、P0729。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 大众09G自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c07a:0017",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1309",
+   "predicate": "may_cause",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1317",
+   "value": null,
+   "statement": "电磁阀调压阀失效可能引发的故障现象之一是降档时打滑或降档冲击。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 大众09G自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c07a:0018",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1309",
+   "predicate": "may_cause",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1318",
+   "value": null,
+   "statement": "电磁阀调压阀失效可能引发的故障现象之一是在4、5、6档稳速行驶状态下出现打滑。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 大众09G自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c07a:0019",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1309",
+   "predicate": "has_test_limit",
+   "object_id": null,
+   "value": "真空测试时真空压力必须保持在18inHg以上",
+   "statement": "图7-8给出了两个电磁阀调压阀的真空测试位置；测试时真空压力必须不低于18inHg，一旦低于18inHg，滑阀控制就可能出现问题。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "真",
+    "空",
+    "测",
+    "试",
+    "；",
+    "测",
+    "试",
+    "位",
+    "置",
+    "见",
+    "图",
+    "7",
+    "-",
+    "8",
+    "（",
+    "该",
+    "图",
+    "仅",
+    "按",
+    "图",
+    "题",
+    "登",
+    "记",
+    "，",
+    "未",
+    "读",
+    "图",
+    "）",
+    "适用对象: 大众09G自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c07a:0020",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1313",
+   "predicate": "improves",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1309",
+   "value": null,
+   "statement": "原厂配件不带阀套，因此阀孔会出现磨损；改用图7-9所示带特殊阀套设计的改良电磁阀调压阀后，可大幅延长该部位的使用寿命，使其在阀体报废前不再发生磨损。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 大众09G自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c07a:0021",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1321",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "先用专用工具对阀孔铰孔，再装入带阀套的电磁阀调压阀",
+   "statement": "修复电磁阀调压阀阀孔磨损的步骤是：先用图7-9所示的专用工具对阀孔进行铰孔，然后再装入带阀套的电磁阀调压阀。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "阀",
+    "孔",
+    "已",
+    "出",
+    "现",
+    "磨",
+    "损",
+    "、",
+    "需",
+    "要",
+    "修",
+    "复",
+    "时",
+    "适用对象: 大众09G自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c07a:0022",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1315",
+   "predicate": "used_for",
+   "object_id": null,
+   "value": "铰孔时固定2号上阀板",
+   "statement": "2号上阀板因体积较小，铰孔时无法直接用普通钳子夹持固定，需要改用图7-9所示的2号阀板固定夹具来固定。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "对",
+    "2",
+    "号",
+    "上",
+    "阀",
+    "板",
+    "铰",
+    "孔",
+    "时",
+    "适用对象: 大众09G自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": "夹具完整零件号在本页末尾被截断，仅见前缀F-15741-，完整编号续于pdf119，本范围未读取"
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c07a:0023",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1321",
+   "predicate": "uses_tool",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1314",
+   "value": null,
+   "statement": "电磁阀调压阀阀孔磨损修复需要使用图7-9所示的专用工具进行铰孔。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 大众09G自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0134",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1301",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1308",
+   "predicate": "has_early_failure_point",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c07a:0003"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0135",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1301",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1309",
+   "predicate": "has_early_failure_point",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c07a:0004"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0136",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1301",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1310",
+   "predicate": "has_early_failure_point",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c07a:0005"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0137",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1301",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1311",
+   "predicate": "has_early_failure_point",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c07a:0006"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0138",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1301",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1312",
+   "predicate": "has_early_failure_point",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c07a:0007"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0139",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1309",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1319",
+   "predicate": "may_cause",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c07a:0016"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0140",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1309",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1317",
+   "predicate": "may_cause",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c07a:0017"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0141",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1309",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1318",
+   "predicate": "may_cause",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c07a:0018"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0142",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1313",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1309",
+   "predicate": "improves",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c07a:0020"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0143",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1321",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1314",
+   "predicate": "uses_tool",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c07a:0023"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p113:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 113,
+   "printed_page_label": "105",
+   "section_id": "c07a",
+   "asset_id": "c07a-113-1",
+   "locator": "MD page:113 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持\"真空测试台必须保持干燥、不应到处是ATF\"这一要求（跨页句子的后半部分，前提在pdf112）",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p113:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 113,
+   "printed_page_label": "105",
+   "section_id": "c07a",
+   "asset_id": "c07a-113-1",
+   "locator": "MD page:113 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持\"图7-1至图7-3给出四块阀板真空测试位置；测试数据长期积累可归纳磨损规律并制定维修菜单\"",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p114:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 114,
+   "printed_page_label": "106",
+   "section_id": "c07a",
+   "asset_id": "c07a-114-1",
+   "locator": "MD page:114 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持\"TCC阀、电磁阀调压阀、K2/K3/B1离合器控制阀为最早失效点；须保持状态或用改良件；原因为动作频繁与设计易磨阀孔\"",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 118,
+   "printed_page_label": "110",
+   "section_id": "c07a",
+   "asset_id": "c07a-118-1",
+   "locator": "MD page:118 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持\"电磁阀调压阀功能为限压；09G共设两个；下阀板者限压K2/B1/K3/N88/N89，2号上阀板者限压K1/TCC/主油压电磁阀；下阀板者失效更早更频繁\"",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 118,
+   "printed_page_label": "110",
+   "section_id": "c07a",
+   "asset_id": "c07a-118-1",
+   "locator": "MD page:118 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持\"失效形式为阀孔磨损致供油过高或过低；故障现象含P0734/P0735/P0729、降档打滑或冲击、456档稳速打滑；真空测试阈值18inHg；带阀套改良件与铰孔修复流程；2号阀板需专用夹具\"",
+   "reader_model": "kimi-executor"
+  }
+ ],
+ "open_questions": [
+  "小节「二、电磁阀调压阀的检测与修复」在pdf118页末截断：2号阀板固定夹具的完整零件号仅见前缀F-15741-，定位板固定方式、阀体万用夹具VB-FIX等后续内容在pdf119，需下一章接续。",
+  "图7-1至图7-9仅按图题登记；reader无图像输入，图中真空测试点位置、分解图零件编号与名称均未读取，需后续用图像能力补抽。"
+ ]
+}

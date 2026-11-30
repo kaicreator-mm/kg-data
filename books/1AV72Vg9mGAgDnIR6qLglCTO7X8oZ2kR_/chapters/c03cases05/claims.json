@@ -1,0 +1,1621 @@
+{
+ "book_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_",
+ "chapter_id": "c03cases05",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1301",
+   "label": "MAF/IAT传感器",
+   "kind": "Sensor",
+   "applicability": ""
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1305",
+   "label": "案例1：MAF/IAT传感器故障导致加速迟钝（延续上一章）",
+   "kind": "Case",
+   "applicability": ""
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1306",
+   "label": "加速迟钝（案例1故障现象）",
+   "kind": "Symptom",
+   "applicability": ""
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1309",
+   "label": "案例2：VTEC系统油压不足导致动力不足",
+   "kind": "Case",
+   "applicability": "2007年款广州本田雅阁2.4L轿车（K24A4发动机）"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1310",
+   "label": "加速缓慢、动力不足（案例2故障现象）",
+   "kind": "Symptom",
+   "applicability": ""
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1313",
+   "label": "案例3：发电机干扰CKP信号导致加速迟缓且故障灯亮",
+   "kind": "Case",
+   "applicability": "2008年款广州本田雅阁2.0L轿车（R20A3发动机）"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1314",
+   "label": "加速迟缓且故障灯亮（案例3故障现象）",
+   "kind": "Symptom",
+   "applicability": ""
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1315",
+   "label": "故障码P0335（曲轴位置传感器无信号）",
+   "kind": "FaultCode",
+   "applicability": ""
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1316",
+   "label": "案例4：燃油泵压力调节阀泄压导致加速无力",
+   "kind": "Case",
+   "applicability": "2007年款广州本田雅阁轿车（K20A7发动机）"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1317",
+   "label": "加速反应迟钝、热起动困难（案例4故障现象）",
+   "kind": "Symptom",
+   "applicability": ""
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1320",
+   "label": "案例5：地板垫过厚导致高速动力不足",
+   "kind": "Case",
+   "applicability": "2007年款广州本田雅阁2.4L轿车"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1321",
+   "label": "高速动力不足、最高车速受限（案例5故障现象）",
+   "kind": "Symptom",
+   "applicability": ""
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1324",
+   "label": "案例6：三元催化转化器堵塞导致发动机动力不足",
+   "kind": "Case",
+   "applicability": "2013年款广州本田雅阁2.4L轿车"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1325",
+   "label": "最高车速偏低且油耗大（案例6故障现象）",
+   "kind": "Symptom",
+   "applicability": ""
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1327",
+   "label": "CLV（计算的负荷值）",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1329",
+   "label": "案例7：节气门位置传感器故障导致起步加速困难",
+   "kind": "Case",
+   "applicability": "2014年款广州本田雅阁2.4L轿车"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1330",
+   "label": "起步加速困难且故障灯亮（案例7故障现象）",
+   "kind": "Symptom",
+   "applicability": ""
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1333",
+   "label": "故障码P0123（TP传感器(A)电压过高）",
+   "kind": "FaultCode",
+   "applicability": ""
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1334",
+   "label": "燃油喷射系统",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1335",
+   "label": "发动机混合气过稀诊断流程（图3-26）",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1336",
+   "label": "发动机混合气过浓诊断流程（图3-27）",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1337",
+   "label": "案例8：燃油喷射系统故障实例1（热车转速受限）",
+   "kind": "Case",
+   "applicability": "2008年款广州本田雅阁2.0L轿车"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1338",
+   "label": "热车后转速与最高车速受限（案例8故障现象）",
+   "kind": "Symptom",
+   "applicability": ""
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0001",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1305",
+   "predicate": "has_symptom",
+   "object_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1306",
+   "value": null,
+   "statement": "案例1（承接上一章第五节）的故障现象为发动机加速迟钝，本页范围给出其后续诊断步骤。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "该案例的车型年款与故障现象描述在上一章（pdf 79），本页范围未重复给出"
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0002",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1305",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "步骤3：更换火花塞，抽净原汽油并改加97号汽油后路试，故障依旧没有好转",
+   "statement": "案例1步骤3：换上新火花塞，把油箱内原有汽油彻底抽净后改加97号汽油，再次路试时故障仍然存在、没有好转。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0003",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1305",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "步骤4：检查燃油压力，显示正常",
+   "statement": "案例1步骤4：检查燃油压力，结果显示正常。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0004",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1305",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "步骤5：HDS读取数据流发现MAF传感器电路电压过低，决定对MAF传感器及相关线路检查",
+   "statement": "案例1步骤5：用HDS读取数据流时发现MAF传感器电路电压过低，于是决定对MAF传感器及其相关线路进行检查。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0005",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1305",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "步骤6-8：断开MAF/IAT传感器5针插接器，点火开关置ON，测5号端子与车身搭铁间电压为蓄电池电压12.5V，属正常",
+   "statement": "案例1步骤6至8：断开MAF/IAT传感器5针插接器插头，将点火开关转至ON位置，按图3-19测量该插接器5号端子与车身搭铁之间的电压，实测为蓄电池电压（12.5V），属于正常状态。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "点",
+    "火",
+    "开",
+    "关",
+    "O",
+    "N",
+    "、",
+    "插",
+    "接",
+    "器",
+    "断",
+    "开",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "图3-19的线路图内容未读取（reader无图像输入）"
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0006",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1305",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "步骤9-10：点火开关置LOCK(0)，测3号端子与车身搭铁间电阻约200kΩ，在正常技术范围内",
+   "statement": "案例1步骤9至10：将点火开关置于LOCK（0）挡，随后测量MAF/IAT传感器5针插接器上3号端子对车身搭铁的电阻，读数约200kΩ，落在正常技术范围内。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "点",
+    "火",
+    "开",
+    "关",
+    "L",
+    "O",
+    "C",
+    "K",
+    "（",
+    "0",
+    "）",
+    "位",
+    "置",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0007",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1305",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "步骤11：替换MAF/IAT传感器并用HDS重设ECM/PCM、执行怠速学习程序，重读故障码无显示",
+   "statement": "案例1步骤11：将MAF/IAT传感器替换后，用HDS重新设定ECM/PCM并执行其怠速学习程序，再次读取故障码时没有显示。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0008",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1305",
+   "predicate": "has_outcome",
+   "object_id": null,
+   "value": "步骤12：更换MAF/IAT传感器，故障排除",
+   "statement": "案例1步骤12：更换MAF/IAT传感器后，故障排除。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0009",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1305",
+   "predicate": "has_note",
+   "object_id": null,
+   "value": "维修小结：用HDS记录技术状况良好车辆的数据流、熟悉正常车辆主要参数，有助于提高维修效率",
+   "statement": "案例1维修小结：平时借助HDS留存车况良好车辆的数据流，掌握正常车辆主要参数的参考水平，对提高维修效率很有帮助。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0010",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1301",
+   "predicate": "has_finding",
+   "object_id": null,
+   "value": "书中判定案例1的故障原因为MAF/IAT传感器本体故障",
+   "statement": "书中通过替换验证判定案例1的故障原因是MAF/IAT传感器本身损坏（线路测量均正常，更换传感器后故障排除）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0011",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1309",
+   "predicate": "has_symptom",
+   "object_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1310",
+   "value": null,
+   "statement": "案例2故障现象：一辆2007年款广州本田雅阁2.4L轿车（配K24A4发动机）行驶2.5万km后出现发动机加速缓慢、动力不足。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0012",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1309",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "步骤1-2：PGM-FI与A/T系统检测无故障码；D位和R位失速均为2500r/min，正常",
+   "statement": "案例2步骤1至2：先用检测仪检测PGM-FI系统和A/T系统，没有故障码；D位与R位的失速转速都是2500r/min，属正常。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0013",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1309",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "步骤3-4：时滞试验D位1.1s、R位1.2s，各档位反应正常；发动机与自动变速器基础检查结果正常",
+   "statement": "案例2步骤3至4：时滞试验结果为D位1.1s、R位1.2s，各档位反应都正常；对发动机及自动变速器的基础检查也未发现异常。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0014",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1309",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "步骤5：动态数据流中进气压力、节气门位置、点火正时、喷油时间、VTEC电磁阀等与动力相关数据均正常",
+   "statement": "案例2步骤5：用检测仪读取PGM-FI系统的动态数据流，进气压力传感器、节气门位置传感器等信号正常，点火正时、喷油时间以及VTEC电磁阀等动力相关数据也都没有异常。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0015",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1309",
+   "predicate": "has_finding",
+   "object_id": null,
+   "value": "步骤6：路试发现故障在2300~2600r/min时最明显，只能加大节气门开度提速；该区间正是VTEC开始工作，判断动力下降与VTEC系统有关",
+   "statement": "案例2步骤6：路试发现故障在发动机转速2300～2600r/min时表现最明显，只能靠加大节气门开度来提速；由于该转速区间正是VTEC系统开始工作的时候，书中断定动力下降与VTEC系统有关。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e2",
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "路",
+    "试",
+    "，",
+    "发",
+    "动",
+    "机",
+    "转",
+    "速",
+    "2",
+    "3",
+    "0",
+    "0",
+    "～",
+    "2",
+    "6",
+    "0",
+    "0",
+    "r",
+    "/",
+    "m",
+    "i",
+    "n",
+    "适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0016",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1309",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "断开原VTEC电磁阀导线插头改接新电磁阀并加接地线、胶布固定防短路，人为使VTEC系统失效",
+   "statement": "案例2中为人为失效VTEC系统，将原VTEC电磁阀的导线插头断开并与新电磁阀相连，另给新电磁阀接一条地线并用电工胶布临时固定以防短路；原车电磁阀不动，仅把导线改接到新电磁阀上。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0017",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1309",
+   "predicate": "has_finding",
+   "object_id": null,
+   "value": "VTEC系统人为失效前后行驶表现差别不大，同样加速缓慢、动力不足，由此肯定VTEC系统有故障",
+   "statement": "案例2步骤7：试车对比表明，VTEC系统被人为失效之前与之后，车辆行驶表现差别很小，仍然感到加速缓慢、动力不足，因此书中肯定VTEC系统存在故障。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0018",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1309",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "步骤8：3000r/min接通电磁阀测VTEC工作油压2.0kgf/cm²（标准大于2.5），不正常；机油压力3.5kgf/cm²正常",
+   "statement": "案例2步骤8：测量系统油压，在转速3000r/min时接通电磁阀，测得VTEC工作油压为2.0kgf/cm²，不正常（标准油压应大于2.5kgf/cm²）；而发动机机油压力为3.5kgf/cm²，属正常。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "发",
+    "动",
+    "机",
+    "转",
+    "速",
+    "3",
+    "0",
+    "0",
+    "0",
+    "r",
+    "/",
+    "m",
+    "i",
+    "n",
+    "、",
+    "电",
+    "磁",
+    "阀",
+    "接",
+    "通",
+    "适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0019",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1309",
+   "predicate": "has_finding",
+   "object_id": null,
+   "value": "步骤9：拆检发现VTEC电磁阀滤清器严重堵塞；电磁阀电阻14.8Ω，通电试验工作正常",
+   "statement": "案例2步骤9：将电磁阀总成拆下检查，看到VTEC电磁阀的滤清器已严重堵塞；测得电磁阀电阻为14.8Ω，通电试验其工作正常。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0020",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1309",
+   "predicate": "has_outcome",
+   "object_id": null,
+   "value": "步骤10：清洗电磁阀滤清器并复装后，VTEC系统油压恢复为2.6kgf/cm²，工作正常，故障彻底排除",
+   "statement": "案例2步骤10：清洗电磁阀的滤清器并将电磁阀重新装好，起动发动机重测VTEC系统油压为2.6kgf/cm²，系统工作正常，故障彻底排除。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0021",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1309",
+   "predicate": "has_note",
+   "object_id": null,
+   "value": "维修小结：加速缓慢、动力不足是电控发动机常见综合性故障；查VTEC机型须考虑VTEC对加速性能的影响，无故障码时VTEC故障易被忽略",
+   "statement": "案例2维修小结：加速缓慢、动力不足在电控发动机中属于常见且综合性的故障；排除带VTEC系统的机型时，除其他相关系统外还必须考虑VTEC系统对加速性能的影响，尤其在专用检测仪读不出故障码时，VTEC系统的故障往往被忽略，会增加维修难度。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 配置VTEC系统的电控发动机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0022",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1313",
+   "predicate": "has_symptom",
+   "object_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1314",
+   "value": null,
+   "statement": "案例3故障现象：一辆2008年款广州本田雅阁2.0L轿车（配R20A3发动机），行驶时踩下加速踏板感觉加速迟缓，同时发动机故障灯点亮。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0023",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1313",
+   "predicate": "has_finding",
+   "object_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1315",
+   "value": null,
+   "statement": "案例3步骤1：用HDS检测发动机电控系统，显示故障码P0335（曲轴位置CKP传感器无信号），但检查发现该传感器本身没有问题。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0024",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1313",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "步骤2：断开CKP传感器3芯插头、开点火开关，测1号端子对搭铁12V、1-2号端子间12V、3号端子对搭铁5V，说明线束无异常",
+   "statement": "案例3步骤2：断开曲轴位置（CKP）传感器3芯插头并打开点火开关，测得1号端子与车身搭铁之间电压12V、1号与2号端子之间电压12V、3号端子与车身搭铁之间电压5V，这表明传感器到发动机ECM/PCM的连接线束没有异常。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "点",
+    "火",
+    "开",
+    "关",
+    "打",
+    "开",
+    "、",
+    "传",
+    "感",
+    "器",
+    "3",
+    "芯",
+    "插",
+    "头",
+    "断",
+    "开",
+    "适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0025",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1313",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "步骤3：复查线路、线束和传感器后更换ECM/PCM，试车故障仍未排除",
+   "statement": "案例3步骤3：重新检查线路、线束和传感器之后决定更换ECM/PCM，但更换后试车发现故障仍然没有排除。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0026",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1313",
+   "predicate": "has_finding",
+   "object_id": null,
+   "value": "步骤4：示波器显示怠速时CKP信号正常，1500~2000r/min时波形混乱，判断可能是外部信号干扰，怀疑发电机",
+   "statement": "案例3步骤4：用示波器查看电脑CKP信号，怠速时正常，而当转速升至1500～2000r/min区间时波形变得混乱；书中由此判断故障原因可能是外部信号干扰，并因问题出现在2000r/min左右而怀疑是发电机干扰。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "发",
+    "动",
+    "机",
+    "转",
+    "速",
+    "1",
+    "5",
+    "0",
+    "0",
+    "～",
+    "2",
+    "0",
+    "0",
+    "0",
+    "r",
+    "/",
+    "m",
+    "i",
+    "n",
+    "适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0027",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1313",
+   "predicate": "has_outcome",
+   "object_id": null,
+   "value": "步骤5：更换发电机总成后故障排除",
+   "statement": "案例3步骤5：更换发电机总成后，故障排除。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0028",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1313",
+   "predicate": "has_note",
+   "object_id": null,
+   "value": "维修小结：发电机损坏使其输出电压信号不稳定，该信号干扰CKP传感器，引起电脑判断错误",
+   "statement": "案例3维修小结：由于发电机损坏，其输出的电压信号不稳定，该信号对CKP传感器形成干扰，从而引起电脑的判断错误。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0029",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1316",
+   "predicate": "has_symptom",
+   "object_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1317",
+   "value": null,
+   "statement": "案例4故障现象：一辆2007年款广州本田雅阁轿车（配K20A7发动机）行驶8.1万km，加速反应迟钝且中速加速时特别明显；匀速行驶未见异常；熄火5min后重新起动比较困难。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2007年款广州本田雅阁轿车（K20A7发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0030",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1316",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "步骤1-2：HDS查看PGM-FI系统无DTC；设定行车记录仪记录车辆数据",
+   "statement": "案例4步骤1至2：用HDS连接车辆查看PGM-FI系统，无故障码；随后设定行车记录仪记录车辆数据。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2007年款广州本田雅阁轿车（K20A7发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0031",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1316",
+   "predicate": "has_finding",
+   "object_id": null,
+   "value": "步骤3：空燃比传感器与后氧传感器均显示混合气过稀，ST数值长时间达1.47，书中认定混合气过稀是加速无力的最终原因",
+   "statement": "案例4步骤3：读取数据发现空燃比传感器显示混合气过稀，后氧传感器也显示混合气过稀，且ST数值长时间达到1.47；书中认定混合气过稀是导致该车加速无力的最终原因。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2007年款广州本田雅阁轿车（K20A7发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0032",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1316",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "步骤4：结合车主反映冷车起动较困难，初步判定为燃油系统压力过低",
+   "statement": "案例4步骤4：车主还反映车辆冷车起动比较困难，书中据此初步判定故障为燃油系统压力过低所致。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2007年款广州本田雅阁轿车（K20A7发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0033",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1316",
+   "predicate": "has_finding",
+   "object_id": null,
+   "value": "步骤5：燃油压力不足且管路无泄漏；拆下燃油泵发现压力调节阀装配不到位、卡口松脱导致泄压",
+   "statement": "案例4步骤5：测量发现燃油系统压力不足，检查燃油管路并无泄漏，怀疑可能是燃油泵故障；拆下燃油泵后发现其压力调节阀装配不到位、卡口松脱，从而导致泄压。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2007年款广州本田雅阁轿车（K20A7发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0034",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1316",
+   "predicate": "has_outcome",
+   "object_id": null,
+   "value": "步骤6：更换压力调节阀并重新组装燃油泵后故障排除",
+   "statement": "案例4步骤6：更换压力调节阀、重新组装燃油泵之后，故障排除。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2007年款广州本田雅阁轿车（K20A7发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0035",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1316",
+   "predicate": "has_note",
+   "object_id": null,
+   "value": "维修小结：合理利用HDS相关数据可缩小故障排查范围、提高故障判定准确度，达到最快的工作效率",
+   "statement": "案例4维修小结：合理利用HDS的相关数据，可以缩小故障排查范围、提高故障判定的准确度，从而达到最快的工作效率。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0036",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1320",
+   "predicate": "has_symptom",
+   "object_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1321",
+   "value": null,
+   "statement": "案例5故障现象：一辆2007年款广州本田雅阁2.4L轿车行驶10万km，车主反映该车高速行驶时动力不足（开启空调后尤为突出），最高车速被限制在135km/h。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2007年款广州本田雅阁2.4L轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0037",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1320",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "步骤1：试车并用HDS记录发动机与自动变速器数据，加速踏板踩到底后车速最高仍为135km/h，与车主反映一致",
+   "statement": "案例5步骤1：对车辆试车并用HDS记录发动机、自动变速器数据，加速踏板踩到底后车速确实如车主所说最高只能达到135km/h。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2007年款广州本田雅阁2.4L轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0038",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1320",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "步骤2-3：空气滤清器、火花塞状态无异常；各缸气缸压力均在11kgf/cm²以上（极限值9.5kgf/cm²），缸压正常",
+   "statement": "案例5步骤2至3：检查空气滤清器和火花塞状态均未发现异常；检测气缸压力，各缸都在11kgf/cm²以上，高于9.5kgf/cm²的极限值，缸压正常。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2007年款广州本田雅阁2.4L轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0039",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1320",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "步骤4-5：行驶时进气、燃油供给、排气、VTEC等系统及变速器各换档点数据均无异常；失速测试各档位约2000r/min，基本符合维修参数要求",
+   "statement": "案例5步骤4至5：分析行驶时发动机数据，进气、燃油供给、排气、VTEC等系统未见异常，变速器各换档点也正常；失速测试得到各档位失速转速约2000r/min，大体符合维修参数要求。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2007年款广州本田雅阁2.4L轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0040",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1320",
+   "predicate": "has_finding",
+   "object_id": null,
+   "value": "步骤6：加速踏板踩到底时TP传感器与APP传感器A数值均偏小，APP传感器A最高2.98V（标准4.5V），怀疑加速踏板行程受限",
+   "statement": "案例5步骤6：失速测试数据中发现，加速踏板踩到底时TP传感器和APP传感器A的数值都偏小，APP传感器A最高只有2.98V（标准为4.5V），书中怀疑加速踏板行程受限、不能完全踩到底。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "加",
+    "速",
+    "踏",
+    "板",
+    "踩",
+    "到",
+    "底",
+    "适用对象: 2007年款广州本田雅阁2.4L轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0041",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1320",
+   "predicate": "has_finding",
+   "object_id": null,
+   "value": "步骤7：检查发现车辆地板做过改造、地板垫很厚，加速踏板踩下时不能完全踩到底",
+   "statement": "案例5步骤7：检查加速踏板时发现该车地板做过改造，地板垫很厚，导致加速踏板踩下去时无法完全踩到底。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2007年款广州本田雅阁2.4L轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0042",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1320",
+   "predicate": "has_outcome",
+   "object_id": null,
+   "value": "步骤8-9：处理地板垫后APP传感器A数值恢复约4.5V（图3-20）；路试最高车速达180km/h且加速良好，故障排除",
+   "statement": "案例5步骤8至9：将地板垫处理后重新检查，APP传感器A数值恢复到4.5V左右（见图3-20），APP传感器信号恢复正常；路试中车速最高达到180km/h且加速良好，故障排除。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2007年款广州本田雅阁2.4L轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": "图3-20的参数截图内容未读取（reader无图像输入）"
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0043",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1320",
+   "predicate": "has_note",
+   "object_id": null,
+   "value": "维修小结：2006年款起雅阁采用电子节气门控制，维修电子控制系统时必须使用诊断工具分析",
+   "statement": "案例5维修小结：从2006年款开始雅阁车辆采用了电子节气门控制，对这类电子控制系统进行维修时，必须使用诊断工具进行分析。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2006年款起广州本田雅阁（电子节气门控制）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0044",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1324",
+   "predicate": "has_symptom",
+   "object_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1325",
+   "value": null,
+   "statement": "案例6故障现象：一辆2013年款广州本田雅阁2.4L轿车行驶2.9万km，行驶中最高车速较正常车偏低，且燃油消耗量大。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p83:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2013年款广州本田雅阁2.4L轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0045",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1324",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "步骤1：更换火花塞和空气流量计传感器、按技术要求清洗电子节气门后试车，故障依旧",
+   "statement": "案例6步骤1：先更换了火花塞和空气流量计传感器，并按技术要求清洗电子节气门，试车后故障依旧。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p83:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2013年款广州本田雅阁2.4L轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0046",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1324",
+   "predicate": "has_finding",
+   "object_id": null,
+   "value": "步骤2：HDS行驶数据显示TP与MAP平稳时CLV明显波动，进气量同MAP读数差距过大，提示进气量不足（图3-21）",
+   "statement": "案例6步骤2：用HDS分析发动机行驶数据（见图3-21），可见CLV与MAP传感器之间存在异常——TP与MAP基本平稳时CLV却出现明显波动，实际进气量同MAP读数差距过大，显示进气量不足。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p83:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2013年款广州本田雅阁2.4L轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": "图3-21的波形细节未读取（reader无图像输入）"
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0047",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1327",
+   "predicate": "has_note",
+   "object_id": null,
+   "value": "CLV（计算的负荷值）为当前空气流量与气流峰值之比，指示发动机功率利用率的百分数，表示实际进气量；MAP与CLV有对应性，有较大进气压力而无对应进气量一般是排气不畅引起",
+   "statement": "书中解释：CLV（计算的负荷值）是当前空气流量与气流峰值之比，指示发动机功率利用率的百分数，代表此时的实际进气量；MAP传感器与CLV两个参数之间有一定对应性，即有多大的进气压力就应有对应的进气量，若进气压力较大却没有相应进气量，一般是排气不畅引起的。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p83:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0048",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1324",
+   "predicate": "has_outcome",
+   "object_id": null,
+   "value": "步骤4：检查排气系统发现三元催化转化器严重堵塞（图3-22），更换后故障排除",
+   "statement": "案例6步骤4：对排气系统检查时发现三元催化转化器存在严重堵塞（见图3-22），更换三元催化转化器后故障排除。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p83:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2013年款广州本田雅阁2.4L轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": "图3-22的堵塞形貌未读取（reader无图像输入）"
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0049",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1324",
+   "predicate": "has_note",
+   "object_id": null,
+   "value": "维修小结：用HDS正确分析发动机数据有助于找到故障点；若把重点放在控制电路上会走弯路，浪费时间且无法确定故障点",
+   "statement": "案例6维修小结：用HDS正确分析发动机数据有助于最终找到故障点；如果把重点放在控制电路上就会走弯路，使维修复杂化、浪费时间而无法确定故障点。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p83:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0050",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1329",
+   "predicate": "has_symptom",
+   "object_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1330",
+   "value": null,
+   "statement": "案例7故障现象：一辆2014年款广州本田雅阁2.4L轿车行驶6000km，行驶时发动机故障灯点亮，并且起步加速困难。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p83:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2014年款广州本田雅阁2.4L轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0051",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1329",
+   "predicate": "has_finding",
+   "object_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1333",
+   "value": null,
+   "statement": "案例7步骤1：用HDS发现多个系统存在DTC且可以清除，但故障再现时依然出现P0123（TP传感器(A)电压过高）的故障码。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p83:e2",
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p84:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2014年款广州本田雅阁2.4L轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0052",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1329",
+   "predicate": "has_finding",
+   "object_id": null,
+   "value": "步骤2：快摄数据显示车辆起动时TP传感器开度急剧上升达到全开，说明TP信号异常（图3-23）",
+   "statement": "案例7步骤2：从快摄数据（见图3-23）可以看到，车辆起动时TP传感器开度急剧上升直至全开，说明TP信号是异常的。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p84:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "车",
+    "辆",
+    "起",
+    "动",
+    "时",
+    "适用对象: 2014年款广州本田雅阁2.4L轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": "图3-23的曲线细节未读取（reader无图像输入）"
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0053",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1329",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "步骤3：由于TP传感器与节气门为一体，于是更换节气门体（图3-24）",
+   "statement": "案例7步骤3：由于TP传感器与节气门做成一体，于是更换了整个节气门体（见图3-24）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p84:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2014年款广州本田雅阁2.4L轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0054",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1329",
+   "predicate": "has_outcome",
+   "object_id": null,
+   "value": "步骤4：更换节气门体后试车并读取数据流（图3-25），一切正常，故障排除",
+   "statement": "案例7步骤4：更换节气门体后试车并读取数据流（见图3-25），一切正常，故障排除。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p84:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2014年款广州本田雅阁2.4L轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0055",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1334",
+   "predicate": "has_note",
+   "object_id": null,
+   "value": "燃油系统故障一般表现为可燃混合气过稀或过浓，主要现象为发动机加速无力或冒黑烟",
+   "statement": "书中指出：燃油系统故障一般表现为可燃混合气过稀或过浓，主要现象是发动机加速无力或冒黑烟，并给出了常用的诊断步骤。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p85:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0056",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1334",
+   "predicate": "has_diagnosis_step",
+   "object_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1335",
+   "value": null,
+   "statement": "书中规定发动机混合气过稀的故障按图3-26所示的诊断流程进行排查（流程图内容因reader无图像输入未抽取）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p85:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "发",
+    "动",
+    "机",
+    "混",
+    "合",
+    "气",
+    "过",
+    "稀",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "图3-26诊断流程图内容未读取（reader无图像输入）"
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0057",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1334",
+   "predicate": "has_diagnosis_step",
+   "object_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1336",
+   "value": null,
+   "statement": "书中规定发动机混合气过浓的故障按图3-27所示的诊断流程进行排查（流程图内容因reader无图像输入未抽取）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p85:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "发",
+    "动",
+    "机",
+    "混",
+    "合",
+    "气",
+    "过",
+    "浓",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "图3-27诊断流程图内容未读取（reader无图像输入）"
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0058",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1337",
+   "predicate": "has_symptom",
+   "object_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1338",
+   "value": null,
+   "statement": "案例8（燃油喷射系统故障实例1）故障现象：一辆2008年款广州本田雅阁2.0L轿车行驶3.8万km，冷车时行驶表现一切正常；热车之后发动机转速最高只能到4500r/min，且无论变速器处于哪个档位，最高车速都只有130km/h，但发动机故障灯并未点亮。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p85:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "热",
+    "车",
+    "后",
+    "适用对象: 2008年款广州本田雅阁2.0L轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": "该案例的诊断与排除内容自下一页（pdf 86）开始，本页范围仅见故障现象"
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0763",
+   "from_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1305",
+   "to_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1306",
+   "predicate": "has_symptom",
+   "claim_id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0001"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0764",
+   "from_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1309",
+   "to_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1310",
+   "predicate": "has_symptom",
+   "claim_id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0011"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0765",
+   "from_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1313",
+   "to_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1314",
+   "predicate": "has_symptom",
+   "claim_id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0022"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0766",
+   "from_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1313",
+   "to_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1315",
+   "predicate": "has_finding",
+   "claim_id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0023"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0767",
+   "from_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1316",
+   "to_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1317",
+   "predicate": "has_symptom",
+   "claim_id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0029"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0768",
+   "from_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1320",
+   "to_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1321",
+   "predicate": "has_symptom",
+   "claim_id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0036"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0769",
+   "from_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1324",
+   "to_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1325",
+   "predicate": "has_symptom",
+   "claim_id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0044"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0770",
+   "from_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1329",
+   "to_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1330",
+   "predicate": "has_symptom",
+   "claim_id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0050"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0771",
+   "from_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1329",
+   "to_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1333",
+   "predicate": "has_finding",
+   "claim_id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0051"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0772",
+   "from_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1334",
+   "to_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1335",
+   "predicate": "has_diagnosis_step",
+   "claim_id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0056"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0773",
+   "from_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1334",
+   "to_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1336",
+   "predicate": "has_diagnosis_step",
+   "claim_id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0057"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0774",
+   "from_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1337",
+   "to_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1338",
+   "predicate": "has_symptom",
+   "claim_id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases05:0058"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e1",
+   "source_book_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_",
+   "pdf_page_index": 80,
+   "printed_page_label": "76",
+   "section_id": "c03cases05",
+   "asset_id": "c03cases05-80-1",
+   "locator": "MD page:80 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持案例1（MAF/IAT传感器故障）诊断步骤3至12及维修小结，含5针插接器5号端子12.5V、3号端子约200kΩ等实测数据",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e2",
+   "source_book_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_",
+   "pdf_page_index": 80,
+   "printed_page_label": "76",
+   "section_id": "c03cases05",
+   "asset_id": "c03cases05-80-1",
+   "locator": "MD page:80 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持案例2（动力不足）故障现象与诊断步骤1至6开头：无故障码、失速2500r/min、时滞D位1.1s/R位1.2s、2300~2600r/min故障最明显",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e1",
+   "source_book_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_",
+   "pdf_page_index": 81,
+   "printed_page_label": "77",
+   "section_id": "c03cases05",
+   "asset_id": "",
+   "locator": "MD page:81 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持案例2步骤6续至10及小结：VTEC人为失效试验、工作油压2.0对标准2.5kgf/cm²、滤清器堵塞、电阻14.8Ω、清洗后2.6kgf/cm²排除",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e2",
+   "source_book_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_",
+   "pdf_page_index": 81,
+   "printed_page_label": "77",
+   "section_id": "c03cases05",
+   "asset_id": "",
+   "locator": "MD page:81 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持案例3（加速迟缓且故障灯亮）全部：P0335、CKP插头12V/12V/5V、换ECM/PCM无效、示波器波形混乱、换发电机排除及小结",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e3",
+   "source_book_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_",
+   "pdf_page_index": 81,
+   "printed_page_label": "77",
+   "section_id": "c03cases05",
+   "asset_id": "",
+   "locator": "MD page:81 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持案例4（燃油滤清器问题导致加速无力）故障现象：2007年款雅阁K20A7、8.1万km、中速加速迟钝、熄火5min后起动困难",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e1",
+   "source_book_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_",
+   "pdf_page_index": 82,
+   "printed_page_label": "78",
+   "section_id": "c03cases05",
+   "asset_id": "c03cases05-82-1",
+   "locator": "MD page:82 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持案例4诊断步骤1至6及小结：混合气过稀、ST达1.47、燃油压力调节阀卡口松脱泄压、更换后排除",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e2",
+   "source_book_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_",
+   "pdf_page_index": 82,
+   "printed_page_label": "78",
+   "section_id": "c03cases05",
+   "asset_id": "c03cases05-82-1",
+   "locator": "MD page:82 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持案例5（地板垫过厚导致高速动力不足）全部：最高135km/h、缸压11kgf/cm²以上、APP传感器A最高2.98V对标准4.5V、处理后180km/h排除及小结",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p83:e1",
+   "source_book_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_",
+   "pdf_page_index": 83,
+   "printed_page_label": "79",
+   "section_id": "c03cases05",
+   "asset_id": "c03cases05-83-1",
+   "locator": "MD page:83 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持案例6（三元催化转化器堵塞）全部：CLV与MAP对应异常、CLV定义、排气不畅判断、更换三元催化转化器排除及小结",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p83:e2",
+   "source_book_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_",
+   "pdf_page_index": 83,
+   "printed_page_label": "79",
+   "section_id": "c03cases05",
+   "asset_id": "c03cases05-83-1",
+   "locator": "MD page:83 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持案例7（TP传感器故障导致起步加速困难）故障现象与步骤1开头：2014年款雅阁2.4L、6000km、故障灯亮、多个DTC可清除",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p84:e1",
+   "source_book_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_",
+   "pdf_page_index": 84,
+   "printed_page_label": "80",
+   "section_id": "c03cases05",
+   "asset_id": "c03cases05-84-1",
+   "locator": "MD page:84 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持案例7步骤1结论至4：P0123（TP传感器(A)电压过高）、快摄TP开度急剧全开、TP与节气门一体故换节气门体、试车数据流正常排除",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p85:e1",
+   "source_book_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_",
+   "pdf_page_index": 85,
+   "printed_page_label": "81",
+   "section_id": "c03cases05",
+   "asset_id": "c03cases05-85-1",
+   "locator": "MD page:85 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持第六节燃油喷射系统故障诊断方法：故障表现为混合气过稀或过浓、加速无力或冒黑烟，过稀过浓分别按图3-26、图3-27流程诊断",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p85:e2",
+   "source_book_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_",
+   "pdf_page_index": 85,
+   "printed_page_label": "81",
+   "section_id": "c03cases05",
+   "asset_id": "c03cases05-85-1",
+   "locator": "MD page:85 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持案例8（燃油喷射系统故障实例1）故障现象：2008年款雅阁2.0L、3.8万km、热车转速限4500r/min、最高车速130km/h、故障灯未亮；诊断步骤跨入下页",
+   "reader_model": "kimi-executor"
+  }
+ ],
+ "open_questions": [
+  "案例8（第六节燃油喷射系统故障实例1：热车转速受限）的故障诊断与排除内容自pdf 86起，本页范围在pdf 85页末截断，需下一章接续。",
+  "图3-19至图3-27共9幅图仅按图题登记为observation，reader无图像输入，图形/流程/波形内容均未抽取。",
+  "案例1（MAF/IAT传感器故障导致加速迟钝）的车型年款与故障现象描述在上一章（pdf 79），本页范围未重复给出，其applicability留空。"
+ ]
+}

@@ -1395,3 +1395,466 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p106:e1.  
 - **has_step**: 6L45～6L90压力开关的测量点不同：首先将阀体的密封隔板拆下，露出压力开关的电路；图中黑色电笔对应搭铁线、红色电笔对应压力开关的火线；这些接头上带小孔的塑料盖正好用来固定欧姆表的电笔头部。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p106:e2.  
+- **has_parameter**: 用欧姆表测量6L45～6L90压力开关电路时，欧姆表的正常读数应在3.5～6.2Ω范围内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p107:e1.  
+- **has_step**: 电路测量时用铅笔的橡皮头压下各个压力开关，欧姆表读数应变为无穷大，以此确认开关能够动作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p107:e1.  
+- **has_step**: 压力开关若顺利通过上述电路测试，下一步即可进行薄膜与密封圈的更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p107:e1.  
+- **has_step**: 拆卸第1步：用一把小号的一字旋具把旧的压力开关密封圈撬出并丢弃（图6-15）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p107:e2.  
+- **has_step**: 拆卸第2步：用一把小号钩子将旧薄膜片轻轻取出并丢弃（图6-16）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p107:e2.  
+- **has_step**: 拆卸第3步：薄膜片取出后露出下方的塑料活塞，用钩子即可将活塞取出（图6-17）；随后要清洁压力开关孔，用调低压力的压缩空气把孔内杂质颗粒吹出，清洁完毕后将活塞重新装回。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p107:e2.  
+- **has_parameter**: 清洁压力开关孔时，书中建议把压缩空气的压力调低到30psi左右再吹孔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p107:e2.  
+- **has_step**: 组装第1步：将新薄膜片轻轻弯成U形后放入压力开关孔底部，薄膜片的边缘要卡进孔底部的小凹槽内（图6-18、图6-19、图6-20）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p107:e3.  
+- **has_part**: 压力开关带有密封圈：拆卸工序中需先用旋具将密封圈从开关孔处取出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p107:e2.  
+- **has_part**: 压力开关内部装有薄膜片：拆下密封圈后可用钩子将薄膜片取出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p107:e2.  
+- **has_part**: 压力开关薄膜片下方是一个塑料活塞：薄膜片拆下后即露出该活塞，可用钩子取出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p107:e2.  
+- **has_step**: 组装第2步：用压片安装工具把薄膜片压入孔内；操作要点是让工具的脚跟部位对准孔的上方，脚尖部位伸进孔里的凹槽内（图6-21、图6-22）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p108:e1.  
+- **has_step**: 组装第3步：让该工具在薄膜片上轻轻压下并整圈旋转360°，直到薄膜片的所有边缘都进入孔内凹槽的下方（图6-23）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p108:e1.  
+- **has_step**: 组装第4步：确认薄膜片处在孔的中心位置并覆盖整个孔的截面，不能在任何位置留出空隙（图6-24为正确状态，图6-25为错误位置）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p109:e1.  
+- **has_step**: 组装第5步：把活塞装进密封圈安装工具内（图6-26、图6-27）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p109:e1.  
+- **has_step**: 组装第6步：给新密封圈做润滑后将其装进密封圈安装工具，密封圈的边缘须与工具完全贴合（图6-28、图6-29）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p109:e1.  
+- **has_step**: 组装第7步：用柱塞把密封圈压进安装工具内，一直压到柱塞将密封圈送到工具的底部（图6-30、图6-31）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p110:e1.  
+- **has_step**: 组装第8步：把整个活塞安装工具插入压力开关的孔内（图6-32）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p110:e1.  
+- **has_step**: 组装第9步：保持密封圈安装工具位置不动，同时将活塞向下压；密封圈安装就位后，安装工具会自行从孔中脱出（图6-33、图6-34、图6-35）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p110:e1.  
+- **has_step**: 组装第10步：检查密封圈是否安装正确——图6-36所示为安装正确的状态；图6-37所示为安装不正确的状态，即密封圈没有被安装平整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p111:e1.  
+- **has_property**: 修复6T40系列压力开关时不需要使用上述专用安装工具，因为6T40压力开关采用的是O形密封圈，而不是图6-37所示的那种带凸缘的密封圈。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p111:e1.  
+- **uses_component**: 6T40变速器的压力开关使用O形密封圈。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p111:e1.  
+- **has_common_fault**: 维修09G阀体过程中最常遇到的问题出在电磁阀上；早期款09G中电磁阀往往最先失效，只要阀体里程数不算大，换掉电磁阀通常就能排除大多数故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e1.  
+- **has_property**: 与爱信5档AW55-50SN系列相比，09G变速器对电磁阀的依赖程度更高，这是其电磁阀容易先出问题的主要原因。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e1.  
+- **has_failure_mode**: 早期09G使用的大壳线性电磁阀在工作温度下容易出现性能下降；其根源在于电枢的支撑铜套在污染物与高温的共同作用下容易卡滞或运动不顺畅，从而拖慢电磁阀对油压的调节速度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e1.  
+- **has_property**: 新款09G对电磁阀做了重新设计，采用小壳电磁阀，其线性范围更大、使用寿命更长、性能也更稳定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e1.  
+- **has_failure_mode**: 新款09G上反而轮到阀体先发生磨损，进而引起各种换档故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e1.  
+- **has_step**: 书中要求：对09G阀体开展维修或再制造之前，第一步是逐一检查其各条油路的状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e1.  
+- **has_effect**: 阀体油路磨损会使更换电磁阀之后涉及额外的调整：不少人换完09G电磁阀后仍然出现各种换档故障；若整车在手边，装上变速器后可在车上对电磁阀做一定调节，有时能排除故障，有时则不能。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e2.  
+- **has_location**: 09G电磁阀的调节点位于阀体上；油路磨损泄压使阀体性能相对新阀体打折扣，而电磁阀的调节能力有一定限度，适度调节有时可以把性能补偿回来。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e2.  
+- **has_risk**: 靠调节电磁阀补偿油路问题的第一个风险：并非所有油路问题都能靠电磁阀补偿，例如滑阀运动不畅或者泄压量太大的情形就补偿不了。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e2.  
+- **has_risk**: 第二个风险：调节电磁阀本身带有风险，有时会越调越差且无法恢复到原来的状态，到了这一步就只能更换整个阀体。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e2.  
+- **has_risk**: 第三个风险：即便电磁阀当时能够补偿，随着磨损继续加剧、超出电磁阀的调节范围之后，仍会有新的问题出现。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e2.  
+- **has_step**: 阀体再制造工艺的做法是：对阀体油路和电磁阀分别进行检测与再制造，然后组装成阀体总成并做总成测试。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e2.  
+- **uses_method**: 对09G阀体油路进行检测，目前最可行的方法是真空测试法。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e2.  
+- **has_requirement**: 真空测试法的前提条件是阀体必须经过清洗并吹干；油路中残留的污染物和液体会影响真空测试的结果与准确性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e2.  
+- **has_requirement**: 书中要求阀体的真空测试台始终保持干燥；该句在印刷页104页末被截断（原文止于「而不是现在时常看」），后半句内容见下一页。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e2.  
+- **has_requirement**: 对09G阀体做真空测试时，真空测试台必须始终保持干燥，不能容忍台面上到处都是ATF的常见状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p113:e1.  
+- **supports**: 图7-1至图7-3给出了09G四块阀板的真空测试位置；每次对09G阀体做真空测试时都把测量数据记录下来，积累一段时间后便能归纳出大致的油路磨损规律，据此可以设计一份09G阀体维修菜单，其中规定为了达到较长保质期而必须修复和使用改良件的位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p113:e2.  
+- **has_early_failure_point**: 位于小阀板上的TCC阀是09G阀体中最先出现问题（最早失效）的位置之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p114:e1.  
+- **has_early_failure_point**: 位于下阀板上的电磁阀调压阀是09G阀体中最先出现问题（最早失效）的位置之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p114:e1.  
+- **has_early_failure_point**: 位于下阀板上的K2离合器控制阀是09G阀体中最先出现问题（最早失效）的位置之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p114:e1.  
+- **has_early_failure_point**: 位于下阀板上的K3离合器控制阀是09G阀体中最先出现问题（最早失效）的位置之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p114:e1.  
+- **has_early_failure_point**: 位于下阀板上的B1离合器控制阀是09G阀体中最先出现问题（最早失效）的位置之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p114:e1.  
+- **maintenance_requirement**: 若要求09G阀体达到两三年的使用寿命，上述最早失效的位置（小阀板TCC阀、下阀板电磁阀调压阀、K2/K3/B1离合器控制阀）必须维持在良好状态，或者改用改良件来延长其使用寿命。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p114:e1.  
+- **caused_by**: 上述位置之所以最先失效，一方面是因为这些阀动作频繁，另一方面是因为这些阀的结构设计本身就容易造成阀孔磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p114:e1.  
+- **has_function**: 下阀板上的电磁阀调压阀是该阀板上最早失效的部位，其作用是限制电磁阀的供油压力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e1.  
+- **equipped_with**: 09G阀体上总共装有两个电磁阀调压阀，一个在下阀板上，另一个在2号上阀板上，两者结构相同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e1.  
+- **limits_supply_for**: 下阀板上的电磁阀调压阀负责为K2、B1、K3、N88、N89这些电磁阀限制供油压力，使它们能够正常工作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e1.  
+- **limits_supply_for**: 2号上阀板上的另一个相同电磁阀调压阀，则为K1电磁阀、TCC电磁阀以及主油压电磁阀的供油限制压力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e1.  
+- **has_failure_pattern**: 两个电磁阀调压阀所在位置都属于常见失效点，其中下阀板上的电磁阀调压阀失效出现得更早、频次更高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e1.  
+- **has_failure_mode**: 电磁阀调压阀的失效形式取决于阀孔被磨损的具体情况，表现为电磁阀供油压力过高或过低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e2.  
+- **may_cause**: 电磁阀调压阀失效可能引发的故障现象之一是出现故障码P0734、P0735、P0729。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e2.  
+- **may_cause**: 电磁阀调压阀失效可能引发的故障现象之一是降档时打滑或降档冲击。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e2.  
+- **may_cause**: 电磁阀调压阀失效可能引发的故障现象之一是在4、5、6档稳速行驶状态下出现打滑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e2.  
+- **has_test_limit**: 图7-8给出了两个电磁阀调压阀的真空测试位置；测试时真空压力必须不低于18inHg，一旦低于18inHg，滑阀控制就可能出现问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e2.  
+- **improves**: 原厂配件不带阀套，因此阀孔会出现磨损；改用图7-9所示带特殊阀套设计的改良电磁阀调压阀后，可大幅延长该部位的使用寿命，使其在阀体报废前不再发生磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e2.  
+- **has_step**: 修复电磁阀调压阀阀孔磨损的步骤是：先用图7-9所示的专用工具对阀孔进行铰孔，然后再装入带阀套的电磁阀调压阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e2.  
+- **used_for**: 2号上阀板因体积较小，铰孔时无法直接用普通钳子夹持固定，需要改用图7-9所示的2号阀板固定夹具来固定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e2.  
+- **uses_tool**: 电磁阀调压阀阀孔磨损修复需要使用图7-9所示的专用工具进行铰孔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e2.  
+- **has_part_number**: 固定2号上阀板小阀板所用的定位板（2号阀板固定夹具）完整零件号为F-15741-TL29PL，补全了上一章pdf118末段仅有F-15741-前缀的零件号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p119:e1.  
+- **mounted_with**: 用螺栓把阀板固定到定位板上，可避免钳子夹持造成阀体变形；定位板通过螺栓与阀板连成一体后，再把定位板用钳子夹到阀体万用夹具VB-FIX上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p119:e1.  
+- **requires**: 安装阀套有一定技巧：阀套装入阀孔后，必须确认阀套上的开口与阀孔上的开口互相对齐；并非把阀套装进阀孔就能保证开口对齐。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p119:e2.  
+- **because**: 必须确认阀套开口对齐的原因在于：09G、AW TF-80、AW TF-81等许多阀体上，即使是同一版本的阀体也会存在不同的油路尺寸。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p119:e2.  
+- **has_step**: 同一个09G电磁阀调压阀装入某些版本的09G阀体时，会出现图7-10所示阀套插不到足够深度的情形，此时可把阀套前端适量打磨，使其槽口与阀体对齐。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p120:e1.  
+- **has_step**: 在另一些阀体中装阀套会出现图7-11所示情形：阀套插到底后位置偏深，需要向外挪一些，然后涂少量乐泰胶把阀套位置固定住。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p120:e1.  
+- **uses_tool**: 涂乐泰胶之前，可以先用图7-12所示的自制阀套安装工具把阀套安装到槽口对齐的位置；乐泰胶不能涂得太多，少量即可。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p120:e1.  
+- **has_step**: 用这种自制工具安装阀套时，可以一边旋转一边把阀套插入，这样阀套上的胶水能够均匀抹开。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p120:e1.  
+- **has_failure_mode**: 图7-4下阀板上的K2、K3、B1离合器控制阀是常见失效点：三者分别由电磁阀直接控制、运动频繁；从图7-4可见这三个阀靠电磁阀的一端都有一个较大且较窄的工作圆，该部位容易磨损阀孔的配合位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p121:e1.  
+- **has_failure_mechanism**: 阀孔配合位置磨损后，电磁阀调节好的油压在控制阀芯时控制能力降低（或因泄压、或因阀芯运动不顺），使离合器作用油压的变化速度变慢，离合器接合与释放无法随发动机转矩变化及时建立控制的正时性，从而影响换档品质。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p121:e1.  
+- **causes**: K2、K3、B1离合器控制阀阀孔配合位置磨损会影响换档品质，产生各种升档打滑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p121:e1.  
+- **causes**: K2、K3、B1离合器控制阀阀孔配合位置磨损同样会产生降档冲击。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p121:e1.  
+- **causes**: K2、K3、B1离合器控制阀磨损还会造成过度的离合器重叠作用，使离合器受到损伤。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p121:e1.  
+- **causes**: 此外，K2、K3、B1离合器控制阀磨损会使油压控制超出正常范围，从而出现故障码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p121:e1.  
+- **has_test_standard**: 图7-13至图7-15分别给出K2、K3、B1离合器控制阀的检测位置和检测标准；采用真空测试法时，所有这些测试位置统一要求真空压力能保持在18inHg以上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p121:e2.  
+- **has_step**: 修复这些磨损的离合器控制阀孔，需要先铰孔，然后安装增大型改良阀（改良阀见图7-1）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p122:e1.  
+- **has_failure_mode**: 图7-7中的锁止控制阀由于活动频率高，其阀孔部位很容易磨损；它的失效不仅影响锁止控制，也会影响换档品质。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p122:e2.  
+- **causes**: 锁止控制阀阀孔磨损的具体故障现象之一是降档冲击。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p122:e2.  
+- **causes**: 锁止控制阀阀孔磨损的故障现象还包括ATF过热。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p122:e2.  
+- **causes**: 锁止控制阀阀孔磨损还会使车辆在滑行或轻加速时发动机出现转速波动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p122:e2.  
+- **has_design_feature**: 在4档变速器中，锁止往往在3档之后才开始作用；3-4档和4-3档换档时锁止离合器需要松开，即暂时处于不锁止状态，防止换档过程中发动机振动传入变速器引起换档冲击；由于锁止控制不频繁，它与换档冲击的关系显得不太密切。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p122:e3.  
+- **has_design_feature**: 爱信6档变速器的第一处显著不同：1-2换档完成后锁止离合器就开始作用；在2-3、3-4、4-5、5-6档以及随后6-5、5-4、4-3、3-2档的各降档过程中，锁止控制阀都要作用以控制锁止释放油压，避免换档时因锁止控制不良引入发动机振动；该调控过程短暂却对换档品质影响很大。6档的锁止控制比4档复杂频繁得多，锁止控制阀工作量大大增加，这解释了6档变速器锁止控制阀孔为何容易磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p122:e3.  
+- **has_design_feature**: 第二处显著不同：爱信6档变速器换档过程中并不完全脱开锁止离合器，而是让锁止离合器处于半打滑的受控状态，电控单元根据锁止离合器打滑率精密调控锁止油压；好处是换档更舒适、变速器更省油，代价是对锁止油压控制精度的要求大大提高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p122:e3.  
+- **has_failure_tendency**: 锁止离合器若释放程度不够或反应不及时，换档时发动机振动会传入变速器导致换档冲击，尤其是滑行时的降档冲击；爱信6档变速器降档冲击频繁发生，与锁止控制阀孔在行驶里程很小时即已出现的磨损、以及锁止电磁阀的状态密切相关，是降档冲击产生的主要原因之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p122:e3.  
+- **shares_trait_with**: 锁止控制频繁导致锁止控制阀孔易磨损这一特点，在爱信5档的AW55-50和AW55-51变速器中已有所反应，只是在6档变速器中更为明显。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p122:e3, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p123:e1.  
+- **has_characteristic**: 图7-16显示爱信6档变速器换档过程中，锁止释放油路随档位变化呈现台阶状的变化特点；换档过程中锁止油路都有一个精确调制的过程，若该调制控制出现问题，换档就会出现冲击。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p123:e1.  
+- **is_influenced_by**: 影响这种精密调制控制的主要原因有两个：一是图7-7中的锁止控制油路，二是电磁阀；维修实践表明，图7-7里的小阀板发生磨损失效的概率明显更高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p123:e1.  
+- **has_design_feature**: 图7-17所示的09G锁止控制阀为带阀套的设计，能防止阀体的磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p123:e1.  
+- **required_for**: 铰锁止控制阀孔时需要使用定位板F-15741-TL29PL固定小阀板，而不能直接用钳子夹住，以防止小阀板变形。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p123:e1, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p124:e1.  
+- **applies_to**: 这一款锁止阀通用于09G、AW TF-80与AW TF-81三种阀体，使用时需注意：阀套安装到位后，其开孔要与阀体上的开口保持对齐。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p124:e1.  
+- **has_failure_mode**: 图7-4中的次级调压阀会造成阀孔磨损，由此产生变矩器润滑油压不足，也会造成SLT油路与变矩器调制油压之间的交叉渗漏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p124:e2.  
+- **causes**: 次级调压阀阀孔磨损导致的故障现象包括ATF油、铜套、变矩器过热。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p124:e2.  
+- **causes**: 次级调压阀阀孔磨损还会导致锁止打滑，或锁止时发动机转速出现波动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p124:e2.  
+- **causes**: 次级调压阀阀孔磨损的故障现象还包括倒档接合冲击。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p124:e2.  
+- **has_test_standard**: 在图7-18所示的位置上对次级调压阀进行真空测试，真空压力必须保持在18inHg以上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p124:e2.  
+- **has_design_feature**: 图7-19所示的次级调压阀修复零件采用带特制阀套的设计，以防止该位置今后再次出现磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p124:e2.  
+- **wears_at**: 09G 主调压阀失效的典型形式是阀孔被磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p125:e1.  
+- **wears_at**: 09G 增压阀的磨损主要集中在增压阀套的内壁。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p125:e1.  
+- **leads_to_symptom**: 主调压阀与增压阀失效后可出现的故障现象包括：倒档油压过高引起的倒档冲击、ATF 及变矩器锁止摩擦片过热、铜套磨损失效等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p125:e1.  
+- **also_controls**: 主调压阀除了调节主油压，还控制流向变矩器与散热器的油路通道，因此其失效影响面较大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p125:e1.  
+- **tested_by**: 09G 主调压阀与增压阀采用真空测试法检测，测试位置见图7-20。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p125:e2.  
+- **has_limit**: 在图7-20 所示位置做真空测试时，真空压必须保持在 18inHg 以上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p125:e2.  
+- **repaired_with**: 主调压阀与增压阀的修复采用增大型修复零件和配套工具，见图7-21。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p125:e2.  
+- **should_check**: 若阀体只在某一档位出现换档冲击而主油压正常，应检查与该档位相关的离合器控制阀，例如 K1、K2、B1 或 K3 离合器控制阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p126:e1.  
+- **should_check**: K2 离合器作用时（3-4 换档）出现打滑，或 K2 不接合使 3-4 换档出现空档时，应检查壳体上 K2 离合器底座的衬套有无松脱，并检查 K2 离合器的油封与离合器鼓有无泄漏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p126:e1.  
+- **should_check**: 升档或降档冲击且主油压偏高时，应检查主调压阀孔是否磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p126:e1.  
+- **should_check**: 若主调压阀孔状态尚可，则升降档冲击且主油压偏高时应怀疑主油压电磁阀有问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p126:e1.  
+- **should_check**: 升档或降档冲击而主油压正常时，应检查 TCC 锁止控制阀孔是否磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p126:e1.  
+- **leads_to_symptom**: TCC 锁止控制阀孔磨损后，换档过程中锁止离合器不能及时脱开，从而产生冲击。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p126:e1.  
+- **diagnosed_by**: 可借助变速器自身的 TCC 释放油压测试口，并结合解码器里的 TCC 命令状态来诊断该故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p126:e1.  
+- **leads_to_symptom**: 若锁止离合器在换档过程中不能及时释放，变矩器最终会遭受损伤。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p126:e1.  
+- **may_indicate**: 倒档冲击、3 档和 5 档冲击、3-4 档或 3-2 档不平顺，问题可能出在 K3 离合器的平衡活塞上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p126:e1.  
+- **functions_as**: K3 离合器的平衡活塞用来替代原来的回位弹簧，并对 K3 作用活塞起蓄压缓冲作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p126:e1.  
+- **common_failure**: 09G 壳体上的 K2 底座衬套是常见失效点；翻新 09G 变速器前后常遇到 3-4 档打滑或变空档，随后进入失效保护模式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p126:e2.  
+- **controls**: K2 底座衬套控制通向 K2 离合器的作用油压；衬套磨损后会逐渐松脱并旋转，使 K2 供油出问题，松脱程度决定 3-4 换档症状的严重程度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p126:e2.  
+- **engaged_in**: K2 离合器在 4、5、6 档时处于接合状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p126:e2.  
+- **has_improvement**: 改良衬套针对原配衬套易松脱的缺点做了三方面改进：尺寸更小、与底座配合更紧凑（安装时需对衬套适当加热）；安装时使用乐泰胶加固；衬套上加装防滑销以进一步防止打滑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p126:e2.  
+- **has_step**: 安装步骤 1）：把变速器壳按图7-23 所示方向摆放，让阀体位置和通往润滑油路及 K2 离合器的两个油路开口位于 6 点钟方向。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p126:e2.  
+- **has_step**: 安装步骤 2）：用墨水笔在箱壳的鼻型壳座上画一条 3 点到 9 点位置的横线，用来确定输油槽的位置（图7-24）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p127:e1.  
+- **has_step**: 安装步骤 3）：在改良衬套（零件号 15759-01K）上画一条横线，使衬套上面的小孔处于 6 点钟位置（图7-25）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p127:e1.  
+- **has_step**: 安装步骤 4）：在使用 Loctite 或类似密封胶之前，先清洗衬套以及壳体上的对应部位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p127:e1.  
+- **has_step**: 安装步骤 5）：把密封胶涂到壳体上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p127:e1.  
+- **has_step**: 安装步骤 6）：加热衬套之前，先把压机和箱壳的固定装置准备好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p127:e1.  
+- **has_step**: 安装步骤 7）：把衬套预热至 65.5～79.4℃。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p127:e1.  
+- **has_step**: 安装步骤 8）：把衬套装到壳体上，让衬套上的墨水线与壳体上的墨水线对正重合，此时衬套上的防滑孔应当处在 6 点钟位置（图7-25）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p127:e1.  
+- **has_step**: 安装步骤 9）：把衬套轻轻往下敲，敲入过程要保持垂直，不能倾斜。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p128:e1.  
+- **has_step**: 安装步骤 10）：支撑住箱壳的背部，再用压机把衬套一直压到箱壳底部，这一过程需要施加一定压力才能完成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p128:e1.  
+- **has_step**: 防滑销安装第 1 步：以衬套上已有的小孔为基础，钻一个直径 1.58mm、深度 9.65mm 的孔，注意孔的方位要处于 6 点钟位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p128:e1.  
+- **has_step**: 防滑销安装第 2 步：把防滑销插入孔内，使其端面与衬套表面齐平，再清除防滑销周围产生的毛刺。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p128:e1.  
+- **has_step**: 最终检验第 1 项（空气测试）：用压缩空气测试润滑油路与 K2 油路口，以确认衬套已经正确安装。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p128:e1.  
+- **has_step**: 最终检验第 2 项（肥皂液法）：往润滑油路口注入空气并堵住铜套区域，不应看到空气漏进 K2 油路或漏进衬套底座区域，是否泄漏可从肥皂液判断。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p128:e1.  
+- **has_step**: 最终检验第 3 项（ATF 法）：装上组装好的 K2 鼓，向 K2 油路输入空气或 ATF，不应看到有油或空气漏到润滑油路中。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p128:e1.  
+- **applied_in**: 高端 SUV 大众途锐与保时捷卡宴均选用爱信公司的 09D 自动变速器，爱信称其为 TR-60SN。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p129:e1.  
+- **common_failure_area**: 09D 这类档速的变速器，故障主要集中在控制油路的阀体（油路板）和电磁阀上；随里程增加，油路板逐渐磨损并出现泄漏，直接影响电磁阀的寿命与操作性能。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p129:e1.  
+- **requires_order**: 正规维修工艺流程要求先检测油路板并将其修复到正常状态，然后才装上电磁阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p129:e1.  
+- **has_reason**: 先修阀体再装电磁阀的最大好处是电磁阀与阀体的匹配更容易，因为新变速器出厂时电磁阀就是按新阀体的状态标定的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p129:e1.  
+- **risk_if_skipped**: 若油路板本身有液压控制问题，电磁阀只能手工调节去试图克服，这会使手工调节的成功率大大下降、难度大大提高，没有车在旁边可试验时尤其如此。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p129:e1.  
+- **compared_with**: 与 09G 相比，09D 的电磁阀失效率相对更低，因此对其阀体油路做检测与修复显得更加重要。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p129:e1.  
+- **wears_at**: 主调压阀是 09D 阀体中最常见的问题点，其阀孔往往有明显磨损痕迹，只换电磁阀通常解决不了问题；阀在运动中会磨损阀孔壁。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p129:e2.  
+- **wear_consequence**: 主调压阀孔内端的磨损会使油压过高，同时降低润滑与变矩器油路的流量，进而造成过热。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p129:e2.  
+- **wear_consequence**: 主调压阀孔外侧（端塞处）的磨损会使主油路增压能力变差。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p129:e2.  
+- **leads_to_symptom**: 主调压阀阀孔磨损引发的症状有：倒档油压过高或冲击、各类换档品质问题、ATF 过热、铜套提早失效等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p129:e2.  
+- **tested_by**: 09D 主调压阀孔采用真空测试法检测，测试位置见图8-1。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p129:e2.  
+- **has_limit**: 用真空测试法检测 09D 主调压阀孔时，图8-1 标示处的真空压必须保持在 18inHg 以上；达不到该值或目视即可看到磨损，就需要修复该阀孔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p129:e2.  
+- **repaired_with**: 修复 09D 主调压阀孔磨损，需要借助专用工具包对磨损的阀孔做铰孔修复，再装上经改良的主调压阀（图8-2）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p129:e2.  
+- **wears_at**: 09D 阀体中的次级调压阀孔常常被滑阀磨损，其测试位置见图8-3。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p130:e1.  
+- **leads_to_symptom**: 次级调压阀孔磨损带来的第一方面故障：变矩器与润滑油路的流量从磨损处漏失，使 ATF、铜套和变矩器出现过热。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p130:e1.  
+- **leads_to_symptom**: 第二方面故障：次级调压阀与增压阀油路同其他油路之间出现交叉渗漏，由此引发多种驾驶性和换档品质故障，涵盖入倒档冲击、锁止打滑引起发动机转速波动、换档品质差等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p130:e1.  
+- **located_in**: 09D 的特别之处：一般变速器里增压阀与主调压阀同处一个阀孔，而 09D 的增压阀与次级调压阀同处一个阀孔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p130:e1.  
+- **wear_consequence**: 09D 此处增压阀套的内壁容易磨损，磨损后变矩器油压会漏入并抬高 EPC 油压，从而引起换档品质问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p130:e1.  
+- **tested_by**: 增压阀套内壁的磨损用眼睛无法看到，因此需采用真空测试法检测。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p130:e1.  
+- **has_test_requirement**: 09D次级调压阀真空测试要求：两处测试位置的压力须分别保持在16inHg、18inHg以上；若达不到，或阀孔内用肉眼即可看到磨损，就必须对次级调压阀孔进行修复（本条为上一章「二、次级调压阀」跨页接续内容）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p131:e1.  
+- **repaired_with**: 次级调压阀阀孔磨损通常比滑阀更严重，修复须先对阀孔铰孔，再安装改良型次级调压阀（索奈克斯零件号25741-11K），以恢复该阀正确的输出油压，消除相关驾驶性问题与换档品质问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p131:e1.  
+- **supplies_oil_pressure_to**: 电磁阀调压阀为全部电磁阀提供输入油压，并对该油压进行限压和稳定；它常被忽略而被误当成电磁阀本身的故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p131:e2.  
+- **has_failure_mode**: 电磁阀调压阀的滑阀运动频率高，阀孔常因此被磨损：阀孔内侧磨损会使电磁阀供给油压过高，外侧和中部磨损则降低电磁阀调制油压；此泄漏影响电磁阀工作性能，并严重影响离合器接合与主油路增压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p131:e2.  
+- **has_failure_symptoms**: 电磁阀调压阀失效的常见现象：报线性电磁阀或传动比类故障码（P0734、P0735、P0729），容易被误判成电磁阀本身故障而走弯路；因电磁阀供油不正常，还会出现强制降档打滑或冲击、平稳驾驶时4/5/6档打滑等换档故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p131:e2.  
+- **has_component**: 爱信6速变速器电控程度很高，使用多个电磁阀（开关型与线性电磁阀），因此这类阀体装有两个电磁阀调压阀来控制它们的供油压力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p131:e2, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p132:e1.  
+- **has_test_requirement**: 两个电磁阀调压阀完全相同，区别仅在图8-5所示A位置配有端塞、B位置没有端塞；真空检测要求A、B两处均达到18inHg，若肉眼可见磨损痕迹也需修复。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p132:e1.  
+- **repaired_with**: 电磁阀调压阀的修复零件为25741-18K修包；这种带特殊阀套设计的滑阀可大幅延长使用寿命、显著降低滑阀偏磨现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p132:e1.  
+- **requires_tool**: 修复电磁阀调压阀使用专用工具包F-25741-TL18（与25741-18K修包配套，图8-6中展示）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p132:e1.  
+- **has_failure_symptoms**: 09D的锁止油路是常见失效点：与很多4速变速器不同，09D中锁止控制不良既产生变矩器锁止故障，也产生降档冲击——若换档过程中变矩器锁止离合器仍处于接合状态就会引入冲击，故遇降档冲击需检查锁止油路是否正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p132:e2.  
+- **has_failure_mode**: 锁止控制阀的常见失效点是阀孔和阀套内壁磨损，磨损使锁止油压泄漏、变矩器锁止离合器控制不良：换档时仍保持锁止会传入振动、产生换档冲击；在应锁止时又无法保持良好锁止，导致锁止过程中发动机转速波动，有时伴ATF过热，并报变矩器打滑故障码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p132:e2, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p133:e1.  
+- **controls**: 锁止控制阀对变矩器锁止离合器进行控制；其磨损泄漏会使锁止离合器控制不良（如换档过程中仍保持锁止）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p132:e2.  
+- **has_test_requirement**: 每块09D阀体装车前都必须在图8-7所示位置检测锁止控制阀，以保证锁止控制油路状态良好；测试位置不能保持至少18inHg真空压，或阀孔中这些位置有肉眼可见的磨损印记，就必须修复。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p133:e1.  
+- **has_part**: 09D的锁止控制阀实际由处于同一阀孔内的两个阀组成：一个是锁止控制阀，另一个是锁止柱塞阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p133:e1.  
+- **has_failure_mode**: 原配锁止控制阀不带阀套，往往磨损阀孔；而锁止柱塞阀则往往磨损阀套的内壁。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p133:e1.  
+- **repaired_with**: 修复锁止控制阀孔时须先对阀孔进行铰孔，然后将锁止控制阀和柱塞阀一起更换（索奈克斯零件号25741-29K修包）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p133:e1.  
+- **has_design_feature**: 锁止控制阀在电磁阀调制油压作用下对锁止油压进行精密控制，动作必须敏捷精确、对电磁阀调制油压信号迅速响应；改良锁止阀因此加上特殊阀套设计，使控制滑阀运动自如、免受偏磨影响，确保电磁阀调制油压产生良好调控效果。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p133:e1.  
+- **affects**: 电控与液压系统相互影响：滑阀卡滞或油压泄漏造成的动作滞后会大大削弱电磁阀的调控效用；阀体状态差、液压泄漏点多时，即便新装的电磁阀使用寿命也往往降低——或因工作量增加，或因电磁阀对油压的调整量超过正常范围。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p133:e2.  
+- **has_failure_symptoms**: 表8-1第1行：锁止控制阀失效的症状为滑行或轻微加速时发动机转速波动、降档冲击、ATF过热；修复所需铰刀工具为F-25741-TL29。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p134:e1.  
+- **has_failure_symptoms**: 表8-1第2行：主调压阀失效的症状为倒档油压过高与倒档冲击、ATF和变矩器过热、铜套过早失效；修复所需铰刀工具为F-25741-TL。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p134:e1.  
+- **has_failure_symptoms**: 表8-1第3行（表中名称为次级调压阀修包）：症状为ATF、铜套和变矩器过热、倒档接合冲击、锁止打滑或发动机转速波动；修复所需铰刀工具为F-25741-TL11。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p134:e1.  
+- **has_failure_symptoms**: 表8-1第4行：电磁阀调压阀失效的症状为线性电磁阀或传动比类故障码（P0734、P0735、P0729）、强制降档时冲击或打滑、匀速行驶时4/5/6档打滑；修复所需铰刀工具为F-25741-TL18。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p134:e1.  
+- **has_failure_symptoms**: 表8-1第5行：K1离合器控制阀失效的症状为4-5打滑/发动机空转与5-4冲击、离合器过度重叠作用而受损、油压控制超出范围故障码；修复所需铰刀工具为F-25741-TL25。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p135:e1.  
+- **has_failure_symptoms**: 表8-1第6行：K2/B1控制阀（共2个位置）失效时，K2阀症状为升档/降档空转打滑、两个离合器重叠作用，B1阀症状为降档冲击、1-2/2-3/5-6档打滑、制动器受损；修复所需铰刀工具为F-25741-TL5。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p135:e1.  
+- **has_failure_symptoms**: 表8-1第7行：K3离合器控制阀失效的症状为升档打滑或降档冲击、离合器过度重叠作用而受损、油压控制超出范围故障码；修复所需铰刀工具为F-25741-TL8。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p135:e1.  
+- **has_failure_symptoms**: 表8-1第8行：蓄能器活塞失效的症状为入D档延迟、各前进档位打滑、离合器烧损；该行所需铰刀工具栏为「无」。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p135:e1.  
+- **has_failure_symptoms**: 表8-1第9行：9mm小端塞（共5个）失效的症状为各种与油压漏失相关的换档故障；该行所需铰刀工具栏为「无」。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p135:e1.  
+- **has_failure_symptoms**: 表8-1第10行：11mm小端塞（共5个）失效的症状为各种与油压漏失相关的换档故障；该行所需铰刀工具栏为「无」。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p135:e1.  
+- **has_generation**: ZF的6HP系列变速器分两代：2002-2005年为第一代（6HP19、6HP26、6HP32），2006年及以后为第二代（6HP21、6HP28、6HP34）；第一代型号中的19、26、32分别指代变速器的转矩容量。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p136:e1.  
+- **has_design_change**: 2006年，第一代6HP的阀体做了升级设计，内容涵盖油路控制与变速器电控单元程序；升级后变速器内ATF流量被提升，各档位换档时间随之缩短，该升级产品即第二代6HP。第二代阀体与第一代略有差异，所用修复零件也不同，解体阀体前应先辨认版本。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p136:e1.  
+- **distinguished_by**: 从外观辨认阀体版本：第一代6HP阀体有6个蓄能器（图9-1）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p136:e1.  
+  Counterexamples: 少；数；宝；马；6；系；/；7；系；第；一；代；阀；体；虽；为；6；个；蓄；能；器；，；但；主；调；压；阀；与；阀；套；尺；寸；不；符；图；9；-；3；，；需；另；外；的；修；复；零；件
+- **distinguished_by**: 从外观辨认阀体版本：第二代6HP阀体有7个蓄能器（图9-1）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p136:e1.  
+- **has_failure_mode**: 两代6HP阀体内部油路不同，常见磨损部位主调压阀孔和主调压阀衬套的大小也不同（分布位置见图9-2）；主调压阀端部的阀套内部容易被主调压阀磨损，导致主油压过高或过低、产生换档冲击等问题，故选择修复零件前必须先搞清阀体版本。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p136:e1.  
+- **has_repair_exception**: ZF6HP阀体版本很多：少数宝马6系和7系的第一代6HP阀体，即使同样有6个蓄能器，个别版本的主调压阀与阀套尺寸仍与图9-3不符，这种阀体需要另外的零件来修复。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p136:e1.  
+- **has_valve_body_version**: 不论第一代还是第二代6HP阀体，其档位控制方式都分为M版本和E版本两种阀体  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p137:e1.  
+- **is_equipped_with**: M版本阀体沿用传统的手动阀来完成档位切换  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p137:e1.  
+- **is_equipped_with**: E版本阀体不装手动阀，改用MV2电磁阀参与档位切换控制  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p137:e1.  
+- **is_equipped_with**: E版本阀体不装手动阀，改用MV3电磁阀参与档位切换控制  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p137:e1.  
+- **has_feature**: E版本阀体由于用电磁阀来控制档位切换，所以不再设置手动阀  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p137:e1.  
+- **has_value**: 图9-4所示的6HP E版阀体总共装有九个电磁阀  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p138:e1.  
+- **is_integrated_with**: ZF6HP阀体把油路板和变速器电控单元（TCM）结合成一体，因此维修阀体会牵涉TCM的再编程问题，且与阀体版本很有关系  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p138:e1.  
+- **is_identified_by**: 阀体上若带有一串手工刻印的数字，说明这块阀体是原厂再制造阀体而非全新阀体（图9-5）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p138:e1.  
+- **has_feature**: 这种再制造阀体有可能在电磁阀一端的塑料支架上涂有一个蓝点，位置靠近条形码零件号（图9-6）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p138:e1.  
+- **indicates**: 蓝点表示这块阀体的TCM还没有被编程，安装前必须与所使用的车辆一起进行重新编程  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p138:e1.  
+- **indicates**: 如果同一位置涂的是白点，说明这块TCM已经在没有变速器的情况下完成了编程  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p138:e1.  
+- **is_identified_by**: 如果图9-5所示位置是一串机器打印的数字，且其第五、六、七位分别是128，则说明此阀体为全新阀体  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p138:e1.  
+- **replacement_requires**: 由于TCM能通过电磁阀对油路控制作一定范围的调节，很多情况下换用原厂新电磁阀或状态尚可的旧电磁阀后，无需再对TCM重新编程  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e1.  
+- **requires_reset_after**: 原则上，对变速器做过任何修复之后，都需要重置或清除KAM中记忆的数据  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e1.  
+- **has_test_condition**: 检测ZF6HP电磁阀时不要通过16针接头进行；应把电路板卸下之后再测量电磁阀的电阻值  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e1.  
+- **has_value**: 正文给出的电磁阀电阻标准为：20℃时电阻值为5.05Ω  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e1.  
+- **has_design_characteristic**: 表9-1：6HP19/26/32的EDS1、EDS3、EDS6，接头颜色绿色，0mA时输出油压0bar，20℃电阻5.05Ω，功能分别为A离合器、C制动器和TCC锁止控制  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e2.  
+- **has_design_characteristic**: 表9-1：6HP19/26/32的EDS2、EDS4、EDS5，接头颜色黑色/灰色，0mA时输出油压4.6bar，20℃电阻5.05Ω，功能分别为B离合器、D和E制动器以及EPC控制  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e2.  
+- **has_design_characteristic**: 表9-1：6HP19/26/32的MV1为开关型电磁阀，接头颜色黑色，20℃电阻11.5Ω，功能是档位杆阀  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e2.  
+- **has_design_characteristic**: 表9-1：6HP19/26/32的MV2为开关型电磁阀，接头颜色黑色，20℃电阻11.5Ω，功能是驻车锁定阀  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e2.  
+- **has_design_characteristic**: 表9-1：6HP19/26/32的MV3为开关型电磁阀，接头颜色绿色，20℃电阻11.5Ω，功能是驻车锁定活塞  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e2.  
+- **has_design_characteristic**: 表9-1：6HP21/28/34的EDS1、EDS2，接头颜色橘黄色，0mA时输出油压4.6bar，20℃电阻5.05Ω，功能分别为A离合器和B离合器  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e2.  
+- **has_design_characteristic**: 表9-1：6HP21/28/34的EDS4、EDS5、EDS6，接头颜色黄色/棕色，0mA时输出油压4.6bar，20℃电阻5.05Ω，功能分别为D和E离合器、EPC控制以及TCC锁止控制  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e2.  
+- **has_design_characteristic**: 表9-1：6HP21/28/34的EDS3、EDS7，接头颜色蓝色，0mA时输出油压0bar，20℃电阻5.05Ω，功能分别为C制动器和逻辑控制  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e2.  
+- **has_design_characteristic**: 表9-1：6HP21/28/34的MV2为开关型电磁阀，接头颜色黑色，20℃电阻11.5Ω，功能是驻车锁定阀  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e2.  
+- **has_design_characteristic**: 表9-1：6HP21/28/34的MV3为开关型电磁阀，接头颜色绿色，20℃电阻11.5Ω，功能是驻车锁定活塞  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e2.  
+- **has_failure_mode**: 在ZF6HP阀体系统中电磁阀是最先失效的零件，其主要失效形式是内部遭到污染以及控制失常  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e1.  
+- **has_failure_mode**: 图9-7所示电磁阀的滤网会被污染物堵塞，需要从电磁阀的内部进行清洗  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e1.  
+- **requires_recalibration_after**: 电磁阀被拆开清洗之后，其内部还必须重新进行标定  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p140:e1.  
+- **requires_relearn_when**: 电磁阀线圈的运动和产生的流量会被变速器电控单元记录下来；电磁阀一经打开重装或更换了安装位置，就需要让电控单元执行再学习操作  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p140:e1.  
+- **has_limit**: 普通的电磁阀测试机很难清洗ZF6HP电磁阀：一般的冲洗方法只能冲到电磁阀前部的滤网，其内部的电枢和线圈部分从外面冲洗不到  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p140:e1.  
+- **has_value**: 国外已经有针对这类电磁阀的再制造技术，而国内目前主要还是以更换电磁阀或阀体总成来处理  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p140:e1.  
+- **produces_effect**: 图9-8所示电磁阀的线圈在通电后会产生磁性，吸附含铁的金属，并使电磁阀的外壳和安装支架被磁化  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p140:e1.  
+- **requires_cleaning_method**: ATF中含有的细小杂质颗粒（图9-9所示油底壳中的污泥即属此类）会随油流入电磁阀内部，只对滤网部分冲洗根本清洗不到电磁阀内部，必须彻底解体这些电磁阀才能清洗干净  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p140:e1.  
+- **requires_treatment_after**: 电磁阀解体之后，其全部金属部件都要进行去磁化处理  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p140:e1.  
+- **has_replacement_interval**: ZF原厂建议在每次拆下阀体之后，都要更换阀体与变速器壳体之间的油封（图9-10）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p140:e2.  
+- **has_replacement_interval**: ZF原厂建议在每次拆下阀体之后，都要更换油泵输入/输出适配油封（图9-10）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p140:e2.  
+- **has_constraint**: 这些油封的高度会随着不同的变速器型号而变化，因此更换时必须确定新油封具有和原件相同的尺寸和高度  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p140:e2.  
+- **has_value**: 由图9-10可见，阀体到变速器壳体之间的支撑油封一共4个：蓝色的那个最长，处在靠近手控连接杆的位置；绿色的紧挨在蓝色油封旁边；另外还有2个黑色的短油封  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p140:e2.  
+- **has_step**: 阀体拆卸步骤1：先按下阀体上的释放柄，然后再提起插口定位头（图9-11）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p141:e1.  
+- **has_value**: 操作人员在车间里行走可产生高达850V的静电压，站起身一个动作最高能产生1400V，抬一下腿最高能产生1550V；3000V以下的静电在人手上感觉不到，但已经足以损坏电控单元主板（图9-13为电子显微镜下被静电击穿的电路板）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p141:e1.  
+- **has_step**: 阀体拆卸步骤2：将插销从壳体中拉出来  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p141:e1.  
+- **has_step**: 阀体拆卸步骤3：拆下图9-14所示的阀体定位螺栓，数量为10个或11个  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p141:e1.  
+- **has_value**: M版本和E版本的阀体定位螺栓都是10个；如果是装在全轮驱动车辆上的阀体，则会多出1个螺栓  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p141:e1.  
+- **has_step**: 阀体解体步骤1：按图9-15中所示的螺栓位置把螺栓拆下之后，才可以将电控单元主板从阀体上卸下来  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p142:e1.  
+- **has_step**: 阀体解体步骤2：按图9-16所示将电控单元主板从阀体上拆下  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p142:e1.  

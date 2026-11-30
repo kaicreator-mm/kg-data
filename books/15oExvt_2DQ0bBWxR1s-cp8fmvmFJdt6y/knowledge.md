@@ -1640,3 +1640,77 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e4.  
 - **shown_in_figure**: 图 2-19 用两个尺寸 P、D 以及它们之间的差值来标注轴承的弹开量。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e5.  
+- **has_answer**: 第二篇问 9 问的是怎样检修曲轴；答案分别讲曲轴裂纹、轴颈磨损和弯曲的检验。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p62:e1.  
+- **has_part**: 检修曲轴时先检查有没有裂纹；书中给出磁力探伤法和浸油敲击法两种检查方法。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p62:e1.  
+- **has_step**: 磁力探伤法：用探伤器把零件磁化，在可能出现裂纹的地方撒磁粉；磁力线经过裂纹边缘时，磁粉会吸附在裂纹上，从而显出裂纹的位置和大小。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p62:e1.  
+- **has_step**: 浸油敲击法：把曲轴放在煤油里浸一会儿，取出擦干表面油膜，撒上白粉，再用锤子分段敲击每道曲柄臂；若某处出现明显油迹，说明那里有裂纹。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p62:e1.  
+- **has_step**: 先检视轴颈表面有无擦伤沟痕或烧伤，再用千分尺测量主轴颈和连杆轴颈的圆度、圆柱度误差（图 2-20）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p62:e1.  
+- **has_definition**: 书中给出的算法是：同一轴颈两个横截面上，最大直径与最小直径之差的一半作为该截面的圆柱度误差，取其中较大的表示该轴颈的圆度误差；再用同一轴颈两个横截面最大、最小直径差的一半表示圆柱度误差。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p62:e1.  
+- **has_definition**: 被测曲轴轴颈的圆度和圆柱度，用其同名轴颈中圆柱度的最大值表示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p62:e1.  
+- **has_limit**: 上述误差值不得大于 0.025mm，否则应按修理尺寸磨轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p62:e1.  
+- **has_step**: 测量时以曲轴两端公共轴线作基准，将百分表直接抵住中间轴颈，缓慢转动曲轴一整圈，读取百分表指针的最大摆动差（图 2-21）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p62:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p63:e1.  
+- **has_limit**: 摆动差大于 0.15mm 时应予修正；低于此限可结合磨削轴颈予以修正。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p63:e1.  
+- **shown_in_figure**: 图 2-20 画出在曲轴轴颈上进行测量的情形。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p62:e3.  
+- **has_answer**: 第二篇问 10 问的是怎样检查曲轴的轴向、径向间隙，以及主轴承瓦盖怎样安装；答案先讲径向间隙的三种检查方法。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p63:e2.  
+- **has_step**: 塑性间隙规检验法（图 2-22a）：清洁连杆轴颈，在轴颈中间放入一条塑性间隙规，装上轴承盖并按规定力矩拧紧螺栓（图 2-22b）；再拆下连杆盖，用检视规或千分尺测量被压扁间隙规最宽点的宽度，由压扁后的宽度间接换算出径向间隙（图 2-22c）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p63:e2.  
+- **has_limit**: 轴颈与轴承之间的间隙值通常为 0.025～0.05mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p63:e2.  
+- **has_reference**: 塑性间隙规的测量范围按色别分：绿色 0.025～0.076mm、红色 0.050～0.150mm、蓝色 0.100～0.230mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p63:e2.  
+- **has_rule**: 检查中如间隙逾限，应重新选配轴承；选配的基本原则是根据色标选轴承、根据间隙选轴承。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p63:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p64:e1.  
+- **has_rule**: 根据色标选轴承，即按轴颈的色标选择相应级别的轴承；例如切诺基汽车选配轴承时，可参照轴颈尺寸与相应轴承的对应关系，用色标直接选配轴瓦。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p64:e1.  
+- **has_consequence**: 曲轴轴承间隙过大可使润滑系油压过低并产生轴承异响；间隙过小则润滑不良，容易使轴承烧损，所以选配轴承必须严格控制间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p64:e1.  
+- **has_step**: 此时的选配程序：先检测曲轴轴颈，在此基础上选一定级别的轴承，安装并测量轴承间隙，再根据间隙大小调整轴承，直到间隙达到规定要求。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p64:e1.  
+- **shown_in_figure**: 图 2-22 的三幅分图标出：连杆轴颈与塑性间隙规、用扭力扳手紧固，以及压后的间隙规和检视规。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p64:e2.  
+- **has_step**: 通用量具检验法（图 2-23）：分别用千分尺和量缸表测出曲轴轴颈与轴承孔径，然后计算径向间隙值。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p64:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p65:e1.  
+- **has_step**: 经验法检查（图 2-24）：若单道主轴承的配合间隙符合标准，曲轴转动力矩应小于 10N·m；若连杆轴承配合间隙达到标准值，把连杆按规定装上轴颈后用手甩动其小头，连杆应能转动 1.25～1.75 圈。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p65:e1.  
+- **has_answer**: 问 10 的另一部分是曲轴轴向间隙测量与主轴承瓦盖安装顺序。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p65:e2.  
+- **has_step**: 测量准备：把带磁力底座的百分表固定在发动机前面或后面的缸体上；让百分表杆部平行于曲轴中心线放置，并调整表针校零。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p65:e2.  
+- **has_step**: 前后撬动曲轴并观察百分表读数（图 2-25），读数的最大值与最小值之差就是曲轴的轴向间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p65:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p66:e1.  
+- **has_limit**: 曲轴的轴向间隙通常为 0.05～0.15mm，其使用极限是 0.35mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p66:e1.  
+- **has_consequence**: 轴向间隙过小会使机件膨胀卡死；过大则形成轴向窜动，给活塞连杆组的机件带来不正常磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p66:e1.  
+- **has_step**: 检查曲轴轴向间隙，一般是在拆卸曲轴之前用撬杠把曲轴拨向一端，再用百分表或塞尺测量；间隙不符合技术要求时，可通过更换止推轴承片来调整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p66:e1.  
+- **has_step**: 另一种检查方法：将曲轴定位轴肩与轴承承推端面靠合，再用撬棒把曲轴挤向后端，随后用塞尺测量曲轴臂与止推轴瓦（或止推垫圈）之间的间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p66:e1.  
+- **shown_in_figure**: 图 2-25 标出用百分表测量曲轴轴向间隙的布置。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p66:e2.  
+- **has_answer**: 主轴承瓦盖的拆装也有规定顺序。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p66:e3.  
+- **has_step**: 拆卸（图 2-26）：按规定的顺序松开主轴承盖螺栓，从两边向中间依次均匀用力拆下。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p66:e3.  
+- **has_step**: 安装（图 2-27）：按轴承盖上打印的 1、2、3、4、5 标记由前向后顺序安装；曲轴轴承盖螺栓应由中间向两边交叉、对称，按 3、2、4、1、5 的顺序分 3 次拧紧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p66:e3, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p67:e1.  
+- **has_limit**: 最后紧固力矩为 65N·m，达到此力矩后再转 90°。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p67:e1.  
+- **shown_in_figure**: 图 2-26 为拆卸曲轴主轴承盖，图 2-27 为安装曲轴主轴承盖。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p67:e2.  
+- **applies_when**: 曲轴烧瓦、机油胶质过多或油质过差时，曲轴油道孔可能堵塞，因此必须清洗油道，并用压缩空气吹干。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p67:e1.  
+- **has_answer**: 问 11 的答案从飞轮外观检查开始：检查飞轮外表有无损伤、裂纹等缺陷（本页截断，后续在 pdf 68）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p67:e1.  

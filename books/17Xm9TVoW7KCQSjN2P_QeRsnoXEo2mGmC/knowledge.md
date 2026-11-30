@@ -2225,3 +2225,699 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e5.  
 - **has_formula**: 东风EQ1090E型汽车的主减速器（图8-76）中，主动锥齿轮与从动锥齿轮为一对准双曲面齿轮，其传动比 i0 = 6.33。  
   Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e6.  
+- **labelled_as**: 图8-75（单级主减速器齿轮）图注中编号1对应主动齿轮，即主动锥齿轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e2.  
+- **labelled_as**: 图8-75（单级主减速器齿轮）图注中编号2对应从动齿轮，即从动锥齿轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e2.  
+- **labelled_as**: 图8-76（东风EQ1090E型汽车主减速器）图注中编号1对应差速器轴承盖。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号2对应轴承调整螺母。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号3、13、17对应圆锥滚子轴承。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号4对应主减速器壳。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号5对应差速器壳。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号6对应支承螺栓。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号7对应从动锥齿轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号8对应进油道。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号9、14对应调整垫片。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号10对应防尘罩。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号11对应叉形凸缘。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号12对应油封。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号15对应轴承座。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号16对应回油道。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号18对应主动锥齿轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号19对应圆柱滚子轴承。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号20对应行星轮垫片。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号21对应行星轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号22对应半轴齿轮推力垫片。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号23对应半轴齿轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号24对应行星轮轴（十字轴）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号25对应螺栓。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **has_advantage**: 与弧齿锥齿轮相比，准双曲面齿轮传动更平稳，轮齿抗弯与接触强度更高，且主动轮轴线相对从动轮轴线偏移；该偏移特点在离地间隙不变时可降低汽车重心，有利于行驶稳定性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e1.  
+- **has_disadvantage**: 准双曲面齿轮传动的不足是齿面间相对滑动速度较大，必须采用加有防刮伤添加剂的专用准双曲面齿轮油，不得用普通齿轮润滑油替代，否则齿面易擦伤磨损、影响使用寿命。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e1.  
+- **has_structure**: 双级主减速器由两对齿轮传动；当主减速器要求较大传动比、单级主减速器已无法保证足够离地间隙时采用（对应图8-78）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p193:e1.  
+- **is_defined_as**: 部分多轴驱动越野汽车为简化结构，去往后桥与中桥的动力在中桥与分动器之间共用一个万向传动装置，送往中桥的一部分动力再经中桥至后桥的万向传动装置传到后桥；装于这种中驱动桥的主减速器称为贯通式主减速器，8×8汽车驱动桥（图8-79）的两个中桥均采用它。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p193:e1.  
+- **labelled_as**: 图8-78（双级主减速器齿轮）图注中编号1对应圆锥主动齿轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p193:e3.  
+- **labelled_as**: 图8-78图注中编号2对应圆锥从动齿轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p193:e3.  
+- **labelled_as**: 图8-78图注中编号3对应圆柱主动齿轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p193:e3.  
+- **labelled_as**: 图8-78图注中编号4对应圆柱从动齿轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p193:e3.  
+- **labelled_as**: 图8-78图注中编号5对应差速器行星轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p193:e3.  
+- **has_property**: 图8-77a所示弧齿锥齿轮传动中，主、从动锥齿轮的轴线相交。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p193:e2.  
+- **has_property**: 图8-77b所示准双曲面齿轮传动中，主、从动锥齿轮的轴线相互偏移。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p193:e2.  
+- **has_function**: 差速器把主减速器传来的动力分配给左、右两半轴，并在必要时允许两半轴以不同转速旋转，使左、右驱动车轮相对地面做纯滚动而非滑动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p194:e1.  
+- **has_consequence**: 汽车转弯时外侧车轮移过的曲线距离大于内侧车轮（图8-80），若两轮固连在同一刚性轴上，外侧车轮边滚动边滑移、内侧车轮边滚动边滑转；车轮对地面的这类滑动会加剧轮胎磨损、增加动力消耗，并可能使转向和制动性能恶化。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p194:e1.  
+- **has_function**: 多轴驱动汽车各驱动桥之间由传动轴相连，若各桥驱动轮以相同角速度旋转，会出现类似轮间无差速器时的滑动现象；在驱动桥间设置轴间差速器，可使各驱动桥具有不同的输入角速度，从而消除各桥驱动轮的滑动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p194:e1.  
+- **has_category**: 差速器按工作特性分为普通齿轮式差速器和防滑差速器两大类。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p194:e1.  
+- **is_most_widely_used**: 汽车上应用最广泛的是普通齿轮差速器，其中锥齿轮差速器是目前应用最广泛的普通齿轮式差速器（图8-81示出桑塔纳2000轿车所用的锥齿轮差速器）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p194:e1.  
+- **has_structure**: 锥齿轮差速器由差速器壳、行星轮轴、两个行星轮、两个半轴齿轮及复合式推力垫片等组成；行星轮轴装入壳体后用止动销定位；行星轮与半轴齿轮的背面做成球面，同复合式推力垫片配合以减摩耐磨；半轴齿轮由螺纹套紧固；差速器整体经一对圆锥滚子轴承支承在变速器壳体中。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p194:e1.  
+- **power_flow**: 差速器的动力传递路线为：来自主减速器的动力先传给差速器壳、行星轮轴、行星轮、半轴齿轮，再经左、右两半轴传至驱动轮；按左右驱动轮遇到阻力的情况不同，差速器可使两轮等速或不等速转动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p195:e1.  
+- **operates_as**: 汽车直线行驶或在平坦道路上行驶时，两驱动轮转速相等，行星轮（图8-82中5、11）与差速器壳（2）一起旋转而不绕自身轴线自转，因此两半轴齿轮（3、6）的转速与从动齿轮（7）的转速相同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p195:e1.  
+- **operates_as**: 汽车转弯（如右转弯）时，滚动阻力大的一侧驱动轮行驶路程较短、转速较慢；行星轮（5、11）除随差速器壳公转外，还在转得较慢一侧的半轴齿轮（6）上滚动并绕十字轴（4）自转，其转速增加值等于较慢侧半轴齿轮的转速降低值，从而实现转弯时两驱动轮以不同速度旋转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p195:e1.  
+- **has_kinematic_relation**: 若一侧半轴齿轮不动而差速器壳旋转，行星轮绕自身轴线转动并沿不动侧半轴齿轮滚过，另一侧半轴齿轮则以差速器壳两倍的转速转动，故两驱动轮转速之和恒等于差速器壳转速的两倍；当差速器壳不动时，若一个车轮转动，行星轮在原地自转，并带动另一车轮以相同转速反向转动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p195:e1.  
+- **labelled_as**: 图8-82（差速器工作情况）图注中编号1、10对应半轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p195:e2.  
+- **labelled_as**: 图8-82图注中编号2对应差速器壳。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p195:e2.  
+- **labelled_as**: 图8-82图注中编号3、6对应半轴齿轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p195:e2.  
+- **labelled_as**: 图8-82图注中编号4对应十字轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p195:e2.  
+- **labelled_as**: 图8-82图注中编号5、11对应行星轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p195:e2.  
+- **labelled_as**: 图8-82图注中编号7对应从动齿轮；该图附注说明为明确显示，从动齿轮及主动轴以反向绘出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p195:e2.  
+- **labelled_as**: 图8-82图注中编号8对应主动齿轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p195:e2.  
+- **labelled_as**: 图8-82图注中编号9对应主传动轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p195:e2.  
+- **is_defined_as**: 半轴是装在差速器与驱动轮之间、用来传递转矩的实心轴，其内端一般经花键与差速器的半轴齿轮相连，外端以凸缘与驱动轮的轮毂相连（对应图8-83）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p196:e1.  
+- **has_category**: 按支承形式的不同，半轴分为全浮式半轴和半浮式半轴两类。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p196:e1.  
+- **has_property**: 全浮式半轴在载货汽车上应用广泛，只传递转矩；采用这种支承型式时，半轴两端除传递转矩外均不再承受任何反力与弯矩，「浮」的含义即卸除了半轴的弯曲载荷（对应图8-84）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p196:e1.  
+- **has_advantage**: 全浮式半轴容易拆装：只需拧下半轴凸缘上的螺栓就能抽出半轴，而车轮与桥壳照样能支承住汽车，给汽车维护带来方便。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p196:e1.  
+- **has_property**: 半浮式半轴除承受转矩外，其外端还要承受车轮传来的全部反力及弯矩（对应图8-85）；这种内端不受弯矩、外端承受全部弯矩的半轴称为半浮式半轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p196:e1.  
+- **labelled_as**: 图8-84与图8-85（全浮式/半浮式半轴支承示意图）共用图注中编号1对应半轴凸缘。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p196:e2.  
+- **labelled_as**: 图8-84与图8-85共用图注中编号2对应轮毂。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p196:e2.  
+- **labelled_as**: 图8-84与图8-85共用图注中编号3对应轮毂轴承。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p196:e2.  
+- **labelled_as**: 图8-84与图8-85共用图注中编号4对应半轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p196:e2.  
+- **labelled_as**: 图8-84与图8-85共用图注中编号5对应桥壳。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p196:e2.  
+- **labelled_as**: 图8-84与图8-85共用图注中编号6对应主减速器从动锥齿轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p196:e2.  
+- **has_property**: 半浮式半轴支承结构简单、成本低廉，广泛用于反力弯矩较小的各类轿车；缺点是拆装麻烦，且行驶中一旦折断将发生危险。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p197:e1.  
+- **has_part**: 行驶系的组成部分之一是车架（行驶系通常由车架、车桥、车轮、悬架等构成）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p198:e1.  
+- **has_part**: 行驶系的组成部分之一是车桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p198:e1.  
+- **has_part**: 行驶系的组成部分之一是车轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p198:e1.  
+- **has_part**: 行驶系的组成部分之一是悬架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p198:e1.  
+- **connected_to**: 车轮分别支承着驱动桥和从动桥，车桥再借助弹性悬架与车架相连。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p198:e1.  
+- **has_role**: 车架作为整台汽车的基体，把各相关总成连接为一个整体，是汽车的装配基础。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p198:e1.  
+- **has_function**: 行驶系功用之一：承接发动机经传动系输出的转矩，靠驱动轮与地面间的附着作用产生驱动力，使整车得以正常行驶。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p198:e2.  
+- **has_function**: 行驶系功用之一：支承汽车的总质量。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p198:e2.  
+- **has_function**: 行驶系功用之一：传递并支承路面施加在车轮上的各种反力，以及由这些反力形成的力矩。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p198:e2.  
+- **has_function**: 行驶系功用之一：尽量缓和不平路面带给车身的冲击与振动，使汽车行驶保持平顺。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p198:e2.  
+- **has_alias**: 车架俗称大梁。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p199:e1.  
+- **supported_by**: 车架经悬架装置坐落在车桥上；安装在车架上的总成与部件包括发动机、变速器、传动轴、前后悬架以及车身等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p199:e1.  
+- **has_function**: 车架的功用在于支承并连接汽车各总成，让各总成在汽车复杂多变的行驶过程中保持正确的相对位置，同时承受来自车内与车外的各种载荷。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p199:e1.  
+- **has_design_requirement**: 对车架的设计要求：具有足够的强度和适当的刚度；适当降低车架高度以降低汽车重心、保证行驶稳定性；并尽可能轻，以降低整车质量、提高汽车动力性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p199:e1.  
+- **has_type**: 车架的结构形式之一为边梁式车架（车架主要有边梁式、中梁式、综合式三种结构形式，见图9-2）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p199:e1.  
+- **has_type**: 车架的结构形式之一为中梁式车架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p199:e1.  
+- **has_type**: 车架的结构形式之一为综合式车架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p199:e1.  
+- **widely_used_in**: 边梁式车架在载货车上应用最广。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p199:e1.  
+- **widely_used_in**: 轿车普遍采用无梁式车架结构的承载式车身。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p199:e1.  
+- **has_structure**: 边梁式车架由两根分置两侧的纵梁与若干根横梁通过铆接或焊接的方法连成坚固的刚性构架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p199:e2.  
+- **has_structure**: 边梁式车架的纵梁通常用低合金钢板冲压成形，断面多为槽形，也有做成Z字形或箱形的；按车型与结构布置需要，纵梁可在水平面内或纵向平面内做成弯曲形状，断面可以是等断面或非等断面。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p199:e2.  
+- **is_variant_of**: X形车架属于边梁式车架的一种特殊形式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p199:e2.  
+- **has_structure**: 对于短而宽的轿车车架，为了降低重心并提高车架扭转刚度，通常做成前窄后宽且后部向上弯曲的X形，结构见图9-3。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p199:e2.  
+- **is_variant_of**: 梯形车架同样属于边梁式车架的一种特殊形式（见图9-4）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p200:e1.  
+- **has_structure**: 为保证高速轿车的行驶稳定性并改善乘员舒适性，汽车重心与车身底板应尽量压低，但底板降低不能妨碍转向轮偏转以及悬架变形时的车桥跳动；因此轿车车架通常前部较窄、在前后桥处向上弯曲、中部与车身地板对应处较为平低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p200:e1.  
+- **has_structure**: 车架纵梁一般用槽钢制成；大型货车的两根纵梁通常平行布置；中轻型货车、轿车和大客车的纵梁大多如图9-5所示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p200:e1.  
+- **has_structure**: 轿车和大型客车的车架在前后车桥上方带有较大弯曲度，使汽车重心与底板都较低，既提升行驶稳定性，又方便乘客上下车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p200:e1.  
+- **has_alias**: 中梁式车架又称脊骨式车架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p200:e2.  
+- **has_structure**: 中梁式车架仅有一根位于中央、贯穿前后的纵梁，中梁断面可做成管形或箱形。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p200:e2.  
+- **has_advantage**: 中梁式车架的优点：扭转刚度较大；车轮可获较大转向角，有利于提高越野性；与同吨位货车相比车架更轻、整车质量减小；重心较低、行驶稳定性好；强度与刚度较大；脊梁还能充当封闭传动轴的防尘套。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p200:e2.  
+- **used_in**: 中梁式车架被用在某些轿车和货车上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p200:e2.  
+- **widely_used_in**: 承载式车身为大部分轿车和大型客车所采用（见图9-6）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p200:e3.  
+- **has_advantage**: 承载式车身的优点：由于没有车架，可减轻整车质量；地板高度得以降低，乘员上下车方便。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p200:e3.  
+- **has_disadvantage**: 承载式车身的不足：传动系与悬架产生的振动和噪声会直接传进车内，因此需要采取隔音与防振措施。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p200:e3, book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p201:e1.  
+- **has_alias**: 车桥俗称车轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p201:e2.  
+- **has_function**: 车桥经悬架与车架（或承载式车身）相连，两端安装车轮；其功用是传递车架（或承载式车身）与车轮之间沿各方向的作用力以及相应力矩。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p201:e2.  
+- **classified_by**: 按悬架结构形式的不同，车桥分为整体式和断开式两类。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p201:e2.  
+- **has_feature**: 与独立悬架配套使用的是断开式车桥，属于活动关节式结构；与非独立悬架配套使用的是整体式车桥，其中部为刚性的实心或空心梁。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p201:e2.  
+- **classified_by**: 按用途不同，车桥可分成四类：转向桥、驱动桥、转向驱动桥与支持桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p201:e2.  
+- **has_feature**: 一般汽车多以前桥作为转向桥，转向桥与支持桥都属于从动桥；后桥或中、后两桥多为驱动桥；越野汽车及多数轿车的前桥则是转向驱动桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p201:e2.  
+- **has_function**: 转向桥通常布置在汽车前部，能使装在其两端的车轮偏转一定角度以实现汽车转向，同时还要承受车架与车轮之间的作用力及其引起的弯矩和转矩。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p201:e3.  
+- **has_type**: 转向桥分为整体式和断开式两种，其一为整体式转向桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p201:e3.  
+- **has_type**: 转向桥分为整体式和断开式两种，其二为断开式转向桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p201:e3.  
+- **widely_used_in**: 整体式转向桥在载货汽车上普遍采用，其结构基本相同（见图9-7）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p201:e3.  
+- **has_part**: 整体式转向桥主要由前轴、转向节、主销等组成，前轴是其组成件之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p201:e3.  
+- **has_part**: 整体式转向桥主要由前轴、转向节、主销等组成，转向节是其组成件之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p201:e3.  
+- **has_part**: 整体式转向桥主要由前轴、转向节、主销等组成，主销是其组成件之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p201:e3.  
+- **has_structure**: 前轴是转向桥的主体，通常由中碳钢经模锻而成；其端面做成工字形断面以提高抗弯强度，靠近两端处逐渐过渡为方形断面以提高抗扭刚度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p201:e3.  
+- **has_structure**: 前轴中部加工有两处支承钢板弹簧用的弹簧座，座上钻有四个安装U形螺栓（俗称骑马螺栓）的通孔，以及一个位于中心的钢板弹簧定位凹坑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p201:e3, book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p202:e1.  
+- **has_structure**: 前轴中部向下弯曲，可降低发动机安装位置，进而降低汽车质心、扩展驾驶人视野，并缩小传动轴同变速器输出轴之间的夹角。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p202:e1.  
+- **has_structure**: 转向节是一个叉形部件，上下两叉加工有同轴销孔，经主销与前轴相连，使前轮能够绕主销偏转一定角度，从而实现汽车转向。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p202:e1.  
+- **has_structure**: 为减小磨损，转向节销孔内压入青铜衬套；衬套上的润滑油槽在上端部切通，借助装在转向节上的油嘴注入润滑脂进行润滑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p202:e1.  
+- **has_part**: 为使转向灵活轻便，转向节下耳同前轴拳部之间安装有滚子推力轴承。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p202:e1.  
+- **has_function**: 主销的作用是把前轴与转向节铰接起来，使转向节能够绕主销摆动，实现车轮的转向。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p202:e1.  
+- **has_structure**: 主销中部切有凹槽，安装时主销固定螺栓与该凹槽配合，把主销固定在前轴的拳形孔中。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p202:e1.  
+- **has_feature**: 主销与转向节上的销孔之间采用间隙配合，以便实现转向。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p202:e1.  
+- **widely_used_in**: 轿车和微型客车上通常装用断开式转向桥，它与独立悬架相搭配，组成性能优良的转向桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p202:e2.  
+- **has_advantage**: 断开式转向桥可有效减少非簧载质量、降低发动机高度，从而提高汽车的行驶平顺性和操纵稳定性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p202:e2.  
+- **has_structure**: 以JL6360微型客车为例，其断开式转向桥（前桥，见图9-8）由车轮、减振器、上支点总成、缓冲弹簧等减振支承部件，以及转向节、大球头销总成、横向稳定杆总成、左右梯形臂、主转向臂、中臂、左右横拉杆、悬臂总成等转向传力部件组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p202:e2.  
+- **has_structure**: 该断开式转向桥中，部分臂与悬臂采用薄钢板焊接结构；主转向臂与中臂之间通过螺栓加橡胶衬套连接；左、右转向梯形臂借助大球头销总成与悬臂总成连接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p202:e2.  
+- **has_function**: 该断开式转向桥在具备承载传力功能的同时还应实现转向功能；它与转向器配合，由转向臂、中臂、纵拉杆、左、右横拉杆以及左、右梯形臂带动车轮偏转，实现汽车转向。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p202:e2.  
+- **has_definition**: 前轮驱动汽车与全轮驱动（4WD）汽车的前桥既承担转向桥的职能，又兼有驱动桥的作用，因此称为转向驱动桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p203:e1.  
+- **has_structure**: 整体式转向驱动桥（见图9-9）与一般驱动桥相同，由主减速器、差速器、半轴和桥壳组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p203:e1.  
+- **has_structure**: 由于转向时转向轮需绕主销偏转一定角度，与转向轮相连的半轴必须分成内、外两段（内半轴和外半轴），两段之间用万向节连接，一般采用等角速万向节。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p203:e1.  
+- **has_structure**: 整体式转向驱动桥的主销也分制成两段（或用球头销代替）；转向节的轴颈部分做成中空，以便外半轴从中穿过。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p203:e1.  
+- **widely_used_in**: 断开式转向驱动桥被轿车普遍采用，形式为断开式、独立悬架转向驱动桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p203:e1.  
+- **has_structure**: 以桑塔纳2000轿车前桥总成（图9-10）为例：车桥上端经左、右悬架与承载式车身连接，下端经左、右下摆臂与固定在车身上的副车架连接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p203:e1.  
+- **has_structure**: 该前桥上，悬架车轮轴承壳与下摆臂之间借助可移动球形接头连接，使前轮得以固定，并可通过下摆臂上的长孔调整车轮外倾角。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p203:e1.  
+- **has_part**: 为减小车辆转向时的车身倾斜，该前桥在副车架与下摆臂之间还装有横向稳定器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p203:e1.  
+- **labelled_as**: 图9-9整体式转向驱动桥示意图中，编号1标注的部件是主减速器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e1.  
+- **labelled_as**: 图9-9整体式转向驱动桥示意图中，编号2标注的部件是主减速器壳。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e1.  
+- **labelled_as**: 图9-9整体式转向驱动桥示意图中，编号3标注的部件是差速器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e1.  
+- **labelled_as**: 图9-9整体式转向驱动桥示意图中，编号4标注的部件是内半轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e1.  
+- **labelled_as**: 图9-9整体式转向驱动桥示意图中，编号5标注的部件是半轴套管。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e1.  
+- **labelled_as**: 图9-9整体式转向驱动桥示意图中，编号6标注的部件是万向节。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e1.  
+- **labelled_as**: 图9-9整体式转向驱动桥示意图中，编号7标注的部件是转向节轴颈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e1.  
+- **labelled_as**: 图9-9整体式转向驱动桥示意图中，编号8标注的部件是外半轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e1.  
+- **labelled_as**: 图9-9整体式转向驱动桥示意图中，编号9标注的部件是轮毂。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e1.  
+- **labelled_as**: 图9-9整体式转向驱动桥示意图中，编号10标注的部件是轮毂轴承。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e1.  
+- **labelled_as**: 图9-9整体式转向驱动桥示意图中，编号11标注的部件是转向节壳体。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e1.  
+- **labelled_as**: 图9-9整体式转向驱动桥示意图中，编号12标注的部件是车轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e1.  
+- **labelled_as**: 图9-9整体式转向驱动桥示意图中，编号13标注的部件是主销。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e1.  
+- **labelled_as**: 图9-9整体式转向驱动桥示意图中，编号14标注的部件是主销轴承。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e1.  
+- **labelled_as**: 图9-9整体式转向驱动桥示意图中，编号15标注的部件是球形支座。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e1.  
+- **labelled_as**: 图9-10桑塔纳2000轿车转向驱动桥图中，编号1和11标注的部件均为悬架。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e2.  
+- **labelled_as**: 图9-10桑塔纳2000轿车转向驱动桥图中，编号2标注的部件是前轮制动器总成。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e2.  
+- **labelled_as**: 图9-10桑塔纳2000轿车转向驱动桥图中，编号3标注的部件是制动盘。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e2.  
+- **labelled_as**: 图9-10桑塔纳2000轿车转向驱动桥图中，编号4和8标注的部件均为下摆臂。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e2.  
+- **labelled_as**: 图9-10桑塔纳2000轿车转向驱动桥图中，编号5标注的部件是副车架。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e2.  
+- **labelled_as**: 图9-10桑塔纳2000轿车转向驱动桥图中，编号6标注的部件是横向稳定器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e2.  
+- **labelled_as**: 图9-10桑塔纳2000轿车转向驱动桥图中，编号7标注的部件是传动半轴总成。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e2.  
+- **labelled_as**: 图9-10桑塔纳2000轿车转向驱动桥图中，编号9标注的部件是球形接头。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e2.  
+- **labelled_as**: 图9-10桑塔纳2000轿车转向驱动桥图中，编号10标注的部件是车轮轴承壳。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e2.  
+- **labelled_as**: 图9-10桑塔纳2000轿车转向驱动桥图中，编号12标注的部件是转向横拉杆。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e2.  
+- **labelled_as**: 图9-10桑塔纳2000轿车转向驱动桥图中，编号13标注的部件是转向装置总成。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e2.  
+- **labelled_as**: 图9-11传动半轴总成图中，编号1标注的部件是外万向节球形壳。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e1.  
+- **labelled_as**: 图9-11传动半轴总成图中，编号2和19标注的部件均为卡簧。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e1.  
+- **labelled_as**: 图9-11传动半轴总成图中，编号3和16标注的部件均为钢球。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e1.  
+- **labelled_as**: 图9-11传动半轴总成图中，编号4、10和21标注的部件均为夹箍。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e1.  
+- **labelled_as**: 图9-11传动半轴总成图中，编号5标注的部件是外万向节球笼。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e1.  
+- **labelled_as**: 图9-11传动半轴总成图中，编号6标注的部件是外万向节星形套。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e1.  
+- **labelled_as**: 图9-11传动半轴总成图中，编号7标注的部件是中间挡圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e1.  
+- **labelled_as**: 图9-11传动半轴总成图中，编号8和13标注的部件均为碟形弹簧。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e1.  
+- **labelled_as**: 图9-11传动半轴总成图中，编号9和12标注的部件均为橡胶护套。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e1.  
+- **labelled_as**: 图9-11传动半轴总成图中，编号11标注的部件是花键轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e1.  
+- **labelled_as**: 图9-11传动半轴总成图中，编号14标注的部件是内万向节星形套。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e1.  
+- **labelled_as**: 图9-11传动半轴总成图中，编号15标注的部件是内万向节球笼。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e1.  
+- **labelled_as**: 图9-11传动半轴总成图中，编号17标注的部件是内万向节球形壳。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e1.  
+- **labelled_as**: 图9-11传动半轴总成图中，编号18标注的部件是密封垫片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e1.  
+- **labelled_as**: 图9-11传动半轴总成图中，编号20标注的部件是内万向节护盖。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e1.  
+- **labelled_as**: 图9-12奥迪100型后支持桥图中，编号1标注的部件是后轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e3.  
+- **labelled_as**: 图9-12奥迪100型后支持桥图中，编号2标注的部件是纵臂。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e3.  
+- **labelled_as**: 图9-12奥迪100型后支持桥图中，编号3标注的部件是横向推力杆。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e3.  
+- **labelled_as**: 图9-12奥迪100型后支持桥图中，编号4标注的部件是支撑臂。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e3.  
+- **labelled_as**: 图9-12奥迪100型后支持桥图中，编号5标注的部件是减振器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e3.  
+- **labelled_as**: 图9-12奥迪100型后支持桥图中，编号6标注的部件是螺旋弹簧。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e3.  
+- **is_a**: 支持桥在桥的类型划分上属于从动桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e2.  
+- **applied_as**: 部分采用单桥驱动的三轴汽车把中桥或后桥用作支持桥，挂车上装的车桥也属于支持桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e2.  
+- **has_suspension**: 奥迪100型轿车的后支持桥配用的是四连杆式非独立悬架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e2.  
+- **has_part**: 奥迪100型后支持桥的主要组成件中包含后轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e2.  
+- **has_part**: 奥迪100型后支持桥的主要组成件中包含纵臂。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e2.  
+- **has_part**: 奥迪100型后支持桥的主要组成件中包含横向推力杆。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e2.  
+- **has_part**: 奥迪100型后支持桥的主要组成件中包含支撑臂。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e2.  
+- **has_part**: 奥迪100型后支持桥的主要组成件中包含减振器，其下端安装在后轴头上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e2.  
+- **has_part**: 奥迪100型后支持桥的主要组成件中包含螺旋弹簧，套装在减振器外面。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e2.  
+- **connected_to**: 奥迪100型后支持桥的后轴两端各连接一根轮毂轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e2.  
+- **has_part**: 奥迪100型后支持桥的轮毂轴上安装有制动器总成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e2.  
+- **defined_as**: 为了让汽车直线行驶稳定、操纵省力并减少轮胎与其他机件的磨损，需要使转向轮、转向节和前轴三者相对车架保持确定的安装位置关系，这种位置关系称为转向轮定位，也叫前轮定位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e4, book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p206:e1.  
+- **has_parameter**: 转向轮定位的四个参数之一是车轮外倾。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p206:e1.  
+- **has_parameter**: 转向轮定位的四个参数之一是主销后倾。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p206:e1.  
+- **has_parameter**: 转向轮定位的四个参数之一是主销内倾。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p206:e1.  
+- **has_parameter**: 转向轮定位的四个参数之一是前束。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p206:e1.  
+- **acts_as**: 在装有主销的转向桥上，汽车转向时转向车轮围绕主销的轴线偏转（图9-13a所示情形）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p206:e1.  
+- **uses_instead**: 大多数断开式转向桥不设置实体主销，改用上下两个球头销，两球头销球头中心的连心线起到主销轴线的作用（图9-13b所示情形）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p206:e1.  
+- **defined_as**: 主销后倾是指主销安装在前轴上时，其轴线向上的一端略微向后方倾斜的布置形式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p206:e2.  
+- **defined_as**: 主销后倾角指在垂直于汽车支承平面的纵向平面内，主销轴线与该支承平面垂线之间的夹角。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p206:e2.  
+- **generates**: 设置主销后倾可以形成回正力矩，借此保持汽车直线行驶的稳定性，并让转向后的回正操作更轻便。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p206:e2.  
+- **defined_as**: 主销后倾时，主销轴线的延长线与地面的交点a落在车轮与路面接触点b的前方，a与b两点间的距离被称为主销后倾移距。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p206:e3.  
+- **has_formula**: 回正力矩的大小为 M = F × l，其中 F 是路面对车轮的侧向反作用力（作用在接触点 b 处），l 是 b 点到主销轴线延长线之间的距离（书中记作力矩Fl）。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p207:e5.  
+- **has_effect**: 直线行驶时若转向轮受外力意外偏转，因路面侧向反作用力F不通过主销轴线，便形成与该偏转方向相反的力矩，把车轮推回原来的中间位置，从而维持直线行驶稳定；转向后的回正过程中该力矩同样帮助驾驶人回正车轮，使操作更省力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p206:e3, book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p207:e1.  
+- **has_effect**: 主销后倾角取得越大、行驶车速越高，所产生的回正力矩就越大，转向轮偏转后自动回正的能力也越强。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p207:e1.  
+- **has_limit**: 主销后倾角通常不宜超过2°～3°，否则转向时为克服回正力矩需要在转向盘上施加更大的力，导致转向沉重。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p207:e1.  
+- **has_exception**: 部分汽车使用超低压轮胎，因轮胎弹性较大，转向时胎面与路面的接触点会后移，使回正力矩增大，所以这类车的主销后倾角可以取更小，甚至取负值（即主销前倾）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p207:e1.  
+- **is_formed_by**: 主销后倾角一般是在把前轴连同悬架安装到车架上的过程中，通过让前轴向后倾斜来形成的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p207:e1.  
+- **defined_as**: 主销内倾是指主销安装在前轴上时，其轴线向上的一端略微朝内侧倾斜的布置形式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p207:e2.  
+- **defined_as**: 主销内倾角（书中记为β）指在垂直于汽车支承平面的横向平面内，主销轴线与该支承平面垂线之间的夹角。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p207:e2.  
+- **has_effect**: 主销内倾使主销轴线延长线与地面的交点到车轮中心平面与地面交点之间的距离C缩短，转向时路面阻力对主销轴线产生的力矩随之减小，驾驶人在转向盘上用的力得以减小，同时还能削弱路面不平经转向轮传回转向盘的冲击。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p207:e3.  
+- **has_effect**: 主销内倾还具有让转向轮自动回正的作用：转向轮在外力下绕主销偏转后，一旦外力消失便能自动回到原来的中间位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p207:e4, book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p208:e1.  
+- **works_by**: 由于主销内倾，转向轮绕主销偏转时其最低点需陷入路面以下h距离才能转过去；实际路面无法被压低，等效结果是车轮连同汽车前部被向上抬起h。外力消失后，转向轮在汽车前部重力作用下回到偏转前的中间位置，实现自动回正。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p208:e1.  
+- **has_effect**: 主销内倾角越大、转向轮偏转角越大，汽车前部被抬升的高度就越高，转向轮自动回正的作用也越强。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p208:e1.  
+- **has_limit**: 主销内倾角通常不大于8°，相应的偏置C一般为40～60mm；若内倾角过大（偏置C变小），转向时车轮在滚动的同时会对路面产生明显滑动，摩擦阻力增大，既使转向沉重又加快轮胎磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p208:e1.  
+- **has_effect**: 主销内倾角取得过小（偏置随之增大）时，汽车的行驶稳定性和制动稳定性都会变差。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p208:e1.  
+- **has_note**: 一些发动机前置、前轮驱动的轿车为了获得良好的行驶稳定性（尤其是制动稳定性），把主销内倾角取得比较大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p208:e1.  
+- **is_formed_by**: 整体式转向桥的主销内倾角，是在制造前轴时把主销销孔的轴线向上端向内倾斜加工而获得的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p208:e1.  
+- **differs_from**: 主销后倾和主销内倾都能让车轮自动回正并维持直线行驶稳定性，但二者的区别在于：后倾带来的回正作用随车速升高而增强，而内倾带来的回正作用几乎不受车速影响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p208:e2.  
+- **defined_as**: 车轮外倾（转向车轮外倾）是指转向轮装到转向节上之后，其旋转平面向上的一端朝外倾斜的现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p208:e3.  
+- **defined_as**: 车轮外倾角（书中记为α）是车轮旋转平面相对于同车辆支承面相垂直的那个纵向平面所张开的角度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p208:e3.  
+- **has_effect**: 设置车轮外倾角的作用在于提高车轮工作的安全性，并让转向操纵更轻便。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p208:e3.  
+- **compensates**: 主销与衬套、轮毂与轴承等部位都存在装配间隙；若空车时车轮正好垂直于路面，满载后这些间隙会变化且车桥因承载变形，车轮便会向内倾斜，使路面垂直反力的轴向分力压向轮毂外端的小轴承，加大该轴承和锁紧螺母的载荷、缩短其寿命，严重时还会损坏锁紧螺母导致车轮脱落，所以安装车轮时要预先留出一定外倾角来避免这些危害。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p208:e3.  
+- **cooperates_with**: 车轮外倾与主销内倾相互配合，可以进一步缩短偏置距离c，使转向更轻便；一定的外倾角还能让车轮与拱形路面相适应。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p208:e3.  
+- **has_limit**: 前轮外倾角通常取1°上下，不宜过大，否则轮胎会出现偏磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p208:e3.  
+- **has_exception**: 有些汽车把前轮外倾角设计成负值，目的是在转向时避免车身出现过分倾斜。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p208:e3.  
+- **defined_as**: 前轮前束是指车轮装到车桥上后，两个前车轮的中心平面并不平行、其前端略微向内侧收束的布置形式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p208:e4.  
+- **has_formula**: 前轮前束值为两前轮后端距离A与前端距离B之差，即 前束值 = A − B，其中A为两前轮后端的距离，B为两前轮前端的距离，且A大于B。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p208:e5.  
+- **has_effect**: 前轮前束用于抵消车轮外倾带来的不利影响，保证车轮不向外侧滚动，防止车轮侧滑并减轻轮胎磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p208:e4.  
+- **causes**: 由于存在外倾，汽车行驶时两个前轮类似两个锥体滚动，其轨迹会朝各自外侧滚开；但受车桥和转向横拉杆约束车轮无法真正外滚，于是滚动中被强制拉向内侧，产生向内的侧滑，使轮胎磨损加剧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p209:e1.  
+- **cooperates_with**: 有了前束，车轮滚动轨迹改为向内偏斜；只要前束值与外倾角搭配得当，车轮向内、向外滚动的偏斜量便能相互抵消，使车轮每一瞬时的滚动方向都朝向正前方，从而消除侧滑、减轻轮胎磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p209:e1.  
+- **adjusted_by**: 前轮前束值可以通过改变转向横拉杆的长度来进行调整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p209:e1.  
+- **has_value**: 前轮前束值的一般取值范围是0～12mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p209:e1.  
+- **has_function**: 车轮与轮胎是行驶系的重要部件，其功用包括：支承整车；缓和路面传来的冲击；借助轮胎与路面间的附着作用产生驱动力和制动力；转弯行驶时产生平衡离心的作用（该列举在页末被截断，未完）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p209:e2.  
+- **has_function**: 车轮与轮胎作为行驶系统的重要部件，其功用包括：支承整车；缓和来自路面的冲击；利用轮胎与路面之间的附着作用产生驱动力和制动力；转弯行驶时产生平衡离心力的侧抗力，并借助车轮产生的自动回正力矩使汽车保持直线行驶方向；此外还有助于提高通过性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e1.  
+- **has_definition**: 车轮是介于轮胎与车轴之间、承受负荷的旋转组件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e2.  
+- **has_part**: 车轮一般由轮毂、轮辋以及连接两者的辐板组成，轮毂是其组成部分之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e2.  
+- **has_part**: 车轮一般由轮毂、轮辋以及连接两者的辐板组成，轮辋是其组成部分之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e2.  
+- **has_part**: 车轮一般由轮毂、轮辋以及连接两者的辐板组成，辐板是其组成部分之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e2.  
+- **has_function**: 轮辋是车轮上用来安装并支承轮胎的部件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e2.  
+- **has_definition**: 辐板（书中也称轮辐）是车轮上把轮辋与轮毂连接起来的部件；连接轮毂和轮辋的钢质圆盘称为辐板。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e2.  
+- **has_classification**: 按轮辐的构造不同，车轮可分为辐板式和辐条式两类；此外还存在对开式、可反装式、组装轮辋式和可调式等车轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e3.  
+- **applicable_to**: 辐板式车轮在普通轿车以及轻、中型货车上被广泛采用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e3.  
+- **applicable_to**: 辐条式车轮多用于高级轿车和竞赛汽车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e3.  
+- **consists_of**: 辐板式车轮由挡圈、辐板、轮辋以及气门嘴伸出孔等部分组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e4.  
+- **has_manufacture**: 辐板大多采用冲压工艺制成，少数与轮辋铸成一体，后者主要用在重型汽车上；轿车的辐板用料较薄，常冲压成起伏多变的形状，以此提高刚度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e4.  
+- **mounted_on**: 以奥迪轿车车轮为例：轮胎装在钢制轮辋上，钢制轮辋上还装有平衡块和平衡块定位弹簧，轮辋与辐板连成一体。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e4.  
+- **mounted_on**: 辐板借助自身螺栓孔、用连接螺栓固定到车轮轮毂或制动鼓上，随后一起经轴承装到车轴上，辐板外侧再装车轮装饰罩。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e4.  
+- **has_feature**: 为防止汽车行驶时固定辐板的螺母自行松脱，两侧车轮的辐板固定螺栓采用旋向不同的螺纹：左侧用左旋螺纹，右侧用右旋螺纹。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e4.  
+- **applicable_to**: 装载质量较大的重型汽车多采用铸造辐条式车轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p211:e1.  
+- **has_structure**: 辐条式车轮中，轮辋借助螺栓和特殊形状的衬块固定到辐条上；为使轮辋与辐条良好对中，两者上都加工出配合锥面。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p211:e1.  
+- **has_variant**: 还有采用类似自行车的钢丝作辐条的车轮，因其质量小但价格昂贵、维修安装不便，仅用于赛车和某些高级轿车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p211:e1.  
+- **has_classification**: 轮辋的常见形式以深槽轮辋和平底轮辋两种为主，其余还有全斜底、半深槽、深槽宽、平底宽以及对开式等轮辋。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p211:e2.  
+- **has_structure**: 深槽轮辋是整体式结构，带有安放外胎胎圈的带肩凸缘；为便于拆装外胎，轮辋断面中部制成深凹槽。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p211:e3.  
+- **applicable_to**: 深槽轮辋主要用于轿车和轻型越野汽车；它结构简单、刚度大、质量较小，对小尺寸且弹性较大的轮胎最为合适。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p211:e3.  
+- **has_limitation**: 深槽轮辋的局限在于：尺寸较大、较硬的轮胎很难装进这种整体式轮辋内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p211:e3.  
+- **applicable_to**: 平底轮辋是我国货车上常用的一种轮辋形式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p211:e4.  
+- **has_structure**: 平底轮辋中部平直，一侧带有凸缘，另一侧用可拆卸的挡圈充当凸缘，并用一个开口锁圈来防止挡圈脱出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p211:e4.  
+- **has_assembly_procedure**: 平底轮辋安装轮胎的顺序为：先把轮胎套在轮辋上，再套上挡圈并将其向内推，直至越过轮辋上的环形槽，最后把开口的弹性锁圈嵌入环形槽中。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p211:e4, book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p212:e1.  
+- **has_structure**: 对开式轮辋由内外两部分组成，用螺栓连成一体，内、外轮辋的宽度可以相等也可以不相等；拆装轮胎时拆下螺母即可；挡圈是可拆的，有的则没有挡圈，改由与内轮辋制成一体的轮缘来起挡圈作用，内轮辋与辐板焊接在一起。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p212:e1.  
+- **requires**: 轮辋是轮胎的装配基础，轮胎装入不同轮辋时其变形位置与大小都会变化，因此每一种规格的轮胎以配用其规定的标准轮辋为宜；必要的时候，也可改用规格与标准轮胎相近的轮辋（即容许轮辋）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p212:e2.  
+- **has_risk**: 如果轮辋使用不当，会造成轮胎早期损坏，在轮辋过窄的情况下使用时尤其明显。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p212:e2.  
+- **has_function**: 轮胎的作用是：承受汽车的重力，与汽车悬架共同缓和行驶时受到的冲击并衰减由此产生的振动，从而保证乘坐舒适性和行驶平顺性；同时让车轮与路面之间保持好的附着性，使汽车的牵引性、制动性与通过性得以提高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p212:e3.  
+- **has_classification**: 汽车轮胎按胎体结构不同分为充气轮胎和实心轮胎，现代汽车绝大多数采用充气轮胎；充气轮胎按组成结构分为有内胎轮胎和无内胎轮胎两种；按用途分为载货汽车轮胎和轿车轮胎，载货汽车轮胎又分为重型、中型和轻型；按胎体中帘线排列方向的不同，还可分为普通斜交胎和子午线胎。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p212:e3.  
+- **consists_of**: 有内胎的充气轮胎一般由外胎、内胎和垫带三部分组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p212:e4.  
+- **has_definition**: 外胎是用来保护内胎、使其不受外来损害的强度高且富有弹性的外壳；外胎与地面接触的部分为外胎面，也称胎冠，是轮胎的主要工作部分。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p212:e4.  
+- **has_definition**: 胎肩是胎冠与胎侧之间的过渡部分。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p212:e4.  
+- **has_definition**: 胎缘是轮胎与轮辋相接触的部分，胎缘内部装有钢丝圈。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p212:e4.  
+- **has_definition**: 外胎的内侧为胎体，也称帘布层；胎体与胎冠之间的部分为缓冲层，也称带束层。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p212:e4, book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e1.  
+- **has_classification**: 按胎内空气压力大小，充气轮胎可分为三种：气压在 0.5～0.7MPa 者称为高压胎，0.15～0.45MPa 者为低压胎，0.15MPa 以下者为超低压胎。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e1.  
+- **has_function**: 垫带放置在的内胎与轮辋之间，其作用是防止内胎被轮辋以及外胎的胎圈擦伤和磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e1.  
+- **has_feature**: 现代汽车几乎全都采用低压胎，因为低压胎弹性好、断面宽、与道路接触面积大、壁薄而散热性良好，这些特点可提高汽车行驶的平顺性以及转向操纵的稳定性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e1.  
+- **has_structure**: 无内胎轮胎在结构和外观上与有内胎轮胎相似，不同之处在于它没有内胎，空气被直接压入外胎中，因此要求外胎与轮辋之间有很好的密封性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e2.  
+- **has_structure**: 无内胎轮胎的外胎内壁上附加有一层厚约 2～3mm、专门用来封气的橡胶密封层，它是用硫化方法粘附上去的；在密封层正对着胎面的下方，还贴有一层用未硫化橡胶的特殊混合物制成的自粘层，自粘层能把刺穿的孔自行粘合，故这种轮胎称为有自粘层的无内胎轮胎。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e2.  
+- **mounted_on**: 无内胎轮胎的气门嘴直接固定在轮辋上，两者之间垫有起密封作用的橡胶密封衬垫；铆接轮辋与辐板的铆钉自内侧塞入，并涂上一层橡胶。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e3.  
+- **has_function**: 无内胎轮胎的胎圈上制有若干道同轴的环形槽纹，在胎内空气压力作用下，这些槽纹可把胎圈牢靠地压紧在轮辋边缘处，以此保证轮胎与轮辋之间维持气密；但也有胎圈外表面光滑而没有槽纹的轮胎。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e3.  
+- **has_advantage**: 无内胎轮胎的优点：只有轮胎爆破时才会失效，穿孔时压力不会急剧下降，能安全地继续行驶；轮胎中不存在内外胎相互摩擦或被卡住所带来的损坏；气密性能较好，热量可直接经轮辋散出，工作温度因而较低，使用寿命更长；结构简单、质量较小。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e3.  
+- **consists_of**: 子午线轮胎在汽车上应用最广泛，它由胎圈、帘布层、带束层、胎冠和胎肩组成，并以带束层箍紧胎体。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e4.  
+- **has_feature**: 子午线轮胎的特点之一是：帘线排列方向与轮胎的子午断面一致，使帘线强度得到充分利用，其帘布层数一般比普通斜交胎可减少一半，胎体较柔软、弹性好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e4.  
+- **has_structure**: 子午线轮胎的帘布层帘线同胎面中心线保持 90° 夹角，在圆周方向上帘线之间仅依靠橡胶来连接；为承受行驶时产生的较大切向力，子午线胎设有若干层与子午断面呈大角度（交角 70°～75°）、高强度、不易拉伸的周向环形带束层，带束层通常用强度较高、拉伸变形小的织物帘布（如玻璃纤维、聚酰胺纤维等材料）或钢丝帘布制造。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e4, book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p214:e1.  
+- **compared_with**: 与普通斜交胎相比：子午线轮胎基本骨架的胎体帘线呈辐射状排列，所以胎侧部分柔软，而胎面内侧的带束层提高了外胎面（胎冠）的刚度；普通斜交胎则由胎体构成轮胎骨架，从外胎面（胎冠）到胎侧的柔软度是均匀的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p214:e1.  
+- **has_advantage**: 子午线轮胎的优点：①帘布层数少、胎侧薄，散热性能好；②胎冠偏厚并带有坚硬的带束层，难以被刺穿，行驶中变形量小，油耗可降低 3%～8%；③接地面积大、附着性能好，胎面滑移小、对地面单位压力也小，因而滚动阻力小、使用寿命长；④径向弹性大、缓冲性能好、负荷能力较大；⑤承受侧向力时接地面积基本不变，故转向行驶和高速行驶时稳定性好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p214:e2.  
+- **has_disadvantage**: 子午线轮胎的缺点是：胎侧过渡区容易出现裂口，制造技术要求高，成本也高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p214:e2.  
+- **has_classification**: 轮胎胎面花纹对轮胎性能影响很大，目前主要有普通花纹、混合花纹和越野花纹等几种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p214:e3.  
+- **has_feature**: 普通花纹的特点是花纹细而浅、花纹块的接地面积较大，耐磨与附着性能因此较好，适合在条件较好的硬路面上使用；其中纵向花纹轿车和货车均可选用，横向花纹仅用于货车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p214:e3.  
+- **has_feature**: 越野花纹的特点是凹部深而宽，在软路面上同地面的附着性好、越野能力突出，适合那些经常行驶在松软路面上的越野汽车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p214:e3.  
+- **has_feature**: 混合花纹的特点介于普通花纹与越野花纹两者之间，兼顾了两者的使用要求，适用于在城乡之间的路面上行驶的汽车，现代货车的驱动轮胎也多采用这种花纹。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p214:e3, book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p215:e1.  
+- **has_feature**: 拱形胎花纹和特种花纹具有更宽的断面、更低的接地比压，附着性好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p215:e1.  
+- **has_formula**: 轮胎尺寸标记中，D 为轮胎名义外径，d 为轮辋名义直径，H 为轮胎断面高度，B 为轮胎断面宽度；H 与 B 的比值称为高宽比，以百分比表示，即扁平率 = H/B×100%。扁平率要经圆整，再将其数值乘以 100 来表示，结果一般为 5 的倍数，例如轿车子午线轮胎常见 60、65、70、75、80 等扁平率系列。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p215:e2.  
+- **has_feature**: 轮胎扁平率越小，说明断面越宽，扁平率小的轮胎称为宽断面轮胎；宽断面轮胎的优点是接地面积大、接地比压小、磨损减小、滚动阻力也小、抗侧向稳定性强，因此在相同承载能力下其直径可以比普通轮胎减小，故在高速轿车上得到广泛应用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p215:e3.  
+- **has_content**: 国际标准化组织（ISO）规定的新轮胎规格标志包含六项：①轮胎名义断面宽度（单位 mm）；②名义高宽比；③结构标志；④轮辋名义直径（单位 in）；⑤负荷指数；⑥速度级别。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p215:e3.  
+- **decodes_to**: 轮胎标记示例：9.00-20 表示断面宽度为 9in、轮辋直径为 20in；如果该轮胎为子午线轮胎，则以 9.00R20 作标记。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p215:e3.  
+- **decodes_to**: 轮胎标记示例：国产红旗轿车装用的 185/80R14 90S 型轮胎中，185 表示轮胎名义断面宽度为 185mm，80 表示名义高宽比（H/B=0.80），R 表示子午线轮胎，14 表示轮辋名义直径为 14in，90 表示负荷指数，S 表示速度级别（对应的最高行驶速度为 180km/h）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p215:e3.  
+- **has_max_speed**: 普通斜交轮胎（速度级别 P）的最高行驶速度：名义直径 10in 时为 120km/h，12in 时为 135km/h，不小于 13in 时为 150km/h。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p215:e4.  
+- **has_max_speed**: 子午线轮胎（速度级别 Q）的最高行驶速度：名义直径 10in 时为 135km/h，12in 时为 145km/h，不小于 13in 时为 160km/h。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p215:e4.  
+- **has_max_speed**: 子午线轮胎（速度级别 S）的最高行驶速度：名义直径 10in 时为 150km/h，12in 时为 165km/h，不小于 13in 时为 180km/h。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p215:e4.  
+- **has_max_speed**: 子午线轮胎（速度级别 H）的最高行驶速度：名义直径 10in 一栏表中为“—”（未给出数值），12in 时为 195km/h，不小于 13in 时为 210km/h。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p215:e4.  
+- **has_function**: 悬架把路面施加在车轮上的法向反力（支持力）、切向反力（牵引力与制动力）、侧向反力以及这些反力产生的力矩传送到车架或承载式车身上，同时缓和并衰减行驶中产生的冲击和振动，使汽车保持正常行驶。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p216:e1.  
+- **has_part**: 悬架一般由弹性元件、减振器和导向机构三部分组成，弹性元件是其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p216:e2.  
+- **has_part**: 悬架一般由弹性元件、减振器和导向机构三部分组成，减振器是其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p216:e2.  
+- **has_part**: 悬架一般由弹性元件、减振器和导向机构三部分组成，导向机构是其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p216:e2.  
+- **has_function**: 为缓和冲击，悬架中除采用弹性充气轮胎外还必须设置弹性元件，让车架（或车身）与车桥（或车轮）之间形成弹性连接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p216:e2.  
+- **has_function**: 弹性系统受冲击后会产生振动，持续振动使乘员不舒适并易疲劳，因此悬架要具有减振作用，汽车悬架中都设有专门的减振器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p216:e2.  
+- **has_function**: 车轮相对车架和车身跳动时（尤其是转向轮）其运动轨迹须符合一定要求，悬架中某些传力构件因此同时承担引导车轮按规定轨迹跳动的任务，故称导向机构。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p216:e2.  
+- **has_subtype**: 汽车悬架按结构分为非独立悬架和独立悬架两大类，非独立悬架为其中一类。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p216:e3.  
+- **has_subtype**: 汽车悬架按结构分为非独立悬架和独立悬架两大类，独立悬架为其中一类。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p216:e3.  
+- **has_feature**: 非独立悬架的结构特点是两侧车轮用一根整体式车桥连接起来；当一侧车轮因路面不平跳动时，会带动另一侧车轮在汽车横向平面内摆动，所以称为非独立悬架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p216:e3.  
+- **has_feature**: 独立悬架的结构特点是车桥做成断开的，两侧车轮可以各自通过弹性悬架与车架（或车身）连接，能单独跳动、互不影响，所以称为独立悬架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p216:e3, book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p217:e1.  
+- **has_value**: 悬架可用的弹性元件包括钢板弹簧、螺旋弹簧、扭杆弹簧、空气弹簧、油气弹簧和橡胶弹簧等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p217:e2.  
+- **labelled_as**: 钢板弹簧又叫叶片弹簧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p217:e3.  
+- **has_structure**: 钢板弹簧由若干长度不等的合金弹簧片叠加组合而成，整体近似一根等强度梁。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p217:e3.  
+- **has_structure**: 主片是钢板弹簧中最长的一片，它的两端被弯成卷耳并装入衬套，再借弹簧销同固定在车架上的支架或吊耳铰接起来；钢板弹簧中部则通过U形螺栓与车桥固定在一起。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p217:e3.  
+- **has_function**: 钢板弹簧上的中心螺栓用来连接各弹簧片，并保证装配时各片之间的相对位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p217:e3.  
+- **has_value**: 中心螺栓到两端卷耳中心的距离相等时称为对称式钢板弹簧，不相等时称为非对称式钢板弹簧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p217:e3.  
+- **has_feature**: 钢板弹簧受载变形时各片相对滑动产生摩擦，可促使车架振动衰减；但片间干摩擦会把车轮所受冲击力传给车架并加剧各片磨损，所以装配时各片间要涂较稠的润滑剂（石墨润滑脂），并应定期保养。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p217:e4.  
+- **has_function**: 钢板弹簧既起缓冲作用又起导向作用；多片叠成的钢板弹簧本身具有一定减振能力，因此一些货车采用钢板弹簧作弹性元件的悬架中可以不装减振器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p217:e4.  
+- **used_in**: 螺旋弹簧广泛用在独立悬架中，特别是前轮独立悬架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p217:e5.  
+- **has_feature**: 螺旋弹簧的优点是：不需要润滑、不怕泥污；安置它需要的纵向空间不大；弹簧本身质量小。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p217:e5.  
+- **has_limitation**: 螺旋弹簧本身没有减振作用，所以螺旋弹簧悬架中必须另装减振器；它只能承受垂直载荷，因此必须装设导向机构来传递垂直力以外的各种力和力矩。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p218:e1.  
+- **has_value**: 螺旋弹簧以弹簧钢棒料卷制，既有刚度保持不变的圆柱形螺旋弹簧，也有刚度可以变化的圆锥形螺旋弹簧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p218:e1.  
+- **has_structure**: 扭杆弹簧是一根用弹簧钢制成的杆，断面通常为圆形，少数为矩形或管形；两端可做成花键、方形、六角形或带平面的圆柱形等形状，以便固定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p218:e2.  
+- **connected_to**: 扭杆弹簧一端固定在车架上，另一端固定在悬架的摆臂上，摆臂再与车轮相连。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p218:e2.  
+- **has_working_principle**: 车轮跳动时摆臂绕扭杆轴线摆动，使扭杆产生扭转弹性变形，借此保证车轮与车架之间的弹性联系。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p218:e2.  
+- **has_feature**: 扭杆弹簧单位质量的储能量是钢板弹簧的3倍，也比螺旋弹簧高；采用扭杆弹簧的悬架质量较小、结构较简单且不需润滑；调整扭杆固定端的安装角度容易实现车身高度的自动调节；左、右扭杆弹簧不能互换，为此左右扭杆上刻有不同的标记。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p218:e3.  
+- **has_working_principle**: 气体弹簧在密封容器中充入压缩气体，利用气体的可压缩性实现弹簧作用；载荷增加时容器内定量气体被压缩、气压升高、刚度增大，载荷减小时气压下降、刚度减小，因此具有较理想的变刚度弹性特性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p218:e4.  
+- **has_value**: 气体弹簧密封容器内充入的压缩气体气压为0.5～1.0MPa。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p218:e4.  
+- **has_subtype**: 气体弹簧分为空气弹簧和油气弹簧两种，空气弹簧为其中一种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p218:e4.  
+- **has_subtype**: 气体弹簧分为空气弹簧和油气弹簧两种，油气弹簧为其中一种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p218:e4.  
+- **has_structure**: 囊式空气弹簧由夹有帘线的橡胶气囊和密闭在其中的压缩空气组成；气囊内层用气密性橡胶制成、外层用耐油橡胶制成；气囊一般做成两节，也有单节或3、4节的，节数越多弹性越好；节与节之间围有钢质腰环，防止中间部分径向扩张和两节相互摩擦；气囊的上下盖板将气囊密闭。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p218:e5.  
+- **has_structure**: 膜式空气弹簧的密闭气囊是用橡胶膜片加上金属压制件构成的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p219:e1.  
+- **has_feature**: 与囊式空气弹簧相比，膜式空气弹簧的弹性特性曲线比较理想，刚度较小、车身自然振动频率较低；且尺寸较小、在车上便于布置，因此多用在轿车上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p219:e1.  
+- **has_structure**: 油气弹簧一般由气体弹簧和相当于液力减振器的液压缸组成，其中气体作为弹性介质、油液作为传力介质。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p219:e2.  
+- **has_value**: 油气弹簧按结构形式分为单气室、双气室（带反压气室）和两级压力式等；其中单气室又可再分为油气分隔式与油气不分隔式，前一种能防止油液乳化，充气也更方便。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p219:e2.  
+- **has_structure**: 轿车和轻型汽车用的单气室油气分隔式油气弹簧中：上、下半球室构成的球形气室固装在工作缸上，球形气室内腔用橡胶油气隔膜隔开；上半球室充入高压氮气，下半球室通过减振器阻尼阀与工作缸内腔相通并充满工作油液（减振器油）；油气隔膜把高压氮气和工作油液分开以避免油液乳化并便于充气保养；工作缸固定在车身（车架）上，活塞与导向缸连成一体，悬架活塞杆下端与悬架摆臂（或车桥）相连。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p219:e3.  
+- **has_working_principle**: 悬架摆臂（或车桥）相对车身（或车架）运动时，活塞连同活塞导向缸会在工作缸里上下滑动，工作油液随之经减振器阻尼阀往复流动，由此产生减振作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p219:e3.  
+- **has_working_principle**: 载荷增加、摆臂（车桥）与车身（车架）距离缩短时，活塞及导向缸上移使工作液内腔容积减小，工作液经压缩阀进入球形气室推动油气隔膜压缩氮气，氮气压力升高，直到氮气反作用力与外界载荷相等时活塞停止；载荷减小时，油气隔膜在高压氮气作用下下移，工作液经伸张阀流回工作缸内腔，推动活塞下移使摆臂与车身距离变长，直到传力与减小后的载荷相等；行驶中载荷不断变化，活塞便处于工作缸内不同位置；氮气密闭在球形气室内，载荷小则气体弹簧刚度小、载荷大则刚度大，故具有变刚度特性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p220:e1.  
+- **installed_parallel_with**: 大多数汽车的悬架系统内部都装有减振器，减振器与弹性元件是并联安装的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p220:e2.  
+- **has_function**: 设置减振器是为了让车架和车身的振动更快衰减，从而改善汽车行驶的平顺性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p220:e2.  
+- **has_working_principle**: 汽车上广泛使用的液压减振器，其基本原理是：车架与车桥往复相对运动的过程中，减振器内的油液一次次流过活塞上的阀孔；阀孔节流效应加上油液分子间的内摩擦力，形成了衰减振动的阻尼力，振动能量由此转化为热能，先被油液和减振器壳体吸收，再散发到大气中。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p220:e3.  
+- **has_value**: 液压减振器的阻尼力规律：阀门越大阻尼力越小，反之亦然；相对运动速度越大阻尼力越大，反之亦然。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p220:e4.  
+- **has_limitation**: 阻尼力越大振动衰减越快，但悬架弹性元件的缓冲效果发挥不出来、乘坐也不舒适；可见必须把弹性元件刚度和减振器阻尼力搭配得当，乘坐舒适性与操纵稳定性才能得到保证。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p220:e4.  
+- **has_value**: 汽车上应用最广泛的减振器是双向作用筒式减振器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p221:e1.  
+- **has_structure**: 双向作用筒式减振器有三个同心钢筒：外面是防尘罩，其上部吊耳与车架相连；中间是储油缸筒，内装一定量油液，下端吊耳与车桥相连；里面是工作缸筒，内装满油液。它还有压缩阀、伸张阀、流通阀和补偿阀四个阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p221:e2.  
+- **has_feature**: 双向作用筒式减振器中，流通阀和补偿阀是一般的单向阀，弹簧很弱：阀上油压作用力与弹簧弹力同向时阀关闭完全不通油，反向时很小的油压就能开启；压缩阀和伸张阀是卸载阀，弹簧较强、预紧力较大，只有油压增高到一定程度才开启，油压减低到一定程度即自行关闭。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p221:e2.  
+- **has_working_principle**: 压缩行程时车桥移近车架（或车身），减振器受压缩、活塞下移，下方腔室容积减小、油压升高，压力油顶开流通阀进入活塞上方腔室；由于活塞杆占去上腔部分容积，上腔增加的容积小于下腔减小的容积，其余油液只能压开压缩阀流回储油缸筒；油液流经这些阀孔时受到节流阻力，克服阻力消耗了振动能量，使振动衰减。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p221:e3.  
+- **has_working_principle**: 伸张行程时车桥相对远离车架（或车身），减振器受拉伸、活塞上移，上腔油压升高，上腔油液推开伸张阀流入下腔；同样因活塞杆的存在，上腔减小的容积小于下腔增加的容积，流出的油不足以充满下腔新增容积，下腔产生一定真空度，储油缸筒中的油液在真空度作用下推开补偿阀流进下腔补充。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p221:e4.  
+- **has_value**: 由于压缩行程和伸张行程它都能发挥减振作用，所以被叫作双向作用减振器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p221:e4.  

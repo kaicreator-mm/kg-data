@@ -1,0 +1,1773 @@
+{
+ "book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+ "chapter_id": "c09c",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1301",
+   "label": "车轮",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1302",
+   "label": "轮胎",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1303",
+   "label": "轮毂",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1304",
+   "label": "轮辋",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1305",
+   "label": "辐板（轮辐）",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1306",
+   "label": "辐板式车轮",
+   "kind": "Component",
+   "applicability": "普通轿车和轻、中型货车"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1307",
+   "label": "辐条式车轮",
+   "kind": "Component",
+   "applicability": "高级轿车、竞赛汽车、重型汽车"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1309",
+   "label": "气门嘴",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1310",
+   "label": "平衡块",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1316",
+   "label": "深槽轮辋",
+   "kind": "Component",
+   "applicability": "轿车及轻型越野汽车"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1317",
+   "label": "平底轮辋",
+   "kind": "Component",
+   "applicability": "我国货车"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1318",
+   "label": "对开式轮辋",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1320",
+   "label": "标准轮辋",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1321",
+   "label": "充气轮胎",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1323",
+   "label": "有内胎轮胎",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1324",
+   "label": "无内胎轮胎",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1325",
+   "label": "外胎",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1327",
+   "label": "垫带",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1329",
+   "label": "胎肩",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1331",
+   "label": "胎缘",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1333",
+   "label": "帘布层（胎体）",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1336",
+   "label": "低压胎",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1338",
+   "label": "橡胶密封层",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1340",
+   "label": "胎圈环形槽纹",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1342",
+   "label": "子午线轮胎",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1343",
+   "label": "普通斜交胎",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1345",
+   "label": "轮胎胎面花纹",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1346",
+   "label": "普通花纹",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1347",
+   "label": "混合花纹",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1348",
+   "label": "越野花纹",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1349",
+   "label": "拱形胎花纹",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1350",
+   "label": "扁平率（高宽比）",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1351",
+   "label": "轮胎规格标志（ISO）",
+   "kind": "Standard",
+   "applicability": ""
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0001",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1301",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "支承整车；缓和路面冲击；借轮胎与路面附着产生驱动力和制动力；转弯时产生平衡离心力的侧抗力并借自动回正力矩保持直线行驶；提高通过性",
+   "statement": "车轮与轮胎作为行驶系统的重要部件，其功用包括：支承整车；缓和来自路面的冲击；利用轮胎与路面之间的附着作用产生驱动力和制动力；转弯行驶时产生平衡离心力的侧抗力，并借助车轮产生的自动回正力矩使汽车保持直线行驶方向；此外还有助于提高通过性。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "该功用句自 p209 页末起跨页，前半部分（支承整车、缓和冲击、产生驱动力和制动力）位于上一章页码范围内，本条按跨页句合并登记。"
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0002",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1301",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "介于轮胎和车轴之间承受负荷的旋转组件",
+   "statement": "车轮是介于轮胎与车轴之间、承受负荷的旋转组件。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0003",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1301",
+   "predicate": "has_part",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1303",
+   "value": null,
+   "statement": "车轮一般由轮毂、轮辋以及连接两者的辐板组成，轮毂是其组成部分之一。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0004",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1301",
+   "predicate": "has_part",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1304",
+   "value": null,
+   "statement": "车轮一般由轮毂、轮辋以及连接两者的辐板组成，轮辋是其组成部分之一。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0005",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1301",
+   "predicate": "has_part",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1305",
+   "value": null,
+   "statement": "车轮一般由轮毂、轮辋以及连接两者的辐板组成，辐板是其组成部分之一。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0006",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1304",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "在车轮上安装和支承轮胎",
+   "statement": "轮辋是车轮上用来安装并支承轮胎的部件。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0007",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1305",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "在车轮上将轮辋和轮毂连接起来的部件",
+   "statement": "辐板（书中也称轮辐）是车轮上把轮辋与轮毂连接起来的部件；连接轮毂和轮辋的钢质圆盘称为辐板。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0008",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1301",
+   "predicate": "has_classification",
+   "object_id": null,
+   "value": "辐板式、辐条式；另有对开式、可反装式、组装轮辋式、可调式等",
+   "statement": "按轮辐的构造不同，车轮可分为辐板式和辐条式两类；此外还存在对开式、可反装式、组装轮辋式和可调式等车轮。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0009",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1306",
+   "predicate": "applicable_to",
+   "object_id": null,
+   "value": "普通轿车和轻、中型货车",
+   "statement": "辐板式车轮在普通轿车以及轻、中型货车上被广泛采用。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 普通轿车和轻、中型货车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0010",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1307",
+   "predicate": "applicable_to",
+   "object_id": null,
+   "value": "高级轿车、竞赛汽车",
+   "statement": "辐条式车轮多用于高级轿车和竞赛汽车。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 高级轿车、竞赛汽车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0011",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1306",
+   "predicate": "consists_of",
+   "object_id": null,
+   "value": "挡圈、辐板、轮辋、气门嘴伸出孔",
+   "statement": "辐板式车轮由挡圈、辐板、轮辋以及气门嘴伸出孔等部分组成。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0012",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1305",
+   "predicate": "has_manufacture",
+   "object_id": null,
+   "value": "多为冲压制成；少数与轮辋铸成一体（用于重型汽车）；轿车辐板冲压成起伏形状以提高刚度",
+   "statement": "辐板大多采用冲压工艺制成，少数与轮辋铸成一体，后者主要用在重型汽车上；轿车的辐板用料较薄，常冲压成起伏多变的形状，以此提高刚度。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0013",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1310",
+   "predicate": "mounted_on",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1304",
+   "value": null,
+   "statement": "以奥迪轿车车轮为例：轮胎装在钢制轮辋上，钢制轮辋上还装有平衡块和平衡块定位弹簧，轮辋与辐板连成一体。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0014",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1305",
+   "predicate": "mounted_on",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1303",
+   "value": null,
+   "statement": "辐板借助自身螺栓孔、用连接螺栓固定到车轮轮毂或制动鼓上，随后一起经轴承装到车轴上，辐板外侧再装车轮装饰罩。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0015",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1305",
+   "predicate": "has_feature",
+   "object_id": null,
+   "value": "辐板固定螺栓左侧左旋、右侧右旋，以防螺母自行松脱",
+   "statement": "为防止汽车行驶时固定辐板的螺母自行松脱，两侧车轮的辐板固定螺栓采用旋向不同的螺纹：左侧用左旋螺纹，右侧用右旋螺纹。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0016",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1307",
+   "predicate": "applicable_to",
+   "object_id": null,
+   "value": "装载质量较大的重型汽车",
+   "statement": "装载质量较大的重型汽车多采用铸造辐条式车轮。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p211:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 重型汽车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0017",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1307",
+   "predicate": "has_structure",
+   "object_id": null,
+   "value": "轮辋用螺栓和特殊形状衬块固定在辐条上；轮辋与辐条上加工配合锥面用于对中",
+   "statement": "辐条式车轮中，轮辋借助螺栓和特殊形状的衬块固定到辐条上；为使轮辋与辐条良好对中，两者上都加工出配合锥面。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p211:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0018",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1307",
+   "predicate": "has_variant",
+   "object_id": null,
+   "value": "钢丝辐条车轮：质量小、价格昂贵、维修安装不便",
+   "statement": "还有采用类似自行车的钢丝作辐条的车轮，因其质量小但价格昂贵、维修安装不便，仅用于赛车和某些高级轿车。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p211:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 赛车和某些高级轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0019",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1304",
+   "predicate": "has_classification",
+   "object_id": null,
+   "value": "深槽轮辋、平底轮辋；另有对开式、平底宽、半深槽、深槽宽、全斜底等",
+   "statement": "轮辋的常见形式以深槽轮辋和平底轮辋两种为主，其余还有全斜底、半深槽、深槽宽、平底宽以及对开式等轮辋。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p211:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0020",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1316",
+   "predicate": "has_structure",
+   "object_id": null,
+   "value": "整体式；带肩凸缘安放外胎胎圈；断面中部为深凹槽便于拆装",
+   "statement": "深槽轮辋是整体式结构，带有安放外胎胎圈的带肩凸缘；为便于拆装外胎，轮辋断面中部制成深凹槽。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p211:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0021",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1316",
+   "predicate": "applicable_to",
+   "object_id": null,
+   "value": "轿车及轻型越野汽车；适合小尺寸、弹性较大的轮胎",
+   "statement": "深槽轮辋主要用于轿车和轻型越野汽车；它结构简单、刚度大、质量较小，对小尺寸且弹性较大的轮胎最为合适。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p211:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 轿车及轻型越野汽车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0022",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1316",
+   "predicate": "has_limitation",
+   "object_id": null,
+   "value": "尺寸较大、较硬的轮胎很难装进整体轮辋",
+   "statement": "深槽轮辋的局限在于：尺寸较大、较硬的轮胎很难装进这种整体式轮辋内。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p211:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0023",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1317",
+   "predicate": "applicable_to",
+   "object_id": null,
+   "value": "我国货车常用",
+   "statement": "平底轮辋是我国货车上常用的一种轮辋形式。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p211:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 我国货车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0024",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1317",
+   "predicate": "has_structure",
+   "object_id": null,
+   "value": "中部平直；一侧凸缘；另一侧以可拆挡圈作凸缘；开口锁圈防止挡圈脱出",
+   "statement": "平底轮辋中部平直，一侧带有凸缘，另一侧用可拆卸的挡圈充当凸缘，并用一个开口锁圈来防止挡圈脱出。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p211:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0025",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1317",
+   "predicate": "has_assembly_procedure",
+   "object_id": null,
+   "value": "套轮胎→套挡圈并向内推过环形槽→嵌入开口弹性锁圈",
+   "statement": "平底轮辋安装轮胎的顺序为：先把轮胎套在轮辋上，再套上挡圈并将其向内推，直至越过轮辋上的环形槽，最后把开口的弹性锁圈嵌入环形槽中。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p211:e4",
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p212:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0026",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1318",
+   "predicate": "has_structure",
+   "object_id": null,
+   "value": "内外两部分螺栓连成一体；宽度可等可不等；挡圈可拆或以整体轮缘代替；内轮辋与辐板焊接",
+   "statement": "对开式轮辋由内外两部分组成，用螺栓连成一体，内、外轮辋的宽度可以相等也可以不相等；拆装轮胎时拆下螺母即可；挡圈是可拆的，有的则没有挡圈，改由与内轮辋制成一体的轮缘来起挡圈作用，内轮辋与辐板焊接在一起。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p212:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0027",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1302",
+   "predicate": "requires",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1320",
+   "value": null,
+   "statement": "轮辋是轮胎的装配基础，轮胎装入不同轮辋时其变形位置与大小都会变化，因此每一种规格的轮胎以配用其规定的标准轮辋为宜；必要的时候，也可改用规格与标准轮胎相近的轮辋（即容许轮辋）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p212:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0028",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1302",
+   "predicate": "has_risk",
+   "object_id": null,
+   "value": "轮辋使用不当会造成轮胎早期损坏，尤其装用过窄轮辋时",
+   "statement": "如果轮辋使用不当，会造成轮胎早期损坏，在轮辋过窄的情况下使用时尤其明显。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p212:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0029",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1302",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "承受汽车重力；与悬架共同缓和冲击、衰减振动；保证附着性以提高牵引性、制动性和通过性",
+   "statement": "轮胎的作用是：承受汽车的重力，与汽车悬架共同缓和行驶时受到的冲击并衰减由此产生的振动，从而保证乘坐舒适性和行驶平顺性；同时让车轮与路面之间保持好的附着性，使汽车的牵引性、制动性与通过性得以提高。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p212:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0030",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1302",
+   "predicate": "has_classification",
+   "object_id": null,
+   "value": "按胎体结构：充气/实心；按组成：有内胎/无内胎；按用途：载货/轿车（载货又分重中轻）；按帘线排列：普通斜交胎/子午线胎",
+   "statement": "汽车轮胎按胎体结构不同分为充气轮胎和实心轮胎，现代汽车绝大多数采用充气轮胎；充气轮胎按组成结构分为有内胎轮胎和无内胎轮胎两种；按用途分为载货汽车轮胎和轿车轮胎，载货汽车轮胎又分为重型、中型和轻型；按胎体中帘线排列方向的不同，还可分为普通斜交胎和子午线胎。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p212:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0031",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1323",
+   "predicate": "consists_of",
+   "object_id": null,
+   "value": "外胎、内胎、垫带",
+   "statement": "有内胎的充气轮胎一般由外胎、内胎和垫带三部分组成。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p212:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0032",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1325",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "保护内胎的高强度弹性外壳；外胎面（胎冠）是主要工作部分",
+   "statement": "外胎是用来保护内胎、使其不受外来损害的强度高且富有弹性的外壳；外胎与地面接触的部分为外胎面，也称胎冠，是轮胎的主要工作部分。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p212:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0033",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1329",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "胎冠与胎侧的过渡部分",
+   "statement": "胎肩是胎冠与胎侧之间的过渡部分。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p212:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0034",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1331",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "轮胎与轮辋相接触部分，内部有钢丝圈",
+   "statement": "胎缘是轮胎与轮辋相接触的部分，胎缘内部装有钢丝圈。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p212:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0035",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1333",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "外胎内侧为胎体（帘布层）；胎体与胎冠之间为缓冲层（带束层）",
+   "statement": "外胎的内侧为胎体，也称帘布层；胎体与胎冠之间的部分为缓冲层，也称带束层。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p212:e4",
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0036",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1321",
+   "predicate": "has_classification",
+   "object_id": null,
+   "value": "高压胎 0.5～0.7MPa；低压胎 0.15～0.45MPa；超低压胎 0.15MPa 以下",
+   "statement": "按胎内空气压力大小，充气轮胎可分为三种：气压在 0.5～0.7MPa 者称为高压胎，0.15～0.45MPa 者为低压胎，0.15MPa 以下者为超低压胎。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0037",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1327",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "垫在内胎与轮辋之间，防止内胎被轮辋及外胎胎圈擦伤和磨损",
+   "statement": "垫带放置在的内胎与轮辋之间，其作用是防止内胎被轮辋以及外胎的胎圈擦伤和磨损。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0038",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1336",
+   "predicate": "has_feature",
+   "object_id": null,
+   "value": "弹性好、断面宽、接触面积大、壁薄散热好；现代汽车几乎全采用",
+   "statement": "现代汽车几乎全都采用低压胎，因为低压胎弹性好、断面宽、与道路接触面积大、壁薄而散热性良好，这些特点可提高汽车行驶的平顺性以及转向操纵的稳定性。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 现代汽车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0039",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1324",
+   "predicate": "has_structure",
+   "object_id": null,
+   "value": "无内胎，空气直接压入外胎，要求外胎与轮辋间密封性好",
+   "statement": "无内胎轮胎在结构和外观上与有内胎轮胎相似，不同之处在于它没有内胎，空气被直接压入外胎中，因此要求外胎与轮辋之间有很好的密封性。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0040",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1338",
+   "predicate": "has_structure",
+   "object_id": null,
+   "value": "外胎内壁附加厚 2～3mm 的橡胶密封层（硫化粘附）；正对胎面下方贴自粘层，可自行粘合并刺穿孔",
+   "statement": "无内胎轮胎的外胎内壁上附加有一层厚约 2～3mm、专门用来封气的橡胶密封层，它是用硫化方法粘附上去的；在密封层正对着胎面的下方，还贴有一层用未硫化橡胶的特殊混合物制成的自粘层，自粘层能把刺穿的孔自行粘合，故这种轮胎称为有自粘层的无内胎轮胎。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0041",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1309",
+   "predicate": "mounted_on",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1304",
+   "value": null,
+   "statement": "无内胎轮胎的气门嘴直接固定在轮辋上，两者之间垫有起密封作用的橡胶密封衬垫；铆接轮辋与辐板的铆钉自内侧塞入，并涂上一层橡胶。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0042",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1340",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "气压作用下使胎圈紧贴在轮辋边缘上，保证轮胎与轮辋间的气密性",
+   "statement": "无内胎轮胎的胎圈上制有若干道同轴的环形槽纹，在胎内空气压力作用下，这些槽纹可把胎圈牢靠地压紧在轮辋边缘处，以此保证轮胎与轮辋之间维持气密；但也有胎圈外表面光滑而没有槽纹的轮胎。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0043",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1324",
+   "predicate": "has_advantage",
+   "object_id": null,
+   "value": "穿孔时压力不骤降可继续行驶；无内外胎摩擦卡住损坏；气密好、温度低、寿命长；结构简单质量小",
+   "statement": "无内胎轮胎的优点：只有轮胎爆破时才会失效，穿孔时压力不会急剧下降，能安全地继续行驶；轮胎中不存在内外胎相互摩擦或被卡住所带来的损坏；气密性能较好，热量可直接经轮辋散出，工作温度因而较低，使用寿命更长；结构简单、质量较小。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0044",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1342",
+   "predicate": "consists_of",
+   "object_id": null,
+   "value": "胎圈、帘布层、带束层、胎冠、胎肩，以带束层箍紧胎体",
+   "statement": "子午线轮胎在汽车上应用最广泛，它由胎圈、帘布层、带束层、胎冠和胎肩组成，并以带束层箍紧胎体。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0045",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1342",
+   "predicate": "has_feature",
+   "object_id": null,
+   "value": "帘线沿子午断面排列，帘布层数可减半，胎体柔软弹性好",
+   "statement": "子午线轮胎的特点之一是：帘线排列方向与轮胎的子午断面一致，使帘线强度得到充分利用，其帘布层数一般比普通斜交胎可减少一半，胎体较柔软、弹性好。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0046",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1342",
+   "predicate": "has_structure",
+   "object_id": null,
+   "value": "帘布层与胎面中心线成 90°；带束层与子午断面交角 70°～75°、高强度不易拉伸；材料为织物帘布（玻璃纤维、聚酰胺纤维等）或钢丝帘布",
+   "statement": "子午线轮胎的帘布层帘线同胎面中心线保持 90° 夹角，在圆周方向上帘线之间仅依靠橡胶来连接；为承受行驶时产生的较大切向力，子午线胎设有若干层与子午断面呈大角度（交角 70°～75°）、高强度、不易拉伸的周向环形带束层，带束层通常用强度较高、拉伸变形小的织物帘布（如玻璃纤维、聚酰胺纤维等材料）或钢丝帘布制造。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e4",
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p214:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0047",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1342",
+   "predicate": "compared_with",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1343",
+   "value": null,
+   "statement": "与普通斜交胎相比：子午线轮胎基本骨架的胎体帘线呈辐射状排列，所以胎侧部分柔软，而胎面内侧的带束层提高了外胎面（胎冠）的刚度；普通斜交胎则由胎体构成轮胎骨架，从外胎面（胎冠）到胎侧的柔软度是均匀的。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p214:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0048",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1342",
+   "predicate": "has_advantage",
+   "object_id": null,
+   "value": "散热好；不易刺穿、降油耗 3%～8%；附着好、滚动阻力小、寿命长；缓冲好、负荷能力大；侧向力下稳定性好",
+   "statement": "子午线轮胎的优点：①帘布层数少、胎侧薄，散热性能好；②胎冠偏厚并带有坚硬的带束层，难以被刺穿，行驶中变形量小，油耗可降低 3%～8%；③接地面积大、附着性能好，胎面滑移小、对地面单位压力也小，因而滚动阻力小、使用寿命长；④径向弹性大、缓冲性能好、负荷能力较大；⑤承受侧向力时接地面积基本不变，故转向行驶和高速行驶时稳定性好。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p214:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0049",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1342",
+   "predicate": "has_disadvantage",
+   "object_id": null,
+   "value": "胎侧过渡区易裂口；制造技术要求高；成本高",
+   "statement": "子午线轮胎的缺点是：胎侧过渡区容易出现裂口，制造技术要求高，成本也高。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p214:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0050",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1345",
+   "predicate": "has_classification",
+   "object_id": null,
+   "value": "普通花纹、混合花纹、越野花纹等",
+   "statement": "轮胎胎面花纹对轮胎性能影响很大，目前主要有普通花纹、混合花纹和越野花纹等几种。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p214:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0051",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1346",
+   "predicate": "has_feature",
+   "object_id": null,
+   "value": "花纹细而浅、接地面积大、耐磨附着好，适用于较好硬路面；纵向花纹轿车货车均可，横向花纹仅用于货车",
+   "statement": "普通花纹的特点是花纹细而浅、花纹块的接地面积较大，耐磨与附着性能因此较好，适合在条件较好的硬路面上使用；其中纵向花纹轿车和货车均可选用，横向花纹仅用于货车。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p214:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0052",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1348",
+   "predicate": "has_feature",
+   "object_id": null,
+   "value": "凹部深而宽，软路面附着好、越野能力强",
+   "statement": "越野花纹的特点是凹部深而宽，在软路面上同地面的附着性好、越野能力突出，适合那些经常行驶在松软路面上的越野汽车。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p214:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 经常在松软路面上使用的越野汽车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0053",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1347",
+   "predicate": "has_feature",
+   "object_id": null,
+   "value": "特点介于普通与越野花纹之间，适用于城乡路面，现代货车驱动轮多采用",
+   "statement": "混合花纹的特点介于普通花纹与越野花纹两者之间，兼顾了两者的使用要求，适用于在城乡之间的路面上行驶的汽车，现代货车的驱动轮胎也多采用这种花纹。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p214:e3",
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p215:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0054",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1349",
+   "predicate": "has_feature",
+   "object_id": null,
+   "value": "断面更宽、接地比压更低、附着性好",
+   "statement": "拱形胎花纹和特种花纹具有更宽的断面、更低的接地比压，附着性好。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p215:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0055",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1350",
+   "predicate": "has_formula",
+   "object_id": null,
+   "value": "扁平率 = H/B×100%",
+   "statement": "轮胎尺寸标记中，D 为轮胎名义外径，d 为轮辋名义直径，H 为轮胎断面高度，B 为轮胎断面宽度；H 与 B 的比值称为高宽比，以百分比表示，即扁平率 = H/B×100%。扁平率要经圆整，再将其数值乘以 100 来表示，结果一般为 5 的倍数，例如轿车子午线轮胎常见 60、65、70、75、80 等扁平率系列。",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p215:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0056",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1350",
+   "predicate": "has_feature",
+   "object_id": null,
+   "value": "扁平率越小断面越宽（宽断面轮胎）；接地面积大、比压小、磨损小、滚动阻力小、抗侧向稳定性强、同承载下直径可减小",
+   "statement": "轮胎扁平率越小，说明断面越宽，扁平率小的轮胎称为宽断面轮胎；宽断面轮胎的优点是接地面积大、接地比压小、磨损减小、滚动阻力也小、抗侧向稳定性强，因此在相同承载能力下其直径可以比普通轮胎减小，故在高速轿车上得到广泛应用。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p215:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0057",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1351",
+   "predicate": "has_content",
+   "object_id": null,
+   "value": "①名义断面宽度(mm)；②名义高宽比；③结构标志；④轮辋名义直径(in)；⑤负荷指数；⑥速度级别",
+   "statement": "国际标准化组织（ISO）规定的新轮胎规格标志包含六项：①轮胎名义断面宽度（单位 mm）；②名义高宽比；③结构标志；④轮辋名义直径（单位 in）；⑤负荷指数；⑥速度级别。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p215:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0058",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1351",
+   "predicate": "decodes_to",
+   "object_id": null,
+   "value": "9.00-20：断面宽度 9in、轮辋直径 20in；子午线胎记作 9.00R20",
+   "statement": "轮胎标记示例：9.00-20 表示断面宽度为 9in、轮辋直径为 20in；如果该轮胎为子午线轮胎，则以 9.00R20 作标记。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p215:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0059",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1351",
+   "predicate": "decodes_to",
+   "object_id": null,
+   "value": "185/80R14 90S：断面宽 185mm、高宽比 0.80、子午线、轮辋 14in、负荷指数 90、速度级别 S（最高 180km/h）",
+   "statement": "轮胎标记示例：国产红旗轿车装用的 185/80R14 90S 型轮胎中，185 表示轮胎名义断面宽度为 185mm，80 表示名义高宽比（H/B=0.80），R 表示子午线轮胎，14 表示轮辋名义直径为 14in，90 表示负荷指数，S 表示速度级别（对应的最高行驶速度为 180km/h）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p215:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 国产红旗轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0060",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1343",
+   "predicate": "has_max_speed",
+   "object_id": null,
+   "value": "速度级别 P：名义直径 10in→120km/h，12in→135km/h，≥13in→150km/h",
+   "statement": "普通斜交轮胎（速度级别 P）的最高行驶速度：名义直径 10in 时为 120km/h，12in 时为 135km/h，不小于 13in 时为 150km/h。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p215:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "速",
+    "度",
+    "级",
+    "别",
+    " ",
+    "P",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0061",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1342",
+   "predicate": "has_max_speed",
+   "object_id": null,
+   "value": "速度级别 Q：名义直径 10in→135km/h，12in→145km/h，≥13in→160km/h",
+   "statement": "子午线轮胎（速度级别 Q）的最高行驶速度：名义直径 10in 时为 135km/h，12in 时为 145km/h，不小于 13in 时为 160km/h。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p215:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "速",
+    "度",
+    "级",
+    "别",
+    " ",
+    "Q",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0062",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1342",
+   "predicate": "has_max_speed",
+   "object_id": null,
+   "value": "速度级别 S：名义直径 10in→150km/h，12in→165km/h，≥13in→180km/h",
+   "statement": "子午线轮胎（速度级别 S）的最高行驶速度：名义直径 10in 时为 150km/h，12in 时为 165km/h，不小于 13in 时为 180km/h。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p215:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "速",
+    "度",
+    "级",
+    "别",
+    " ",
+    "S",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0063",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1342",
+   "predicate": "has_max_speed",
+   "object_id": null,
+   "value": "速度级别 H：名义直径 10in→（表中为“—”，未给出），12in→195km/h，≥13in→210km/h",
+   "statement": "子午线轮胎（速度级别 H）的最高行驶速度：名义直径 10in 一栏表中为“—”（未给出数值），12in 时为 195km/h，不小于 13in 时为 210km/h。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p215:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "速",
+    "度",
+    "级",
+    "别",
+    " ",
+    "H",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0661",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1301",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1303",
+   "predicate": "has_part",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0003"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0662",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1301",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1304",
+   "predicate": "has_part",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0004"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0663",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1301",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1305",
+   "predicate": "has_part",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0005"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0664",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1310",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1304",
+   "predicate": "mounted_on",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0013"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0665",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1305",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1303",
+   "predicate": "mounted_on",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0014"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0666",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1302",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1320",
+   "predicate": "requires",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0027"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0667",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1309",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1304",
+   "predicate": "mounted_on",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0041"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0668",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1342",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1343",
+   "predicate": "compared_with",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09c:0047"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e1",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 210,
+   "printed_page_label": "204",
+   "section_id": "c09c",
+   "asset_id": "c09c-210-b01",
+   "locator": "MD page:210 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "车轮与轮胎功用跨页句的后半（侧抗力、自动回正、保持直线、提高通过性），支持功用 claim",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e2",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 210,
+   "printed_page_label": "204",
+   "section_id": "c09c",
+   "asset_id": "c09c-210-b03",
+   "locator": "MD page:210 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "车轮定义与组成（轮毂、轮辋、辐板）及轮辋、轮辐各自的定义句",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e3",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 210,
+   "printed_page_label": "204",
+   "section_id": "c09c",
+   "asset_id": "c09c-210-b04",
+   "locator": "MD page:210 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "车轮按轮辐构造的分类（辐板式、辐条式及其他四种）与两类各自的适用车型",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e4",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 210,
+   "printed_page_label": "204",
+   "section_id": "c09c",
+   "asset_id": "c09c-210-b05",
+   "locator": "MD page:210 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "辐板式车轮的组成、辐板制造工艺、奥迪车轮的装配关系描述及辐板螺栓左右旋向规定",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p211:e1",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 211,
+   "printed_page_label": "205",
+   "section_id": "c09c",
+   "asset_id": "c09c-211-b02",
+   "locator": "MD page:211 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "辐条式车轮的适用（重型汽车）、轮辋-衬块-螺栓-辐条连接与配合锥面对中，及钢丝辐条车轮特点",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p211:e2",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 211,
+   "printed_page_label": "205",
+   "section_id": "c09c",
+   "asset_id": "c09c-211-b05",
+   "locator": "MD page:211 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "轮辋类型总述：深槽与平底两种常见形式及对开式等其他五种形式",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p211:e3",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 211,
+   "printed_page_label": "205",
+   "section_id": "c09c",
+   "asset_id": "c09c-211-b07",
+   "locator": "MD page:211 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "深槽轮辋的整体结构、带肩凸缘、深凹槽、适用车型、优缺点",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p211:e4",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 211,
+   "printed_page_label": "205",
+   "section_id": "c09c",
+   "asset_id": "c09c-211-b08",
+   "locator": "MD page:211 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "平底轮辋的适用（我国货车）、结构（凸缘、可拆挡圈、开口锁圈）及装胎顺序前半",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p212:e1",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 212,
+   "printed_page_label": "206",
+   "section_id": "c09c",
+   "asset_id": "c09c-212-b03",
+   "locator": "MD page:212 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "平底轮辋装胎顺序收尾（锁圈嵌入环形槽）及对开式轮辋的结构与拆装特点",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p212:e2",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 212,
+   "printed_page_label": "206",
+   "section_id": "c09c",
+   "asset_id": "c09c-212-b04",
+   "locator": "MD page:212 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "轮辋作为轮胎装配基础的匹配原则（标准轮辋、容许轮辋）及轮辋不当使用致轮胎早期损坏",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p212:e3",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 212,
+   "printed_page_label": "206",
+   "section_id": "c09c",
+   "asset_id": "c09c-212-b05",
+   "locator": "MD page:212 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "轮胎的作用（承载、缓冲、附着）与轮胎按结构、组成、用途、帘线排列的多种分类",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p212:e4",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 212,
+   "printed_page_label": "206",
+   "section_id": "c09c",
+   "asset_id": "c09c-212-b06",
+   "locator": "MD page:212 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "有内胎充气轮胎由外胎、内胎、垫带组成，及胎冠、胎肩、胎缘、胎体（帘布层）的部位定义",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e1",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 213,
+   "printed_page_label": "207",
+   "section_id": "c09c",
+   "asset_id": "c09c-213-b02",
+   "locator": "MD page:213 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "缓冲层（带束层）位置、按气压分高压/低压/超低压胎的 MPa 范围、垫带作用及低压胎普及原因",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e2",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 213,
+   "printed_page_label": "207",
+   "section_id": "c09c",
+   "asset_id": "c09c-213-b04",
+   "locator": "MD page:213 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "无内胎轮胎的总体结构特点及 2～3mm 橡胶密封层与自粘层的构造",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e3",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 213,
+   "printed_page_label": "207",
+   "section_id": "c09c",
+   "asset_id": "c09c-213-b06",
+   "locator": "MD page:213 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "气门嘴固定与密封衬垫、铆钉密封、胎圈环形槽纹的气密作用及无内胎轮胎四条优点",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e4",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 213,
+   "printed_page_label": "207",
+   "section_id": "c09c",
+   "asset_id": "c09c-213-b08",
+   "locator": "MD page:213 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "子午线轮胎的组成（胎圈、帘布层、带束层、胎冠、胎肩）及特点①②（帘线方向、90°、70°～75° 交角）",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p214:e1",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 214,
+   "printed_page_label": "208",
+   "section_id": "c09c",
+   "asset_id": "c09c-214-b02",
+   "locator": "MD page:214 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "带束层材料（织物帘布或钢丝帘布）及子午线胎与斜交胎在胎体帘线排列和柔软度上的结构比较",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p214:e2",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 214,
+   "printed_page_label": "208",
+   "section_id": "c09c",
+   "asset_id": "c09c-214-b05",
+   "locator": "MD page:214 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "子午线轮胎五条优点（含降油耗 3%～8%）与缺点（胎侧过渡区易裂口、成本高）",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p214:e3",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 214,
+   "printed_page_label": "208",
+   "section_id": "c09c",
+   "asset_id": "c09c-214-b06",
+   "locator": "MD page:214 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "胎面花纹的分类及普通、越野、混合花纹各自的特点与适用路面",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p215:e1",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 215,
+   "printed_page_label": "209",
+   "section_id": "c09c",
+   "asset_id": "c09c-215-b02",
+   "locator": "MD page:215 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "混合花纹适用说明收尾及拱形胎花纹、特种花纹断面宽、接地比压低、附着好的特点",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p215:e2",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 215,
+   "printed_page_label": "209",
+   "section_id": "c09c",
+   "asset_id": "c09c-215-b03",
+   "locator": "MD page:215 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_FORMULA_DIRECT",
+   "observation_summary": "轮胎尺寸符号 D/d/H/B 含义及扁平率公式 H/B×100%，圆整后×100 表示、5 的倍数、轿车子午线胎系列",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p215:e3",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 215,
+   "printed_page_label": "209",
+   "section_id": "c09c",
+   "asset_id": "c09c-215-b05",
+   "locator": "MD page:215 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "宽断面轮胎优点、ISO 轮胎规格标志六项组成及 9.00-20、9.00R20、185/80R14 90S 三个标记示例",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p215:e4",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 215,
+   "printed_page_label": "209",
+   "section_id": "c09c",
+   "asset_id": "c09c-215-2",
+   "locator": "MD page:215 表9-1 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "observation_summary": "表9-1 四行：普通斜交胎 P 级与子午线胎 Q/S/H 级在名义直径 10/12/≥13in 下的最高行驶速度",
+   "reader_model": "kimi-executor"
+  }
+ ],
+ "open_questions": [
+  "p209 页末「第四节 车轮与轮胎」开头及车轮与轮胎功用句的前半部分位于上一章范围，本章 claim 0001 按跨页句合并登记，如上一章已抽功用句需注意去重。",
+  "第四节后续小节（从 p216 起为「第五节 悬架」，本节在 p215 表9-1 处结束，无页末截断小节）。",
+  "图9-19 至图9-28 均仅有图题与图注登记，reader 无图像输入，未读图，图中细节未抽取。"
+ ]
+}

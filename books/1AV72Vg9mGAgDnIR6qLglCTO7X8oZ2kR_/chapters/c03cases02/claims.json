@@ -106,8 +106,38 @@
    "applicability": ""
   },
   {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1018",
+   "label": "维修案例：发动机不能起动故障（碰撞事故整体拆装后）",
+   "kind": "Document",
+   "applicability": "2008年款广州本田雅阁2.0L轿车（R20A3发动机）"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1019",
+   "label": "CKP传感器脉冲板",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1020",
+   "label": "维修案例：不着车故障（高速行驶中故障灯点亮、1缸失火）",
+   "kind": "Document",
+   "applicability": "2008年款广州本田雅阁2.0L轿车"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1021",
+   "label": "1缸喷油器控制线（2号棕色线）",
+   "kind": "Wire",
+   "applicability": ""
+  },
+  {
    "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1022",
    "label": "DTC P0335（CKP传感器无信号）",
+   "kind": "FaultCode",
+   "applicability": ""
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1023",
+   "label": "DTC P0365（CMP传感器无信号）",
    "kind": "FaultCode",
    "applicability": ""
   },
@@ -115,6 +145,12 @@
    "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1024",
    "label": "DTC P0133（A/F传感器（传感器1）响应迟缓）",
    "kind": "FaultCode",
+   "applicability": ""
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1025",
+   "label": "凸轮轴位置（CMP）传感器",
+   "kind": "Sensor",
    "applicability": ""
   }
  ],
@@ -1696,6 +1732,557 @@
    ],
    "counterexamples": "",
    "unknowns": "本案例书中未附维修小结"
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0084",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1018",
+   "predicate": "has_symptom",
+   "object_id": null,
+   "value": "故障现象：车辆曾发生碰撞事故，发动机舱受损严重；因钣金喷漆整体拆下发动机，装复后不能起动。",
+   "statement": "实例1故障现象：2008年款广州本田雅阁2.0L轿车（R20A3发动机）曾发生碰撞事故，发动机舱受损严重；因需钣金喷漆而把发动机整体拆到车外，完工装复后发动机不能起动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0085",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1018",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "第1步：用火花塞做跳火实验，发现该车不能跳火。",
+   "statement": "实例1第1步：先利用火花塞做跳火实验，发现该车不能跳火。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0086",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1018",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "第2步：喷油器工作电压与电阻均正常，但打开点火开关瞬间燃油泵不运转；查电路图9号（20A）熔丝正常。",
+   "statement": "实例1第2步：检查喷油器的工作电压与电阻均正常，但打开点火开关的瞬间燃油泵不能运转；查看电路图，9号（20A）熔丝正常。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0087",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1018",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "第3步：曲轴后端（飞轮侧）的曲轴位置传感器有裂痕迹象；更换CKP传感器和点火线圈后仍不能起动。",
+   "statement": "实例1第3步：检查曲轴后端（即飞轮侧）的曲轴位置传感器，发现有裂痕的迹象；于是更换CKP传感器和点火线圈，还是不能起动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0088",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1018",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "第4步：HDS读码为P0335（CKP传感器无信号）和P0365（CMP传感器无信号）；两传感器单体示波线圈实测电阻无穷大，但更换两传感器后仍不能着车。",
+   "statement": "实例1第4步：用 HDS 本田专用检测仪读出 P0335（曲轴位置（CKP）传感器无信号）和 P0365（凸轮轴位置（CMP）传感器无信号），说明两只传感器及其线路异常，它们都装在曲轴后端的后面。对传感器单体示波线圈分别做导通实验，实测电阻均为无穷大；可是把凸轮轴位置传感器和曲轴位置传感器都换掉以后，发动机依旧无法起动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0089",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1018",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "第5步：清除故障码后，利用电控自诊系统进一步查看故障情况。",
+   "statement": "实例1第5步：清除故障码后，利用电控自诊系统进一步查看故障情况。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0090",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1018",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "第6步：SCS短接连线接维修诊断插头（驾驶人侧仪表板下），接通点火开关ON，故障码仍为P0335和P0365。",
+   "statement": "实例1第6步：用 SCS 短接连线接到维修诊断插头上，该插头在轿车内驾驶人侧仪表板下面，再把点火开关转到 ON；读出来的故障码仍是 P0335 和 P0365。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0091",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1018",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "第7步：ECM/PCM电源与搭铁无异常，两个传感器的线路测量均正常。",
+   "statement": "实例1第7步：检查燃油喷射系统的ECM/PCM电源和搭铁情况，未发现异常；测量两个传感器的线路均为正常状态。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0092",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1018",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "第8步：连接示波器，检查凸轮轴位置传感器与曲轴位置传感器的输出信号波形。",
+   "statement": "实例1第8步：接上示波器，分别查看凸轮轴位置传感器与曲轴位置传感器输出的信号波形。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0093",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1018",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "第9步：让起动机带着发动机转起来，示波器上看不到传感器输出的电压波形。",
+   "statement": "实例1第9步：让起动机带着发动机转起来，示波器上看不到传感器输出的电压波形。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0094",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1018",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "第10步：传感器刚更换、电阻在基准范围内、安装无松动，判断故障可能存在于CKP传感器脉冲板。",
+   "statement": "实例1第10步：该传感器刚更换、故障可能性不大，实测传感器电阻值在规定使用的基准值范围内，安装状态也没有松动；判断故障可能存在于CKP传感器脉冲板。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0095",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1018",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "第11步：拆曲轴检查脉冲板发现有裂痕；CKP传感器空气间隙应为0.2～0.5mm，否则难以引起磁力线变化而无输出信号电压。",
+   "statement": "实例1第11步：拆下曲轴检查 CKP 传感器脉冲板，发现板上有裂痕。书中说明，曲轴扭转会使正时带一侧的曲轴脉冲发生器产生更多检测错误；曲轴位置传感器通常的空气间隙应为 0.2～0.5mm，间隙不合适就难以引起磁力线变化，所以没有输出信号电压。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0096",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1018",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "第12步：按图3-7重新更换脉冲板，按标准力矩拧紧脉冲板的曲轴带轮固定螺栓。",
+   "statement": "实例1第12步：如图3-7所示重新更换脉冲板，然后按标准力矩拧紧CKP传感器脉冲板的曲轴带轮固定螺栓。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": "图3-7仅登记图题，脉冲板形态细节未读取（reader无图像输入）"
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0097",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1018",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "第13步：点火开关置起动位置，发动机立刻着车，故障彻底排除。",
+   "statement": "实例1第13步：把点火开关转到起动位置，发动机立刻着车，故障彻底排除。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0098",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1018",
+   "predicate": "has_finding",
+   "object_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1022",
+   "value": null,
+   "statement": "实例1的HDS诊断发现：读取到故障码P0335（CKP传感器无信号）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0099",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1018",
+   "predicate": "has_finding",
+   "object_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1023",
+   "value": null,
+   "statement": "实例1的HDS诊断发现：同时读取到故障码P0365（CMP传感器无信号），与P0335一起指向两个传感器及其线路异常。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0100",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1018",
+   "predicate": "has_finding",
+   "object_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1025",
+   "value": null,
+   "statement": "实例1排查中的中间处理：CMP传感器与CKP传感器的单体示波线圈实测电阻为无穷大，予以更换，但发动机仍不能着车，故非最终故障点。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0101",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1018",
+   "predicate": "has_finding",
+   "object_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1019",
+   "value": null,
+   "statement": "实例1书中判定的故障根源：CKP传感器脉冲板有裂痕——脉冲板受损使传感器空气间隙偏离0.2～0.5mm的正常范围，磁力线变化不足，传感器无输出信号电压。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0102",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1018",
+   "predicate": "has_outcome",
+   "object_id": null,
+   "value": "处理结果：更换CKP传感器脉冲板并按标准力矩紧固后，发动机立即着车，故障彻底排除。",
+   "statement": "实例1处理结果：重新更换CKP传感器脉冲板并按标准力矩拧紧曲轴带轮固定螺栓后，发动机立刻着车，故障彻底排除。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0103",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1020",
+   "predicate": "has_symptom",
+   "object_id": null,
+   "value": "故障现象：高速正常行驶时发动机故障灯突然点亮，加速踏板不起作用；停稳后重新起动无法正常起动。",
+   "statement": "实例2故障现象：2008年款广州本田雅阁2.0L轿车行驶1.1万km，在高速公路正常行驶时发动机故障灯突然点亮，随后加速踏板不起作用；待车辆停稳后重新起动，车辆无法正常起动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008年款广州本田雅阁2.0L轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0104",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1020",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "第1步：打开点火开关，故障灯能正常熄灭；尝试起动，不能正常起动。",
+   "statement": "实例2第1步：打开点火开关，发现发动机故障灯能正常熄灭；尝试起动车辆，不能正常起动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008年款广州本田雅阁2.0L轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0105",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1020",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "第2步：拆下4个火花塞检查，发现全部被汽油淹死。",
+   "statement": "实例2第2步：拆卸4个火花塞检查，发现4个火花塞全被汽油淹死。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008年款广州本田雅阁2.0L轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0106",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1020",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "第3步：清洁气缸与火花塞后勉强能起动，但怠速不稳、抖动厉害、故障灯点亮；踩加速踏板时故障灯闪烁、转速不升。",
+   "statement": "实例2第3步：清洁4个气缸及火花塞后装复试车，车辆可以勉强起动，但发动机怠速运转不稳、抖动得很厉害，且发动机故障灯点亮；此时踩下加速踏板，故障灯闪烁，发动机转速没有提升。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008年款广州本田雅阁2.0L轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0107",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1020",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "第4步：HDS读码并观察数据流，1缸失火次数明显偏高；可能原因含喷油器、火花塞、缸压、点火线圈、线路、燃油品质等；火花塞已排除。",
+   "statement": "实例2第4步：接上 HDS 读故障码并看数据流，1 缸的失火次数明显偏高，说明 1 缸工作不良。书中列举的可能原因有缸压过低、点火线圈故障、火花塞故障、喷油器故障、燃油品质不良以及相关线路故障等；火花塞先前已经拆检且没发现问题，所以先把它的可能排除。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008年款广州本田雅阁2.0L轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0108",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1020",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "第5步：4个点火线圈跳火试验各缸点火良好，排除点火线圈故障。",
+   "statement": "实例2第5步：对 4 个点火线圈做跳火试验，各缸点火都良好，因此可以先把点火线圈出问题的可能排除掉。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008年款广州本田雅阁2.0L轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0109",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1020",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "第6步：1缸与2缸喷油器互换后故障码仍指示1缸失火，说明1缸喷油器没有问题。",
+   "statement": "实例2第6步：将1缸喷油器与2缸喷油器互换后试车，故障码还是指示1缸失火，说明1缸喷油器也没有问题。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008年款广州本田雅阁2.0L轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0110",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1020",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "第7步：用燃油系统清洗剂代替汽油做着车实验，故障依旧。",
+   "statement": "实例2第7步：用燃油系统清洗剂代替汽油进行着火实验，发现故障依旧。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008年款广州本田雅阁2.0L轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0111",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1020",
+   "predicate": "has_diagnosis_step",
+   "object_id": null,
+   "value": "第8步：ON（Ⅱ）时PGM-FI主继电器1向ECM/PCM、喷油器和主继电器2供电；1缸喷油器1号黄/黑线12V正常，2号棕色线对搭铁电阻小于1Ω（已搭铁），其余3缸2号线均不搭铁，判断2号棕色线与搭铁短路。",
+   "statement": "实例2第8步：查阅电路图得知，点火开关转至ON（Ⅱ）位置时PGM-FI主继电器1通电，把蓄电池电源提供给ECM/PCM、喷油器和PGM-FI主继电器2；实测1缸喷油器2针插接器的1号黄/黑导线电压为12V（正常），而2号棕色线与搭铁之间电阻小于1Ω，即该线已经搭铁，说明1缸喷油器在点火开关打开时就开始喷油；同时测其余3个缸，1号黄/黑导线均为蓄电池电压、2号导线均不搭铁，据此判断1缸喷油器的2号棕色线与搭铁之间短路。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008年款广州本田雅阁2.0L轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0112",
+   "subject_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1020",
+   "predicate": "has_finding",
+   "object_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1021",
+   "value": null,
+   "statement": "实例2在本章范围内的判定：1缸喷油器的2号棕色导线与搭铁之间短路，导致点火开关打开时该喷油器即开始喷油。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008年款广州本田雅阁2.0L轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": "本案例在pdf 67页末截断，后续检查步骤与最终故障点在pdf 68（下一章范围）"
   }
  ],
  "edges": [
@@ -1775,6 +2362,41 @@
    "to_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1017",
    "predicate": "has_finding",
    "claim_id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0082"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0733",
+   "from_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1018",
+   "to_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1022",
+   "predicate": "has_finding",
+   "claim_id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0098"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0734",
+   "from_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1018",
+   "to_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1023",
+   "predicate": "has_finding",
+   "claim_id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0099"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0735",
+   "from_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1018",
+   "to_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1025",
+   "predicate": "has_finding",
+   "claim_id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0100"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0736",
+   "from_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1018",
+   "to_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1019",
+   "predicate": "has_finding",
+   "claim_id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0101"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0737",
+   "from_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1020",
+   "to_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1021",
+   "predicate": "has_finding",
+   "claim_id": "claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases02:0112"
   }
  ],
  "evidence": [
@@ -1909,11 +2531,48 @@
    "source_kind": "BOOK_BODY_DIRECT",
    "observation_summary": "MAP 传感器相关案例的测量数据、原因判定与更换结果。",
    "reader_model": "main-session (evidence reconstruction; claims by kimi-executor)"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e2",
+   "source_book_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_",
+   "pdf_page_index": 66,
+   "printed_page_label": "62",
+   "section_id": "c03cases02",
+   "asset_id": "",
+   "locator": "MD page:66 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "事故车装复后不能起动案例的现象与步骤1-5：跳火失败、燃油泵不运转、CKP传感器裂痕、双故障码与线圈电阻无穷大。",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e1",
+   "source_book_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_",
+   "pdf_page_index": 67,
+   "printed_page_label": "63",
+   "section_id": "c03cases02",
+   "asset_id": "",
+   "locator": "MD page:67 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "同一案例的步骤6-13：SCS短接复查、示波器无波形、脉冲板裂痕与空气间隙0.2～0.5mm说明、更换脉冲板后着车；含图3-7图题登记。",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e2",
+   "source_book_id": "book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_",
+   "pdf_page_index": 67,
+   "printed_page_label": "63",
+   "section_id": "c03cases02",
+   "asset_id": "",
+   "locator": "MD page:67 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "1缸失火不着车案例的现象与步骤1-8：火花塞被淹、数据流1缸失火偏高、跳火与互换排除、2号棕色线对搭铁短路；页末截断。",
+   "reader_model": "kimi-executor"
   }
  ],
  "open_questions": [
-  "本章在 kimi-executor 触发 5 小时用量上限时中断：原始 claims.json 在第 84 条处截断，前 83 条完整保留；其后案例与案例 1 的后续尚待续作。",
-  "图 3-1/3-2 流程图内部步骤文字未读取（reader 无图像输入）。",
-  "证据记录由主会话按 83 条 claim 的实际引用补齐；未新增图像核查。"
+  "实例2「不着车故障」在 pdf 67 页末（步骤8）截断，其后续步骤与最终故障点在 pdf 68，属下一章范围。",
+  "案例3「喷油器过脏故障」的案例头与步骤1-6 在 pdf 61（上一章 c03cases01 范围），本章仅承接其步骤7-9、处理结果与维修小结。",
+  "图3-3、3-4、3-5、3-6、3-7 仅按文字层登记图题，图内细节未读取（reader 无图像输入）。",
+  "本节「二、发动机不能起动故障的诊断排除与实例」的（一）故障诊断方法仅指向图3-6诊断流程，流程内容未读取，未抽成知识 claim。"
  ]
 }

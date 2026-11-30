@@ -3480,6 +3480,80 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e4.  
 - **shown_in_figure**: 图 2-19 用两个尺寸 P、D 以及它们之间的差值来标注轴承的弹开量。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p61:e5.  
+- **has_answer**: 第二篇问 9 问的是怎样检修曲轴；答案分别讲曲轴裂纹、轴颈磨损和弯曲的检验。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p62:e1.  
+- **has_part**: 检修曲轴时先检查有没有裂纹；书中给出磁力探伤法和浸油敲击法两种检查方法。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p62:e1.  
+- **has_step**: 磁力探伤法：用探伤器把零件磁化，在可能出现裂纹的地方撒磁粉；磁力线经过裂纹边缘时，磁粉会吸附在裂纹上，从而显出裂纹的位置和大小。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p62:e1.  
+- **has_step**: 浸油敲击法：把曲轴放在煤油里浸一会儿，取出擦干表面油膜，撒上白粉，再用锤子分段敲击每道曲柄臂；若某处出现明显油迹，说明那里有裂纹。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p62:e1.  
+- **has_step**: 先检视轴颈表面有无擦伤沟痕或烧伤，再用千分尺测量主轴颈和连杆轴颈的圆度、圆柱度误差（图 2-20）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p62:e1.  
+- **has_definition**: 书中给出的算法是：同一轴颈两个横截面上，最大直径与最小直径之差的一半作为该截面的圆柱度误差，取其中较大的表示该轴颈的圆度误差；再用同一轴颈两个横截面最大、最小直径差的一半表示圆柱度误差。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p62:e1.  
+- **has_definition**: 被测曲轴轴颈的圆度和圆柱度，用其同名轴颈中圆柱度的最大值表示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p62:e1.  
+- **has_limit**: 上述误差值不得大于 0.025mm，否则应按修理尺寸磨轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p62:e1.  
+- **has_step**: 测量时以曲轴两端公共轴线作基准，将百分表直接抵住中间轴颈，缓慢转动曲轴一整圈，读取百分表指针的最大摆动差（图 2-21）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p62:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p63:e1.  
+- **has_limit**: 摆动差大于 0.15mm 时应予修正；低于此限可结合磨削轴颈予以修正。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p63:e1.  
+- **shown_in_figure**: 图 2-20 画出在曲轴轴颈上进行测量的情形。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p62:e3.  
+- **has_answer**: 第二篇问 10 问的是怎样检查曲轴的轴向、径向间隙，以及主轴承瓦盖怎样安装；答案先讲径向间隙的三种检查方法。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p63:e2.  
+- **has_step**: 塑性间隙规检验法（图 2-22a）：清洁连杆轴颈，在轴颈中间放入一条塑性间隙规，装上轴承盖并按规定力矩拧紧螺栓（图 2-22b）；再拆下连杆盖，用检视规或千分尺测量被压扁间隙规最宽点的宽度，由压扁后的宽度间接换算出径向间隙（图 2-22c）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p63:e2.  
+- **has_limit**: 轴颈与轴承之间的间隙值通常为 0.025～0.05mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p63:e2.  
+- **has_reference**: 塑性间隙规的测量范围按色别分：绿色 0.025～0.076mm、红色 0.050～0.150mm、蓝色 0.100～0.230mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p63:e2.  
+- **has_rule**: 检查中如间隙逾限，应重新选配轴承；选配的基本原则是根据色标选轴承、根据间隙选轴承。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p63:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p64:e1.  
+- **has_rule**: 根据色标选轴承，即按轴颈的色标选择相应级别的轴承；例如切诺基汽车选配轴承时，可参照轴颈尺寸与相应轴承的对应关系，用色标直接选配轴瓦。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p64:e1.  
+- **has_consequence**: 曲轴轴承间隙过大可使润滑系油压过低并产生轴承异响；间隙过小则润滑不良，容易使轴承烧损，所以选配轴承必须严格控制间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p64:e1.  
+- **has_step**: 此时的选配程序：先检测曲轴轴颈，在此基础上选一定级别的轴承，安装并测量轴承间隙，再根据间隙大小调整轴承，直到间隙达到规定要求。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p64:e1.  
+- **shown_in_figure**: 图 2-22 的三幅分图标出：连杆轴颈与塑性间隙规、用扭力扳手紧固，以及压后的间隙规和检视规。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p64:e2.  
+- **has_step**: 通用量具检验法（图 2-23）：分别用千分尺和量缸表测出曲轴轴颈与轴承孔径，然后计算径向间隙值。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p64:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p65:e1.  
+- **has_step**: 经验法检查（图 2-24）：若单道主轴承的配合间隙符合标准，曲轴转动力矩应小于 10N·m；若连杆轴承配合间隙达到标准值，把连杆按规定装上轴颈后用手甩动其小头，连杆应能转动 1.25～1.75 圈。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p65:e1.  
+- **has_answer**: 问 10 的另一部分是曲轴轴向间隙测量与主轴承瓦盖安装顺序。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p65:e2.  
+- **has_step**: 测量准备：把带磁力底座的百分表固定在发动机前面或后面的缸体上；让百分表杆部平行于曲轴中心线放置，并调整表针校零。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p65:e2.  
+- **has_step**: 前后撬动曲轴并观察百分表读数（图 2-25），读数的最大值与最小值之差就是曲轴的轴向间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p65:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p66:e1.  
+- **has_limit**: 曲轴的轴向间隙通常为 0.05～0.15mm，其使用极限是 0.35mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p66:e1.  
+- **has_consequence**: 轴向间隙过小会使机件膨胀卡死；过大则形成轴向窜动，给活塞连杆组的机件带来不正常磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p66:e1.  
+- **has_step**: 检查曲轴轴向间隙，一般是在拆卸曲轴之前用撬杠把曲轴拨向一端，再用百分表或塞尺测量；间隙不符合技术要求时，可通过更换止推轴承片来调整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p66:e1.  
+- **has_step**: 另一种检查方法：将曲轴定位轴肩与轴承承推端面靠合，再用撬棒把曲轴挤向后端，随后用塞尺测量曲轴臂与止推轴瓦（或止推垫圈）之间的间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p66:e1.  
+- **shown_in_figure**: 图 2-25 标出用百分表测量曲轴轴向间隙的布置。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p66:e2.  
+- **has_answer**: 主轴承瓦盖的拆装也有规定顺序。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p66:e3.  
+- **has_step**: 拆卸（图 2-26）：按规定的顺序松开主轴承盖螺栓，从两边向中间依次均匀用力拆下。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p66:e3.  
+- **has_step**: 安装（图 2-27）：按轴承盖上打印的 1、2、3、4、5 标记由前向后顺序安装；曲轴轴承盖螺栓应由中间向两边交叉、对称，按 3、2、4、1、5 的顺序分 3 次拧紧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p66:e3, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p67:e1.  
+- **has_limit**: 最后紧固力矩为 65N·m，达到此力矩后再转 90°。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p67:e1.  
+- **shown_in_figure**: 图 2-26 为拆卸曲轴主轴承盖，图 2-27 为安装曲轴主轴承盖。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p67:e2.  
+- **applies_when**: 曲轴烧瓦、机油胶质过多或油质过差时，曲轴油道孔可能堵塞，因此必须清洗油道，并用压缩空气吹干。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p67:e1.  
+- **has_answer**: 问 11 的答案从飞轮外观检查开始：检查飞轮外表有无损伤、裂纹等缺陷（本页截断，后续在 pdf 68）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p67:e1.  
 - **has_part**: 图2-9整体式压力调节器分解图中编号1标注的部件是固定螺栓。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p44:e1.  
 - **has_part**: 图2-9整体式压力调节器分解图中编号2标注的部件是储油箱固定支架。  
@@ -6213,6 +6287,702 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e5.  
 - **has_formula**: 东风EQ1090E型汽车的主减速器（图8-76）中，主动锥齿轮与从动锥齿轮为一对准双曲面齿轮，其传动比 i0 = 6.33。  
   Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e6.  
+- **labelled_as**: 图8-75（单级主减速器齿轮）图注中编号1对应主动齿轮，即主动锥齿轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e2.  
+- **labelled_as**: 图8-75（单级主减速器齿轮）图注中编号2对应从动齿轮，即从动锥齿轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e2.  
+- **labelled_as**: 图8-76（东风EQ1090E型汽车主减速器）图注中编号1对应差速器轴承盖。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号2对应轴承调整螺母。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号3、13、17对应圆锥滚子轴承。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号4对应主减速器壳。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号5对应差速器壳。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号6对应支承螺栓。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号7对应从动锥齿轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号8对应进油道。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号9、14对应调整垫片。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号10对应防尘罩。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号11对应叉形凸缘。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号12对应油封。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号15对应轴承座。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号16对应回油道。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号18对应主动锥齿轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号19对应圆柱滚子轴承。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号20对应行星轮垫片。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号21对应行星轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号22对应半轴齿轮推力垫片。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号23对应半轴齿轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号24对应行星轮轴（十字轴）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **labelled_as**: 图8-76图注中编号25对应螺栓。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e3.  
+- **has_advantage**: 与弧齿锥齿轮相比，准双曲面齿轮传动更平稳，轮齿抗弯与接触强度更高，且主动轮轴线相对从动轮轴线偏移；该偏移特点在离地间隙不变时可降低汽车重心，有利于行驶稳定性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e1.  
+- **has_disadvantage**: 准双曲面齿轮传动的不足是齿面间相对滑动速度较大，必须采用加有防刮伤添加剂的专用准双曲面齿轮油，不得用普通齿轮润滑油替代，否则齿面易擦伤磨损、影响使用寿命。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p192:e1.  
+- **has_structure**: 双级主减速器由两对齿轮传动；当主减速器要求较大传动比、单级主减速器已无法保证足够离地间隙时采用（对应图8-78）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p193:e1.  
+- **is_defined_as**: 部分多轴驱动越野汽车为简化结构，去往后桥与中桥的动力在中桥与分动器之间共用一个万向传动装置，送往中桥的一部分动力再经中桥至后桥的万向传动装置传到后桥；装于这种中驱动桥的主减速器称为贯通式主减速器，8×8汽车驱动桥（图8-79）的两个中桥均采用它。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p193:e1.  
+- **labelled_as**: 图8-78（双级主减速器齿轮）图注中编号1对应圆锥主动齿轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p193:e3.  
+- **labelled_as**: 图8-78图注中编号2对应圆锥从动齿轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p193:e3.  
+- **labelled_as**: 图8-78图注中编号3对应圆柱主动齿轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p193:e3.  
+- **labelled_as**: 图8-78图注中编号4对应圆柱从动齿轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p193:e3.  
+- **labelled_as**: 图8-78图注中编号5对应差速器行星轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p193:e3.  
+- **has_property**: 图8-77a所示弧齿锥齿轮传动中，主、从动锥齿轮的轴线相交。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p193:e2.  
+- **has_property**: 图8-77b所示准双曲面齿轮传动中，主、从动锥齿轮的轴线相互偏移。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p193:e2.  
+- **has_function**: 差速器把主减速器传来的动力分配给左、右两半轴，并在必要时允许两半轴以不同转速旋转，使左、右驱动车轮相对地面做纯滚动而非滑动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p194:e1.  
+- **has_consequence**: 汽车转弯时外侧车轮移过的曲线距离大于内侧车轮（图8-80），若两轮固连在同一刚性轴上，外侧车轮边滚动边滑移、内侧车轮边滚动边滑转；车轮对地面的这类滑动会加剧轮胎磨损、增加动力消耗，并可能使转向和制动性能恶化。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p194:e1.  
+- **has_function**: 多轴驱动汽车各驱动桥之间由传动轴相连，若各桥驱动轮以相同角速度旋转，会出现类似轮间无差速器时的滑动现象；在驱动桥间设置轴间差速器，可使各驱动桥具有不同的输入角速度，从而消除各桥驱动轮的滑动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p194:e1.  
+- **has_category**: 差速器按工作特性分为普通齿轮式差速器和防滑差速器两大类。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p194:e1.  
+- **is_most_widely_used**: 汽车上应用最广泛的是普通齿轮差速器，其中锥齿轮差速器是目前应用最广泛的普通齿轮式差速器（图8-81示出桑塔纳2000轿车所用的锥齿轮差速器）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p194:e1.  
+- **has_structure**: 锥齿轮差速器由差速器壳、行星轮轴、两个行星轮、两个半轴齿轮及复合式推力垫片等组成；行星轮轴装入壳体后用止动销定位；行星轮与半轴齿轮的背面做成球面，同复合式推力垫片配合以减摩耐磨；半轴齿轮由螺纹套紧固；差速器整体经一对圆锥滚子轴承支承在变速器壳体中。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p194:e1.  
+- **power_flow**: 差速器的动力传递路线为：来自主减速器的动力先传给差速器壳、行星轮轴、行星轮、半轴齿轮，再经左、右两半轴传至驱动轮；按左右驱动轮遇到阻力的情况不同，差速器可使两轮等速或不等速转动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p195:e1.  
+- **operates_as**: 汽车直线行驶或在平坦道路上行驶时，两驱动轮转速相等，行星轮（图8-82中5、11）与差速器壳（2）一起旋转而不绕自身轴线自转，因此两半轴齿轮（3、6）的转速与从动齿轮（7）的转速相同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p195:e1.  
+- **operates_as**: 汽车转弯（如右转弯）时，滚动阻力大的一侧驱动轮行驶路程较短、转速较慢；行星轮（5、11）除随差速器壳公转外，还在转得较慢一侧的半轴齿轮（6）上滚动并绕十字轴（4）自转，其转速增加值等于较慢侧半轴齿轮的转速降低值，从而实现转弯时两驱动轮以不同速度旋转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p195:e1.  
+- **has_kinematic_relation**: 若一侧半轴齿轮不动而差速器壳旋转，行星轮绕自身轴线转动并沿不动侧半轴齿轮滚过，另一侧半轴齿轮则以差速器壳两倍的转速转动，故两驱动轮转速之和恒等于差速器壳转速的两倍；当差速器壳不动时，若一个车轮转动，行星轮在原地自转，并带动另一车轮以相同转速反向转动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p195:e1.  
+- **labelled_as**: 图8-82（差速器工作情况）图注中编号1、10对应半轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p195:e2.  
+- **labelled_as**: 图8-82图注中编号2对应差速器壳。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p195:e2.  
+- **labelled_as**: 图8-82图注中编号3、6对应半轴齿轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p195:e2.  
+- **labelled_as**: 图8-82图注中编号4对应十字轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p195:e2.  
+- **labelled_as**: 图8-82图注中编号5、11对应行星轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p195:e2.  
+- **labelled_as**: 图8-82图注中编号7对应从动齿轮；该图附注说明为明确显示，从动齿轮及主动轴以反向绘出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p195:e2.  
+- **labelled_as**: 图8-82图注中编号8对应主动齿轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p195:e2.  
+- **labelled_as**: 图8-82图注中编号9对应主传动轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p195:e2.  
+- **is_defined_as**: 半轴是装在差速器与驱动轮之间、用来传递转矩的实心轴，其内端一般经花键与差速器的半轴齿轮相连，外端以凸缘与驱动轮的轮毂相连（对应图8-83）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p196:e1.  
+- **has_category**: 按支承形式的不同，半轴分为全浮式半轴和半浮式半轴两类。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p196:e1.  
+- **has_property**: 全浮式半轴在载货汽车上应用广泛，只传递转矩；采用这种支承型式时，半轴两端除传递转矩外均不再承受任何反力与弯矩，「浮」的含义即卸除了半轴的弯曲载荷（对应图8-84）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p196:e1.  
+- **has_advantage**: 全浮式半轴容易拆装：只需拧下半轴凸缘上的螺栓就能抽出半轴，而车轮与桥壳照样能支承住汽车，给汽车维护带来方便。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p196:e1.  
+- **has_property**: 半浮式半轴除承受转矩外，其外端还要承受车轮传来的全部反力及弯矩（对应图8-85）；这种内端不受弯矩、外端承受全部弯矩的半轴称为半浮式半轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p196:e1.  
+- **labelled_as**: 图8-84与图8-85（全浮式/半浮式半轴支承示意图）共用图注中编号1对应半轴凸缘。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p196:e2.  
+- **labelled_as**: 图8-84与图8-85共用图注中编号2对应轮毂。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p196:e2.  
+- **labelled_as**: 图8-84与图8-85共用图注中编号3对应轮毂轴承。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p196:e2.  
+- **labelled_as**: 图8-84与图8-85共用图注中编号4对应半轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p196:e2.  
+- **labelled_as**: 图8-84与图8-85共用图注中编号5对应桥壳。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p196:e2.  
+- **labelled_as**: 图8-84与图8-85共用图注中编号6对应主减速器从动锥齿轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p196:e2.  
+- **has_property**: 半浮式半轴支承结构简单、成本低廉，广泛用于反力弯矩较小的各类轿车；缺点是拆装麻烦，且行驶中一旦折断将发生危险。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p197:e1.  
+- **has_part**: 行驶系的组成部分之一是车架（行驶系通常由车架、车桥、车轮、悬架等构成）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p198:e1.  
+- **has_part**: 行驶系的组成部分之一是车桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p198:e1.  
+- **has_part**: 行驶系的组成部分之一是车轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p198:e1.  
+- **has_part**: 行驶系的组成部分之一是悬架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p198:e1.  
+- **connected_to**: 车轮分别支承着驱动桥和从动桥，车桥再借助弹性悬架与车架相连。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p198:e1.  
+- **has_role**: 车架作为整台汽车的基体，把各相关总成连接为一个整体，是汽车的装配基础。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p198:e1.  
+- **has_function**: 行驶系功用之一：承接发动机经传动系输出的转矩，靠驱动轮与地面间的附着作用产生驱动力，使整车得以正常行驶。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p198:e2.  
+- **has_function**: 行驶系功用之一：支承汽车的总质量。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p198:e2.  
+- **has_function**: 行驶系功用之一：传递并支承路面施加在车轮上的各种反力，以及由这些反力形成的力矩。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p198:e2.  
+- **has_function**: 行驶系功用之一：尽量缓和不平路面带给车身的冲击与振动，使汽车行驶保持平顺。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p198:e2.  
+- **has_alias**: 车架俗称大梁。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p199:e1.  
+- **supported_by**: 车架经悬架装置坐落在车桥上；安装在车架上的总成与部件包括发动机、变速器、传动轴、前后悬架以及车身等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p199:e1.  
+- **has_function**: 车架的功用在于支承并连接汽车各总成，让各总成在汽车复杂多变的行驶过程中保持正确的相对位置，同时承受来自车内与车外的各种载荷。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p199:e1.  
+- **has_design_requirement**: 对车架的设计要求：具有足够的强度和适当的刚度；适当降低车架高度以降低汽车重心、保证行驶稳定性；并尽可能轻，以降低整车质量、提高汽车动力性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p199:e1.  
+- **has_type**: 车架的结构形式之一为边梁式车架（车架主要有边梁式、中梁式、综合式三种结构形式，见图9-2）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p199:e1.  
+- **has_type**: 车架的结构形式之一为中梁式车架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p199:e1.  
+- **has_type**: 车架的结构形式之一为综合式车架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p199:e1.  
+- **widely_used_in**: 边梁式车架在载货车上应用最广。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p199:e1.  
+- **widely_used_in**: 轿车普遍采用无梁式车架结构的承载式车身。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p199:e1.  
+- **has_structure**: 边梁式车架由两根分置两侧的纵梁与若干根横梁通过铆接或焊接的方法连成坚固的刚性构架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p199:e2.  
+- **has_structure**: 边梁式车架的纵梁通常用低合金钢板冲压成形，断面多为槽形，也有做成Z字形或箱形的；按车型与结构布置需要，纵梁可在水平面内或纵向平面内做成弯曲形状，断面可以是等断面或非等断面。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p199:e2.  
+- **is_variant_of**: X形车架属于边梁式车架的一种特殊形式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p199:e2.  
+- **has_structure**: 对于短而宽的轿车车架，为了降低重心并提高车架扭转刚度，通常做成前窄后宽且后部向上弯曲的X形，结构见图9-3。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p199:e2.  
+- **is_variant_of**: 梯形车架同样属于边梁式车架的一种特殊形式（见图9-4）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p200:e1.  
+- **has_structure**: 为保证高速轿车的行驶稳定性并改善乘员舒适性，汽车重心与车身底板应尽量压低，但底板降低不能妨碍转向轮偏转以及悬架变形时的车桥跳动；因此轿车车架通常前部较窄、在前后桥处向上弯曲、中部与车身地板对应处较为平低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p200:e1.  
+- **has_structure**: 车架纵梁一般用槽钢制成；大型货车的两根纵梁通常平行布置；中轻型货车、轿车和大客车的纵梁大多如图9-5所示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p200:e1.  
+- **has_structure**: 轿车和大型客车的车架在前后车桥上方带有较大弯曲度，使汽车重心与底板都较低，既提升行驶稳定性，又方便乘客上下车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p200:e1.  
+- **has_alias**: 中梁式车架又称脊骨式车架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p200:e2.  
+- **has_structure**: 中梁式车架仅有一根位于中央、贯穿前后的纵梁，中梁断面可做成管形或箱形。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p200:e2.  
+- **has_advantage**: 中梁式车架的优点：扭转刚度较大；车轮可获较大转向角，有利于提高越野性；与同吨位货车相比车架更轻、整车质量减小；重心较低、行驶稳定性好；强度与刚度较大；脊梁还能充当封闭传动轴的防尘套。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p200:e2.  
+- **used_in**: 中梁式车架被用在某些轿车和货车上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p200:e2.  
+- **widely_used_in**: 承载式车身为大部分轿车和大型客车所采用（见图9-6）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p200:e3.  
+- **has_advantage**: 承载式车身的优点：由于没有车架，可减轻整车质量；地板高度得以降低，乘员上下车方便。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p200:e3.  
+- **has_disadvantage**: 承载式车身的不足：传动系与悬架产生的振动和噪声会直接传进车内，因此需要采取隔音与防振措施。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p200:e3, book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p201:e1.  
+- **has_alias**: 车桥俗称车轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p201:e2.  
+- **has_function**: 车桥经悬架与车架（或承载式车身）相连，两端安装车轮；其功用是传递车架（或承载式车身）与车轮之间沿各方向的作用力以及相应力矩。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p201:e2.  
+- **classified_by**: 按悬架结构形式的不同，车桥分为整体式和断开式两类。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p201:e2.  
+- **has_feature**: 与独立悬架配套使用的是断开式车桥，属于活动关节式结构；与非独立悬架配套使用的是整体式车桥，其中部为刚性的实心或空心梁。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p201:e2.  
+- **classified_by**: 按用途不同，车桥可分成四类：转向桥、驱动桥、转向驱动桥与支持桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p201:e2.  
+- **has_feature**: 一般汽车多以前桥作为转向桥，转向桥与支持桥都属于从动桥；后桥或中、后两桥多为驱动桥；越野汽车及多数轿车的前桥则是转向驱动桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p201:e2.  
+- **has_function**: 转向桥通常布置在汽车前部，能使装在其两端的车轮偏转一定角度以实现汽车转向，同时还要承受车架与车轮之间的作用力及其引起的弯矩和转矩。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p201:e3.  
+- **has_type**: 转向桥分为整体式和断开式两种，其一为整体式转向桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p201:e3.  
+- **has_type**: 转向桥分为整体式和断开式两种，其二为断开式转向桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p201:e3.  
+- **widely_used_in**: 整体式转向桥在载货汽车上普遍采用，其结构基本相同（见图9-7）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p201:e3.  
+- **has_part**: 整体式转向桥主要由前轴、转向节、主销等组成，前轴是其组成件之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p201:e3.  
+- **has_part**: 整体式转向桥主要由前轴、转向节、主销等组成，转向节是其组成件之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p201:e3.  
+- **has_part**: 整体式转向桥主要由前轴、转向节、主销等组成，主销是其组成件之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p201:e3.  
+- **has_structure**: 前轴是转向桥的主体，通常由中碳钢经模锻而成；其端面做成工字形断面以提高抗弯强度，靠近两端处逐渐过渡为方形断面以提高抗扭刚度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p201:e3.  
+- **has_structure**: 前轴中部加工有两处支承钢板弹簧用的弹簧座，座上钻有四个安装U形螺栓（俗称骑马螺栓）的通孔，以及一个位于中心的钢板弹簧定位凹坑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p201:e3, book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p202:e1.  
+- **has_structure**: 前轴中部向下弯曲，可降低发动机安装位置，进而降低汽车质心、扩展驾驶人视野，并缩小传动轴同变速器输出轴之间的夹角。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p202:e1.  
+- **has_structure**: 转向节是一个叉形部件，上下两叉加工有同轴销孔，经主销与前轴相连，使前轮能够绕主销偏转一定角度，从而实现汽车转向。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p202:e1.  
+- **has_structure**: 为减小磨损，转向节销孔内压入青铜衬套；衬套上的润滑油槽在上端部切通，借助装在转向节上的油嘴注入润滑脂进行润滑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p202:e1.  
+- **has_part**: 为使转向灵活轻便，转向节下耳同前轴拳部之间安装有滚子推力轴承。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p202:e1.  
+- **has_function**: 主销的作用是把前轴与转向节铰接起来，使转向节能够绕主销摆动，实现车轮的转向。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p202:e1.  
+- **has_structure**: 主销中部切有凹槽，安装时主销固定螺栓与该凹槽配合，把主销固定在前轴的拳形孔中。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p202:e1.  
+- **has_feature**: 主销与转向节上的销孔之间采用间隙配合，以便实现转向。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p202:e1.  
+- **widely_used_in**: 轿车和微型客车上通常装用断开式转向桥，它与独立悬架相搭配，组成性能优良的转向桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p202:e2.  
+- **has_advantage**: 断开式转向桥可有效减少非簧载质量、降低发动机高度，从而提高汽车的行驶平顺性和操纵稳定性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p202:e2.  
+- **has_structure**: 以JL6360微型客车为例，其断开式转向桥（前桥，见图9-8）由车轮、减振器、上支点总成、缓冲弹簧等减振支承部件，以及转向节、大球头销总成、横向稳定杆总成、左右梯形臂、主转向臂、中臂、左右横拉杆、悬臂总成等转向传力部件组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p202:e2.  
+- **has_structure**: 该断开式转向桥中，部分臂与悬臂采用薄钢板焊接结构；主转向臂与中臂之间通过螺栓加橡胶衬套连接；左、右转向梯形臂借助大球头销总成与悬臂总成连接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p202:e2.  
+- **has_function**: 该断开式转向桥在具备承载传力功能的同时还应实现转向功能；它与转向器配合，由转向臂、中臂、纵拉杆、左、右横拉杆以及左、右梯形臂带动车轮偏转，实现汽车转向。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p202:e2.  
+- **has_definition**: 前轮驱动汽车与全轮驱动（4WD）汽车的前桥既承担转向桥的职能，又兼有驱动桥的作用，因此称为转向驱动桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p203:e1.  
+- **has_structure**: 整体式转向驱动桥（见图9-9）与一般驱动桥相同，由主减速器、差速器、半轴和桥壳组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p203:e1.  
+- **has_structure**: 由于转向时转向轮需绕主销偏转一定角度，与转向轮相连的半轴必须分成内、外两段（内半轴和外半轴），两段之间用万向节连接，一般采用等角速万向节。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p203:e1.  
+- **has_structure**: 整体式转向驱动桥的主销也分制成两段（或用球头销代替）；转向节的轴颈部分做成中空，以便外半轴从中穿过。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p203:e1.  
+- **widely_used_in**: 断开式转向驱动桥被轿车普遍采用，形式为断开式、独立悬架转向驱动桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p203:e1.  
+- **has_structure**: 以桑塔纳2000轿车前桥总成（图9-10）为例：车桥上端经左、右悬架与承载式车身连接，下端经左、右下摆臂与固定在车身上的副车架连接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p203:e1.  
+- **has_structure**: 该前桥上，悬架车轮轴承壳与下摆臂之间借助可移动球形接头连接，使前轮得以固定，并可通过下摆臂上的长孔调整车轮外倾角。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p203:e1.  
+- **has_part**: 为减小车辆转向时的车身倾斜，该前桥在副车架与下摆臂之间还装有横向稳定器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p203:e1.  
+- **labelled_as**: 图9-9整体式转向驱动桥示意图中，编号1标注的部件是主减速器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e1.  
+- **labelled_as**: 图9-9整体式转向驱动桥示意图中，编号2标注的部件是主减速器壳。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e1.  
+- **labelled_as**: 图9-9整体式转向驱动桥示意图中，编号3标注的部件是差速器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e1.  
+- **labelled_as**: 图9-9整体式转向驱动桥示意图中，编号4标注的部件是内半轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e1.  
+- **labelled_as**: 图9-9整体式转向驱动桥示意图中，编号5标注的部件是半轴套管。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e1.  
+- **labelled_as**: 图9-9整体式转向驱动桥示意图中，编号6标注的部件是万向节。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e1.  
+- **labelled_as**: 图9-9整体式转向驱动桥示意图中，编号7标注的部件是转向节轴颈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e1.  
+- **labelled_as**: 图9-9整体式转向驱动桥示意图中，编号8标注的部件是外半轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e1.  
+- **labelled_as**: 图9-9整体式转向驱动桥示意图中，编号9标注的部件是轮毂。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e1.  
+- **labelled_as**: 图9-9整体式转向驱动桥示意图中，编号10标注的部件是轮毂轴承。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e1.  
+- **labelled_as**: 图9-9整体式转向驱动桥示意图中，编号11标注的部件是转向节壳体。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e1.  
+- **labelled_as**: 图9-9整体式转向驱动桥示意图中，编号12标注的部件是车轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e1.  
+- **labelled_as**: 图9-9整体式转向驱动桥示意图中，编号13标注的部件是主销。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e1.  
+- **labelled_as**: 图9-9整体式转向驱动桥示意图中，编号14标注的部件是主销轴承。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e1.  
+- **labelled_as**: 图9-9整体式转向驱动桥示意图中，编号15标注的部件是球形支座。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e1.  
+- **labelled_as**: 图9-10桑塔纳2000轿车转向驱动桥图中，编号1和11标注的部件均为悬架。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e2.  
+- **labelled_as**: 图9-10桑塔纳2000轿车转向驱动桥图中，编号2标注的部件是前轮制动器总成。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e2.  
+- **labelled_as**: 图9-10桑塔纳2000轿车转向驱动桥图中，编号3标注的部件是制动盘。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e2.  
+- **labelled_as**: 图9-10桑塔纳2000轿车转向驱动桥图中，编号4和8标注的部件均为下摆臂。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e2.  
+- **labelled_as**: 图9-10桑塔纳2000轿车转向驱动桥图中，编号5标注的部件是副车架。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e2.  
+- **labelled_as**: 图9-10桑塔纳2000轿车转向驱动桥图中，编号6标注的部件是横向稳定器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e2.  
+- **labelled_as**: 图9-10桑塔纳2000轿车转向驱动桥图中，编号7标注的部件是传动半轴总成。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e2.  
+- **labelled_as**: 图9-10桑塔纳2000轿车转向驱动桥图中，编号9标注的部件是球形接头。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e2.  
+- **labelled_as**: 图9-10桑塔纳2000轿车转向驱动桥图中，编号10标注的部件是车轮轴承壳。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e2.  
+- **labelled_as**: 图9-10桑塔纳2000轿车转向驱动桥图中，编号12标注的部件是转向横拉杆。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e2.  
+- **labelled_as**: 图9-10桑塔纳2000轿车转向驱动桥图中，编号13标注的部件是转向装置总成。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p204:e2.  
+- **labelled_as**: 图9-11传动半轴总成图中，编号1标注的部件是外万向节球形壳。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e1.  
+- **labelled_as**: 图9-11传动半轴总成图中，编号2和19标注的部件均为卡簧。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e1.  
+- **labelled_as**: 图9-11传动半轴总成图中，编号3和16标注的部件均为钢球。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e1.  
+- **labelled_as**: 图9-11传动半轴总成图中，编号4、10和21标注的部件均为夹箍。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e1.  
+- **labelled_as**: 图9-11传动半轴总成图中，编号5标注的部件是外万向节球笼。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e1.  
+- **labelled_as**: 图9-11传动半轴总成图中，编号6标注的部件是外万向节星形套。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e1.  
+- **labelled_as**: 图9-11传动半轴总成图中，编号7标注的部件是中间挡圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e1.  
+- **labelled_as**: 图9-11传动半轴总成图中，编号8和13标注的部件均为碟形弹簧。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e1.  
+- **labelled_as**: 图9-11传动半轴总成图中，编号9和12标注的部件均为橡胶护套。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e1.  
+- **labelled_as**: 图9-11传动半轴总成图中，编号11标注的部件是花键轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e1.  
+- **labelled_as**: 图9-11传动半轴总成图中，编号14标注的部件是内万向节星形套。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e1.  
+- **labelled_as**: 图9-11传动半轴总成图中，编号15标注的部件是内万向节球笼。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e1.  
+- **labelled_as**: 图9-11传动半轴总成图中，编号17标注的部件是内万向节球形壳。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e1.  
+- **labelled_as**: 图9-11传动半轴总成图中，编号18标注的部件是密封垫片。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e1.  
+- **labelled_as**: 图9-11传动半轴总成图中，编号20标注的部件是内万向节护盖。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e1.  
+- **labelled_as**: 图9-12奥迪100型后支持桥图中，编号1标注的部件是后轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e3.  
+- **labelled_as**: 图9-12奥迪100型后支持桥图中，编号2标注的部件是纵臂。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e3.  
+- **labelled_as**: 图9-12奥迪100型后支持桥图中，编号3标注的部件是横向推力杆。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e3.  
+- **labelled_as**: 图9-12奥迪100型后支持桥图中，编号4标注的部件是支撑臂。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e3.  
+- **labelled_as**: 图9-12奥迪100型后支持桥图中，编号5标注的部件是减振器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e3.  
+- **labelled_as**: 图9-12奥迪100型后支持桥图中，编号6标注的部件是螺旋弹簧。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e3.  
+- **is_a**: 支持桥在桥的类型划分上属于从动桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e2.  
+- **applied_as**: 部分采用单桥驱动的三轴汽车把中桥或后桥用作支持桥，挂车上装的车桥也属于支持桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e2.  
+- **has_suspension**: 奥迪100型轿车的后支持桥配用的是四连杆式非独立悬架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e2.  
+- **has_part**: 奥迪100型后支持桥的主要组成件中包含后轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e2.  
+- **has_part**: 奥迪100型后支持桥的主要组成件中包含纵臂。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e2.  
+- **has_part**: 奥迪100型后支持桥的主要组成件中包含横向推力杆。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e2.  
+- **has_part**: 奥迪100型后支持桥的主要组成件中包含支撑臂。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e2.  
+- **has_part**: 奥迪100型后支持桥的主要组成件中包含减振器，其下端安装在后轴头上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e2.  
+- **has_part**: 奥迪100型后支持桥的主要组成件中包含螺旋弹簧，套装在减振器外面。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e2.  
+- **connected_to**: 奥迪100型后支持桥的后轴两端各连接一根轮毂轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e2.  
+- **has_part**: 奥迪100型后支持桥的轮毂轴上安装有制动器总成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e2.  
+- **defined_as**: 为了让汽车直线行驶稳定、操纵省力并减少轮胎与其他机件的磨损，需要使转向轮、转向节和前轴三者相对车架保持确定的安装位置关系，这种位置关系称为转向轮定位，也叫前轮定位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p205:e4, book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p206:e1.  
+- **has_parameter**: 转向轮定位的四个参数之一是车轮外倾。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p206:e1.  
+- **has_parameter**: 转向轮定位的四个参数之一是主销后倾。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p206:e1.  
+- **has_parameter**: 转向轮定位的四个参数之一是主销内倾。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p206:e1.  
+- **has_parameter**: 转向轮定位的四个参数之一是前束。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p206:e1.  
+- **acts_as**: 在装有主销的转向桥上，汽车转向时转向车轮围绕主销的轴线偏转（图9-13a所示情形）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p206:e1.  
+- **uses_instead**: 大多数断开式转向桥不设置实体主销，改用上下两个球头销，两球头销球头中心的连心线起到主销轴线的作用（图9-13b所示情形）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p206:e1.  
+- **defined_as**: 主销后倾是指主销安装在前轴上时，其轴线向上的一端略微向后方倾斜的布置形式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p206:e2.  
+- **defined_as**: 主销后倾角指在垂直于汽车支承平面的纵向平面内，主销轴线与该支承平面垂线之间的夹角。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p206:e2.  
+- **generates**: 设置主销后倾可以形成回正力矩，借此保持汽车直线行驶的稳定性，并让转向后的回正操作更轻便。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p206:e2.  
+- **defined_as**: 主销后倾时，主销轴线的延长线与地面的交点a落在车轮与路面接触点b的前方，a与b两点间的距离被称为主销后倾移距。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p206:e3.  
+- **has_formula**: 回正力矩的大小为 M = F × l，其中 F 是路面对车轮的侧向反作用力（作用在接触点 b 处），l 是 b 点到主销轴线延长线之间的距离（书中记作力矩Fl）。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p207:e5.  
+- **has_effect**: 直线行驶时若转向轮受外力意外偏转，因路面侧向反作用力F不通过主销轴线，便形成与该偏转方向相反的力矩，把车轮推回原来的中间位置，从而维持直线行驶稳定；转向后的回正过程中该力矩同样帮助驾驶人回正车轮，使操作更省力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p206:e3, book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p207:e1.  
+- **has_effect**: 主销后倾角取得越大、行驶车速越高，所产生的回正力矩就越大，转向轮偏转后自动回正的能力也越强。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p207:e1.  
+- **has_limit**: 主销后倾角通常不宜超过2°～3°，否则转向时为克服回正力矩需要在转向盘上施加更大的力，导致转向沉重。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p207:e1.  
+- **has_exception**: 部分汽车使用超低压轮胎，因轮胎弹性较大，转向时胎面与路面的接触点会后移，使回正力矩增大，所以这类车的主销后倾角可以取更小，甚至取负值（即主销前倾）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p207:e1.  
+- **is_formed_by**: 主销后倾角一般是在把前轴连同悬架安装到车架上的过程中，通过让前轴向后倾斜来形成的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p207:e1.  
+- **defined_as**: 主销内倾是指主销安装在前轴上时，其轴线向上的一端略微朝内侧倾斜的布置形式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p207:e2.  
+- **defined_as**: 主销内倾角（书中记为β）指在垂直于汽车支承平面的横向平面内，主销轴线与该支承平面垂线之间的夹角。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p207:e2.  
+- **has_effect**: 主销内倾使主销轴线延长线与地面的交点到车轮中心平面与地面交点之间的距离C缩短，转向时路面阻力对主销轴线产生的力矩随之减小，驾驶人在转向盘上用的力得以减小，同时还能削弱路面不平经转向轮传回转向盘的冲击。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p207:e3.  
+- **has_effect**: 主销内倾还具有让转向轮自动回正的作用：转向轮在外力下绕主销偏转后，一旦外力消失便能自动回到原来的中间位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p207:e4, book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p208:e1.  
+- **works_by**: 由于主销内倾，转向轮绕主销偏转时其最低点需陷入路面以下h距离才能转过去；实际路面无法被压低，等效结果是车轮连同汽车前部被向上抬起h。外力消失后，转向轮在汽车前部重力作用下回到偏转前的中间位置，实现自动回正。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p208:e1.  
+- **has_effect**: 主销内倾角越大、转向轮偏转角越大，汽车前部被抬升的高度就越高，转向轮自动回正的作用也越强。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p208:e1.  
+- **has_limit**: 主销内倾角通常不大于8°，相应的偏置C一般为40～60mm；若内倾角过大（偏置C变小），转向时车轮在滚动的同时会对路面产生明显滑动，摩擦阻力增大，既使转向沉重又加快轮胎磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p208:e1.  
+- **has_effect**: 主销内倾角取得过小（偏置随之增大）时，汽车的行驶稳定性和制动稳定性都会变差。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p208:e1.  
+- **has_note**: 一些发动机前置、前轮驱动的轿车为了获得良好的行驶稳定性（尤其是制动稳定性），把主销内倾角取得比较大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p208:e1.  
+- **is_formed_by**: 整体式转向桥的主销内倾角，是在制造前轴时把主销销孔的轴线向上端向内倾斜加工而获得的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p208:e1.  
+- **differs_from**: 主销后倾和主销内倾都能让车轮自动回正并维持直线行驶稳定性，但二者的区别在于：后倾带来的回正作用随车速升高而增强，而内倾带来的回正作用几乎不受车速影响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p208:e2.  
+- **defined_as**: 车轮外倾（转向车轮外倾）是指转向轮装到转向节上之后，其旋转平面向上的一端朝外倾斜的现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p208:e3.  
+- **defined_as**: 车轮外倾角（书中记为α）是车轮旋转平面相对于同车辆支承面相垂直的那个纵向平面所张开的角度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p208:e3.  
+- **has_effect**: 设置车轮外倾角的作用在于提高车轮工作的安全性，并让转向操纵更轻便。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p208:e3.  
+- **compensates**: 主销与衬套、轮毂与轴承等部位都存在装配间隙；若空车时车轮正好垂直于路面，满载后这些间隙会变化且车桥因承载变形，车轮便会向内倾斜，使路面垂直反力的轴向分力压向轮毂外端的小轴承，加大该轴承和锁紧螺母的载荷、缩短其寿命，严重时还会损坏锁紧螺母导致车轮脱落，所以安装车轮时要预先留出一定外倾角来避免这些危害。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p208:e3.  
+- **cooperates_with**: 车轮外倾与主销内倾相互配合，可以进一步缩短偏置距离c，使转向更轻便；一定的外倾角还能让车轮与拱形路面相适应。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p208:e3.  
+- **has_limit**: 前轮外倾角通常取1°上下，不宜过大，否则轮胎会出现偏磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p208:e3.  
+- **has_exception**: 有些汽车把前轮外倾角设计成负值，目的是在转向时避免车身出现过分倾斜。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p208:e3.  
+- **defined_as**: 前轮前束是指车轮装到车桥上后，两个前车轮的中心平面并不平行、其前端略微向内侧收束的布置形式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p208:e4.  
+- **has_formula**: 前轮前束值为两前轮后端距离A与前端距离B之差，即 前束值 = A − B，其中A为两前轮后端的距离，B为两前轮前端的距离，且A大于B。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p208:e5.  
+- **has_effect**: 前轮前束用于抵消车轮外倾带来的不利影响，保证车轮不向外侧滚动，防止车轮侧滑并减轻轮胎磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p208:e4.  
+- **causes**: 由于存在外倾，汽车行驶时两个前轮类似两个锥体滚动，其轨迹会朝各自外侧滚开；但受车桥和转向横拉杆约束车轮无法真正外滚，于是滚动中被强制拉向内侧，产生向内的侧滑，使轮胎磨损加剧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p209:e1.  
+- **cooperates_with**: 有了前束，车轮滚动轨迹改为向内偏斜；只要前束值与外倾角搭配得当，车轮向内、向外滚动的偏斜量便能相互抵消，使车轮每一瞬时的滚动方向都朝向正前方，从而消除侧滑、减轻轮胎磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p209:e1.  
+- **adjusted_by**: 前轮前束值可以通过改变转向横拉杆的长度来进行调整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p209:e1.  
+- **has_value**: 前轮前束值的一般取值范围是0～12mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p209:e1.  
+- **has_function**: 车轮与轮胎是行驶系的重要部件，其功用包括：支承整车；缓和路面传来的冲击；借助轮胎与路面间的附着作用产生驱动力和制动力；转弯行驶时产生平衡离心的作用（该列举在页末被截断，未完）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p209:e2.  
+- **has_function**: 车轮与轮胎作为行驶系统的重要部件，其功用包括：支承整车；缓和来自路面的冲击；利用轮胎与路面之间的附着作用产生驱动力和制动力；转弯行驶时产生平衡离心力的侧抗力，并借助车轮产生的自动回正力矩使汽车保持直线行驶方向；此外还有助于提高通过性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e1.  
+- **has_definition**: 车轮是介于轮胎与车轴之间、承受负荷的旋转组件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e2.  
+- **has_part**: 车轮一般由轮毂、轮辋以及连接两者的辐板组成，轮毂是其组成部分之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e2.  
+- **has_part**: 车轮一般由轮毂、轮辋以及连接两者的辐板组成，轮辋是其组成部分之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e2.  
+- **has_part**: 车轮一般由轮毂、轮辋以及连接两者的辐板组成，辐板是其组成部分之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e2.  
+- **has_function**: 轮辋是车轮上用来安装并支承轮胎的部件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e2.  
+- **has_definition**: 辐板（书中也称轮辐）是车轮上把轮辋与轮毂连接起来的部件；连接轮毂和轮辋的钢质圆盘称为辐板。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e2.  
+- **has_classification**: 按轮辐的构造不同，车轮可分为辐板式和辐条式两类；此外还存在对开式、可反装式、组装轮辋式和可调式等车轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e3.  
+- **applicable_to**: 辐板式车轮在普通轿车以及轻、中型货车上被广泛采用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e3.  
+- **applicable_to**: 辐条式车轮多用于高级轿车和竞赛汽车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e3.  
+- **consists_of**: 辐板式车轮由挡圈、辐板、轮辋以及气门嘴伸出孔等部分组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e4.  
+- **has_manufacture**: 辐板大多采用冲压工艺制成，少数与轮辋铸成一体，后者主要用在重型汽车上；轿车的辐板用料较薄，常冲压成起伏多变的形状，以此提高刚度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e4.  
+- **mounted_on**: 以奥迪轿车车轮为例：轮胎装在钢制轮辋上，钢制轮辋上还装有平衡块和平衡块定位弹簧，轮辋与辐板连成一体。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e4.  
+- **mounted_on**: 辐板借助自身螺栓孔、用连接螺栓固定到车轮轮毂或制动鼓上，随后一起经轴承装到车轴上，辐板外侧再装车轮装饰罩。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e4.  
+- **has_feature**: 为防止汽车行驶时固定辐板的螺母自行松脱，两侧车轮的辐板固定螺栓采用旋向不同的螺纹：左侧用左旋螺纹，右侧用右旋螺纹。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p210:e4.  
+- **applicable_to**: 装载质量较大的重型汽车多采用铸造辐条式车轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p211:e1.  
+- **has_structure**: 辐条式车轮中，轮辋借助螺栓和特殊形状的衬块固定到辐条上；为使轮辋与辐条良好对中，两者上都加工出配合锥面。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p211:e1.  
+- **has_variant**: 还有采用类似自行车的钢丝作辐条的车轮，因其质量小但价格昂贵、维修安装不便，仅用于赛车和某些高级轿车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p211:e1.  
+- **has_classification**: 轮辋的常见形式以深槽轮辋和平底轮辋两种为主，其余还有全斜底、半深槽、深槽宽、平底宽以及对开式等轮辋。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p211:e2.  
+- **has_structure**: 深槽轮辋是整体式结构，带有安放外胎胎圈的带肩凸缘；为便于拆装外胎，轮辋断面中部制成深凹槽。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p211:e3.  
+- **applicable_to**: 深槽轮辋主要用于轿车和轻型越野汽车；它结构简单、刚度大、质量较小，对小尺寸且弹性较大的轮胎最为合适。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p211:e3.  
+- **has_limitation**: 深槽轮辋的局限在于：尺寸较大、较硬的轮胎很难装进这种整体式轮辋内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p211:e3.  
+- **applicable_to**: 平底轮辋是我国货车上常用的一种轮辋形式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p211:e4.  
+- **has_structure**: 平底轮辋中部平直，一侧带有凸缘，另一侧用可拆卸的挡圈充当凸缘，并用一个开口锁圈来防止挡圈脱出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p211:e4.  
+- **has_assembly_procedure**: 平底轮辋安装轮胎的顺序为：先把轮胎套在轮辋上，再套上挡圈并将其向内推，直至越过轮辋上的环形槽，最后把开口的弹性锁圈嵌入环形槽中。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p211:e4, book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p212:e1.  
+- **has_structure**: 对开式轮辋由内外两部分组成，用螺栓连成一体，内、外轮辋的宽度可以相等也可以不相等；拆装轮胎时拆下螺母即可；挡圈是可拆的，有的则没有挡圈，改由与内轮辋制成一体的轮缘来起挡圈作用，内轮辋与辐板焊接在一起。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p212:e1.  
+- **requires**: 轮辋是轮胎的装配基础，轮胎装入不同轮辋时其变形位置与大小都会变化，因此每一种规格的轮胎以配用其规定的标准轮辋为宜；必要的时候，也可改用规格与标准轮胎相近的轮辋（即容许轮辋）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p212:e2.  
+- **has_risk**: 如果轮辋使用不当，会造成轮胎早期损坏，在轮辋过窄的情况下使用时尤其明显。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p212:e2.  
+- **has_function**: 轮胎的作用是：承受汽车的重力，与汽车悬架共同缓和行驶时受到的冲击并衰减由此产生的振动，从而保证乘坐舒适性和行驶平顺性；同时让车轮与路面之间保持好的附着性，使汽车的牵引性、制动性与通过性得以提高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p212:e3.  
+- **has_classification**: 汽车轮胎按胎体结构不同分为充气轮胎和实心轮胎，现代汽车绝大多数采用充气轮胎；充气轮胎按组成结构分为有内胎轮胎和无内胎轮胎两种；按用途分为载货汽车轮胎和轿车轮胎，载货汽车轮胎又分为重型、中型和轻型；按胎体中帘线排列方向的不同，还可分为普通斜交胎和子午线胎。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p212:e3.  
+- **consists_of**: 有内胎的充气轮胎一般由外胎、内胎和垫带三部分组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p212:e4.  
+- **has_definition**: 外胎是用来保护内胎、使其不受外来损害的强度高且富有弹性的外壳；外胎与地面接触的部分为外胎面，也称胎冠，是轮胎的主要工作部分。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p212:e4.  
+- **has_definition**: 胎肩是胎冠与胎侧之间的过渡部分。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p212:e4.  
+- **has_definition**: 胎缘是轮胎与轮辋相接触的部分，胎缘内部装有钢丝圈。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p212:e4.  
+- **has_definition**: 外胎的内侧为胎体，也称帘布层；胎体与胎冠之间的部分为缓冲层，也称带束层。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p212:e4, book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e1.  
+- **has_classification**: 按胎内空气压力大小，充气轮胎可分为三种：气压在 0.5～0.7MPa 者称为高压胎，0.15～0.45MPa 者为低压胎，0.15MPa 以下者为超低压胎。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e1.  
+- **has_function**: 垫带放置在的内胎与轮辋之间，其作用是防止内胎被轮辋以及外胎的胎圈擦伤和磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e1.  
+- **has_feature**: 现代汽车几乎全都采用低压胎，因为低压胎弹性好、断面宽、与道路接触面积大、壁薄而散热性良好，这些特点可提高汽车行驶的平顺性以及转向操纵的稳定性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e1.  
+- **has_structure**: 无内胎轮胎在结构和外观上与有内胎轮胎相似，不同之处在于它没有内胎，空气被直接压入外胎中，因此要求外胎与轮辋之间有很好的密封性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e2.  
+- **has_structure**: 无内胎轮胎的外胎内壁上附加有一层厚约 2～3mm、专门用来封气的橡胶密封层，它是用硫化方法粘附上去的；在密封层正对着胎面的下方，还贴有一层用未硫化橡胶的特殊混合物制成的自粘层，自粘层能把刺穿的孔自行粘合，故这种轮胎称为有自粘层的无内胎轮胎。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e2.  
+- **mounted_on**: 无内胎轮胎的气门嘴直接固定在轮辋上，两者之间垫有起密封作用的橡胶密封衬垫；铆接轮辋与辐板的铆钉自内侧塞入，并涂上一层橡胶。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e3.  
+- **has_function**: 无内胎轮胎的胎圈上制有若干道同轴的环形槽纹，在胎内空气压力作用下，这些槽纹可把胎圈牢靠地压紧在轮辋边缘处，以此保证轮胎与轮辋之间维持气密；但也有胎圈外表面光滑而没有槽纹的轮胎。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e3.  
+- **has_advantage**: 无内胎轮胎的优点：只有轮胎爆破时才会失效，穿孔时压力不会急剧下降，能安全地继续行驶；轮胎中不存在内外胎相互摩擦或被卡住所带来的损坏；气密性能较好，热量可直接经轮辋散出，工作温度因而较低，使用寿命更长；结构简单、质量较小。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e3.  
+- **consists_of**: 子午线轮胎在汽车上应用最广泛，它由胎圈、帘布层、带束层、胎冠和胎肩组成，并以带束层箍紧胎体。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e4.  
+- **has_feature**: 子午线轮胎的特点之一是：帘线排列方向与轮胎的子午断面一致，使帘线强度得到充分利用，其帘布层数一般比普通斜交胎可减少一半，胎体较柔软、弹性好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e4.  
+- **has_structure**: 子午线轮胎的帘布层帘线同胎面中心线保持 90° 夹角，在圆周方向上帘线之间仅依靠橡胶来连接；为承受行驶时产生的较大切向力，子午线胎设有若干层与子午断面呈大角度（交角 70°～75°）、高强度、不易拉伸的周向环形带束层，带束层通常用强度较高、拉伸变形小的织物帘布（如玻璃纤维、聚酰胺纤维等材料）或钢丝帘布制造。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p213:e4, book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p214:e1.  
+- **compared_with**: 与普通斜交胎相比：子午线轮胎基本骨架的胎体帘线呈辐射状排列，所以胎侧部分柔软，而胎面内侧的带束层提高了外胎面（胎冠）的刚度；普通斜交胎则由胎体构成轮胎骨架，从外胎面（胎冠）到胎侧的柔软度是均匀的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p214:e1.  
+- **has_advantage**: 子午线轮胎的优点：①帘布层数少、胎侧薄，散热性能好；②胎冠偏厚并带有坚硬的带束层，难以被刺穿，行驶中变形量小，油耗可降低 3%～8%；③接地面积大、附着性能好，胎面滑移小、对地面单位压力也小，因而滚动阻力小、使用寿命长；④径向弹性大、缓冲性能好、负荷能力较大；⑤承受侧向力时接地面积基本不变，故转向行驶和高速行驶时稳定性好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p214:e2.  
+- **has_disadvantage**: 子午线轮胎的缺点是：胎侧过渡区容易出现裂口，制造技术要求高，成本也高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p214:e2.  
+- **has_classification**: 轮胎胎面花纹对轮胎性能影响很大，目前主要有普通花纹、混合花纹和越野花纹等几种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p214:e3.  
+- **has_feature**: 普通花纹的特点是花纹细而浅、花纹块的接地面积较大，耐磨与附着性能因此较好，适合在条件较好的硬路面上使用；其中纵向花纹轿车和货车均可选用，横向花纹仅用于货车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p214:e3.  
+- **has_feature**: 越野花纹的特点是凹部深而宽，在软路面上同地面的附着性好、越野能力突出，适合那些经常行驶在松软路面上的越野汽车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p214:e3.  
+- **has_feature**: 混合花纹的特点介于普通花纹与越野花纹两者之间，兼顾了两者的使用要求，适用于在城乡之间的路面上行驶的汽车，现代货车的驱动轮胎也多采用这种花纹。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p214:e3, book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p215:e1.  
+- **has_feature**: 拱形胎花纹和特种花纹具有更宽的断面、更低的接地比压，附着性好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p215:e1.  
+- **has_formula**: 轮胎尺寸标记中，D 为轮胎名义外径，d 为轮辋名义直径，H 为轮胎断面高度，B 为轮胎断面宽度；H 与 B 的比值称为高宽比，以百分比表示，即扁平率 = H/B×100%。扁平率要经圆整，再将其数值乘以 100 来表示，结果一般为 5 的倍数，例如轿车子午线轮胎常见 60、65、70、75、80 等扁平率系列。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p215:e2.  
+- **has_feature**: 轮胎扁平率越小，说明断面越宽，扁平率小的轮胎称为宽断面轮胎；宽断面轮胎的优点是接地面积大、接地比压小、磨损减小、滚动阻力也小、抗侧向稳定性强，因此在相同承载能力下其直径可以比普通轮胎减小，故在高速轿车上得到广泛应用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p215:e3.  
+- **has_content**: 国际标准化组织（ISO）规定的新轮胎规格标志包含六项：①轮胎名义断面宽度（单位 mm）；②名义高宽比；③结构标志；④轮辋名义直径（单位 in）；⑤负荷指数；⑥速度级别。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p215:e3.  
+- **decodes_to**: 轮胎标记示例：9.00-20 表示断面宽度为 9in、轮辋直径为 20in；如果该轮胎为子午线轮胎，则以 9.00R20 作标记。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p215:e3.  
+- **decodes_to**: 轮胎标记示例：国产红旗轿车装用的 185/80R14 90S 型轮胎中，185 表示轮胎名义断面宽度为 185mm，80 表示名义高宽比（H/B=0.80），R 表示子午线轮胎，14 表示轮辋名义直径为 14in，90 表示负荷指数，S 表示速度级别（对应的最高行驶速度为 180km/h）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p215:e3.  
+- **has_max_speed**: 普通斜交轮胎（速度级别 P）的最高行驶速度：名义直径 10in 时为 120km/h，12in 时为 135km/h，不小于 13in 时为 150km/h。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p215:e4.  
+- **has_max_speed**: 子午线轮胎（速度级别 Q）的最高行驶速度：名义直径 10in 时为 135km/h，12in 时为 145km/h，不小于 13in 时为 160km/h。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p215:e4.  
+- **has_max_speed**: 子午线轮胎（速度级别 S）的最高行驶速度：名义直径 10in 时为 150km/h，12in 时为 165km/h，不小于 13in 时为 180km/h。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p215:e4.  
+- **has_max_speed**: 子午线轮胎（速度级别 H）的最高行驶速度：名义直径 10in 一栏表中为“—”（未给出数值），12in 时为 195km/h，不小于 13in 时为 210km/h。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p215:e4.  
+- **has_function**: 悬架把路面施加在车轮上的法向反力（支持力）、切向反力（牵引力与制动力）、侧向反力以及这些反力产生的力矩传送到车架或承载式车身上，同时缓和并衰减行驶中产生的冲击和振动，使汽车保持正常行驶。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p216:e1.  
+- **has_part**: 悬架一般由弹性元件、减振器和导向机构三部分组成，弹性元件是其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p216:e2.  
+- **has_part**: 悬架一般由弹性元件、减振器和导向机构三部分组成，减振器是其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p216:e2.  
+- **has_part**: 悬架一般由弹性元件、减振器和导向机构三部分组成，导向机构是其中之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p216:e2.  
+- **has_function**: 为缓和冲击，悬架中除采用弹性充气轮胎外还必须设置弹性元件，让车架（或车身）与车桥（或车轮）之间形成弹性连接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p216:e2.  
+- **has_function**: 弹性系统受冲击后会产生振动，持续振动使乘员不舒适并易疲劳，因此悬架要具有减振作用，汽车悬架中都设有专门的减振器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p216:e2.  
+- **has_function**: 车轮相对车架和车身跳动时（尤其是转向轮）其运动轨迹须符合一定要求，悬架中某些传力构件因此同时承担引导车轮按规定轨迹跳动的任务，故称导向机构。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p216:e2.  
+- **has_subtype**: 汽车悬架按结构分为非独立悬架和独立悬架两大类，非独立悬架为其中一类。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p216:e3.  
+- **has_subtype**: 汽车悬架按结构分为非独立悬架和独立悬架两大类，独立悬架为其中一类。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p216:e3.  
+- **has_feature**: 非独立悬架的结构特点是两侧车轮用一根整体式车桥连接起来；当一侧车轮因路面不平跳动时，会带动另一侧车轮在汽车横向平面内摆动，所以称为非独立悬架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p216:e3.  
+- **has_feature**: 独立悬架的结构特点是车桥做成断开的，两侧车轮可以各自通过弹性悬架与车架（或车身）连接，能单独跳动、互不影响，所以称为独立悬架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p216:e3, book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p217:e1.  
+- **has_value**: 悬架可用的弹性元件包括钢板弹簧、螺旋弹簧、扭杆弹簧、空气弹簧、油气弹簧和橡胶弹簧等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p217:e2.  
+- **labelled_as**: 钢板弹簧又叫叶片弹簧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p217:e3.  
+- **has_structure**: 钢板弹簧由若干长度不等的合金弹簧片叠加组合而成，整体近似一根等强度梁。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p217:e3.  
+- **has_structure**: 主片是钢板弹簧中最长的一片，它的两端被弯成卷耳并装入衬套，再借弹簧销同固定在车架上的支架或吊耳铰接起来；钢板弹簧中部则通过U形螺栓与车桥固定在一起。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p217:e3.  
+- **has_function**: 钢板弹簧上的中心螺栓用来连接各弹簧片，并保证装配时各片之间的相对位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p217:e3.  
+- **has_value**: 中心螺栓到两端卷耳中心的距离相等时称为对称式钢板弹簧，不相等时称为非对称式钢板弹簧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p217:e3.  
+- **has_feature**: 钢板弹簧受载变形时各片相对滑动产生摩擦，可促使车架振动衰减；但片间干摩擦会把车轮所受冲击力传给车架并加剧各片磨损，所以装配时各片间要涂较稠的润滑剂（石墨润滑脂），并应定期保养。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p217:e4.  
+- **has_function**: 钢板弹簧既起缓冲作用又起导向作用；多片叠成的钢板弹簧本身具有一定减振能力，因此一些货车采用钢板弹簧作弹性元件的悬架中可以不装减振器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p217:e4.  
+- **used_in**: 螺旋弹簧广泛用在独立悬架中，特别是前轮独立悬架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p217:e5.  
+- **has_feature**: 螺旋弹簧的优点是：不需要润滑、不怕泥污；安置它需要的纵向空间不大；弹簧本身质量小。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p217:e5.  
+- **has_limitation**: 螺旋弹簧本身没有减振作用，所以螺旋弹簧悬架中必须另装减振器；它只能承受垂直载荷，因此必须装设导向机构来传递垂直力以外的各种力和力矩。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p218:e1.  
+- **has_value**: 螺旋弹簧以弹簧钢棒料卷制，既有刚度保持不变的圆柱形螺旋弹簧，也有刚度可以变化的圆锥形螺旋弹簧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p218:e1.  
+- **has_structure**: 扭杆弹簧是一根用弹簧钢制成的杆，断面通常为圆形，少数为矩形或管形；两端可做成花键、方形、六角形或带平面的圆柱形等形状，以便固定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p218:e2.  
+- **connected_to**: 扭杆弹簧一端固定在车架上，另一端固定在悬架的摆臂上，摆臂再与车轮相连。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p218:e2.  
+- **has_working_principle**: 车轮跳动时摆臂绕扭杆轴线摆动，使扭杆产生扭转弹性变形，借此保证车轮与车架之间的弹性联系。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p218:e2.  
+- **has_feature**: 扭杆弹簧单位质量的储能量是钢板弹簧的3倍，也比螺旋弹簧高；采用扭杆弹簧的悬架质量较小、结构较简单且不需润滑；调整扭杆固定端的安装角度容易实现车身高度的自动调节；左、右扭杆弹簧不能互换，为此左右扭杆上刻有不同的标记。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p218:e3.  
+- **has_working_principle**: 气体弹簧在密封容器中充入压缩气体，利用气体的可压缩性实现弹簧作用；载荷增加时容器内定量气体被压缩、气压升高、刚度增大，载荷减小时气压下降、刚度减小，因此具有较理想的变刚度弹性特性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p218:e4.  
+- **has_value**: 气体弹簧密封容器内充入的压缩气体气压为0.5～1.0MPa。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p218:e4.  
+- **has_subtype**: 气体弹簧分为空气弹簧和油气弹簧两种，空气弹簧为其中一种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p218:e4.  
+- **has_subtype**: 气体弹簧分为空气弹簧和油气弹簧两种，油气弹簧为其中一种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p218:e4.  
+- **has_structure**: 囊式空气弹簧由夹有帘线的橡胶气囊和密闭在其中的压缩空气组成；气囊内层用气密性橡胶制成、外层用耐油橡胶制成；气囊一般做成两节，也有单节或3、4节的，节数越多弹性越好；节与节之间围有钢质腰环，防止中间部分径向扩张和两节相互摩擦；气囊的上下盖板将气囊密闭。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p218:e5.  
+- **has_structure**: 膜式空气弹簧的密闭气囊是用橡胶膜片加上金属压制件构成的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p219:e1.  
+- **has_feature**: 与囊式空气弹簧相比，膜式空气弹簧的弹性特性曲线比较理想，刚度较小、车身自然振动频率较低；且尺寸较小、在车上便于布置，因此多用在轿车上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p219:e1.  
+- **has_structure**: 油气弹簧一般由气体弹簧和相当于液力减振器的液压缸组成，其中气体作为弹性介质、油液作为传力介质。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p219:e2.  
+- **has_value**: 油气弹簧按结构形式分为单气室、双气室（带反压气室）和两级压力式等；其中单气室又可再分为油气分隔式与油气不分隔式，前一种能防止油液乳化，充气也更方便。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p219:e2.  
+- **has_structure**: 轿车和轻型汽车用的单气室油气分隔式油气弹簧中：上、下半球室构成的球形气室固装在工作缸上，球形气室内腔用橡胶油气隔膜隔开；上半球室充入高压氮气，下半球室通过减振器阻尼阀与工作缸内腔相通并充满工作油液（减振器油）；油气隔膜把高压氮气和工作油液分开以避免油液乳化并便于充气保养；工作缸固定在车身（车架）上，活塞与导向缸连成一体，悬架活塞杆下端与悬架摆臂（或车桥）相连。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p219:e3.  
+- **has_working_principle**: 悬架摆臂（或车桥）相对车身（或车架）运动时，活塞连同活塞导向缸会在工作缸里上下滑动，工作油液随之经减振器阻尼阀往复流动，由此产生减振作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p219:e3.  
+- **has_working_principle**: 载荷增加、摆臂（车桥）与车身（车架）距离缩短时，活塞及导向缸上移使工作液内腔容积减小，工作液经压缩阀进入球形气室推动油气隔膜压缩氮气，氮气压力升高，直到氮气反作用力与外界载荷相等时活塞停止；载荷减小时，油气隔膜在高压氮气作用下下移，工作液经伸张阀流回工作缸内腔，推动活塞下移使摆臂与车身距离变长，直到传力与减小后的载荷相等；行驶中载荷不断变化，活塞便处于工作缸内不同位置；氮气密闭在球形气室内，载荷小则气体弹簧刚度小、载荷大则刚度大，故具有变刚度特性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p220:e1.  
+- **installed_parallel_with**: 大多数汽车的悬架系统内部都装有减振器，减振器与弹性元件是并联安装的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p220:e2.  
+- **has_function**: 设置减振器是为了让车架和车身的振动更快衰减，从而改善汽车行驶的平顺性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p220:e2.  
+- **has_working_principle**: 汽车上广泛使用的液压减振器，其基本原理是：车架与车桥往复相对运动的过程中，减振器内的油液一次次流过活塞上的阀孔；阀孔节流效应加上油液分子间的内摩擦力，形成了衰减振动的阻尼力，振动能量由此转化为热能，先被油液和减振器壳体吸收，再散发到大气中。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p220:e3.  
+- **has_value**: 液压减振器的阻尼力规律：阀门越大阻尼力越小，反之亦然；相对运动速度越大阻尼力越大，反之亦然。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p220:e4.  
+- **has_limitation**: 阻尼力越大振动衰减越快，但悬架弹性元件的缓冲效果发挥不出来、乘坐也不舒适；可见必须把弹性元件刚度和减振器阻尼力搭配得当，乘坐舒适性与操纵稳定性才能得到保证。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p220:e4.  
+- **has_value**: 汽车上应用最广泛的减振器是双向作用筒式减振器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p221:e1.  
+- **has_structure**: 双向作用筒式减振器有三个同心钢筒：外面是防尘罩，其上部吊耳与车架相连；中间是储油缸筒，内装一定量油液，下端吊耳与车桥相连；里面是工作缸筒，内装满油液。它还有压缩阀、伸张阀、流通阀和补偿阀四个阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p221:e2.  
+- **has_feature**: 双向作用筒式减振器中，流通阀和补偿阀是一般的单向阀，弹簧很弱：阀上油压作用力与弹簧弹力同向时阀关闭完全不通油，反向时很小的油压就能开启；压缩阀和伸张阀是卸载阀，弹簧较强、预紧力较大，只有油压增高到一定程度才开启，油压减低到一定程度即自行关闭。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p221:e2.  
+- **has_working_principle**: 压缩行程时车桥移近车架（或车身），减振器受压缩、活塞下移，下方腔室容积减小、油压升高，压力油顶开流通阀进入活塞上方腔室；由于活塞杆占去上腔部分容积，上腔增加的容积小于下腔减小的容积，其余油液只能压开压缩阀流回储油缸筒；油液流经这些阀孔时受到节流阻力，克服阻力消耗了振动能量，使振动衰减。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p221:e3.  
+- **has_working_principle**: 伸张行程时车桥相对远离车架（或车身），减振器受拉伸、活塞上移，上腔油压升高，上腔油液推开伸张阀流入下腔；同样因活塞杆的存在，上腔减小的容积小于下腔增加的容积，流出的油不足以充满下腔新增容积，下腔产生一定真空度，储油缸筒中的油液在真空度作用下推开补偿阀流进下腔补充。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p221:e4.  
+- **has_value**: 由于压缩行程和伸张行程它都能发挥减振作用，所以被叫作双向作用减振器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p221:e4.  
 - **defined_as**: 二冲程汽油机的换气过程指：燃烧后的废气先靠自身压力从排气孔排出，随后换气孔开启，曲轴箱内已预压的混合气进入气缸并把残余废气扫出；该过程一直持续到下一行程活塞再次上行、重新关闭换气孔和排气孔时才结束。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e1.  
 - **has_property**: 二冲程汽油机两个行程的分工：第一行程中活塞上方进行换气和压缩、活塞下方进行进气；第二行程中活塞上方进行作功和换气、活塞下方预压混合气；换气过程跨越两个行程。  
@@ -9316,6 +10086,669 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p65:e2, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e1.  
 - **has_outcome**: 案例10处理结果：更换MAP传感器后，故障彻底排除。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e1.  
+- **has_symptom**: 实例1故障现象：2008年款广州本田雅阁2.0L轿车（R20A3发动机）曾发生碰撞事故，发动机舱受损严重；因需钣金喷漆而把发动机整体拆到车外，完工装复后发动机不能起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e2.  
+- **has_diagnosis_step**: 实例1第1步：先利用火花塞做跳火实验，发现该车不能跳火。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e2.  
+- **has_diagnosis_step**: 实例1第2步：检查喷油器的工作电压与电阻均正常，但打开点火开关的瞬间燃油泵不能运转；查看电路图，9号（20A）熔丝正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e2.  
+- **has_diagnosis_step**: 实例1第3步：检查曲轴后端（即飞轮侧）的曲轴位置传感器，发现有裂痕的迹象；于是更换CKP传感器和点火线圈，还是不能起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e2.  
+- **has_diagnosis_step**: 实例1第4步：用 HDS 本田专用检测仪读出 P0335（曲轴位置（CKP）传感器无信号）和 P0365（凸轮轴位置（CMP）传感器无信号），说明两只传感器及其线路异常，它们都装在曲轴后端的后面。对传感器单体示波线圈分别做导通实验，实测电阻均为无穷大；可是把凸轮轴位置传感器和曲轴位置传感器都换掉以后，发动机依旧无法起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e2.  
+- **has_diagnosis_step**: 实例1第5步：清除故障码后，利用电控自诊系统进一步查看故障情况。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e2.  
+- **has_diagnosis_step**: 实例1第6步：用 SCS 短接连线接到维修诊断插头上，该插头在轿车内驾驶人侧仪表板下面，再把点火开关转到 ON；读出来的故障码仍是 P0335 和 P0365。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e1.  
+- **has_diagnosis_step**: 实例1第7步：检查燃油喷射系统的ECM/PCM电源和搭铁情况，未发现异常；测量两个传感器的线路均为正常状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e1.  
+- **has_diagnosis_step**: 实例1第8步：接上示波器，分别查看凸轮轴位置传感器与曲轴位置传感器输出的信号波形。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e1.  
+- **has_diagnosis_step**: 实例1第9步：让起动机带着发动机转起来，示波器上看不到传感器输出的电压波形。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e1.  
+- **has_diagnosis_step**: 实例1第10步：该传感器刚更换、故障可能性不大，实测传感器电阻值在规定使用的基准值范围内，安装状态也没有松动；判断故障可能存在于CKP传感器脉冲板。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e1.  
+- **has_diagnosis_step**: 实例1第11步：拆下曲轴检查 CKP 传感器脉冲板，发现板上有裂痕。书中说明，曲轴扭转会使正时带一侧的曲轴脉冲发生器产生更多检测错误；曲轴位置传感器通常的空气间隙应为 0.2～0.5mm，间隙不合适就难以引起磁力线变化，所以没有输出信号电压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e1.  
+- **has_diagnosis_step**: 实例1第12步：如图3-7所示重新更换脉冲板，然后按标准力矩拧紧CKP传感器脉冲板的曲轴带轮固定螺栓。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e1.  
+- **has_diagnosis_step**: 实例1第13步：把点火开关转到起动位置，发动机立刻着车，故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e1.  
+- **has_finding**: 实例1的HDS诊断发现：读取到故障码P0335（CKP传感器无信号）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e2.  
+- **has_finding**: 实例1的HDS诊断发现：同时读取到故障码P0365（CMP传感器无信号），与P0335一起指向两个传感器及其线路异常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e2.  
+- **has_finding**: 实例1排查中的中间处理：CMP传感器与CKP传感器的单体示波线圈实测电阻为无穷大，予以更换，但发动机仍不能着车，故非最终故障点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e2.  
+- **has_finding**: 实例1书中判定的故障根源：CKP传感器脉冲板有裂痕——脉冲板受损使传感器空气间隙偏离0.2～0.5mm的正常范围，磁力线变化不足，传感器无输出信号电压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e1.  
+- **has_outcome**: 实例1处理结果：重新更换CKP传感器脉冲板并按标准力矩拧紧曲轴带轮固定螺栓后，发动机立刻着车，故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e1.  
+- **has_symptom**: 实例2故障现象：2008年款广州本田雅阁2.0L轿车行驶1.1万km，在高速公路正常行驶时发动机故障灯突然点亮，随后加速踏板不起作用；待车辆停稳后重新起动，车辆无法正常起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e2.  
+- **has_diagnosis_step**: 实例2第1步：打开点火开关，发现发动机故障灯能正常熄灭；尝试起动车辆，不能正常起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e2.  
+- **has_diagnosis_step**: 实例2第2步：拆卸4个火花塞检查，发现4个火花塞全被汽油淹死。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e2.  
+- **has_diagnosis_step**: 实例2第3步：清洁4个气缸及火花塞后装复试车，车辆可以勉强起动，但发动机怠速运转不稳、抖动得很厉害，且发动机故障灯点亮；此时踩下加速踏板，故障灯闪烁，发动机转速没有提升。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e2.  
+- **has_diagnosis_step**: 实例2第4步：接上 HDS 读故障码并看数据流，1 缸的失火次数明显偏高，说明 1 缸工作不良。书中列举的可能原因有缸压过低、点火线圈故障、火花塞故障、喷油器故障、燃油品质不良以及相关线路故障等；火花塞先前已经拆检且没发现问题，所以先把它的可能排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e2.  
+- **has_diagnosis_step**: 实例2第5步：对 4 个点火线圈做跳火试验，各缸点火都良好，因此可以先把点火线圈出问题的可能排除掉。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e2.  
+- **has_diagnosis_step**: 实例2第6步：将1缸喷油器与2缸喷油器互换后试车，故障码还是指示1缸失火，说明1缸喷油器也没有问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e2.  
+- **has_diagnosis_step**: 实例2第7步：用燃油系统清洗剂代替汽油进行着火实验，发现故障依旧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e2.  
+- **has_diagnosis_step**: 实例2第8步：查阅电路图得知，点火开关转至ON（Ⅱ）位置时PGM-FI主继电器1通电，把蓄电池电源提供给ECM/PCM、喷油器和PGM-FI主继电器2；实测1缸喷油器2针插接器的1号黄/黑导线电压为12V（正常），而2号棕色线与搭铁之间电阻小于1Ω，即该线已经搭铁，说明1缸喷油器在点火开关打开时就开始喷油；同时测其余3个缸，1号黄/黑导线均为蓄电池电压、2号导线均不搭铁，据此判断1缸喷油器的2号棕色线与搭铁之间短路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e2.  
+- **has_finding**: 实例2在本章范围内的判定：1缸喷油器的2号棕色导线与搭铁之间短路，导致点火开关打开时该喷油器即开始喷油。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e2.  
+- **has_finding**: 不着车故障案例步骤8的测量结论：1缸喷油器2针插头2号棕色线电阻小于1Ω，即点火开关打开时该线已搭铁、1缸喷油器随即开始喷油；其余三缸1号黄/黑导线为蓄电池电压且2号导线均不搭铁，由此判定1缸喷油器2号棕色线对搭铁短路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p68:e1.  
+- **has_diagnosis_step**: 不着车故障案例第9步：测量1缸喷油器2芯插头2号端子与ECM/PCM的C5端子之间的电阻，结果小于1Ω，说明这段导线既无断路也无短路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p68:e1.  
+- **has_diagnosis_step**: 不着车故障案例第10步：换用一块运行良好的ECM/PCM做替换检查，故障现象消失，数据流观察一切正常，路试中故障再未出现。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p68:e1.  
+- **has_outcome**: 不着车故障案例第11步（最终处理）：更换ECM/PCM，用HDS重新匹配后着车，故障彻底排除；即经替换法确认故障在ECM/PCM本体（书中未进一步说明其内部损坏形式）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p68:e1.  
+- **has_symptom**: 一辆2007年款广州本田雅阁2.4L轿车出现发动机怠速抖动、排气管伴有突突声的故障现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p70:e1.  
+- **has_diagnosis_step**: 该案例检查步骤1-3：先更换火花塞并测量缸压，结果正常；点火正时与喷油器检查均正常；燃油压力在标准范围内但故障依旧。书中指出排气管的突突声说明有一个或多个气缸工作不良、燃烧不完全。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p70:e1.  
+- **has_finding**: 该案例第4步：发动机工作时做断缸试验，发现第1缸基本不工作；拔下第4缸点火线圈时发动机怠速反而升高且运转平稳。第1缸高压火花正常，缸压实测1100kPa，在标准范围内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p70:e1.  
+- **has_diagnosis_step**: 该案例第5步：检查第1缸喷油器的雾化情况也正常；该缸工作的三个基本条件（点火、缸压、喷油雾化）均已具备，但该缸仍不工作，诊断一度陷入僵局。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p70:e1, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p71:e1.  
+- **has_finding**: 该案例第6步：检查真空管路，怠速状态下对EGR阀施加真空时发动机转速毫无变化；拆下EGR阀后发现阀未完全关闭，施加真空时阀芯不动作，EGR阀卡死在开启位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p71:e1.  
+- **has_outcome**: 该案例第7步（处理结果）：将EGR阀清洁处理后装复试车，故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p71:e1.  
+- **has_note**: 维修小结①：EGR阀关闭不严使怠速时废气进入进气歧管，导致发动机怠速抖动、排气管出现突突声。书中给出的该车废气再循环路径为：废气经气缸盖通道、EGR阀接口1、EGR阀、EGR阀接口2、进气歧管通道、各气缸废气通道，最终进入各个气缸。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p71:e1.  
+- **has_note**: 维修小结②：怠速时发动机转速不高、各缸进气行程吸力较小，废气到达进气歧管通道后虽先到第4缸废气通道，但因惯性只有少部分进入第1缸，导致1缸工作极不稳定而其他缸基本正常；拔下第4缸点火线圈后，4缸未燃烧的混合气经废气通道进入各气缸（含1缸），1缸进入的混合气相对增多，因此发动机转速升高、怠速变平稳。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p71:e1.  
+- **has_symptom**: 一辆2007年款广州本田雅阁2.4L轿车，故障表现为起动后怠速抖动剧烈、个别时候会熄火，但中高速行驶时运转正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p71:e2.  
+- **has_diagnosis_step**: 该案例检查：用HDS读取故障码无显示；检查火花塞及点火线路未发现问题；检查真空管路未发现泄漏，再用真空表检测活性炭罐系统，其真空度也在正常范围。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p71:e2.  
+- **has_finding**: 该案例第3步：清洗节气门体和怠速电动机后怠速依然抖动，燃油系统油压测量正常；用超声波清洗喷油器并做雾化测试，发现其中2个喷油器雾化不正常，更换后起动检查故障并未排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p71:e2.  
+- **has_diagnosis_step**: 该案例第5步：检查EGR位置传感器和EGR电磁阀，其中EGR位置传感器检查结果正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p71:e2.  
+- **has_finding**: 该案例第5步：对EGR电磁阀进行测试，发现其卡死在全开的位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p71:e2.  
+- **has_outcome**: 该案例第6步（处理结果）：更换EGR电磁阀后试车，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p71:e2.  
+- **has_symptom**: 一辆2005年款广州本田雅阁2.4L轿车，在开空调时挂入D位会出现车身共振并且怠速偏低的故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p71:e3.  
+- **has_diagnosis_step**: 该案例第1步：做发动机基本检查，清洗进气道、节气门和怠速电动机并装好后，怠速有所好转，但抖动依然存在。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p71:e3.  
+- **has_finding**: 该案例第2步：检查发现自动变速器下支架变形并与车架靠在一起，且散热器松旷；将支架与车架分离并把散热器固定后试车，共振稍有好转但故障仍未消除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p71:e3.  
+- **has_finding**: 该案例第3步：最后检查火花塞，发现其间隙过大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p71:e3.  
+- **has_outcome**: 该案例处理结果：更换4个火花塞后试车，车身共振消除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p71:e3.  
+- **has_symptom**: 一辆2007年款广州本田雅阁2.4L轿车（行驶里程11.3万km），有时怠速不稳并有起步矬车现象；多数情况下发动机转速约800r/min，怠速升高前无任何征兆，持续几次后自行恢复，有时持续约10min。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p71:e4, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p72:e1.  
+- **has_diagnosis_step**: 该案例第2步：用本田原厂专用检测仪HDS现场检测，无故障码，于是进行数据流的动态数据检测。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p72:e1.  
+- **has_finding**: 该案例第3步：通过HDS快摄功能获取怠速阀、转速与节气门参数的线性数据图，电子游标处读数为发动机转速1803r/min、怠速阀IAC指令2%、节气门传感器TP 0.51V、相对TP为0。TP值在正常范围（0.49~0.51V）内，而转速明显高于怠速值（800±50）r/min，IAC指令（2%）又低于怠速时的指令值（4%），说明发动机控制单元已在控制怠速电动机减小开度来降低转速，但转速仍高于正常怠速；书中判断造成这种情况的原因可能是怠速电动机内部积炭较多使其发卡。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p72:e1.  
+- **has_diagnosis_step**: 该案例第4-5步：对节气门体进行清洗并匹配后试车，故障依旧；再对节气门体做替换试验，故障仍然依旧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p72:e1.  
+- **has_finding**: 该案例第6步：再次仔细检查时发现怠速电动机的接线柱上有绿色锈蚀物，于是断定是该插接器接触不良，导致发动机控制单元发给怠速电动机的指令出现偏差，使怠速转速自动升高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p72:e1.  
+- **has_outcome**: 该案例处理结果：更换怠速电动机插接器后，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p72:e1.  
+- **has_symptom**: 一辆2008年款广州本田雅阁2.0L轿车（配R20A3发动机），行驶4万km后出现发动机怠速抖动，且当发动机转速表失效时故障指示灯点亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p72:e2.  
+- **has_diagnosis_step**: 该案例第1步：用HDS读取发动机故障码，显示DTC P0141，即副HO2S（S2）加热器电路故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p72:e2.  
+- **has_finding**: 该案例第2步：断开副HO2S（S2）的4芯插头（书中图3-12示检测位置），测3号与4号端子间电阻为15Ω，大于标准值5.4~7.3Ω；将点火开关置于ON(II)，测3号与4号端子间电压为蓄电池电压；检查ECM/PCM插头B4端子与车身搭铁线路未见异常，由此说明故障在副氧传感器加热器内部。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p72:e2.  
+- **has_outcome**: 该案例第3步：更换副HO2S（S2）并清除故障码后试车，发动机抖动消失，转速表恢复正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p72:e2.  
+- **has_finding**: 该案例第4-6步：车辆行驶在颠簸路面时故障灯再次点亮，读取故障码为P0138，即后氧传感器信号电压过高故障；因故障在振动时出现，书中判断线路存在接触不良；随后置点火开关ON(II)、清除DTC并起动发动机保持怠速，用HDS查看数据流显示HO2S（S2）电压正常，说明为间歇性故障、系统本身正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p72:e2.  
+- **has_finding**: 该案例第7步：检查ECM/PCM插头时发现连接松动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p72:e2.  
+- **has_outcome**: 该案例处理结果：将ECM/PCM插头重新拔出并连接后试车，故障现象不再出现，故障已排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p72:e2.  
+- **has_symptom**: 一辆2008年款广州本田雅阁2.4L轿车，行驶5.3万km后出现发动机怠速抖动厉害、容易熄火的故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p73:e1.  
+- **has_diagnosis_step**: 该案例第1-2步：用HDS读取故障码，无故障码显示；检查火花塞、点火线路以及各种传感器的连接插头，均未发现问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p73:e1.  
+- **has_diagnosis_step**: 该案例第3步：测量系统油压正常，清洗喷油器后故障仍然无法排除。此为本章页段内该案例的最后一步，后续检查与结论在下一章页段。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p73:e1.  
+- **has_diagnosis_step**: 案例1（发动机容易熄火故障）第4步：检查真空管路没有泄漏，活性炭罐系统的真空度用真空表测量也正常，EGR位置传感器和EGR电磁阀均处于正常状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e1.  
+- **has_diagnosis_step**: 案例1第5步：通过HDS检测发动机数据流，发现无负荷状态怠速与开空调时怠速的转速差别不明显，据此判断节气门体控制不灵敏；用良好的节气门体替换试车，故障症状消失。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e1.  
+- **has_outcome**: 案例1第6步（处理结果）：更换节气门体并做匹配，故障被彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e1.  
+- **has_finding**: 案例1的故障点判定为节气门体（控制不灵敏），更换并匹配后故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e1.  
+- **has_symptom**: 案例2（起动后逐渐熄火故障）：2008年款广州本田雅阁2.0L、R20A3发动机、行驶4.8万km，出现阵发性的起动后逐渐熄火，且再次起动困难或无法起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e2.  
+- **has_diagnosis_step**: 案例2第1步：故障出现时先查点火系统，结果都正常；随后在燃油管路接上燃油压力表，并在油泵接头处并联21W试灯，对供油情况和油泵工作做同步检查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e2.  
+- **has_finding**: 案例2第2步实测：钥匙转到ON位置，油压上升到270kPa且试灯点亮；起动发动机后试灯熄灭，发动机工作正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e2.  
+- **has_finding**: 案例2第3步：熄火后再次把钥匙拧到ON位置时故障出现，试灯不亮且油压表无变化。书中分析：系统静压力通常比工作压力低，所以熄火后再拧到ON位置油压应当上升，因此怀疑故障在PGM-FI主继电器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e2.  
+- **has_diagnosis_step**: 案例2第4步：在蓄电池正极和ECM/PCM的A15号脚之间接入发光二极管，反复多次开启钥匙使故障出现后，发光二极管点亮，但试灯和油压表都没有变化，由此确定是PGM-FI主继电器故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e2.  
+- **has_finding**: 案例2的故障点确定为PGM-FI主继电器（正文中部分位置排印作PGM-F1）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e2.  
+- **has_outcome**: 案例2处理结果：更换PGM-FI主继电器之后故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e2.  
+- **has_note**: 维修小结（案例2）：发动机油泵由PGM-FI主继电器1和主继电器2一起控制。钥匙拧到ON位置时主继电器1吸合，给电脑、喷油器和主继电器2送电；电脑收到主继电器1的输出信号后，向其A15号脚送2秒搭铁信号，让油泵继电器吸合2秒，为燃油系统蓄压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e3.  
+- **has_note**: 维修小结（案例2）：把发光二极管接在A15号脚和蓄电池正极之间，是用来检查PGM-FI主继电器及电脑工作是否正常、油泵继电器有没有得到触发信号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e3.  
+- **has_note**: 维修小结（案例2）：当油泵继电器发生故障，燃油系统里的剩余压力还能支撑发动机起动，但随着油压下降发动机就逐渐熄灭；由于油泵继电器工作不稳定，再次起动时供油不足甚至不供油，于是出现再起动困难或无法起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e3.  
+- **has_symptom**: 案例3（怠速不稳且经常熄火故障）：2008年款广州本田雅阁2.0L，怠速不稳且经常熄火，其他工况没有异常，ECM/PCM里也没有储存故障码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e4.  
+- **has_diagnosis_step**: 案例3第1步：先拔下节气门体位置传感器的6芯插头做检查，发现端子触点接触良好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e4.  
+- **has_diagnosis_step**: 案例3第2步：把节气门体拆下来检查开闭动作情况，结果伸缩平顺，没有卡滞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e4.  
+- **has_finding**: 案例3第3步：检查火花塞，间隙1.1mm，符合技术要求；之后用发动机免拆清洗机清洗燃油系统，故障依旧没有排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e4.  
+- **has_finding**: 案例3第4步实测：用油压表测量燃油压力为410kPa，标准值是380～430kPa，属于正常范围。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e4.  
+- **has_finding**: 案例3第5步：检查4个喷油器，它们在所有工况下的喷油情况都正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e4.  
+- **has_diagnosis_step**: 案例3第6步：先断开电磁阀通往废气再循环阀的真空管，故障现象马上消失；再用手封住电控真空开关电磁阀那一侧的真空管，怠速下管内依然能感到真空，因此判定电控真空开关电磁阀有故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e4, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p75:e1.  
+- **has_finding**: 案例3的故障点判定为电控真空开关电磁阀（关闭不严、怠速时仍让真空通过）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p75:e1.  
+- **has_outcome**: 案例3处理结果：更换电控真空开关电磁阀之后故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p75:e1.  
+- **has_note**: 维修小结（案例3）：电控废气再循环系统包含废气再循环阀、废气真空度调节阀与电控真空开关电磁阀三个部分，其中电控真空开关电磁阀控制着调节阀与废气再循环阀之间真空通道的通断；怠速、满负荷等工况下该电磁阀关闭，切断两者之间的真空通道，使废气再循环阀随之关闭、停止废气再循环。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p75:e2.  
+- **has_note**: 维修小结（案例3）：这辆车的电控真空开关电磁阀关闭不严，废气再循环因此一直停不掉。满负荷等工况下新鲜混合气数量多，受废气影响相对小，发动机功率下降少、不易被察觉；而怠速时新鲜混合气少，就造成怠速不稳并经常熄火。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p75:e2.  
+- **has_note**: 维修小结（案例3）：这辆车的废气再循环阀上装有位置传感器，用来检测废气再循环阀的工作异常，使故障灯点亮并储存故障码。按理本故障应在电脑内留下故障码，但因为电控真空开关电磁阀的漏气量比较小，位置传感器没有检测出来，所以电脑里没有储存故障码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p75:e2.  
+- **has_symptom**: 案例4（怠速有时抖动故障）：2008年款广州本田雅阁2.0L、R20A3发动机，此前因冷却液温度高拉缸在外地小修理厂大修，大修后一周左右出现怠速有时抖动严重、无规律熄火、加速不畅。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p75:e3.  
+- **has_diagnosis_step**: 案例4第1步：先读取故障码，结果没有任何故障码输出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p75:e3.  
+- **has_finding**: 案例4第2步：拔下其中一缸的点火线圈，装上火花塞做跳火试验，起动发动机时火花很强，据此判断点火系统正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p75:e3.  
+- **has_diagnosis_step**: 案例4第3步：打开节气门体看到积炭较多，于是清洗节气门体后试车，但没有好转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p75:e3.  
+- **has_finding**: 案例4第4步实测：接燃油压力表测得系统油压330kPa，低于标准值380～430kPa；检查燃油泵滤网发现过脏，更换滤网并清洗喷油器后压力升到360kPa，再起动试车故障仍然存在。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p75:e3.  
+- **has_diagnosis_step**: 案例4第5步：用换件法拿同车型的节气门体做试验，故障现象和原来相同，说明问题不在节气门体。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p75:e3.  
+- **has_diagnosis_step**: 案例4第6步：最后用相同车型的电脑换件后着车，故障没有变化，给维修增加了难度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p75:e3.  
+- **has_finding**: 案例4的故障点：发动机导线线束G101上靠近排气歧管处的一处搭铁螺栓未旋紧；拧紧后着车，怠速平稳、加速顺畅。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p75:e4.  
+- **has_outcome**: 案例4处理结果：拧紧搭铁螺栓后进行路试，两个多小时一切正常，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p75:e4.  
+- **has_symptom**: 案例5（A/F传感器故障导致怠速游车）：2007年款广州本田雅阁、K24A4发动机，驾驶人反映怠速低、有游车，MIL曾点亮；起动后观察怠速忽高忽低并小幅游车，转速在730～810r/min范围内波动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p75:e5.  
+- **has_note**: 案例5第1步根据故障情况分析，可能的原因包括：IACV控制阀故障、燃油泵供油不足且油压不稳、喷油器故障、进气系统漏气、PCM控制系统故障等五项（书中以“可能”列出，非确诊）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p75:e5, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p76:e1.  
+- **has_diagnosis_step**: 案例5第2步：结合试车与驾驶人反馈，特约店凭维修经验先清洗了节气门体，但起动后怠速仍然是小幅游车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p76:e1.  
+- **has_finding**: 案例5第3步：因驾驶人反映故障灯曾点亮，用HDS读取DTC，发现故障码P0134（A/F传感器加热系统故障）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p76:e2.  
+- **has_finding**: 案例5第3步同时读取到故障码P1157（A/F传感器AFS+/AFS-线路电压过高）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p76:e2.  
+- **has_diagnosis_step**: 案例5第4步：用HDS清除故障码，之后故障码没有再出现；提取数据表从波形图看到，怠速时空燃比传感器电流最大到2.99mA、最小到-3.87mA并交替变化，而正常应在0mA附近、变化很小。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p76:e2.  
+- **has_finding**: 案例5数据流另两项异常：空燃比下限值0.69、上限值2.0，正常值在1左右；ST燃油调整在0.82～1.47之间快速变化。书中认为这些数据说明PCM正根据空燃比传感器的信号不断调整喷油脉宽，从而造成怠速小幅游车，据此决定更换空燃比传感器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p76:e2.  
+- **has_finding**: 案例5：拆下A/F传感器检查时发现该传感器是副厂件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p76:e2.  
+- **has_finding**: 案例5的故障点判定为A/F（空燃比）传感器，且为性能存在偏差的副厂件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p76:e2.  
+- **has_outcome**: 案例5处理结果：更换A/F传感器后怠速恢复正常；复查数据表，A/F传感器数值在0mA左右，空燃比恢复到1左右，ST燃油调整回到1.01的正常状态，故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p76:e2.  
+- **has_note**: 维修小结（案例5）：A/F传感器在燃油控制系统中非常关键。传感器彻底坏掉时PCM能判断出它的故障；但如果只是性能上出现偏差，比如不能准确检测废气中氧的含量，PCM就会根据错误的信息发出错误的指令，从而引发更多问题。因此平时要多积累、多学习，了解HDS中各项参数。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p76:e3.  
+- **has_symptom**: 案例6（EGR阀故障导致发动机熄火）：2011年款广州本田雅阁2.0L、行驶6.9万km，起步没力，有时会熄火。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p76:e4.  
+- **has_finding**: 案例6第1步：按维修经验先检查燃油系统和三元催化转化器，发现三元催化转化器严重堵塞；清洗后故障有所减轻，但仍然会熄火。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p76:e4.  
+- **has_finding**: 案例6第2步：再次试车并用HDS分析行驶数据，发现起步稍加速并保持该位置时发动机转速忽高忽低（见图3-14）；EGR升程控制指令很平稳，但EGR执行情况不稳定、上下波动，书中据此说明EGR阀存在卡滞故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p76:e4.  
+- **has_finding**: 案例6的故障点判定为EGR阀卡滞（升程指令平稳而实际执行上下波动）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p76:e4.  
+- **has_outcome**: 案例6处理结果：更换EGR阀后再次用HDS分析行驶数据（见图3-15），数据恢复正常，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p76:e4.  
+- **has_symptom**: 案例7（空燃比传感器故障导致怠速时发动机抖动）：2013年款广州本田雅阁2.0L、行驶2.1万km，行驶中加速无力，怠速时发动机抖动强烈，且发动机故障灯点亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p76:e5.  
+- **has_finding**: 案例7第1步：连接HDS读取到故障码P2A00（空燃比A/F传感器S1电路范围/性能问题），清除故障码后试车故障依旧，于是从此入手排查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p76:e5.  
+- **has_diagnosis_step**: 案例7第2步：对车辆试车并记录故障发生时的快摄数据（见图3-16）。从数据图可明显看出空燃比传感器信号在0mA附近不断做锯齿状波动，相对正常信号过于频繁；且HO2S信号处于0V左右，显示混合气偏稀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p77:e3.  
+- **has_finding**: 案例7：书中初步推断——可能是空燃比传感器故障、受到电磁干扰或者A/F传感器线束故障使其信号异常，ECM/PCM因此对混合气浓稀的调整出现异常，最终导致车辆动力不足和怠速抖动（原文为推断性表述，非最终确诊）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p77:e3, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p78:e1.  
+- **has_diagnosis_step**: 案例7第3步：对车辆的空燃比传感器和线束进行外观检查，线束没有破损，连接插头也没有锈蚀等痕迹，整体外观良好，于是更换了新的空燃比传感器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p78:e1.  
+- **has_finding**: 案例7的故障点最终落在空燃比（A/F）传感器上：更换新传感器后故障现象消失、P2A00通过检测。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p78:e1.  
+- **has_outcome**: 案例7处理结果：更换传感器后按规定条件做行驶测试，故障现象消失；用HDS观察OBD状态（见图3-17），P2A00已通过ECM/PCM的检测，整车恢复正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p78:e1.  
+- **has_symptom**: 第五节案例1（MAF/IAT传感器故障导致加速迟钝）：2008年款广州本田雅阁2.0L，行驶4万km后出现发动机加速不良、反应迟钝的现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p79:e1.  
+- **has_note**: 第五节案例1：书中随故障现象列出可能的故障原因——火花塞故障、燃油泵故障、油品质量差、ECM/PCM故障、传感器故障等（为候选原因，不是确诊结论）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p79:e1.  
+- **has_diagnosis_step**: 第五节案例1第1步：用HDS读取发动机故障码，结果无任何显示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p79:e1.  
+- **has_finding**: 第五节案例1第2步：拆下火花塞检查，发现其颜色不正常且积炭严重，书中据此说明油品质量不过关。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p79:e1.  
+- **has_symptom**: 案例1（承接上一章第五节）的故障现象为发动机加速迟钝，本页范围给出其后续诊断步骤。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e1.  
+- **has_diagnosis_step**: 案例1步骤3：换上新火花塞，把油箱内原有汽油彻底抽净后改加97号汽油，再次路试时故障仍然存在、没有好转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e1.  
+- **has_diagnosis_step**: 案例1步骤4：检查燃油压力，结果显示正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e1.  
+- **has_diagnosis_step**: 案例1步骤5：用HDS读取数据流时发现MAF传感器电路电压过低，于是决定对MAF传感器及其相关线路进行检查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e1.  
+- **has_diagnosis_step**: 案例1步骤6至8：断开MAF/IAT传感器5针插接器插头，将点火开关转至ON位置，按图3-19测量该插接器5号端子与车身搭铁之间的电压，实测为蓄电池电压（12.5V），属于正常状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e1.  
+- **has_diagnosis_step**: 案例1步骤9至10：将点火开关置于LOCK（0）挡，随后测量MAF/IAT传感器5针插接器上3号端子对车身搭铁的电阻，读数约200kΩ，落在正常技术范围内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e1.  
+- **has_diagnosis_step**: 案例1步骤11：将MAF/IAT传感器替换后，用HDS重新设定ECM/PCM并执行其怠速学习程序，再次读取故障码时没有显示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e1.  
+- **has_outcome**: 案例1步骤12：更换MAF/IAT传感器后，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e1.  
+- **has_note**: 案例1维修小结：平时借助HDS留存车况良好车辆的数据流，掌握正常车辆主要参数的参考水平，对提高维修效率很有帮助。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e1.  
+- **has_finding**: 书中通过替换验证判定案例1的故障原因是MAF/IAT传感器本身损坏（线路测量均正常，更换传感器后故障排除）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e1.  
+- **has_symptom**: 案例2故障现象：一辆2007年款广州本田雅阁2.4L轿车（配K24A4发动机）行驶2.5万km后出现发动机加速缓慢、动力不足。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e2.  
+- **has_diagnosis_step**: 案例2步骤1至2：先用检测仪检测PGM-FI系统和A/T系统，没有故障码；D位与R位的失速转速都是2500r/min，属正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e2.  
+- **has_diagnosis_step**: 案例2步骤3至4：时滞试验结果为D位1.1s、R位1.2s，各档位反应都正常；对发动机及自动变速器的基础检查也未发现异常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e2.  
+- **has_diagnosis_step**: 案例2步骤5：用检测仪读取PGM-FI系统的动态数据流，进气压力传感器、节气门位置传感器等信号正常，点火正时、喷油时间以及VTEC电磁阀等动力相关数据也都没有异常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e2.  
+- **has_finding**: 案例2步骤6：路试发现故障在发动机转速2300～2600r/min时表现最明显，只能靠加大节气门开度来提速；由于该转速区间正是VTEC系统开始工作的时候，书中断定动力下降与VTEC系统有关。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e2, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e1.  
+- **has_diagnosis_step**: 案例2中为人为失效VTEC系统，将原VTEC电磁阀的导线插头断开并与新电磁阀相连，另给新电磁阀接一条地线并用电工胶布临时固定以防短路；原车电磁阀不动，仅把导线改接到新电磁阀上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e1.  
+- **has_finding**: 案例2步骤7：试车对比表明，VTEC系统被人为失效之前与之后，车辆行驶表现差别很小，仍然感到加速缓慢、动力不足，因此书中肯定VTEC系统存在故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e1.  
+- **has_diagnosis_step**: 案例2步骤8：测量系统油压，在转速3000r/min时接通电磁阀，测得VTEC工作油压为2.0kgf/cm²，不正常（标准油压应大于2.5kgf/cm²）；而发动机机油压力为3.5kgf/cm²，属正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e1.  
+- **has_finding**: 案例2步骤9：将电磁阀总成拆下检查，看到VTEC电磁阀的滤清器已严重堵塞；测得电磁阀电阻为14.8Ω，通电试验其工作正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e1.  
+- **has_outcome**: 案例2步骤10：清洗电磁阀的滤清器并将电磁阀重新装好，起动发动机重测VTEC系统油压为2.6kgf/cm²，系统工作正常，故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e1.  
+- **has_note**: 案例2维修小结：加速缓慢、动力不足在电控发动机中属于常见且综合性的故障；排除带VTEC系统的机型时，除其他相关系统外还必须考虑VTEC系统对加速性能的影响，尤其在专用检测仪读不出故障码时，VTEC系统的故障往往被忽略，会增加维修难度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e1.  
+- **has_symptom**: 案例3故障现象：一辆2008年款广州本田雅阁2.0L轿车（配R20A3发动机），行驶时踩下加速踏板感觉加速迟缓，同时发动机故障灯点亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e2.  
+- **has_finding**: 案例3步骤1：用HDS检测发动机电控系统，显示故障码P0335（曲轴位置CKP传感器无信号），但检查发现该传感器本身没有问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e2.  
+- **has_diagnosis_step**: 案例3步骤2：断开曲轴位置（CKP）传感器3芯插头并打开点火开关，测得1号端子与车身搭铁之间电压12V、1号与2号端子之间电压12V、3号端子与车身搭铁之间电压5V，这表明传感器到发动机ECM/PCM的连接线束没有异常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e2.  
+- **has_diagnosis_step**: 案例3步骤3：重新检查线路、线束和传感器之后决定更换ECM/PCM，但更换后试车发现故障仍然没有排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e2.  
+- **has_finding**: 案例3步骤4：用示波器查看电脑CKP信号，怠速时正常，而当转速升至1500～2000r/min区间时波形变得混乱；书中由此判断故障原因可能是外部信号干扰，并因问题出现在2000r/min左右而怀疑是发电机干扰。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e2.  
+- **has_outcome**: 案例3步骤5：更换发电机总成后，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e2.  
+- **has_note**: 案例3维修小结：由于发电机损坏，其输出的电压信号不稳定，该信号对CKP传感器形成干扰，从而引起电脑的判断错误。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e2.  
+- **has_symptom**: 案例4故障现象：一辆2007年款广州本田雅阁轿车（配K20A7发动机）行驶8.1万km，加速反应迟钝且中速加速时特别明显；匀速行驶未见异常；熄火5min后重新起动比较困难。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e3.  
+- **has_diagnosis_step**: 案例4步骤1至2：用HDS连接车辆查看PGM-FI系统，无故障码；随后设定行车记录仪记录车辆数据。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e1.  
+- **has_finding**: 案例4步骤3：读取数据发现空燃比传感器显示混合气过稀，后氧传感器也显示混合气过稀，且ST数值长时间达到1.47；书中认定混合气过稀是导致该车加速无力的最终原因。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e1.  
+- **has_diagnosis_step**: 案例4步骤4：车主还反映车辆冷车起动比较困难，书中据此初步判定故障为燃油系统压力过低所致。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e1.  
+- **has_finding**: 案例4步骤5：测量发现燃油系统压力不足，检查燃油管路并无泄漏，怀疑可能是燃油泵故障；拆下燃油泵后发现其压力调节阀装配不到位、卡口松脱，从而导致泄压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e1.  
+- **has_outcome**: 案例4步骤6：更换压力调节阀、重新组装燃油泵之后，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e1.  
+- **has_note**: 案例4维修小结：合理利用HDS的相关数据，可以缩小故障排查范围、提高故障判定的准确度，从而达到最快的工作效率。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e1.  
+- **has_symptom**: 案例5故障现象：一辆2007年款广州本田雅阁2.4L轿车行驶10万km，车主反映该车高速行驶时动力不足（开启空调后尤为突出），最高车速被限制在135km/h。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e2.  
+- **has_diagnosis_step**: 案例5步骤1：对车辆试车并用HDS记录发动机、自动变速器数据，加速踏板踩到底后车速确实如车主所说最高只能达到135km/h。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e2.  
+- **has_diagnosis_step**: 案例5步骤2至3：检查空气滤清器和火花塞状态均未发现异常；检测气缸压力，各缸都在11kgf/cm²以上，高于9.5kgf/cm²的极限值，缸压正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e2.  
+- **has_diagnosis_step**: 案例5步骤4至5：分析行驶时发动机数据，进气、燃油供给、排气、VTEC等系统未见异常，变速器各换档点也正常；失速测试得到各档位失速转速约2000r/min，大体符合维修参数要求。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e2.  
+- **has_finding**: 案例5步骤6：失速测试数据中发现，加速踏板踩到底时TP传感器和APP传感器A的数值都偏小，APP传感器A最高只有2.98V（标准为4.5V），书中怀疑加速踏板行程受限、不能完全踩到底。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e2.  
+- **has_finding**: 案例5步骤7：检查加速踏板时发现该车地板做过改造，地板垫很厚，导致加速踏板踩下去时无法完全踩到底。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e2.  
+- **has_outcome**: 案例5步骤8至9：将地板垫处理后重新检查，APP传感器A数值恢复到4.5V左右（见图3-20），APP传感器信号恢复正常；路试中车速最高达到180km/h且加速良好，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e2.  
+- **has_note**: 案例5维修小结：从2006年款开始雅阁车辆采用了电子节气门控制，对这类电子控制系统进行维修时，必须使用诊断工具进行分析。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e2.  
+- **has_symptom**: 案例6故障现象：一辆2013年款广州本田雅阁2.4L轿车行驶2.9万km，行驶中最高车速较正常车偏低，且燃油消耗量大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p83:e1.  
+- **has_diagnosis_step**: 案例6步骤1：先更换了火花塞和空气流量计传感器，并按技术要求清洗电子节气门，试车后故障依旧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p83:e1.  
+- **has_finding**: 案例6步骤2：用HDS分析发动机行驶数据（见图3-21），可见CLV与MAP传感器之间存在异常——TP与MAP基本平稳时CLV却出现明显波动，实际进气量同MAP读数差距过大，显示进气量不足。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p83:e1.  
+- **has_note**: 书中解释：CLV（计算的负荷值）是当前空气流量与气流峰值之比，指示发动机功率利用率的百分数，代表此时的实际进气量；MAP传感器与CLV两个参数之间有一定对应性，即有多大的进气压力就应有对应的进气量，若进气压力较大却没有相应进气量，一般是排气不畅引起的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p83:e1.  
+- **has_outcome**: 案例6步骤4：对排气系统检查时发现三元催化转化器存在严重堵塞（见图3-22），更换三元催化转化器后故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p83:e1.  
+- **has_note**: 案例6维修小结：用HDS正确分析发动机数据有助于最终找到故障点；如果把重点放在控制电路上就会走弯路，使维修复杂化、浪费时间而无法确定故障点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p83:e1.  
+- **has_symptom**: 案例7故障现象：一辆2014年款广州本田雅阁2.4L轿车行驶6000km，行驶时发动机故障灯点亮，并且起步加速困难。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p83:e2.  
+- **has_finding**: 案例7步骤1：用HDS发现多个系统存在DTC且可以清除，但故障再现时依然出现P0123（TP传感器(A)电压过高）的故障码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p83:e2, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p84:e1.  
+- **has_finding**: 案例7步骤2：从快摄数据（见图3-23）可以看到，车辆起动时TP传感器开度急剧上升直至全开，说明TP信号是异常的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p84:e1.  
+- **has_diagnosis_step**: 案例7步骤3：由于TP传感器与节气门做成一体，于是更换了整个节气门体（见图3-24）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p84:e1.  
+- **has_outcome**: 案例7步骤4：更换节气门体后试车并读取数据流（见图3-25），一切正常，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p84:e1.  
+- **has_note**: 书中指出：燃油系统故障一般表现为可燃混合气过稀或过浓，主要现象是发动机加速无力或冒黑烟，并给出了常用的诊断步骤。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p85:e1.  
+- **has_diagnosis_step**: 书中规定发动机混合气过稀的故障按图3-26所示的诊断流程进行排查（流程图内容因reader无图像输入未抽取）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p85:e1.  
+- **has_diagnosis_step**: 书中规定发动机混合气过浓的故障按图3-27所示的诊断流程进行排查（流程图内容因reader无图像输入未抽取）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p85:e1.  
+- **has_symptom**: 案例8（燃油喷射系统故障实例1）故障现象：一辆2008年款广州本田雅阁2.0L轿车行驶3.8万km，冷车时行驶表现一切正常；热车之后发动机转速最高只能到4500r/min，且无论变速器处于哪个档位，最高车速都只有130km/h，但发动机故障灯并未点亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p85:e2.  
+- **has_diagnosis_step**: 案例8接续部分：先用HDS检测仪读取发动机故障码，结果未发现异常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p86:e1.  
+- **has_finding**: 最终确定故障点为发动机油底壳因凹陷变形，使机油压力下降。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p86:e1.  
+- **has_finding**: 油底壳凹陷导致机油压力下降，进而使VTEC系统工作异常，书中据此判定故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p86:e1.  
+- **has_note**: 书中说明：VTEC系统在发动机较大负荷时才进入工作状态，用于提高发动机动力性；若该系统出现异常，必然严重影响车辆的高速行驶状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p86:e1.  
+- **has_outcome**: 处理结果：更换油底壳和机油滤清器后，发动机转速明显提高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p86:e1.  
+- **has_symptom**: 同一车辆后续又出现加速不畅：急加速时发动机转速达到4000r/min便不能再上升，变速器也只能升至3档；若缓加速则跳档一切正常，但车速仅能达到120～130km/h，变速器并未出现打滑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p86:e1.  
+- **has_finding**: 针对二次故障检查后发现燃油滤清器过脏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p86:e1.  
+- **has_finding**: 针对二次故障检查后发现空气滤清器过脏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p86:e1.  
+- **has_outcome**: 处理结果：把燃油滤清器和空气滤清器都换掉以后，发动机工作恢复正常，故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p86:e1.  
+- **has_note**: 维修小结（书中观点）：这是发动机机油系统与混合气过稀叠加的综合性故障，既造成发动机工作异常，还会影响其他相关部件的使用寿命。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p86:e1.  
+- **has_symptom**: 故障现象：一辆2008年款广州本田雅阁2.0L轿车，行驶里程不到1.3万km，踩加速踏板感觉比以前重。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p86:e2.  
+- **has_finding**: 对发动机做基本检查时发现节气门体处出现严重积炭。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p86:e2.  
+- **has_note**: 书中分析：车辆使用过程中，随空气流入的细小尘埃与进气歧管处的细微油分相遇并黏附，在长期高温条件下逐渐结成积炭，从而造成节气门动作迟缓。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p86:e2.  
+- **has_outcome**: 处理结果：拆下空气滤清器进气软管，用清洗剂把节气门体周围清洗干净后试车，车辆恢复正常，故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p87:e1.  
+- **has_symptom**: 故障现象：一辆2007年款广州本田雅阁2.4L轿车，已行驶8万km，停放一年后再使用时发动机工作状态极差，有异响且加速不畅，工作不到20分钟冷却液温度即达110℃，散热器“开锅”。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p87:e2.  
+- **has_diagnosis_step**: 检查步骤：冷却系、散热器和水管检查均正常；冷却液较脏，更换新冷却液后冷车起动，冷却液循环良好，发动机工作15分钟内温度正常，高低速电子扇都能正常工作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p87:e2.  
+- **has_finding**: 实测结果：发动机继续运转后冷却液温度持续上升，约25分钟时散热器再次“开锅”。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p87:e2.  
+- **has_diagnosis_step**: 检查步骤：拆下水泵检查未发现任何异常；随后拆掉节温器使冷却系始终保持大循环，起动发动机试车，故障依旧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p87:e2.  
+- **has_finding**: 检查发现：发动机机油没有渗水迹象，但质地偏稀、颜色偏黑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p87:e2.  
+- **has_finding**: 解体检查发现：曲轴拉伤严重且超过修复极限，曲轴轴承、连杆轴承也严重拉毛；车主换了一台新发动机后，冷却液温度仍然过高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p87:e2.  
+- **has_finding**: 怀疑消声器有故障：用手使劲振动消声器听到响声；因车停放一年，其内部严重腐蚀、锈烂成碎粒，堵住排气管出口，造成发动机排气不畅、温度不断升高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p87:e2, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e1.  
+- **has_note**: 书中分析故障链：排气受阻导致发动机温度持续升高，使机油变质并形成烟尘微粒，机油因此不仅失去润滑作用反而加剧磨损，最终令发动机严重受损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e1.  
+- **has_outcome**: 处理结果：更换排气管消声器后，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e1.  
+- **has_symptom**: 故障现象：一辆2008年款广州本田雅阁2.0L轿车，行驶里程9.7万km，行驶过程中发动机冷却液温度过高，冷却液从散热器溢出，最终车辆无法行驶。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e2.  
+- **has_finding**: 初步检查发现节温器打不开，导致发动机冷却液温度过高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e2.  
+- **has_finding**: 更换节温器后试车，冷却液温度依旧高于正常值，同时新增两个故障：一是发动机故障警告灯点亮，二是点火开关关闭后散热器电子扇仍然常转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e2.  
+- **has_finding**: 连接专用故障诊断仪检测，设备显示故障码P0335：曲轴位置（CKP）传感器无信号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e2.  
+- **has_diagnosis_step**: 用HDS清除故障码后起动发动机试车，故障警告灯依然点亮，故障码再次出现。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e2.  
+- **has_finding**: 测量发动机飞轮侧的CKP位置传感器，电阻趋于∞，说明传感器出现故障；拆下后可见磨损痕迹。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e2.  
+- **has_outcome**: 阶段结果：更换CKP位置传感器后重新试车，故障警告灯不再点亮，但冷却液温度仍然偏高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e2.  
+- **has_finding**: 检查冷却液温度传感器ECT2，发现其指示温度与标准值不同；更换后散热器电子扇常转故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e2.  
+- **has_finding**: 检查各缸火花塞发现：位于正时齿带轮一侧的第1缸火花塞颜色发白，书中据此表明气缸内进水。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e2.  
+- **has_finding**: 检查散热器内冷却液，发现其中始终存在气泡，书中判定为气缸垫密封不良导致冷却液泄漏，从而引起冷却系统温度过高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e2.  
+- **has_outcome**: 处理结果：更换发动机气缸垫后，发动机温度恢复正常，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e2.  
+- **has_symptom**: 故障现象：一辆2008年款广州本田雅阁2.4L轿车，行驶中发动机温度经常很高，不到1小时就“开锅”。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e3.  
+- **has_diagnosis_step**: 检查步骤：打开散热器盖，冷却液面只是略微偏低；补足防冻液后试车，行驶约30分钟发动机仍“开锅”。经询问，车主确认该车加注的是本田专用防冻液，未混加其他成分。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e3.  
+- **has_diagnosis_step**: 检查步骤：拆下发动机节温器和水泵检查，两者均正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e3.  
+- **has_finding**: 实测数据：发动机怠速状态下点火正时约8°，处于标准值6°～10°的规定范围内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e3.  
+- **has_finding**: 检查发现：发动机冷却液温度已经很高时，电子冷却风扇不能转动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e3.  
+- **has_finding**: 检查点火主继电器、控制器、ECT2、电动机等相关元器件后，发现风扇电动机控制电路的线束被改动过，且风扇电动机控制继电器为常闭式触点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e3.  
+- **has_outcome**: 处理结果：更换与原车匹配的控制继电器后，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p89:e1.  
+- **has_symptom**: 故障现象：一辆2008年款广州本田雅阁2.4L轿车，低速或高速行驶时散热器温度很高，但在城市路面中速行驶时不出现；试车结果与车主反映一致，冷却液温度变化起落很大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p89:e1.  
+- **has_diagnosis_step**: 检查步骤：用手触摸上、下水管，感觉两端冷却液温差很大，据此确定冷却液循环不畅。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p89:e1.  
+- **has_finding**: 卸下节温器用开水浇其阀门：正常时节温器遇开水阀门应迅速打开，但此车节温器无反应，书中判断这是该车冷却液温度偏高的原因。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p89:e1.  
+- **has_outcome**: 处理结果：更换节温器后重新试车，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p89:e1.  
+- **has_note**: 维修小结（书中观点）：此类水温偏高现象的诱因很多——散热片中积攒杂物会引起散热不畅；电子扇不能正常工作时也会造成同样后果；其中节温器失效的可能性最大，因为不少车的节温器容易出故障；此外防冻液质量不佳也会使冷却液温度升高，应加以注意。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p89:e1.  
+- **has_symptom**: 故障现象：一辆2008年款广州本田雅阁2.4L轿车，行驶里程23890km，急加速或踩制动踏板时发动机抖动严重。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p89:e2.  
+- **has_diagnosis_step**: 先用本田专用检测仪HDS检测发动机控制单元，无故障码；读取数据流也无异常，发动机怠速运转平稳。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p89:e2.  
+- **has_diagnosis_step**: 排查过程：清洗节气门体后试车故障依旧；检查火花塞未见异常；用油压表测得燃油系统供油压力约350kPa，与标准相符；更换节气门体后故障依然存在。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p89:e2.  
+- **has_finding**: 检查线路时发现位于节气门旁边进气道上的一根搭铁线虚接；据维修资料，此处为点火控制模块的搭铁线。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p89:e2.  
+- **has_outcome**: 处理结果：把虚接的搭铁线重新处理并紧固后试车，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p89:e2.  
+- **has_note**: 维修小结（书中观点）：由于点火控制模块搭铁线连接不良，车辆急加速及制动时发动机前后晃动较大，使搭铁线接触不良而断火，从而引起发动机抖动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p89:e2.  
+- **has_symptom**: 故障现象：一辆2008年款广州本田雅阁2.4L轿车，发动机暖机过程中一切正常，回到怠速时转速也正常稳定，但只要加速超过3000r/min，发动机就出现“喘气”现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p89:e3.  
+- **has_diagnosis_step**: 排查过程：进气系统和各部管路的连接都正常，也没有真空泄漏。随后把快怠速阀、怠速控制电动机、发动机 ECM/PCM、冷却液温度传感器、节气门位置传感器和歧管绝对压力传感器等电器件逐一检测或互换，结果都没发现异常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p89:e3, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p90:e1.  
+- **has_diagnosis_step**: 排查过程：测量气缸压力和燃油压力均正常；清洗喷油器、更换火花塞后故障未见好转，故障排除一度陷入停滞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p90:e1.  
+- **has_finding**: 逐一检查进气系统时发现：通往EGR电磁阀和EGR真空阀的真空管路上的标号与维修手册给出的标准不符，即真空管错接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p90:e1.  
+- **has_outcome**: 处理结果：把真空管按正确方式连接后，故障消失。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p90:e1.  
+- **has_note**: 维修小结（书中机理分析）：真空管错接后，EGR阀在不该工作时获得真空而开启，一部分废气进入进气歧管；歧管绝对压力传感器检测到真空度下降，通知发动机控制单元增加燃油喷射量使转速上升；但此时节气门信号为关闭、进入进气管的又是部分废气，控制单元便再次调整供油量，如此反复形成“喘气”。冷车时发动机转速较高，即便有额外废气进入表现也不明显。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p90:e1.  
+  Counterexamples: 冷；车；时；因；转；速；高；，；故；障；表；现；不；明；显
+- **has_symptom**: 故障现象：一辆2008年款广州本田雅阁2.4L发动机，怠速运转时气缸内出现“哒哒”的异常响声，行车时故障消失。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p90:e2.  
+- **has_diagnosis_step**: 检查步骤：用听诊器检测后判断故障部位在发动机下部；因异常在冷态时出现，书中认为故障可能是机油润滑不良所致。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p90:e2.  
+- **has_diagnosis_step**: 检查步骤：检查发动机机油未见异常，且该车刚在4S店保养不久；在冷却液温度达到90℃的怠速状态下测得机油压力约75kPa，处于正常技术范围内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p90:e2.  
+- **has_finding**: 因声源在发动机下部，拆下油底壳检查机油喷嘴（见图3-29 发动机润滑系统），发现1缸喷油嘴有轻微变形，不能对1缸进行良好润滑，从而产生异响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p90:e2.  
+- **has_outcome**: 处理结果：更换1缸机油喷嘴并重新加注本田专用润滑油后起动发动机，异响排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p90:e2.  
+- **has_note**: 维修小结（书中观点）：2008年款雅阁的发动机润滑系统中，活塞与连杆由机油喷嘴直接供给机油润滑；维修过程中充分了解各系统的工作情况十分重要，有利于快速锁定故障部位，节省时间、提高工作效率。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p91:e1.  
+- **has_symptom**: 故障现象：一辆2007年款广州本田雅阁2.0L轿车，行驶到3万km时发动机故障灯点亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p91:e1.  
+- **has_finding**: 用HDS读取故障码为P2238：A/F传感器线路电压低；利用HDS快摄数据发现A/F一直保持在-2.86mA无变化，该数值也印证了线路电压低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p91:e1.  
+- **has_finding**: 实测数据：HDS数据列表显示A/F传感器加热器处于关闭状态，后氧传感器正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p91:e1.  
+- **has_diagnosis_step**: 检查步骤：断开ECM插头和A/F传感器插头，测量插头侧A31脚对搭铁是否短接，结果未出现短路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p91:e1.  
+- **has_diagnosis_step**: 排查过程：更换A/F传感器后，故障依旧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p91:e1.  
+- **has_finding**: 重新检测线路：断开A/F传感器插头、打开点火开关，测得AFS-（1号脚）对搭铁电压1.75V、AFS+（2号脚）对搭铁电压2.12V，两脚电势差0.47V，均正常；A/F传感器4号脚对搭铁电压12V，表现正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p91:e1.  
+- **has_finding**: 实测数据：插好A/F传感器插头并起动车辆，测得插头4号脚电压14.5V，属正常范围；而3号脚电压为14.5V，不正常——正常值应在10V左右。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p91:e1.  
+- **has_finding**: 由此判定发动机ECM的A10脚没有为A/F传感器加热器提供10V电压，加热器无电流通过，故数据列表显示“空燃比加热器关闭”。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p91:e1.  
+- **has_outcome**: 处理结果：更换发动机ECM后，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p91:e1.  
+- **has_note**: 维修小结（书中观点）：A/F传感器电流保持-2.86mA的原因，可能与A/F传感器本身的灵敏度有关，也可能是发动机控制电脑内部故障——即使控制电脑能接收到AFS-与AFS+的数值，其内部异常时同样会出现这类现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p91:e1.  
+- **has_symptom**: 故障现象：一辆2006年款广州本田雅阁2.4L轿车，车速达到110km/h时发动机室出现“嗡嗡”的异常响声且非常严重；路试还确认转动转向盘时响声更大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p91:e2.  
+- **has_diagnosis_step**: 排查过程：先检查发动机室内的紧固螺栓并按规定力矩重新拧紧，路试后故障依旧；随后将车辆升离地面并起动发动机，用听诊仪检测未感到异常响声。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p91:e2.  
+- **has_finding**: 变速杆置D位，加速的同时左右转动转向盘，转向机检查正常；车速达85km/h时响声出现，用听诊仪听到声音来自助力泵；拆下助力泵分解后发现内转子有磨损，说明助力泵发生故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p91:e2.  
+- **has_outcome**: 处理结果：更换助力泵并同时更换助力泵油，试车后故障症状消失，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p91:e2.  
+- **has_symptom**: 车主反映该车在换档的一瞬间自动变速器会发出异响，而换档完成之后车辆又恢复一切正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p92:e1.  
+- **has_diagnosis_step**: 诊断时将自动变速器置于空档并对发动机做加速测试，转速升到4500r/min时发动机出现向后倾斜现象，同时听到吱吱响声，维修人员凭经验判断应是支脚损坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p92:e1.  
+- **has_finding**: 常规检查发现发动机后支脚上出现油迹，再仔细检查确认该支脚已经破裂。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p92:e1.  
+- **has_outcome**: 更换发动机后支脚之后进行路试，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p92:e1.  
+- **has_note**: 书中的推理要点：换档之后一切工作正常，据此说明自动变速器和发动机本身并未出现故障，从而把排查方向引向支脚。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p92:e1.  
+- **has_note**: 注意事项：自动变速器发生故障与发动机及电控系统关系密切，必须先确认故障位于自动变速器内部的具体部件，之后才能对其进行拆卸检修。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p92:e2.  
+- **has_note**: 注意事项：举升或支撑车辆时，如果只需要顶起汽车的前端或后端，必须用三角木把车轮塞住。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p92:e2.  
+- **has_note**: 注意事项：拆检电气元件之前应先拆下蓄电池负极搭铁线；断电可能使音响系统、防盗系统等锁死，并导致某些系统的设定参数丢失，因此断电前必须做好相关记录。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p92:e2.  
+- **has_note**: 注意事项：换新熔丝时，其电流额定值必须与原规定相当，不允许使用电流值超过或低于规定的熔丝；检测电气元件时要用量程合适的数字万用表，防止损坏零件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p92:e2.  
+- **has_note**: 注意事项：分解自动变速器之前要对其外部彻底清洗，防止脏物污染内部零件，因为即使是细小杂物也会引起液压系统故障；分解后的各零件要彻底清洗，各油道和油孔用压缩空气吹通确保不堵塞，建议用自动变速器油或煤油清洗零件，洗后用风干方式干燥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p92:e2.  
+- **has_note**: 注意事项：拆卸自动变速器时所有零件应按顺序放好以便装复，尤其是分解阀体总成时，阀门应与弹簧放在一起；装配前仔细检查各零件与总成，零件损坏应更换，总成损坏应分解检修。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p92:e2.  
+- **has_note**: 注意事项：开口销、密封元件等一次性零件不可重复使用；衬套因磨损需更换时配套零件必须一整套更换；滚针轴承和座圈滚道磨损或损坏时应予更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p92:e2.  
+- **has_note**: 注意事项：所有密封圈、旋转件和滑动表面在装配前都要涂抹自动变速器油；更换新的离合器、制动器摩擦片时，装配前必须将其放入自动变速器油中浸泡至少15min。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p92:e2.  
+- **has_note**: 注意事项：可以利用润滑脂（黄油）把小零件粘在相应位置上以便组装，但是在有油道的地方禁止使用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p92:e2.  
+- **has_note**: 注意事项：所有滚针轴承与座圈滚道都应有正确的位置和安装方向；密封垫或类似零件上不能使用密封胶；各零件、总成按拆卸的相反顺序装配，螺钉应按规定力矩拧紧；所有拆装过程应尽量使用专用工具。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p92:e2, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p93:e1.  
+- **has_note**: ATF液面检查流程：把车辆停在平坦地面上；拉起驻车制动器防止滑动；确认自动变速器油管和壳体中没有ATF泄漏；在P位起动发动机并升温至正常工作温度（以散热器风扇起动为标志）后关闭发动机，升温时间不得超过散热器风扇起动两次的时间；踩住制动踏板切换变速杆，在每个档位范围都暂停一下，最后挂回P位；取下自动变速器油尺用干净抹布擦净；把油尺插回导管并对齐，再取出读数。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p93:e1.  
+- **has_note**: 液面判定：油尺读数应位于上限标记（A）与下限标记（B）之间（参见图3-30）；若液位低于下限标记则把ATF添加到合适位置，若高于上限标记则把多余的变速器油排放至规定位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p93:e1.  
+- **may_indicate**: 表3-1：ATF出现红棕色但没有烧焦气味时也属于正常状态，引起褪色的主要原因是ATF油被氧化。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p93:e2.  
+- **may_indicate**: 表3-1：ATF呈浅红或粉红色说明被水污染，必须彻底检查自动变速器并找出故障部位及零件。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p93:e2.  
+- **may_indicate**: 表3-1：ATF呈红棕色、有烧焦气味并发现金属微粒时，说明自动变速器内动力传动元件发生故障（微粒会阻塞油管、换档控制阀并引发各种故障）；发现大量金属微粒时应找出故障零件并更换，必要时更换总成；由于颗粒可能阻塞油管或变速器油道，还应进行清洗操作，主要包括换档电磁阀以及液压元件。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p93:e2.  
+- **may_indicate**: 表3-2：驱动档无移动或者打滑的可能原因包括ATF液位低、换档拉索破损或失调、换档拉索接头和变速器或箱体磨损、自动变速器油泵磨损或黏滞、调节器阀卡滞或弹簧磨损、自动变速器油滤网堵塞、主轴磨损或损坏、传动齿轮磨损或损坏、变速器与发动机组装错误、驱动桥脱离、飞轮跳动量过大等。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p94:e1.  
+- **may_indicate**: 表3-2：倒档无移动或者打滑的可能原因包括ATF液位低、自动变速器油不足且有燃烧气味、自动变速器油变质、换档拉索或驻车空档位置调整不当、换档电磁阀E故障、换档拨叉轴卡滞、倒档蓄压器故障、倒档离合器故障、倒档齿轮磨损或损坏。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p94:e1.  
+- **may_indicate**: 表3-2：加速时打滑的可能原因包括输入速度传感器故障、电磁阀电路故障、自动变速器油不足且有燃烧气味、水混入变速器内或使用不正确的自动变速器油、换档阀体损坏或卡滞、变速驱动桥内部零件故障等。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p94:e1.  
+- **may_indicate**: 表3-2：加速不良且在R位失速转速低的可能原因包括发动机输出功率不足、液力变矩器离合器活塞故障、锁定换档阀故障。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p94:e1.  
+- **may_indicate**: 表3-2：发动机怠速振动的可能原因包括发动机与变速器支架组装不良、ATF液位低、换档电磁阀E故障、驱动盘故障或变速器组装不当、发动机输出动力不足、液力变矩器离合器活塞故障、自动变速器油泵磨损或黏滞、锁定换档阀故障等。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p94:e1.  
+- **may_indicate**: 表3-2：变速器不换档的可能原因包括输入轴速度传感器故障、输出轴速度传感器故障等、自动变速器油压过低、换档拉索破损或失调等。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p94:e1.  
+- **may_indicate**: 表3-2：在所有升档和降档过程时振动过大或有爆燃现象的可能原因包括自动变速器离合器压力控制电磁阀故障、输入轴（主轴）速度传感器故障、输出轴（中间轴）速度传感器故障、自动变速器油温度传感器故障等、单向阀球卡滞、蓄压器故障、离合器故障。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p94:e1.  
+- **may_indicate**: 表3-2：驾驶过程中产生振动的可能原因包括发动机故障、飞轮跳动量过大、发动机和自动变速驱动桥安装不正确、排气管谐振引起、驱动轴故障、轮胎失衡、传动系统和车身被碰击等。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p94:e1.  
+- **may_indicate**: 表3-2：驾驶过程中有噪声的可能原因包括发动机故障、发动机和自动变速驱动桥安装不正确、排气管谐振引起、驱动轴故障、轮胎失衡、传动系统和车身被碰击、悬架系统故障等。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p94:e1.  
+- **may_indicate**: 表3-2：变速杆在所有位置时变速器均有噪声的可能原因包括自动变速器油泵磨损或损坏、主轴轴承、中间轴轴承或辅助轴轴承故障。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p94:e1.  
+- **may_indicate**: 表3-2：变速杆操作不顺畅的可能原因包括变速器档位开关故障或失调、换档拉索破损或失调、换档拉索与变速器或车身连接接头磨损等故障。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p94:e1.  
+- **may_indicate**: 表3-2：变速器不能换档至P位的可能原因包括换档拉索破损或失调、换档拉索与变速器或车身连接接头磨损、驻车机构故障。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p94:e1.  
+- **may_indicate**: 表3-2：不能提高发动机转速、发动机在低转速状态下变速器升高档的可能原因为VTEC摇臂故障。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p94:e1.  
+- **may_indicate**: 表3-2：液力变矩器离合器不能啮合的可能原因包括变速器档位开关故障或失调、换档拉索破损或失调、换档拉索与变速器或车身之间的接头磨损。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p94:e1.  
+- **has_symptom**: 该车因涉水导致发动机浸水、水进入气缸把连杆顶弯，车主在某修理厂对发动机大修；出厂时修理工发现变速杆在P位时无法挂入D位，车辆无法行驶。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p95:e1.  
+- **has_diagnosis_step**: 用故障诊断仪HDS检测时发现节气门位置传感器信号不正常：怠速工况下正常开度应约为9%，而该车信号显示为37%，与正常信号相差很大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p95:e1.  
+- **has_finding**: 检测节气门位置传感器：正常情况下全闭时各接脚间阻值为1—3脚5.70kΩ、1—2脚5.66kΩ、2—3脚1.06kΩ；该车实测分别为1—3脚9.89kΩ、1—2脚9.98kΩ、2—3脚1.60kΩ。书中判断：发动机进气系统进水，水从节气门轴进入传感器内部，造成滑动电位计阻值变大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p95:e1.  
+- **has_note**: 书中对锁止机理的分析是：传感器的不良信号使自动变速器换档模式错乱；为保护自动变速器机械装置，ECM/PCM 发出信号，经多路控制装置控制钥匙联锁电磁阀，把变速杆锁在 P 位，不让车辆继续行驶，以此保护发动机与自动变速器总成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p95:e1.  
+- **has_outcome**: 更换节气门体总成后，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p95:e1.  
+- **has_symptom**: 车主反映：该车行驶中曾出现过变速器打滑，但发生时间不确定，一直没做彻底检查；最近一次高速行驶时，大量变速器油自变速器壳体上部的通气孔喷出，车辆无法继续行驶，被拖进修理厂。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p95:e2.  
+- **has_finding**: 先检查变速器油，油中包含的杂质表明变速器内部已经严重烧蚀；分解变速器后发现油泵的主动齿轮和从动齿轮严重烧毁。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p95:e2.  
+- **has_finding**: 分解变速器时还发现，有多个离合器摩擦片存在不同程度的烧蚀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p95:e2.  
+- **has_outcome**: 更换了变速器油泵、主阀体和已烧毁的摩擦片，并把变速器内部清洗干净，此后故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p95:e2.  
+- **has_symptom**: 车主进厂时反映的故障现象是：冷车状态下自动变速器工作一切正常；温度升到正常值后，行驶中一踩制动踏板发动机就抖动异常，严重时熄火。半年前该车曾烧蚀过自动变速器摩擦片，故障出现后去过几家修理厂、更换过若干部件，问题始终没有彻底解决。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p95:e3.  
+- **has_diagnosis_step**: 先对制动系统与发动机做了全面检查和维护，相关疑点都排除了，故障依旧；再查自动变速器：变速器本身没有毛病，只是热车时其内部油温异常偏高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p95:e3.  
+- **has_finding**: 因为自动变速器靠散热器散热，便拆下散热器向自动变速器散热管吹气，发现管路有堵塞；随后用高压气体大力吹通，吹出许多污垢，直到散热管完全畅通。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p95:e3.  
+- **has_outcome**: 最后上路试车，故障现象消除，一切正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p95:e3.  
+- **has_note**: 书中的判断链条：自动变速器是靠散热器散热的，散热器散热管堵塞会使热车时油温异常升高；在变速器本身检查无问题的情况下，应排查并排除自动变速器油温过高的故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p95:e3.  
+- **has_symptom**: 驾驶人反映：该车自动驱动桥传动轴上的半轴油封存在漏油，自动变速器无论挂前进档还是倒档都不能起步。此车曾在外厂拆检，更换过1、2、3、4档离合器片以及大修包、半轴油封；装复后出现1档升2档或2档降1档时振动过大，其余工况正常。修理工拔下液力变矩器壳体上那只黑色两孔插头后，换档居然正常，但没有倒档，起步也明显无力  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p96:e1.  
+- **has_diagnosis_step**: 先读取自动变速器故障码：关闭点火开关，把HDS连接到驾驶室仪表板下方的诊断插头，打开点火开关后HDS没有故障码显示，说明自动变速器电控部分没有问题；再拔出自动变速器油尺检查油质和油量，发现油太脏，把油放出后发现其中有离合器磨削下来的粉末。再次询问驾驶人得知，该车自动变速器上次拆检后没有对变矩器进行彻底清洗，油中的粉末很可能是残留的烧损离合器磨削粉。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p96:e1.  
+- **has_finding**: 再次拆检自动变速器并仔细检查：2档离合器压力开关没有问题，1—2档蓄压器弹簧正常、活塞运动自如，1—2档离合器相关元件都没有问题，最后发现阀体内的1—2档单向阀球槽孔被堵塞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p96:e1.  
+- **has_outcome**: 将阀体彻底清洗，用自动变速器换油机给自动变速器换油后装复；再次试车一切正常，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p96:e1.  
+- **has_note**: 维修小结：该车第一次拆检后没有彻底清洗，液压系统内残存离合器磨削粉及杂质，装复运行中这些粉末堵塞阀体液压通道，导致1—2档单向阀球卡滞、运动不通畅，1—2档离合器工作油压过高，从而出现换档振动过大。被拔掉的黑色两孔插头是换档控制电磁阀B的插头：插头拔掉后电磁阀B处于断开状态，而变速器在3档、4档以及2-3档、3-4档之间变换时该阀本来就不动作，因此在换档控制电磁阀A、C及相关系统正常时，车辆会以3档起步行驶并能在3-4档间正常换档，只是3档起步发动机负荷相对增大、起步无力；另外倒档时换档控制电磁阀D必须处于接通状态，插线被拔掉后自然没有倒档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p96:e1.  
+- **has_symptom**: 该车挂D位时车辆无法移动，踩加速踏板直到发动机转速达3000r/min以上时才能起步；起步后行驶正常，挂1档行驶也正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p96:e2.  
+- **has_note**: 按变速器内部结构，书中给出六种可能原因：其一为单向离合器打滑；其二为1档离合器打滑，重点看离合器有无烧蚀、间隙是否过大；其三为1档离合器油压不足，重点看离合器密封圈与离合器毂是否损坏、管路是否堵塞或泄压；其四为1档蓄压器故障；其五为换档电磁阀故障；其六为换档阀机械卡滞之类的异常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p96:e2, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p97:e1.  
+- **has_diagnosis_step**: 先做基本检查，包括自动变速器油和相关连接线路，未发现异常；再做失速测试，转速在3000r/min以上，高于规定标准值，说明自动变速器有故障；用HDS对换档电磁阀进行功能测试，各换档电磁阀均正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p97:e1.  
+- **has_finding**: 测量1档离合器油压，油压一直显示为零；当发动机转速达到3500r/min时油压仅为800kPa，明显低于标准值（890～970kPa），据此判断故障存在于自动变速器内部。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p97:e1.  
+- **has_finding**: 分解自动变速器后检查：离合器片之间没有烧蚀但出现缺油现象；离合器毂无裂纹；各相关密封圈未发现损坏；1档蓄压器正常；各换档机械阀移动顺畅、无卡滞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p97:e1.  
+- **has_finding**: 按图3-31所示在1档离合器辅助轴进油口处吹入高压压缩空气，以判断是1档离合器泄漏还是油管泄漏：吹入高压气体时离合器能正常结合，据此断定油压在进油口之前已经泄漏，造成油压过低。辅助轴进油口位于变速器端盖上，仔细检查发现该处弹簧A未装好，导致凸缘C未能正确压住密封圈E（图3-32），从而在该处出现油压泄漏，引起上述故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p97:e1.  
+- **has_outcome**: 重新正确安装卡簧A，组装变速器后进行路试，加速良好，没有出现不良现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p97:e1.  
+- **has_note**: 维修小结：进行变速器维修时，对变速器原理的了解，以及对路试、失速测试、油压测试、HDS数据流分析和HDS功能测试的运用，都有助于诊断；维修过程中要仔细检查每个零部件，从而发现故障部位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p97:e1.  
+- **has_symptom**: 该车装配K24A4发动机，当发动机转速为2000r/min、车速为60～80km/h时，偶尔感觉到车辆抖动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p97:e2.  
+- **has_diagnosis_step**: 对发动机点火系统（火花塞、点火线圈）做了检查，发现有一只点火线圈已经破裂。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p97:e2.  
+- **has_finding**: 点火系统检查中发现故障件：其中一只点火线圈破裂。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p97:e2.  
+- **has_outcome**: 更换原厂点火线圈后对车辆路试，发现情况有所好转，但是偶尔还会出现异常；该案例在本页（pdf 97）末尾被截断，后续诊断与最终处理结果在下一页（属下一章范围）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p97:e2.  
 - **lists_dtc**: 表 1-2 中故障码 P0301 对应的检测项目是「检测到1号气缸缺火」，MIL 状态为点亮。  
   Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
 - **lists_dtc**: 表 1-2 中故障码 P0302 对应的检测项目是「检测到2号气缸缺火」，MIL 状态为点亮。  
@@ -11479,6 +12912,469 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p106:e1.  
 - **has_step**: 6L45～6L90压力开关的测量点不同：首先将阀体的密封隔板拆下，露出压力开关的电路；图中黑色电笔对应搭铁线、红色电笔对应压力开关的火线；这些接头上带小孔的塑料盖正好用来固定欧姆表的电笔头部。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p106:e2.  
+- **has_parameter**: 用欧姆表测量6L45～6L90压力开关电路时，欧姆表的正常读数应在3.5～6.2Ω范围内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p107:e1.  
+- **has_step**: 电路测量时用铅笔的橡皮头压下各个压力开关，欧姆表读数应变为无穷大，以此确认开关能够动作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p107:e1.  
+- **has_step**: 压力开关若顺利通过上述电路测试，下一步即可进行薄膜与密封圈的更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p107:e1.  
+- **has_step**: 拆卸第1步：用一把小号的一字旋具把旧的压力开关密封圈撬出并丢弃（图6-15）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p107:e2.  
+- **has_step**: 拆卸第2步：用一把小号钩子将旧薄膜片轻轻取出并丢弃（图6-16）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p107:e2.  
+- **has_step**: 拆卸第3步：薄膜片取出后露出下方的塑料活塞，用钩子即可将活塞取出（图6-17）；随后要清洁压力开关孔，用调低压力的压缩空气把孔内杂质颗粒吹出，清洁完毕后将活塞重新装回。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p107:e2.  
+- **has_parameter**: 清洁压力开关孔时，书中建议把压缩空气的压力调低到30psi左右再吹孔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p107:e2.  
+- **has_step**: 组装第1步：将新薄膜片轻轻弯成U形后放入压力开关孔底部，薄膜片的边缘要卡进孔底部的小凹槽内（图6-18、图6-19、图6-20）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p107:e3.  
+- **has_part**: 压力开关带有密封圈：拆卸工序中需先用旋具将密封圈从开关孔处取出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p107:e2.  
+- **has_part**: 压力开关内部装有薄膜片：拆下密封圈后可用钩子将薄膜片取出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p107:e2.  
+- **has_part**: 压力开关薄膜片下方是一个塑料活塞：薄膜片拆下后即露出该活塞，可用钩子取出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p107:e2.  
+- **has_step**: 组装第2步：用压片安装工具把薄膜片压入孔内；操作要点是让工具的脚跟部位对准孔的上方，脚尖部位伸进孔里的凹槽内（图6-21、图6-22）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p108:e1.  
+- **has_step**: 组装第3步：让该工具在薄膜片上轻轻压下并整圈旋转360°，直到薄膜片的所有边缘都进入孔内凹槽的下方（图6-23）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p108:e1.  
+- **has_step**: 组装第4步：确认薄膜片处在孔的中心位置并覆盖整个孔的截面，不能在任何位置留出空隙（图6-24为正确状态，图6-25为错误位置）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p109:e1.  
+- **has_step**: 组装第5步：把活塞装进密封圈安装工具内（图6-26、图6-27）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p109:e1.  
+- **has_step**: 组装第6步：给新密封圈做润滑后将其装进密封圈安装工具，密封圈的边缘须与工具完全贴合（图6-28、图6-29）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p109:e1.  
+- **has_step**: 组装第7步：用柱塞把密封圈压进安装工具内，一直压到柱塞将密封圈送到工具的底部（图6-30、图6-31）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p110:e1.  
+- **has_step**: 组装第8步：把整个活塞安装工具插入压力开关的孔内（图6-32）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p110:e1.  
+- **has_step**: 组装第9步：保持密封圈安装工具位置不动，同时将活塞向下压；密封圈安装就位后，安装工具会自行从孔中脱出（图6-33、图6-34、图6-35）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p110:e1.  
+- **has_step**: 组装第10步：检查密封圈是否安装正确——图6-36所示为安装正确的状态；图6-37所示为安装不正确的状态，即密封圈没有被安装平整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p111:e1.  
+- **has_property**: 修复6T40系列压力开关时不需要使用上述专用安装工具，因为6T40压力开关采用的是O形密封圈，而不是图6-37所示的那种带凸缘的密封圈。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p111:e1.  
+- **uses_component**: 6T40变速器的压力开关使用O形密封圈。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p111:e1.  
+- **has_common_fault**: 维修09G阀体过程中最常遇到的问题出在电磁阀上；早期款09G中电磁阀往往最先失效，只要阀体里程数不算大，换掉电磁阀通常就能排除大多数故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e1.  
+- **has_property**: 与爱信5档AW55-50SN系列相比，09G变速器对电磁阀的依赖程度更高，这是其电磁阀容易先出问题的主要原因。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e1.  
+- **has_failure_mode**: 早期09G使用的大壳线性电磁阀在工作温度下容易出现性能下降；其根源在于电枢的支撑铜套在污染物与高温的共同作用下容易卡滞或运动不顺畅，从而拖慢电磁阀对油压的调节速度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e1.  
+- **has_property**: 新款09G对电磁阀做了重新设计，采用小壳电磁阀，其线性范围更大、使用寿命更长、性能也更稳定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e1.  
+- **has_failure_mode**: 新款09G上反而轮到阀体先发生磨损，进而引起各种换档故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e1.  
+- **has_step**: 书中要求：对09G阀体开展维修或再制造之前，第一步是逐一检查其各条油路的状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e1.  
+- **has_effect**: 阀体油路磨损会使更换电磁阀之后涉及额外的调整：不少人换完09G电磁阀后仍然出现各种换档故障；若整车在手边，装上变速器后可在车上对电磁阀做一定调节，有时能排除故障，有时则不能。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e2.  
+- **has_location**: 09G电磁阀的调节点位于阀体上；油路磨损泄压使阀体性能相对新阀体打折扣，而电磁阀的调节能力有一定限度，适度调节有时可以把性能补偿回来。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e2.  
+- **has_risk**: 靠调节电磁阀补偿油路问题的第一个风险：并非所有油路问题都能靠电磁阀补偿，例如滑阀运动不畅或者泄压量太大的情形就补偿不了。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e2.  
+- **has_risk**: 第二个风险：调节电磁阀本身带有风险，有时会越调越差且无法恢复到原来的状态，到了这一步就只能更换整个阀体。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e2.  
+- **has_risk**: 第三个风险：即便电磁阀当时能够补偿，随着磨损继续加剧、超出电磁阀的调节范围之后，仍会有新的问题出现。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e2.  
+- **has_step**: 阀体再制造工艺的做法是：对阀体油路和电磁阀分别进行检测与再制造，然后组装成阀体总成并做总成测试。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e2.  
+- **uses_method**: 对09G阀体油路进行检测，目前最可行的方法是真空测试法。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e2.  
+- **has_requirement**: 真空测试法的前提条件是阀体必须经过清洗并吹干；油路中残留的污染物和液体会影响真空测试的结果与准确性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e2.  
+- **has_requirement**: 书中要求阀体的真空测试台始终保持干燥；该句在印刷页104页末被截断（原文止于「而不是现在时常看」），后半句内容见下一页。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e2.  
+- **has_requirement**: 对09G阀体做真空测试时，真空测试台必须始终保持干燥，不能容忍台面上到处都是ATF的常见状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p113:e1.  
+- **supports**: 图7-1至图7-3给出了09G四块阀板的真空测试位置；每次对09G阀体做真空测试时都把测量数据记录下来，积累一段时间后便能归纳出大致的油路磨损规律，据此可以设计一份09G阀体维修菜单，其中规定为了达到较长保质期而必须修复和使用改良件的位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p113:e2.  
+- **has_early_failure_point**: 位于小阀板上的TCC阀是09G阀体中最先出现问题（最早失效）的位置之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p114:e1.  
+- **has_early_failure_point**: 位于下阀板上的电磁阀调压阀是09G阀体中最先出现问题（最早失效）的位置之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p114:e1.  
+- **has_early_failure_point**: 位于下阀板上的K2离合器控制阀是09G阀体中最先出现问题（最早失效）的位置之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p114:e1.  
+- **has_early_failure_point**: 位于下阀板上的K3离合器控制阀是09G阀体中最先出现问题（最早失效）的位置之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p114:e1.  
+- **has_early_failure_point**: 位于下阀板上的B1离合器控制阀是09G阀体中最先出现问题（最早失效）的位置之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p114:e1.  
+- **maintenance_requirement**: 若要求09G阀体达到两三年的使用寿命，上述最早失效的位置（小阀板TCC阀、下阀板电磁阀调压阀、K2/K3/B1离合器控制阀）必须维持在良好状态，或者改用改良件来延长其使用寿命。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p114:e1.  
+- **caused_by**: 上述位置之所以最先失效，一方面是因为这些阀动作频繁，另一方面是因为这些阀的结构设计本身就容易造成阀孔磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p114:e1.  
+- **has_function**: 下阀板上的电磁阀调压阀是该阀板上最早失效的部位，其作用是限制电磁阀的供油压力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e1.  
+- **equipped_with**: 09G阀体上总共装有两个电磁阀调压阀，一个在下阀板上，另一个在2号上阀板上，两者结构相同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e1.  
+- **limits_supply_for**: 下阀板上的电磁阀调压阀负责为K2、B1、K3、N88、N89这些电磁阀限制供油压力，使它们能够正常工作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e1.  
+- **limits_supply_for**: 2号上阀板上的另一个相同电磁阀调压阀，则为K1电磁阀、TCC电磁阀以及主油压电磁阀的供油限制压力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e1.  
+- **has_failure_pattern**: 两个电磁阀调压阀所在位置都属于常见失效点，其中下阀板上的电磁阀调压阀失效出现得更早、频次更高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e1.  
+- **has_failure_mode**: 电磁阀调压阀的失效形式取决于阀孔被磨损的具体情况，表现为电磁阀供油压力过高或过低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e2.  
+- **may_cause**: 电磁阀调压阀失效可能引发的故障现象之一是出现故障码P0734、P0735、P0729。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e2.  
+- **may_cause**: 电磁阀调压阀失效可能引发的故障现象之一是降档时打滑或降档冲击。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e2.  
+- **may_cause**: 电磁阀调压阀失效可能引发的故障现象之一是在4、5、6档稳速行驶状态下出现打滑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e2.  
+- **has_test_limit**: 图7-8给出了两个电磁阀调压阀的真空测试位置；测试时真空压力必须不低于18inHg，一旦低于18inHg，滑阀控制就可能出现问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e2.  
+- **improves**: 原厂配件不带阀套，因此阀孔会出现磨损；改用图7-9所示带特殊阀套设计的改良电磁阀调压阀后，可大幅延长该部位的使用寿命，使其在阀体报废前不再发生磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e2.  
+- **has_step**: 修复电磁阀调压阀阀孔磨损的步骤是：先用图7-9所示的专用工具对阀孔进行铰孔，然后再装入带阀套的电磁阀调压阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e2.  
+- **used_for**: 2号上阀板因体积较小，铰孔时无法直接用普通钳子夹持固定，需要改用图7-9所示的2号阀板固定夹具来固定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e2.  
+- **uses_tool**: 电磁阀调压阀阀孔磨损修复需要使用图7-9所示的专用工具进行铰孔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p118:e2.  
+- **has_part_number**: 固定2号上阀板小阀板所用的定位板（2号阀板固定夹具）完整零件号为F-15741-TL29PL，补全了上一章pdf118末段仅有F-15741-前缀的零件号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p119:e1.  
+- **mounted_with**: 用螺栓把阀板固定到定位板上，可避免钳子夹持造成阀体变形；定位板通过螺栓与阀板连成一体后，再把定位板用钳子夹到阀体万用夹具VB-FIX上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p119:e1.  
+- **requires**: 安装阀套有一定技巧：阀套装入阀孔后，必须确认阀套上的开口与阀孔上的开口互相对齐；并非把阀套装进阀孔就能保证开口对齐。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p119:e2.  
+- **because**: 必须确认阀套开口对齐的原因在于：09G、AW TF-80、AW TF-81等许多阀体上，即使是同一版本的阀体也会存在不同的油路尺寸。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p119:e2.  
+- **has_step**: 同一个09G电磁阀调压阀装入某些版本的09G阀体时，会出现图7-10所示阀套插不到足够深度的情形，此时可把阀套前端适量打磨，使其槽口与阀体对齐。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p120:e1.  
+- **has_step**: 在另一些阀体中装阀套会出现图7-11所示情形：阀套插到底后位置偏深，需要向外挪一些，然后涂少量乐泰胶把阀套位置固定住。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p120:e1.  
+- **uses_tool**: 涂乐泰胶之前，可以先用图7-12所示的自制阀套安装工具把阀套安装到槽口对齐的位置；乐泰胶不能涂得太多，少量即可。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p120:e1.  
+- **has_step**: 用这种自制工具安装阀套时，可以一边旋转一边把阀套插入，这样阀套上的胶水能够均匀抹开。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p120:e1.  
+- **has_failure_mode**: 图7-4下阀板上的K2、K3、B1离合器控制阀是常见失效点：三者分别由电磁阀直接控制、运动频繁；从图7-4可见这三个阀靠电磁阀的一端都有一个较大且较窄的工作圆，该部位容易磨损阀孔的配合位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p121:e1.  
+- **has_failure_mechanism**: 阀孔配合位置磨损后，电磁阀调节好的油压在控制阀芯时控制能力降低（或因泄压、或因阀芯运动不顺），使离合器作用油压的变化速度变慢，离合器接合与释放无法随发动机转矩变化及时建立控制的正时性，从而影响换档品质。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p121:e1.  
+- **causes**: K2、K3、B1离合器控制阀阀孔配合位置磨损会影响换档品质，产生各种升档打滑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p121:e1.  
+- **causes**: K2、K3、B1离合器控制阀阀孔配合位置磨损同样会产生降档冲击。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p121:e1.  
+- **causes**: K2、K3、B1离合器控制阀磨损还会造成过度的离合器重叠作用，使离合器受到损伤。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p121:e1.  
+- **causes**: 此外，K2、K3、B1离合器控制阀磨损会使油压控制超出正常范围，从而出现故障码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p121:e1.  
+- **has_test_standard**: 图7-13至图7-15分别给出K2、K3、B1离合器控制阀的检测位置和检测标准；采用真空测试法时，所有这些测试位置统一要求真空压力能保持在18inHg以上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p121:e2.  
+- **has_step**: 修复这些磨损的离合器控制阀孔，需要先铰孔，然后安装增大型改良阀（改良阀见图7-1）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p122:e1.  
+- **has_failure_mode**: 图7-7中的锁止控制阀由于活动频率高，其阀孔部位很容易磨损；它的失效不仅影响锁止控制，也会影响换档品质。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p122:e2.  
+- **causes**: 锁止控制阀阀孔磨损的具体故障现象之一是降档冲击。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p122:e2.  
+- **causes**: 锁止控制阀阀孔磨损的故障现象还包括ATF过热。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p122:e2.  
+- **causes**: 锁止控制阀阀孔磨损还会使车辆在滑行或轻加速时发动机出现转速波动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p122:e2.  
+- **has_design_feature**: 在4档变速器中，锁止往往在3档之后才开始作用；3-4档和4-3档换档时锁止离合器需要松开，即暂时处于不锁止状态，防止换档过程中发动机振动传入变速器引起换档冲击；由于锁止控制不频繁，它与换档冲击的关系显得不太密切。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p122:e3.  
+- **has_design_feature**: 爱信6档变速器的第一处显著不同：1-2换档完成后锁止离合器就开始作用；在2-3、3-4、4-5、5-6档以及随后6-5、5-4、4-3、3-2档的各降档过程中，锁止控制阀都要作用以控制锁止释放油压，避免换档时因锁止控制不良引入发动机振动；该调控过程短暂却对换档品质影响很大。6档的锁止控制比4档复杂频繁得多，锁止控制阀工作量大大增加，这解释了6档变速器锁止控制阀孔为何容易磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p122:e3.  
+- **has_design_feature**: 第二处显著不同：爱信6档变速器换档过程中并不完全脱开锁止离合器，而是让锁止离合器处于半打滑的受控状态，电控单元根据锁止离合器打滑率精密调控锁止油压；好处是换档更舒适、变速器更省油，代价是对锁止油压控制精度的要求大大提高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p122:e3.  
+- **has_failure_tendency**: 锁止离合器若释放程度不够或反应不及时，换档时发动机振动会传入变速器导致换档冲击，尤其是滑行时的降档冲击；爱信6档变速器降档冲击频繁发生，与锁止控制阀孔在行驶里程很小时即已出现的磨损、以及锁止电磁阀的状态密切相关，是降档冲击产生的主要原因之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p122:e3.  
+- **shares_trait_with**: 锁止控制频繁导致锁止控制阀孔易磨损这一特点，在爱信5档的AW55-50和AW55-51变速器中已有所反应，只是在6档变速器中更为明显。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p122:e3, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p123:e1.  
+- **has_characteristic**: 图7-16显示爱信6档变速器换档过程中，锁止释放油路随档位变化呈现台阶状的变化特点；换档过程中锁止油路都有一个精确调制的过程，若该调制控制出现问题，换档就会出现冲击。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p123:e1.  
+- **is_influenced_by**: 影响这种精密调制控制的主要原因有两个：一是图7-7中的锁止控制油路，二是电磁阀；维修实践表明，图7-7里的小阀板发生磨损失效的概率明显更高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p123:e1.  
+- **has_design_feature**: 图7-17所示的09G锁止控制阀为带阀套的设计，能防止阀体的磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p123:e1.  
+- **required_for**: 铰锁止控制阀孔时需要使用定位板F-15741-TL29PL固定小阀板，而不能直接用钳子夹住，以防止小阀板变形。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p123:e1, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p124:e1.  
+- **applies_to**: 这一款锁止阀通用于09G、AW TF-80与AW TF-81三种阀体，使用时需注意：阀套安装到位后，其开孔要与阀体上的开口保持对齐。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p124:e1.  
+- **has_failure_mode**: 图7-4中的次级调压阀会造成阀孔磨损，由此产生变矩器润滑油压不足，也会造成SLT油路与变矩器调制油压之间的交叉渗漏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p124:e2.  
+- **causes**: 次级调压阀阀孔磨损导致的故障现象包括ATF油、铜套、变矩器过热。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p124:e2.  
+- **causes**: 次级调压阀阀孔磨损还会导致锁止打滑，或锁止时发动机转速出现波动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p124:e2.  
+- **causes**: 次级调压阀阀孔磨损的故障现象还包括倒档接合冲击。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p124:e2.  
+- **has_test_standard**: 在图7-18所示的位置上对次级调压阀进行真空测试，真空压力必须保持在18inHg以上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p124:e2.  
+- **has_design_feature**: 图7-19所示的次级调压阀修复零件采用带特制阀套的设计，以防止该位置今后再次出现磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p124:e2.  
+- **wears_at**: 09G 主调压阀失效的典型形式是阀孔被磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p125:e1.  
+- **wears_at**: 09G 增压阀的磨损主要集中在增压阀套的内壁。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p125:e1.  
+- **leads_to_symptom**: 主调压阀与增压阀失效后可出现的故障现象包括：倒档油压过高引起的倒档冲击、ATF 及变矩器锁止摩擦片过热、铜套磨损失效等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p125:e1.  
+- **also_controls**: 主调压阀除了调节主油压，还控制流向变矩器与散热器的油路通道，因此其失效影响面较大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p125:e1.  
+- **tested_by**: 09G 主调压阀与增压阀采用真空测试法检测，测试位置见图7-20。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p125:e2.  
+- **has_limit**: 在图7-20 所示位置做真空测试时，真空压必须保持在 18inHg 以上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p125:e2.  
+- **repaired_with**: 主调压阀与增压阀的修复采用增大型修复零件和配套工具，见图7-21。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p125:e2.  
+- **should_check**: 若阀体只在某一档位出现换档冲击而主油压正常，应检查与该档位相关的离合器控制阀，例如 K1、K2、B1 或 K3 离合器控制阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p126:e1.  
+- **should_check**: K2 离合器作用时（3-4 换档）出现打滑，或 K2 不接合使 3-4 换档出现空档时，应检查壳体上 K2 离合器底座的衬套有无松脱，并检查 K2 离合器的油封与离合器鼓有无泄漏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p126:e1.  
+- **should_check**: 升档或降档冲击且主油压偏高时，应检查主调压阀孔是否磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p126:e1.  
+- **should_check**: 若主调压阀孔状态尚可，则升降档冲击且主油压偏高时应怀疑主油压电磁阀有问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p126:e1.  
+- **should_check**: 升档或降档冲击而主油压正常时，应检查 TCC 锁止控制阀孔是否磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p126:e1.  
+- **leads_to_symptom**: TCC 锁止控制阀孔磨损后，换档过程中锁止离合器不能及时脱开，从而产生冲击。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p126:e1.  
+- **diagnosed_by**: 可借助变速器自身的 TCC 释放油压测试口，并结合解码器里的 TCC 命令状态来诊断该故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p126:e1.  
+- **leads_to_symptom**: 若锁止离合器在换档过程中不能及时释放，变矩器最终会遭受损伤。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p126:e1.  
+- **may_indicate**: 倒档冲击、3 档和 5 档冲击、3-4 档或 3-2 档不平顺，问题可能出在 K3 离合器的平衡活塞上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p126:e1.  
+- **functions_as**: K3 离合器的平衡活塞用来替代原来的回位弹簧，并对 K3 作用活塞起蓄压缓冲作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p126:e1.  
+- **common_failure**: 09G 壳体上的 K2 底座衬套是常见失效点；翻新 09G 变速器前后常遇到 3-4 档打滑或变空档，随后进入失效保护模式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p126:e2.  
+- **controls**: K2 底座衬套控制通向 K2 离合器的作用油压；衬套磨损后会逐渐松脱并旋转，使 K2 供油出问题，松脱程度决定 3-4 换档症状的严重程度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p126:e2.  
+- **engaged_in**: K2 离合器在 4、5、6 档时处于接合状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p126:e2.  
+- **has_improvement**: 改良衬套针对原配衬套易松脱的缺点做了三方面改进：尺寸更小、与底座配合更紧凑（安装时需对衬套适当加热）；安装时使用乐泰胶加固；衬套上加装防滑销以进一步防止打滑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p126:e2.  
+- **has_step**: 安装步骤 1）：把变速器壳按图7-23 所示方向摆放，让阀体位置和通往润滑油路及 K2 离合器的两个油路开口位于 6 点钟方向。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p126:e2.  
+- **has_step**: 安装步骤 2）：用墨水笔在箱壳的鼻型壳座上画一条 3 点到 9 点位置的横线，用来确定输油槽的位置（图7-24）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p127:e1.  
+- **has_step**: 安装步骤 3）：在改良衬套（零件号 15759-01K）上画一条横线，使衬套上面的小孔处于 6 点钟位置（图7-25）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p127:e1.  
+- **has_step**: 安装步骤 4）：在使用 Loctite 或类似密封胶之前，先清洗衬套以及壳体上的对应部位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p127:e1.  
+- **has_step**: 安装步骤 5）：把密封胶涂到壳体上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p127:e1.  
+- **has_step**: 安装步骤 6）：加热衬套之前，先把压机和箱壳的固定装置准备好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p127:e1.  
+- **has_step**: 安装步骤 7）：把衬套预热至 65.5～79.4℃。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p127:e1.  
+- **has_step**: 安装步骤 8）：把衬套装到壳体上，让衬套上的墨水线与壳体上的墨水线对正重合，此时衬套上的防滑孔应当处在 6 点钟位置（图7-25）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p127:e1.  
+- **has_step**: 安装步骤 9）：把衬套轻轻往下敲，敲入过程要保持垂直，不能倾斜。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p128:e1.  
+- **has_step**: 安装步骤 10）：支撑住箱壳的背部，再用压机把衬套一直压到箱壳底部，这一过程需要施加一定压力才能完成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p128:e1.  
+- **has_step**: 防滑销安装第 1 步：以衬套上已有的小孔为基础，钻一个直径 1.58mm、深度 9.65mm 的孔，注意孔的方位要处于 6 点钟位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p128:e1.  
+- **has_step**: 防滑销安装第 2 步：把防滑销插入孔内，使其端面与衬套表面齐平，再清除防滑销周围产生的毛刺。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p128:e1.  
+- **has_step**: 最终检验第 1 项（空气测试）：用压缩空气测试润滑油路与 K2 油路口，以确认衬套已经正确安装。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p128:e1.  
+- **has_step**: 最终检验第 2 项（肥皂液法）：往润滑油路口注入空气并堵住铜套区域，不应看到空气漏进 K2 油路或漏进衬套底座区域，是否泄漏可从肥皂液判断。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p128:e1.  
+- **has_step**: 最终检验第 3 项（ATF 法）：装上组装好的 K2 鼓，向 K2 油路输入空气或 ATF，不应看到有油或空气漏到润滑油路中。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p128:e1.  
+- **applied_in**: 高端 SUV 大众途锐与保时捷卡宴均选用爱信公司的 09D 自动变速器，爱信称其为 TR-60SN。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p129:e1.  
+- **common_failure_area**: 09D 这类档速的变速器，故障主要集中在控制油路的阀体（油路板）和电磁阀上；随里程增加，油路板逐渐磨损并出现泄漏，直接影响电磁阀的寿命与操作性能。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p129:e1.  
+- **requires_order**: 正规维修工艺流程要求先检测油路板并将其修复到正常状态，然后才装上电磁阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p129:e1.  
+- **has_reason**: 先修阀体再装电磁阀的最大好处是电磁阀与阀体的匹配更容易，因为新变速器出厂时电磁阀就是按新阀体的状态标定的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p129:e1.  
+- **risk_if_skipped**: 若油路板本身有液压控制问题，电磁阀只能手工调节去试图克服，这会使手工调节的成功率大大下降、难度大大提高，没有车在旁边可试验时尤其如此。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p129:e1.  
+- **compared_with**: 与 09G 相比，09D 的电磁阀失效率相对更低，因此对其阀体油路做检测与修复显得更加重要。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p129:e1.  
+- **wears_at**: 主调压阀是 09D 阀体中最常见的问题点，其阀孔往往有明显磨损痕迹，只换电磁阀通常解决不了问题；阀在运动中会磨损阀孔壁。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p129:e2.  
+- **wear_consequence**: 主调压阀孔内端的磨损会使油压过高，同时降低润滑与变矩器油路的流量，进而造成过热。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p129:e2.  
+- **wear_consequence**: 主调压阀孔外侧（端塞处）的磨损会使主油路增压能力变差。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p129:e2.  
+- **leads_to_symptom**: 主调压阀阀孔磨损引发的症状有：倒档油压过高或冲击、各类换档品质问题、ATF 过热、铜套提早失效等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p129:e2.  
+- **tested_by**: 09D 主调压阀孔采用真空测试法检测，测试位置见图8-1。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p129:e2.  
+- **has_limit**: 用真空测试法检测 09D 主调压阀孔时，图8-1 标示处的真空压必须保持在 18inHg 以上；达不到该值或目视即可看到磨损，就需要修复该阀孔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p129:e2.  
+- **repaired_with**: 修复 09D 主调压阀孔磨损，需要借助专用工具包对磨损的阀孔做铰孔修复，再装上经改良的主调压阀（图8-2）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p129:e2.  
+- **wears_at**: 09D 阀体中的次级调压阀孔常常被滑阀磨损，其测试位置见图8-3。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p130:e1.  
+- **leads_to_symptom**: 次级调压阀孔磨损带来的第一方面故障：变矩器与润滑油路的流量从磨损处漏失，使 ATF、铜套和变矩器出现过热。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p130:e1.  
+- **leads_to_symptom**: 第二方面故障：次级调压阀与增压阀油路同其他油路之间出现交叉渗漏，由此引发多种驾驶性和换档品质故障，涵盖入倒档冲击、锁止打滑引起发动机转速波动、换档品质差等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p130:e1.  
+- **located_in**: 09D 的特别之处：一般变速器里增压阀与主调压阀同处一个阀孔，而 09D 的增压阀与次级调压阀同处一个阀孔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p130:e1.  
+- **wear_consequence**: 09D 此处增压阀套的内壁容易磨损，磨损后变矩器油压会漏入并抬高 EPC 油压，从而引起换档品质问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p130:e1.  
+- **tested_by**: 增压阀套内壁的磨损用眼睛无法看到，因此需采用真空测试法检测。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p130:e1.  
+- **has_test_requirement**: 09D次级调压阀真空测试要求：两处测试位置的压力须分别保持在16inHg、18inHg以上；若达不到，或阀孔内用肉眼即可看到磨损，就必须对次级调压阀孔进行修复（本条为上一章「二、次级调压阀」跨页接续内容）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p131:e1.  
+- **repaired_with**: 次级调压阀阀孔磨损通常比滑阀更严重，修复须先对阀孔铰孔，再安装改良型次级调压阀（索奈克斯零件号25741-11K），以恢复该阀正确的输出油压，消除相关驾驶性问题与换档品质问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p131:e1.  
+- **supplies_oil_pressure_to**: 电磁阀调压阀为全部电磁阀提供输入油压，并对该油压进行限压和稳定；它常被忽略而被误当成电磁阀本身的故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p131:e2.  
+- **has_failure_mode**: 电磁阀调压阀的滑阀运动频率高，阀孔常因此被磨损：阀孔内侧磨损会使电磁阀供给油压过高，外侧和中部磨损则降低电磁阀调制油压；此泄漏影响电磁阀工作性能，并严重影响离合器接合与主油路增压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p131:e2.  
+- **has_failure_symptoms**: 电磁阀调压阀失效的常见现象：报线性电磁阀或传动比类故障码（P0734、P0735、P0729），容易被误判成电磁阀本身故障而走弯路；因电磁阀供油不正常，还会出现强制降档打滑或冲击、平稳驾驶时4/5/6档打滑等换档故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p131:e2.  
+- **has_component**: 爱信6速变速器电控程度很高，使用多个电磁阀（开关型与线性电磁阀），因此这类阀体装有两个电磁阀调压阀来控制它们的供油压力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p131:e2, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p132:e1.  
+- **has_test_requirement**: 两个电磁阀调压阀完全相同，区别仅在图8-5所示A位置配有端塞、B位置没有端塞；真空检测要求A、B两处均达到18inHg，若肉眼可见磨损痕迹也需修复。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p132:e1.  
+- **repaired_with**: 电磁阀调压阀的修复零件为25741-18K修包；这种带特殊阀套设计的滑阀可大幅延长使用寿命、显著降低滑阀偏磨现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p132:e1.  
+- **requires_tool**: 修复电磁阀调压阀使用专用工具包F-25741-TL18（与25741-18K修包配套，图8-6中展示）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p132:e1.  
+- **has_failure_symptoms**: 09D的锁止油路是常见失效点：与很多4速变速器不同，09D中锁止控制不良既产生变矩器锁止故障，也产生降档冲击——若换档过程中变矩器锁止离合器仍处于接合状态就会引入冲击，故遇降档冲击需检查锁止油路是否正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p132:e2.  
+- **has_failure_mode**: 锁止控制阀的常见失效点是阀孔和阀套内壁磨损，磨损使锁止油压泄漏、变矩器锁止离合器控制不良：换档时仍保持锁止会传入振动、产生换档冲击；在应锁止时又无法保持良好锁止，导致锁止过程中发动机转速波动，有时伴ATF过热，并报变矩器打滑故障码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p132:e2, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p133:e1.  
+- **controls**: 锁止控制阀对变矩器锁止离合器进行控制；其磨损泄漏会使锁止离合器控制不良（如换档过程中仍保持锁止）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p132:e2.  
+- **has_test_requirement**: 每块09D阀体装车前都必须在图8-7所示位置检测锁止控制阀，以保证锁止控制油路状态良好；测试位置不能保持至少18inHg真空压，或阀孔中这些位置有肉眼可见的磨损印记，就必须修复。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p133:e1.  
+- **has_part**: 09D的锁止控制阀实际由处于同一阀孔内的两个阀组成：一个是锁止控制阀，另一个是锁止柱塞阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p133:e1.  
+- **has_failure_mode**: 原配锁止控制阀不带阀套，往往磨损阀孔；而锁止柱塞阀则往往磨损阀套的内壁。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p133:e1.  
+- **repaired_with**: 修复锁止控制阀孔时须先对阀孔进行铰孔，然后将锁止控制阀和柱塞阀一起更换（索奈克斯零件号25741-29K修包）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p133:e1.  
+- **has_design_feature**: 锁止控制阀在电磁阀调制油压作用下对锁止油压进行精密控制，动作必须敏捷精确、对电磁阀调制油压信号迅速响应；改良锁止阀因此加上特殊阀套设计，使控制滑阀运动自如、免受偏磨影响，确保电磁阀调制油压产生良好调控效果。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p133:e1.  
+- **affects**: 电控与液压系统相互影响：滑阀卡滞或油压泄漏造成的动作滞后会大大削弱电磁阀的调控效用；阀体状态差、液压泄漏点多时，即便新装的电磁阀使用寿命也往往降低——或因工作量增加，或因电磁阀对油压的调整量超过正常范围。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p133:e2.  
+- **has_failure_symptoms**: 表8-1第1行：锁止控制阀失效的症状为滑行或轻微加速时发动机转速波动、降档冲击、ATF过热；修复所需铰刀工具为F-25741-TL29。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p134:e1.  
+- **has_failure_symptoms**: 表8-1第2行：主调压阀失效的症状为倒档油压过高与倒档冲击、ATF和变矩器过热、铜套过早失效；修复所需铰刀工具为F-25741-TL。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p134:e1.  
+- **has_failure_symptoms**: 表8-1第3行（表中名称为次级调压阀修包）：症状为ATF、铜套和变矩器过热、倒档接合冲击、锁止打滑或发动机转速波动；修复所需铰刀工具为F-25741-TL11。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p134:e1.  
+- **has_failure_symptoms**: 表8-1第4行：电磁阀调压阀失效的症状为线性电磁阀或传动比类故障码（P0734、P0735、P0729）、强制降档时冲击或打滑、匀速行驶时4/5/6档打滑；修复所需铰刀工具为F-25741-TL18。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p134:e1.  
+- **has_failure_symptoms**: 表8-1第5行：K1离合器控制阀失效的症状为4-5打滑/发动机空转与5-4冲击、离合器过度重叠作用而受损、油压控制超出范围故障码；修复所需铰刀工具为F-25741-TL25。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p135:e1.  
+- **has_failure_symptoms**: 表8-1第6行：K2/B1控制阀（共2个位置）失效时，K2阀症状为升档/降档空转打滑、两个离合器重叠作用，B1阀症状为降档冲击、1-2/2-3/5-6档打滑、制动器受损；修复所需铰刀工具为F-25741-TL5。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p135:e1.  
+- **has_failure_symptoms**: 表8-1第7行：K3离合器控制阀失效的症状为升档打滑或降档冲击、离合器过度重叠作用而受损、油压控制超出范围故障码；修复所需铰刀工具为F-25741-TL8。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p135:e1.  
+- **has_failure_symptoms**: 表8-1第8行：蓄能器活塞失效的症状为入D档延迟、各前进档位打滑、离合器烧损；该行所需铰刀工具栏为「无」。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p135:e1.  
+- **has_failure_symptoms**: 表8-1第9行：9mm小端塞（共5个）失效的症状为各种与油压漏失相关的换档故障；该行所需铰刀工具栏为「无」。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p135:e1.  
+- **has_failure_symptoms**: 表8-1第10行：11mm小端塞（共5个）失效的症状为各种与油压漏失相关的换档故障；该行所需铰刀工具栏为「无」。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p135:e1.  
+- **has_generation**: ZF的6HP系列变速器分两代：2002-2005年为第一代（6HP19、6HP26、6HP32），2006年及以后为第二代（6HP21、6HP28、6HP34）；第一代型号中的19、26、32分别指代变速器的转矩容量。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p136:e1.  
+- **has_design_change**: 2006年，第一代6HP的阀体做了升级设计，内容涵盖油路控制与变速器电控单元程序；升级后变速器内ATF流量被提升，各档位换档时间随之缩短，该升级产品即第二代6HP。第二代阀体与第一代略有差异，所用修复零件也不同，解体阀体前应先辨认版本。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p136:e1.  
+- **distinguished_by**: 从外观辨认阀体版本：第一代6HP阀体有6个蓄能器（图9-1）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p136:e1.  
+  Counterexamples: 少；数；宝；马；6；系；/；7；系；第；一；代；阀；体；虽；为；6；个；蓄；能；器；，；但；主；调；压；阀；与；阀；套；尺；寸；不；符；图；9；-；3；，；需；另；外；的；修；复；零；件
+- **distinguished_by**: 从外观辨认阀体版本：第二代6HP阀体有7个蓄能器（图9-1）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p136:e1.  
+- **has_failure_mode**: 两代6HP阀体内部油路不同，常见磨损部位主调压阀孔和主调压阀衬套的大小也不同（分布位置见图9-2）；主调压阀端部的阀套内部容易被主调压阀磨损，导致主油压过高或过低、产生换档冲击等问题，故选择修复零件前必须先搞清阀体版本。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p136:e1.  
+- **has_repair_exception**: ZF6HP阀体版本很多：少数宝马6系和7系的第一代6HP阀体，即使同样有6个蓄能器，个别版本的主调压阀与阀套尺寸仍与图9-3不符，这种阀体需要另外的零件来修复。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p136:e1.  
+- **has_valve_body_version**: 不论第一代还是第二代6HP阀体，其档位控制方式都分为M版本和E版本两种阀体  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p137:e1.  
+- **is_equipped_with**: M版本阀体沿用传统的手动阀来完成档位切换  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p137:e1.  
+- **is_equipped_with**: E版本阀体不装手动阀，改用MV2电磁阀参与档位切换控制  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p137:e1.  
+- **is_equipped_with**: E版本阀体不装手动阀，改用MV3电磁阀参与档位切换控制  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p137:e1.  
+- **has_feature**: E版本阀体由于用电磁阀来控制档位切换，所以不再设置手动阀  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p137:e1.  
+- **has_value**: 图9-4所示的6HP E版阀体总共装有九个电磁阀  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p138:e1.  
+- **is_integrated_with**: ZF6HP阀体把油路板和变速器电控单元（TCM）结合成一体，因此维修阀体会牵涉TCM的再编程问题，且与阀体版本很有关系  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p138:e1.  
+- **is_identified_by**: 阀体上若带有一串手工刻印的数字，说明这块阀体是原厂再制造阀体而非全新阀体（图9-5）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p138:e1.  
+- **has_feature**: 这种再制造阀体有可能在电磁阀一端的塑料支架上涂有一个蓝点，位置靠近条形码零件号（图9-6）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p138:e1.  
+- **indicates**: 蓝点表示这块阀体的TCM还没有被编程，安装前必须与所使用的车辆一起进行重新编程  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p138:e1.  
+- **indicates**: 如果同一位置涂的是白点，说明这块TCM已经在没有变速器的情况下完成了编程  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p138:e1.  
+- **is_identified_by**: 如果图9-5所示位置是一串机器打印的数字，且其第五、六、七位分别是128，则说明此阀体为全新阀体  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p138:e1.  
+- **replacement_requires**: 由于TCM能通过电磁阀对油路控制作一定范围的调节，很多情况下换用原厂新电磁阀或状态尚可的旧电磁阀后，无需再对TCM重新编程  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e1.  
+- **requires_reset_after**: 原则上，对变速器做过任何修复之后，都需要重置或清除KAM中记忆的数据  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e1.  
+- **has_test_condition**: 检测ZF6HP电磁阀时不要通过16针接头进行；应把电路板卸下之后再测量电磁阀的电阻值  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e1.  
+- **has_value**: 正文给出的电磁阀电阻标准为：20℃时电阻值为5.05Ω  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e1.  
+- **has_design_characteristic**: 表9-1：6HP19/26/32的EDS1、EDS3、EDS6，接头颜色绿色，0mA时输出油压0bar，20℃电阻5.05Ω，功能分别为A离合器、C制动器和TCC锁止控制  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e2.  
+- **has_design_characteristic**: 表9-1：6HP19/26/32的EDS2、EDS4、EDS5，接头颜色黑色/灰色，0mA时输出油压4.6bar，20℃电阻5.05Ω，功能分别为B离合器、D和E制动器以及EPC控制  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e2.  
+- **has_design_characteristic**: 表9-1：6HP19/26/32的MV1为开关型电磁阀，接头颜色黑色，20℃电阻11.5Ω，功能是档位杆阀  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e2.  
+- **has_design_characteristic**: 表9-1：6HP19/26/32的MV2为开关型电磁阀，接头颜色黑色，20℃电阻11.5Ω，功能是驻车锁定阀  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e2.  
+- **has_design_characteristic**: 表9-1：6HP19/26/32的MV3为开关型电磁阀，接头颜色绿色，20℃电阻11.5Ω，功能是驻车锁定活塞  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e2.  
+- **has_design_characteristic**: 表9-1：6HP21/28/34的EDS1、EDS2，接头颜色橘黄色，0mA时输出油压4.6bar，20℃电阻5.05Ω，功能分别为A离合器和B离合器  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e2.  
+- **has_design_characteristic**: 表9-1：6HP21/28/34的EDS4、EDS5、EDS6，接头颜色黄色/棕色，0mA时输出油压4.6bar，20℃电阻5.05Ω，功能分别为D和E离合器、EPC控制以及TCC锁止控制  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e2.  
+- **has_design_characteristic**: 表9-1：6HP21/28/34的EDS3、EDS7，接头颜色蓝色，0mA时输出油压0bar，20℃电阻5.05Ω，功能分别为C制动器和逻辑控制  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e2.  
+- **has_design_characteristic**: 表9-1：6HP21/28/34的MV2为开关型电磁阀，接头颜色黑色，20℃电阻11.5Ω，功能是驻车锁定阀  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e2.  
+- **has_design_characteristic**: 表9-1：6HP21/28/34的MV3为开关型电磁阀，接头颜色绿色，20℃电阻11.5Ω，功能是驻车锁定活塞  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e2.  
+- **has_failure_mode**: 在ZF6HP阀体系统中电磁阀是最先失效的零件，其主要失效形式是内部遭到污染以及控制失常  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e1.  
+- **has_failure_mode**: 图9-7所示电磁阀的滤网会被污染物堵塞，需要从电磁阀的内部进行清洗  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e1.  
+- **requires_recalibration_after**: 电磁阀被拆开清洗之后，其内部还必须重新进行标定  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p140:e1.  
+- **requires_relearn_when**: 电磁阀线圈的运动和产生的流量会被变速器电控单元记录下来；电磁阀一经打开重装或更换了安装位置，就需要让电控单元执行再学习操作  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p140:e1.  
+- **has_limit**: 普通的电磁阀测试机很难清洗ZF6HP电磁阀：一般的冲洗方法只能冲到电磁阀前部的滤网，其内部的电枢和线圈部分从外面冲洗不到  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p140:e1.  
+- **has_value**: 国外已经有针对这类电磁阀的再制造技术，而国内目前主要还是以更换电磁阀或阀体总成来处理  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p140:e1.  
+- **produces_effect**: 图9-8所示电磁阀的线圈在通电后会产生磁性，吸附含铁的金属，并使电磁阀的外壳和安装支架被磁化  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p140:e1.  
+- **requires_cleaning_method**: ATF中含有的细小杂质颗粒（图9-9所示油底壳中的污泥即属此类）会随油流入电磁阀内部，只对滤网部分冲洗根本清洗不到电磁阀内部，必须彻底解体这些电磁阀才能清洗干净  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p140:e1.  
+- **requires_treatment_after**: 电磁阀解体之后，其全部金属部件都要进行去磁化处理  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p140:e1.  
+- **has_replacement_interval**: ZF原厂建议在每次拆下阀体之后，都要更换阀体与变速器壳体之间的油封（图9-10）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p140:e2.  
+- **has_replacement_interval**: ZF原厂建议在每次拆下阀体之后，都要更换油泵输入/输出适配油封（图9-10）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p140:e2.  
+- **has_constraint**: 这些油封的高度会随着不同的变速器型号而变化，因此更换时必须确定新油封具有和原件相同的尺寸和高度  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p140:e2.  
+- **has_value**: 由图9-10可见，阀体到变速器壳体之间的支撑油封一共4个：蓝色的那个最长，处在靠近手控连接杆的位置；绿色的紧挨在蓝色油封旁边；另外还有2个黑色的短油封  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p140:e2.  
+- **has_step**: 阀体拆卸步骤1：先按下阀体上的释放柄，然后再提起插口定位头（图9-11）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p141:e1.  
+- **has_value**: 操作人员在车间里行走可产生高达850V的静电压，站起身一个动作最高能产生1400V，抬一下腿最高能产生1550V；3000V以下的静电在人手上感觉不到，但已经足以损坏电控单元主板（图9-13为电子显微镜下被静电击穿的电路板）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p141:e1.  
+- **has_step**: 阀体拆卸步骤2：将插销从壳体中拉出来  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p141:e1.  
+- **has_step**: 阀体拆卸步骤3：拆下图9-14所示的阀体定位螺栓，数量为10个或11个  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p141:e1.  
+- **has_value**: M版本和E版本的阀体定位螺栓都是10个；如果是装在全轮驱动车辆上的阀体，则会多出1个螺栓  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p141:e1.  
+- **has_step**: 阀体解体步骤1：按图9-15中所示的螺栓位置把螺栓拆下之后，才可以将电控单元主板从阀体上卸下来  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p142:e1.  
+- **has_step**: 阀体解体步骤2：按图9-16所示将电控单元主板从阀体上拆下  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p142:e1.  
 - **part_of**: 冷却系统（冷却系）是发动机的组成系统；本书第四章研究对象为『发动机冷却系统的构造与维修』。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p37:e1.  
 - **has_component**: 冷却系统的组成包括冷却装置（知识网络『组成』分支之一）。  

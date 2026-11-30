@@ -1,0 +1,1454 @@
+{
+ "book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+ "chapter_id": "c09d",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1401",
+   "label": "悬架",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1402",
+   "label": "弹性元件",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1403",
+   "label": "减振器",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1404",
+   "label": "导向机构",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1405",
+   "label": "非独立悬架",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1406",
+   "label": "独立悬架",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1407",
+   "label": "钢板弹簧",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1408",
+   "label": "螺旋弹簧",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1409",
+   "label": "扭杆弹簧",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1410",
+   "label": "气体弹簧",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1411",
+   "label": "空气弹簧",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1412",
+   "label": "油气弹簧",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1413",
+   "label": "囊式空气弹簧",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1414",
+   "label": "膜式空气弹簧",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1415",
+   "label": "液压减振器",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1416",
+   "label": "双向作用筒式减振器",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1426",
+   "label": "悬架摆臂",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1428",
+   "label": "阻尼力",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1429",
+   "label": "中心螺栓",
+   "kind": "Component",
+   "applicability": ""
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0001",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1401",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "传递路面各向反力及力矩，缓和衰减冲击振动",
+   "statement": "悬架把路面施加在车轮上的法向反力（支持力）、切向反力（牵引力与制动力）、侧向反力以及这些反力产生的力矩传送到车架或承载式车身上，同时缓和并衰减行驶中产生的冲击和振动，使汽车保持正常行驶。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p216:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0002",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1401",
+   "predicate": "has_part",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1402",
+   "value": null,
+   "statement": "悬架一般由弹性元件、减振器和导向机构三部分组成，弹性元件是其中之一。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p216:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0003",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1401",
+   "predicate": "has_part",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1403",
+   "value": null,
+   "statement": "悬架一般由弹性元件、减振器和导向机构三部分组成，减振器是其中之一。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p216:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0004",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1401",
+   "predicate": "has_part",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1404",
+   "value": null,
+   "statement": "悬架一般由弹性元件、减振器和导向机构三部分组成，导向机构是其中之一。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p216:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0005",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1402",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "使车架与车桥（或车轮）弹性连接以缓和冲击",
+   "statement": "为缓和冲击，悬架中除采用弹性充气轮胎外还必须设置弹性元件，让车架（或车身）与车桥（或车轮）之间形成弹性连接。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p216:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0006",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1403",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "衰减弹性系统受冲击后产生的振动",
+   "statement": "弹性系统受冲击后会产生振动，持续振动使乘员不舒适并易疲劳，因此悬架要具有减振作用，汽车悬架中都设有专门的减振器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p216:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0007",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1404",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "使车轮按一定轨迹相对车架和车身跳动",
+   "statement": "车轮相对车架和车身跳动时（尤其是转向轮）其运动轨迹须符合一定要求，悬架中某些传力构件因此同时承担引导车轮按规定轨迹跳动的任务，故称导向机构。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p216:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0008",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1401",
+   "predicate": "has_subtype",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1405",
+   "value": null,
+   "statement": "汽车悬架按结构分为非独立悬架和独立悬架两大类，非独立悬架为其中一类。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p216:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0009",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1401",
+   "predicate": "has_subtype",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1406",
+   "value": null,
+   "statement": "汽车悬架按结构分为非独立悬架和独立悬架两大类，独立悬架为其中一类。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p216:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0010",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1405",
+   "predicate": "has_feature",
+   "object_id": null,
+   "value": "两侧车轮由整体式车桥相连，一侧跳动引起另一侧横向摆动",
+   "statement": "非独立悬架的结构特点是两侧车轮用一根整体式车桥连接起来；当一侧车轮因路面不平跳动时，会带动另一侧车轮在汽车横向平面内摆动，所以称为非独立悬架。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p216:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0011",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1406",
+   "predicate": "has_feature",
+   "object_id": null,
+   "value": "车桥断开，两侧车轮各自经弹性悬架与车架连接、单独跳动互不影响",
+   "statement": "独立悬架的结构特点是车桥做成断开的，两侧车轮可以各自通过弹性悬架与车架（或车身）连接，能单独跳动、互不影响，所以称为独立悬架。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p216:e3",
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p217:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0012",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1402",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "橡胶弹簧、油气弹簧、空气弹簧、扭杆弹簧、螺旋弹簧、钢板弹簧等",
+   "statement": "悬架可用的弹性元件包括钢板弹簧、螺旋弹簧、扭杆弹簧、空气弹簧、油气弹簧和橡胶弹簧等。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p217:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0013",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1407",
+   "predicate": "labelled_as",
+   "object_id": null,
+   "value": "叶片弹簧",
+   "statement": "钢板弹簧又叫叶片弹簧。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p217:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0014",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1407",
+   "predicate": "has_structure",
+   "object_id": null,
+   "value": "若干不等长合金弹簧片叠合成近似等强度梁",
+   "statement": "钢板弹簧由若干长度不等的合金弹簧片叠加组合而成，整体近似一根等强度梁。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p217:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0015",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1407",
+   "predicate": "has_structure",
+   "object_id": null,
+   "value": "主片两端卷耳经弹簧销与车架支架或吊耳铰接，中部U形螺栓与车桥固定",
+   "statement": "主片是钢板弹簧中最长的一片，它的两端被弯成卷耳并装入衬套，再借弹簧销同固定在车架上的支架或吊耳铰接起来；钢板弹簧中部则通过U形螺栓与车桥固定在一起。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p217:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0016",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1429",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "连接各弹簧片并保证装配时各片相对位置",
+   "statement": "钢板弹簧上的中心螺栓用来连接各弹簧片，并保证装配时各片之间的相对位置。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p217:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0017",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1407",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "按中心螺栓距两端卷耳中心距离相等与否分对称式与非对称式",
+   "statement": "中心螺栓到两端卷耳中心的距离相等时称为对称式钢板弹簧，不相等时称为非对称式钢板弹簧。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p217:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0018",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1407",
+   "predicate": "has_feature",
+   "object_id": null,
+   "value": "片间摩擦促振动衰减，但干摩擦传冲击、增磨损，需涂石墨润滑脂并定期保养",
+   "statement": "钢板弹簧受载变形时各片相对滑动产生摩擦，可促使车架振动衰减；但片间干摩擦会把车轮所受冲击力传给车架并加剧各片磨损，所以装配时各片间要涂较稠的润滑剂（石墨润滑脂），并应定期保养。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p217:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0019",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1407",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "兼缓冲与导向，自身有减振能力，部分货车悬架可不装减振器",
+   "statement": "钢板弹簧既起缓冲作用又起导向作用；多片叠成的钢板弹簧本身具有一定减振能力，因此一些货车采用钢板弹簧作弹性元件的悬架中可以不装减振器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p217:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 部分货车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0020",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1408",
+   "predicate": "used_in",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1406",
+   "value": null,
+   "statement": "螺旋弹簧广泛用在独立悬架中，特别是前轮独立悬架。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p217:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0021",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1408",
+   "predicate": "has_feature",
+   "object_id": null,
+   "value": "无需润滑、不忌泥污、所需纵向空间小、本身质量小",
+   "statement": "螺旋弹簧的优点是：不需要润滑、不怕泥污；安置它需要的纵向空间不大；弹簧本身质量小。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p217:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0022",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1408",
+   "predicate": "has_limitation",
+   "object_id": null,
+   "value": "无减振作用须另装减振器；只承受垂直载荷须配导向机构",
+   "statement": "螺旋弹簧本身没有减振作用，所以螺旋弹簧悬架中必须另装减振器；它只能承受垂直载荷，因此必须装设导向机构来传递垂直力以外的各种力和力矩。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p218:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0023",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1408",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "弹簧钢棒料卷制；圆柱形刚度不变，圆锥形刚度可变",
+   "statement": "螺旋弹簧以弹簧钢棒料卷制，既有刚度保持不变的圆柱形螺旋弹簧，也有刚度可以变化的圆锥形螺旋弹簧。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p218:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0024",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1409",
+   "predicate": "has_structure",
+   "object_id": null,
+   "value": "弹簧钢制杆，断面多圆形、少数矩形或管形，两端可做成花键、方形、六角形或带平面圆柱形",
+   "statement": "扭杆弹簧是一根用弹簧钢制成的杆，断面通常为圆形，少数为矩形或管形；两端可做成花键、方形、六角形或带平面的圆柱形等形状，以便固定。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p218:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0025",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1409",
+   "predicate": "connected_to",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1426",
+   "value": null,
+   "statement": "扭杆弹簧一端固定在车架上，另一端固定在悬架的摆臂上，摆臂再与车轮相连。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p218:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0026",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1409",
+   "predicate": "has_working_principle",
+   "object_id": null,
+   "value": "车轮跳动时摆臂绕扭杆轴线摆动，使扭杆产生扭转弹性变形",
+   "statement": "车轮跳动时摆臂绕扭杆轴线摆动，使扭杆产生扭转弹性变形，借此保证车轮与车架之间的弹性联系。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p218:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0027",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1409",
+   "predicate": "has_feature",
+   "object_id": null,
+   "value": "单位质量储能量为钢板弹簧3倍且高于螺旋弹簧；质量小、结构简单、免润滑；可调车高；左右扭杆不可互换并刻有标记",
+   "statement": "扭杆弹簧单位质量的储能量是钢板弹簧的3倍，也比螺旋弹簧高；采用扭杆弹簧的悬架质量较小、结构较简单且不需润滑；调整扭杆固定端的安装角度容易实现车身高度的自动调节；左、右扭杆弹簧不能互换，为此左右扭杆上刻有不同的标记。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p218:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0028",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1410",
+   "predicate": "has_working_principle",
+   "object_id": null,
+   "value": "利用密封容器中压缩气体的可压缩性实现弹簧作用，载荷变则气压与刚度变",
+   "statement": "气体弹簧在密封容器中充入压缩气体，利用气体的可压缩性实现弹簧作用；载荷增加时容器内定量气体被压缩、气压升高、刚度增大，载荷减小时气压下降、刚度减小，因此具有较理想的变刚度弹性特性。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p218:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0029",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1410",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "密封容器内压缩气体气压为0.5～1.0MPa",
+   "statement": "气体弹簧密封容器内充入的压缩气体气压为0.5～1.0MPa。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p218:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0030",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1410",
+   "predicate": "has_subtype",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1411",
+   "value": null,
+   "statement": "气体弹簧分为空气弹簧和油气弹簧两种，空气弹簧为其中一种。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p218:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0031",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1410",
+   "predicate": "has_subtype",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1412",
+   "value": null,
+   "statement": "气体弹簧分为空气弹簧和油气弹簧两种，油气弹簧为其中一种。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p218:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0032",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1413",
+   "predicate": "has_structure",
+   "object_id": null,
+   "value": "夹帘线橡胶气囊密闭压缩空气；内层气密橡胶、外层耐油橡胶；多节配钢质腰环；上下盖板密闭",
+   "statement": "囊式空气弹簧由夹有帘线的橡胶气囊和密闭在其中的压缩空气组成；气囊内层用气密性橡胶制成、外层用耐油橡胶制成；气囊一般做成两节，也有单节或3、4节的，节数越多弹性越好；节与节之间围有钢质腰环，防止中间部分径向扩张和两节相互摩擦；气囊的上下盖板将气囊密闭。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p218:e5"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0033",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1414",
+   "predicate": "has_structure",
+   "object_id": null,
+   "value": "密闭气囊由橡胶膜片和金属压制件组成",
+   "statement": "膜式空气弹簧的密闭气囊是用橡胶膜片加上金属压制件构成的。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p219:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0034",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1414",
+   "predicate": "has_feature",
+   "object_id": null,
+   "value": "弹性特性曲线较理想、刚度小于囊式、车身固有振动频率低、尺寸小便于布置，多用于轿车",
+   "statement": "与囊式空气弹簧相比，膜式空气弹簧的弹性特性曲线比较理想，刚度较小、车身自然振动频率较低；且尺寸较小、在车上便于布置，因此多用在轿车上。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p219:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0035",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1412",
+   "predicate": "has_structure",
+   "object_id": null,
+   "value": "由气体弹簧和相当于液力减振器的液压缸组成；气体为弹性介质、油液为传力介质",
+   "statement": "油气弹簧一般由气体弹簧和相当于液力减振器的液压缸组成，其中气体作为弹性介质、油液作为传力介质。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p219:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0036",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1412",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "形式有单气室、双气室（带反压气室）、两级压力式；单气室分油气分隔式与油气不分隔式",
+   "statement": "油气弹簧按结构形式分为单气室、双气室（带反压气室）和两级压力式等；其中单气室又可再分为油气分隔式与油气不分隔式，前一种能防止油液乳化，充气也更方便。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p219:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0037",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1412",
+   "predicate": "has_structure",
+   "object_id": null,
+   "value": "单气室油气分隔式：球形气室固装工作缸，橡胶油气隔膜隔开氮气室与油液腔，活塞与导向缸一体",
+   "statement": "轿车和轻型汽车用的单气室油气分隔式油气弹簧中：上、下半球室构成的球形气室固装在工作缸上，球形气室内腔用橡胶油气隔膜隔开；上半球室充入高压氮气，下半球室通过减振器阻尼阀与工作缸内腔相通并充满工作油液（减振器油）；油气隔膜把高压氮气和工作油液分开以避免油液乳化并便于充气保养；工作缸固定在车身（车架）上，活塞与导向缸连成一体，悬架活塞杆下端与悬架摆臂（或车桥）相连。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p219:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 轿车和轻型汽车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0038",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1412",
+   "predicate": "has_working_principle",
+   "object_id": null,
+   "value": "悬架相对运动时活塞与导向缸在工作缸内上下滑动，油液经阻尼阀往复流动起减振作用",
+   "statement": "悬架摆臂（或车桥）相对车身（或车架）运动时，活塞连同活塞导向缸会在工作缸里上下滑动，工作油液随之经减振器阻尼阀往复流动，由此产生减振作用。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p219:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0039",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1412",
+   "predicate": "has_working_principle",
+   "object_id": null,
+   "value": "载荷变时活塞经压缩阀/伸张阀调节位置，氮气密闭于球形气室使刚度随载荷变化",
+   "statement": "载荷增加、摆臂（车桥）与车身（车架）距离缩短时，活塞及导向缸上移使工作液内腔容积减小，工作液经压缩阀进入球形气室推动油气隔膜压缩氮气，氮气压力升高，直到氮气反作用力与外界载荷相等时活塞停止；载荷减小时，油气隔膜在高压氮气作用下下移，工作液经伸张阀流回工作缸内腔，推动活塞下移使摆臂与车身距离变长，直到传力与减小后的载荷相等；行驶中载荷不断变化，活塞便处于工作缸内不同位置；氮气密闭在球形气室内，载荷小则气体弹簧刚度小、载荷大则刚度大，故具有变刚度特性。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p220:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "原文此段有一处把氮气写作'氦气'，按上下文应为氮气，claim 按氮气处理"
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0040",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1403",
+   "predicate": "installed_parallel_with",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1402",
+   "value": null,
+   "statement": "大多数汽车的悬架系统内部都装有减振器，减振器与弹性元件是并联安装的。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p220:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0041",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1403",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "加速车架和车身振动的衰减，改善行驶平顺性",
+   "statement": "设置减振器是为了让车架和车身的振动更快衰减，从而改善汽车行驶的平顺性。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p220:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0042",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1415",
+   "predicate": "has_working_principle",
+   "object_id": null,
+   "value": "油液反复经活塞阀孔节流并与内摩擦形成阻尼力，振动能量转热能散到大气",
+   "statement": "汽车上广泛使用的液压减振器，其基本原理是：车架与车桥往复相对运动的过程中，减振器内的油液一次次流过活塞上的阀孔；阀孔节流效应加上油液分子间的内摩擦力，形成了衰减振动的阻尼力，振动能量由此转化为热能，先被油液和减振器壳体吸收，再散发到大气中。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p220:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0043",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1428",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "阀门越大阻尼力越小；相对运动速度越大阻尼力越大",
+   "statement": "液压减振器的阻尼力规律：阀门越大阻尼力越小，反之亦然；相对运动速度越大阻尼力越大，反之亦然。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p220:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0044",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1403",
+   "predicate": "has_limitation",
+   "object_id": null,
+   "value": "阻尼力过大则弹性元件缓冲效果不能发挥且乘坐不舒适，刚度与阻尼力须合理搭配",
+   "statement": "阻尼力越大振动衰减越快，但悬架弹性元件的缓冲效果发挥不出来、乘坐也不舒适；可见必须把弹性元件刚度和减振器阻尼力搭配得当，乘坐舒适性与操纵稳定性才能得到保证。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p220:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0045",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1416",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "汽车上应用最广泛的减振器类型",
+   "statement": "汽车上应用最广泛的减振器是双向作用筒式减振器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p221:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0046",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1416",
+   "predicate": "has_structure",
+   "object_id": null,
+   "value": "三个同心钢筒（防尘罩、储油缸筒、工作缸筒）加压缩阀、伸张阀、流通阀、补偿阀四阀",
+   "statement": "双向作用筒式减振器有三个同心钢筒：外面是防尘罩，其上部吊耳与车架相连；中间是储油缸筒，内装一定量油液，下端吊耳与车桥相连；里面是工作缸筒，内装满油液。它还有压缩阀、伸张阀、流通阀和补偿阀四个阀。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p221:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0047",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1416",
+   "predicate": "has_feature",
+   "object_id": null,
+   "value": "流通阀与补偿阀为弱弹簧单向阀、很小油压即可开启；压缩阀与伸张阀为强弹簧卸载阀、油压达一定程度才启闭",
+   "statement": "双向作用筒式减振器中，流通阀和补偿阀是一般的单向阀，弹簧很弱：阀上油压作用力与弹簧弹力同向时阀关闭完全不通油，反向时很小的油压就能开启；压缩阀和伸张阀是卸载阀，弹簧较强、预紧力较大，只有油压增高到一定程度才开启，油压减低到一定程度即自行关闭。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p221:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0048",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1416",
+   "predicate": "has_working_principle",
+   "object_id": null,
+   "value": "压缩行程：活塞下移，下腔油压顶开流通阀入上腔，多余油液压开压缩阀流回储油缸筒，节流耗能减振",
+   "statement": "压缩行程时车桥移近车架（或车身），减振器受压缩、活塞下移，下方腔室容积减小、油压升高，压力油顶开流通阀进入活塞上方腔室；由于活塞杆占去上腔部分容积，上腔增加的容积小于下腔减小的容积，其余油液只能压开压缩阀流回储油缸筒；油液流经这些阀孔时受到节流阻力，克服阻力消耗了振动能量，使振动衰减。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p221:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "减",
+    "振",
+    "器",
+    "压",
+    "缩",
+    "行",
+    "程",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0049",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1416",
+   "predicate": "has_working_principle",
+   "object_id": null,
+   "value": "伸张行程：活塞上移，上腔油压推开伸张阀入下腔，下腔出现真空度，储油缸油液推开补偿阀补充",
+   "statement": "伸张行程时车桥相对远离车架（或车身），减振器受拉伸、活塞上移，上腔油压升高，上腔油液推开伸张阀流入下腔；同样因活塞杆的存在，上腔减小的容积小于下腔增加的容积，流出的油不足以充满下腔新增容积，下腔产生一定真空度，储油缸筒中的油液在真空度作用下推开补偿阀流进下腔补充。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p221:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "减",
+    "振",
+    "器",
+    "伸",
+    "张",
+    "行",
+    "程",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0050",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1416",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "压缩与伸张两个行程均能起减振作用，故称双向作用减振器",
+   "statement": "由于压缩行程和伸张行程它都能发挥减振作用，所以被叫作双向作用减振器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p221:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0669",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1401",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1402",
+   "predicate": "has_part",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0002"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0670",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1401",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1403",
+   "predicate": "has_part",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0003"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0671",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1401",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1404",
+   "predicate": "has_part",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0004"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0672",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1401",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1405",
+   "predicate": "has_subtype",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0008"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0673",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1401",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1406",
+   "predicate": "has_subtype",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0009"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0674",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1408",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1406",
+   "predicate": "used_in",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0020"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0675",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1409",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1426",
+   "predicate": "connected_to",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0025"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0676",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1410",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1411",
+   "predicate": "has_subtype",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0030"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0677",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1410",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1412",
+   "predicate": "has_subtype",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0031"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0678",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1403",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1402",
+   "predicate": "installed_parallel_with",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c09d:0040"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p216:e1",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 216,
+   "printed_page_label": "210",
+   "section_id": "c09d",
+   "asset_id": "c09d-216-b02",
+   "locator": "MD page:216 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持悬架功用：把路面各向反力及力矩传给车架或车身并缓冲减振",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p216:e2",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 216,
+   "printed_page_label": "210",
+   "section_id": "c09d",
+   "asset_id": "c09d-216-b03",
+   "locator": "MD page:216 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持悬架三部分组成及弹性元件、减振器、导向机构各自作用的说明",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p216:e3",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 216,
+   "printed_page_label": "210",
+   "section_id": "c09d",
+   "asset_id": "c09d-216-b04",
+   "locator": "MD page:216 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持悬架分非独立与独立两大类及非独立悬架整体式车桥特点",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p217:e1",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 217,
+   "printed_page_label": "211",
+   "section_id": "c09d",
+   "asset_id": "c09d-217-b01",
+   "locator": "MD page:217 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持独立悬架车桥断开、两侧车轮单独跳动互不影响的定义收尾",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p217:e2",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 217,
+   "printed_page_label": "211",
+   "section_id": "c09d",
+   "asset_id": "c09d-217-b02",
+   "locator": "MD page:217 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持悬架弹性元件的种类清单（钢板、螺旋、扭杆、空气、油气、橡胶弹簧）",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p217:e3",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 217,
+   "printed_page_label": "211",
+   "section_id": "c09d",
+   "asset_id": "c09d-217-b03",
+   "locator": "MD page:217 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持钢板弹簧别名、叠片结构、主片卷耳铰接、U形螺栓固定、中心螺栓作用及对称式分类",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p217:e4",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 217,
+   "printed_page_label": "211",
+   "section_id": "c09d",
+   "asset_id": "c09d-217-b04",
+   "locator": "MD page:217 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持钢板弹簧片间摩擦特性、润滑保养要求及兼具缓冲导向与减振能力",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p217:e5",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 217,
+   "printed_page_label": "211",
+   "section_id": "c09d",
+   "asset_id": "c09d-217-b05",
+   "locator": "MD page:217 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持螺旋弹簧应用于独立悬架及其免润滑、空间小、质量小等优点",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p218:e1",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 218,
+   "printed_page_label": "212",
+   "section_id": "c09d",
+   "asset_id": "c09d-218-b01",
+   "locator": "MD page:218 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持螺旋弹簧须另装减振器与导向机构的局限及圆柱/圆锥两种刚度形式",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p218:e2",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 218,
+   "printed_page_label": "212",
+   "section_id": "c09d",
+   "asset_id": "c09d-218-b02",
+   "locator": "MD page:218 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持扭杆弹簧杆体断面形状、两端固定方式及摆臂摆动产生扭转弹性变形的工作原理",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p218:e3",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 218,
+   "printed_page_label": "212",
+   "section_id": "c09d",
+   "asset_id": "c09d-218-b03",
+   "locator": "MD page:218 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持扭杆弹簧储能量对比、结构优点、车高调节及左右扭杆不可互换等特性",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p218:e4",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 218,
+   "printed_page_label": "212",
+   "section_id": "c09d",
+   "asset_id": "c09d-218-b04",
+   "locator": "MD page:218 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持气体弹簧变刚度原理、0.5～1.0MPa气压参数及空气/油气两种分类",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p218:e5",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 218,
+   "printed_page_label": "212",
+   "section_id": "c09d",
+   "asset_id": "c09d-218-b05",
+   "locator": "MD page:218 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持囊式空气弹簧的气囊结构、橡胶层材料、节数与腰环及盖板密闭方式",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p219:e1",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 219,
+   "printed_page_label": "213",
+   "section_id": "c09d",
+   "asset_id": "c09d-219-b01",
+   "locator": "MD page:219 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持膜式空气弹簧的膜片结构及与囊式相比的特性差异和轿车应用",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p219:e2",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 219,
+   "printed_page_label": "213",
+   "section_id": "c09d",
+   "asset_id": "c09d-219-b02",
+   "locator": "MD page:219 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持油气弹簧的气体弹簧加液压缸组成、介质分工及单/双气室等形式分类",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p219:e3",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 219,
+   "printed_page_label": "213",
+   "section_id": "c09d",
+   "asset_id": "c09d-219-b03",
+   "locator": "MD page:219 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持单气室油气分隔式油气弹簧的球形气室、油气隔膜、阻尼阀结构及减振工作方式",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p220:e1",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 220,
+   "printed_page_label": "214",
+   "section_id": "c09d",
+   "asset_id": "c09d-220-b01",
+   "locator": "MD page:220 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持油气弹簧载荷增减时压缩阀/伸张阀工作过程及变刚度特性的说明",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p220:e2",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 220,
+   "printed_page_label": "214",
+   "section_id": "c09d",
+   "asset_id": "c09d-220-b02",
+   "locator": "MD page:220 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持减振器与弹性元件并联安装及其加速振动衰减、改善平顺性的作用",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p220:e3",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 220,
+   "printed_page_label": "214",
+   "section_id": "c09d",
+   "asset_id": "c09d-220-b03",
+   "locator": "MD page:220 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持液压减振器油液经阀孔节流形成阻尼力、振动能转热能散出的基本原理",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p220:e4",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 220,
+   "printed_page_label": "214",
+   "section_id": "c09d",
+   "asset_id": "c09d-220-b04",
+   "locator": "MD page:220 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持阻尼力与阀门开度、相对速度的关系及刚度与阻尼力须合理搭配的结论",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p221:e1",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 221,
+   "printed_page_label": "215",
+   "section_id": "c09d",
+   "asset_id": "c09d-221-b01",
+   "locator": "MD page:221 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持双向作用筒式减振器是汽车上应用最广泛的减振器",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p221:e2",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 221,
+   "printed_page_label": "215",
+   "section_id": "c09d",
+   "asset_id": "c09d-221-b02",
+   "locator": "MD page:221 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持双向作用筒式减振器三同心钢筒结构、四阀组成及单向阀与卸载阀的特性差异",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p221:e3",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 221,
+   "printed_page_label": "215",
+   "section_id": "c09d",
+   "asset_id": "c09d-221-b03",
+   "locator": "MD page:221 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持压缩行程中流通阀开启、压缩阀回流及节流耗能的完整过程",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p221:e4",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 221,
+   "printed_page_label": "215",
+   "section_id": "c09d",
+   "asset_id": "c09d-221-b04",
+   "locator": "MD page:221 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持伸张行程中伸张阀与补偿阀工作过程及双向作用命名由来",
+   "reader_model": "kimi-executor"
+  }
+ ],
+ "open_questions": [
+  "双向作用筒式减振器小节在221页末结束于'双向作用减振器'命名句，正文提到的'部件组成见图9-39'其图与图注未出现在216-221页文字层，应位于222页及以后，待下一章抽取时确认该小节是否还有后续内容（如其他减振器类型）",
+  "第五节悬架的'二、悬架的主要部件'是否只含弹性元件与减振器两类，或222页起还有导向机构等后续小节，待下一页范围确认"
+ ]
+}

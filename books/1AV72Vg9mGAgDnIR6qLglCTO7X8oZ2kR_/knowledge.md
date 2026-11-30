@@ -2555,6 +2555,669 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p65:e2, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e1.  
 - **has_outcome**: 案例10处理结果：更换MAP传感器后，故障彻底排除。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e1.  
+- **has_symptom**: 实例1故障现象：2008年款广州本田雅阁2.0L轿车（R20A3发动机）曾发生碰撞事故，发动机舱受损严重；因需钣金喷漆而把发动机整体拆到车外，完工装复后发动机不能起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e2.  
+- **has_diagnosis_step**: 实例1第1步：先利用火花塞做跳火实验，发现该车不能跳火。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e2.  
+- **has_diagnosis_step**: 实例1第2步：检查喷油器的工作电压与电阻均正常，但打开点火开关的瞬间燃油泵不能运转；查看电路图，9号（20A）熔丝正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e2.  
+- **has_diagnosis_step**: 实例1第3步：检查曲轴后端（即飞轮侧）的曲轴位置传感器，发现有裂痕的迹象；于是更换CKP传感器和点火线圈，还是不能起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e2.  
+- **has_diagnosis_step**: 实例1第4步：用 HDS 本田专用检测仪读出 P0335（曲轴位置（CKP）传感器无信号）和 P0365（凸轮轴位置（CMP）传感器无信号），说明两只传感器及其线路异常，它们都装在曲轴后端的后面。对传感器单体示波线圈分别做导通实验，实测电阻均为无穷大；可是把凸轮轴位置传感器和曲轴位置传感器都换掉以后，发动机依旧无法起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e2.  
+- **has_diagnosis_step**: 实例1第5步：清除故障码后，利用电控自诊系统进一步查看故障情况。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e2.  
+- **has_diagnosis_step**: 实例1第6步：用 SCS 短接连线接到维修诊断插头上，该插头在轿车内驾驶人侧仪表板下面，再把点火开关转到 ON；读出来的故障码仍是 P0335 和 P0365。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e1.  
+- **has_diagnosis_step**: 实例1第7步：检查燃油喷射系统的ECM/PCM电源和搭铁情况，未发现异常；测量两个传感器的线路均为正常状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e1.  
+- **has_diagnosis_step**: 实例1第8步：接上示波器，分别查看凸轮轴位置传感器与曲轴位置传感器输出的信号波形。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e1.  
+- **has_diagnosis_step**: 实例1第9步：让起动机带着发动机转起来，示波器上看不到传感器输出的电压波形。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e1.  
+- **has_diagnosis_step**: 实例1第10步：该传感器刚更换、故障可能性不大，实测传感器电阻值在规定使用的基准值范围内，安装状态也没有松动；判断故障可能存在于CKP传感器脉冲板。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e1.  
+- **has_diagnosis_step**: 实例1第11步：拆下曲轴检查 CKP 传感器脉冲板，发现板上有裂痕。书中说明，曲轴扭转会使正时带一侧的曲轴脉冲发生器产生更多检测错误；曲轴位置传感器通常的空气间隙应为 0.2～0.5mm，间隙不合适就难以引起磁力线变化，所以没有输出信号电压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e1.  
+- **has_diagnosis_step**: 实例1第12步：如图3-7所示重新更换脉冲板，然后按标准力矩拧紧CKP传感器脉冲板的曲轴带轮固定螺栓。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e1.  
+- **has_diagnosis_step**: 实例1第13步：把点火开关转到起动位置，发动机立刻着车，故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e1.  
+- **has_finding**: 实例1的HDS诊断发现：读取到故障码P0335（CKP传感器无信号）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e2.  
+- **has_finding**: 实例1的HDS诊断发现：同时读取到故障码P0365（CMP传感器无信号），与P0335一起指向两个传感器及其线路异常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e2.  
+- **has_finding**: 实例1排查中的中间处理：CMP传感器与CKP传感器的单体示波线圈实测电阻为无穷大，予以更换，但发动机仍不能着车，故非最终故障点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p66:e2.  
+- **has_finding**: 实例1书中判定的故障根源：CKP传感器脉冲板有裂痕——脉冲板受损使传感器空气间隙偏离0.2～0.5mm的正常范围，磁力线变化不足，传感器无输出信号电压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e1.  
+- **has_outcome**: 实例1处理结果：重新更换CKP传感器脉冲板并按标准力矩拧紧曲轴带轮固定螺栓后，发动机立刻着车，故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e1.  
+- **has_symptom**: 实例2故障现象：2008年款广州本田雅阁2.0L轿车行驶1.1万km，在高速公路正常行驶时发动机故障灯突然点亮，随后加速踏板不起作用；待车辆停稳后重新起动，车辆无法正常起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e2.  
+- **has_diagnosis_step**: 实例2第1步：打开点火开关，发现发动机故障灯能正常熄灭；尝试起动车辆，不能正常起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e2.  
+- **has_diagnosis_step**: 实例2第2步：拆卸4个火花塞检查，发现4个火花塞全被汽油淹死。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e2.  
+- **has_diagnosis_step**: 实例2第3步：清洁4个气缸及火花塞后装复试车，车辆可以勉强起动，但发动机怠速运转不稳、抖动得很厉害，且发动机故障灯点亮；此时踩下加速踏板，故障灯闪烁，发动机转速没有提升。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e2.  
+- **has_diagnosis_step**: 实例2第4步：接上 HDS 读故障码并看数据流，1 缸的失火次数明显偏高，说明 1 缸工作不良。书中列举的可能原因有缸压过低、点火线圈故障、火花塞故障、喷油器故障、燃油品质不良以及相关线路故障等；火花塞先前已经拆检且没发现问题，所以先把它的可能排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e2.  
+- **has_diagnosis_step**: 实例2第5步：对 4 个点火线圈做跳火试验，各缸点火都良好，因此可以先把点火线圈出问题的可能排除掉。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e2.  
+- **has_diagnosis_step**: 实例2第6步：将1缸喷油器与2缸喷油器互换后试车，故障码还是指示1缸失火，说明1缸喷油器也没有问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e2.  
+- **has_diagnosis_step**: 实例2第7步：用燃油系统清洗剂代替汽油进行着火实验，发现故障依旧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e2.  
+- **has_diagnosis_step**: 实例2第8步：查阅电路图得知，点火开关转至ON（Ⅱ）位置时PGM-FI主继电器1通电，把蓄电池电源提供给ECM/PCM、喷油器和PGM-FI主继电器2；实测1缸喷油器2针插接器的1号黄/黑导线电压为12V（正常），而2号棕色线与搭铁之间电阻小于1Ω，即该线已经搭铁，说明1缸喷油器在点火开关打开时就开始喷油；同时测其余3个缸，1号黄/黑导线均为蓄电池电压、2号导线均不搭铁，据此判断1缸喷油器的2号棕色线与搭铁之间短路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e2.  
+- **has_finding**: 实例2在本章范围内的判定：1缸喷油器的2号棕色导线与搭铁之间短路，导致点火开关打开时该喷油器即开始喷油。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p67:e2.  
+- **has_finding**: 不着车故障案例步骤8的测量结论：1缸喷油器2针插头2号棕色线电阻小于1Ω，即点火开关打开时该线已搭铁、1缸喷油器随即开始喷油；其余三缸1号黄/黑导线为蓄电池电压且2号导线均不搭铁，由此判定1缸喷油器2号棕色线对搭铁短路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p68:e1.  
+- **has_diagnosis_step**: 不着车故障案例第9步：测量1缸喷油器2芯插头2号端子与ECM/PCM的C5端子之间的电阻，结果小于1Ω，说明这段导线既无断路也无短路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p68:e1.  
+- **has_diagnosis_step**: 不着车故障案例第10步：换用一块运行良好的ECM/PCM做替换检查，故障现象消失，数据流观察一切正常，路试中故障再未出现。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p68:e1.  
+- **has_outcome**: 不着车故障案例第11步（最终处理）：更换ECM/PCM，用HDS重新匹配后着车，故障彻底排除；即经替换法确认故障在ECM/PCM本体（书中未进一步说明其内部损坏形式）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p68:e1.  
+- **has_symptom**: 一辆2007年款广州本田雅阁2.4L轿车出现发动机怠速抖动、排气管伴有突突声的故障现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p70:e1.  
+- **has_diagnosis_step**: 该案例检查步骤1-3：先更换火花塞并测量缸压，结果正常；点火正时与喷油器检查均正常；燃油压力在标准范围内但故障依旧。书中指出排气管的突突声说明有一个或多个气缸工作不良、燃烧不完全。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p70:e1.  
+- **has_finding**: 该案例第4步：发动机工作时做断缸试验，发现第1缸基本不工作；拔下第4缸点火线圈时发动机怠速反而升高且运转平稳。第1缸高压火花正常，缸压实测1100kPa，在标准范围内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p70:e1.  
+- **has_diagnosis_step**: 该案例第5步：检查第1缸喷油器的雾化情况也正常；该缸工作的三个基本条件（点火、缸压、喷油雾化）均已具备，但该缸仍不工作，诊断一度陷入僵局。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p70:e1, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p71:e1.  
+- **has_finding**: 该案例第6步：检查真空管路，怠速状态下对EGR阀施加真空时发动机转速毫无变化；拆下EGR阀后发现阀未完全关闭，施加真空时阀芯不动作，EGR阀卡死在开启位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p71:e1.  
+- **has_outcome**: 该案例第7步（处理结果）：将EGR阀清洁处理后装复试车，故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p71:e1.  
+- **has_note**: 维修小结①：EGR阀关闭不严使怠速时废气进入进气歧管，导致发动机怠速抖动、排气管出现突突声。书中给出的该车废气再循环路径为：废气经气缸盖通道、EGR阀接口1、EGR阀、EGR阀接口2、进气歧管通道、各气缸废气通道，最终进入各个气缸。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p71:e1.  
+- **has_note**: 维修小结②：怠速时发动机转速不高、各缸进气行程吸力较小，废气到达进气歧管通道后虽先到第4缸废气通道，但因惯性只有少部分进入第1缸，导致1缸工作极不稳定而其他缸基本正常；拔下第4缸点火线圈后，4缸未燃烧的混合气经废气通道进入各气缸（含1缸），1缸进入的混合气相对增多，因此发动机转速升高、怠速变平稳。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p71:e1.  
+- **has_symptom**: 一辆2007年款广州本田雅阁2.4L轿车，故障表现为起动后怠速抖动剧烈、个别时候会熄火，但中高速行驶时运转正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p71:e2.  
+- **has_diagnosis_step**: 该案例检查：用HDS读取故障码无显示；检查火花塞及点火线路未发现问题；检查真空管路未发现泄漏，再用真空表检测活性炭罐系统，其真空度也在正常范围。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p71:e2.  
+- **has_finding**: 该案例第3步：清洗节气门体和怠速电动机后怠速依然抖动，燃油系统油压测量正常；用超声波清洗喷油器并做雾化测试，发现其中2个喷油器雾化不正常，更换后起动检查故障并未排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p71:e2.  
+- **has_diagnosis_step**: 该案例第5步：检查EGR位置传感器和EGR电磁阀，其中EGR位置传感器检查结果正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p71:e2.  
+- **has_finding**: 该案例第5步：对EGR电磁阀进行测试，发现其卡死在全开的位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p71:e2.  
+- **has_outcome**: 该案例第6步（处理结果）：更换EGR电磁阀后试车，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p71:e2.  
+- **has_symptom**: 一辆2005年款广州本田雅阁2.4L轿车，在开空调时挂入D位会出现车身共振并且怠速偏低的故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p71:e3.  
+- **has_diagnosis_step**: 该案例第1步：做发动机基本检查，清洗进气道、节气门和怠速电动机并装好后，怠速有所好转，但抖动依然存在。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p71:e3.  
+- **has_finding**: 该案例第2步：检查发现自动变速器下支架变形并与车架靠在一起，且散热器松旷；将支架与车架分离并把散热器固定后试车，共振稍有好转但故障仍未消除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p71:e3.  
+- **has_finding**: 该案例第3步：最后检查火花塞，发现其间隙过大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p71:e3.  
+- **has_outcome**: 该案例处理结果：更换4个火花塞后试车，车身共振消除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p71:e3.  
+- **has_symptom**: 一辆2007年款广州本田雅阁2.4L轿车（行驶里程11.3万km），有时怠速不稳并有起步矬车现象；多数情况下发动机转速约800r/min，怠速升高前无任何征兆，持续几次后自行恢复，有时持续约10min。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p71:e4, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p72:e1.  
+- **has_diagnosis_step**: 该案例第2步：用本田原厂专用检测仪HDS现场检测，无故障码，于是进行数据流的动态数据检测。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p72:e1.  
+- **has_finding**: 该案例第3步：通过HDS快摄功能获取怠速阀、转速与节气门参数的线性数据图，电子游标处读数为发动机转速1803r/min、怠速阀IAC指令2%、节气门传感器TP 0.51V、相对TP为0。TP值在正常范围（0.49~0.51V）内，而转速明显高于怠速值（800±50）r/min，IAC指令（2%）又低于怠速时的指令值（4%），说明发动机控制单元已在控制怠速电动机减小开度来降低转速，但转速仍高于正常怠速；书中判断造成这种情况的原因可能是怠速电动机内部积炭较多使其发卡。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p72:e1.  
+- **has_diagnosis_step**: 该案例第4-5步：对节气门体进行清洗并匹配后试车，故障依旧；再对节气门体做替换试验，故障仍然依旧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p72:e1.  
+- **has_finding**: 该案例第6步：再次仔细检查时发现怠速电动机的接线柱上有绿色锈蚀物，于是断定是该插接器接触不良，导致发动机控制单元发给怠速电动机的指令出现偏差，使怠速转速自动升高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p72:e1.  
+- **has_outcome**: 该案例处理结果：更换怠速电动机插接器后，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p72:e1.  
+- **has_symptom**: 一辆2008年款广州本田雅阁2.0L轿车（配R20A3发动机），行驶4万km后出现发动机怠速抖动，且当发动机转速表失效时故障指示灯点亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p72:e2.  
+- **has_diagnosis_step**: 该案例第1步：用HDS读取发动机故障码，显示DTC P0141，即副HO2S（S2）加热器电路故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p72:e2.  
+- **has_finding**: 该案例第2步：断开副HO2S（S2）的4芯插头（书中图3-12示检测位置），测3号与4号端子间电阻为15Ω，大于标准值5.4~7.3Ω；将点火开关置于ON(II)，测3号与4号端子间电压为蓄电池电压；检查ECM/PCM插头B4端子与车身搭铁线路未见异常，由此说明故障在副氧传感器加热器内部。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p72:e2.  
+- **has_outcome**: 该案例第3步：更换副HO2S（S2）并清除故障码后试车，发动机抖动消失，转速表恢复正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p72:e2.  
+- **has_finding**: 该案例第4-6步：车辆行驶在颠簸路面时故障灯再次点亮，读取故障码为P0138，即后氧传感器信号电压过高故障；因故障在振动时出现，书中判断线路存在接触不良；随后置点火开关ON(II)、清除DTC并起动发动机保持怠速，用HDS查看数据流显示HO2S（S2）电压正常，说明为间歇性故障、系统本身正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p72:e2.  
+- **has_finding**: 该案例第7步：检查ECM/PCM插头时发现连接松动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p72:e2.  
+- **has_outcome**: 该案例处理结果：将ECM/PCM插头重新拔出并连接后试车，故障现象不再出现，故障已排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p72:e2.  
+- **has_symptom**: 一辆2008年款广州本田雅阁2.4L轿车，行驶5.3万km后出现发动机怠速抖动厉害、容易熄火的故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p73:e1.  
+- **has_diagnosis_step**: 该案例第1-2步：用HDS读取故障码，无故障码显示；检查火花塞、点火线路以及各种传感器的连接插头，均未发现问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p73:e1.  
+- **has_diagnosis_step**: 该案例第3步：测量系统油压正常，清洗喷油器后故障仍然无法排除。此为本章页段内该案例的最后一步，后续检查与结论在下一章页段。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p73:e1.  
+- **has_diagnosis_step**: 案例1（发动机容易熄火故障）第4步：检查真空管路没有泄漏，活性炭罐系统的真空度用真空表测量也正常，EGR位置传感器和EGR电磁阀均处于正常状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e1.  
+- **has_diagnosis_step**: 案例1第5步：通过HDS检测发动机数据流，发现无负荷状态怠速与开空调时怠速的转速差别不明显，据此判断节气门体控制不灵敏；用良好的节气门体替换试车，故障症状消失。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e1.  
+- **has_outcome**: 案例1第6步（处理结果）：更换节气门体并做匹配，故障被彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e1.  
+- **has_finding**: 案例1的故障点判定为节气门体（控制不灵敏），更换并匹配后故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e1.  
+- **has_symptom**: 案例2（起动后逐渐熄火故障）：2008年款广州本田雅阁2.0L、R20A3发动机、行驶4.8万km，出现阵发性的起动后逐渐熄火，且再次起动困难或无法起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e2.  
+- **has_diagnosis_step**: 案例2第1步：故障出现时先查点火系统，结果都正常；随后在燃油管路接上燃油压力表，并在油泵接头处并联21W试灯，对供油情况和油泵工作做同步检查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e2.  
+- **has_finding**: 案例2第2步实测：钥匙转到ON位置，油压上升到270kPa且试灯点亮；起动发动机后试灯熄灭，发动机工作正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e2.  
+- **has_finding**: 案例2第3步：熄火后再次把钥匙拧到ON位置时故障出现，试灯不亮且油压表无变化。书中分析：系统静压力通常比工作压力低，所以熄火后再拧到ON位置油压应当上升，因此怀疑故障在PGM-FI主继电器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e2.  
+- **has_diagnosis_step**: 案例2第4步：在蓄电池正极和ECM/PCM的A15号脚之间接入发光二极管，反复多次开启钥匙使故障出现后，发光二极管点亮，但试灯和油压表都没有变化，由此确定是PGM-FI主继电器故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e2.  
+- **has_finding**: 案例2的故障点确定为PGM-FI主继电器（正文中部分位置排印作PGM-F1）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e2.  
+- **has_outcome**: 案例2处理结果：更换PGM-FI主继电器之后故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e2.  
+- **has_note**: 维修小结（案例2）：发动机油泵由PGM-FI主继电器1和主继电器2一起控制。钥匙拧到ON位置时主继电器1吸合，给电脑、喷油器和主继电器2送电；电脑收到主继电器1的输出信号后，向其A15号脚送2秒搭铁信号，让油泵继电器吸合2秒，为燃油系统蓄压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e3.  
+- **has_note**: 维修小结（案例2）：把发光二极管接在A15号脚和蓄电池正极之间，是用来检查PGM-FI主继电器及电脑工作是否正常、油泵继电器有没有得到触发信号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e3.  
+- **has_note**: 维修小结（案例2）：当油泵继电器发生故障，燃油系统里的剩余压力还能支撑发动机起动，但随着油压下降发动机就逐渐熄灭；由于油泵继电器工作不稳定，再次起动时供油不足甚至不供油，于是出现再起动困难或无法起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e3.  
+- **has_symptom**: 案例3（怠速不稳且经常熄火故障）：2008年款广州本田雅阁2.0L，怠速不稳且经常熄火，其他工况没有异常，ECM/PCM里也没有储存故障码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e4.  
+- **has_diagnosis_step**: 案例3第1步：先拔下节气门体位置传感器的6芯插头做检查，发现端子触点接触良好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e4.  
+- **has_diagnosis_step**: 案例3第2步：把节气门体拆下来检查开闭动作情况，结果伸缩平顺，没有卡滞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e4.  
+- **has_finding**: 案例3第3步：检查火花塞，间隙1.1mm，符合技术要求；之后用发动机免拆清洗机清洗燃油系统，故障依旧没有排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e4.  
+- **has_finding**: 案例3第4步实测：用油压表测量燃油压力为410kPa，标准值是380～430kPa，属于正常范围。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e4.  
+- **has_finding**: 案例3第5步：检查4个喷油器，它们在所有工况下的喷油情况都正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e4.  
+- **has_diagnosis_step**: 案例3第6步：先断开电磁阀通往废气再循环阀的真空管，故障现象马上消失；再用手封住电控真空开关电磁阀那一侧的真空管，怠速下管内依然能感到真空，因此判定电控真空开关电磁阀有故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p74:e4, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p75:e1.  
+- **has_finding**: 案例3的故障点判定为电控真空开关电磁阀（关闭不严、怠速时仍让真空通过）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p75:e1.  
+- **has_outcome**: 案例3处理结果：更换电控真空开关电磁阀之后故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p75:e1.  
+- **has_note**: 维修小结（案例3）：电控废气再循环系统包含废气再循环阀、废气真空度调节阀与电控真空开关电磁阀三个部分，其中电控真空开关电磁阀控制着调节阀与废气再循环阀之间真空通道的通断；怠速、满负荷等工况下该电磁阀关闭，切断两者之间的真空通道，使废气再循环阀随之关闭、停止废气再循环。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p75:e2.  
+- **has_note**: 维修小结（案例3）：这辆车的电控真空开关电磁阀关闭不严，废气再循环因此一直停不掉。满负荷等工况下新鲜混合气数量多，受废气影响相对小，发动机功率下降少、不易被察觉；而怠速时新鲜混合气少，就造成怠速不稳并经常熄火。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p75:e2.  
+- **has_note**: 维修小结（案例3）：这辆车的废气再循环阀上装有位置传感器，用来检测废气再循环阀的工作异常，使故障灯点亮并储存故障码。按理本故障应在电脑内留下故障码，但因为电控真空开关电磁阀的漏气量比较小，位置传感器没有检测出来，所以电脑里没有储存故障码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p75:e2.  
+- **has_symptom**: 案例4（怠速有时抖动故障）：2008年款广州本田雅阁2.0L、R20A3发动机，此前因冷却液温度高拉缸在外地小修理厂大修，大修后一周左右出现怠速有时抖动严重、无规律熄火、加速不畅。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p75:e3.  
+- **has_diagnosis_step**: 案例4第1步：先读取故障码，结果没有任何故障码输出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p75:e3.  
+- **has_finding**: 案例4第2步：拔下其中一缸的点火线圈，装上火花塞做跳火试验，起动发动机时火花很强，据此判断点火系统正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p75:e3.  
+- **has_diagnosis_step**: 案例4第3步：打开节气门体看到积炭较多，于是清洗节气门体后试车，但没有好转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p75:e3.  
+- **has_finding**: 案例4第4步实测：接燃油压力表测得系统油压330kPa，低于标准值380～430kPa；检查燃油泵滤网发现过脏，更换滤网并清洗喷油器后压力升到360kPa，再起动试车故障仍然存在。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p75:e3.  
+- **has_diagnosis_step**: 案例4第5步：用换件法拿同车型的节气门体做试验，故障现象和原来相同，说明问题不在节气门体。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p75:e3.  
+- **has_diagnosis_step**: 案例4第6步：最后用相同车型的电脑换件后着车，故障没有变化，给维修增加了难度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p75:e3.  
+- **has_finding**: 案例4的故障点：发动机导线线束G101上靠近排气歧管处的一处搭铁螺栓未旋紧；拧紧后着车，怠速平稳、加速顺畅。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p75:e4.  
+- **has_outcome**: 案例4处理结果：拧紧搭铁螺栓后进行路试，两个多小时一切正常，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p75:e4.  
+- **has_symptom**: 案例5（A/F传感器故障导致怠速游车）：2007年款广州本田雅阁、K24A4发动机，驾驶人反映怠速低、有游车，MIL曾点亮；起动后观察怠速忽高忽低并小幅游车，转速在730～810r/min范围内波动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p75:e5.  
+- **has_note**: 案例5第1步根据故障情况分析，可能的原因包括：IACV控制阀故障、燃油泵供油不足且油压不稳、喷油器故障、进气系统漏气、PCM控制系统故障等五项（书中以“可能”列出，非确诊）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p75:e5, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p76:e1.  
+- **has_diagnosis_step**: 案例5第2步：结合试车与驾驶人反馈，特约店凭维修经验先清洗了节气门体，但起动后怠速仍然是小幅游车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p76:e1.  
+- **has_finding**: 案例5第3步：因驾驶人反映故障灯曾点亮，用HDS读取DTC，发现故障码P0134（A/F传感器加热系统故障）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p76:e2.  
+- **has_finding**: 案例5第3步同时读取到故障码P1157（A/F传感器AFS+/AFS-线路电压过高）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p76:e2.  
+- **has_diagnosis_step**: 案例5第4步：用HDS清除故障码，之后故障码没有再出现；提取数据表从波形图看到，怠速时空燃比传感器电流最大到2.99mA、最小到-3.87mA并交替变化，而正常应在0mA附近、变化很小。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p76:e2.  
+- **has_finding**: 案例5数据流另两项异常：空燃比下限值0.69、上限值2.0，正常值在1左右；ST燃油调整在0.82～1.47之间快速变化。书中认为这些数据说明PCM正根据空燃比传感器的信号不断调整喷油脉宽，从而造成怠速小幅游车，据此决定更换空燃比传感器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p76:e2.  
+- **has_finding**: 案例5：拆下A/F传感器检查时发现该传感器是副厂件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p76:e2.  
+- **has_finding**: 案例5的故障点判定为A/F（空燃比）传感器，且为性能存在偏差的副厂件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p76:e2.  
+- **has_outcome**: 案例5处理结果：更换A/F传感器后怠速恢复正常；复查数据表，A/F传感器数值在0mA左右，空燃比恢复到1左右，ST燃油调整回到1.01的正常状态，故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p76:e2.  
+- **has_note**: 维修小结（案例5）：A/F传感器在燃油控制系统中非常关键。传感器彻底坏掉时PCM能判断出它的故障；但如果只是性能上出现偏差，比如不能准确检测废气中氧的含量，PCM就会根据错误的信息发出错误的指令，从而引发更多问题。因此平时要多积累、多学习，了解HDS中各项参数。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p76:e3.  
+- **has_symptom**: 案例6（EGR阀故障导致发动机熄火）：2011年款广州本田雅阁2.0L、行驶6.9万km，起步没力，有时会熄火。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p76:e4.  
+- **has_finding**: 案例6第1步：按维修经验先检查燃油系统和三元催化转化器，发现三元催化转化器严重堵塞；清洗后故障有所减轻，但仍然会熄火。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p76:e4.  
+- **has_finding**: 案例6第2步：再次试车并用HDS分析行驶数据，发现起步稍加速并保持该位置时发动机转速忽高忽低（见图3-14）；EGR升程控制指令很平稳，但EGR执行情况不稳定、上下波动，书中据此说明EGR阀存在卡滞故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p76:e4.  
+- **has_finding**: 案例6的故障点判定为EGR阀卡滞（升程指令平稳而实际执行上下波动）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p76:e4.  
+- **has_outcome**: 案例6处理结果：更换EGR阀后再次用HDS分析行驶数据（见图3-15），数据恢复正常，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p76:e4.  
+- **has_symptom**: 案例7（空燃比传感器故障导致怠速时发动机抖动）：2013年款广州本田雅阁2.0L、行驶2.1万km，行驶中加速无力，怠速时发动机抖动强烈，且发动机故障灯点亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p76:e5.  
+- **has_finding**: 案例7第1步：连接HDS读取到故障码P2A00（空燃比A/F传感器S1电路范围/性能问题），清除故障码后试车故障依旧，于是从此入手排查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p76:e5.  
+- **has_diagnosis_step**: 案例7第2步：对车辆试车并记录故障发生时的快摄数据（见图3-16）。从数据图可明显看出空燃比传感器信号在0mA附近不断做锯齿状波动，相对正常信号过于频繁；且HO2S信号处于0V左右，显示混合气偏稀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p77:e3.  
+- **has_finding**: 案例7：书中初步推断——可能是空燃比传感器故障、受到电磁干扰或者A/F传感器线束故障使其信号异常，ECM/PCM因此对混合气浓稀的调整出现异常，最终导致车辆动力不足和怠速抖动（原文为推断性表述，非最终确诊）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p77:e3, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p78:e1.  
+- **has_diagnosis_step**: 案例7第3步：对车辆的空燃比传感器和线束进行外观检查，线束没有破损，连接插头也没有锈蚀等痕迹，整体外观良好，于是更换了新的空燃比传感器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p78:e1.  
+- **has_finding**: 案例7的故障点最终落在空燃比（A/F）传感器上：更换新传感器后故障现象消失、P2A00通过检测。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p78:e1.  
+- **has_outcome**: 案例7处理结果：更换传感器后按规定条件做行驶测试，故障现象消失；用HDS观察OBD状态（见图3-17），P2A00已通过ECM/PCM的检测，整车恢复正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p78:e1.  
+- **has_symptom**: 第五节案例1（MAF/IAT传感器故障导致加速迟钝）：2008年款广州本田雅阁2.0L，行驶4万km后出现发动机加速不良、反应迟钝的现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p79:e1.  
+- **has_note**: 第五节案例1：书中随故障现象列出可能的故障原因——火花塞故障、燃油泵故障、油品质量差、ECM/PCM故障、传感器故障等（为候选原因，不是确诊结论）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p79:e1.  
+- **has_diagnosis_step**: 第五节案例1第1步：用HDS读取发动机故障码，结果无任何显示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p79:e1.  
+- **has_finding**: 第五节案例1第2步：拆下火花塞检查，发现其颜色不正常且积炭严重，书中据此说明油品质量不过关。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p79:e1.  
+- **has_symptom**: 案例1（承接上一章第五节）的故障现象为发动机加速迟钝，本页范围给出其后续诊断步骤。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e1.  
+- **has_diagnosis_step**: 案例1步骤3：换上新火花塞，把油箱内原有汽油彻底抽净后改加97号汽油，再次路试时故障仍然存在、没有好转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e1.  
+- **has_diagnosis_step**: 案例1步骤4：检查燃油压力，结果显示正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e1.  
+- **has_diagnosis_step**: 案例1步骤5：用HDS读取数据流时发现MAF传感器电路电压过低，于是决定对MAF传感器及其相关线路进行检查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e1.  
+- **has_diagnosis_step**: 案例1步骤6至8：断开MAF/IAT传感器5针插接器插头，将点火开关转至ON位置，按图3-19测量该插接器5号端子与车身搭铁之间的电压，实测为蓄电池电压（12.5V），属于正常状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e1.  
+- **has_diagnosis_step**: 案例1步骤9至10：将点火开关置于LOCK（0）挡，随后测量MAF/IAT传感器5针插接器上3号端子对车身搭铁的电阻，读数约200kΩ，落在正常技术范围内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e1.  
+- **has_diagnosis_step**: 案例1步骤11：将MAF/IAT传感器替换后，用HDS重新设定ECM/PCM并执行其怠速学习程序，再次读取故障码时没有显示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e1.  
+- **has_outcome**: 案例1步骤12：更换MAF/IAT传感器后，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e1.  
+- **has_note**: 案例1维修小结：平时借助HDS留存车况良好车辆的数据流，掌握正常车辆主要参数的参考水平，对提高维修效率很有帮助。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e1.  
+- **has_finding**: 书中通过替换验证判定案例1的故障原因是MAF/IAT传感器本身损坏（线路测量均正常，更换传感器后故障排除）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e1.  
+- **has_symptom**: 案例2故障现象：一辆2007年款广州本田雅阁2.4L轿车（配K24A4发动机）行驶2.5万km后出现发动机加速缓慢、动力不足。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e2.  
+- **has_diagnosis_step**: 案例2步骤1至2：先用检测仪检测PGM-FI系统和A/T系统，没有故障码；D位与R位的失速转速都是2500r/min，属正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e2.  
+- **has_diagnosis_step**: 案例2步骤3至4：时滞试验结果为D位1.1s、R位1.2s，各档位反应都正常；对发动机及自动变速器的基础检查也未发现异常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e2.  
+- **has_diagnosis_step**: 案例2步骤5：用检测仪读取PGM-FI系统的动态数据流，进气压力传感器、节气门位置传感器等信号正常，点火正时、喷油时间以及VTEC电磁阀等动力相关数据也都没有异常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e2.  
+- **has_finding**: 案例2步骤6：路试发现故障在发动机转速2300～2600r/min时表现最明显，只能靠加大节气门开度来提速；由于该转速区间正是VTEC系统开始工作的时候，书中断定动力下降与VTEC系统有关。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p80:e2, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e1.  
+- **has_diagnosis_step**: 案例2中为人为失效VTEC系统，将原VTEC电磁阀的导线插头断开并与新电磁阀相连，另给新电磁阀接一条地线并用电工胶布临时固定以防短路；原车电磁阀不动，仅把导线改接到新电磁阀上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e1.  
+- **has_finding**: 案例2步骤7：试车对比表明，VTEC系统被人为失效之前与之后，车辆行驶表现差别很小，仍然感到加速缓慢、动力不足，因此书中肯定VTEC系统存在故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e1.  
+- **has_diagnosis_step**: 案例2步骤8：测量系统油压，在转速3000r/min时接通电磁阀，测得VTEC工作油压为2.0kgf/cm²，不正常（标准油压应大于2.5kgf/cm²）；而发动机机油压力为3.5kgf/cm²，属正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e1.  
+- **has_finding**: 案例2步骤9：将电磁阀总成拆下检查，看到VTEC电磁阀的滤清器已严重堵塞；测得电磁阀电阻为14.8Ω，通电试验其工作正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e1.  
+- **has_outcome**: 案例2步骤10：清洗电磁阀的滤清器并将电磁阀重新装好，起动发动机重测VTEC系统油压为2.6kgf/cm²，系统工作正常，故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e1.  
+- **has_note**: 案例2维修小结：加速缓慢、动力不足在电控发动机中属于常见且综合性的故障；排除带VTEC系统的机型时，除其他相关系统外还必须考虑VTEC系统对加速性能的影响，尤其在专用检测仪读不出故障码时，VTEC系统的故障往往被忽略，会增加维修难度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e1.  
+- **has_symptom**: 案例3故障现象：一辆2008年款广州本田雅阁2.0L轿车（配R20A3发动机），行驶时踩下加速踏板感觉加速迟缓，同时发动机故障灯点亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e2.  
+- **has_finding**: 案例3步骤1：用HDS检测发动机电控系统，显示故障码P0335（曲轴位置CKP传感器无信号），但检查发现该传感器本身没有问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e2.  
+- **has_diagnosis_step**: 案例3步骤2：断开曲轴位置（CKP）传感器3芯插头并打开点火开关，测得1号端子与车身搭铁之间电压12V、1号与2号端子之间电压12V、3号端子与车身搭铁之间电压5V，这表明传感器到发动机ECM/PCM的连接线束没有异常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e2.  
+- **has_diagnosis_step**: 案例3步骤3：重新检查线路、线束和传感器之后决定更换ECM/PCM，但更换后试车发现故障仍然没有排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e2.  
+- **has_finding**: 案例3步骤4：用示波器查看电脑CKP信号，怠速时正常，而当转速升至1500～2000r/min区间时波形变得混乱；书中由此判断故障原因可能是外部信号干扰，并因问题出现在2000r/min左右而怀疑是发电机干扰。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e2.  
+- **has_outcome**: 案例3步骤5：更换发电机总成后，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e2.  
+- **has_note**: 案例3维修小结：由于发电机损坏，其输出的电压信号不稳定，该信号对CKP传感器形成干扰，从而引起电脑的判断错误。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e2.  
+- **has_symptom**: 案例4故障现象：一辆2007年款广州本田雅阁轿车（配K20A7发动机）行驶8.1万km，加速反应迟钝且中速加速时特别明显；匀速行驶未见异常；熄火5min后重新起动比较困难。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p81:e3.  
+- **has_diagnosis_step**: 案例4步骤1至2：用HDS连接车辆查看PGM-FI系统，无故障码；随后设定行车记录仪记录车辆数据。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e1.  
+- **has_finding**: 案例4步骤3：读取数据发现空燃比传感器显示混合气过稀，后氧传感器也显示混合气过稀，且ST数值长时间达到1.47；书中认定混合气过稀是导致该车加速无力的最终原因。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e1.  
+- **has_diagnosis_step**: 案例4步骤4：车主还反映车辆冷车起动比较困难，书中据此初步判定故障为燃油系统压力过低所致。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e1.  
+- **has_finding**: 案例4步骤5：测量发现燃油系统压力不足，检查燃油管路并无泄漏，怀疑可能是燃油泵故障；拆下燃油泵后发现其压力调节阀装配不到位、卡口松脱，从而导致泄压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e1.  
+- **has_outcome**: 案例4步骤6：更换压力调节阀、重新组装燃油泵之后，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e1.  
+- **has_note**: 案例4维修小结：合理利用HDS的相关数据，可以缩小故障排查范围、提高故障判定的准确度，从而达到最快的工作效率。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e1.  
+- **has_symptom**: 案例5故障现象：一辆2007年款广州本田雅阁2.4L轿车行驶10万km，车主反映该车高速行驶时动力不足（开启空调后尤为突出），最高车速被限制在135km/h。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e2.  
+- **has_diagnosis_step**: 案例5步骤1：对车辆试车并用HDS记录发动机、自动变速器数据，加速踏板踩到底后车速确实如车主所说最高只能达到135km/h。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e2.  
+- **has_diagnosis_step**: 案例5步骤2至3：检查空气滤清器和火花塞状态均未发现异常；检测气缸压力，各缸都在11kgf/cm²以上，高于9.5kgf/cm²的极限值，缸压正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e2.  
+- **has_diagnosis_step**: 案例5步骤4至5：分析行驶时发动机数据，进气、燃油供给、排气、VTEC等系统未见异常，变速器各换档点也正常；失速测试得到各档位失速转速约2000r/min，大体符合维修参数要求。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e2.  
+- **has_finding**: 案例5步骤6：失速测试数据中发现，加速踏板踩到底时TP传感器和APP传感器A的数值都偏小，APP传感器A最高只有2.98V（标准为4.5V），书中怀疑加速踏板行程受限、不能完全踩到底。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e2.  
+- **has_finding**: 案例5步骤7：检查加速踏板时发现该车地板做过改造，地板垫很厚，导致加速踏板踩下去时无法完全踩到底。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e2.  
+- **has_outcome**: 案例5步骤8至9：将地板垫处理后重新检查，APP传感器A数值恢复到4.5V左右（见图3-20），APP传感器信号恢复正常；路试中车速最高达到180km/h且加速良好，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e2.  
+- **has_note**: 案例5维修小结：从2006年款开始雅阁车辆采用了电子节气门控制，对这类电子控制系统进行维修时，必须使用诊断工具进行分析。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p82:e2.  
+- **has_symptom**: 案例6故障现象：一辆2013年款广州本田雅阁2.4L轿车行驶2.9万km，行驶中最高车速较正常车偏低，且燃油消耗量大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p83:e1.  
+- **has_diagnosis_step**: 案例6步骤1：先更换了火花塞和空气流量计传感器，并按技术要求清洗电子节气门，试车后故障依旧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p83:e1.  
+- **has_finding**: 案例6步骤2：用HDS分析发动机行驶数据（见图3-21），可见CLV与MAP传感器之间存在异常——TP与MAP基本平稳时CLV却出现明显波动，实际进气量同MAP读数差距过大，显示进气量不足。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p83:e1.  
+- **has_note**: 书中解释：CLV（计算的负荷值）是当前空气流量与气流峰值之比，指示发动机功率利用率的百分数，代表此时的实际进气量；MAP传感器与CLV两个参数之间有一定对应性，即有多大的进气压力就应有对应的进气量，若进气压力较大却没有相应进气量，一般是排气不畅引起的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p83:e1.  
+- **has_outcome**: 案例6步骤4：对排气系统检查时发现三元催化转化器存在严重堵塞（见图3-22），更换三元催化转化器后故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p83:e1.  
+- **has_note**: 案例6维修小结：用HDS正确分析发动机数据有助于最终找到故障点；如果把重点放在控制电路上就会走弯路，使维修复杂化、浪费时间而无法确定故障点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p83:e1.  
+- **has_symptom**: 案例7故障现象：一辆2014年款广州本田雅阁2.4L轿车行驶6000km，行驶时发动机故障灯点亮，并且起步加速困难。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p83:e2.  
+- **has_finding**: 案例7步骤1：用HDS发现多个系统存在DTC且可以清除，但故障再现时依然出现P0123（TP传感器(A)电压过高）的故障码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p83:e2, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p84:e1.  
+- **has_finding**: 案例7步骤2：从快摄数据（见图3-23）可以看到，车辆起动时TP传感器开度急剧上升直至全开，说明TP信号是异常的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p84:e1.  
+- **has_diagnosis_step**: 案例7步骤3：由于TP传感器与节气门做成一体，于是更换了整个节气门体（见图3-24）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p84:e1.  
+- **has_outcome**: 案例7步骤4：更换节气门体后试车并读取数据流（见图3-25），一切正常，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p84:e1.  
+- **has_note**: 书中指出：燃油系统故障一般表现为可燃混合气过稀或过浓，主要现象是发动机加速无力或冒黑烟，并给出了常用的诊断步骤。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p85:e1.  
+- **has_diagnosis_step**: 书中规定发动机混合气过稀的故障按图3-26所示的诊断流程进行排查（流程图内容因reader无图像输入未抽取）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p85:e1.  
+- **has_diagnosis_step**: 书中规定发动机混合气过浓的故障按图3-27所示的诊断流程进行排查（流程图内容因reader无图像输入未抽取）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p85:e1.  
+- **has_symptom**: 案例8（燃油喷射系统故障实例1）故障现象：一辆2008年款广州本田雅阁2.0L轿车行驶3.8万km，冷车时行驶表现一切正常；热车之后发动机转速最高只能到4500r/min，且无论变速器处于哪个档位，最高车速都只有130km/h，但发动机故障灯并未点亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p85:e2.  
+- **has_diagnosis_step**: 案例8接续部分：先用HDS检测仪读取发动机故障码，结果未发现异常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p86:e1.  
+- **has_finding**: 最终确定故障点为发动机油底壳因凹陷变形，使机油压力下降。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p86:e1.  
+- **has_finding**: 油底壳凹陷导致机油压力下降，进而使VTEC系统工作异常，书中据此判定故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p86:e1.  
+- **has_note**: 书中说明：VTEC系统在发动机较大负荷时才进入工作状态，用于提高发动机动力性；若该系统出现异常，必然严重影响车辆的高速行驶状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p86:e1.  
+- **has_outcome**: 处理结果：更换油底壳和机油滤清器后，发动机转速明显提高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p86:e1.  
+- **has_symptom**: 同一车辆后续又出现加速不畅：急加速时发动机转速达到4000r/min便不能再上升，变速器也只能升至3档；若缓加速则跳档一切正常，但车速仅能达到120～130km/h，变速器并未出现打滑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p86:e1.  
+- **has_finding**: 针对二次故障检查后发现燃油滤清器过脏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p86:e1.  
+- **has_finding**: 针对二次故障检查后发现空气滤清器过脏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p86:e1.  
+- **has_outcome**: 处理结果：把燃油滤清器和空气滤清器都换掉以后，发动机工作恢复正常，故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p86:e1.  
+- **has_note**: 维修小结（书中观点）：这是发动机机油系统与混合气过稀叠加的综合性故障，既造成发动机工作异常，还会影响其他相关部件的使用寿命。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p86:e1.  
+- **has_symptom**: 故障现象：一辆2008年款广州本田雅阁2.0L轿车，行驶里程不到1.3万km，踩加速踏板感觉比以前重。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p86:e2.  
+- **has_finding**: 对发动机做基本检查时发现节气门体处出现严重积炭。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p86:e2.  
+- **has_note**: 书中分析：车辆使用过程中，随空气流入的细小尘埃与进气歧管处的细微油分相遇并黏附，在长期高温条件下逐渐结成积炭，从而造成节气门动作迟缓。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p86:e2.  
+- **has_outcome**: 处理结果：拆下空气滤清器进气软管，用清洗剂把节气门体周围清洗干净后试车，车辆恢复正常，故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p87:e1.  
+- **has_symptom**: 故障现象：一辆2007年款广州本田雅阁2.4L轿车，已行驶8万km，停放一年后再使用时发动机工作状态极差，有异响且加速不畅，工作不到20分钟冷却液温度即达110℃，散热器“开锅”。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p87:e2.  
+- **has_diagnosis_step**: 检查步骤：冷却系、散热器和水管检查均正常；冷却液较脏，更换新冷却液后冷车起动，冷却液循环良好，发动机工作15分钟内温度正常，高低速电子扇都能正常工作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p87:e2.  
+- **has_finding**: 实测结果：发动机继续运转后冷却液温度持续上升，约25分钟时散热器再次“开锅”。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p87:e2.  
+- **has_diagnosis_step**: 检查步骤：拆下水泵检查未发现任何异常；随后拆掉节温器使冷却系始终保持大循环，起动发动机试车，故障依旧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p87:e2.  
+- **has_finding**: 检查发现：发动机机油没有渗水迹象，但质地偏稀、颜色偏黑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p87:e2.  
+- **has_finding**: 解体检查发现：曲轴拉伤严重且超过修复极限，曲轴轴承、连杆轴承也严重拉毛；车主换了一台新发动机后，冷却液温度仍然过高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p87:e2.  
+- **has_finding**: 怀疑消声器有故障：用手使劲振动消声器听到响声；因车停放一年，其内部严重腐蚀、锈烂成碎粒，堵住排气管出口，造成发动机排气不畅、温度不断升高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p87:e2, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e1.  
+- **has_note**: 书中分析故障链：排气受阻导致发动机温度持续升高，使机油变质并形成烟尘微粒，机油因此不仅失去润滑作用反而加剧磨损，最终令发动机严重受损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e1.  
+- **has_outcome**: 处理结果：更换排气管消声器后，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e1.  
+- **has_symptom**: 故障现象：一辆2008年款广州本田雅阁2.0L轿车，行驶里程9.7万km，行驶过程中发动机冷却液温度过高，冷却液从散热器溢出，最终车辆无法行驶。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e2.  
+- **has_finding**: 初步检查发现节温器打不开，导致发动机冷却液温度过高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e2.  
+- **has_finding**: 更换节温器后试车，冷却液温度依旧高于正常值，同时新增两个故障：一是发动机故障警告灯点亮，二是点火开关关闭后散热器电子扇仍然常转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e2.  
+- **has_finding**: 连接专用故障诊断仪检测，设备显示故障码P0335：曲轴位置（CKP）传感器无信号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e2.  
+- **has_diagnosis_step**: 用HDS清除故障码后起动发动机试车，故障警告灯依然点亮，故障码再次出现。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e2.  
+- **has_finding**: 测量发动机飞轮侧的CKP位置传感器，电阻趋于∞，说明传感器出现故障；拆下后可见磨损痕迹。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e2.  
+- **has_outcome**: 阶段结果：更换CKP位置传感器后重新试车，故障警告灯不再点亮，但冷却液温度仍然偏高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e2.  
+- **has_finding**: 检查冷却液温度传感器ECT2，发现其指示温度与标准值不同；更换后散热器电子扇常转故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e2.  
+- **has_finding**: 检查各缸火花塞发现：位于正时齿带轮一侧的第1缸火花塞颜色发白，书中据此表明气缸内进水。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e2.  
+- **has_finding**: 检查散热器内冷却液，发现其中始终存在气泡，书中判定为气缸垫密封不良导致冷却液泄漏，从而引起冷却系统温度过高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e2.  
+- **has_outcome**: 处理结果：更换发动机气缸垫后，发动机温度恢复正常，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e2.  
+- **has_symptom**: 故障现象：一辆2008年款广州本田雅阁2.4L轿车，行驶中发动机温度经常很高，不到1小时就“开锅”。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e3.  
+- **has_diagnosis_step**: 检查步骤：打开散热器盖，冷却液面只是略微偏低；补足防冻液后试车，行驶约30分钟发动机仍“开锅”。经询问，车主确认该车加注的是本田专用防冻液，未混加其他成分。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e3.  
+- **has_diagnosis_step**: 检查步骤：拆下发动机节温器和水泵检查，两者均正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e3.  
+- **has_finding**: 实测数据：发动机怠速状态下点火正时约8°，处于标准值6°～10°的规定范围内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e3.  
+- **has_finding**: 检查发现：发动机冷却液温度已经很高时，电子冷却风扇不能转动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e3.  
+- **has_finding**: 检查点火主继电器、控制器、ECT2、电动机等相关元器件后，发现风扇电动机控制电路的线束被改动过，且风扇电动机控制继电器为常闭式触点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p88:e3.  
+- **has_outcome**: 处理结果：更换与原车匹配的控制继电器后，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p89:e1.  
+- **has_symptom**: 故障现象：一辆2008年款广州本田雅阁2.4L轿车，低速或高速行驶时散热器温度很高，但在城市路面中速行驶时不出现；试车结果与车主反映一致，冷却液温度变化起落很大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p89:e1.  
+- **has_diagnosis_step**: 检查步骤：用手触摸上、下水管，感觉两端冷却液温差很大，据此确定冷却液循环不畅。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p89:e1.  
+- **has_finding**: 卸下节温器用开水浇其阀门：正常时节温器遇开水阀门应迅速打开，但此车节温器无反应，书中判断这是该车冷却液温度偏高的原因。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p89:e1.  
+- **has_outcome**: 处理结果：更换节温器后重新试车，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p89:e1.  
+- **has_note**: 维修小结（书中观点）：此类水温偏高现象的诱因很多——散热片中积攒杂物会引起散热不畅；电子扇不能正常工作时也会造成同样后果；其中节温器失效的可能性最大，因为不少车的节温器容易出故障；此外防冻液质量不佳也会使冷却液温度升高，应加以注意。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p89:e1.  
+- **has_symptom**: 故障现象：一辆2008年款广州本田雅阁2.4L轿车，行驶里程23890km，急加速或踩制动踏板时发动机抖动严重。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p89:e2.  
+- **has_diagnosis_step**: 先用本田专用检测仪HDS检测发动机控制单元，无故障码；读取数据流也无异常，发动机怠速运转平稳。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p89:e2.  
+- **has_diagnosis_step**: 排查过程：清洗节气门体后试车故障依旧；检查火花塞未见异常；用油压表测得燃油系统供油压力约350kPa，与标准相符；更换节气门体后故障依然存在。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p89:e2.  
+- **has_finding**: 检查线路时发现位于节气门旁边进气道上的一根搭铁线虚接；据维修资料，此处为点火控制模块的搭铁线。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p89:e2.  
+- **has_outcome**: 处理结果：把虚接的搭铁线重新处理并紧固后试车，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p89:e2.  
+- **has_note**: 维修小结（书中观点）：由于点火控制模块搭铁线连接不良，车辆急加速及制动时发动机前后晃动较大，使搭铁线接触不良而断火，从而引起发动机抖动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p89:e2.  
+- **has_symptom**: 故障现象：一辆2008年款广州本田雅阁2.4L轿车，发动机暖机过程中一切正常，回到怠速时转速也正常稳定，但只要加速超过3000r/min，发动机就出现“喘气”现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p89:e3.  
+- **has_diagnosis_step**: 排查过程：进气系统和各部管路的连接都正常，也没有真空泄漏。随后把快怠速阀、怠速控制电动机、发动机 ECM/PCM、冷却液温度传感器、节气门位置传感器和歧管绝对压力传感器等电器件逐一检测或互换，结果都没发现异常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p89:e3, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p90:e1.  
+- **has_diagnosis_step**: 排查过程：测量气缸压力和燃油压力均正常；清洗喷油器、更换火花塞后故障未见好转，故障排除一度陷入停滞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p90:e1.  
+- **has_finding**: 逐一检查进气系统时发现：通往EGR电磁阀和EGR真空阀的真空管路上的标号与维修手册给出的标准不符，即真空管错接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p90:e1.  
+- **has_outcome**: 处理结果：把真空管按正确方式连接后，故障消失。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p90:e1.  
+- **has_note**: 维修小结（书中机理分析）：真空管错接后，EGR阀在不该工作时获得真空而开启，一部分废气进入进气歧管；歧管绝对压力传感器检测到真空度下降，通知发动机控制单元增加燃油喷射量使转速上升；但此时节气门信号为关闭、进入进气管的又是部分废气，控制单元便再次调整供油量，如此反复形成“喘气”。冷车时发动机转速较高，即便有额外废气进入表现也不明显。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p90:e1.  
+  Counterexamples: 冷；车；时；因；转；速；高；，；故；障；表；现；不；明；显
+- **has_symptom**: 故障现象：一辆2008年款广州本田雅阁2.4L发动机，怠速运转时气缸内出现“哒哒”的异常响声，行车时故障消失。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p90:e2.  
+- **has_diagnosis_step**: 检查步骤：用听诊器检测后判断故障部位在发动机下部；因异常在冷态时出现，书中认为故障可能是机油润滑不良所致。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p90:e2.  
+- **has_diagnosis_step**: 检查步骤：检查发动机机油未见异常，且该车刚在4S店保养不久；在冷却液温度达到90℃的怠速状态下测得机油压力约75kPa，处于正常技术范围内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p90:e2.  
+- **has_finding**: 因声源在发动机下部，拆下油底壳检查机油喷嘴（见图3-29 发动机润滑系统），发现1缸喷油嘴有轻微变形，不能对1缸进行良好润滑，从而产生异响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p90:e2.  
+- **has_outcome**: 处理结果：更换1缸机油喷嘴并重新加注本田专用润滑油后起动发动机，异响排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p90:e2.  
+- **has_note**: 维修小结（书中观点）：2008年款雅阁的发动机润滑系统中，活塞与连杆由机油喷嘴直接供给机油润滑；维修过程中充分了解各系统的工作情况十分重要，有利于快速锁定故障部位，节省时间、提高工作效率。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p91:e1.  
+- **has_symptom**: 故障现象：一辆2007年款广州本田雅阁2.0L轿车，行驶到3万km时发动机故障灯点亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p91:e1.  
+- **has_finding**: 用HDS读取故障码为P2238：A/F传感器线路电压低；利用HDS快摄数据发现A/F一直保持在-2.86mA无变化，该数值也印证了线路电压低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p91:e1.  
+- **has_finding**: 实测数据：HDS数据列表显示A/F传感器加热器处于关闭状态，后氧传感器正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p91:e1.  
+- **has_diagnosis_step**: 检查步骤：断开ECM插头和A/F传感器插头，测量插头侧A31脚对搭铁是否短接，结果未出现短路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p91:e1.  
+- **has_diagnosis_step**: 排查过程：更换A/F传感器后，故障依旧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p91:e1.  
+- **has_finding**: 重新检测线路：断开A/F传感器插头、打开点火开关，测得AFS-（1号脚）对搭铁电压1.75V、AFS+（2号脚）对搭铁电压2.12V，两脚电势差0.47V，均正常；A/F传感器4号脚对搭铁电压12V，表现正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p91:e1.  
+- **has_finding**: 实测数据：插好A/F传感器插头并起动车辆，测得插头4号脚电压14.5V，属正常范围；而3号脚电压为14.5V，不正常——正常值应在10V左右。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p91:e1.  
+- **has_finding**: 由此判定发动机ECM的A10脚没有为A/F传感器加热器提供10V电压，加热器无电流通过，故数据列表显示“空燃比加热器关闭”。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p91:e1.  
+- **has_outcome**: 处理结果：更换发动机ECM后，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p91:e1.  
+- **has_note**: 维修小结（书中观点）：A/F传感器电流保持-2.86mA的原因，可能与A/F传感器本身的灵敏度有关，也可能是发动机控制电脑内部故障——即使控制电脑能接收到AFS-与AFS+的数值，其内部异常时同样会出现这类现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p91:e1.  
+- **has_symptom**: 故障现象：一辆2006年款广州本田雅阁2.4L轿车，车速达到110km/h时发动机室出现“嗡嗡”的异常响声且非常严重；路试还确认转动转向盘时响声更大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p91:e2.  
+- **has_diagnosis_step**: 排查过程：先检查发动机室内的紧固螺栓并按规定力矩重新拧紧，路试后故障依旧；随后将车辆升离地面并起动发动机，用听诊仪检测未感到异常响声。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p91:e2.  
+- **has_finding**: 变速杆置D位，加速的同时左右转动转向盘，转向机检查正常；车速达85km/h时响声出现，用听诊仪听到声音来自助力泵；拆下助力泵分解后发现内转子有磨损，说明助力泵发生故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p91:e2.  
+- **has_outcome**: 处理结果：更换助力泵并同时更换助力泵油，试车后故障症状消失，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p91:e2.  
+- **has_symptom**: 车主反映该车在换档的一瞬间自动变速器会发出异响，而换档完成之后车辆又恢复一切正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p92:e1.  
+- **has_diagnosis_step**: 诊断时将自动变速器置于空档并对发动机做加速测试，转速升到4500r/min时发动机出现向后倾斜现象，同时听到吱吱响声，维修人员凭经验判断应是支脚损坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p92:e1.  
+- **has_finding**: 常规检查发现发动机后支脚上出现油迹，再仔细检查确认该支脚已经破裂。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p92:e1.  
+- **has_outcome**: 更换发动机后支脚之后进行路试，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p92:e1.  
+- **has_note**: 书中的推理要点：换档之后一切工作正常，据此说明自动变速器和发动机本身并未出现故障，从而把排查方向引向支脚。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p92:e1.  
+- **has_note**: 注意事项：自动变速器发生故障与发动机及电控系统关系密切，必须先确认故障位于自动变速器内部的具体部件，之后才能对其进行拆卸检修。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p92:e2.  
+- **has_note**: 注意事项：举升或支撑车辆时，如果只需要顶起汽车的前端或后端，必须用三角木把车轮塞住。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p92:e2.  
+- **has_note**: 注意事项：拆检电气元件之前应先拆下蓄电池负极搭铁线；断电可能使音响系统、防盗系统等锁死，并导致某些系统的设定参数丢失，因此断电前必须做好相关记录。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p92:e2.  
+- **has_note**: 注意事项：换新熔丝时，其电流额定值必须与原规定相当，不允许使用电流值超过或低于规定的熔丝；检测电气元件时要用量程合适的数字万用表，防止损坏零件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p92:e2.  
+- **has_note**: 注意事项：分解自动变速器之前要对其外部彻底清洗，防止脏物污染内部零件，因为即使是细小杂物也会引起液压系统故障；分解后的各零件要彻底清洗，各油道和油孔用压缩空气吹通确保不堵塞，建议用自动变速器油或煤油清洗零件，洗后用风干方式干燥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p92:e2.  
+- **has_note**: 注意事项：拆卸自动变速器时所有零件应按顺序放好以便装复，尤其是分解阀体总成时，阀门应与弹簧放在一起；装配前仔细检查各零件与总成，零件损坏应更换，总成损坏应分解检修。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p92:e2.  
+- **has_note**: 注意事项：开口销、密封元件等一次性零件不可重复使用；衬套因磨损需更换时配套零件必须一整套更换；滚针轴承和座圈滚道磨损或损坏时应予更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p92:e2.  
+- **has_note**: 注意事项：所有密封圈、旋转件和滑动表面在装配前都要涂抹自动变速器油；更换新的离合器、制动器摩擦片时，装配前必须将其放入自动变速器油中浸泡至少15min。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p92:e2.  
+- **has_note**: 注意事项：可以利用润滑脂（黄油）把小零件粘在相应位置上以便组装，但是在有油道的地方禁止使用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p92:e2.  
+- **has_note**: 注意事项：所有滚针轴承与座圈滚道都应有正确的位置和安装方向；密封垫或类似零件上不能使用密封胶；各零件、总成按拆卸的相反顺序装配，螺钉应按规定力矩拧紧；所有拆装过程应尽量使用专用工具。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p92:e2, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p93:e1.  
+- **has_note**: ATF液面检查流程：把车辆停在平坦地面上；拉起驻车制动器防止滑动；确认自动变速器油管和壳体中没有ATF泄漏；在P位起动发动机并升温至正常工作温度（以散热器风扇起动为标志）后关闭发动机，升温时间不得超过散热器风扇起动两次的时间；踩住制动踏板切换变速杆，在每个档位范围都暂停一下，最后挂回P位；取下自动变速器油尺用干净抹布擦净；把油尺插回导管并对齐，再取出读数。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p93:e1.  
+- **has_note**: 液面判定：油尺读数应位于上限标记（A）与下限标记（B）之间（参见图3-30）；若液位低于下限标记则把ATF添加到合适位置，若高于上限标记则把多余的变速器油排放至规定位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p93:e1.  
+- **may_indicate**: 表3-1：ATF出现红棕色但没有烧焦气味时也属于正常状态，引起褪色的主要原因是ATF油被氧化。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p93:e2.  
+- **may_indicate**: 表3-1：ATF呈浅红或粉红色说明被水污染，必须彻底检查自动变速器并找出故障部位及零件。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p93:e2.  
+- **may_indicate**: 表3-1：ATF呈红棕色、有烧焦气味并发现金属微粒时，说明自动变速器内动力传动元件发生故障（微粒会阻塞油管、换档控制阀并引发各种故障）；发现大量金属微粒时应找出故障零件并更换，必要时更换总成；由于颗粒可能阻塞油管或变速器油道，还应进行清洗操作，主要包括换档电磁阀以及液压元件。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p93:e2.  
+- **may_indicate**: 表3-2：驱动档无移动或者打滑的可能原因包括ATF液位低、换档拉索破损或失调、换档拉索接头和变速器或箱体磨损、自动变速器油泵磨损或黏滞、调节器阀卡滞或弹簧磨损、自动变速器油滤网堵塞、主轴磨损或损坏、传动齿轮磨损或损坏、变速器与发动机组装错误、驱动桥脱离、飞轮跳动量过大等。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p94:e1.  
+- **may_indicate**: 表3-2：倒档无移动或者打滑的可能原因包括ATF液位低、自动变速器油不足且有燃烧气味、自动变速器油变质、换档拉索或驻车空档位置调整不当、换档电磁阀E故障、换档拨叉轴卡滞、倒档蓄压器故障、倒档离合器故障、倒档齿轮磨损或损坏。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p94:e1.  
+- **may_indicate**: 表3-2：加速时打滑的可能原因包括输入速度传感器故障、电磁阀电路故障、自动变速器油不足且有燃烧气味、水混入变速器内或使用不正确的自动变速器油、换档阀体损坏或卡滞、变速驱动桥内部零件故障等。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p94:e1.  
+- **may_indicate**: 表3-2：加速不良且在R位失速转速低的可能原因包括发动机输出功率不足、液力变矩器离合器活塞故障、锁定换档阀故障。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p94:e1.  
+- **may_indicate**: 表3-2：发动机怠速振动的可能原因包括发动机与变速器支架组装不良、ATF液位低、换档电磁阀E故障、驱动盘故障或变速器组装不当、发动机输出动力不足、液力变矩器离合器活塞故障、自动变速器油泵磨损或黏滞、锁定换档阀故障等。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p94:e1.  
+- **may_indicate**: 表3-2：变速器不换档的可能原因包括输入轴速度传感器故障、输出轴速度传感器故障等、自动变速器油压过低、换档拉索破损或失调等。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p94:e1.  
+- **may_indicate**: 表3-2：在所有升档和降档过程时振动过大或有爆燃现象的可能原因包括自动变速器离合器压力控制电磁阀故障、输入轴（主轴）速度传感器故障、输出轴（中间轴）速度传感器故障、自动变速器油温度传感器故障等、单向阀球卡滞、蓄压器故障、离合器故障。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p94:e1.  
+- **may_indicate**: 表3-2：驾驶过程中产生振动的可能原因包括发动机故障、飞轮跳动量过大、发动机和自动变速驱动桥安装不正确、排气管谐振引起、驱动轴故障、轮胎失衡、传动系统和车身被碰击等。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p94:e1.  
+- **may_indicate**: 表3-2：驾驶过程中有噪声的可能原因包括发动机故障、发动机和自动变速驱动桥安装不正确、排气管谐振引起、驱动轴故障、轮胎失衡、传动系统和车身被碰击、悬架系统故障等。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p94:e1.  
+- **may_indicate**: 表3-2：变速杆在所有位置时变速器均有噪声的可能原因包括自动变速器油泵磨损或损坏、主轴轴承、中间轴轴承或辅助轴轴承故障。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p94:e1.  
+- **may_indicate**: 表3-2：变速杆操作不顺畅的可能原因包括变速器档位开关故障或失调、换档拉索破损或失调、换档拉索与变速器或车身连接接头磨损等故障。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p94:e1.  
+- **may_indicate**: 表3-2：变速器不能换档至P位的可能原因包括换档拉索破损或失调、换档拉索与变速器或车身连接接头磨损、驻车机构故障。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p94:e1.  
+- **may_indicate**: 表3-2：不能提高发动机转速、发动机在低转速状态下变速器升高档的可能原因为VTEC摇臂故障。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p94:e1.  
+- **may_indicate**: 表3-2：液力变矩器离合器不能啮合的可能原因包括变速器档位开关故障或失调、换档拉索破损或失调、换档拉索与变速器或车身之间的接头磨损。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p94:e1.  
+- **has_symptom**: 该车因涉水导致发动机浸水、水进入气缸把连杆顶弯，车主在某修理厂对发动机大修；出厂时修理工发现变速杆在P位时无法挂入D位，车辆无法行驶。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p95:e1.  
+- **has_diagnosis_step**: 用故障诊断仪HDS检测时发现节气门位置传感器信号不正常：怠速工况下正常开度应约为9%，而该车信号显示为37%，与正常信号相差很大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p95:e1.  
+- **has_finding**: 检测节气门位置传感器：正常情况下全闭时各接脚间阻值为1—3脚5.70kΩ、1—2脚5.66kΩ、2—3脚1.06kΩ；该车实测分别为1—3脚9.89kΩ、1—2脚9.98kΩ、2—3脚1.60kΩ。书中判断：发动机进气系统进水，水从节气门轴进入传感器内部，造成滑动电位计阻值变大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p95:e1.  
+- **has_note**: 书中对锁止机理的分析是：传感器的不良信号使自动变速器换档模式错乱；为保护自动变速器机械装置，ECM/PCM 发出信号，经多路控制装置控制钥匙联锁电磁阀，把变速杆锁在 P 位，不让车辆继续行驶，以此保护发动机与自动变速器总成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p95:e1.  
+- **has_outcome**: 更换节气门体总成后，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p95:e1.  
+- **has_symptom**: 车主反映：该车行驶中曾出现过变速器打滑，但发生时间不确定，一直没做彻底检查；最近一次高速行驶时，大量变速器油自变速器壳体上部的通气孔喷出，车辆无法继续行驶，被拖进修理厂。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p95:e2.  
+- **has_finding**: 先检查变速器油，油中包含的杂质表明变速器内部已经严重烧蚀；分解变速器后发现油泵的主动齿轮和从动齿轮严重烧毁。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p95:e2.  
+- **has_finding**: 分解变速器时还发现，有多个离合器摩擦片存在不同程度的烧蚀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p95:e2.  
+- **has_outcome**: 更换了变速器油泵、主阀体和已烧毁的摩擦片，并把变速器内部清洗干净，此后故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p95:e2.  
+- **has_symptom**: 车主进厂时反映的故障现象是：冷车状态下自动变速器工作一切正常；温度升到正常值后，行驶中一踩制动踏板发动机就抖动异常，严重时熄火。半年前该车曾烧蚀过自动变速器摩擦片，故障出现后去过几家修理厂、更换过若干部件，问题始终没有彻底解决。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p95:e3.  
+- **has_diagnosis_step**: 先对制动系统与发动机做了全面检查和维护，相关疑点都排除了，故障依旧；再查自动变速器：变速器本身没有毛病，只是热车时其内部油温异常偏高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p95:e3.  
+- **has_finding**: 因为自动变速器靠散热器散热，便拆下散热器向自动变速器散热管吹气，发现管路有堵塞；随后用高压气体大力吹通，吹出许多污垢，直到散热管完全畅通。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p95:e3.  
+- **has_outcome**: 最后上路试车，故障现象消除，一切正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p95:e3.  
+- **has_note**: 书中的判断链条：自动变速器是靠散热器散热的，散热器散热管堵塞会使热车时油温异常升高；在变速器本身检查无问题的情况下，应排查并排除自动变速器油温过高的故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p95:e3.  
+- **has_symptom**: 驾驶人反映：该车自动驱动桥传动轴上的半轴油封存在漏油，自动变速器无论挂前进档还是倒档都不能起步。此车曾在外厂拆检，更换过1、2、3、4档离合器片以及大修包、半轴油封；装复后出现1档升2档或2档降1档时振动过大，其余工况正常。修理工拔下液力变矩器壳体上那只黑色两孔插头后，换档居然正常，但没有倒档，起步也明显无力  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p96:e1.  
+- **has_diagnosis_step**: 先读取自动变速器故障码：关闭点火开关，把HDS连接到驾驶室仪表板下方的诊断插头，打开点火开关后HDS没有故障码显示，说明自动变速器电控部分没有问题；再拔出自动变速器油尺检查油质和油量，发现油太脏，把油放出后发现其中有离合器磨削下来的粉末。再次询问驾驶人得知，该车自动变速器上次拆检后没有对变矩器进行彻底清洗，油中的粉末很可能是残留的烧损离合器磨削粉。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p96:e1.  
+- **has_finding**: 再次拆检自动变速器并仔细检查：2档离合器压力开关没有问题，1—2档蓄压器弹簧正常、活塞运动自如，1—2档离合器相关元件都没有问题，最后发现阀体内的1—2档单向阀球槽孔被堵塞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p96:e1.  
+- **has_outcome**: 将阀体彻底清洗，用自动变速器换油机给自动变速器换油后装复；再次试车一切正常，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p96:e1.  
+- **has_note**: 维修小结：该车第一次拆检后没有彻底清洗，液压系统内残存离合器磨削粉及杂质，装复运行中这些粉末堵塞阀体液压通道，导致1—2档单向阀球卡滞、运动不通畅，1—2档离合器工作油压过高，从而出现换档振动过大。被拔掉的黑色两孔插头是换档控制电磁阀B的插头：插头拔掉后电磁阀B处于断开状态，而变速器在3档、4档以及2-3档、3-4档之间变换时该阀本来就不动作，因此在换档控制电磁阀A、C及相关系统正常时，车辆会以3档起步行驶并能在3-4档间正常换档，只是3档起步发动机负荷相对增大、起步无力；另外倒档时换档控制电磁阀D必须处于接通状态，插线被拔掉后自然没有倒档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p96:e1.  
+- **has_symptom**: 该车挂D位时车辆无法移动，踩加速踏板直到发动机转速达3000r/min以上时才能起步；起步后行驶正常，挂1档行驶也正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p96:e2.  
+- **has_note**: 按变速器内部结构，书中给出六种可能原因：其一为单向离合器打滑；其二为1档离合器打滑，重点看离合器有无烧蚀、间隙是否过大；其三为1档离合器油压不足，重点看离合器密封圈与离合器毂是否损坏、管路是否堵塞或泄压；其四为1档蓄压器故障；其五为换档电磁阀故障；其六为换档阀机械卡滞之类的异常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p96:e2, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p97:e1.  
+- **has_diagnosis_step**: 先做基本检查，包括自动变速器油和相关连接线路，未发现异常；再做失速测试，转速在3000r/min以上，高于规定标准值，说明自动变速器有故障；用HDS对换档电磁阀进行功能测试，各换档电磁阀均正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p97:e1.  
+- **has_finding**: 测量1档离合器油压，油压一直显示为零；当发动机转速达到3500r/min时油压仅为800kPa，明显低于标准值（890～970kPa），据此判断故障存在于自动变速器内部。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p97:e1.  
+- **has_finding**: 分解自动变速器后检查：离合器片之间没有烧蚀但出现缺油现象；离合器毂无裂纹；各相关密封圈未发现损坏；1档蓄压器正常；各换档机械阀移动顺畅、无卡滞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p97:e1.  
+- **has_finding**: 按图3-31所示在1档离合器辅助轴进油口处吹入高压压缩空气，以判断是1档离合器泄漏还是油管泄漏：吹入高压气体时离合器能正常结合，据此断定油压在进油口之前已经泄漏，造成油压过低。辅助轴进油口位于变速器端盖上，仔细检查发现该处弹簧A未装好，导致凸缘C未能正确压住密封圈E（图3-32），从而在该处出现油压泄漏，引起上述故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p97:e1.  
+- **has_outcome**: 重新正确安装卡簧A，组装变速器后进行路试，加速良好，没有出现不良现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p97:e1.  
+- **has_note**: 维修小结：进行变速器维修时，对变速器原理的了解，以及对路试、失速测试、油压测试、HDS数据流分析和HDS功能测试的运用，都有助于诊断；维修过程中要仔细检查每个零部件，从而发现故障部位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p97:e1.  
+- **has_symptom**: 该车装配K24A4发动机，当发动机转速为2000r/min、车速为60～80km/h时，偶尔感觉到车辆抖动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p97:e2.  
+- **has_diagnosis_step**: 对发动机点火系统（火花塞、点火线圈）做了检查，发现有一只点火线圈已经破裂。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p97:e2.  
+- **has_finding**: 点火系统检查中发现故障件：其中一只点火线圈破裂。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p97:e2.  
+- **has_outcome**: 更换原厂点火线圈后对车辆路试，发现情况有所好转，但是偶尔还会出现异常；该案例在本页（pdf 97）末尾被截断，后续诊断与最终处理结果在下一页（属下一章范围）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p97:e2.  
 - **lists_dtc**: 表 1-2 中故障码 P0301 对应的检测项目是「检测到1号气缸缺火」，MIL 状态为点亮。  
   Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
 - **lists_dtc**: 表 1-2 中故障码 P0302 对应的检测项目是「检测到2号气缸缺火」，MIL 状态为点亮。  

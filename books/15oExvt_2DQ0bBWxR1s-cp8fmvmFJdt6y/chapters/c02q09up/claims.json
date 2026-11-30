@@ -1,0 +1,993 @@
+{
+ "book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+ "chapter_id": "c02q09up",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0901",
+   "label": "第二篇问 9：如何检修曲轴",
+   "kind": "Question",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0902",
+   "label": "曲轴检修方法",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0903",
+   "label": "曲轴裂纹的检验",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0904",
+   "label": "曲轴轴颈磨损的检验",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0905",
+   "label": "曲轴弯曲的检验",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0906",
+   "label": "第二篇问 10：曲轴轴向、径向间隙的检修与主轴承瓦盖安装顺序",
+   "kind": "Question",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0907",
+   "label": "曲轴轴承径向间隙的检查",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0908",
+   "label": "曲轴轴向间隙的测量",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0909",
+   "label": "曲轴主轴承瓦盖的安装顺序",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0910",
+   "label": "曲轴油道的清洗",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0911",
+   "label": "第二篇问 11：如何检修飞轮",
+   "kind": "Question",
+   "applicability": ""
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0001",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0901",
+   "predicate": "has_answer",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0902",
+   "value": null,
+   "statement": "第二篇问 9 问的是怎样检修曲轴；答案分别讲曲轴裂纹、轴颈磨损和弯曲的检验。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p62:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0002",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0902",
+   "predicate": "has_part",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0903",
+   "value": null,
+   "statement": "检修曲轴时先检查有没有裂纹；书中给出磁力探伤法和浸油敲击法两种检查方法。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p62:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0003",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0903",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "磁力探伤法：用探伤器把零件磁化，在可能出现裂纹的地方撒磁粉；磁力线经过裂纹边缘时，磁粉会吸附在裂纹上，从而显出裂纹的位置和大小。",
+   "statement": "磁力探伤法：用探伤器把零件磁化，在可能出现裂纹的地方撒磁粉；磁力线经过裂纹边缘时，磁粉会吸附在裂纹上，从而显出裂纹的位置和大小。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p62:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0004",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0903",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "浸油敲击法：把曲轴放在煤油里浸一会儿，取出擦干表面油膜，撒上白粉，再用锤子分段敲击每道曲柄臂；若某处出现明显油迹，说明那里有裂纹。",
+   "statement": "浸油敲击法：把曲轴放在煤油里浸一会儿，取出擦干表面油膜，撒上白粉，再用锤子分段敲击每道曲柄臂；若某处出现明显油迹，说明那里有裂纹。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p62:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0005",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0904",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "先检视轴颈表面有无擦伤沟痕或烧伤，再用千分尺测量主轴颈和连杆轴颈的圆度、圆柱度误差（图 2-20）。",
+   "statement": "先检视轴颈表面有无擦伤沟痕或烧伤，再用千分尺测量主轴颈和连杆轴颈的圆度、圆柱度误差（图 2-20）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p62:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0006",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0904",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "书中给出的算法是：同一轴颈两个横截面上，最大直径与最小直径之差的一半作为该截面的圆柱度误差，取其中较大的表示该轴颈的圆度误差；再用同一轴颈两个横截面最大、最小直径差的一半表示圆柱度误差。",
+   "statement": "书中给出的算法是：同一轴颈两个横截面上，最大直径与最小直径之差的一半作为该截面的圆柱度误差，取其中较大的表示该轴颈的圆度误差；再用同一轴颈两个横截面最大、最小直径差的一半表示圆柱度误差。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p62:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "原文对圆度/圆柱度误差的措辞前后交叉，按原文记录，未自行改写定义"
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0007",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0904",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "被测曲轴轴颈的圆度和圆柱度，用其同名轴颈中圆柱度的最大值表示。",
+   "statement": "被测曲轴轴颈的圆度和圆柱度，用其同名轴颈中圆柱度的最大值表示。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p62:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0008",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0904",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "≤0.025mm",
+   "statement": "上述误差值不得大于 0.025mm，否则应按修理尺寸磨轴。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p62:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0009",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0905",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "测量时以曲轴两端公共轴线作基准，将百分表直接抵住中间轴颈，缓慢转动曲轴一整圈，读取百分表指针的最大摆动差（图 2-21）。",
+   "statement": "测量时以曲轴两端公共轴线作基准，将百分表直接抵住中间轴颈，缓慢转动曲轴一整圈，读取百分表指针的最大摆动差（图 2-21）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p62:e2",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p63:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0010",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0905",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": ">0.15mm 应修正",
+   "statement": "摆动差大于 0.15mm 时应予修正；低于此限可结合磨削轴颈予以修正。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p63:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0011",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0904",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 2-20 画出在曲轴轴颈上进行测量的情形。",
+   "statement": "图 2-20 画出在曲轴轴颈上进行测量的情形。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p62:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0012",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0906",
+   "predicate": "has_answer",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0907",
+   "value": null,
+   "statement": "第二篇问 10 问的是怎样检查曲轴的轴向、径向间隙，以及主轴承瓦盖怎样安装；答案先讲径向间隙的三种检查方法。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p63:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0013",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0907",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "塑性间隙规检验法（图 2-22a）：清洁连杆轴颈，在轴颈中间放入一条塑性间隙规，装上轴承盖并按规定力矩拧紧螺栓（图 2-22b）；再拆下连杆盖，用检视规或千分尺测量被压扁间隙规最宽点的宽度，由压扁后的宽度间接换算出径向间隙（图 2-22c）。",
+   "statement": "塑性间隙规检验法（图 2-22a）：清洁连杆轴颈，在轴颈中间放入一条塑性间隙规，装上轴承盖并按规定力矩拧紧螺栓（图 2-22b）；再拆下连杆盖，用检视规或千分尺测量被压扁间隙规最宽点的宽度，由压扁后的宽度间接换算出径向间隙（图 2-22c）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p63:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0014",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0907",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "0.025～0.05mm",
+   "statement": "轴颈与轴承之间的间隙值通常为 0.025～0.05mm。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p63:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0015",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0907",
+   "predicate": "has_reference",
+   "object_id": null,
+   "value": "绿 0.025～0.076mm；红 0.050～0.150mm；蓝 0.100～0.230mm",
+   "statement": "塑性间隙规的测量范围按色别分：绿色 0.025～0.076mm、红色 0.050～0.150mm、蓝色 0.100～0.230mm。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p63:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0016",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0907",
+   "predicate": "has_rule",
+   "object_id": null,
+   "value": "检查中如间隙逾限，应重新选配轴承；选配的基本原则是根据色标选轴承、根据间隙选轴承。",
+   "statement": "检查中如间隙逾限，应重新选配轴承；选配的基本原则是根据色标选轴承、根据间隙选轴承。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p63:e2",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p64:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0017",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0907",
+   "predicate": "has_rule",
+   "object_id": null,
+   "value": "根据色标选轴承，即按轴颈的色标选择相应级别的轴承；例如切诺基汽车选配轴承时，可参照轴颈尺寸与相应轴承的对应关系，用色标直接选配轴瓦。",
+   "statement": "根据色标选轴承，即按轴颈的色标选择相应级别的轴承；例如切诺基汽车选配轴承时，可参照轴颈尺寸与相应轴承的对应关系，用色标直接选配轴瓦。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p64:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 切诺基汽车（书中所举车型）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0018",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0907",
+   "predicate": "has_consequence",
+   "object_id": null,
+   "value": "曲轴轴承间隙过大可使润滑系油压过低并产生轴承异响；间隙过小则润滑不良，容易使轴承烧损，所以选配轴承必须严格控制间隙。",
+   "statement": "曲轴轴承间隙过大可使润滑系油压过低并产生轴承异响；间隙过小则润滑不良，容易使轴承烧损，所以选配轴承必须严格控制间隙。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p64:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0019",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0907",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "此时的选配程序：先检测曲轴轴颈，在此基础上选一定级别的轴承，安装并测量轴承间隙，再根据间隙大小调整轴承，直到间隙达到规定要求。",
+   "statement": "此时的选配程序：先检测曲轴轴颈，在此基础上选一定级别的轴承，安装并测量轴承间隙，再根据间隙大小调整轴承，直到间隙达到规定要求。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p64:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0020",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0907",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 2-22 的三幅分图标出：连杆轴颈与塑性间隙规、用扭力扳手紧固，以及压后的间隙规和检视规。",
+   "statement": "图 2-22 的三幅分图标出：连杆轴颈与塑性间隙规、用扭力扳手紧固，以及压后的间隙规和检视规。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p64:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0021",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0907",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "通用量具检验法（图 2-23）：分别用千分尺和量缸表测出曲轴轴颈与轴承孔径，然后计算径向间隙值。",
+   "statement": "通用量具检验法（图 2-23）：分别用千分尺和量缸表测出曲轴轴颈与轴承孔径，然后计算径向间隙值。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p64:e1",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p65:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0022",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0907",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "转动力矩 <10N·m；连杆转动 1.25～1.75 圈",
+   "statement": "经验法检查（图 2-24）：若单道主轴承的配合间隙符合标准，曲轴转动力矩应小于 10N·m；若连杆轴承配合间隙达到标准值，把连杆按规定装上轴颈后用手甩动其小头，连杆应能转动 1.25～1.75 圈。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p65:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0023",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0906",
+   "predicate": "has_answer",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0908",
+   "value": null,
+   "statement": "问 10 的另一部分是曲轴轴向间隙测量与主轴承瓦盖安装顺序。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p65:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0024",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0908",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "测量准备：把带磁力底座的百分表固定在发动机前面或后面的缸体上；让百分表杆部平行于曲轴中心线放置，并调整表针校零。",
+   "statement": "测量准备：把带磁力底座的百分表固定在发动机前面或后面的缸体上；让百分表杆部平行于曲轴中心线放置，并调整表针校零。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p65:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0025",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0908",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "前后撬动曲轴并观察百分表读数（图 2-25），读数的最大值与最小值之差就是曲轴的轴向间隙。",
+   "statement": "前后撬动曲轴并观察百分表读数（图 2-25），读数的最大值与最小值之差就是曲轴的轴向间隙。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p65:e2",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p66:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0026",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0908",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "一般 0.05～0.15mm；使用极限 0.35mm",
+   "statement": "曲轴的轴向间隙通常为 0.05～0.15mm，其使用极限是 0.35mm。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p66:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0027",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0908",
+   "predicate": "has_consequence",
+   "object_id": null,
+   "value": "轴向间隙过小会使机件膨胀卡死；过大则形成轴向窜动，给活塞连杆组的机件带来不正常磨损。",
+   "statement": "轴向间隙过小会使机件膨胀卡死；过大则形成轴向窜动，给活塞连杆组的机件带来不正常磨损。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p66:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0028",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0908",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "检查曲轴轴向间隙，一般是在拆卸曲轴之前用撬杠把曲轴拨向一端，再用百分表或塞尺测量；间隙不符合技术要求时，可通过更换止推轴承片来调整。",
+   "statement": "检查曲轴轴向间隙，一般是在拆卸曲轴之前用撬杠把曲轴拨向一端，再用百分表或塞尺测量；间隙不符合技术要求时，可通过更换止推轴承片来调整。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p66:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0029",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0908",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "另一种检查方法：将曲轴定位轴肩与轴承承推端面靠合，再用撬棒把曲轴挤向后端，随后用塞尺测量曲轴臂与止推轴瓦（或止推垫圈）之间的间隙。",
+   "statement": "另一种检查方法：将曲轴定位轴肩与轴承承推端面靠合，再用撬棒把曲轴挤向后端，随后用塞尺测量曲轴臂与止推轴瓦（或止推垫圈）之间的间隙。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p66:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0030",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0908",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 2-25 标出用百分表测量曲轴轴向间隙的布置。",
+   "statement": "图 2-25 标出用百分表测量曲轴轴向间隙的布置。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p66:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0031",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0906",
+   "predicate": "has_answer",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0909",
+   "value": null,
+   "statement": "主轴承瓦盖的拆装也有规定顺序。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p66:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0032",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0909",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "拆卸（图 2-26）：按规定的顺序松开主轴承盖螺栓，从两边向中间依次均匀用力拆下。",
+   "statement": "拆卸（图 2-26）：按规定的顺序松开主轴承盖螺栓，从两边向中间依次均匀用力拆下。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p66:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0033",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0909",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "顺序 3、2、4、1、5，分 3 次",
+   "statement": "安装（图 2-27）：按轴承盖上打印的 1、2、3、4、5 标记由前向后顺序安装；曲轴轴承盖螺栓应由中间向两边交叉、对称，按 3、2、4、1、5 的顺序分 3 次拧紧。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p66:e3",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p67:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0034",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0909",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "65N·m 后再转 90°",
+   "statement": "最后紧固力矩为 65N·m，达到此力矩后再转 90°。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p67:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0035",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0909",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 2-26 为拆卸曲轴主轴承盖，图 2-27 为安装曲轴主轴承盖。",
+   "statement": "图 2-26 为拆卸曲轴主轴承盖，图 2-27 为安装曲轴主轴承盖。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p67:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0036",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0910",
+   "predicate": "applies_when",
+   "object_id": null,
+   "value": "曲轴烧瓦、机油胶质过多或油质过差时，曲轴油道孔可能堵塞，因此必须清洗油道，并用压缩空气吹干。",
+   "statement": "曲轴烧瓦、机油胶质过多或油质过差时，曲轴油道孔可能堵塞，因此必须清洗油道，并用压缩空气吹干。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p67:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0037",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0911",
+   "predicate": "has_answer",
+   "object_id": null,
+   "value": "问 11 的答案从飞轮外观检查开始：检查飞轮外表有无损伤、裂纹等缺陷（本页截断，后续在 pdf 68）。",
+   "statement": "问 11 的答案从飞轮外观检查开始：检查飞轮外表有无损伤、裂纹等缺陷（本页截断，后续在 pdf 68）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p67:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "本问题在 pdf 67 页末刚开始，后续内容未抽"
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0579",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0901",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0902",
+   "predicate": "has_answer",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0001"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0580",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0902",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0903",
+   "predicate": "has_part",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0002"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0581",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0906",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0907",
+   "predicate": "has_answer",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0012"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0582",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0906",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0908",
+   "predicate": "has_answer",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0023"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0583",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0906",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0909",
+   "predicate": "has_answer",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q09up:0031"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p62:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 62,
+   "printed_page_label": "52",
+   "section_id": "c02q09up",
+   "asset_id": "",
+   "locator": "MD page:62 + page image p0062_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：曲轴裂纹的两种检验方法、轴颈磨损的检视与误差算法及 0.025mm 限值、弯曲检验起始",
+   "reader_model": "main-session (k3.1-pro-highspeed)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p62:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 62,
+   "printed_page_label": "52",
+   "section_id": "c02q09up",
+   "asset_id": "",
+   "locator": "MD page:62 + page image p0062_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页末：曲轴弯曲检验的基准与起始句（续至下页）",
+   "reader_model": "main-session (k3.1-pro-highspeed)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p62:e3",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 62,
+   "printed_page_label": "52",
+   "section_id": "c02q09up",
+   "asset_id": "c02q09up-62-1",
+   "locator": "MD page:62 图2-20 + page image p0062_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图2-20 轴颈的检查",
+   "reader_model": "main-session (k3.1-pro-highspeed)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p63:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 63,
+   "printed_page_label": "53",
+   "section_id": "c02q09up",
+   "asset_id": "",
+   "locator": "MD page:63 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页首段：曲轴弯曲的百分表测量与 0.15mm 限值",
+   "reader_model": "main-session (k3.1-pro-highspeed)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p63:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 63,
+   "printed_page_label": "53",
+   "section_id": "c02q09up",
+   "asset_id": "",
+   "locator": "MD page:63 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：径向间隙的塑性间隙规检验法、一般间隙值、色别测量范围与选配原则",
+   "reader_model": "main-session (k3.1-pro-highspeed)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p64:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 64,
+   "printed_page_label": "54",
+   "section_id": "c02q09up",
+   "asset_id": "",
+   "locator": "MD page:64 + page image p0064_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：根据色标与间隙选轴承、间隙过大过小的后果、选配程序、通用量具检验法起始",
+   "reader_model": "main-session (k3.1-pro-highspeed)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p64:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 64,
+   "printed_page_label": "54",
+   "section_id": "c02q09up",
+   "asset_id": "c02q09up-64-1",
+   "locator": "MD page:64 图2-22 + page image p0064_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图2-22 径向间隙检查的三幅分图及图内标注",
+   "reader_model": "main-session (k3.1-pro-highspeed)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p65:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 65,
+   "printed_page_label": "55",
+   "section_id": "c02q09up",
+   "asset_id": "",
+   "locator": "MD page:65 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：通用量具检验法收尾与经验法检查（转动力矩、连杆转动圈数）",
+   "reader_model": "main-session (k3.1-pro-highspeed)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p65:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 65,
+   "printed_page_label": "55",
+   "section_id": "c02q09up",
+   "asset_id": "",
+   "locator": "MD page:65 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：曲轴轴向间隙测量的准备、撬动读数（续至下页）",
+   "reader_model": "main-session (k3.1-pro-highspeed)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p66:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 66,
+   "printed_page_label": "56",
+   "section_id": "c02q09up",
+   "asset_id": "",
+   "locator": "MD page:66 + page image p0066_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：轴向间隙的读数差、一般值与极限、过小过大的后果、拆前测量与止推片调整、另一种塞尺测量法",
+   "reader_model": "main-session (k3.1-pro-highspeed)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p66:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 66,
+   "printed_page_label": "56",
+   "section_id": "c02q09up",
+   "asset_id": "c02q09up-66-1",
+   "locator": "MD page:66 图2-25 + page image p0066_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图2-25 曲轴轴向间隙的测量",
+   "reader_model": "main-session (k3.1-pro-highspeed)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p66:e3",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 66,
+   "printed_page_label": "56",
+   "section_id": "c02q09up",
+   "asset_id": "",
+   "locator": "MD page:66 + page image p0066_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：主轴承瓦盖的拆卸顺序与安装顺序、3、2、4、1、5 分次拧紧及最终力矩起始",
+   "reader_model": "main-session (k3.1-pro-highspeed)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p67:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 67,
+   "printed_page_label": "57",
+   "section_id": "c02q09up",
+   "asset_id": "",
+   "locator": "MD page:67 + page image p0067_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：65N·m 后再转 90°、曲轴油道清洗、问 11 飞轮外观检查起始",
+   "reader_model": "main-session (k3.1-pro-highspeed)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p67:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 67,
+   "printed_page_label": "57",
+   "section_id": "c02q09up",
+   "asset_id": "c02q09up-67-1",
+   "locator": "MD page:67 图2-26、2-27 + page image p0067_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图2-26 拆卸曲轴主轴承盖；图2-27 安装曲轴主轴承盖",
+   "reader_model": "main-session (k3.1-pro-highspeed)"
+  }
+ ],
+ "open_questions": [
+  "问 11 飞轮检修在 pdf 67 末刚开始，续于 pdf 68；图2-21、图2-23、图2-24 只按文字层图题登记，未开页图"
+ ]
+}

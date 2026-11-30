@@ -1,0 +1,81 @@
+evidence:
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p137:e1
+  source_book_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v
+  pdf_page_index: 137
+  printed_page_label: '129'
+  section_id: c09zf
+  asset_id: ''
+  locator: MD page:137 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持：第一、二代6HP阀体档位控制均分M版本与E版本；M版本沿用传统手动阀换挡；E版本改用MV2和MV3两个额外电磁阀控制换挡、不再设手动阀
+  reader_model: kimi-executor
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p138:e1
+  source_book_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v
+  pdf_page_index: 138
+  printed_page_label: '130'
+  section_id: c09zf
+  asset_id: ''
+  locator: MD page:138 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持：图9-4的E版阀体共九个电磁阀；ZF6HP阀体将油路板与TCM结为一体故维修牵涉TCM再编程；手工刻印数字串表示原厂再制造阀体；蓝点表示TCM未编程、装车前须与车辆一起重新编程；白点表示TCM已在无变速器下编程；机器打印数字第五六七位为128表示全新阀体
+  reader_model: kimi-executor
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e1
+  source_book_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v
+  pdf_page_index: 139
+  printed_page_label: '131'
+  section_id: c09zf
+  asset_id: ''
+  locator: MD page:139 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持：TCM可经电磁阀调节油路，换原厂新件或状态尚可旧件很多情况下免重新编程；变速器任何修复后须重置或清除KAM记忆；测电磁阀勿经16针接头、卸下电路板后测、20℃标准电阻5.05Ω；电磁阀是阀体系统最先失效零件，失效形式为内部污染与控制失常；滤网会被污染物堵塞需从内部清洗
+  reader_model: kimi-executor
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e2
+  source_book_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v
+  pdf_page_index: 139
+  printed_page_label: '131'
+  section_id: c09zf
+  asset_id: c09zf-139-1
+  locator: MD page:139 表9-1 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_TABLE_DIRECT
+  observation_summary: 支持表9-1共10行：6HP19/26/32与6HP21/28/34两种型号下，EDS1至EDS7及MV1至MV3各电磁阀的接头颜色、安装位置、0mA输出油压、20℃电阻（5.05或11.5Ω）及对应功能（离合器/制动器/TCC锁止/EPC/逻辑控制/档位杆阀/驻车锁定）
+  reader_model: kimi-executor
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p140:e1
+  source_book_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v
+  pdf_page_index: 140
+  printed_page_label: '132'
+  section_id: c09zf
+  asset_id: ''
+  locator: MD page:140 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持：电磁阀拆开清洗后内部须再标定；线圈运动与流量被TCM记忆，重装或换位后须再学习；普通测试机冲洗只到前部滤网、冲不到电枢和线圈；国外有此类电磁阀再制造技术、国内以换电磁阀或阀体总成为主；线圈通电磁化外壳与支架；ATF杂质随油入阀内部，须彻底解体清洗且金属件去磁
+  reader_model: kimi-executor
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p140:e2
+  source_book_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v
+  pdf_page_index: 140
+  printed_page_label: '132'
+  section_id: c09zf
+  asset_id: ''
+  locator: MD page:140 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持：ZF原厂建议每次拆阀体后更换阀体与壳体间油封及油泵输入/输出适配油封；油封高度随变速器型号变化、更换件须与原件尺寸高度一致；支撑油封共4个，蓝色最长靠近手控连接杆、绿色在其旁、另2个黑色短油封
+  reader_model: kimi-executor
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p141:e1
+  source_book_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v
+  pdf_page_index: 141
+  printed_page_label: '133'
+  section_id: c09zf
+  asset_id: ''
+  locator: MD page:141 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持阀体拆卸三步骤：按释放柄提插口定位头（接触针脚须用防静电工具）、将插销拉出壳体、拆10或11个定位螺栓；静电数据：行走850V、起身1400V、抬腿1550V、3000V以下无感觉但可损坏主板；M/E版阀体均10个螺栓、全轮驱动阀体多1个
+  reader_model: kimi-executor
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p142:e1
+  source_book_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v
+  pdf_page_index: 142
+  printed_page_label: '134'
+  section_id: c09zf
+  asset_id: ''
+  locator: MD page:142 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持阀体解体前两步：按图9-15螺栓位置拆下螺栓后才可卸下电控单元主板；按图9-16拆主板且拆卸时必须戴防静电护腕
+  reader_model: kimi-executor

@@ -1,0 +1,1351 @@
+{
+ "book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+ "chapter_id": "c09zf",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1701",
+   "label": "ZF6HP系列自动变速器",
+   "kind": "System",
+   "applicability": "宝马"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1702",
+   "label": "M版本阀体",
+   "kind": "Component",
+   "applicability": "宝马ZF6HP系列"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1703",
+   "label": "E版本阀体",
+   "kind": "Component",
+   "applicability": "宝马ZF6HP系列"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1704",
+   "label": "手动阀",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1706",
+   "label": "MV2电磁阀",
+   "kind": "Component",
+   "applicability": "ZF6HP"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1707",
+   "label": "MV3电磁阀",
+   "kind": "Component",
+   "applicability": "ZF6HP"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1708",
+   "label": "变速器电控单元（TCM）",
+   "kind": "ECU",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1709",
+   "label": "KAM记忆",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1717",
+   "label": "电磁阀滤网",
+   "kind": "Component",
+   "applicability": "ZF6HP"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1718",
+   "label": "电磁阀线圈",
+   "kind": "Component",
+   "applicability": "ZF6HP"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1719",
+   "label": "阀体与壳体间支撑油封",
+   "kind": "Component",
+   "applicability": "ZF6HP"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1720",
+   "label": "油泵输入/输出适配油封",
+   "kind": "Component",
+   "applicability": "ZF6HP"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1723",
+   "label": "阀体定位螺栓",
+   "kind": "Component",
+   "applicability": "ZF6HP"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1726",
+   "label": "原厂再制造6HP阀体",
+   "kind": "Component",
+   "applicability": "ZF6HP"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1727",
+   "label": "全新6HP阀体",
+   "kind": "Component",
+   "applicability": "ZF6HP"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1728",
+   "label": "ZF6HP阀体",
+   "kind": "Component",
+   "applicability": "宝马ZF6HP系列"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1729",
+   "label": "蓝点编程状态标记",
+   "kind": "Concept",
+   "applicability": "ZF6HP"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1730",
+   "label": "白点编程状态标记",
+   "kind": "Concept",
+   "applicability": "ZF6HP"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1731",
+   "label": "ZF6HP电磁阀",
+   "kind": "Component",
+   "applicability": "宝马ZF6HP系列"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1732",
+   "label": "静电放电",
+   "kind": "Concept",
+   "applicability": ""
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0001",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1701",
+   "predicate": "has_valve_body_version",
+   "object_id": null,
+   "value": "M版本和E版本两种阀体",
+   "statement": "不论第一代还是第二代6HP阀体，其档位控制方式都分为M版本和E版本两种阀体",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p137:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0002",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1702",
+   "predicate": "is_equipped_with",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1704",
+   "value": null,
+   "statement": "M版本阀体沿用传统的手动阀来完成档位切换",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p137:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0003",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1703",
+   "predicate": "is_equipped_with",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1706",
+   "value": null,
+   "statement": "E版本阀体不装手动阀，改用MV2电磁阀参与档位切换控制",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p137:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0004",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1703",
+   "predicate": "is_equipped_with",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1707",
+   "value": null,
+   "statement": "E版本阀体不装手动阀，改用MV3电磁阀参与档位切换控制",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p137:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0005",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1703",
+   "predicate": "has_feature",
+   "object_id": null,
+   "value": "因采用电磁阀控制档位切换，结构上不设手动阀",
+   "statement": "E版本阀体由于用电磁阀来控制档位切换，所以不再设置手动阀",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p137:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0006",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1703",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "共九个电磁阀",
+   "statement": "图9-4所示的6HP E版阀体总共装有九个电磁阀",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p138:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0007",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1728",
+   "predicate": "is_integrated_with",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1708",
+   "value": null,
+   "statement": "ZF6HP阀体把油路板和变速器电控单元（TCM）结合成一体，因此维修阀体会牵涉TCM的再编程问题，且与阀体版本很有关系",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p138:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0008",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1726",
+   "predicate": "is_identified_by",
+   "object_id": null,
+   "value": "阀体上有一串手工刻印的数字",
+   "statement": "阀体上若带有一串手工刻印的数字，说明这块阀体是原厂再制造阀体而非全新阀体（图9-5）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p138:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: ZF6HP"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0009",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1726",
+   "predicate": "has_feature",
+   "object_id": null,
+   "value": "电磁阀一端塑料支架上可能带蓝点，靠近条形码零件号",
+   "statement": "这种再制造阀体有可能在电磁阀一端的塑料支架上涂有一个蓝点，位置靠近条形码零件号（图9-6）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p138:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: ZF6HP"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0010",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1729",
+   "predicate": "indicates",
+   "object_id": null,
+   "value": "TCM尚未编程，装车前须与所用车辆一起重新编程",
+   "statement": "蓝点表示这块阀体的TCM还没有被编程，安装前必须与所使用的车辆一起进行重新编程",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p138:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: ZF6HP"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0011",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1730",
+   "predicate": "indicates",
+   "object_id": null,
+   "value": "TCM已在无变速器情况下完成编程",
+   "statement": "如果同一位置涂的是白点，说明这块TCM已经在没有变速器的情况下完成了编程",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p138:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: ZF6HP"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0012",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1727",
+   "predicate": "is_identified_by",
+   "object_id": null,
+   "value": "机器打印数字串的第五、六、七位为128",
+   "statement": "如果图9-5所示位置是一串机器打印的数字，且其第五、六、七位分别是128，则说明此阀体为全新阀体",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p138:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: ZF6HP"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0013",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1731",
+   "predicate": "replacement_requires",
+   "object_id": null,
+   "value": "很多情况下更换后无需重新对TCM编程",
+   "statement": "由于TCM能通过电磁阀对油路控制作一定范围的调节，很多情况下换用原厂新电磁阀或状态尚可的旧电磁阀后，无需再对TCM重新编程",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "使",
+    "用",
+    "原",
+    "厂",
+    "新",
+    "电",
+    "磁",
+    "阀",
+    "或",
+    "状",
+    "态",
+    "尚",
+    "可",
+    "的",
+    "旧",
+    "电",
+    "磁",
+    "阀",
+    "进",
+    "行",
+    "更",
+    "换",
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0014",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1709",
+   "predicate": "requires_reset_after",
+   "object_id": null,
+   "value": "变速器任何修复之后需重置或清除",
+   "statement": "原则上，对变速器做过任何修复之后，都需要重置或清除KAM中记忆的数据",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "对",
+    "变",
+    "速",
+    "器",
+    "进",
+    "行",
+    "了",
+    "任",
+    "何",
+    "修",
+    "复",
+    "后",
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0015",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1731",
+   "predicate": "has_test_condition",
+   "object_id": null,
+   "value": "不要通过16针接头测试；卸下电路板后测量电阻",
+   "statement": "检测ZF6HP电磁阀时不要通过16针接头进行；应把电路板卸下之后再测量电磁阀的电阻值",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0016",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1731",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "20℃时标准电阻5.05Ω",
+   "statement": "正文给出的电磁阀电阻标准为：20℃时电阻值为5.05Ω",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "2",
+    "0",
+    "℃",
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0017",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1731",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "EDS1、3、6；接头绿色；0mA时输出0bar；20℃电阻5.05Ω；功能：EDS1-A离合器、EDS3-C制动器、EDS6-TCC锁止控制",
+   "statement": "表9-1：6HP19/26/32的EDS1、EDS3、EDS6，接头颜色绿色，0mA时输出油压0bar，20℃电阻5.05Ω，功能分别为A离合器、C制动器和TCC锁止控制",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "0",
+    "m",
+    "A",
+    "；",
+    "2",
+    "0",
+    "℃",
+    "适用对象: 6HP19/26/32"
+   ],
+   "counterexamples": "",
+   "unknowns": "表中仅标注变速器型号，未指明适用车型"
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0018",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1731",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "EDS2、4、5；接头黑色/灰色；0mA时输出4.6bar；20℃电阻5.05Ω；功能：EDS2-B离合器、EDS4-D和E制动器、EDS5-EPC控制",
+   "statement": "表9-1：6HP19/26/32的EDS2、EDS4、EDS5，接头颜色黑色/灰色，0mA时输出油压4.6bar，20℃电阻5.05Ω，功能分别为B离合器、D和E制动器以及EPC控制",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "0",
+    "m",
+    "A",
+    "；",
+    "2",
+    "0",
+    "℃",
+    "适用对象: 6HP19/26/32"
+   ],
+   "counterexamples": "",
+   "unknowns": "表中仅标注变速器型号，未指明适用车型"
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0019",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1731",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "MV1；接头黑色；开关型；20℃电阻11.5Ω；功能：档位杆阀",
+   "statement": "表9-1：6HP19/26/32的MV1为开关型电磁阀，接头颜色黑色，20℃电阻11.5Ω，功能是档位杆阀",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "2",
+    "0",
+    "℃",
+    "适用对象: 6HP19/26/32"
+   ],
+   "counterexamples": "",
+   "unknowns": "表中仅标注变速器型号，未指明适用车型"
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0020",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1731",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "MV2；接头黑色；开关型；20℃电阻11.5Ω；功能：驻车锁定阀",
+   "statement": "表9-1：6HP19/26/32的MV2为开关型电磁阀，接头颜色黑色，20℃电阻11.5Ω，功能是驻车锁定阀",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "2",
+    "0",
+    "℃",
+    "适用对象: 6HP19/26/32"
+   ],
+   "counterexamples": "",
+   "unknowns": "表中仅标注变速器型号，未指明适用车型"
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0021",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1731",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "MV3；接头绿色；开关型；20℃电阻11.5Ω；功能：驻车锁定活塞",
+   "statement": "表9-1：6HP19/26/32的MV3为开关型电磁阀，接头颜色绿色，20℃电阻11.5Ω，功能是驻车锁定活塞",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "2",
+    "0",
+    "℃",
+    "适用对象: 6HP19/26/32"
+   ],
+   "counterexamples": "",
+   "unknowns": "表中仅标注变速器型号，未指明适用车型"
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0022",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1731",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "EDS1、2；接头橘黄色；0mA时输出4.6bar；20℃电阻5.05Ω；功能：EDS1-A离合器、EDS2-B离合器",
+   "statement": "表9-1：6HP21/28/34的EDS1、EDS2，接头颜色橘黄色，0mA时输出油压4.6bar，20℃电阻5.05Ω，功能分别为A离合器和B离合器",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "0",
+    "m",
+    "A",
+    "；",
+    "2",
+    "0",
+    "℃",
+    "适用对象: 6HP21/28/34"
+   ],
+   "counterexamples": "",
+   "unknowns": "表中仅标注变速器型号，未指明适用车型"
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0023",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1731",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "EDS4、5、6；接头黄色/棕色；0mA时输出4.6bar；20℃电阻5.05Ω；功能：EDS4-D和E离合器、EDS5-EPC控制、DS6-TCC锁止控制",
+   "statement": "表9-1：6HP21/28/34的EDS4、EDS5、EDS6，接头颜色黄色/棕色，0mA时输出油压4.6bar，20℃电阻5.05Ω，功能分别为D和E离合器、EPC控制以及TCC锁止控制",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "0",
+    "m",
+    "A",
+    "；",
+    "2",
+    "0",
+    "℃",
+    "适用对象: 6HP21/28/34"
+   ],
+   "counterexamples": "",
+   "unknowns": "表中仅标注变速器型号，未指明适用车型；TCC锁止控制一行原文印作“DS6”，疑为EDS6的排版讹误，reader无图像输入未能核对页面图像"
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0024",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1731",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "EDS3、7；接头蓝色；0mA时输出0bar；20℃电阻5.05Ω；功能：EDS3-C制动器、EDS7-逻辑控制",
+   "statement": "表9-1：6HP21/28/34的EDS3、EDS7，接头颜色蓝色，0mA时输出油压0bar，20℃电阻5.05Ω，功能分别为C制动器和逻辑控制",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "0",
+    "m",
+    "A",
+    "；",
+    "2",
+    "0",
+    "℃",
+    "适用对象: 6HP21/28/34"
+   ],
+   "counterexamples": "",
+   "unknowns": "表中仅标注变速器型号，未指明适用车型"
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0025",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1731",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "MV2；接头黑色；开关型；20℃电阻11.5Ω；功能：驻车锁定阀",
+   "statement": "表9-1：6HP21/28/34的MV2为开关型电磁阀，接头颜色黑色，20℃电阻11.5Ω，功能是驻车锁定阀",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "2",
+    "0",
+    "℃",
+    "适用对象: 6HP21/28/34"
+   ],
+   "counterexamples": "",
+   "unknowns": "表中仅标注变速器型号，未指明适用车型"
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0026",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1731",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "MV3；接头绿色；开关型；20℃电阻11.5Ω；功能：驻车锁定活塞",
+   "statement": "表9-1：6HP21/28/34的MV3为开关型电磁阀，接头颜色绿色，20℃电阻11.5Ω，功能是驻车锁定活塞",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "2",
+    "0",
+    "℃",
+    "适用对象: 6HP21/28/34"
+   ],
+   "counterexamples": "",
+   "unknowns": "表中仅标注变速器型号，未指明适用车型"
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0027",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1731",
+   "predicate": "has_failure_mode",
+   "object_id": null,
+   "value": "阀体系统中最先失效的零件；主要失效形式为内部受污染和控制失常",
+   "statement": "在ZF6HP阀体系统中电磁阀是最先失效的零件，其主要失效形式是内部遭到污染以及控制失常",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0028",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1717",
+   "predicate": "has_failure_mode",
+   "object_id": null,
+   "value": "会被污染物堵塞，需从电磁阀内部清洗",
+   "statement": "图9-7所示电磁阀的滤网会被污染物堵塞，需要从电磁阀的内部进行清洗",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0029",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1731",
+   "predicate": "requires_recalibration_after",
+   "object_id": null,
+   "value": "打开清洗后需对内部再标定",
+   "statement": "电磁阀被拆开清洗之后，其内部还必须重新进行标定",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p140:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "电",
+    "磁",
+    "阀",
+    "打",
+    "开",
+    "清",
+    "洗",
+    "后",
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0030",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1731",
+   "predicate": "requires_relearn_when",
+   "object_id": null,
+   "value": "打开重装或更换安装位置后需电控单元再学习",
+   "statement": "电磁阀线圈的运动和产生的流量会被变速器电控单元记录下来；电磁阀一经打开重装或更换了安装位置，就需要让电控单元执行再学习操作",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p140:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "打",
+    "开",
+    "重",
+    "装",
+    "电",
+    "磁",
+    "阀",
+    "或",
+    "更",
+    "换",
+    "其",
+    "安",
+    "装",
+    "位",
+    "置",
+    "后",
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0031",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1731",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "普通电磁阀测试机难以清洗；常规冲洗只能到前部滤网，电枢和线圈冲不到",
+   "statement": "普通的电磁阀测试机很难清洗ZF6HP电磁阀：一般的冲洗方法只能冲到电磁阀前部的滤网，其内部的电枢和线圈部分从外面冲洗不到",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p140:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0032",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1731",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "国外有电磁阀再制造技术；国内以更换电磁阀或阀体总成为主",
+   "statement": "国外已经有针对这类电磁阀的再制造技术，而国内目前主要还是以更换电磁阀或阀体总成来处理",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p140:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0033",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1718",
+   "predicate": "produces_effect",
+   "object_id": null,
+   "value": "通电产生磁性，吸附含铁金属，并磁化外壳和安装支架",
+   "statement": "图9-8所示电磁阀的线圈在通电后会产生磁性，吸附含铁的金属，并使电磁阀的外壳和安装支架被磁化",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p140:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "线",
+    "圈",
+    "通",
+    "电",
+    "后",
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0034",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1731",
+   "predicate": "requires_cleaning_method",
+   "object_id": null,
+   "value": "仅冲滤网洗不到内部，必须彻底解体才能洗净",
+   "statement": "ATF中含有的细小杂质颗粒（图9-9所示油底壳中的污泥即属此类）会随油流入电磁阀内部，只对滤网部分冲洗根本清洗不到电磁阀内部，必须彻底解体这些电磁阀才能清洗干净",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p140:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0035",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1731",
+   "predicate": "requires_treatment_after",
+   "object_id": null,
+   "value": "解体后所有金属部件需去磁化处理",
+   "statement": "电磁阀解体之后，其全部金属部件都要进行去磁化处理",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p140:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "电",
+    "磁",
+    "阀",
+    "解",
+    "体",
+    "后",
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0036",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1719",
+   "predicate": "has_replacement_interval",
+   "object_id": null,
+   "value": "每次拆下阀体后都需更换",
+   "statement": "ZF原厂建议在每次拆下阀体之后，都要更换阀体与变速器壳体之间的油封（图9-10）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p140:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "每",
+    "次",
+    "拆",
+    "下",
+    "阀",
+    "体",
+    "后",
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0037",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1720",
+   "predicate": "has_replacement_interval",
+   "object_id": null,
+   "value": "每次拆下阀体后都需更换",
+   "statement": "ZF原厂建议在每次拆下阀体之后，都要更换油泵输入/输出适配油封（图9-10）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p140:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "每",
+    "次",
+    "拆",
+    "下",
+    "阀",
+    "体",
+    "后",
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0038",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1719",
+   "predicate": "has_constraint",
+   "object_id": null,
+   "value": "油封高度随变速器型号变化，更换件须与原件尺寸和高度相同",
+   "statement": "这些油封的高度会随着不同的变速器型号而变化，因此更换时必须确定新油封具有和原件相同的尺寸和高度",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p140:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0039",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1719",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "共4个：蓝色最长靠近手控连接杆，绿色在蓝色旁，另2个黑色短油封",
+   "statement": "由图9-10可见，阀体到变速器壳体之间的支撑油封一共4个：蓝色的那个最长，处在靠近手控连接杆的位置；绿色的紧挨在蓝色油封旁边；另外还有2个黑色的短油封",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p140:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0040",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1728",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "拆卸步骤1：先按下阀体上的释放柄，再提起插口定位头（图9-11）",
+   "statement": "阀体拆卸步骤1：先按下阀体上的释放柄，然后再提起插口定位头（图9-11）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p141:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "用",
+    "手",
+    "接",
+    "触",
+    "阀",
+    "体",
+    "或",
+    "连",
+    "接",
+    "插",
+    "头",
+    "的",
+    "针",
+    "脚",
+    "时",
+    "，",
+    "必",
+    "须",
+    "按",
+    "原",
+    "厂",
+    "要",
+    "求",
+    "使",
+    "用",
+    "防",
+    "静",
+    "电",
+    "工",
+    "具",
+    "（",
+    "如",
+    "图",
+    "9",
+    "-",
+    "1",
+    "2",
+    "所",
+    "示",
+    "防",
+    "静",
+    "电",
+    "护",
+    "腕",
+    "）",
+    "，",
+    "否",
+    "则",
+    "可",
+    "能",
+    "在",
+    "拆",
+    "卸",
+    "中",
+    "不",
+    "知",
+    "不",
+    "觉",
+    "损",
+    "坏",
+    "变",
+    "速",
+    "器",
+    "电",
+    "控",
+    "单",
+    "元",
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0041",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1732",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "车间行走可达850V；起身最高1400V；抬腿最高1550V；3000V以下无感觉但足以损坏主板",
+   "statement": "操作人员在车间里行走可产生高达850V的静电压，站起身一个动作最高能产生1400V，抬一下腿最高能产生1550V；3000V以下的静电在人手上感觉不到，但已经足以损坏电控单元主板（图9-13为电子显微镜下被静电击穿的电路板）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p141:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0042",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1728",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "拆卸步骤2：将插销拉出壳体",
+   "statement": "阀体拆卸步骤2：将插销从壳体中拉出来",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p141:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0043",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1728",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "拆卸步骤3：拆下阀体定位螺栓（10个或11个，图9-14）",
+   "statement": "阀体拆卸步骤3：拆下图9-14所示的阀体定位螺栓，数量为10个或11个",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p141:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0044",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1723",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "M版本和E版本阀体均为10个螺栓；全轮驱动车辆阀体多1个",
+   "statement": "M版本和E版本的阀体定位螺栓都是10个；如果是装在全轮驱动车辆上的阀体，则会多出1个螺栓",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p141:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0045",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1728",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "解体步骤1：按图9-15所示螺栓位置拆下螺栓后，才能卸下电控单元主板",
+   "statement": "阀体解体步骤1：按图9-15中所示的螺栓位置把螺栓拆下之后，才可以将电控单元主板从阀体上卸下来",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p142:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0046",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1728",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "解体步骤2：按图9-16拆下电控单元主板",
+   "statement": "阀体解体步骤2：按图9-16所示将电控单元主板从阀体上拆下",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p142:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "拆",
+    "卸",
+    "时",
+    "必",
+    "须",
+    "戴",
+    "上",
+    "防",
+    "静",
+    "电",
+    "护",
+    "腕",
+    "适用对象: 宝马ZF6HP系列"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0175",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1702",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1704",
+   "predicate": "is_equipped_with",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0002"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0176",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1703",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1706",
+   "predicate": "is_equipped_with",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0003"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0177",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1703",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1707",
+   "predicate": "is_equipped_with",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0004"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0178",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1728",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1708",
+   "predicate": "is_integrated_with",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c09zf:0007"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p137:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 137,
+   "printed_page_label": "129",
+   "section_id": "c09zf",
+   "asset_id": "",
+   "locator": "MD page:137 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持：第一、二代6HP阀体档位控制均分M版本与E版本；M版本沿用传统手动阀换挡；E版本改用MV2和MV3两个额外电磁阀控制换挡、不再设手动阀",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p138:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 138,
+   "printed_page_label": "130",
+   "section_id": "c09zf",
+   "asset_id": "",
+   "locator": "MD page:138 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持：图9-4的E版阀体共九个电磁阀；ZF6HP阀体将油路板与TCM结为一体故维修牵涉TCM再编程；手工刻印数字串表示原厂再制造阀体；蓝点表示TCM未编程、装车前须与车辆一起重新编程；白点表示TCM已在无变速器下编程；机器打印数字第五六七位为128表示全新阀体",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 139,
+   "printed_page_label": "131",
+   "section_id": "c09zf",
+   "asset_id": "",
+   "locator": "MD page:139 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持：TCM可经电磁阀调节油路，换原厂新件或状态尚可旧件很多情况下免重新编程；变速器任何修复后须重置或清除KAM记忆；测电磁阀勿经16针接头、卸下电路板后测、20℃标准电阻5.05Ω；电磁阀是阀体系统最先失效零件，失效形式为内部污染与控制失常；滤网会被污染物堵塞需从内部清洗",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p139:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 139,
+   "printed_page_label": "131",
+   "section_id": "c09zf",
+   "asset_id": "c09zf-139-1",
+   "locator": "MD page:139 表9-1 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "observation_summary": "支持表9-1共10行：6HP19/26/32与6HP21/28/34两种型号下，EDS1至EDS7及MV1至MV3各电磁阀的接头颜色、安装位置、0mA输出油压、20℃电阻（5.05或11.5Ω）及对应功能（离合器/制动器/TCC锁止/EPC/逻辑控制/档位杆阀/驻车锁定）",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p140:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 140,
+   "printed_page_label": "132",
+   "section_id": "c09zf",
+   "asset_id": "",
+   "locator": "MD page:140 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持：电磁阀拆开清洗后内部须再标定；线圈运动与流量被TCM记忆，重装或换位后须再学习；普通测试机冲洗只到前部滤网、冲不到电枢和线圈；国外有此类电磁阀再制造技术、国内以换电磁阀或阀体总成为主；线圈通电磁化外壳与支架；ATF杂质随油入阀内部，须彻底解体清洗且金属件去磁",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p140:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 140,
+   "printed_page_label": "132",
+   "section_id": "c09zf",
+   "asset_id": "",
+   "locator": "MD page:140 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持：ZF原厂建议每次拆阀体后更换阀体与壳体间油封及油泵输入/输出适配油封；油封高度随变速器型号变化、更换件须与原件尺寸高度一致；支撑油封共4个，蓝色最长靠近手控连接杆、绿色在其旁、另2个黑色短油封",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p141:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 141,
+   "printed_page_label": "133",
+   "section_id": "c09zf",
+   "asset_id": "",
+   "locator": "MD page:141 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持阀体拆卸三步骤：按释放柄提插口定位头（接触针脚须用防静电工具）、将插销拉出壳体、拆10或11个定位螺栓；静电数据：行走850V、起身1400V、抬腿1550V、3000V以下无感觉但可损坏主板；M/E版阀体均10个螺栓、全轮驱动阀体多1个",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p142:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 142,
+   "printed_page_label": "134",
+   "section_id": "c09zf",
+   "asset_id": "",
+   "locator": "MD page:142 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持阀体解体前两步：按图9-15螺栓位置拆下螺栓后才可卸下电控单元主板；按图9-16拆主板且拆卸时必须戴防静电护腕",
+   "reader_model": "kimi-executor"
+  }
+ ],
+ "open_questions": [
+  "「六、阀体解体」小节在pdf 142页末未结束（步骤3在pdf 143页），本chunk未覆盖，待下一chunk接续",
+  "图9-1至图9-16的图形内容因reader无图像输入未解读，仅登记图题；图9-1/9-2/9-3所示两代阀体外观与主调压阀区别的细节无法从文字层获得",
+  "表9-1中6HP21/28/34行TCC锁止控制功能原文印作「DS6」，疑为EDS6排版讹误，未能核对页面图像"
+ ]
+}

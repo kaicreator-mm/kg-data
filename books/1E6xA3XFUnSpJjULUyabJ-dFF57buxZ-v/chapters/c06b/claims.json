@@ -1,0 +1,1258 @@
+{
+ "book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+ "chapter_id": "c06b",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1201",
+   "label": "压力开关",
+   "kind": "Component",
+   "applicability": "通用6档自动变速器"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1204",
+   "label": "压力开关密封圈",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1205",
+   "label": "压力开关薄膜片",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1206",
+   "label": "压力开关塑料活塞",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1209",
+   "label": "压缩空气",
+   "kind": "Material",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1210",
+   "label": "压片安装工具",
+   "kind": "Tool",
+   "applicability": "6L45～6L90压力开关薄膜片安装"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1211",
+   "label": "密封圈安装工具",
+   "kind": "Tool",
+   "applicability": "6L45～6L90压力开关密封圈安装"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1212",
+   "label": "柱塞（密封圈安装工具部件）",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1213",
+   "label": "O形密封圈",
+   "kind": "Component",
+   "applicability": "6T40压力开关"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1215",
+   "label": "6T40变速器",
+   "kind": "System",
+   "applicability": "通用6T40"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1216",
+   "label": "09G变速器",
+   "kind": "System",
+   "applicability": "大众09G"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1217",
+   "label": "09G电磁阀",
+   "kind": "Component",
+   "applicability": "大众09G"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1218",
+   "label": "大壳线性电磁阀",
+   "kind": "Component",
+   "applicability": "早期款大众09G"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1219",
+   "label": "小壳电磁阀",
+   "kind": "Component",
+   "applicability": "新款大众09G"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1221",
+   "label": "09G阀体",
+   "kind": "Component",
+   "applicability": "大众09G"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1224",
+   "label": "真空测试法",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1225",
+   "label": "阀体再制造工艺",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1226",
+   "label": "09G电磁阀调节点",
+   "kind": "Concept",
+   "applicability": "大众09G"
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0001",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1201",
+   "predicate": "has_parameter",
+   "object_id": null,
+   "value": "3.5～6.2Ω",
+   "statement": "用欧姆表测量6L45～6L90压力开关电路时，欧姆表的正常读数应在3.5～6.2Ω范围内。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p107:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "按",
+    "图",
+    "6",
+    "-",
+    "1",
+    "4",
+    "所",
+    "示",
+    "测",
+    "量",
+    "点",
+    "进",
+    "行",
+    "压",
+    "力",
+    "开",
+    "关",
+    "电",
+    "路",
+    "测",
+    "量",
+    "适用对象: 通用6L45～6L90"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0002",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1201",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "电路测量时用铅笔的橡皮头压下各个压力开关，欧姆表读数应变为无穷大，以此确认开关能够动作。",
+   "statement": "电路测量时用铅笔的橡皮头压下各个压力开关，欧姆表读数应变为无穷大，以此确认开关能够动作。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p107:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "压",
+    "力",
+    "开",
+    "关",
+    "电",
+    "路",
+    "测",
+    "量",
+    "过",
+    "程",
+    "中",
+    "适用对象: 通用6L45～6L90"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0003",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1201",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "压力开关若顺利通过上述电路测试，下一步即可进行薄膜与密封圈的更换。",
+   "statement": "压力开关若顺利通过上述电路测试，下一步即可进行薄膜与密封圈的更换。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p107:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "压",
+    "力",
+    "开",
+    "关",
+    "通",
+    "过",
+    "电",
+    "路",
+    "测",
+    "试",
+    "之",
+    "后",
+    "适用对象: 通用6L45～6L90"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0004",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1204",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "拆卸第1步：用一把小号的一字旋具把旧的压力开关密封圈撬出并丢弃（图6-15）。",
+   "statement": "拆卸第1步：用一把小号的一字旋具把旧的压力开关密封圈撬出并丢弃（图6-15）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p107:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "拆",
+    "卸",
+    "密",
+    "封",
+    "圈",
+    "和",
+    "薄",
+    "膜",
+    "适用对象: 通用6L45～6L90"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0005",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1205",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "拆卸第2步：用一把小号钩子将旧薄膜片轻轻取出并丢弃（图6-16）。",
+   "statement": "拆卸第2步：用一把小号钩子将旧薄膜片轻轻取出并丢弃（图6-16）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p107:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "拆",
+    "卸",
+    "密",
+    "封",
+    "圈",
+    "和",
+    "薄",
+    "膜",
+    "适用对象: 通用6L45～6L90"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0006",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1206",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "拆卸第3步：薄膜片取出后露出下方的塑料活塞，用钩子即可将活塞取出（图6-17）；随后要清洁压力开关孔，用调低压力的压缩空气把孔内杂质颗粒吹出，清洁完毕后将活塞重新装回。",
+   "statement": "拆卸第3步：薄膜片取出后露出下方的塑料活塞，用钩子即可将活塞取出（图6-17）；随后要清洁压力开关孔，用调低压力的压缩空气把孔内杂质颗粒吹出，清洁完毕后将活塞重新装回。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p107:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "拆",
+    "卸",
+    "密",
+    "封",
+    "圈",
+    "和",
+    "薄",
+    "膜",
+    "适用对象: 通用6L45～6L90"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0007",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1209",
+   "predicate": "has_parameter",
+   "object_id": null,
+   "value": "约30psi",
+   "statement": "清洁压力开关孔时，书中建议把压缩空气的压力调低到30psi左右再吹孔。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p107:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "清",
+    "洁",
+    "压",
+    "力",
+    "开",
+    "关",
+    "孔",
+    "适用对象: 通用6L45～6L90"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0008",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1205",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "组装第1步：将新薄膜片轻轻弯成U形后放入压力开关孔底部，薄膜片的边缘要卡进孔底部的小凹槽内（图6-18、图6-19、图6-20）。",
+   "statement": "组装第1步：将新薄膜片轻轻弯成U形后放入压力开关孔底部，薄膜片的边缘要卡进孔底部的小凹槽内（图6-18、图6-19、图6-20）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p107:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "组",
+    "装",
+    "压",
+    "力",
+    "开",
+    "关",
+    "适用对象: 通用6L45～6L90"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0009",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1201",
+   "predicate": "has_part",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1204",
+   "value": null,
+   "statement": "压力开关带有密封圈：拆卸工序中需先用旋具将密封圈从开关孔处取出。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p107:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 通用6L45～6L90"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0010",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1201",
+   "predicate": "has_part",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1205",
+   "value": null,
+   "statement": "压力开关内部装有薄膜片：拆下密封圈后可用钩子将薄膜片取出。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p107:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 通用6L45～6L90"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0011",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1201",
+   "predicate": "has_part",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1206",
+   "value": null,
+   "statement": "压力开关薄膜片下方是一个塑料活塞：薄膜片拆下后即露出该活塞，可用钩子取出。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p107:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 通用6L45～6L90"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0012",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1210",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "组装第2步：用压片安装工具把薄膜片压入孔内；操作要点是让工具的脚跟部位对准孔的上方，脚尖部位伸进孔里的凹槽内（图6-21、图6-22）。",
+   "statement": "组装第2步：用压片安装工具把薄膜片压入孔内；操作要点是让工具的脚跟部位对准孔的上方，脚尖部位伸进孔里的凹槽内（图6-21、图6-22）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p108:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "组",
+    "装",
+    "压",
+    "力",
+    "开",
+    "关",
+    "，",
+    "压",
+    "入",
+    "薄",
+    "膜",
+    "片",
+    "适用对象: 通用6L45～6L90"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0013",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1210",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "组装第3步：让该工具在薄膜片上轻轻压下并整圈旋转360°，直到薄膜片的所有边缘都进入孔内凹槽的下方（图6-23）。",
+   "statement": "组装第3步：让该工具在薄膜片上轻轻压下并整圈旋转360°，直到薄膜片的所有边缘都进入孔内凹槽的下方（图6-23）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p108:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "组",
+    "装",
+    "压",
+    "力",
+    "开",
+    "关",
+    "，",
+    "压",
+    "入",
+    "薄",
+    "膜",
+    "片",
+    "适用对象: 通用6L45～6L90"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0014",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1205",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "组装第4步：确认薄膜片处在孔的中心位置并覆盖整个孔的截面，不能在任何位置留出空隙（图6-24为正确状态，图6-25为错误位置）。",
+   "statement": "组装第4步：确认薄膜片处在孔的中心位置并覆盖整个孔的截面，不能在任何位置留出空隙（图6-24为正确状态，图6-25为错误位置）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p109:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "组",
+    "装",
+    "压",
+    "力",
+    "开",
+    "关",
+    "，",
+    "薄",
+    "膜",
+    "片",
+    "压",
+    "入",
+    "后",
+    "检",
+    "查",
+    "适用对象: 通用6L45～6L90"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0015",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1211",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "组装第5步：把活塞装进密封圈安装工具内（图6-26、图6-27）。",
+   "statement": "组装第5步：把活塞装进密封圈安装工具内（图6-26、图6-27）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p109:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "组",
+    "装",
+    "压",
+    "力",
+    "开",
+    "关",
+    "适用对象: 通用6L45～6L90"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0016",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1204",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "组装第6步：给新密封圈做润滑后将其装进密封圈安装工具，密封圈的边缘须与工具完全贴合（图6-28、图6-29）。",
+   "statement": "组装第6步：给新密封圈做润滑后将其装进密封圈安装工具，密封圈的边缘须与工具完全贴合（图6-28、图6-29）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p109:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "组",
+    "装",
+    "压",
+    "力",
+    "开",
+    "关",
+    "适用对象: 通用6L45～6L90"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0017",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1212",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "组装第7步：用柱塞把密封圈压进安装工具内，一直压到柱塞将密封圈送到工具的底部（图6-30、图6-31）。",
+   "statement": "组装第7步：用柱塞把密封圈压进安装工具内，一直压到柱塞将密封圈送到工具的底部（图6-30、图6-31）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p110:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "组",
+    "装",
+    "压",
+    "力",
+    "开",
+    "关",
+    "适用对象: 通用6L45～6L90"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0018",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1211",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "组装第8步：把整个活塞安装工具插入压力开关的孔内（图6-32）。",
+   "statement": "组装第8步：把整个活塞安装工具插入压力开关的孔内（图6-32）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p110:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "组",
+    "装",
+    "压",
+    "力",
+    "开",
+    "关",
+    "适用对象: 通用6L45～6L90"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0019",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1211",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "组装第9步：保持密封圈安装工具位置不动，同时将活塞向下压；密封圈安装就位后，安装工具会自行从孔中脱出（图6-33、图6-34、图6-35）。",
+   "statement": "组装第9步：保持密封圈安装工具位置不动，同时将活塞向下压；密封圈安装就位后，安装工具会自行从孔中脱出（图6-33、图6-34、图6-35）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p110:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "组",
+    "装",
+    "压",
+    "力",
+    "开",
+    "关",
+    "适用对象: 通用6L45～6L90"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0020",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1204",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "组装第10步：检查密封圈是否安装正确——图6-36所示为安装正确的状态；图6-37所示为安装不正确的状态，即密封圈没有被安装平整。",
+   "statement": "组装第10步：检查密封圈是否安装正确——图6-36所示为安装正确的状态；图6-37所示为安装不正确的状态，即密封圈没有被安装平整。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p111:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "密",
+    "封",
+    "圈",
+    "安",
+    "装",
+    "完",
+    "成",
+    "后",
+    "检",
+    "查",
+    "适用对象: 通用6L45～6L90"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0021",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1215",
+   "predicate": "has_property",
+   "object_id": null,
+   "value": "修复6T40系列压力开关时不需要使用上述专用安装工具，因为6T40压力开关采用的是O形密封圈，而不是图6-37所示的那种带凸缘的密封圈。",
+   "statement": "修复6T40系列压力开关时不需要使用上述专用安装工具，因为6T40压力开关采用的是O形密封圈，而不是图6-37所示的那种带凸缘的密封圈。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p111:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "修",
+    "复",
+    "6",
+    "T",
+    "4",
+    "0",
+    "系",
+    "列",
+    "压",
+    "力",
+    "开",
+    "关",
+    "适用对象: 通用6T40"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0022",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1215",
+   "predicate": "uses_component",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1213",
+   "value": null,
+   "statement": "6T40变速器的压力开关使用O形密封圈。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p111:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 通用6T40"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0023",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1217",
+   "predicate": "has_common_fault",
+   "object_id": null,
+   "value": "维修09G阀体过程中最常遇到的问题出在电磁阀上；早期款09G中电磁阀往往最先失效，只要阀体里程数不算大，换掉电磁阀通常就能排除大多数故障。",
+   "statement": "维修09G阀体过程中最常遇到的问题出在电磁阀上；早期款09G中电磁阀往往最先失效，只要阀体里程数不算大，换掉电磁阀通常就能排除大多数故障。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 大众09G"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0024",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1216",
+   "predicate": "has_property",
+   "object_id": null,
+   "value": "与爱信5档AW55-50SN系列相比，09G变速器对电磁阀的依赖程度更高，这是其电磁阀容易先出问题的主要原因。",
+   "statement": "与爱信5档AW55-50SN系列相比，09G变速器对电磁阀的依赖程度更高，这是其电磁阀容易先出问题的主要原因。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "与",
+    "爱",
+    "信",
+    "A",
+    "W",
+    "5",
+    "5",
+    "-",
+    "5",
+    "0",
+    "S",
+    "N",
+    "系",
+    "列",
+    "对",
+    "比",
+    "适用对象: 大众09G"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0025",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1218",
+   "predicate": "has_failure_mode",
+   "object_id": null,
+   "value": "早期09G使用的大壳线性电磁阀在工作温度下容易出现性能下降；其根源在于电枢的支撑铜套在污染物与高温的共同作用下容易卡滞或运动不顺畅，从而拖慢电磁阀对油压的调节速度。",
+   "statement": "早期09G使用的大壳线性电磁阀在工作温度下容易出现性能下降；其根源在于电枢的支撑铜套在污染物与高温的共同作用下容易卡滞或运动不顺畅，从而拖慢电磁阀对油压的调节速度。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "工",
+    "作",
+    "温",
+    "度",
+    "下",
+    "适用对象: 早期款大众09G"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0026",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1219",
+   "predicate": "has_property",
+   "object_id": null,
+   "value": "新款09G对电磁阀做了重新设计，采用小壳电磁阀，其线性范围更大、使用寿命更长、性能也更稳定。",
+   "statement": "新款09G对电磁阀做了重新设计，采用小壳电磁阀，其线性范围更大、使用寿命更长、性能也更稳定。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 新款大众09G"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0027",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1221",
+   "predicate": "has_failure_mode",
+   "object_id": null,
+   "value": "新款09G上反而轮到阀体先发生磨损，进而引起各种换档故障。",
+   "statement": "新款09G上反而轮到阀体先发生磨损，进而引起各种换档故障。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 新款大众09G"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0028",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1221",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "书中要求：对09G阀体开展维修或再制造之前，第一步是逐一检查其各条油路的状态。",
+   "statement": "书中要求：对09G阀体开展维修或再制造之前，第一步是逐一检查其各条油路的状态。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "维",
+    "修",
+    "或",
+    "再",
+    "制",
+    "造",
+    "0",
+    "9",
+    "G",
+    "阀",
+    "体",
+    "适用对象: 大众09G"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0029",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1221",
+   "predicate": "has_effect",
+   "object_id": null,
+   "value": "阀体油路磨损会使更换电磁阀之后涉及额外的调整：不少人换完09G电磁阀后仍然出现各种换档故障；若整车在手边，装上变速器后可在车上对电磁阀做一定调节，有时能排除故障，有时则不能。",
+   "statement": "阀体油路磨损会使更换电磁阀之后涉及额外的调整：不少人换完09G电磁阀后仍然出现各种换档故障；若整车在手边，装上变速器后可在车上对电磁阀做一定调节，有时能排除故障，有时则不能。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "更",
+    "换",
+    "0",
+    "9",
+    "G",
+    "电",
+    "磁",
+    "阀",
+    "之",
+    "后",
+    "仍",
+    "有",
+    "换",
+    "档",
+    "故",
+    "障",
+    "适用对象: 大众09G"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0030",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1226",
+   "predicate": "has_location",
+   "object_id": null,
+   "value": "阀体上",
+   "statement": "09G电磁阀的调节点位于阀体上；油路磨损泄压使阀体性能相对新阀体打折扣，而电磁阀的调节能力有一定限度，适度调节有时可以把性能补偿回来。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 大众09G"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0031",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1216",
+   "predicate": "has_risk",
+   "object_id": null,
+   "value": "靠调节电磁阀补偿油路问题的第一个风险：并非所有油路问题都能靠电磁阀补偿，例如滑阀运动不畅或者泄压量太大的情形就补偿不了。",
+   "statement": "靠调节电磁阀补偿油路问题的第一个风险：并非所有油路问题都能靠电磁阀补偿，例如滑阀运动不畅或者泄压量太大的情形就补偿不了。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "用",
+    "电",
+    "磁",
+    "阀",
+    "调",
+    "节",
+    "补",
+    "偿",
+    "油",
+    "路",
+    "磨",
+    "损",
+    "适用对象: 大众09G"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0032",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1216",
+   "predicate": "has_risk",
+   "object_id": null,
+   "value": "第二个风险：调节电磁阀本身带有风险，有时会越调越差且无法恢复到原来的状态，到了这一步就只能更换整个阀体。",
+   "statement": "第二个风险：调节电磁阀本身带有风险，有时会越调越差且无法恢复到原来的状态，到了这一步就只能更换整个阀体。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "用",
+    "电",
+    "磁",
+    "阀",
+    "调",
+    "节",
+    "补",
+    "偿",
+    "油",
+    "路",
+    "磨",
+    "损",
+    "适用对象: 大众09G"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0033",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1216",
+   "predicate": "has_risk",
+   "object_id": null,
+   "value": "第三个风险：即便电磁阀当时能够补偿，随着磨损继续加剧、超出电磁阀的调节范围之后，仍会有新的问题出现。",
+   "statement": "第三个风险：即便电磁阀当时能够补偿，随着磨损继续加剧、超出电磁阀的调节范围之后，仍会有新的问题出现。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "用",
+    "电",
+    "磁",
+    "阀",
+    "调",
+    "节",
+    "补",
+    "偿",
+    "油",
+    "路",
+    "磨",
+    "损",
+    "适用对象: 大众09G"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0034",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1225",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "阀体再制造工艺的做法是：对阀体油路和电磁阀分别进行检测与再制造，然后组装成阀体总成并做总成测试。",
+   "statement": "阀体再制造工艺的做法是：对阀体油路和电磁阀分别进行检测与再制造，然后组装成阀体总成并做总成测试。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 大众09G"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0035",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1221",
+   "predicate": "uses_method",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1224",
+   "value": null,
+   "statement": "对09G阀体油路进行检测，目前最可行的方法是真空测试法。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "0",
+    "9",
+    "G",
+    "阀",
+    "体",
+    "油",
+    "路",
+    "检",
+    "测",
+    "适用对象: 大众09G"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0036",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1224",
+   "predicate": "has_requirement",
+   "object_id": null,
+   "value": "真空测试法的前提条件是阀体必须经过清洗并吹干；油路中残留的污染物和液体会影响真空测试的结果与准确性。",
+   "statement": "真空测试法的前提条件是阀体必须经过清洗并吹干；油路中残留的污染物和液体会影响真空测试的结果与准确性。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "用",
+    "真",
+    "空",
+    "测",
+    "试",
+    "法",
+    "检",
+    "测",
+    "阀",
+    "体",
+    "油",
+    "路",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0037",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1224",
+   "predicate": "has_requirement",
+   "object_id": null,
+   "value": "书中要求阀体的真空测试台始终保持干燥；该句在印刷页104页末被截断（原文止于「而不是现在时常看」），后半句内容见下一页。",
+   "statement": "书中要求阀体的真空测试台始终保持干燥；该句在印刷页104页末被截断（原文止于「而不是现在时常看」），后半句内容见下一页。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "真",
+    "空",
+    "测",
+    "试",
+    "台",
+    "的",
+    "使",
+    "用",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "页末截断，「而不是现在时常看……」之后的内容在pdf113（下一章范围）"
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0129",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1201",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1204",
+   "predicate": "has_part",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0009"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0130",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1201",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1205",
+   "predicate": "has_part",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0010"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0131",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1201",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1206",
+   "predicate": "has_part",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0011"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0132",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1215",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1213",
+   "predicate": "uses_component",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0022"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0133",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1221",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1224",
+   "predicate": "uses_method",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06b:0035"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p107:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 107,
+   "printed_page_label": "99",
+   "section_id": "c06b",
+   "asset_id": "",
+   "locator": "MD page:107 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持6L45～6L90压力开关电路测量的正常读数3.5～6.2Ω、铅笔橡皮头压下后读数变无穷大，以及通过电路测试后进入薄膜与密封圈更换工序",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p107:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 107,
+   "printed_page_label": "99",
+   "section_id": "c06b",
+   "asset_id": "",
+   "locator": "MD page:107 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持拆卸密封圈和薄膜的步骤1～3：一字旋具拆密封圈、钩子拆薄膜片、拆塑料活塞并用约30psi压缩气清洁开关孔后装回活塞",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p107:e3",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 107,
+   "printed_page_label": "99",
+   "section_id": "c06b",
+   "asset_id": "",
+   "locator": "MD page:107 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持组装压力开关步骤1：新薄膜片弯成U形放入开关孔底部、边缘卡进孔底小凹槽（对应图6-18至图6-20）",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p108:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 108,
+   "printed_page_label": "100",
+   "section_id": "c06b",
+   "asset_id": "",
+   "locator": "MD page:108 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持组装步骤2和3：压片安装工具的脚跟对孔上方、脚尖插入孔内凹槽，再轻压并旋转360°使薄膜片各边缘进入凹槽下方",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p109:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 109,
+   "printed_page_label": "101",
+   "section_id": "c06b",
+   "asset_id": "",
+   "locator": "MD page:109 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持组装步骤4～6：薄膜片居中覆盖整个孔截面且无缝隙、活塞装入密封圈安装工具、润滑后的新密封圈装入工具且边缘完全贴合",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p110:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 110,
+   "printed_page_label": "102",
+   "section_id": "c06b",
+   "asset_id": "",
+   "locator": "MD page:110 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持组装步骤7～9：柱塞把密封圈压到工具底部、整套装配工具插入压力开关孔、保持工具不动压下活塞且密封圈就位后工具自行脱出",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p111:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 111,
+   "printed_page_label": "103",
+   "section_id": "c06b",
+   "asset_id": "",
+   "locator": "MD page:111 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持组装步骤10密封圈平整度检查（图6-36正确、图6-37不正确），以及6T40用O形密封圈故修复时不需要上述专用安装工具",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 112,
+   "printed_page_label": "104",
+   "section_id": "c06b",
+   "asset_id": "",
+   "locator": "MD page:112 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持第七章引言：09G维修中电磁阀问题最常见、09G比AW55-50SN更依赖电磁阀、早期大壳线性电磁阀高温性能下降原因、新款小壳电磁阀特点、新款阀体先磨损及先查油路的要求",
+   "reader_model": "kimi-executor"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p112:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 112,
+   "printed_page_label": "104",
+   "section_id": "c06b",
+   "asset_id": "",
+   "locator": "MD page:112 + PDF 文本层（reader 无图像输入）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "支持油路磨损后电磁阀补偿调节的机理与三个风险、阀体再制造工艺（分测分修再总成测试）、真空测试法为最可行手段及其清洗吹干前提；页末句截断",
+   "reader_model": "kimi-executor"
+  }
+ ],
+ "open_questions": [
+  "pdf112（印刷页104）页末句子在「而不是现在时常看」处截断，真空测试台应保持干燥的后半句理由在pdf113，超出本章页范围，留待下一章。",
+  "图6-14至图6-37仅登记图题，reader无图像输入，图面细节（测量点位置、工具形态、正确/错误状态的画面差异）均未抽取。",
+  "本章步骤6）所用活塞（图6-26）与拆卸步骤取出的塑料活塞是否同一零件，正文未明说，按同一压力开关的活塞处理。",
+  "c06a遗留疑问（6T70压下后电阻0Ω疑为原书笔误）在本章无新证据，仍挂起。"
+ ]
+}

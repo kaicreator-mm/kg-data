@@ -98,17 +98,63 @@ pilot_scope:
   - '52'
   - '57'
 - chapter_id: c03cases02
-  label: 第三章（续）案例 11 喷油器过脏收尾、后续电气/燃油系统案例与 MAP 传感器案例（中断抢救：前 83 条 claim 完整，第 84 条起待续）
+  label: 第三章（续）案例 11 喷油器过脏收尾、后续电气/燃油系统案例与 MAP 传感器案例、实例 1 发动机不能起动（碰撞后，脉冲板裂痕，P0335/P0365）+
+    实例 2 不着车（1 缸失火，喷油器导线搭铁短路，步骤 8 截断）
   pdf_pages_range:
   - 62
   - 67
   printed_pages:
   - '58'
   - '63'
+- chapter_id: c03cases03
+  label: 第三章（续）实例 2 不着车收尾（喷油器导线搭铁短路、ECM/PCM 更换匹配）+ 第三节 怠速不良：案例 1-5（EGR 卡滞、火花塞间隙、IAC
+    插接器锈蚀、HO2S 加热器与插头松动）+ 第四节 发动机容易熄火案例 1（前 3 步截断）
+  pdf_pages_range:
+  - 68
+  - 73
+  printed_pages:
+  - '64'
+  - '69'
+- chapter_id: c03cases04
+  label: 第三章（续）发动机容易熄火案例 1 收尾（节气门体更换匹配）+ 案例 2-7（逐渐熄火、电控真空开关、G101 搭铁、A/F 传感器、EGR 卡滞、P2A00）+
+    第五节 MAF/IAT 案例 1（前 2 步截断）
+  pdf_pages_range:
+  - 74
+  - 79
+  printed_pages:
+  - '70'
+  - '75'
+- chapter_id: c03cases05
+  label: 第三章 第五节（续）MAF/IAT 案例 1 收尾 + 案例 2-7（动力不足、CKP/发电机干扰、燃油滤清器、地板垫过厚、三元催化堵塞、TP 传感器）+
+    第六节 燃油喷射系统故障的诊断与实例（混合气过稀/过浓，案例 8 热车转速受限截断）
+  pdf_pages_range:
+  - 80
+  - 85
+  printed_pages:
+  - '76'
+  - '81'
+- chapter_id: c03cases06
+  label: 第三章 第六节（续）案例 8 收尾（油底壳凹陷变形、VTEC 影响）+ 踏板重 + 七、冷却液温度过高（开锅、气缸垫、温度过高、冷却液温度高）+
+    八、发动机其他故障（抖动、转速不稳定、冷车异响、P2238、附件异响）+ 6. 发动机支脚损坏故障（仅标题截断）
+  pdf_pages_range:
+  - 86
+  - 91
+  printed_pages:
+  - '82'
+  - '87'
+- chapter_id: c03cases07
+  label: 第三章（续）发动机支脚案例收尾 + 自动变速器油位/1档离合器辅助轴进油口/弹簧A凸缘C密封圈E 案例 + 表3-2 症状原因配对 + 实例6（2007款雅阁2.4L
+    K24A4 行驶中偶尔抖动，pdf 97 末截断）
+  pdf_pages_range:
+  - 92
+  - 97
+  printed_pages:
+  - '88'
+  - '93'
 page_offset_printed_minus_pdfindex: 4
 historical_artifacts: filename contains z-library mirror marker; rights UNKNOWN, local
   processing only
-graph_revision: 9
+graph_revision: 13
 review_status: GENERATED_REVIEW_PENDING
 markdown_layer: null
 rights_gate:
@@ -117,6 +163,6 @@ rights_gate:
   flagged: 0
   max_run: 24
   corpus_source: pdf text-layer dump
-  applied_rewrites: 34
+  applied_rewrites: 60
   skipped_rewrites: 0
   note: null
