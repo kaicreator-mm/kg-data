@@ -1,10 +1,10 @@
-# QA report — book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv (revision 3)
+# QA report — book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv (revision 4)
 
-- Scope: c03s2t4, c03s1, c03s4; whole-book status BOOK_IN_PROGRESS (partial, not complete).
-- Pages: 30/404 processed (blocked/pending 374 honestly PENDING in ledger).
+- Scope: c03s2t4, c03s1, c03s4, c03s5e; whole-book status BOOK_IN_PROGRESS (partial, not complete).
+- Pages: 34/404 processed (blocked/pending 370 honestly PENDING in ledger).
 - Assets: 28/28 INTERPRETED_SCOPED.
-- Claims: 433 total = 431 book-direct + 2 model-inference; all EXTRACTED_UNCHECKED (no self-promotion).
-- Evidence records: 162; every direct claim carries matching-kind evidence registered in page ledger.
+- Claims: 448 total = 446 book-direct + 2 model-inference; all EXTRACTED_UNCHECKED (no self-promotion).
+- Evidence records: 167; every direct claim carries matching-kind evidence registered in page ledger.
 - Open questions (unknowns carried, not fabricated): see chapter bundles / graph claims.
 - External API upload: NONE (local processing only). Rights: UNKNOWN, recorded not assumed.
 
@@ -594,6 +594,43 @@
 - edge book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0039 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0178 (cross-chapter id dedup)
 - edge book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0040 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0179 (cross-chapter id dedup)
 - edge book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0041 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0180 (cross-chapter id dedup)
+- entity book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k01 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0401 (cross-chapter id dedup, chapter serial 4)
+- entity book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k02 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0402 (cross-chapter id dedup, chapter serial 4)
+- entity book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k03 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0403 (cross-chapter id dedup, chapter serial 4)
+- entity book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k04 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0404 (cross-chapter id dedup, chapter serial 4)
+- entity book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k05 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0405 (cross-chapter id dedup, chapter serial 4)
+- entity book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k06 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0406 (cross-chapter id dedup, chapter serial 4)
+- entity book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k07 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0407 (cross-chapter id dedup, chapter serial 4)
+- entity book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k08 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0408 (cross-chapter id dedup, chapter serial 4)
+- entity book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k09 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0409 (cross-chapter id dedup, chapter serial 4)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0001: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0001: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0002: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0002: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0003: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0003: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0004: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0005: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0005: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0006: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0006: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0007: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0007: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0008: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0008: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0009: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0009: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0010: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0010: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0011: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0012: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0013: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0014: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0015: string applicability moved to conditions (not a vehicle tuple)
+- edge book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0001 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0181 (cross-chapter id dedup)
+- edge book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0002 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0182 (cross-chapter id dedup)
+- edge book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0003 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0183 (cross-chapter id dedup)
+- edge book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0004 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0184 (cross-chapter id dedup)
 - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0060:e01: kind 'TEXT' -> source_kind BOOK_BODY_DIRECT (field-name drift)
 - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0060:e02: kind 'TEXT' -> source_kind BOOK_BODY_DIRECT (field-name drift)
 - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0060:e03: kind 'TEXT' -> source_kind BOOK_BODY_DIRECT (field-name drift)
@@ -827,8 +864,9 @@
 
 ## Residual risks / unfinished
 - Remaining pages are PENDING (not silently skipped); completion requires full-page accounting per SKILL section 5.
-- 课题五在 pdf 79 末句「猛地将加速踏板踩到 2/3」处截断，续于 pdf 80
+- 课题五在 pdf 79 末句的截断已由 c03s5e 自 pdf 80 续抽；模块三（pdf 54-83）至此完整处理：pdf 81-82「回顾与总结」25 条为要点复述、pdf 82-83 为无答案的练习，均只登记未抽成知识
+- pdf 81 锁止力矩不足原因 3）原文「壳后平面端面圆跳动不小于 0.20mm」，按字面照录
 - pdf 76 电控分离链末环书中称「锁止阀」，未明确是否即前文的「锁止继动阀」（claim unknowns 已注明）
 - 图3-20 页面本身无文字标注（仅液流箭头），只写成 figure 描述断言
-- 模块三 pdf 80 起、其余各模块 PENDING
-- RIGHTS GATE PASS: no published text field shares >= 25 identical characters with the book text (952 fields checked against pdf text-layer dump).
+- 模块四自 pdf 84 起、其余各模块 PENDING
+- RIGHTS GATE PASS: no published text field shares >= 25 identical characters with the book text (987 fields checked against pdf text-layer dump).

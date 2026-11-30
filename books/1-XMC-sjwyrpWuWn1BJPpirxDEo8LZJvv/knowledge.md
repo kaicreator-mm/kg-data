@@ -872,3 +872,33 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p79:e4.  
 - **has_check_method**: 判断办法：先把车预热，在车速 80～90km/h 时轻轻踩一下制动（只需让踏板离开制动灯开关一点；这个制动开关同时也是让变矩器脱开锁止的信号开关）。锁止一旦解除，发动机负荷变小，转速应当略有上升；如果踩下后转速毫无变化，就说明变矩器并没有处于锁止状态。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p79:e4.  
+- **has_test**: 接上页的测试方法：踩下制动踏板后，若发动机转速急剧上升，说明变矩器没有进入锁止工况；转速上升缓慢，则说明已经进入锁止工况。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1.  
+- **has_component**: 液控自动变速器里，变矩器的锁止主要靠离心式速控阀给出的速控油压、启动锁止信号阀、由 2-3 档换档阀提供的高速档离合器或制动器工作油压（即主油压），以及启动锁止继动阀来实现。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1.  
+- **has_component**: 电控自动变速器里，变矩器的锁止主要由锁止电磁阀和锁止继动阀负责。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1.  
+- **may_cause**: 书中列出变矩器不能进入锁止工况的 11 条原因：锁止信号阀卡滞在不工作的一侧；离心式速控阀卡滞；控制阀体上、下阀体之间的速控油压滤网堵塞；2-3 档换档滑阀卡滞在不工作的一侧；锁止继动阀卡滞在不工作的一侧；锁止电磁阀失效；发动机冷却液温度传感器信号过低；自动变速器油液温度传感器信号过低或过高；自动变速器电脑损坏；节气门位置传感器输出电压过高或中断磨损；节气门拉索过紧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1.  
+- **has_design_characteristic**: 液控变速器里变矩器的锁止由锁止信号阀和锁止继动阀共同控制：锁止信号阀的下端作用着速控油压，速控油压就是它的工作油压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1.  
+- **has_process**: 上下阀体间的速控油压滤网堵塞，或者离心式速控阀卡滞，都会让速控油压过低：锁止信号阀在弹簧作用下停在上方，通往锁止继动阀下端的高速档离合器或制动器主油压被切断，锁止继动阀受上方弹簧作用停在下方。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1.  
+- **has_state**: 这时变矩器锁止活塞后侧的油腔与来自变速器输入轴的进油道相通，锁止离合器处于分离状态；锁止信号阀若卡滞，即使速控油压够了它也不移动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1.  
+- **has_process**: 2-3 档换档阀卡滞在不工作的一侧、变速器升不到 3 档时，即便锁止信号阀移到了工作的一侧，高速档的工作油压也到不了锁止继动阀的下边。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1.  
+- **has_process**: 锁止继动阀卡滞在下边时，即使它下方已有来自高速档油路的主油压，也向上移动不了。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1.  
+- **applies_when**: 此外，锁止电磁阀的失效保护程序退出、发动机冷却液温度过低、自动变速器油温过低以及油温过高时，也都不会进入锁止工况。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1.  
+- **has_symptom**: 锁止力矩不足时，锁止工况下锁止活塞与变矩器壳体之间会出现滑动摩擦和高频振动。滑动摩擦的后果是：进入锁止后大约 20min，发动机散热器就会开锅；高频振动的后果是变矩器在锁止工况下一直发出“嗡嗡”的异响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1.  
+- **may_cause**: 原因一：锁止电磁阀密封不良——书中说大部分变矩器锁止力矩不足都是它造成的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1.  
+- **may_cause**: 原因二：变矩器内油液过脏，使锁止离合器摩擦接触不良。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1.  
+- **may_cause**: 原因三：变矩器的壳后平面端面圆跳动不小于 0.20mm（原文如此），锁止离合器摩擦环接触不良。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p81:e1.  
+- **may_cause**: 原因四：油面高度过低，造成工作油压过低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p81:e1.  

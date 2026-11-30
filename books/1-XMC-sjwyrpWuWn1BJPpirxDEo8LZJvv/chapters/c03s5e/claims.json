@@ -1,0 +1,438 @@
+{
+ "book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+ "chapter_id": "c03s5e",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0401",
+   "label": "变矩器不能进入锁止工况",
+   "kind": "Symptom",
+   "applicability": ""
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0402",
+   "label": "液控自动变速器的变矩器锁止控制",
+   "kind": "Method",
+   "applicability": "液控自动变速器"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0403",
+   "label": "电控自动变速器的变矩器锁止控制",
+   "kind": "Method",
+   "applicability": "电控自动变速器"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0405",
+   "label": "液力变矩器锁止力矩不足",
+   "kind": "Symptom",
+   "applicability": ""
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0406",
+   "label": "锁止电磁阀密封不良",
+   "kind": "Fault",
+   "applicability": ""
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0407",
+   "label": "变矩器内油液过脏",
+   "kind": "Fault",
+   "applicability": ""
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0408",
+   "label": "变矩器壳后平面端面圆跳动",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0409",
+   "label": "油面高度过低",
+   "kind": "Fault",
+   "applicability": ""
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0001",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0401",
+   "predicate": "has_test",
+   "object_id": null,
+   "value": "接上页的测试方法：踩下制动踏板后，若发动机转速急剧上升，说明变矩器没有进入锁止工况；转速上升缓慢，则说明已经进入锁止工况。",
+   "statement": "接上页的测试方法：踩下制动踏板后，若发动机转速急剧上升，说明变矩器没有进入锁止工况；转速上升缓慢，则说明已经进入锁止工况。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0002",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0402",
+   "predicate": "has_component",
+   "object_id": null,
+   "value": "液控自动变速器里，变矩器的锁止主要靠离心式速控阀给出的速控油压、启动锁止信号阀、由 2-3 档换档阀提供的高速档离合器或制动器工作油压（即主油压），以及启动锁止继动阀来实现。",
+   "statement": "液控自动变速器里，变矩器的锁止主要靠离心式速控阀给出的速控油压、启动锁止信号阀、由 2-3 档换档阀提供的高速档离合器或制动器工作油压（即主油压），以及启动锁止继动阀来实现。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 液控自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0003",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0403",
+   "predicate": "has_component",
+   "object_id": null,
+   "value": "电控自动变速器里，变矩器的锁止主要由锁止电磁阀和锁止继动阀负责。",
+   "statement": "电控自动变速器里，变矩器的锁止主要由锁止电磁阀和锁止继动阀负责。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 电控自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0004",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0401",
+   "predicate": "may_cause",
+   "object_id": null,
+   "value": "11 条原因",
+   "statement": "书中列出变矩器不能进入锁止工况的 11 条原因：锁止信号阀卡滞在不工作的一侧；离心式速控阀卡滞；控制阀体上、下阀体之间的速控油压滤网堵塞；2-3 档换档滑阀卡滞在不工作的一侧；锁止继动阀卡滞在不工作的一侧；锁止电磁阀失效；发动机冷却液温度传感器信号过低；自动变速器油液温度传感器信号过低或过高；自动变速器电脑损坏；节气门位置传感器输出电压过高或中断磨损；节气门拉索过紧。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0005",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0402",
+   "predicate": "has_design_characteristic",
+   "object_id": null,
+   "value": "液控变速器里变矩器的锁止由锁止信号阀和锁止继动阀共同控制：锁止信号阀的下端作用着速控油压，速控油压就是它的工作油压。",
+   "statement": "液控变速器里变矩器的锁止由锁止信号阀和锁止继动阀共同控制：锁止信号阀的下端作用着速控油压，速控油压就是它的工作油压。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 液控自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0006",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0402",
+   "predicate": "has_process",
+   "object_id": null,
+   "value": "上下阀体间的速控油压滤网堵塞，或者离心式速控阀卡滞，都会让速控油压过低：锁止信号阀在弹簧作用下停在上方，通往锁止继动阀下端的高速档离合器或制动器主油压被切断，锁止继动阀受上方弹簧作用停在下方。",
+   "statement": "上下阀体间的速控油压滤网堵塞，或者离心式速控阀卡滞，都会让速控油压过低：锁止信号阀在弹簧作用下停在上方，通往锁止继动阀下端的高速档离合器或制动器主油压被切断，锁止继动阀受上方弹簧作用停在下方。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 液控自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0007",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0402",
+   "predicate": "has_state",
+   "object_id": null,
+   "value": "这时变矩器锁止活塞后侧的油腔与来自变速器输入轴的进油道相通，锁止离合器处于分离状态；锁止信号阀若卡滞，即使速控油压够了它也不移动。",
+   "statement": "这时变矩器锁止活塞后侧的油腔与来自变速器输入轴的进油道相通，锁止离合器处于分离状态；锁止信号阀若卡滞，即使速控油压够了它也不移动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 液控自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0008",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0402",
+   "predicate": "has_process",
+   "object_id": null,
+   "value": "2-3 档换档阀卡滞在不工作的一侧、变速器升不到 3 档时，即便锁止信号阀移到了工作的一侧，高速档的工作油压也到不了锁止继动阀的下边。",
+   "statement": "2-3 档换档阀卡滞在不工作的一侧、变速器升不到 3 档时，即便锁止信号阀移到了工作的一侧，高速档的工作油压也到不了锁止继动阀的下边。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 液控自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0009",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0402",
+   "predicate": "has_process",
+   "object_id": null,
+   "value": "锁止继动阀卡滞在下边时，即使它下方已有来自高速档油路的主油压，也向上移动不了。",
+   "statement": "锁止继动阀卡滞在下边时，即使它下方已有来自高速档油路的主油压，也向上移动不了。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 液控自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0010",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0401",
+   "predicate": "applies_when",
+   "object_id": null,
+   "value": "此外，锁止电磁阀的失效保护程序退出、发动机冷却液温度过低、自动变速器油温过低以及油温过高时，也都不会进入锁止工况。",
+   "statement": "此外，锁止电磁阀的失效保护程序退出、发动机冷却液温度过低、自动变速器油温过低以及油温过高时，也都不会进入锁止工况。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0011",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0405",
+   "predicate": "has_symptom",
+   "object_id": null,
+   "value": "进入锁止后约 20min 散热器沸腾",
+   "statement": "锁止力矩不足时，锁止工况下锁止活塞与变矩器壳体之间会出现滑动摩擦和高频振动。滑动摩擦的后果是：进入锁止后大约 20min，发动机散热器就会开锅；高频振动的后果是变矩器在锁止工况下一直发出“嗡嗡”的异响。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0012",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0405",
+   "predicate": "may_cause",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0406",
+   "value": null,
+   "statement": "原因一：锁止电磁阀密封不良——书中说大部分变矩器锁止力矩不足都是它造成的。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0013",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0405",
+   "predicate": "may_cause",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0407",
+   "value": null,
+   "statement": "原因二：变矩器内油液过脏，使锁止离合器摩擦接触不良。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0014",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0405",
+   "predicate": "may_cause",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0408",
+   "value": "不小于 0.20mm",
+   "statement": "原因三：变矩器的壳后平面端面圆跳动不小于 0.20mm（原文如此），锁止离合器摩擦环接触不良。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p81:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "原文写作「不小于 0.20mm」，按字面照录"
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0015",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0405",
+   "predicate": "may_cause",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0409",
+   "value": null,
+   "statement": "原因四：油面高度过低，造成工作油压过低。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p81:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0181",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0405",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0406",
+   "predicate": "may_cause",
+   "claim_id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0012"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0182",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0405",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0407",
+   "predicate": "may_cause",
+   "claim_id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0013"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0183",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0405",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0408",
+   "predicate": "may_cause",
+   "claim_id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0014"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0184",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0405",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0409",
+   "predicate": "may_cause",
+   "claim_id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s5e:0015"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p80:e1",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 80,
+   "printed_page_label": "72",
+   "section_id": "c03s5e",
+   "asset_id": "",
+   "locator": "MD page:80 + page image p0080_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：锁止测试结果的判断、液控与电控的锁止控制要素、不能进入锁止工况的 11 条原因及液控油路分析、锁止力矩不足的现象与原因 1）2）",
+   "reader_model": "main-session (GLM-5.4)"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p81:e1",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 81,
+   "printed_page_label": "73",
+   "section_id": "c03s5e",
+   "asset_id": "",
+   "locator": "MD page:81 + page image p0081_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页首两行：锁止力矩不足的原因 3）4）",
+   "reader_model": "main-session (GLM-5.4)"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p81:e2",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 81,
+   "printed_page_label": "73",
+   "section_id": "c03s5e",
+   "asset_id": "",
+   "locator": "MD page:81 + page image p0081_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页「回顾与总结」第 1-24 条（模块三要点复述，仅登记未抽成知识）",
+   "reader_model": "main-session (GLM-5.4)"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p82:e1",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 82,
+   "printed_page_label": "74",
+   "section_id": "c03s5e",
+   "asset_id": "",
+   "locator": "MD page:82 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：回顾与总结第 25 条，「思考与练习」填空题与选择题起始（仅登记）",
+   "reader_model": "main-session (GLM-5.4)"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p83:e1",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 83,
+   "printed_page_label": "75",
+   "section_id": "c03s5e",
+   "asset_id": "",
+   "locator": "MD page:83 + page image p0083_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：简答题第 4-10 题（仅登记）",
+   "reader_model": "main-session (GLM-5.4)"
+  }
+ ],
+ "open_questions": [
+  "「回顾与总结」25 条是模块三要点的复述，按教材体例只登记未抽；若某条事实只出现在复述里而未出现在前面课文中，本图不会有对应 claim",
+  "pdf 82-83 为思考与练习（填空、选择、简答），无答案，未抽成知识"
+ ]
+}
