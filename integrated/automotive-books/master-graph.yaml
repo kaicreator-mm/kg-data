@@ -19,8 +19,8 @@ source_books:
   revision: 3
   review_status: GENERATED_REVIEW_PENDING
 - book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
-  book_graph_sha256: ced1374b12750d9de53fb48e4dd154694495b0c040812e9d8e3c7c1269e38b43
-  revision: 8
+  book_graph_sha256: f9f6c722d74157a476a11ec8b726d39fae7e4ded625009153e37f7c0f2b94399
+  revision: 9
   review_status: GENERATED_REVIEW_PENDING
 - book_id: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL
   book_graph_sha256: be5884c555f91a6b1494348ef305c051e4726d4a7a2f731cf07b02f465c8cc43
@@ -31,16 +31,16 @@ source_books:
   revision: 1
   review_status: GENERATED_REVIEW_PENDING
 - book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
-  book_graph_sha256: 68f89750a7da96afd498277b5cb5555589d5558e47f140438ec828f7feafbce4
-  revision: 7
+  book_graph_sha256: 23edfc5e5d81286f665765669b121c59c45fc1412ab5008556d524290f9765f3
+  revision: 8
   review_status: GENERATED_REVIEW_PENDING
 - book_id: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz
   book_graph_sha256: 09c5484c39fb5854870de49158f43577bc36c6fb924fbcb34ff5c8df26e9143b
   revision: 2
   review_status: GENERATED_REVIEW_PENDING
 - book_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v
-  book_graph_sha256: 83262c044e4ee8a2bc6f2c68a961ac595ea8f4f9bf3fe469dfb180eeff5f2918
-  revision: 10
+  book_graph_sha256: ddd7889184fd5af3200fcd72c0cbfc744eb981aed1b7f53bab001ad199f29b02
+  revision: 11
   review_status: GENERATED_REVIEW_PENDING
 - book_id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1
   book_graph_sha256: 5432651f2c18591ab723802b60eaed8e4e2f81f503f4e556bf7023c50380b6fb
@@ -5898,6 +5898,94 @@ entities:
   label: 点火线圈
   kind: component
   applicability: 点火系统
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0901
+  label: 万向节
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0902
+  label: 刚性万向节
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0903
+  label: 挠性万向节
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0904
+  label: 十字轴式刚性万向节
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0905
+  label: 十字轴
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0906
+  label: 万向节叉
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0907
+  label: 滚针轴承
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0908
+  label: 双十字轴万向节
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0909
+  label: 等速万向节
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0910
+  label: 球笼式等速万向节
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0911
+  label: 传动轴
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0912
+  label: 中间支承
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0913
+  label: 驱动桥
+  kind: System
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0914
+  label: 主减速器
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0915
+  label: 差速器
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0916
+  label: 半轴
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0917
+  label: 驱动桥壳
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0918
+  label: 非断开式驱动桥
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0919
+  label: 断开式驱动桥
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0920
+  label: 单级主减速器
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0921
+  label: 东风EQ1090E型汽车主减速器
+  kind: Component
+  applicability: 东风EQ1090E型汽车
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0922
+  label: 单个万向节的不等速性
+  kind: Concept
+  applicability: ''
 - id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k10
   label: 传感器（发动机/点火控制用，含各种开关）
   kind: sensor_class
@@ -7559,6 +7647,198 @@ entities:
     make: Honda
     model: 本田车系
     engine: null
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0901
+  label: 案例：雅阁蓄电池亏电起动难故障
+  kind: Document
+  applicability: 2006年款广州本田雅阁2.4L轿车
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0902
+  label: 案例：蓄电池电缆接触不良故障
+  kind: Document
+  applicability: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0903
+  label: 案例：起动机内部故障
+  kind: Document
+  applicability: 2007年款广州本田雅阁2.4L轿车
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0904
+  label: 案例：起动机异响
+  kind: Document
+  applicability: 2008年款广州本田雅阁2.0L轿车
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0905
+  label: 案例：充电指示灯点亮
+  kind: Document
+  applicability: 2008年款广州本田雅阁2.0L轿车
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0906
+  label: 案例：电压调节器故障检修
+  kind: Document
+  applicability: 2007年款广州本田雅阁2.4L轿车
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0907
+  label: 案例：点火线圈接触不良引起发动机灯亮
+  kind: Document
+  applicability: 2008年款广州本田雅阁2.0L轿车
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0908
+  label: 案例：ECM/PCM电源电路电压不符合规定值
+  kind: Document
+  applicability: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0909
+  label: 案例：燃油泵调压阀故障
+  kind: Document
+  applicability: 2007年款广州本田雅阁2.4L轿车
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0910
+  label: 案例：搭铁不良导致行驶时突然熄火
+  kind: Document
+  applicability: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0911
+  label: 案例：喷油器过脏故障
+  kind: Document
+  applicability: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0912
+  label: 蓄电池
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0913
+  label: 交流发电机
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0914
+  label: 试灯
+  kind: Tool
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0915
+  label: 22号熔丝（发动机舱熔丝/继电器盒）
+  kind: Fuse
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0916
+  label: 20号熔丝
+  kind: Fuse
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0917
+  label: 17号熔丝
+  kind: Fuse
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0918
+  label: 前排乘客侧电动座椅滑动电动机开关
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0919
+  label: 起动机
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0920
+  label: 万用表
+  kind: Tool
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0921
+  label: 起动机断电继电器
+  kind: Relay
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0922
+  label: 蓄电池负极与发动机机体搭铁连接
+  kind: GroundPoint
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0923
+  label: 起动机电刷
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0924
+  label: 换向器
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0925
+  label: 超速离合器总成
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0926
+  label: HDS诊断仪
+  kind: Tool
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0927
+  label: 发电机电压调节器
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0928
+  label: ECM/PCM
+  kind: ECU
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0929
+  label: ECM/PCM电源稳压二极管
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0930
+  label: 点火线圈
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0931
+  label: 故障码P0351（1号气缸点火线圈电路故障）
+  kind: FaultCode
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0932
+  label: 故障码P0563（ECM/PCM电源电路电压故障）
+  kind: FaultCode
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0933
+  label: PGM-FI主继电器1
+  kind: Relay
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0934
+  label: 燃油压力表
+  kind: Tool
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0935
+  label: 燃油压力调节器
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0936
+  label: 喷油器
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0937
+  label: 搭铁线端G101
+  kind: GroundPoint
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0938
+  label: 火花塞
+  kind: Component
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0939
+  label: 后加装设备（防盗器、音响、倒车雷达、导航）导致漏电
+  kind: Concept
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0940
+  label: 交流发电机不发电导致蓄电池亏电
+  kind: Concept
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0941
+  label: 原车电气元器件（音响、座椅加热器等）故障导致漏电
+  kind: Concept
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0942
+  label: 点火线圈控制线断路
+  kind: Concept
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0943
+  label: 搭铁线断路或短路
+  kind: Concept
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0944
+  label: 电源线断路
+  kind: Concept
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0945
+  label: 点火线圈搭铁线断路
+  kind: Concept
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0946
+  label: ECM/PCM内部电路故障
+  kind: Concept
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0947
+  label: 点火开关电路故障
+  kind: Concept
+  applicability: ''
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0948
+  label: 发动机起动困难的分类与诊断流程
+  kind: Concept
+  applicability: ''
 - id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k10
   label: 机油泵（压力机油来源）
   kind: component
@@ -10426,6 +10706,98 @@ entities:
 - id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k11
   label: 锁止调压阀
   kind: component
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  label: 压力开关
+  kind: Component
+  applicability: 通用6档自动变速器
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1102
+  label: 变速器电控单元
+  kind: ECU
+  applicability: ''
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1103
+  label: 离合器调压阀
+  kind: Component
+  applicability: ''
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1104
+  label: 输入速度传感器
+  kind: Sensor
+  applicability: ''
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1105
+  label: 压力开关薄膜
+  kind: Component
+  applicability: ''
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1106
+  label: 6T40变速器
+  kind: System
+  applicability: 通用6T40
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1107
+  label: 6T70变速器
+  kind: System
+  applicability: 通用6T70
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1108
+  label: 6T75变速器
+  kind: System
+  applicability: 通用6T75
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1109
+  label: 6L45～6L90系列变速器
+  kind: System
+  applicability: 通用6L45～6L90
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1110
+  label: 6T40压力开关修复包（索奈克斯144510-09K）
+  kind: Tool
+  applicability: 6T40
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1111
+  label: 压力开关专用安装工具（工具包124740-TL30）
+  kind: Tool
+  applicability: 6T70、6L45系列
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1112
+  label: 故障码P0752
+  kind: FaultCode
+  applicability: ''
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1113
+  label: 故障码P0872
+  kind: FaultCode
+  applicability: ''
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1114
+  label: 故障码P0877
+  kind: FaultCode
+  applicability: ''
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1115
+  label: 故障码P0989
+  kind: FaultCode
+  applicability: ''
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1116
+  label: TCC锁止离合器
+  kind: Component
+  applicability: ''
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1117
+  label: 离合器脉冲学习
+  kind: Method
+  applicability: 新款（第二代）通用6档变速器
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1118
+  label: 压力开关测试台
+  kind: Tool
+  applicability: ''
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1119
+  label: 阀体密封隔板
+  kind: Component
+  applicability: ''
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1120
+  label: 不可能的档位/错误传动比类故障码
+  kind: Symptom
+  applicability: ''
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1121
+  label: 电磁阀调压阀
+  kind: Component
+  applicability: 6T40阀体
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1122
+  label: 离合器增压阀
+  kind: Component
+  applicability: 6T40阀体
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1123
+  label: 欧姆表
+  kind: Tool
+  applicability: ''
 - id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k12
   label: 调压弹簧
   kind: component
@@ -63508,6 +63880,780 @@ claims:
   - '适用对象: '
   counterexamples: ''
   unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0001
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0901
+  predicate: has_subtype
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0902
+  value: null
+  statement: 按扭转方向上是否具有明显弹性，万向节可分为刚性与挠性两类；刚性万向节依靠零件间的铰链式连接来传递动力。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0002
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0901
+  predicate: has_subtype
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0903
+  value: null
+  statement: 挠性万向节的传力组件采用夹布橡胶盘、橡胶块或橡胶环等弹性组件，因而能保证相交两轴之间不发生机械干涉。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0003
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0902
+  predicate: classified_as
+  object_id: null
+  value: 不等速型（十字轴式）、准等速型（双联式、三销轴式等）、等速型（球笼式、球叉式等）
+  statement: 刚性万向节按运动特性包括三类：不等速型（如十字轴式）、准等速型（如双联式、三销轴式）和等速型（如球笼式、球叉式）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0004
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0903
+  predicate: applicable_to
+  object_id: null
+  value: 两轴夹角3°～5°且有微量轴向位移的传动场合
+  statement: 由于弹性组件的变形量有限，挠性万向节一般只用于两轴夹角较小（3°～5°）且存在微量轴向位移的传动场合。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 弹
+  - 性
+  - 组
+  - 件
+  - 变
+  - 形
+  - 量
+  - 有
+  - 限
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0005
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0903
+  predicate: has_application
+  object_id: null
+  value: 挠性万向节的典型用法是装在固定于车架的两个部件（发动机与变速器之间，或变速器与分动器之间）之间，使装配时不必严格对正轴线，并可削弱工作中车架变形对传动的不利影响。
+  statement: 挠性万向节的典型用法是装在固定于车架的两个部件（发动机与变速器之间，或变速器与分动器之间）之间，使装配时不必严格对正轴线，并可削弱工作中车架变形对传动的不利影响。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0006
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0904
+  predicate: has_limit
+  object_id: null
+  value: 相邻两轴最大交角15°～20°
+  statement: 十字轴式刚性万向节是汽车传动系中应用最广泛的一种万向节，其允许相邻两轴的最大交角为15°～20°。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0007
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0904
+  predicate: has_part
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0905
+  value: null
+  statement: 十字轴式刚性万向节的典型结构包括一根十字轴、两个万向节叉以及四套滚针轴承等机件。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0008
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0904
+  predicate: has_part
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0906
+  value: null
+  statement: 万向节叉用四个螺栓与前传动轴后端的凸缘盘相连接；为防止滚针轴承在离心力作用下被甩出，万向节叉上以螺钉固定轴承盖，并用锁紧垫锁紧防松。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0009
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0904
+  predicate: has_part
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0907
+  value: null
+  statement: 两个万向节叉上的两对孔各经一套滚针轴承（由滚针和套筒组成）与十字轴的两对轴颈相铰接，因此主动轴转动时从动轴既能随之转动，又能绕十字轴中心向任意方向摆动。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0010
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0905
+  predicate: has_feature
+  object_id: null
+  value: 十字轴制成中空并开有通向轴颈的润滑油道；轴颈上套有装在金属座圈内的毛毡油封，以防润滑油外流或灰尘侵入轴承；安全阀用于防止油压过高而损坏密封。
+  statement: 十字轴制成中空并开有通向轴颈的润滑油道；轴颈上套有装在金属座圈内的毛毡油封，以防润滑油外流或灰尘侵入轴承；安全阀用于防止油压过高而损坏密封。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0011
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0904
+  predicate: has_property
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0922
+  value: null
+  statement: 刚性万向节结构简单、传动效率较高，所以应用广泛；其不足在于：单个万向节在两轴之间存在夹角时，输入轴与输出轴的角速度并不相等，即单个万向节具有不等速性。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 单
+  - 个
+  - 万
+  - 向
+  - 节
+  - 、
+  - 两
+  - 轴
+  - 有
+  - 夹
+  - 角
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0012
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0904
+  predicate: has_formula
+  object_id: null
+  value: v_A = ω1·r = ω2·r·cosα，得 ω1 = ω2·cosα
+  statement: 当主动叉处于垂直位置、十字轴平面与主动轴垂直时（图8-65a），十字轴上A点的瞬时圆周速度满足 v_A = ω1·r = ω2·r·cosα，由此得 ω1 = ω2·cosα，此时 ω1<ω2，即从动轴转速高于主动轴转速。（ω1、ω2 分别为主动叉与从动叉的角速度，r 为十字轴旋转半径，α 为两轴夹角）
+  source_kind: BOOK_FORMULA_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 主
+  - 动
+  - 叉
+  - 在
+  - 垂
+  - 直
+  - 位
+  - 置
+  - 、
+  - 十
+  - 字
+  - 轴
+  - 平
+  - 面
+  - 与
+  - 主
+  - 动
+  - 轴
+  - 垂
+  - 直
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 文字层中角速度符号 ω 被抽取为 ∞、下标拆行，已按上下文还原为 ω1、ω2，未改动任何数值
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0013
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0904
+  predicate: has_formula
+  object_id: null
+  value: v_B = ω1·r·cosα = ω2·r，得 ω2 = ω1·cosα
+  statement: 当主动叉转到水平位置、十字轴平面与从动轴垂直时（图8-65b），十字轴上B点的瞬时圆周速度满足 v_B = ω1·r·cosα = ω2·r，由此得 ω2 = ω1·cosα，此时 ω1>ω2，即从动轴转速低于主动轴转速。（符号含义同前式）
+  source_kind: BOOK_FORMULA_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p187:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 主
+  - 动
+  - 叉
+  - 在
+  - 水
+  - 平
+  - 位
+  - 置
+  - 、
+  - 十
+  - 字
+  - 轴
+  - 平
+  - 面
+  - 与
+  - 从
+  - 动
+  - 轴
+  - 垂
+  - 直
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 文字层中角速度符号 ω 被抽取为 ∞、下标拆行，已按上下文还原为 ω1、ω2，未改动任何数值
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0014
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0922
+  predicate: has_characteristic
+  object_id: null
+  value: 主动叉自0°起匀速转动时，从动叉的角速度先由快变慢，主动叉转过90°之后又由慢变快；即主动叉每转过半圈，从动叉角速度就完成一个变化周期。
+  statement: 主动叉自0°起匀速转动时，从动叉的角速度先由快变慢，主动叉转过90°之后又由慢变快；即主动叉每转过半圈，从动叉角速度就完成一个变化周期。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p187:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 主
+  - 动
+  - 叉
+  - 匀
+  - 速
+  - 转
+  - 动
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0015
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0922
+  predicate: has_characteristic
+  object_id: null
+  value: 主动叉每转过90°，从动叉也转过相同角度；主动叉转角 ψ1 从0°转到90°期间，从动叉转角 ψ2 相对超前（ψ2>ψ1），两角差在 ψ1=45° 时达到最大；ψ1 从90°转到180°期间 ψ2 滞后（ψ2<ψ1），角差在 ψ1=135° 时达到最大；后半圈与前半圈规律相同（变化曲线见图8-66）。
+  statement: 主动叉每转过90°，从动叉也转过相同角度；主动叉转角 ψ1 从0°转到90°期间，从动叉转角 ψ2 相对超前（ψ2>ψ1），两角差在 ψ1=45° 时达到最大；ψ1 从90°转到180°期间 ψ2 滞后（ψ2<ψ1），角差在 ψ1=135° 时达到最大；后半圈与前半圈规律相同（变化曲线见图8-66）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p187:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0016
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0908
+  predicate: has_application
+  object_id: null
+  value: 汽车上的万向传动装置常采用双十字轴万向节来实现等速传动，但其布置必须满足两个条件（见图8-67）。
+  statement: 汽车上的万向传动装置常采用双十字轴万向节来实现等速传动，但其布置必须满足两个条件（见图8-67）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p187:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0017
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0908
+  predicate: requires
+  object_id: null
+  value: α1 = α2
+  statement: 双十字轴万向节实现等速传动的条件之一：第一万向节两轴间的夹角 α1 与第二万向节两轴间的夹角 α2 必须相等，即 α1 = α2。
+  source_kind: BOOK_FORMULA_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p188:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 双
+  - 十
+  - 字
+  - 轴
+  - 万
+  - 向
+  - 节
+  - 等
+  - 速
+  - 传
+  - 动
+  - 布
+  - 置
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0018
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0908
+  predicate: requires
+  object_id: null
+  value: 双十字轴万向节实现等速传动的条件之二：传动轴两端的两个万向节叉——即第一万向节的从动叉与第二万向节的主动叉——必须处在同一平面内。
+  statement: 双十字轴万向节实现等速传动的条件之二：传动轴两端的两个万向节叉——即第一万向节的从动叉与第二万向节的主动叉——必须处在同一平面内。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p188:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 双
+  - 十
+  - 字
+  - 轴
+  - 万
+  - 向
+  - 节
+  - 等
+  - 速
+  - 传
+  - 动
+  - 布
+  - 置
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0019
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0909
+  predicate: has_principle
+  object_id: null
+  value: 等速万向节的基本原理是：从结构上保证万向节在工作时其传力点始终落在两轴交角的平分面上。
+  statement: 等速万向节的基本原理是：从结构上保证万向节在工作时其传力点始终落在两轴交角的平分面上。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p188:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0020
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0909
+  predicate: has_principle
+  object_id: null
+  value: 原理示例（图8-68）：一对大小相同的锥齿轮传动中，接触点P位于两齿轮轴线交角α的平分面上，P到两轴的垂直距离都等于r，因此P点处两齿轮的圆周速度相等、旋转角速度也相同；若万向节的传力点始终处于两轴夹角的平分面上，该万向节即为等速万向节。
+  statement: 原理示例（图8-68）：一对大小相同的锥齿轮传动中，接触点P位于两齿轮轴线交角α的平分面上，P到两轴的垂直距离都等于r，因此P点处两齿轮的圆周速度相等、旋转角速度也相同；若万向节的传力点始终处于两轴夹角的平分面上，该万向节即为等速万向节。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p188:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0021
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0909
+  predicate: has_subtype
+  object_id: null
+  value: 球笼式、球叉式、组合式
+  statement: 汽车上应用较广泛的等速万向节有球笼式、球叉式以及组合式等。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p188:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0022
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0910
+  predicate: has_structure
+  object_id: null
+  value: 球笼式等速万向节（图8-69）主要由钢球、星形套、球形壳和保持架（球笼）组成；星形套以其内花键与主动轴连接，各传力钢球分别置于星形套与球形壳形成的六条凹槽内，并由保持架保持在同一平面内；动力由主动轴输入，经钢球和球形壳输出。
+  statement: 球笼式等速万向节（图8-69）主要由钢球、星形套、球形壳和保持架（球笼）组成；星形套以其内花键与主动轴连接，各传力钢球分别置于星形套与球形壳形成的六条凹槽内，并由保持架保持在同一平面内；动力由主动轴输入，经钢球和球形壳输出。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p188:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0023
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0910
+  predicate: has_principle
+  object_id: null
+  value: 球笼式万向节的等速原理（图8-70）：外滚道中心A与内滚道中心B分居万向节中心O的两侧且到O的距离相等，钢球中心C到A、B两点的距离也相等；保持架的内、外球面以及内环外球面、外环内球面均以O为球心，两轴交角变化时保持架可沿球面滑动，使六个钢球保持在同一平面内。由OA=OB、CA=CB且CO为公共边，△COA与△COB全等，故∠COA=∠COB，即钢球中心C始终位于两轴交角α的角平分面上，钢球中心到主动轴与从动轴的距离a、b始终相等，主、从动轴因而以相等角速度旋转。
+  statement: 球笼式万向节的等速原理（图8-70）：外滚道中心A与内滚道中心B分居万向节中心O的两侧且到O的距离相等，钢球中心C到A、B两点的距离也相等；保持架的内、外球面以及内环外球面、外环内球面均以O为球心，两轴交角变化时保持架可沿球面滑动，使六个钢球保持在同一平面内。由OA=OB、CA=CB且CO为公共边，△COA与△COB全等，故∠COA=∠COB，即钢球中心C始终位于两轴交角α的角平分面上，钢球中心到主动轴与从动轴的距离a、b始终相等，主、从动轴因而以相等角速度旋转。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0024
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0910
+  predicate: has_limit
+  object_id: null
+  value: 两轴最大夹角42°
+  statement: 球笼式万向节中六个钢球全部参与传力，受力均匀、承载能力强，允许两轴的最大夹角达42°，各种轿车上多采用这种万向节。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 各种轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0025
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0911
+  predicate: has_function
+  object_id: null
+  value: 传动轴的作用是把变速器输出的转矩传递给驱动桥。
+  statement: 传动轴的作用是把变速器输出的转矩传递给驱动桥。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0026
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0911
+  predicate: has_structure
+  object_id: null
+  value: 传动轴普遍采用管式结构，因为用料少、重量轻；但在转向驱动桥、断开式驱动桥或微型汽车上，传动轴常做成实心轴。
+  statement: 传动轴普遍采用管式结构，因为用料少、重量轻；但在转向驱动桥、断开式驱动桥或微型汽车上，传动轴常做成实心轴。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: 转向驱动桥、断开式驱动桥或微型汽车中常用实心轴
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0027
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0911
+  predicate: requires
+  object_id: null
+  value: 动平衡
+  statement: 传动轴高速旋转时会因离心力作用而产生剧烈振动，所以传动轴与万向节装配之后必须满足动平衡要求。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 传
+  - 动
+  - 轴
+  - 与
+  - 万
+  - 向
+  - 节
+  - 装
+  - 配
+  - 后
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0028
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0911
+  predicate: has_feature
+  object_id: null
+  value: 以CA1092型载货汽车传动轴（图8-72）为例：中间传动轴上的平衡片是动平衡用的零件；平衡后，在万向节滑动叉与主传动轴上刻有装配位置标记，以便拆卸后重新装配时保持二者的相对角位置不变。
+  statement: 以CA1092型载货汽车传动轴（图8-72）为例：中间传动轴上的平衡片是动平衡用的零件；平衡后，在万向节滑动叉与主传动轴上刻有装配位置标记，以便拆卸后重新装配时保持二者的相对角位置不变。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: CA1092型载货汽车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0029
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0911
+  predicate: has_structure
+  object_id: null
+  value: 传动轴过长时自振频率较低、容易产生共振，因此通常把传动轴分为两段并加装中间支承；前段称为中间传动轴，后段称为主传动轴。
+  statement: 传动轴过长时自振频率较低、容易产生共振，因此通常把传动轴分为两段并加装中间支承；前段称为中间传动轴，后段称为主传动轴。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 传
+  - 动
+  - 轴
+  - 过
+  - 长
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0030
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0912
+  predicate: has_feature
+  object_id: null
+  value: 传动轴分段时必须加装中间支承；中间支承一般安装在车架横梁上，它应能补偿传动轴在轴向和角度方向的安装误差，以及车辆行驶中因发动机窜动或车架等变形所引起的位移。
+  statement: 传动轴分段时必须加装中间支承；中间支承一般安装在车架横梁上，它应能补偿传动轴在轴向和角度方向的安装误差，以及车辆行驶中因发动机窜动或车架等变形所引起的位移。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 传
+  - 动
+  - 轴
+  - 分
+  - 段
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0031
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0913
+  predicate: has_function
+  object_id: null
+  value: 驱动桥的功用是：把万向传动装置传来的发动机动力降速增矩并改变传动方向之后，分配给左、右驱动轮，同时允许左、右驱动轮以不同转速旋转。
+  statement: 驱动桥的功用是：把万向传动装置传来的发动机动力降速增矩并改变传动方向之后，分配给左、右驱动轮，同时允许左、右驱动轮以不同转速旋转。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p190:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0032
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0913
+  predicate: has_part
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0914
+  value: null
+  statement: 驱动桥通常由主减速器、差速器、半轴和驱动桥壳组成（图8-73）；其中主减速器可降速增矩，并能改变发动机转矩的传递方向，以适应汽车的行驶方向。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p190:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0033
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0913
+  predicate: has_part
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0915
+  value: null
+  statement: 差速器是驱动桥的组成部分，可保证左、右驱动轮以不同的转速旋转。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p190:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0034
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0913
+  predicate: has_part
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0916
+  value: null
+  statement: 半轴是驱动桥的组成部分，其作用是把转矩从差速器传至驱动轮。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p190:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0035
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0913
+  predicate: has_part
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0917
+  value: null
+  statement: 驱动桥壳是驱动桥的组成件：它支承汽车的部分质量，承受驱动轮上的各种力及力矩，并起到保护主减速器、差速器和半轴的作用。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0036
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0913
+  predicate: has_subtype
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0918
+  value: null
+  statement: 按驱动轮与桥壳的连接关系，驱动桥分为非断开式驱动桥与断开式驱动桥两种，非断开式驱动桥是其中一类。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0037
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0913
+  predicate: has_subtype
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0919
+  value: null
+  statement: 按驱动轮与桥壳的连接关系划分的另一类驱动桥是断开式驱动桥。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0038
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0918
+  predicate: has_structure
+  object_id: null
+  value: 非断开式驱动桥的整个车桥经弹性悬架与车架相连，桥壳为刚性整体结构（图8-73），两根半轴和驱动轮在横向平面内没有相对运动；载货汽车多采用这种驱动桥。
+  statement: 非断开式驱动桥的整个车桥经弹性悬架与车架相连，桥壳为刚性整体结构（图8-73），两根半轴和驱动轮在横向平面内没有相对运动；载货汽车多采用这种驱动桥。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 载货汽车多采用'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0039
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0919
+  predicate: has_structure
+  object_id: null
+  value: 一些轿车或越野汽车为改善行驶平顺性或通过性，在其全部或部分驱动轮上采用独立悬架：两侧驱动轮分别经弹性悬架与车架相连，可彼此独立地相对车架或车身上下跳动；此时主减速器固定在车架或车身上，驱动桥壳做成分段并以铰链相连，半轴也分段且各段之间用万向节连接（图8-74）。
+  statement: 一些轿车或越野汽车为改善行驶平顺性或通过性，在其全部或部分驱动轮上采用独立悬架：两侧驱动轮分别经弹性悬架与车架相连，可彼此独立地相对车架或车身上下跳动；此时主减速器固定在车架或车身上，驱动桥壳做成分段并以铰链相连，半轴也分段且各段之间用万向节连接（图8-74）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 全
+  - 部
+  - 或
+  - 部
+  - 分
+  - 驱
+  - 动
+  - 轮
+  - 采
+  - 用
+  - 独
+  - 立
+  - 悬
+  - 架
+  - '适用对象: 采用独立悬架的轿车或越野汽车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0040
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0914
+  predicate: has_function
+  object_id: null
+  value: 主减速器的功用是将输入转矩加以增大并相应降低其转速，同时可根据需要改变转矩的传递方向。
+  statement: 主减速器的功用是将输入转矩加以增大并相应降低其转速，同时可根据需要改变转矩的传递方向。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0041
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0914
+  predicate: has_subtype
+  object_id: null
+  value: 单级式/双级式、单速式/双速式、贯通式/轮边式
+  statement: 主减速器种类很多：有单级式和双级式，有单速式和双速式，还有贯通式和轮边式等。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0042
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0920
+  predicate: has_structure
+  object_id: null
+  value: 单级主减速器仅由一对锥齿轮传动，因而具有结构简单、重量轻、体积小、传动效率高等特点（图8-75）。
+  statement: 单级主减速器仅由一对锥齿轮传动，因而具有结构简单、重量轻、体积小、传动效率高等特点（图8-75）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0043
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0921
+  predicate: has_formula
+  object_id: null
+  value: i0 = 6.33
+  statement: 东风EQ1090E型汽车的主减速器（图8-76）中，主动锥齿轮与从动锥齿轮为一对准双曲面齿轮，其传动比 i0 = 6.33。
+  source_kind: BOOK_FORMULA_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e6
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 东风EQ1090E型汽车'
+  counterexamples: ''
+  unknowns: 文字层中传动比下标0与数值分行，已按上下文还原为 i0 = 6.33，数值未改动
 - id: claim:197fgux-sQ8YPhRkInFu0ojbah88W_plL:u01p15p20:0001
   subject_id: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k0201
   predicate: defined_as
@@ -84530,6 +85676,1236 @@ claims:
   - '适用对象: 2008年款广州本田飞度1.5L'
   counterexamples: ''
   unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0001
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0901
+  predicate: has_symptom
+  object_id: null
+  value: 一辆2006年款广州本田雅阁2.4L轿车行驶约8万km，新装的蓄电池仅用了一个星期就反复亏电，发动机无法正常起动。
+  statement: 一辆2006年款广州本田雅阁2.4L轿车行驶约8万km，新装的蓄电池仅用了一个星期就反复亏电，发动机无法正常起动。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p56:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 行
+  - 驶
+  - 里
+  - 程
+  - 约
+  - '8'
+  - 万
+  - k
+  - m
+  - '适用对象: 2006年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0002
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0901
+  predicate: has_note
+  object_id: null
+  value: 书中分析该车蓄电池亏电主要有三类原因：车辆后加装的防盗器、音响、倒车雷达及导航等设备引起漏电；交流发电机不发电；原车音响、座椅加热器等电气元器件故障引起漏电。
+  statement: 书中分析该车蓄电池亏电主要有三类原因：车辆后加装的防盗器、音响、倒车雷达及导航等设备引起漏电；交流发电机不发电；原车音响、座椅加热器等电气元器件故障引起漏电。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p56:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0003
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0901
+  predicate: may_indicate
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0939
+  value: null
+  statement: 书中列出蓄电池亏电的可能原因之一：车辆后加装设备（如防盗器、音响、倒车雷达及导航设备）导致漏电。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p56:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0004
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0901
+  predicate: may_indicate
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0940
+  value: null
+  statement: 书中列出蓄电池亏电的可能原因之一：交流发电机不发电。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p56:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0005
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0901
+  predicate: may_indicate
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0941
+  value: null
+  statement: 书中列出蓄电池亏电的可能原因之一：原车某些电气元器件（如音响和座椅加热器）故障导致漏电。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p56:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0006
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0901
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 拆下蓄电池负极线，把试灯串接在负极接线柱与负极线之间；试灯接入时闪几次后熄灭，约5s后重新点亮且不再熄灭，据此确认电路中确实存在漏电。
+  statement: 拆下蓄电池负极线，把试灯串接在负极接线柱与负极线之间；试灯接入时闪几次后熄灭，约5s后重新点亮且不再熄灭，据此确认电路中确实存在漏电。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p56:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 试
+  - 灯
+  - 串
+  - 接
+  - 于
+  - 蓄
+  - 电
+  - 池
+  - 负
+  - 极
+  - 回
+  - 路
+  - '适用对象: 2006年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0007
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0901
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 确认车辆无后加装设备，挂入P位、拔出点火钥匙并关闭所有用电设备后再次串入试灯；试灯点亮后先拔发动机舱熔丝/继电器盒内22号熔丝，试灯立即熄灭，由此判定22号熔丝所辖支路中存在漏电。
+  statement: 确认车辆无后加装设备，挂入P位、拔出点火钥匙并关闭所有用电设备后再次串入试灯；试灯点亮后先拔发动机舱熔丝/继电器盒内22号熔丝，试灯立即熄灭，由此判定22号熔丝所辖支路中存在漏电。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p56:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - P
+  - 位
+  - 、
+  - 拔
+  - 钥
+  - 匙
+  - 、
+  - 关
+  - 闭
+  - 用
+  - 电
+  - 设
+  - 备
+  - '适用对象: 2006年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0008
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0901
+  predicate: has_finding
+  object_id: null
+  value: 查电路图知22号熔丝分出2条支路，其中一条去往交流发电机；实测发电机输出电压正常，该支路故障被排除。
+  statement: 查电路图知22号熔丝分出2条支路，其中一条去往交流发电机；实测发电机输出电压正常，该支路故障被排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p56:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0009
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0901
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 22号熔丝的另一条支路经4号、8号、10号、15号、19号、20号和23号熔丝供电；依次拔下这些熔丝，拔到20号熔丝时试灯立即熄灭，由此确定漏电点在20号熔丝之后的线路中。
+  statement: 22号熔丝的另一条支路经4号、8号、10号、15号、19号、20号和23号熔丝供电；依次拔下这些熔丝，拔到20号熔丝时试灯立即熄灭，由此确定漏电点在20号熔丝之后的线路中。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p56:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0010
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0901
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 20号熔丝经12～17号熔丝为6条支路供电；将20号熔丝装复原位后依次拔下12～17号熔丝，拔到17号熔丝时试灯立即熄灭，由此确定17号熔丝所辖支路漏电。
+  statement: 20号熔丝经12～17号熔丝为6条支路供电；将20号熔丝装复原位后依次拔下12～17号熔丝，拔到17号熔丝时试灯立即熄灭，由此确定17号熔丝所辖支路漏电。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p56:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0011
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0901
+  predicate: has_finding
+  object_id: null
+  value: 查电路图发现17号熔丝为前排乘客侧电动座椅滑动电动机供电；检查发现该座椅前后移动电动机开关的开关盖将开关卡滞在前移位置，把开关盖装回原位后试灯熄灭，反复试验故障未再出现。
+  statement: 查电路图发现17号熔丝为前排乘客侧电动座椅滑动电动机供电；检查发现该座椅前后移动电动机开关的开关盖将开关卡滞在前移位置，把开关盖装回原位后试灯熄灭，反复试验故障未再出现。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0012
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0901
+  predicate: has_outcome
+  object_id: null
+  value: 修复右前座椅电动机前后移动开关后，蓄电池亏电故障彻底排除。
+  statement: 修复右前座椅电动机前后移动开关后，蓄电池亏电故障彻底排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0013
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0902
+  predicate: has_symptom
+  object_id: null
+  value: 一辆2008年款广州本田雅阁2.0L轿车（配置R20A3发动机）早上无法正常起动。
+  statement: 一辆2008年款广州本田雅阁2.0L轿车（配置R20A3发动机）早上无法正常起动。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0014
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0902
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 现场确认起动机能运转但运转无力；用万用表测得蓄电池电压在12.4V以上，说明蓄电池没有故障。
+  statement: 现场确认起动机能运转但运转无力；用万用表测得蓄电池电压在12.4V以上，说明蓄电池没有故障。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0015
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0902
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 用试灯检查起动线路并更换起动机断电继电器后进行起动试车，故障依旧。
+  statement: 用试灯检查起动线路并更换起动机断电继电器后进行起动试车，故障依旧。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0016
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0902
+  predicate: has_finding
+  object_id: null
+  value: 起动几次后发现蓄电池负极连接接头异常过热，说明车身搭铁存在接触不良；进一步检查发现蓄电池负极导线与发动机机体的搭铁连接松动。
+  statement: 起动几次后发现蓄电池负极连接接头异常过热，说明车身搭铁存在接触不良；进一步检查发现蓄电池负极导线与发动机机体的搭铁连接松动。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 多
+  - 次
+  - 起
+  - 动
+  - 后
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0017
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0902
+  predicate: has_outcome
+  object_id: null
+  value: 将松动的搭铁连接重新紧固后，发动机正常起动，故障排除。
+  statement: 将松动的搭铁连接重新紧固后，发动机正常起动，故障排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0018
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0903
+  predicate: has_symptom
+  object_id: null
+  value: 一辆2007年款广州本田雅阁2.4L轿车行驶约9.6万km，出现发动机起动困难。
+  statement: 一辆2007年款广州本田雅阁2.4L轿车行驶约9.6万km，出现发动机起动困难。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 行
+  - 驶
+  - 里
+  - 程
+  - 约
+  - '9'
+  - .
+  - '6'
+  - 万
+  - k
+  - m
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0019
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0903
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 检查蓄电池电压正常；火花塞无潮湿或积炭现象；把燃油压力表接入燃油管路起动发动机，测得油压360kPa，在正常技术范围内。
+  statement: 检查蓄电池电压正常；火花塞无潮湿或积炭现象；把燃油压力表接入燃油管路起动发动机，测得油压360kPa，在正常技术范围内。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0020
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0903
+  predicate: has_finding
+  object_id: null
+  value: 起动时感觉起动机运转无力；考虑到该车已行驶约10万km，怀疑起动机保养不当，拆下起动机单独测试，仍运转无力。
+  statement: 起动时感觉起动机运转无力；考虑到该车已行驶约10万km，怀疑起动机保养不当，拆下起动机单独测试，仍运转无力。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0021
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0903
+  predicate: has_finding
+  object_id: null
+  value: 分解起动机后发现电刷磨损严重，已经达到极限位置。
+  statement: 分解起动机后发现电刷磨损严重，已经达到极限位置。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0022
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0903
+  predicate: has_outcome
+  object_id: null
+  value: 用细砂纸把换向器表面打磨一遍，再装回去，发动机便能正常起动，故障随之排除。
+  statement: 用细砂纸把换向器表面打磨一遍，再装回去，发动机便能正常起动，故障随之排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0023
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0904
+  predicate: has_symptom
+  object_id: null
+  value: 一辆2008年款广州本田雅阁2.0L轿车的起动机出现异常的响声。
+  statement: 一辆2008年款广州本田雅阁2.0L轿车的起动机出现异常的响声。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0024
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0904
+  predicate: has_finding
+  object_id: null
+  value: 起动发动机时，起动瞬间出现咔哒的响声，发动机正常起动后异响消除；根据故障现象确认为起动机齿轮损坏。
+  statement: 起动发动机时，起动瞬间出现咔哒的响声，发动机正常起动后异响消除；根据故障现象确认为起动机齿轮损坏。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0025
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0904
+  predicate: has_finding
+  object_id: null
+  value: 拆下并分解起动机，发现起动机齿轮严重磨损且齿轮上有裂痕；由于齿轮不能单独拆开，需要更换超速离合器总成。
+  statement: 拆下并分解起动机，发现起动机齿轮严重磨损且齿轮上有裂痕；由于齿轮不能单独拆开，需要更换超速离合器总成。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0026
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0904
+  predicate: has_outcome
+  object_id: null
+  value: 装复时给内部轴承添加润滑剂进行保养，之后起动发动机一切正常，故障排除。
+  statement: 装复时给内部轴承添加润滑剂进行保养，之后起动发动机一切正常，故障排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0027
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0905
+  predicate: has_symptom
+  object_id: null
+  value: 一辆2008年款广州本田雅阁2.0L轿车行驶4.9万km后，出现充电指示灯间歇性点亮。
+  statement: 一辆2008年款广州本田雅阁2.0L轿车行驶4.9万km后，出现充电指示灯间歇性点亮。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 行
+  - 驶
+  - 里
+  - 程
+  - '4'
+  - .
+  - '9'
+  - 万
+  - k
+  - m
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0028
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0905
+  predicate: has_finding
+  object_id: null
+  value: 起动发动机并将转速升至2000r/min，接通前照灯后用万用表测交流发电机端电压，电压在12.5～14.5V之间变化，低于13.9～15.1V的标准值，说明发电机发电量稍微偏低。
+  statement: 起动发动机并将转速升至2000r/min，接通前照灯后用万用表测交流发电机端电压，电压在12.5～14.5V之间变化，低于13.9～15.1V的标准值，说明发电机发电量稍微偏低。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 转
+  - 速
+  - '2'
+  - '0'
+  - '0'
+  - '0'
+  - r
+  - /
+  - m
+  - i
+  - n
+  - 、
+  - 前
+  - 照
+  - 灯
+  - 接
+  - 通
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0029
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0905
+  predicate: has_finding
+  object_id: null
+  value: 拆下并分解发电机，内部有较多黑色粉末状异物，电刷严重磨损。
+  statement: 拆下并分解发电机，内部有较多黑色粉末状异物，电刷严重磨损。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0030
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0905
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 更换发电机电刷装复后起动检查，电压恢复正常但指示灯仍间歇点亮，说明充电电路仍有故障；用HDS对仪表控制模块做自诊断测试，进入自诊断模式时充电系统指示灯闪烁正常，说明仪表没有故障。
+  statement: 更换发电机电刷装复后起动检查，电压恢复正常但指示灯仍间歇点亮，说明充电电路仍有故障；用HDS对仪表控制模块做自诊断测试，进入自诊断模式时充电系统指示灯闪烁正常，说明仪表没有故障。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0031
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0905
+  predicate: has_outcome
+  object_id: null
+  value: 查看维修手册并对电路测试均未发现故障，对ECM/PCM进行升级后，故障指示灯恢复正常。
+  statement: 查看维修手册并对电路测试均未发现故障，对ECM/PCM进行升级后，故障指示灯恢复正常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0032
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0906
+  predicate: has_symptom
+  object_id: null
+  value: 一辆2007年款广州本田雅阁2.4L轿车行车中充电指示灯突然亮起；在修配厂被判定为发电机电压调节器损坏并加装了外置式外搭铁电压调节器，试车正常，但行驶不久发动机突然熄火；检查发现给ECM/PCM供电的一个7.5A熔丝烧断，换用仅有的15A熔丝后一开点火开关该熔丝立即烧断，车辆无法起动。
+  statement: 一辆2007年款广州本田雅阁2.4L轿车行车中充电指示灯突然亮起；在修配厂被判定为发电机电压调节器损坏并加装了外置式外搭铁电压调节器，试车正常，但行驶不久发动机突然熄火；检查发现给ECM/PCM供电的一个7.5A熔丝烧断，换用仅有的15A熔丝后一开点火开关该熔丝立即烧断，车辆无法起动。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 外
+  - 修
+  - 加
+  - 装
+  - 外
+  - 置
+  - 式
+  - 外
+  - 搭
+  - 铁
+  - 电
+  - 压
+  - 调
+  - 节
+  - 器
+  - 后
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0033
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0906
+  predicate: has_finding
+  object_id: null
+  value: 检查确认发电机电压调节器已被烧坏：其安装位置距发动机排气管太近，散热困难加上排气管高温，导致内部磁场晶体管击穿短路，磁场失控使发电机输出电压异常升高。
+  statement: 检查确认发电机电压调节器已被烧坏：其安装位置距发动机排气管太近，散热困难加上排气管高温，导致内部磁场晶体管击穿短路，磁场失控使发电机输出电压异常升高。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0034
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0906
+  predicate: has_finding
+  object_id: null
+  value: 拆解ECM/PCM检测，发现其电源稳压二极管已被击穿短路。
+  statement: 拆解ECM/PCM检测，发现其电源稳压二极管已被击穿短路。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0035
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0906
+  predicate: has_outcome
+  object_id: null
+  value: 对电压调节器修理后，更换被击穿的电源稳压二极管，装复电脑并重新更换7.5A熔丝，试车一切正常。
+  statement: 对电压调节器修理后，更换被击穿的电源稳压二极管，装复电脑并重新更换7.5A熔丝，试车一切正常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0036
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0907
+  predicate: has_symptom
+  object_id: null
+  value: 一辆2008年款广州本田雅阁2.0L轿车仅行驶4500km就出现发动机故障指示灯点亮、加速性能不良；熄火后再次起动车辆恢复正常，行驶一段时间后故障指示灯再次点亮。
+  statement: 一辆2008年款广州本田雅阁2.0L轿车仅行驶4500km就出现发动机故障指示灯点亮、加速性能不良；熄火后再次起动车辆恢复正常，行驶一段时间后故障指示灯再次点亮。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 行
+  - 驶
+  - 里
+  - 程
+  - '4'
+  - '5'
+  - '0'
+  - '0'
+  - k
+  - m
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0037
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0907
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 使用HDS读取故障码，得P0351：1号气缸点火线圈电路故障。
+  statement: 使用HDS读取故障码，得P0351：1号气缸点火线圈电路故障。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0038
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0907
+  predicate: may_indicate
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0942
+  value: null
+  statement: 书中分析产生P0351的可能原因之一：点火线圈控制线断路。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0039
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0907
+  predicate: may_indicate
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0943
+  value: null
+  statement: 书中分析产生P0351的可能原因之一：搭铁线断路或短路。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0040
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0907
+  predicate: may_indicate
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0944
+  value: null
+  statement: 书中分析产生P0351的可能原因之一：电源线断路。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0041
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0907
+  predicate: may_indicate
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0945
+  value: null
+  statement: 书中分析产生P0351的可能原因之一：点火线圈搭铁线断路。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0042
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0907
+  predicate: may_indicate
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0946
+  value: null
+  statement: 书中分析产生P0351的可能原因之一：ECM/PCM内部电路故障。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0043
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0907
+  predicate: may_indicate
+  object_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0947
+  value: null
+  statement: 书中分析产生P0351的可能原因之一：点火开关电路故障。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0044
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0907
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 对书中列出的6项可能原因分别检查，各项均正常；根据以往经验更换1缸点火线圈及火花塞并试车，故障指示灯未点亮。
+  statement: 对书中列出的6项可能原因分别检查，各项均正常；根据以往经验更换1缸点火线圈及火花塞并试车，故障指示灯未点亮。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0045
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0907
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 交车次日故障复发；查看2008年款雅阁维修手册按其步骤排查，先记录定格数据及车载快摄数据再用HDS清除故障码；复查无任何DTC，说明是间歇性故障、此时系统正常，应检查点火线圈和ECM/PCM是否连接不良或端子松动。
+  statement: 交车次日故障复发；查看2008年款雅阁维修手册按其步骤排查，先记录定格数据及车载快摄数据再用HDS清除故障码；复查无任何DTC，说明是间歇性故障、此时系统正常，应检查点火线圈和ECM/PCM是否连接不良或端子松动。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 故
+  - 障
+  - 复
+  - 发
+  - 后
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0046
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0907
+  predicate: has_finding
+  object_id: null
+  value: 起动发动机通过数据列表观察各缸失火情况，1缸全部失火数达29次，明显多于其他气缸且运行中不断失火；将1缸点火线圈插头稍用力拉一下，1缸立即连续失火，用力按紧插头失火消失，由此判断是该插头连接不良造成1缸失火；当1缸失火次数超过规定次数后故障指示灯点亮、1缸停止工作，所以灯亮后车辆加速无力。
+  statement: 起动发动机通过数据列表观察各缸失火情况，1缸全部失火数达29次，明显多于其他气缸且运行中不断失火；将1缸点火线圈插头稍用力拉一下，1缸立即连续失火，用力按紧插头失火消失，由此判断是该插头连接不良造成1缸失火；当1缸失火次数超过规定次数后故障指示灯点亮、1缸停止工作，所以灯亮后车辆加速无力。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 发
+  - 动
+  - 机
+  - 运
+  - 行
+  - 中
+  - 通
+  - 过
+  - H
+  - D
+  - S
+  - 数
+  - 据
+  - 列
+  - 表
+  - 观
+  - 察
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0047
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0907
+  predicate: has_outcome
+  object_id: null
+  value: 将1缸点火线圈插头的每个插脚都拔出，重新钳紧后装回；起动车辆再次轻拉该插头，通过HDS未再发现异常失火，故障排除。
+  statement: 将1缸点火线圈插头的每个插脚都拔出，重新钳紧后装回；起动车辆再次轻拉该插头，通过HDS未再发现异常失火，故障排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0048
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0907
+  predicate: has_note
+  object_id: null
+  value: 维修小结①：对于带有故障码的车辆，应当按照维修手册的步骤进行故障排查。
+  statement: 维修小结①：对于带有故障码的车辆，应当按照维修手册的步骤进行故障排查。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0049
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0907
+  predicate: has_note
+  object_id: null
+  value: 维修小结②：维修完成后应在与故障码产生时相似的行驶条件下试车，以确认故障已排除；定格数据记录了故障码产生时车辆的行驶状态，因此保存定格数据非常重要。
+  statement: 维修小结②：维修完成后应在与故障码产生时相似的行驶条件下试车，以确认故障已排除；定格数据记录了故障码产生时车辆的行驶状态，因此保存定格数据非常重要。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0050
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0907
+  predicate: has_note
+  object_id: null
+  value: 维修小结③：HDS数据列表中包含失火参数的信息，掌握失火判定方法非常重要。
+  statement: 维修小结③：HDS数据列表中包含失火参数的信息，掌握失火判定方法非常重要。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0051
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0908
+  predicate: has_symptom
+  object_id: null
+  value: 一辆2008年款广州本田雅阁2.0L轿车（配置R20A3发动机）出现MIL（故障指示灯）异常亮起。
+  statement: 一辆2008年款广州本田雅阁2.0L轿车（配置R20A3发动机）出现MIL（故障指示灯）异常亮起。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0052
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0908
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 用HDS读取发动机故障码，显示DTC P0563：ECM/PCM电源电路电压故障；用HDS清除DTC后重新检查仍出现P0563，说明系统确实存在故障。
+  statement: 用HDS读取发动机故障码，显示DTC P0563：ECM/PCM电源电路电压故障；用HDS清除DTC后重新检查仍出现P0563，说明系统确实存在故障。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0053
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0908
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 查看ECM/PCM电路图，对ECM/PCM供电端子A6及PGM-FI主继电器1进行检查：将蓄电池正极接至继电器4号端子、负极接3号端子时，用万用表测得1号与2号端子之间导通；但断开正极线后1号与2号端子之间仍然导通，说明PGM-FI主继电器1工作不正常。
+  statement: 查看ECM/PCM电路图，对ECM/PCM供电端子A6及PGM-FI主继电器1进行检查：将蓄电池正极接至继电器4号端子、负极接3号端子时，用万用表测得1号与2号端子之间导通；但断开正极线后1号与2号端子之间仍然导通，说明PGM-FI主继电器1工作不正常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 继
+  - 电
+  - 器
+  - '4'
+  - 号
+  - 端
+  - 子
+  - 接
+  - 正
+  - 极
+  - 、
+  - '3'
+  - 号
+  - 端
+  - 子
+  - 接
+  - 负
+  - 极
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0054
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0908
+  predicate: has_finding
+  object_id: null
+  value: 打开该PGM-FI主继电器1，发现其内部有烧结现象。
+  statement: 打开该PGM-FI主继电器1，发现其内部有烧结现象。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0055
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0908
+  predicate: has_outcome
+  object_id: null
+  value: 重新更换PGM-FI主继电器1并清除故障码后，指示灯恢复正常。
+  statement: 重新更换PGM-FI主继电器1并清除故障码后，指示灯恢复正常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008年款广州本田雅阁2.0L轿车（R20A3发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0056
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0909
+  predicate: has_symptom
+  object_id: null
+  value: 一辆2007年款广州本田雅阁2.4L轿车，车主反映怠速过高；在4S店做了发动机免拆清洗后怠速恢复正常，但要转动2～3次点火开关才能正常起动。
+  statement: 一辆2007年款广州本田雅阁2.4L轿车，车主反映怠速过高；在4S店做了发动机免拆清洗后怠速恢复正常，但要转动2～3次点火开关才能正常起动。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 发
+  - 动
+  - 机
+  - 免
+  - 拆
+  - 清
+  - 洗
+  - 后
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0057
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0909
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 拆下火花塞检查技术状况未发现异常；连接燃油压力表，打开点火开关起动车辆并把发动机转速提高到3500r/min，此时油压为360kPa，说明工作油压正常。
+  statement: 拆下火花塞检查技术状况未发现异常；连接燃油压力表，打开点火开关起动车辆并把发动机转速提高到3500r/min，此时油压为360kPa，说明工作油压正常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 转
+  - 速
+  - '3'
+  - '5'
+  - '0'
+  - '0'
+  - r
+  - /
+  - m
+  - i
+  - n
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0058
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0909
+  predicate: has_finding
+  object_id: null
+  value: 关闭点火开关后发现燃油保持压力下降，2min内燃油压力降到250kPa，说明燃油泄压严重；根据维修经验判断一般为燃油压力调节器损坏，建议车主进行油路保养。
+  statement: 关闭点火开关后发现燃油保持压力下降，2min内燃油压力降到250kPa，说明燃油泄压严重；根据维修经验判断一般为燃油压力调节器损坏，建议车主进行油路保养。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 关
+  - 闭
+  - 点
+  - 火
+  - 开
+  - 关
+  - 后
+  - '2'
+  - m
+  - i
+  - n
+  - 内
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0059
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0909
+  predicate: has_outcome
+  object_id: null
+  value: 拆下电动燃油泵总成，更换汽油油泵滤网、汽油滤清器和油压调节阀后装回试车，首次起动发动机即能马上起动；路试加速性能良好，故障彻底排除。
+  statement: 拆下电动燃油泵总成，更换汽油油泵滤网、汽油滤清器和油压调节阀后装回试车，首次起动发动机即能马上起动；路试加速性能良好，故障彻底排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0060
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0910
+  predicate: has_symptom
+  object_id: null
+  value: 一辆2007年款广州本田雅阁2.4L轿车（配置K24A4发动机，行驶里程11.2万km）在行驶过程中突然熄火，且熄火后起动困难。
+  statement: 一辆2007年款广州本田雅阁2.4L轿车（配置K24A4发动机，行驶里程11.2万km）在行驶过程中突然熄火，且熄火后起动困难。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 行
+  - 驶
+  - 里
+  - 程
+  - '1'
+  - '1'
+  - .
+  - '2'
+  - 万
+  - k
+  - m
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0061
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0910
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 拆检火花塞无异常；检查高压火发现时有时无，说明点火系统工作异常；起动发动机用燃油压力表测得工作油压约310kPa，为正常状态；拆下节气门体未发现积炭；关闭点火开关断开喷油器插头，测得喷油器工作电压与点火系统一样呈间歇性工作。
+  statement: 拆检火花塞无异常；检查高压火发现时有时无，说明点火系统工作异常；起动发动机用燃油压力表测得工作油压约310kPa，为正常状态；拆下节气门体未发现积炭；关闭点火开关断开喷油器插头，测得喷油器工作电压与点火系统一样呈间歇性工作。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0062
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0910
+  predicate: has_finding
+  object_id: null
+  value: 查找电路图，根据故障共同点同时出现在点火系统和油路上的情况并结合维修经验检查，发现搭铁线端G101未安装到位。
+  statement: 查找电路图，根据故障共同点同时出现在点火系统和油路上的情况并结合维修经验检查，发现搭铁线端G101未安装到位。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0063
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0910
+  predicate: has_outcome
+  object_id: null
+  value: 重新安装搭铁线后，发动机起动正常，故障排除。
+  statement: 重新安装搭铁线后，发动机起动正常，故障排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0064
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0910
+  predicate: has_note
+  object_id: null
+  value: 书中把起动困难的故障分为几类来处理：查故障时既离不开维修资料，也要靠平时积累的诊断经验。
+  statement: 书中把起动困难的故障分为几类来处理：查故障时既离不开维修资料，也要靠平时积累的诊断经验。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0065
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0911
+  predicate: has_symptom
+  object_id: null
+  value: 一辆2007年款广州本田雅阁2.4L轿车（配置K24A4发动机）行驶8.5万km后，发动机动力性越来越差、急加速无力，并且冷车时起动困难、怠速发抖。
+  statement: 一辆2007年款广州本田雅阁2.4L轿车（配置K24A4发动机）行驶8.5万km后，发动机动力性越来越差、急加速无力，并且冷车时起动困难、怠速发抖。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 行
+  - 驶
+  - 里
+  - 程
+  - '8'
+  - .
+  - '5'
+  - 万
+  - k
+  - m
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0066
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0911
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 用HDS读取发动机故障码无任何显示；把燃油压力表接入管路，起动发动机时燃油压力为340kPa，在规定技术标准内；发动机运转时用手指触摸各喷油器均有振动感，说明喷油器工作正常；拆检火花塞为原厂铂金火花塞，间隙1.0mm，符合标准。
+  statement: 用HDS读取发动机故障码无任何显示；把燃油压力表接入管路，起动发动机时燃油压力为340kPa，在规定技术标准内；发动机运转时用手指触摸各喷油器均有振动感，说明喷油器工作正常；拆检火花塞为原厂铂金火花塞，间隙1.0mm，符合标准。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0067
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0911
+  predicate: has_finding
+  object_id: null
+  value: 征求车主同意后对发动机进行油电路清洗，拆下喷油器时发现其中2个喷油器旁边附有胶状物质，说明喷油器存在堵塞故障。
+  statement: 征求车主同意后对发动机进行油电路清洗，拆下喷油器时发现其中2个喷油器旁边附有胶状物质，说明喷油器存在堵塞故障。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0068
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0911
+  predicate: has_diagnosis_step
+  object_id: null
+  value: 用超声波清洗机把 4 个喷油器洗净后，喷油量和雾化都已恢复正常；随后清洗并装复节气门体，再用 HDS 完成发动机怠速匹配。（本案例在本页末尾截断，后续内容在下一页）
+  statement: 用超声波清洗机把 4 个喷油器洗净后，喷油量和雾化都已恢复正常；随后清洗并装复节气门体，再用 HDS 完成发动机怠速匹配。（本案例在本页末尾截断，后续内容在下一页）
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2007年款广州本田雅阁2.4L轿车（K24A4发动机）'
+  counterexamples: ''
+  unknowns: 案例在pdf第61页末截断，怠速匹配之后的验证与结论见下一页（pdf 62起），未包含在本次页范围内
+- id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0069
+  subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0948
+  predicate: has_note
+  object_id: null
+  value: 书中将发动机起动困难分为曲轴不能转动或转动很慢、曲轴转动正常但不能起动两大类，并分别给出诊断流程（图3-1、图3-2，流程图内部文字本次无法读取）。
+  statement: 书中将发动机起动困难分为曲轴不能转动或转动很慢、曲轴转动正常但不能起动两大类，并分别给出诊断流程（图3-1、图3-2，流程图内部文字本次无法读取）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图3-1、图3-2流程图内部诊断步骤文字因reader无图像输入未读取
 - id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0001
   subject_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0401
   predicate: lists_dtc
@@ -99381,6 +101757,940 @@ claims:
   - '适用对象: 通用6T30/40/45/50/70/75'
   counterexamples: ''
   unknowns: 本页末尾句子（关于离合器作用油压的调节）在页末截断，后续内容在 pdf 101 起，属下一章范围
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0001
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  predicate: has_function
+  object_id: null
+  value: 向变速器电控单元报告目前变速器选择的档位
+  statement: 压力开关的设计功能之一是告诉变速器电控单元目前变速器选择在哪个档位。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 通用6档自动变速器'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0002
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  predicate: has_function
+  object_id: null
+  value: 向电控单元提供离合器换档的正时信息
+  statement: 压力开关的设计功能之二是告诉电控单元关于离合器换档的正时信息。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 通用6档自动变速器'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0003
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  predicate: connected_to
+  object_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1103
+  value: null
+  statement: 每个压力开关都和一个离合器及相应的离合器调压阀相连，输入电控单元的档位信息由各压力开关的通断状态决定。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 通用6档自动变速器'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0004
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1102
+  predicate: monitors
+  object_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  value: null
+  statement: 变速器电控单元通过监视各压力开关的动作并结合输入速度传感器的变化信息，来测量离合器接合与释放的正时性。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 通用6档自动变速器'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0005
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1102
+  predicate: has_function
+  object_id: null
+  value: 根据压力传感器信息跟踪离合器磨损并判断是否需要正时补偿
+  statement: 由于离合器作用油压受调节控制，电控单元依据压力传感器传来的信息监测离合器随时间产生的磨损，并判断是否需要对离合器的正时性进行调整和补偿。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 通用6档自动变速器'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0006
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  predicate: triggers
+  object_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1112
+  value: null
+  statement: 一个压力开关失效时会引发故障码P0752（书中列为可能引发的故障码之一）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 压
+  - 力
+  - 开
+  - 关
+  - 失
+  - 效
+  - 时
+  - '适用对象: 通用6档自动变速器'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0007
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  predicate: triggers
+  object_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1113
+  value: null
+  statement: 一个压力开关失效时会引发故障码P0872（书中列为可能引发的故障码之一）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 压
+  - 力
+  - 开
+  - 关
+  - 失
+  - 效
+  - 时
+  - '适用对象: 通用6档自动变速器'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0008
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  predicate: triggers
+  object_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1114
+  value: null
+  statement: 一个压力开关失效时会引发故障码P0877（书中列为可能引发的故障码之一）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 压
+  - 力
+  - 开
+  - 关
+  - 失
+  - 效
+  - 时
+  - '适用对象: 通用6档自动变速器'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0009
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  predicate: triggers
+  object_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1115
+  value: null
+  statement: 一个压力开关失效时会引发故障码P0989（书中列为可能引发的故障码之一）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 压
+  - 力
+  - 开
+  - 关
+  - 失
+  - 效
+  - 时
+  - '适用对象: 通用6档自动变速器'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0010
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  predicate: failure_symptoms
+  object_id: null
+  value: 压力开关失效的车辆会进入爬行模式
+  statement: 出现上述压力开关故障码的车辆还会进入爬行模式。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 压
+  - 力
+  - 开
+  - 关
+  - 失
+  - 效
+  - 时
+  - '适用对象: 通用6档自动变速器'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0011
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  predicate: has_step
+  object_id: null
+  value: 翻新6T系列变速器时检查电控单元内各压力开关薄膜是否有折皱或破损
+  statement: 翻新6T系列变速器时需要检查变速器电控单元里的各个压力开关，查看其薄膜是否有折皱或者破损。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 翻
+  - 新
+  - '6'
+  - T
+  - 系
+  - 列
+  - 变
+  - 速
+  - 器
+  - 时
+  - '适用对象: 通用6T系列变速器'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0012
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1105
+  predicate: failure_cause
+  object_id: null
+  value: 油压过高或ATF混入杂质颗粒破坏薄膜，使金属活塞和触头暴露于污染物
+  statement: 油压过高，或ATF中混入的杂质与颗粒，会损伤薄膜的密封和保护能力，使其下方的金属活塞与触头直接暴露于污染物之中。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 通用6档自动变速器'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0013
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  predicate: has_structure
+  object_id: null
+  value: 6T40有新旧两种设计，第一代6T70只有一种设计；三种均为常闭型
+  statement: 6T40的压力开关存在新旧两种设计，第一代6T70只有一种压力开关设计；这三种设计都是常闭型的。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 6T40、第一代6T70'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0014
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  predicate: working_principle
+  object_id: null
+  value: 常闭型：无液压时导通；液压压下薄膜使上下触点分离而断电
+  statement: 常闭型压力开关在没有液压作用时允许电流通过；当液压导向压力开关时，薄膜被液压压下并压在活塞和金属片上，使上下触点分离，从而阻隔电流。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 通用6档自动变速器'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0015
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1105
+  predicate: failure_mode
+  object_id: null
+  value: 薄膜或密封圈磨损后杂质进入接触区域，影响电流流通
+  statement: 薄膜或密封圈一旦磨损，污染物便会侵入开关的接触区域，从而妨碍电流正常通过。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 通用6档自动变速器'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0016
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  predicate: has_step
+  object_id: null
+  value: 拆开压力开关，更换O形圈、D形圈、压片和金属垫圈即可修复，无需更换整个电控单元
+  statement: 压力开关损坏时不再需要更换整个电控单元，只要拆开压力开关，更换其中的O形圈、D形圈、压片和金属垫圈即可，通过维修可避免购买昂贵的变速器电控单元。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p102:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 通用6档自动变速器'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0017
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1110
+  predicate: has_value
+  object_id: null
+  value: 索奈克斯零件号144510-09K
+  statement: 书中图6-5所示为6T40压力开关修复包，其索奈克斯零件号为144510-09K。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p102:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 6T40'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0018
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1111
+  predicate: has_value
+  object_id: null
+  value: 6T70和6L45系列更换压力开关零件需专用安装工具124740-TL30，6T40不需要
+  statement: 6T70和6L45系列压力开关因结构不同，更换O形圈等零件时需使用专用安装工具（书中图6-6所示工具包124740-TL30），而6T40系列不需要该工具。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p102:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 更
+  - 换
+  - 压
+  - 力
+  - 开
+  - 关
+  - 内
+  - 部
+  - 零
+  - 件
+  - 时
+  - '适用对象: 6T70、6L45系列'
+  counterexamples: 6T40系列不需要专用安装工具
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0019
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  predicate: supplied_by
+  object_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1103
+  value: null
+  statement: 共有4个离合器调压阀，各自把液压送往对应的一个压力开关，即4个调压阀与4个压力开关一一对应。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p102:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 通用6档自动变速器'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0020
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1103
+  predicate: has_part
+  object_id: null
+  value: 1-2-3-4档、R-1/4-5-6档、2-6档、3-5-R档离合器调压阀
+  statement: 与四个压力开关相连的调压阀为：1-2-3-4档、2-6档、3-5-R档和R-1/4-5-6档离合器调压阀（即每个档位组合各有一个调压阀）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p102:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 通用6档自动变速器'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0021
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1103
+  predicate: has_function
+  object_id: null
+  value: 在电磁阀调制油压作用下调节流向相应离合器的供给油压
+  statement: 离合器调压阀响应电磁阀输出的调制油压并据此动作，调节送往相应离合器的供油压力；换言之，离合器的作用油压由这类调压阀控制。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 通用6档自动变速器'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0022
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1103
+  predicate: working_principle
+  object_id: null
+  value: 调压阀在休息位置时将油压导向压力开关，使其薄膜压下、开关打开，表示该离合器处于释放状态
+  statement: 离合器调压阀的另一作用：当它处于休息位置时，把油压导向相应的压力开关，使开关中的薄膜被压下、开关处于打开位置，这样电控单元就知道该离合器目前处于释放状态。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 离
+  - 合
+  - 器
+  - 调
+  - 压
+  - 阀
+  - 处
+  - 于
+  - 休
+  - 息
+  - 位
+  - 置
+  - 时
+  - '适用对象: 通用6档自动变速器'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0023
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1102
+  predicate: has_method
+  object_id: null
+  value: 按各离合器是否工作（压力开关状态组合）判别当前档位，依据为表6-1
+  statement: 电控单元根据哪些离合器在工作、哪些没在工作来判别变速器目前处于哪个档位；表6-1所列各压力开关在不同档位下的状态正是电控单元判别档位的依据。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 通用6档自动变速器'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0024
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  predicate: has_value
+  object_id: null
+  value: 表6-1中x=离合器调压阀被推动、压力开关受压、处于打开位置
+  statement: 表6-1的表注规定：符号x表示离合器调压阀被推动、压力开关受压并处于打开位置。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 6T40（第一代）、6T70（第一代）'
+  counterexamples: ''
+  unknowns: 该表注表述与正文“调压阀在休息位置时把油压导向压力开关使其打开”存在张力，reader无图像输入未能看图核对
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0025
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  predicate: has_value
+  object_id: null
+  value: P档：6T40为3-5-R；6T70为3-5-R
+  statement: 表6-1中P档时标x（压力开关打开）的列为：6T40（第一代）的3-5-R，6T70（第一代）的3-5-R。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 档
+  - 位
+  - P
+  - '适用对象: 6T40（第一代）、6T70（第一代）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0026
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  predicate: has_value
+  object_id: null
+  value: 表6-1中R档一行的压力开关状态：PDF文字层中该行未见任何x标记。
+  statement: 表6-1中R档一行的压力开关状态：PDF文字层中该行未见任何x标记。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 档
+  - 位
+  - R
+  - '适用对象: 6T40（第一代）、6T70（第一代）'
+  counterexamples: ''
+  unknowns: R档行在文字层无x标记，无法确认原表即空白还是标记以图形方式绘制而丢失；reader无图像输入未能看图核对
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0027
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  predicate: has_value
+  object_id: null
+  value: N档：6T40为3-5-R；6T70为3-5-R
+  statement: 表6-1中N档时标x（压力开关打开）的列为：6T40（第一代）的3-5-R，6T70（第一代）的3-5-R。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 档
+  - 位
+  - N
+  - '适用对象: 6T40（第一代）、6T70（第一代）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0028
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  predicate: has_value
+  object_id: null
+  value: D1发动机制动档：6T40为2-6、3-5-R；6T70为3-5-R、2-6
+  statement: 表6-1中D1发动机制动档时标x的列为：6T40（第一代）的2-6与3-5-R，6T70（第一代）的3-5-R与2-6。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 档
+  - 位
+  - D
+  - '1'
+  - 发
+  - 动
+  - 机
+  - 制
+  - 动
+  - 档
+  - '适用对象: 6T40（第一代）、6T70（第一代）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0029
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  predicate: has_value
+  object_id: null
+  value: D1：6T40为2-6、3-5-R、R-1/4-5-6；6T70为3-5-R、2-6、R-1/4-5-6
+  statement: 表6-1中D1档时标x的列为：6T40（第一代）的2-6、3-5-R、R-1/4-5-6，6T70（第一代）的3-5-R、2-6、R-1/4-5-6。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 档
+  - 位
+  - D
+  - '1'
+  - '适用对象: 6T40（第一代）、6T70（第一代）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0030
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  predicate: has_value
+  object_id: null
+  value: D2：6T40为3-5-R、R-1/4-5-6；6T70为3-5-R、R-1/4-5-6
+  statement: 表6-1中D2档时标x的列为：6T40（第一代）的3-5-R、R-1/4-5-6，6T70（第一代）的3-5-R、R-1/4-5-6。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 档
+  - 位
+  - D
+  - '2'
+  - '适用对象: 6T40（第一代）、6T70（第一代）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0031
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  predicate: has_value
+  object_id: null
+  value: D3：6T40为2-6、R-1/4-5-6；6T70为2-6、R-1/4-5-6
+  statement: 表6-1中D3档时标x的列为：6T40（第一代）的2-6、R-1/4-5-6，6T70（第一代）的2-6、R-1/4-5-6。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 档
+  - 位
+  - D
+  - '3'
+  - '适用对象: 6T40（第一代）、6T70（第一代）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0032
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  predicate: has_value
+  object_id: null
+  value: D4：6T40为2-6、3-5-R；6T70为3-5-R、2-6
+  statement: 表6-1中D4档时标x的列为：6T40（第一代）的2-6、3-5-R，6T70（第一代）的3-5-R、2-6。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 档
+  - 位
+  - D
+  - '4'
+  - '适用对象: 6T40（第一代）、6T70（第一代）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0033
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  predicate: has_value
+  object_id: null
+  value: D5：6T40为1-2-3-4、2-6；6T70为1-2-3-4、2-6
+  statement: 表6-1中D5档时标x的列为：6T40（第一代）的1-2-3-4、2-6，6T70（第一代）的1-2-3-4、2-6。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 档
+  - 位
+  - D
+  - '5'
+  - '适用对象: 6T40（第一代）、6T70（第一代）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0034
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  predicate: has_value
+  object_id: null
+  value: D6：6T40为1-2-3-4、3-5-R；6T70为1-2-3-4、3-5-R
+  statement: 表6-1中D6档时标x的列为：6T40（第一代）的1-2-3-4、3-5-R，6T70（第一代）的1-2-3-4、3-5-R。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 档
+  - 位
+  - D
+  - '6'
+  - '适用对象: 6T40（第一代）、6T70（第一代）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0035
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1106
+  predicate: has_change
+  object_id: null
+  value: 美国市场6T40自2012年、6T70自2013年起设计大改，部分第二代变速器电脑不再带压力开关
+  statement: 以美国市场为例，6T40自2012年、6T70自2013年起变速器设计出现较大改动，部分新款（第二代）变速器电脑已取消压力开关。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 美国市场6T40（2012年起）、6T70（2013年起）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0036
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1102
+  predicate: has_value
+  object_id: null
+  value: 第一代电控单元ID第8位为数字（1、2、3），新款为字母（B、C、D）
+  statement: 快速区别新旧电控单元的方法：老款（第一代）电控单元ID的第8位是数字（1、2、3），新款的第8位是字母（B、C、D）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 通用6档自动变速器'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0037
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1117
+  predicate: working_principle
+  object_id: null
+  value: 约每2000km发脉冲液压接合离合器，检查工作电流并判断是否需要调整接合时点
+  statement: 新款变速器电控单元不再使用压力开关，改用离合器脉冲学习来监测换档正时性与离合器磨损：约每隔2000km由电控单元输出脉冲液压使离合器接合，读取当时的工作电流，据此判断是否需要调整离合器的接合时点。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 新款（第二代）通用6档变速器'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0038
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1103
+  predicate: has_change
+  object_id: null
+  value: 新款离合器调压阀不再为压力开关供压，设计更简化，只调节离合器油压
+  statement: 在新款通用变速器中，离合器调压阀不再为压力开关提供液压，因此新的离合器调压阀设计更简化，只需要为离合器调节油压。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 新款（第二代）通用6档变速器'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0039
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1106
+  predicate: has_limit
+  object_id: null
+  value: 新款6T40离合器调压阀油路已改变，阀体与老款不可互换；新款6T70同样改动；维修前需先确认版本
+  statement: 比较书中图6-9与图6-7可见新款2款6T40离合器调压阀油路的改变，因此新旧阀体不可互换；新款6T70也做了相同的油路改变；维修通用6档变速器（尤其维修阀体或电脑）时需先搞清楚版本。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 6T40、6T70'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0040
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  predicate: may_cause
+  object_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1120
+  value: null
+  statement: 压力开关失效是常见的问题，它会引发不可能的档位类故障码或者错误传动比类故障码。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 通用6档自动变速器'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0041
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  predicate: may_cause
+  object_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1116
+  value: null
+  statement: 压力开关的失效有时也会导致TCC锁止工作不正常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 有
+  - 时
+  - '适用对象: 通用6档自动变速器'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0042
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  predicate: has_counterexample
+  object_id: null
+  value: 并非所有压力开关故障码都由压力开关造成，开关可能完好而问题在阀体控制离合器的阀上
+  statement: 必须注意：并不是所有的压力开关故障码都是由于压力开关造成的；出现这种故障码时检查压力开关，它们有可能是好的，问题可能是阀体中控制离合器的阀出现故障而引发的。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 通用6档自动变速器'
+  counterexamples: 阀体中控制离合器的阀故障同样会引发压力开关故障码
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0043
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1121
+  predicate: may_cause
+  object_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1120
+  value: null
+  statement: 书中图6-10显示，6T40阀体中电磁阀调压阀的失效也会引发压力开关故障码。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 6T40'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0044
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1122
+  predicate: may_cause
+  object_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1120
+  value: null
+  statement: 书中图6-10显示，6T40阀体中离合器增压阀的失效也会引发压力开关故障码。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 6T40'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0045
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  predicate: has_parameter
+  object_id: null
+  value: 静止位置时每个压力开关电阻为2.2～3.4Ω
+  statement: 对于6T70的压力开关，其静止位置时每个压力开关的电阻是2.2～3.4Ω。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p105:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 压
+  - 力
+  - 开
+  - 关
+  - 处
+  - 于
+  - 静
+  - 止
+  - 位
+  - 置
+  - '适用对象: 6T70'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0046
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  predicate: has_step
+  object_id: null
+  value: 常闭型开关可用铅笔橡皮头压下打开；书中称打开后电阻变成0Ω
+  statement: 6T70压力开关是常闭型的，可用铅笔橡皮头压下来打开压力开关；书中原文称压力开关打开后电阻变成0Ω。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p105:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 6T70'
+  counterexamples: ''
+  unknowns: 此处的0Ω与印刷页98（pdf106）对6T70/75“压下开关后电阻应变为无穷大”的说法矛盾，疑为原书笔误；已经PDF文字层核对两处原文确实如此，reader无图像输入无法再核实
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0047
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  predicate: has_connector
+  object_id: null
+  value: 搭铁针脚在最右方，每个压力开关各有自己的电源接脚
+  statement: 按书中对图6-11的描述，6T70阀体总成上压力开关的搭铁针脚在最右方，且每个压力开关都有自己的电源接脚。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p105:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 6T70'
+  counterexamples: ''
+  unknowns: 针脚布局引自正文对图6-11的描述，reader无图像输入未能看图核对
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0048
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1118
+  predicate: has_function
+  object_id: null
+  value: 对压力开关进行测试和记录；图6-12为6T40各压力开关随档位变化的测试曲线，粉色曲线代表档位变化
+  statement: 压力开关可以用专用的测试台来进行测试和记录；书中图6-12显示6T40各压力开关在各档位变化过程中的测试曲线，其中粉色曲线代表所在档位的变化。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p105:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 曲线细节（各开关波形）未能看图读取
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0049
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  predicate: has_step
+  object_id: null
+  value: 修复前先检查压力开关电路是否正常；6T70/75与6L45～6L90电路连接头位置不同
+  statement: 压力开关最常见的问题是薄膜损坏和密封圈泄压，但在修复之前先要检查它的电路是否正常；6T70/75和6L45～6L90系列压力开关的电路连接头位于不同的位置。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p106:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 修
+  - 复
+  - 压
+  - 力
+  - 开
+  - 关
+  - 之
+  - 前
+  - '适用对象: 6T70/75、6L45～6L90'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0050
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  predicate: has_step
+  object_id: null
+  value: 找到5针脚接头，最左为搭铁线，其右4个为各压力开关电源线；欧姆表负极接搭铁脚、正极接各电源脚
+  statement: 6T70/75电路测试：先找到带5个针脚的电路接头，其中最左侧的是搭铁线，其余4个依次为4个压力开关的电源线；测量时把欧姆表负表笔接搭铁针脚、正表笔依次接各压力开关的电源针脚。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p106:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 6T70/75'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0051
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  predicate: has_parameter
+  object_id: null
+  value: 6T70/75压力开关电阻应为2.2～3.4Ω；铅笔橡皮头压下后读数应为无穷大
+  statement: 按5针脚接头法测量时，6T70/75压力开关的电阻应该是2.2～3.4Ω；再用铅笔的橡皮头压下压力开关，读到的电阻值应该是无穷大。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p106:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 欧
+  - 姆
+  - 表
+  - 负
+  - 极
+  - 接
+  - 搭
+  - 铁
+  - 针
+  - 脚
+  - 、
+  - 正
+  - 极
+  - 接
+  - 压
+  - 力
+  - 开
+  - 关
+  - 电
+  - 源
+  - 针
+  - 脚
+  - '适用对象: 6T70/75'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0052
+  subject_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  predicate: has_step
+  object_id: null
+  value: 拆下阀体密封隔板露出电路；黑电笔对应搭铁线、红电笔对应火线；塑料盖小孔用于固定欧姆表电笔头
+  statement: 6L45～6L90压力开关的测量点不同：首先将阀体的密封隔板拆下，露出压力开关的电路；图中黑色电笔对应搭铁线、红色电笔对应压力开关的火线；这些接头上带小孔的塑料盖正好用来固定欧姆表的电笔头部。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p106:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 6L45～6L90'
+  counterexamples: ''
+  unknowns: 该测量的正常电阻值印在下一页（pdf107，超出本章页范围），本句在页末截断
 - id: claim:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:c04:0001
   subject_id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k01
   predicate: part_of
@@ -153454,6 +156764,66 @@ edges:
   to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0822
   predicate: transmits_power_to
   claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0034
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0523
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0901
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0902
+  predicate: has_subtype
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0001
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0524
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0901
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0903
+  predicate: has_subtype
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0002
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0525
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0904
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0905
+  predicate: has_part
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0007
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0526
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0904
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0906
+  predicate: has_part
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0008
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0527
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0904
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0907
+  predicate: has_part
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0009
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0528
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0904
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0922
+  predicate: has_property
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0011
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0529
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0913
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0914
+  predicate: has_part
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0032
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0530
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0913
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0915
+  predicate: has_part
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0033
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0531
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0913
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0916
+  predicate: has_part
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0034
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0532
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0913
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0917
+  predicate: has_part
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0035
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0533
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0913
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0918
+  predicate: has_subtype
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0036
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0534
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0913
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0919
+  predicate: has_subtype
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0037
 - id: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:edg:0001
   from_id: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k81
   to_id: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k82
@@ -157459,6 +160829,51 @@ edges:
   to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0831
   predicate: has_finding
   claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c02cases03:0074
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0713
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0901
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0939
+  predicate: may_indicate
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0003
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0714
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0901
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0940
+  predicate: may_indicate
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0004
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0715
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0901
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0941
+  predicate: may_indicate
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0005
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0716
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0907
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0942
+  predicate: may_indicate
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0038
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0717
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0907
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0943
+  predicate: may_indicate
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0039
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0718
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0907
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0944
+  predicate: may_indicate
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0040
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0719
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0907
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0945
+  predicate: may_indicate
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0041
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0720
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0907
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0946
+  predicate: may_indicate
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0042
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0721
+  from_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0907
+  to_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0947
+  predicate: may_indicate
+  claim_id: claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases01:0043
 - id: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:edg:0001
   from_id: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k02
   to_id: book:1Ds7ED02SAYic6aZm5nRpIb0KZX8C8EIz:ent:k03
@@ -158249,6 +161664,61 @@ edges:
   to_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1009
   predicate: is_a
   claim_id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c05d:0014
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0118
+  from_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  to_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1103
+  predicate: connected_to
+  claim_id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0003
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0119
+  from_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1102
+  to_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  predicate: monitors
+  claim_id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0004
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0120
+  from_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  to_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1112
+  predicate: triggers
+  claim_id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0006
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0121
+  from_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  to_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1113
+  predicate: triggers
+  claim_id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0007
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0122
+  from_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  to_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1114
+  predicate: triggers
+  claim_id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0008
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0123
+  from_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  to_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1115
+  predicate: triggers
+  claim_id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0009
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0124
+  from_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  to_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1103
+  predicate: supplied_by
+  claim_id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0019
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0125
+  from_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  to_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1120
+  predicate: may_cause
+  claim_id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0040
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0126
+  from_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101
+  to_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1116
+  predicate: may_cause
+  claim_id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0041
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0127
+  from_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1121
+  to_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1120
+  predicate: may_cause
+  claim_id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0043
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0128
+  from_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1122
+  to_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1120
+  predicate: may_cause
+  claim_id: claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0044
 - id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:edg:0001
   from_id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k01
   to_id: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k24
@@ -171112,6 +174582,256 @@ evidence:
   source_kind: BOOK_BODY_DIRECT
   observation_summary: 正文说明万向传动装置由万向节和传动轴组成、有时加中间支承，功用是实现变角度动力传递，并列出四处应用部位（变速器与驱动桥间、变速器与分动器间、转向驱动桥上、转向操纵机构中）
   reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e1
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 186
+  printed_page_label: '180'
+  section_id: c08g
+  asset_id: c08g-186-b02
+  locator: MD page:186 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文给出万向节按扭转方向有无明显弹性分刚性/挠性两类，刚性靠铰链连接传力并细分不等速、准等速、等速三类，挠性用弹性组件且适用于夹角3°～5°有微量轴向位移场合并举例安装位置
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e2
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 186
+  printed_page_label: '180'
+  section_id: c08g
+  asset_id: c08g-186-b03
+  locator: MD page:186 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文说明十字轴式刚性万向节应用最广、最大交角15°～20°，由十字轴、两万向节叉、四滚针轴承组成，并描述叉与凸缘盘螺栓连接、轴承铰接、轴承盖防松、中空十字轴油道、毛毡油封与安全阀作用
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e3
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 186
+  printed_page_label: '180'
+  section_id: c08g
+  asset_id: c08g-186-b05
+  locator: MD page:186 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文指出刚性万向节结构简单、传动效率较高但单个万向节两轴有夹角时两轴角速度不等，即存在不等速性
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e4
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 186
+  printed_page_label: '180'
+  section_id: c08g
+  asset_id: c08g-186-b06
+  locator: MD page:186 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_FORMULA_DIRECT
+  observation_summary: 位置1（主动叉垂直、十字轴平面与主动轴垂直）角速度关系式 v_A = ω1·r = ω2·r·cosα 及结论 ω1 = ω2·cosα、ω1<ω2；文字层 ω 抽为 ∞，按上下文还原
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p187:e1
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 187
+  printed_page_label: '181'
+  section_id: c08g
+  asset_id: c08g-187-b02
+  locator: MD page:187 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_FORMULA_DIRECT
+  observation_summary: 位置2（主动叉水平、十字轴平面与从动轴垂直）角速度关系式 v_B = ω1·r·cosα = ω2·r 及结论 ω2 = ω1·cosα、ω1>ω2；文字层 ω 抽为 ∞，按上下文还原
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p187:e2
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 187
+  printed_page_label: '181'
+  section_id: c08g
+  asset_id: c08g-187-b03
+  locator: MD page:187 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文分析主动叉匀速转动时从动叉角速度快慢交替、每半圈完成一个变化周期的规律
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p187:e3
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 187
+  printed_page_label: '181'
+  section_id: c08g
+  asset_id: c08g-187-b04
+  locator: MD page:187 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文给出主从动叉转角超前滞后关系：ψ1 0°～90°时 ψ2 超前且角差在45°最大，90°～180°时滞后且角差在135°最大，后半圈重复
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p187:e4
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 187
+  printed_page_label: '181'
+  section_id: c08g
+  asset_id: c08g-187-b06
+  locator: MD page:187 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文说明汽车上万向传动装置常采用双十字轴万向节实现等速传动，须满足两个条件（布置形式见图8-67）
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p188:e1
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 188
+  printed_page_label: '182'
+  section_id: c08g
+  asset_id: c08g-188-b01
+  locator: MD page:188 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_FORMULA_DIRECT
+  observation_summary: 双十字轴万向节等速传动条件1：第一万向节两轴夹角 α1 与第二万向节两轴夹角 α2 相等，即 α1 = α2
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p188:e2
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 188
+  printed_page_label: '182'
+  section_id: c08g
+  asset_id: c08g-188-b02
+  locator: MD page:188 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 条件2：传动轴两端两个万向节叉（第一万向节从动叉与第二万向节主动叉）须在同一平面内
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p188:e3
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 188
+  printed_page_label: '182'
+  section_id: c08g
+  asset_id: c08g-188-b04
+  locator: MD page:188 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文给出等速万向节基本原理（传力点始终位于两轴交角平分面上）并以等大锥齿轮接触点P为例说明
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p188:e4
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 188
+  printed_page_label: '182'
+  section_id: c08g
+  asset_id: c08g-188-b07
+  locator: MD page:188 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文列出汽车常用等速万向节类型（球笼式、球叉式、组合式），并描述球笼式万向节组成、钢球与星形套/球形壳凹槽配合及动力传递路径
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e1
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 189
+  printed_page_label: '183'
+  section_id: c08g
+  asset_id: c08g-189-b02
+  locator: MD page:189 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文以A、B、C、O四点几何关系（OA=OB、CA=CB、CO公共边，两三角形全等）证明钢球中心始终在角平分面上，使主从动轴等角速度旋转
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e2
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 189
+  printed_page_label: '183'
+  section_id: c08g
+  asset_id: c08g-189-b03
+  locator: MD page:189 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文说明球笼式万向节六钢球均传力、受力均匀承载强、允许两轴最大夹角42°、轿车多采用
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e3
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 189
+  printed_page_label: '183'
+  section_id: c08g
+  asset_id: c08g-189-b05
+  locator: MD page:189 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文说明传动轴作用（把变速器转矩传到驱动桥）及管式结构为主、特定场合用实心轴
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e4
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 189
+  printed_page_label: '183'
+  section_id: c08g
+  asset_id: c08g-189-b06
+  locator: MD page:189 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文说明传动轴动平衡要求、CA1092传动轴平衡片与装配位置标记，以及传动轴过长易共振须分两段加中间支承
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e5
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 189
+  printed_page_label: '183'
+  section_id: c08g
+  asset_id: c08g-189-b07
+  locator: MD page:189 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文说明中间支承安装于车架横梁上，须补偿传动轴轴向与角度安装误差及行驶中发动机窜动或车架变形引起的位移
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p190:e1
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 190
+  printed_page_label: '184'
+  section_id: c08g
+  asset_id: c08g-190-b03
+  locator: MD page:190 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文说明驱动桥功用：动力降速增矩、改变传动方向后分配给左右驱动轮并允许两轮不同转速
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p190:e2
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 190
+  printed_page_label: '184'
+  section_id: c08g
+  asset_id: c08g-190-b05
+  locator: MD page:190 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文给出驱动桥组成（主减速器、差速器、半轴、驱动桥壳）及主减速器、差速器、半轴各自作用
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e1
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 191
+  printed_page_label: '185'
+  section_id: c08g
+  asset_id: c08g-191-b01
+  locator: MD page:191 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文（接上页）说明桥壳支承汽车部分质量、承受驱动轮各种力及力矩并保护主减速器、差速器和半轴
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e2
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 191
+  printed_page_label: '185'
+  section_id: c08g
+  asset_id: c08g-191-b02
+  locator: MD page:191 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文按驱动轮与桥壳连接关系把驱动桥分非断开式与断开式两类，并描述非断开式结构特点及载货汽车多采用
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e3
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 191
+  printed_page_label: '185'
+  section_id: c08g
+  asset_id: c08g-191-b03
+  locator: MD page:191 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文描述断开式驱动桥：轿车/越野车驱动轮采用独立悬架，主减速器固定于车架或车身，桥壳分段铰链连接，半轴分段并以万向节连接
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e4
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 191
+  printed_page_label: '185'
+  section_id: c08g
+  asset_id: c08g-191-b06
+  locator: MD page:191 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文说明主减速器功用（增大转矩、降低转速、按需改变转矩方向）及其种类（单级/双级、单速/双速、贯通式/轮边式等）
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e5
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 191
+  printed_page_label: '185'
+  section_id: c08g
+  asset_id: c08g-191-b07
+  locator: MD page:191 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文说明单级主减速器仅一对锥齿轮传动，具有结构简单、重量轻、体积小、传动效率高等特点
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e6
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 191
+  printed_page_label: '185'
+  section_id: c08g
+  asset_id: c08g-191-b07
+  locator: MD page:191 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_FORMULA_DIRECT
+  observation_summary: 正文给出东风EQ1090E主减速器主动/从动锥齿轮为准双曲面齿轮，传动比 i0 = 6.33；文字层下标与数值分行，按上下文还原
+  reader_model: kimi-executor
 - id: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p10:e1
   source_book_id: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL
   pdf_page_index: 10
@@ -173222,6 +176942,126 @@ evidence:
   source_kind: BOOK_BODY_DIRECT
   observation_summary: 维修实例 3 全文：空调不能起动，36 针插接器 26 号端子无电压，压力开关 1 号端子（红色）12V 供电正常，1-2 号端子不导通，换压力开关后故障消除。
   reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p56:e1
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 56
+  printed_page_label: '52'
+  section_id: c03cases01
+  asset_id: c03cases01-56-b04
+  locator: MD page:56 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 案例1的故障现象（2006款雅阁2.4L、8万km、新蓄电池一周即亏电）与书中给出的三类亏电原因分析
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p56:e2
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 56
+  printed_page_label: '52'
+  section_id: c03cases01
+  asset_id: c03cases01-56-b04
+  locator: MD page:56 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 案例1诊断步骤1）至6）：试灯串接负极回路确认漏电，逐级拔22、20、17号等熔丝缩小漏电范围
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e1
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 57
+  printed_page_label: '53'
+  section_id: c03cases01
+  asset_id: c03cases01-57-b01
+  locator: MD page:57 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 案例1收尾：17号熔丝对应前排乘客侧电动座椅滑动电动机，开关盖卡滞致开关停在前移位置，修复开关后故障排除
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e2
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 57
+  printed_page_label: '53'
+  section_id: c03cases01
+  asset_id: c03cases01-57-b02
+  locator: MD page:57 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 案例2全文：2008款雅阁2.0L（R20A3）早上无法起动，电压12.4V以上，负极接头过热，搭铁连接松动，紧固后排除
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e3
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 57
+  printed_page_label: '53'
+  section_id: c03cases01
+  asset_id: c03cases01-57-b04
+  locator: MD page:57 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 案例3全文：2007款雅阁2.4L（9.6万km）起动困难，油压360kPa正常，起动机电刷磨损至极限，换电刷打磨换向器后排除
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e4
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 57
+  printed_page_label: '53'
+  section_id: c03cases01
+  asset_id: c03cases01-57-b05
+  locator: MD page:57 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 案例4全文：2008款雅阁2.0L起动机起动瞬间咔哒异响，齿轮磨损带裂痕，换超速离合器总成后正常
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e1
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 58
+  printed_page_label: '54'
+  section_id: c03cases01
+  asset_id: c03cases01-58-b02
+  locator: MD page:58 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 案例5全文：2008款雅阁2.0L（4.9万km）充电灯间歇亮，电压12.5~14.5V低于标准，电刷磨损，换电刷后仍亮，HDS排除仪表，升级ECM/PCM后恢复
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e2
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 58
+  printed_page_label: '54'
+  section_id: c03cases01
+  asset_id: c03cases01-58-b03
+  locator: MD page:58 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 案例6全文：2007款雅阁2.4L加装外置电压调节器后7.5A熔丝烧断；调节器近排气管过热致磁场晶体管击穿，ECM/PCM稳压二极管击穿，更换后正常
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e3
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 58
+  printed_page_label: '54'
+  section_id: c03cases01
+  asset_id: c03cases01-58-b05
+  locator: MD page:58 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 案例7开头：2008款雅阁2.0L（4500km）故障灯亮、加速不良，HDS读码P0351，书中列出6项可能原因
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e1
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 59
+  printed_page_label: '55'
+  section_id: c03cases01
+  asset_id: c03cases01-59-b01
+  locator: MD page:59 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 案例7续与小结：逐项排查无异常后复发，数据列表示1缸失火29次，拉插头即连续失火，判定插头接触不良，钳紧插脚排除；3条维修小结
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e2
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 59
+  printed_page_label: '55'
+  section_id: c03cases01
+  asset_id: c03cases01-59-b02
+  locator: MD page:59 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 案例8全文：2008款雅阁2.0L（R20A3）MIL亮，DTC P0563清码复现；PGM-FI主继电器1断开正极仍导通、内部烧结，更换后排除
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e3
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 59
+  printed_page_label: '55'
+  section_id: c03cases01
+  asset_id: c03cases01-59-b04
+  locator: MD page:59 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 第二节（一）诊断方法文字：起动困难分曲轴不能转动与曲轴转动但起动困难两类，流程见图3-1、图3-2
+  reader_model: kimi-executor
 - id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p5:e1
   source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
   pdf_page_index: 5
@@ -173242,6 +177082,46 @@ evidence:
   source_kind: BOOK_FIGURE_DIRECT
   observation_summary: 图1-1以结构剖视加油路示意呈现低速工作模式，标注两个低升程凸轮、三个进气摇臂、VTEC切换活塞、回位弹簧与来自机油泵经电磁阀的油路。
   reader_model: glm-flash-free
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p60:e1
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 60
+  printed_page_label: '56'
+  section_id: c03cases01
+  asset_id: c03cases01-60-1
+  locator: MD page:60 图3-1、图3-2 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图3-1（发动机不能转动或转动很慢的诊断流程）与图3-2（曲轴转动正常但不能起动的诊断流程）的图题，流程图内部文字无法读取
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e1
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 61
+  printed_page_label: '57'
+  section_id: c03cases01
+  asset_id: c03cases01-61-b02
+  locator: MD page:61 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 案例9全文：2007款雅阁2.4L怠速过高清洗后需2~3次点火才能起动；3500r/min油压360kPa正常，保持压力2min降至250kPa，换油压调节器等后排除
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e2
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 61
+  printed_page_label: '57'
+  section_id: c03cases01
+  asset_id: c03cases01-61-b03
+  locator: MD page:61 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 案例10全文与小结：2007款雅阁2.4L（K24A4，11.2万km）行驶中熄火，高压火时有时无、油压约310kPa，搭铁线端G101未装到位，重装后排除
+  reader_model: kimi-executor
+- id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e3
+  source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
+  pdf_page_index: 61
+  printed_page_label: '57'
+  section_id: c03cases01
+  asset_id: c03cases01-61-b04
+  locator: MD page:61 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 案例11（页末截断）：2007款雅阁2.4L（K24A4，8.5万km）动力差、冷车起动难；无故障码、油压340kPa、火花塞间隙1.0mm；2个喷油器附胶状物，超声波清洗后恢复，HDS怠速匹配后续内容在下一页
+  reader_model: kimi-executor
 - id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p6:e1
   source_book_id: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_
   pdf_page_index: 6
@@ -174581,6 +178461,136 @@ evidence:
   locator: MD page:100 + PDF 文本层（reader 无图像输入）
   source_kind: BOOK_BODY_DIRECT
   observation_summary: 压力开关的两大功能（档位信息、换档正时）及其与离合器/调压阀的连接和电控单元的正时测量方式
+  reader_model: kimi-executor
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1
+  source_book_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v
+  pdf_page_index: 101
+  printed_page_label: '93'
+  section_id: c06a
+  asset_id: c06a-101-1
+  locator: MD page:101 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持压力开关的两个功能、与离合器调压阀的连接关系、电控单元的正时监测与磨损补偿、失效故障码P0752/P0872/P0877/P0989与爬行模式、翻新时检查薄膜折皱破损、薄膜受损原因等正文陈述
+  reader_model: kimi-executor
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e2
+  source_book_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v
+  pdf_page_index: 101
+  printed_page_label: '93'
+  section_id: c06a
+  asset_id: c06a-101-2
+  locator: MD page:101 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持6T40两种设计与第一代6T70一种设计、三种均为常闭型、常闭工作原理及薄膜密封圈磨损后杂质影响电流的正文陈述
+  reader_model: kimi-executor
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p102:e1
+  source_book_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v
+  pdf_page_index: 102
+  printed_page_label: '94'
+  section_id: c06a
+  asset_id: c06a-102-1
+  locator: MD page:102 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持压力开关可拆开换件修复（O形圈、D形圈、压片、金属垫圈）、6T40修复包零件号144510-09K、6T70与6L45系列需专用工具124740-TL30而6T40不需要的正文陈述
+  reader_model: kimi-executor
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p102:e2
+  source_book_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v
+  pdf_page_index: 102
+  printed_page_label: '94'
+  section_id: c06a
+  asset_id: c06a-102-1
+  locator: MD page:102 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持液压经四个离合器调压阀分别传到四个压力开关、四个调压阀名称（1-2-3-4档、R-1/4-5-6档、2-6档、3-5-R档）的正文陈述
+  reader_model: kimi-executor
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e1
+  source_book_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v
+  pdf_page_index: 103
+  printed_page_label: '95'
+  section_id: c06a
+  asset_id: c06a-103-1
+  locator: MD page:103 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持离合器调压阀调节供给油压、休息位置时把油压导向压力开关使其打开、电控单元按各离合器工作状态判别档位且表6-1为判别依据的正文陈述
+  reader_model: kimi-executor
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e2
+  source_book_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v
+  pdf_page_index: 103
+  printed_page_label: '95'
+  section_id: c06a
+  asset_id: c06a-103-2
+  locator: MD page:103 + PDF 文本层（reader 无图像输入；表6-1的x位置经PDF文字层坐标重建）
+  source_kind: BOOK_TABLE_DIRECT
+  observation_summary: 支持表6-1前半（P、R、N、D1发动机制动档、D1各行）在6T40与6T70八列上的x分布；R档行文字层无x标记
+  reader_model: kimi-executor
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e1
+  source_book_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v
+  pdf_page_index: 104
+  printed_page_label: '96'
+  section_id: c06a
+  asset_id: c06a-104-1
+  locator: MD page:104 + PDF 文本层（reader 无图像输入；表6-1续表x位置经PDF文字层坐标重建）
+  source_kind: BOOK_TABLE_DIRECT
+  observation_summary: 支持表6-1后半（D2至D6各行）的x分布及表注x的含义（调压阀被推动、压力开关受压、处于打开位置）
+  reader_model: kimi-executor
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e2
+  source_book_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v
+  pdf_page_index: 104
+  printed_page_label: '96'
+  section_id: c06a
+  asset_id: c06a-104-2
+  locator: MD page:104 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持美国市场2012/2013年起的设计改动、电控单元ID第8位区分新旧、离合器脉冲学习方法（约每2000km）、新款调压阀简化、新旧阀体不可互换需先确认版本的正文陈述
+  reader_model: kimi-executor
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e3
+  source_book_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v
+  pdf_page_index: 104
+  printed_page_label: '96'
+  section_id: c06a
+  asset_id: c06a-104-2
+  locator: MD page:104 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持压力开关失效引发不可能的档位或错误传动比故障码、可致TCC锁止异常、并非所有此类故障码都源于压力开关本身、6T40阀体电磁阀调压阀与离合器增压阀失效也可引发该类故障码的正文陈述
+  reader_model: kimi-executor
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p105:e1
+  source_book_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v
+  pdf_page_index: 105
+  printed_page_label: '97'
+  section_id: c06a
+  asset_id: c06a-105-1
+  locator: MD page:105 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持6T70压力开关静止电阻2.2～3.4Ω、常闭型可用铅笔橡皮头压开、原文称打开后电阻变0Ω、搭铁针脚在最右方且各开关有独立电源接脚的正文陈述
+  reader_model: kimi-executor
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p105:e2
+  source_book_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v
+  pdf_page_index: 105
+  printed_page_label: '97'
+  section_id: c06a
+  asset_id: c06a-105-1
+  locator: MD page:105 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持压力开关可用专用测试台测试记录、图6-12为6T40各压力开关随档位变化的测试曲线且粉色曲线代表档位变化的正文陈述
+  reader_model: kimi-executor
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p106:e1
+  source_book_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v
+  pdf_page_index: 106
+  printed_page_label: '98'
+  section_id: c06a
+  asset_id: c06a-106-1
+  locator: MD page:106 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持修复前先查电路、6T70/75的5针脚接头布局（最左搭铁、右四为各开关电源）、欧姆表接法、电阻2.2～3.4Ω及压下后为无穷大的正文陈述
+  reader_model: kimi-executor
+- id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p106:e2
+  source_book_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v
+  pdf_page_index: 106
+  printed_page_label: '98'
+  section_id: c06a
+  asset_id: c06a-106-1
+  locator: MD page:106 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持6L45～6L90需拆阀体密封隔板露出电路、黑电笔对搭铁红电笔对火线、塑料盖小孔固定电笔头的正文陈述；测量结果数值在本页末截断（在pdf107）
   reader_model: kimi-executor
 - id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p36:e1
   source_book_id: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v
@@ -181978,6 +185988,7 @@ alignment_candidates:
   - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0303
   - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0450
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0826
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0901
   - book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0309
   - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0405
   status: PENDING_SOURCE_VERSION_REVIEW
@@ -181994,6 +186005,7 @@ alignment_candidates:
   candidate_entity_ids:
   - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0305
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0828
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0912
   - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0335
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
@@ -182011,6 +186023,7 @@ alignment_candidates:
   - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0358
   - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0402
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0822
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0914
   - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0402
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
@@ -182062,6 +186075,7 @@ alignment_candidates:
   candidate_entity_ids:
   - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0304
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0827
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0911
   - book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ent:k0224
   - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0301
   - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0420
@@ -182195,6 +186209,13 @@ alignment_candidates:
   - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k14
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
+- label_normalized: 十字轴
+  kind: Component
+  candidate_entity_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0430
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0905
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
 - label_normalized: 千分表
   kind: Tool
   candidate_entity_ids:
@@ -182206,6 +186227,7 @@ alignment_candidates:
   kind: Component
   candidate_entity_ids:
   - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0352
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0916
   - book:1QyGCHW6NxdfqsNl-Z9E3H6JyNxiLlKfe:ent:k0209
   - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0404
   status: PENDING_SOURCE_VERSION_REVIEW
@@ -182399,6 +186421,7 @@ alignment_candidates:
   - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0359
   - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0403
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0823
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0915
   - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0403
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
@@ -182743,6 +186766,13 @@ alignment_candidates:
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0405
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
+- label_normalized: 等速万向节
+  kind: Component
+  candidate_entity_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0909
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0362
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
 - label_normalized: 管路系统
   kind: component
   candidate_entity_ids:
@@ -182777,6 +186807,7 @@ alignment_candidates:
   - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k130
   - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0527
   - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k239
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0912
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: 蓄电池
@@ -183004,6 +187035,20 @@ alignment_candidates:
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0363
   - book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k41
   - book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k33
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
+- label_normalized: 驱动桥
+  kind: System
+  candidate_entity_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0913
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0401
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
+- label_normalized: 驱动桥壳
+  kind: Component
+  candidate_entity_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0917
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0406
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 conflicts: []

@@ -1,7 +1,7 @@
 book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
 schema_version: 1.0.0
 ontology_version: automotive-books-kg-ontology-1.0
-graph_revision: 8
+graph_revision: 9
 source:
   drive_file_id: 17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
   title: 汽车构造（第2版）
@@ -2159,6 +2159,94 @@ entities:
 - id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0830
   label: 停车锁止机构
   kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0901
+  label: 万向节
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0902
+  label: 刚性万向节
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0903
+  label: 挠性万向节
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0904
+  label: 十字轴式刚性万向节
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0905
+  label: 十字轴
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0906
+  label: 万向节叉
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0907
+  label: 滚针轴承
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0908
+  label: 双十字轴万向节
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0909
+  label: 等速万向节
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0910
+  label: 球笼式等速万向节
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0911
+  label: 传动轴
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0912
+  label: 中间支承
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0913
+  label: 驱动桥
+  kind: System
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0914
+  label: 主减速器
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0915
+  label: 差速器
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0916
+  label: 半轴
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0917
+  label: 驱动桥壳
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0918
+  label: 非断开式驱动桥
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0919
+  label: 断开式驱动桥
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0920
+  label: 单级主减速器
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0921
+  label: 东风EQ1090E型汽车主减速器
+  kind: Component
+  applicability: 东风EQ1090E型汽车
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0922
+  label: 单个万向节的不等速性
+  kind: Concept
   applicability: ''
 claims:
 - id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c07:0001
@@ -18132,6 +18220,780 @@ claims:
   - '适用对象: '
   counterexamples: ''
   unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0001
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0901
+  predicate: has_subtype
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0902
+  value: null
+  statement: 按扭转方向上是否具有明显弹性，万向节可分为刚性与挠性两类；刚性万向节依靠零件间的铰链式连接来传递动力。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0002
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0901
+  predicate: has_subtype
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0903
+  value: null
+  statement: 挠性万向节的传力组件采用夹布橡胶盘、橡胶块或橡胶环等弹性组件，因而能保证相交两轴之间不发生机械干涉。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0003
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0902
+  predicate: classified_as
+  object_id: null
+  value: 不等速型（十字轴式）、准等速型（双联式、三销轴式等）、等速型（球笼式、球叉式等）
+  statement: 刚性万向节按运动特性包括三类：不等速型（如十字轴式）、准等速型（如双联式、三销轴式）和等速型（如球笼式、球叉式）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0004
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0903
+  predicate: applicable_to
+  object_id: null
+  value: 两轴夹角3°～5°且有微量轴向位移的传动场合
+  statement: 由于弹性组件的变形量有限，挠性万向节一般只用于两轴夹角较小（3°～5°）且存在微量轴向位移的传动场合。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 弹
+  - 性
+  - 组
+  - 件
+  - 变
+  - 形
+  - 量
+  - 有
+  - 限
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0005
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0903
+  predicate: has_application
+  object_id: null
+  value: 挠性万向节的典型用法是装在固定于车架的两个部件（发动机与变速器之间，或变速器与分动器之间）之间，使装配时不必严格对正轴线，并可削弱工作中车架变形对传动的不利影响。
+  statement: 挠性万向节的典型用法是装在固定于车架的两个部件（发动机与变速器之间，或变速器与分动器之间）之间，使装配时不必严格对正轴线，并可削弱工作中车架变形对传动的不利影响。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0006
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0904
+  predicate: has_limit
+  object_id: null
+  value: 相邻两轴最大交角15°～20°
+  statement: 十字轴式刚性万向节是汽车传动系中应用最广泛的一种万向节，其允许相邻两轴的最大交角为15°～20°。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0007
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0904
+  predicate: has_part
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0905
+  value: null
+  statement: 十字轴式刚性万向节的典型结构包括一根十字轴、两个万向节叉以及四套滚针轴承等机件。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0008
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0904
+  predicate: has_part
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0906
+  value: null
+  statement: 万向节叉用四个螺栓与前传动轴后端的凸缘盘相连接；为防止滚针轴承在离心力作用下被甩出，万向节叉上以螺钉固定轴承盖，并用锁紧垫锁紧防松。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0009
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0904
+  predicate: has_part
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0907
+  value: null
+  statement: 两个万向节叉上的两对孔各经一套滚针轴承（由滚针和套筒组成）与十字轴的两对轴颈相铰接，因此主动轴转动时从动轴既能随之转动，又能绕十字轴中心向任意方向摆动。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0010
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0905
+  predicate: has_feature
+  object_id: null
+  value: 十字轴制成中空并开有通向轴颈的润滑油道；轴颈上套有装在金属座圈内的毛毡油封，以防润滑油外流或灰尘侵入轴承；安全阀用于防止油压过高而损坏密封。
+  statement: 十字轴制成中空并开有通向轴颈的润滑油道；轴颈上套有装在金属座圈内的毛毡油封，以防润滑油外流或灰尘侵入轴承；安全阀用于防止油压过高而损坏密封。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0011
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0904
+  predicate: has_property
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0922
+  value: null
+  statement: 刚性万向节结构简单、传动效率较高，所以应用广泛；其不足在于：单个万向节在两轴之间存在夹角时，输入轴与输出轴的角速度并不相等，即单个万向节具有不等速性。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 单
+  - 个
+  - 万
+  - 向
+  - 节
+  - 、
+  - 两
+  - 轴
+  - 有
+  - 夹
+  - 角
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0012
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0904
+  predicate: has_formula
+  object_id: null
+  value: v_A = ω1·r = ω2·r·cosα，得 ω1 = ω2·cosα
+  statement: 当主动叉处于垂直位置、十字轴平面与主动轴垂直时（图8-65a），十字轴上A点的瞬时圆周速度满足 v_A = ω1·r = ω2·r·cosα，由此得 ω1 = ω2·cosα，此时 ω1<ω2，即从动轴转速高于主动轴转速。（ω1、ω2 分别为主动叉与从动叉的角速度，r 为十字轴旋转半径，α 为两轴夹角）
+  source_kind: BOOK_FORMULA_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 主
+  - 动
+  - 叉
+  - 在
+  - 垂
+  - 直
+  - 位
+  - 置
+  - 、
+  - 十
+  - 字
+  - 轴
+  - 平
+  - 面
+  - 与
+  - 主
+  - 动
+  - 轴
+  - 垂
+  - 直
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 文字层中角速度符号 ω 被抽取为 ∞、下标拆行，已按上下文还原为 ω1、ω2，未改动任何数值
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0013
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0904
+  predicate: has_formula
+  object_id: null
+  value: v_B = ω1·r·cosα = ω2·r，得 ω2 = ω1·cosα
+  statement: 当主动叉转到水平位置、十字轴平面与从动轴垂直时（图8-65b），十字轴上B点的瞬时圆周速度满足 v_B = ω1·r·cosα = ω2·r，由此得 ω2 = ω1·cosα，此时 ω1>ω2，即从动轴转速低于主动轴转速。（符号含义同前式）
+  source_kind: BOOK_FORMULA_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p187:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 主
+  - 动
+  - 叉
+  - 在
+  - 水
+  - 平
+  - 位
+  - 置
+  - 、
+  - 十
+  - 字
+  - 轴
+  - 平
+  - 面
+  - 与
+  - 从
+  - 动
+  - 轴
+  - 垂
+  - 直
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 文字层中角速度符号 ω 被抽取为 ∞、下标拆行，已按上下文还原为 ω1、ω2，未改动任何数值
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0014
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0922
+  predicate: has_characteristic
+  object_id: null
+  value: 主动叉自0°起匀速转动时，从动叉的角速度先由快变慢，主动叉转过90°之后又由慢变快；即主动叉每转过半圈，从动叉角速度就完成一个变化周期。
+  statement: 主动叉自0°起匀速转动时，从动叉的角速度先由快变慢，主动叉转过90°之后又由慢变快；即主动叉每转过半圈，从动叉角速度就完成一个变化周期。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p187:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 主
+  - 动
+  - 叉
+  - 匀
+  - 速
+  - 转
+  - 动
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0015
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0922
+  predicate: has_characteristic
+  object_id: null
+  value: 主动叉每转过90°，从动叉也转过相同角度；主动叉转角 ψ1 从0°转到90°期间，从动叉转角 ψ2 相对超前（ψ2>ψ1），两角差在 ψ1=45° 时达到最大；ψ1 从90°转到180°期间 ψ2 滞后（ψ2<ψ1），角差在 ψ1=135° 时达到最大；后半圈与前半圈规律相同（变化曲线见图8-66）。
+  statement: 主动叉每转过90°，从动叉也转过相同角度；主动叉转角 ψ1 从0°转到90°期间，从动叉转角 ψ2 相对超前（ψ2>ψ1），两角差在 ψ1=45° 时达到最大；ψ1 从90°转到180°期间 ψ2 滞后（ψ2<ψ1），角差在 ψ1=135° 时达到最大；后半圈与前半圈规律相同（变化曲线见图8-66）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p187:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0016
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0908
+  predicate: has_application
+  object_id: null
+  value: 汽车上的万向传动装置常采用双十字轴万向节来实现等速传动，但其布置必须满足两个条件（见图8-67）。
+  statement: 汽车上的万向传动装置常采用双十字轴万向节来实现等速传动，但其布置必须满足两个条件（见图8-67）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p187:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0017
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0908
+  predicate: requires
+  object_id: null
+  value: α1 = α2
+  statement: 双十字轴万向节实现等速传动的条件之一：第一万向节两轴间的夹角 α1 与第二万向节两轴间的夹角 α2 必须相等，即 α1 = α2。
+  source_kind: BOOK_FORMULA_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p188:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 双
+  - 十
+  - 字
+  - 轴
+  - 万
+  - 向
+  - 节
+  - 等
+  - 速
+  - 传
+  - 动
+  - 布
+  - 置
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0018
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0908
+  predicate: requires
+  object_id: null
+  value: 双十字轴万向节实现等速传动的条件之二：传动轴两端的两个万向节叉——即第一万向节的从动叉与第二万向节的主动叉——必须处在同一平面内。
+  statement: 双十字轴万向节实现等速传动的条件之二：传动轴两端的两个万向节叉——即第一万向节的从动叉与第二万向节的主动叉——必须处在同一平面内。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p188:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 双
+  - 十
+  - 字
+  - 轴
+  - 万
+  - 向
+  - 节
+  - 等
+  - 速
+  - 传
+  - 动
+  - 布
+  - 置
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0019
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0909
+  predicate: has_principle
+  object_id: null
+  value: 等速万向节的基本原理是：从结构上保证万向节在工作时其传力点始终落在两轴交角的平分面上。
+  statement: 等速万向节的基本原理是：从结构上保证万向节在工作时其传力点始终落在两轴交角的平分面上。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p188:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0020
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0909
+  predicate: has_principle
+  object_id: null
+  value: 原理示例（图8-68）：一对大小相同的锥齿轮传动中，接触点P位于两齿轮轴线交角α的平分面上，P到两轴的垂直距离都等于r，因此P点处两齿轮的圆周速度相等、旋转角速度也相同；若万向节的传力点始终处于两轴夹角的平分面上，该万向节即为等速万向节。
+  statement: 原理示例（图8-68）：一对大小相同的锥齿轮传动中，接触点P位于两齿轮轴线交角α的平分面上，P到两轴的垂直距离都等于r，因此P点处两齿轮的圆周速度相等、旋转角速度也相同；若万向节的传力点始终处于两轴夹角的平分面上，该万向节即为等速万向节。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p188:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0021
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0909
+  predicate: has_subtype
+  object_id: null
+  value: 球笼式、球叉式、组合式
+  statement: 汽车上应用较广泛的等速万向节有球笼式、球叉式以及组合式等。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p188:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0022
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0910
+  predicate: has_structure
+  object_id: null
+  value: 球笼式等速万向节（图8-69）主要由钢球、星形套、球形壳和保持架（球笼）组成；星形套以其内花键与主动轴连接，各传力钢球分别置于星形套与球形壳形成的六条凹槽内，并由保持架保持在同一平面内；动力由主动轴输入，经钢球和球形壳输出。
+  statement: 球笼式等速万向节（图8-69）主要由钢球、星形套、球形壳和保持架（球笼）组成；星形套以其内花键与主动轴连接，各传力钢球分别置于星形套与球形壳形成的六条凹槽内，并由保持架保持在同一平面内；动力由主动轴输入，经钢球和球形壳输出。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p188:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0023
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0910
+  predicate: has_principle
+  object_id: null
+  value: 球笼式万向节的等速原理（图8-70）：外滚道中心A与内滚道中心B分居万向节中心O的两侧且到O的距离相等，钢球中心C到A、B两点的距离也相等；保持架的内、外球面以及内环外球面、外环内球面均以O为球心，两轴交角变化时保持架可沿球面滑动，使六个钢球保持在同一平面内。由OA=OB、CA=CB且CO为公共边，△COA与△COB全等，故∠COA=∠COB，即钢球中心C始终位于两轴交角α的角平分面上，钢球中心到主动轴与从动轴的距离a、b始终相等，主、从动轴因而以相等角速度旋转。
+  statement: 球笼式万向节的等速原理（图8-70）：外滚道中心A与内滚道中心B分居万向节中心O的两侧且到O的距离相等，钢球中心C到A、B两点的距离也相等；保持架的内、外球面以及内环外球面、外环内球面均以O为球心，两轴交角变化时保持架可沿球面滑动，使六个钢球保持在同一平面内。由OA=OB、CA=CB且CO为公共边，△COA与△COB全等，故∠COA=∠COB，即钢球中心C始终位于两轴交角α的角平分面上，钢球中心到主动轴与从动轴的距离a、b始终相等，主、从动轴因而以相等角速度旋转。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0024
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0910
+  predicate: has_limit
+  object_id: null
+  value: 两轴最大夹角42°
+  statement: 球笼式万向节中六个钢球全部参与传力，受力均匀、承载能力强，允许两轴的最大夹角达42°，各种轿车上多采用这种万向节。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 各种轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0025
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0911
+  predicate: has_function
+  object_id: null
+  value: 传动轴的作用是把变速器输出的转矩传递给驱动桥。
+  statement: 传动轴的作用是把变速器输出的转矩传递给驱动桥。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0026
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0911
+  predicate: has_structure
+  object_id: null
+  value: 传动轴普遍采用管式结构，因为用料少、重量轻；但在转向驱动桥、断开式驱动桥或微型汽车上，传动轴常做成实心轴。
+  statement: 传动轴普遍采用管式结构，因为用料少、重量轻；但在转向驱动桥、断开式驱动桥或微型汽车上，传动轴常做成实心轴。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: 转向驱动桥、断开式驱动桥或微型汽车中常用实心轴
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0027
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0911
+  predicate: requires
+  object_id: null
+  value: 动平衡
+  statement: 传动轴高速旋转时会因离心力作用而产生剧烈振动，所以传动轴与万向节装配之后必须满足动平衡要求。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 传
+  - 动
+  - 轴
+  - 与
+  - 万
+  - 向
+  - 节
+  - 装
+  - 配
+  - 后
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0028
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0911
+  predicate: has_feature
+  object_id: null
+  value: 以CA1092型载货汽车传动轴（图8-72）为例：中间传动轴上的平衡片是动平衡用的零件；平衡后，在万向节滑动叉与主传动轴上刻有装配位置标记，以便拆卸后重新装配时保持二者的相对角位置不变。
+  statement: 以CA1092型载货汽车传动轴（图8-72）为例：中间传动轴上的平衡片是动平衡用的零件；平衡后，在万向节滑动叉与主传动轴上刻有装配位置标记，以便拆卸后重新装配时保持二者的相对角位置不变。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: CA1092型载货汽车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0029
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0911
+  predicate: has_structure
+  object_id: null
+  value: 传动轴过长时自振频率较低、容易产生共振，因此通常把传动轴分为两段并加装中间支承；前段称为中间传动轴，后段称为主传动轴。
+  statement: 传动轴过长时自振频率较低、容易产生共振，因此通常把传动轴分为两段并加装中间支承；前段称为中间传动轴，后段称为主传动轴。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 传
+  - 动
+  - 轴
+  - 过
+  - 长
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0030
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0912
+  predicate: has_feature
+  object_id: null
+  value: 传动轴分段时必须加装中间支承；中间支承一般安装在车架横梁上，它应能补偿传动轴在轴向和角度方向的安装误差，以及车辆行驶中因发动机窜动或车架等变形所引起的位移。
+  statement: 传动轴分段时必须加装中间支承；中间支承一般安装在车架横梁上，它应能补偿传动轴在轴向和角度方向的安装误差，以及车辆行驶中因发动机窜动或车架等变形所引起的位移。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 传
+  - 动
+  - 轴
+  - 分
+  - 段
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0031
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0913
+  predicate: has_function
+  object_id: null
+  value: 驱动桥的功用是：把万向传动装置传来的发动机动力降速增矩并改变传动方向之后，分配给左、右驱动轮，同时允许左、右驱动轮以不同转速旋转。
+  statement: 驱动桥的功用是：把万向传动装置传来的发动机动力降速增矩并改变传动方向之后，分配给左、右驱动轮，同时允许左、右驱动轮以不同转速旋转。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p190:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0032
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0913
+  predicate: has_part
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0914
+  value: null
+  statement: 驱动桥通常由主减速器、差速器、半轴和驱动桥壳组成（图8-73）；其中主减速器可降速增矩，并能改变发动机转矩的传递方向，以适应汽车的行驶方向。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p190:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0033
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0913
+  predicate: has_part
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0915
+  value: null
+  statement: 差速器是驱动桥的组成部分，可保证左、右驱动轮以不同的转速旋转。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p190:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0034
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0913
+  predicate: has_part
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0916
+  value: null
+  statement: 半轴是驱动桥的组成部分，其作用是把转矩从差速器传至驱动轮。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p190:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0035
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0913
+  predicate: has_part
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0917
+  value: null
+  statement: 驱动桥壳是驱动桥的组成件：它支承汽车的部分质量，承受驱动轮上的各种力及力矩，并起到保护主减速器、差速器和半轴的作用。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0036
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0913
+  predicate: has_subtype
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0918
+  value: null
+  statement: 按驱动轮与桥壳的连接关系，驱动桥分为非断开式驱动桥与断开式驱动桥两种，非断开式驱动桥是其中一类。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0037
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0913
+  predicate: has_subtype
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0919
+  value: null
+  statement: 按驱动轮与桥壳的连接关系划分的另一类驱动桥是断开式驱动桥。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0038
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0918
+  predicate: has_structure
+  object_id: null
+  value: 非断开式驱动桥的整个车桥经弹性悬架与车架相连，桥壳为刚性整体结构（图8-73），两根半轴和驱动轮在横向平面内没有相对运动；载货汽车多采用这种驱动桥。
+  statement: 非断开式驱动桥的整个车桥经弹性悬架与车架相连，桥壳为刚性整体结构（图8-73），两根半轴和驱动轮在横向平面内没有相对运动；载货汽车多采用这种驱动桥。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 载货汽车多采用'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0039
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0919
+  predicate: has_structure
+  object_id: null
+  value: 一些轿车或越野汽车为改善行驶平顺性或通过性，在其全部或部分驱动轮上采用独立悬架：两侧驱动轮分别经弹性悬架与车架相连，可彼此独立地相对车架或车身上下跳动；此时主减速器固定在车架或车身上，驱动桥壳做成分段并以铰链相连，半轴也分段且各段之间用万向节连接（图8-74）。
+  statement: 一些轿车或越野汽车为改善行驶平顺性或通过性，在其全部或部分驱动轮上采用独立悬架：两侧驱动轮分别经弹性悬架与车架相连，可彼此独立地相对车架或车身上下跳动；此时主减速器固定在车架或车身上，驱动桥壳做成分段并以铰链相连，半轴也分段且各段之间用万向节连接（图8-74）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 全
+  - 部
+  - 或
+  - 部
+  - 分
+  - 驱
+  - 动
+  - 轮
+  - 采
+  - 用
+  - 独
+  - 立
+  - 悬
+  - 架
+  - '适用对象: 采用独立悬架的轿车或越野汽车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0040
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0914
+  predicate: has_function
+  object_id: null
+  value: 主减速器的功用是将输入转矩加以增大并相应降低其转速，同时可根据需要改变转矩的传递方向。
+  statement: 主减速器的功用是将输入转矩加以增大并相应降低其转速，同时可根据需要改变转矩的传递方向。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0041
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0914
+  predicate: has_subtype
+  object_id: null
+  value: 单级式/双级式、单速式/双速式、贯通式/轮边式
+  statement: 主减速器种类很多：有单级式和双级式，有单速式和双速式，还有贯通式和轮边式等。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0042
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0920
+  predicate: has_structure
+  object_id: null
+  value: 单级主减速器仅由一对锥齿轮传动，因而具有结构简单、重量轻、体积小、传动效率高等特点（图8-75）。
+  statement: 单级主减速器仅由一对锥齿轮传动，因而具有结构简单、重量轻、体积小、传动效率高等特点（图8-75）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0043
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0921
+  predicate: has_formula
+  object_id: null
+  value: i0 = 6.33
+  statement: 东风EQ1090E型汽车的主减速器（图8-76）中，主动锥齿轮与从动锥齿轮为一对准双曲面齿轮，其传动比 i0 = 6.33。
+  source_kind: BOOK_FORMULA_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e6
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 东风EQ1090E型汽车'
+  counterexamples: ''
+  unknowns: 文字层中传动比下标0与数值分行，已按上下文还原为 i0 = 6.33，数值未改动
 edges:
 - id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0001
   from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k01
@@ -20683,6 +21545,66 @@ edges:
   to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0822
   predicate: transmits_power_to
   claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08f:0034
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0523
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0901
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0902
+  predicate: has_subtype
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0001
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0524
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0901
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0903
+  predicate: has_subtype
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0002
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0525
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0904
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0905
+  predicate: has_part
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0007
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0526
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0904
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0906
+  predicate: has_part
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0008
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0527
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0904
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0907
+  predicate: has_part
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0009
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0528
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0904
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0922
+  predicate: has_property
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0011
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0529
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0913
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0914
+  predicate: has_part
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0032
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0530
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0913
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0915
+  predicate: has_part
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0033
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0531
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0913
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0916
+  predicate: has_part
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0034
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0532
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0913
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0917
+  predicate: has_part
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0035
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0533
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0913
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0918
+  predicate: has_subtype
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0036
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0534
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0913
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0919
+  predicate: has_subtype
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c08g:0037
 evidence:
 - id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p139:e1
   source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
@@ -23364,6 +24286,256 @@ evidence:
   source_kind: BOOK_BODY_DIRECT
   observation_summary: 正文说明万向传动装置由万向节和传动轴组成、有时加中间支承，功用是实现变角度动力传递，并列出四处应用部位（变速器与驱动桥间、变速器与分动器间、转向驱动桥上、转向操纵机构中）
   reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e1
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 186
+  printed_page_label: '180'
+  section_id: c08g
+  asset_id: c08g-186-b02
+  locator: MD page:186 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文给出万向节按扭转方向有无明显弹性分刚性/挠性两类，刚性靠铰链连接传力并细分不等速、准等速、等速三类，挠性用弹性组件且适用于夹角3°～5°有微量轴向位移场合并举例安装位置
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e2
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 186
+  printed_page_label: '180'
+  section_id: c08g
+  asset_id: c08g-186-b03
+  locator: MD page:186 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文说明十字轴式刚性万向节应用最广、最大交角15°～20°，由十字轴、两万向节叉、四滚针轴承组成，并描述叉与凸缘盘螺栓连接、轴承铰接、轴承盖防松、中空十字轴油道、毛毡油封与安全阀作用
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e3
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 186
+  printed_page_label: '180'
+  section_id: c08g
+  asset_id: c08g-186-b05
+  locator: MD page:186 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文指出刚性万向节结构简单、传动效率较高但单个万向节两轴有夹角时两轴角速度不等，即存在不等速性
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e4
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 186
+  printed_page_label: '180'
+  section_id: c08g
+  asset_id: c08g-186-b06
+  locator: MD page:186 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_FORMULA_DIRECT
+  observation_summary: 位置1（主动叉垂直、十字轴平面与主动轴垂直）角速度关系式 v_A = ω1·r = ω2·r·cosα 及结论 ω1 = ω2·cosα、ω1<ω2；文字层 ω 抽为 ∞，按上下文还原
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p187:e1
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 187
+  printed_page_label: '181'
+  section_id: c08g
+  asset_id: c08g-187-b02
+  locator: MD page:187 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_FORMULA_DIRECT
+  observation_summary: 位置2（主动叉水平、十字轴平面与从动轴垂直）角速度关系式 v_B = ω1·r·cosα = ω2·r 及结论 ω2 = ω1·cosα、ω1>ω2；文字层 ω 抽为 ∞，按上下文还原
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p187:e2
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 187
+  printed_page_label: '181'
+  section_id: c08g
+  asset_id: c08g-187-b03
+  locator: MD page:187 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文分析主动叉匀速转动时从动叉角速度快慢交替、每半圈完成一个变化周期的规律
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p187:e3
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 187
+  printed_page_label: '181'
+  section_id: c08g
+  asset_id: c08g-187-b04
+  locator: MD page:187 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文给出主从动叉转角超前滞后关系：ψ1 0°～90°时 ψ2 超前且角差在45°最大，90°～180°时滞后且角差在135°最大，后半圈重复
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p187:e4
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 187
+  printed_page_label: '181'
+  section_id: c08g
+  asset_id: c08g-187-b06
+  locator: MD page:187 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文说明汽车上万向传动装置常采用双十字轴万向节实现等速传动，须满足两个条件（布置形式见图8-67）
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p188:e1
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 188
+  printed_page_label: '182'
+  section_id: c08g
+  asset_id: c08g-188-b01
+  locator: MD page:188 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_FORMULA_DIRECT
+  observation_summary: 双十字轴万向节等速传动条件1：第一万向节两轴夹角 α1 与第二万向节两轴夹角 α2 相等，即 α1 = α2
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p188:e2
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 188
+  printed_page_label: '182'
+  section_id: c08g
+  asset_id: c08g-188-b02
+  locator: MD page:188 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 条件2：传动轴两端两个万向节叉（第一万向节从动叉与第二万向节主动叉）须在同一平面内
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p188:e3
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 188
+  printed_page_label: '182'
+  section_id: c08g
+  asset_id: c08g-188-b04
+  locator: MD page:188 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文给出等速万向节基本原理（传力点始终位于两轴交角平分面上）并以等大锥齿轮接触点P为例说明
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p188:e4
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 188
+  printed_page_label: '182'
+  section_id: c08g
+  asset_id: c08g-188-b07
+  locator: MD page:188 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文列出汽车常用等速万向节类型（球笼式、球叉式、组合式），并描述球笼式万向节组成、钢球与星形套/球形壳凹槽配合及动力传递路径
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e1
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 189
+  printed_page_label: '183'
+  section_id: c08g
+  asset_id: c08g-189-b02
+  locator: MD page:189 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文以A、B、C、O四点几何关系（OA=OB、CA=CB、CO公共边，两三角形全等）证明钢球中心始终在角平分面上，使主从动轴等角速度旋转
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e2
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 189
+  printed_page_label: '183'
+  section_id: c08g
+  asset_id: c08g-189-b03
+  locator: MD page:189 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文说明球笼式万向节六钢球均传力、受力均匀承载强、允许两轴最大夹角42°、轿车多采用
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e3
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 189
+  printed_page_label: '183'
+  section_id: c08g
+  asset_id: c08g-189-b05
+  locator: MD page:189 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文说明传动轴作用（把变速器转矩传到驱动桥）及管式结构为主、特定场合用实心轴
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e4
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 189
+  printed_page_label: '183'
+  section_id: c08g
+  asset_id: c08g-189-b06
+  locator: MD page:189 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文说明传动轴动平衡要求、CA1092传动轴平衡片与装配位置标记，以及传动轴过长易共振须分两段加中间支承
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e5
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 189
+  printed_page_label: '183'
+  section_id: c08g
+  asset_id: c08g-189-b07
+  locator: MD page:189 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文说明中间支承安装于车架横梁上，须补偿传动轴轴向与角度安装误差及行驶中发动机窜动或车架变形引起的位移
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p190:e1
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 190
+  printed_page_label: '184'
+  section_id: c08g
+  asset_id: c08g-190-b03
+  locator: MD page:190 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文说明驱动桥功用：动力降速增矩、改变传动方向后分配给左右驱动轮并允许两轮不同转速
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p190:e2
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 190
+  printed_page_label: '184'
+  section_id: c08g
+  asset_id: c08g-190-b05
+  locator: MD page:190 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文给出驱动桥组成（主减速器、差速器、半轴、驱动桥壳）及主减速器、差速器、半轴各自作用
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e1
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 191
+  printed_page_label: '185'
+  section_id: c08g
+  asset_id: c08g-191-b01
+  locator: MD page:191 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文（接上页）说明桥壳支承汽车部分质量、承受驱动轮各种力及力矩并保护主减速器、差速器和半轴
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e2
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 191
+  printed_page_label: '185'
+  section_id: c08g
+  asset_id: c08g-191-b02
+  locator: MD page:191 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文按驱动轮与桥壳连接关系把驱动桥分非断开式与断开式两类，并描述非断开式结构特点及载货汽车多采用
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e3
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 191
+  printed_page_label: '185'
+  section_id: c08g
+  asset_id: c08g-191-b03
+  locator: MD page:191 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文描述断开式驱动桥：轿车/越野车驱动轮采用独立悬架，主减速器固定于车架或车身，桥壳分段铰链连接，半轴分段并以万向节连接
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e4
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 191
+  printed_page_label: '185'
+  section_id: c08g
+  asset_id: c08g-191-b06
+  locator: MD page:191 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文说明主减速器功用（增大转矩、降低转速、按需改变转矩方向）及其种类（单级/双级、单速/双速、贯通式/轮边式等）
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e5
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 191
+  printed_page_label: '185'
+  section_id: c08g
+  asset_id: c08g-191-b07
+  locator: MD page:191 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 正文说明单级主减速器仅一对锥齿轮传动，具有结构简单、重量轻、体积小、传动效率高等特点
+  reader_model: kimi-executor
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e6
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 191
+  printed_page_label: '185'
+  section_id: c08g
+  asset_id: c08g-191-b07
+  locator: MD page:191 + PDF 文本层（reader 无图像输入）
+  source_kind: BOOK_FORMULA_DIRECT
+  observation_summary: 正文给出东风EQ1090E主减速器主动/从动锥齿轮为准双曲面齿轮，传动比 i0 = 6.33；文字层下标与数值分行，按上下文还原
+  reader_model: kimi-executor
 sections:
 - id: c07
   label: 第七章 发动机点火系与起动系
@@ -23405,14 +24577,19 @@ sections:
   start_pdf_page: 180
   end_pdf_page: 185
   section_status: EXTRACTED
+- id: c08g
+  label: 第八章 第四节 万向传动装置：二、万向节（刚性/挠性、十字轴式与不等速性、双十字轴等速传动两条件、等速万向节与球笼式 42°）+ 三、传动轴（功用、管式/实心、动平衡、CA1092、分段与中间支承）+ 第五节 驱动桥：一、功用组成分类 + 二、主减速器开头（EQ1090E i0=6.33）
+  start_pdf_page: 186
+  end_pdf_page: 191
+  section_status: EXTRACTED
 coverage_summary:
   pages_total: 300
-  pages_processed: 61
-  pages_blocked: 239
-  assets_total: 115
-  assets_processed: 87
-  sections_total: 8
-  sections_closed: 8
+  pages_processed: 67
+  pages_blocked: 233
+  assets_total: 150
+  assets_processed: 109
+  sections_total: 9
+  sections_closed: 9
 review_status: GENERATED_REVIEW_PENDING
 page_ledger_ref: page-ledger.yaml
 generation_receipt:
@@ -23422,7 +24599,7 @@ generation_receipt:
   - glm-flash-user
   - kimi-executor
   - main-session (GLM-5.4)
-  generated_utc: '2026-11-30T03:48:46+00:00'
+  generated_utc: '2026-11-30T06:42:22+00:00'
   source_pdf_sha256: dcb4645196ba230f157282899851b8c4a5d1de8d11bcbee7e1b67cac5df7c862
   chapters:
   - c07
@@ -23433,5 +24610,6 @@ generation_receipt:
   - c08d
   - c08e
   - c08f
+  - c08g
   observations: local-private (not committed); evidence observation_summary in graph
   rights_note: local processing only; no external API upload performed

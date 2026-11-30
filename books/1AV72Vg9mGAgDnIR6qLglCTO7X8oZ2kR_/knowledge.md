@@ -2251,6 +2251,144 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p55:e2.  
 - **has_outcome**: 案例 7 处理结果：换上新的空调压力开关再起动空调系统，压缩机恢复工作，故障完全消除。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p55:e2.  
+- **has_symptom**: 一辆2006年款广州本田雅阁2.4L轿车行驶约8万km，新装的蓄电池仅用了一个星期就反复亏电，发动机无法正常起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p56:e1.  
+- **has_note**: 书中分析该车蓄电池亏电主要有三类原因：车辆后加装的防盗器、音响、倒车雷达及导航等设备引起漏电；交流发电机不发电；原车音响、座椅加热器等电气元器件故障引起漏电。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p56:e1.  
+- **may_indicate**: 书中列出蓄电池亏电的可能原因之一：车辆后加装设备（如防盗器、音响、倒车雷达及导航设备）导致漏电。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p56:e1.  
+- **may_indicate**: 书中列出蓄电池亏电的可能原因之一：交流发电机不发电。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p56:e1.  
+- **may_indicate**: 书中列出蓄电池亏电的可能原因之一：原车某些电气元器件（如音响和座椅加热器）故障导致漏电。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p56:e1.  
+- **has_diagnosis_step**: 拆下蓄电池负极线，把试灯串接在负极接线柱与负极线之间；试灯接入时闪几次后熄灭，约5s后重新点亮且不再熄灭，据此确认电路中确实存在漏电。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p56:e2.  
+- **has_diagnosis_step**: 确认车辆无后加装设备，挂入P位、拔出点火钥匙并关闭所有用电设备后再次串入试灯；试灯点亮后先拔发动机舱熔丝/继电器盒内22号熔丝，试灯立即熄灭，由此判定22号熔丝所辖支路中存在漏电。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p56:e2.  
+- **has_finding**: 查电路图知22号熔丝分出2条支路，其中一条去往交流发电机；实测发电机输出电压正常，该支路故障被排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p56:e2.  
+- **has_diagnosis_step**: 22号熔丝的另一条支路经4号、8号、10号、15号、19号、20号和23号熔丝供电；依次拔下这些熔丝，拔到20号熔丝时试灯立即熄灭，由此确定漏电点在20号熔丝之后的线路中。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p56:e2.  
+- **has_diagnosis_step**: 20号熔丝经12～17号熔丝为6条支路供电；将20号熔丝装复原位后依次拔下12～17号熔丝，拔到17号熔丝时试灯立即熄灭，由此确定17号熔丝所辖支路漏电。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p56:e2.  
+- **has_finding**: 查电路图发现17号熔丝为前排乘客侧电动座椅滑动电动机供电；检查发现该座椅前后移动电动机开关的开关盖将开关卡滞在前移位置，把开关盖装回原位后试灯熄灭，反复试验故障未再出现。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e1.  
+- **has_outcome**: 修复右前座椅电动机前后移动开关后，蓄电池亏电故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e1.  
+- **has_symptom**: 一辆2008年款广州本田雅阁2.0L轿车（配置R20A3发动机）早上无法正常起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e2.  
+- **has_diagnosis_step**: 现场确认起动机能运转但运转无力；用万用表测得蓄电池电压在12.4V以上，说明蓄电池没有故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e2.  
+- **has_diagnosis_step**: 用试灯检查起动线路并更换起动机断电继电器后进行起动试车，故障依旧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e2.  
+- **has_finding**: 起动几次后发现蓄电池负极连接接头异常过热，说明车身搭铁存在接触不良；进一步检查发现蓄电池负极导线与发动机机体的搭铁连接松动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e2.  
+- **has_outcome**: 将松动的搭铁连接重新紧固后，发动机正常起动，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e2.  
+- **has_symptom**: 一辆2007年款广州本田雅阁2.4L轿车行驶约9.6万km，出现发动机起动困难。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e3.  
+- **has_diagnosis_step**: 检查蓄电池电压正常；火花塞无潮湿或积炭现象；把燃油压力表接入燃油管路起动发动机，测得油压360kPa，在正常技术范围内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e3.  
+- **has_finding**: 起动时感觉起动机运转无力；考虑到该车已行驶约10万km，怀疑起动机保养不当，拆下起动机单独测试，仍运转无力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e3.  
+- **has_finding**: 分解起动机后发现电刷磨损严重，已经达到极限位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e3.  
+- **has_outcome**: 用细砂纸把换向器表面打磨一遍，再装回去，发动机便能正常起动，故障随之排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e3.  
+- **has_symptom**: 一辆2008年款广州本田雅阁2.0L轿车的起动机出现异常的响声。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e4.  
+- **has_finding**: 起动发动机时，起动瞬间出现咔哒的响声，发动机正常起动后异响消除；根据故障现象确认为起动机齿轮损坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e4.  
+- **has_finding**: 拆下并分解起动机，发现起动机齿轮严重磨损且齿轮上有裂痕；由于齿轮不能单独拆开，需要更换超速离合器总成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e4.  
+- **has_outcome**: 装复时给内部轴承添加润滑剂进行保养，之后起动发动机一切正常，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e4.  
+- **has_symptom**: 一辆2008年款广州本田雅阁2.0L轿车行驶4.9万km后，出现充电指示灯间歇性点亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e1.  
+- **has_finding**: 起动发动机并将转速升至2000r/min，接通前照灯后用万用表测交流发电机端电压，电压在12.5～14.5V之间变化，低于13.9～15.1V的标准值，说明发电机发电量稍微偏低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e1.  
+- **has_finding**: 拆下并分解发电机，内部有较多黑色粉末状异物，电刷严重磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e1.  
+- **has_diagnosis_step**: 更换发电机电刷装复后起动检查，电压恢复正常但指示灯仍间歇点亮，说明充电电路仍有故障；用HDS对仪表控制模块做自诊断测试，进入自诊断模式时充电系统指示灯闪烁正常，说明仪表没有故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e1.  
+- **has_outcome**: 查看维修手册并对电路测试均未发现故障，对ECM/PCM进行升级后，故障指示灯恢复正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e1.  
+- **has_symptom**: 一辆2007年款广州本田雅阁2.4L轿车行车中充电指示灯突然亮起；在修配厂被判定为发电机电压调节器损坏并加装了外置式外搭铁电压调节器，试车正常，但行驶不久发动机突然熄火；检查发现给ECM/PCM供电的一个7.5A熔丝烧断，换用仅有的15A熔丝后一开点火开关该熔丝立即烧断，车辆无法起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e2.  
+- **has_finding**: 检查确认发电机电压调节器已被烧坏：其安装位置距发动机排气管太近，散热困难加上排气管高温，导致内部磁场晶体管击穿短路，磁场失控使发电机输出电压异常升高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e2.  
+- **has_finding**: 拆解ECM/PCM检测，发现其电源稳压二极管已被击穿短路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e2.  
+- **has_outcome**: 对电压调节器修理后，更换被击穿的电源稳压二极管，装复电脑并重新更换7.5A熔丝，试车一切正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e2.  
+- **has_symptom**: 一辆2008年款广州本田雅阁2.0L轿车仅行驶4500km就出现发动机故障指示灯点亮、加速性能不良；熄火后再次起动车辆恢复正常，行驶一段时间后故障指示灯再次点亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e3.  
+- **has_diagnosis_step**: 使用HDS读取故障码，得P0351：1号气缸点火线圈电路故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e3.  
+- **may_indicate**: 书中分析产生P0351的可能原因之一：点火线圈控制线断路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e3.  
+- **may_indicate**: 书中分析产生P0351的可能原因之一：搭铁线断路或短路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e3.  
+- **may_indicate**: 书中分析产生P0351的可能原因之一：电源线断路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e3.  
+- **may_indicate**: 书中分析产生P0351的可能原因之一：点火线圈搭铁线断路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e3.  
+- **may_indicate**: 书中分析产生P0351的可能原因之一：ECM/PCM内部电路故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e3.  
+- **may_indicate**: 书中分析产生P0351的可能原因之一：点火开关电路故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e3.  
+- **has_diagnosis_step**: 对书中列出的6项可能原因分别检查，各项均正常；根据以往经验更换1缸点火线圈及火花塞并试车，故障指示灯未点亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e1.  
+- **has_diagnosis_step**: 交车次日故障复发；查看2008年款雅阁维修手册按其步骤排查，先记录定格数据及车载快摄数据再用HDS清除故障码；复查无任何DTC，说明是间歇性故障、此时系统正常，应检查点火线圈和ECM/PCM是否连接不良或端子松动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e1.  
+- **has_finding**: 起动发动机通过数据列表观察各缸失火情况，1缸全部失火数达29次，明显多于其他气缸且运行中不断失火；将1缸点火线圈插头稍用力拉一下，1缸立即连续失火，用力按紧插头失火消失，由此判断是该插头连接不良造成1缸失火；当1缸失火次数超过规定次数后故障指示灯点亮、1缸停止工作，所以灯亮后车辆加速无力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e1.  
+- **has_outcome**: 将1缸点火线圈插头的每个插脚都拔出，重新钳紧后装回；起动车辆再次轻拉该插头，通过HDS未再发现异常失火，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e1.  
+- **has_note**: 维修小结①：对于带有故障码的车辆，应当按照维修手册的步骤进行故障排查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e1.  
+- **has_note**: 维修小结②：维修完成后应在与故障码产生时相似的行驶条件下试车，以确认故障已排除；定格数据记录了故障码产生时车辆的行驶状态，因此保存定格数据非常重要。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e1.  
+- **has_note**: 维修小结③：HDS数据列表中包含失火参数的信息，掌握失火判定方法非常重要。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e1.  
+- **has_symptom**: 一辆2008年款广州本田雅阁2.0L轿车（配置R20A3发动机）出现MIL（故障指示灯）异常亮起。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e2.  
+- **has_diagnosis_step**: 用HDS读取发动机故障码，显示DTC P0563：ECM/PCM电源电路电压故障；用HDS清除DTC后重新检查仍出现P0563，说明系统确实存在故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e2.  
+- **has_diagnosis_step**: 查看ECM/PCM电路图，对ECM/PCM供电端子A6及PGM-FI主继电器1进行检查：将蓄电池正极接至继电器4号端子、负极接3号端子时，用万用表测得1号与2号端子之间导通；但断开正极线后1号与2号端子之间仍然导通，说明PGM-FI主继电器1工作不正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e2.  
+- **has_finding**: 打开该PGM-FI主继电器1，发现其内部有烧结现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e2.  
+- **has_outcome**: 重新更换PGM-FI主继电器1并清除故障码后，指示灯恢复正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e2.  
+- **has_symptom**: 一辆2007年款广州本田雅阁2.4L轿车，车主反映怠速过高；在4S店做了发动机免拆清洗后怠速恢复正常，但要转动2～3次点火开关才能正常起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e1.  
+- **has_diagnosis_step**: 拆下火花塞检查技术状况未发现异常；连接燃油压力表，打开点火开关起动车辆并把发动机转速提高到3500r/min，此时油压为360kPa，说明工作油压正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e1.  
+- **has_finding**: 关闭点火开关后发现燃油保持压力下降，2min内燃油压力降到250kPa，说明燃油泄压严重；根据维修经验判断一般为燃油压力调节器损坏，建议车主进行油路保养。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e1.  
+- **has_outcome**: 拆下电动燃油泵总成，更换汽油油泵滤网、汽油滤清器和油压调节阀后装回试车，首次起动发动机即能马上起动；路试加速性能良好，故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e1.  
+- **has_symptom**: 一辆2007年款广州本田雅阁2.4L轿车（配置K24A4发动机，行驶里程11.2万km）在行驶过程中突然熄火，且熄火后起动困难。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e2.  
+- **has_diagnosis_step**: 拆检火花塞无异常；检查高压火发现时有时无，说明点火系统工作异常；起动发动机用燃油压力表测得工作油压约310kPa，为正常状态；拆下节气门体未发现积炭；关闭点火开关断开喷油器插头，测得喷油器工作电压与点火系统一样呈间歇性工作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e2.  
+- **has_finding**: 查找电路图，根据故障共同点同时出现在点火系统和油路上的情况并结合维修经验检查，发现搭铁线端G101未安装到位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e2.  
+- **has_outcome**: 重新安装搭铁线后，发动机起动正常，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e2.  
+- **has_note**: 书中把起动困难的故障分为几类来处理：查故障时既离不开维修资料，也要靠平时积累的诊断经验。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e2.  
+- **has_symptom**: 一辆2007年款广州本田雅阁2.4L轿车（配置K24A4发动机）行驶8.5万km后，发动机动力性越来越差、急加速无力，并且冷车时起动困难、怠速发抖。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e3.  
+- **has_diagnosis_step**: 用HDS读取发动机故障码无任何显示；把燃油压力表接入管路，起动发动机时燃油压力为340kPa，在规定技术标准内；发动机运转时用手指触摸各喷油器均有振动感，说明喷油器工作正常；拆检火花塞为原厂铂金火花塞，间隙1.0mm，符合标准。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e3.  
+- **has_finding**: 征求车主同意后对发动机进行油电路清洗，拆下喷油器时发现其中2个喷油器旁边附有胶状物质，说明喷油器存在堵塞故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e3.  
+- **has_diagnosis_step**: 用超声波清洗机把 4 个喷油器洗净后，喷油量和雾化都已恢复正常；随后清洗并装复节气门体，再用 HDS 完成发动机怠速匹配。（本案例在本页末尾截断，后续内容在下一页）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e3.  
+- **has_note**: 书中将发动机起动困难分为曲轴不能转动或转动很慢、曲轴转动正常但不能起动两大类，并分别给出诊断流程（图3-1、图3-2，流程图内部文字本次无法读取）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e3.  
 - **lists_dtc**: 表 1-2 中故障码 P0301 对应的检测项目是「检测到1号气缸缺火」，MIL 状态为点亮。  
   Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
 - **lists_dtc**: 表 1-2 中故障码 P0302 对应的检测项目是「检测到2号气缸缺火」，MIL 状态为点亮。  

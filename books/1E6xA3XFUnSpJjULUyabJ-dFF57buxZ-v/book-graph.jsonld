@@ -35,7 +35,7 @@
     {
       "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
       "@type": "auto:KnowledgeGraph",
-      "canonicalJson": "{\"book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"coverage_summary\":{\"assets_processed\":85,\"assets_total\":145,\"pages_blocked\":234,\"pages_processed\":69,\"pages_total\":303,\"sections_closed\":10,\"sections_total\":10},\"generation_receipt\":{\"chapters\":[\"c03s123\",\"c03s3\",\"c04a\",\"c04b\",\"c04c\",\"c04d\",\"c05a\",\"c05b\",\"c05c\",\"c05d\"],\"extractors\":[\"glm-flash-free\",\"kimi-executor\",\"main-session (GLM-5.4)\",\"main-session (k3.1-pro-highspeed)\"],\"generated_utc\":\"2026-11-30T03:49:54+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"b0d3c1dde4b05b9fdf8a2def34f8bab3a34709cf984bc0b106ec5d70406c53fd\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":10,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":41,\"id\":\"c03s123\",\"label\":\"第三章 阀体的失效与检测 一、二节及三节开头\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":36},{\"end_pdf_page\":52,\"id\":\"c03s3\",\"label\":\"第三章 三、阀体检测方法（续：湿气/真空/气压/光照/摆动等测试法、真空测试台及校验、流量测试）+ 四、巧用油压表开头（pdf 42-52）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":42},{\"end_pdf_page\":58,\"id\":\"c04a\",\"label\":\"第三章末：使用油压表诊断（解码器油压值的局限、油压测试口、使用油压表的五种情况与五条规则、主油压与离合器油路检测口、10% 判据、油泵检查、换档冲击与电控单元命令、读数波动）+ 第四章 阀体的翻新工艺 一、工具的使用：1. 阀体零件卡死后使用的工具（图4-1~4-4）、2. 其他实用小工具（图4-5 清单 1-18，图4-6）、3. 阀体的清洁工具（图4-7）、4. 密封圈的安装工具（起始）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":53},{\"end_pdf_page\":64,\"id\":\"c04b\",\"label\":\"第四章 一、4. 密封圈的安装工具（续：O-Lube 润滑膏与 PTFE 环，图4-8~4-10）+ 二、阀体平面的平整（图4-11~4-15）+ 三、如何建立一个简单实用的阀体修复平台（图4-16、4-17）+ 01M/01N 主调压阀孔铰孔修复的定位与夹紧（图4-18~4-20，未完）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":59},{\"end_pdf_page\":70,\"id\":\"c04c\",\"label\":\"第四章 三（续）铰孔的驱动与去毛刺、平台用于油泵体与 AFL 阀盖板（图4-21~4-25）+ 四、如何延长铰刀的使用寿命（定位不准、失圆、粗糙、偏小的原因，铝屑堆积与 EZE-LAP-HONE，吹气法；图4-26~4-35，末句截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":65},{\"end_pdf_page\":76,\"id\":\"c04d\",\"label\":\"第四章末：吹气法收尾与手工铰孔（图4-36、4-37）+ 第五章 变速器的电磁阀：一、电磁阀的失效与检测（机械/电路失效、供油、加热检查）+ 1. 开关电磁阀（阻值、供电、底座、输入油压、欧姆表/气压/示波器测试）+ 2. 电磁阀组（5R55N）+ 3. 脉宽调制电磁阀开头\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":71},{\"end_pdf_page\":82,\"id\":\"c05a\",\"label\":\"第五章 变速器的电磁阀：3. 脉宽调制电磁阀收尾 + 4. 线性电磁阀（原理对比、表5-1、GM 4T60E 32Hz、AW55-50SN 300Hz、应用与安装、检查要点、09G/AW6 真空测试与热态卡滞检测）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":77},{\"end_pdf_page\":88,\"id\":\"c05b\",\"label\":\"第五章（续）通用 6T40 VFS 电磁阀（600～900Hz、常开/常闭）、ZF6HP 900～1200Hz、有效占空比、低频 250～600Hz、供油与淹没机理、09G N90/N92/N93、AFL 阀与真空测试、6HP 锁止油路、调压阀修复（01M/01N 句截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":83},{\"end_pdf_page\":94,\"id\":\"c05c\",\"label\":\"第五章（续）01M/01N 调压阀磨损、奔驰 722.9 双调压阀、5HP19/01V 小阀板降压阀、09G 双调压阀与阀套改良、爱信线性电磁阀的再制造（分解、铜套更换、压合、接头修复件 59947-60）+ 四、不同流量设计对离合器的作用（引言截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":89},{\"end_pdf_page\":100,\"id\":\"c05d\",\"label\":\"第五章 四、电磁阀不同流量的设计对离合器的作用：1. 线性电磁阀（09G/N92 K1 油路、U660E 高流量直接控制）+ 2. EDS 电磁阀（ZF6HP/6T40/6R80，流量波段与互换性、污染清洗、节流孔扩大法失效）+ 第六章 通用6档变速器的压力开关 第一页\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":95}],\"source\":{\"drive_file_id\":\"1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"edition\":\"第2版\",\"isbn\":null,\"pdf_page_count\":303,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"b0d3c1dde4b05b9fdf8a2def34f8bab3a34709cf984bc0b106ec5d70406c53fd\",\"title\":\"汽车自动变速器阀体诊断与修复技术（第2版）\"}}",
+      "canonicalJson": "{\"book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"coverage_summary\":{\"assets_processed\":87,\"assets_total\":154,\"pages_blocked\":228,\"pages_processed\":75,\"pages_total\":303,\"sections_closed\":11,\"sections_total\":11},\"generation_receipt\":{\"chapters\":[\"c03s123\",\"c03s3\",\"c04a\",\"c04b\",\"c04c\",\"c04d\",\"c05a\",\"c05b\",\"c05c\",\"c05d\",\"c06a\"],\"extractors\":[\"glm-flash-free\",\"kimi-executor\",\"main-session (GLM-5.4)\",\"main-session (k3.1-pro-highspeed)\"],\"generated_utc\":\"2026-11-30T06:43:11+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"b0d3c1dde4b05b9fdf8a2def34f8bab3a34709cf984bc0b106ec5d70406c53fd\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":11,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":41,\"id\":\"c03s123\",\"label\":\"第三章 阀体的失效与检测 一、二节及三节开头\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":36},{\"end_pdf_page\":52,\"id\":\"c03s3\",\"label\":\"第三章 三、阀体检测方法（续：湿气/真空/气压/光照/摆动等测试法、真空测试台及校验、流量测试）+ 四、巧用油压表开头（pdf 42-52）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":42},{\"end_pdf_page\":58,\"id\":\"c04a\",\"label\":\"第三章末：使用油压表诊断（解码器油压值的局限、油压测试口、使用油压表的五种情况与五条规则、主油压与离合器油路检测口、10% 判据、油泵检查、换档冲击与电控单元命令、读数波动）+ 第四章 阀体的翻新工艺 一、工具的使用：1. 阀体零件卡死后使用的工具（图4-1~4-4）、2. 其他实用小工具（图4-5 清单 1-18，图4-6）、3. 阀体的清洁工具（图4-7）、4. 密封圈的安装工具（起始）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":53},{\"end_pdf_page\":64,\"id\":\"c04b\",\"label\":\"第四章 一、4. 密封圈的安装工具（续：O-Lube 润滑膏与 PTFE 环，图4-8~4-10）+ 二、阀体平面的平整（图4-11~4-15）+ 三、如何建立一个简单实用的阀体修复平台（图4-16、4-17）+ 01M/01N 主调压阀孔铰孔修复的定位与夹紧（图4-18~4-20，未完）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":59},{\"end_pdf_page\":70,\"id\":\"c04c\",\"label\":\"第四章 三（续）铰孔的驱动与去毛刺、平台用于油泵体与 AFL 阀盖板（图4-21~4-25）+ 四、如何延长铰刀的使用寿命（定位不准、失圆、粗糙、偏小的原因，铝屑堆积与 EZE-LAP-HONE，吹气法；图4-26~4-35，末句截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":65},{\"end_pdf_page\":76,\"id\":\"c04d\",\"label\":\"第四章末：吹气法收尾与手工铰孔（图4-36、4-37）+ 第五章 变速器的电磁阀：一、电磁阀的失效与检测（机械/电路失效、供油、加热检查）+ 1. 开关电磁阀（阻值、供电、底座、输入油压、欧姆表/气压/示波器测试）+ 2. 电磁阀组（5R55N）+ 3. 脉宽调制电磁阀开头\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":71},{\"end_pdf_page\":82,\"id\":\"c05a\",\"label\":\"第五章 变速器的电磁阀：3. 脉宽调制电磁阀收尾 + 4. 线性电磁阀（原理对比、表5-1、GM 4T60E 32Hz、AW55-50SN 300Hz、应用与安装、检查要点、09G/AW6 真空测试与热态卡滞检测）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":77},{\"end_pdf_page\":88,\"id\":\"c05b\",\"label\":\"第五章（续）通用 6T40 VFS 电磁阀（600～900Hz、常开/常闭）、ZF6HP 900～1200Hz、有效占空比、低频 250～600Hz、供油与淹没机理、09G N90/N92/N93、AFL 阀与真空测试、6HP 锁止油路、调压阀修复（01M/01N 句截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":83},{\"end_pdf_page\":94,\"id\":\"c05c\",\"label\":\"第五章（续）01M/01N 调压阀磨损、奔驰 722.9 双调压阀、5HP19/01V 小阀板降压阀、09G 双调压阀与阀套改良、爱信线性电磁阀的再制造（分解、铜套更换、压合、接头修复件 59947-60）+ 四、不同流量设计对离合器的作用（引言截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":89},{\"end_pdf_page\":100,\"id\":\"c05d\",\"label\":\"第五章 四、电磁阀不同流量的设计对离合器的作用：1. 线性电磁阀（09G/N92 K1 油路、U660E 高流量直接控制）+ 2. EDS 电磁阀（ZF6HP/6T40/6R80，流量波段与互换性、污染清洗、节流孔扩大法失效）+ 第六章 通用6档变速器的压力开关 第一页\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":95},{\"end_pdf_page\":106,\"id\":\"c06a\",\"label\":\"第六章 通用6档变速器的压力开关：结构与功能、失效与翻新检查、常闭原理、修复包 144510-09K 与工具 124740-TL30、压力开关与油路关系（表6-1）、第二代改动、6T70 电阻与测试台 + 二、维修技巧 1. 电路测试（6T70/75 完整，6L45-6L90 截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":101}],\"source\":{\"drive_file_id\":\"1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"edition\":\"第2版\",\"isbn\":null,\"pdf_page_count\":303,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"b0d3c1dde4b05b9fdf8a2def34f8bab3a34709cf984bc0b106ec5d70406c53fd\",\"title\":\"汽车自动变速器阀体诊断与修复技术（第2版）\"}}",
       "ontologyVersion": "automotive-books-kg-ontology-1.0",
       "reviewStatus": "GENERATED_REVIEW_PENDING",
       "schemaVersion": "1.0.0"
@@ -2138,6 +2138,236 @@
       "domain": "",
       "kind": "component",
       "label": "锁止调压阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "通用6档自动变速器",
+      "canonicalJson": "{\"applicability\":\"通用6档自动变速器\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"kind\":\"Component\",\"label\":\"压力开关\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "压力开关"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1102",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1102\",\"kind\":\"ECU\",\"label\":\"变速器电控单元\"}",
+      "domain": "",
+      "kind": "ECU",
+      "label": "变速器电控单元"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1103",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1103\",\"kind\":\"Component\",\"label\":\"离合器调压阀\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "离合器调压阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1104",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1104\",\"kind\":\"Sensor\",\"label\":\"输入速度传感器\"}",
+      "domain": "",
+      "kind": "Sensor",
+      "label": "输入速度传感器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1105",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1105\",\"kind\":\"Component\",\"label\":\"压力开关薄膜\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "压力开关薄膜"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1106",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "通用6T40",
+      "canonicalJson": "{\"applicability\":\"通用6T40\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1106\",\"kind\":\"System\",\"label\":\"6T40变速器\"}",
+      "domain": "",
+      "kind": "System",
+      "label": "6T40变速器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1107",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "通用6T70",
+      "canonicalJson": "{\"applicability\":\"通用6T70\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1107\",\"kind\":\"System\",\"label\":\"6T70变速器\"}",
+      "domain": "",
+      "kind": "System",
+      "label": "6T70变速器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1108",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "通用6T75",
+      "canonicalJson": "{\"applicability\":\"通用6T75\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1108\",\"kind\":\"System\",\"label\":\"6T75变速器\"}",
+      "domain": "",
+      "kind": "System",
+      "label": "6T75变速器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1109",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "通用6L45～6L90",
+      "canonicalJson": "{\"applicability\":\"通用6L45～6L90\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1109\",\"kind\":\"System\",\"label\":\"6L45～6L90系列变速器\"}",
+      "domain": "",
+      "kind": "System",
+      "label": "6L45～6L90系列变速器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1110",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "6T40",
+      "canonicalJson": "{\"applicability\":\"6T40\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1110\",\"kind\":\"Tool\",\"label\":\"6T40压力开关修复包（索奈克斯144510-09K）\"}",
+      "domain": "",
+      "kind": "Tool",
+      "label": "6T40压力开关修复包（索奈克斯144510-09K）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1111",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "6T70、6L45系列",
+      "canonicalJson": "{\"applicability\":\"6T70、6L45系列\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1111\",\"kind\":\"Tool\",\"label\":\"压力开关专用安装工具（工具包124740-TL30）\"}",
+      "domain": "",
+      "kind": "Tool",
+      "label": "压力开关专用安装工具（工具包124740-TL30）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1112",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1112\",\"kind\":\"FaultCode\",\"label\":\"故障码P0752\"}",
+      "domain": "",
+      "kind": "FaultCode",
+      "label": "故障码P0752"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1113",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1113\",\"kind\":\"FaultCode\",\"label\":\"故障码P0872\"}",
+      "domain": "",
+      "kind": "FaultCode",
+      "label": "故障码P0872"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1114",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1114\",\"kind\":\"FaultCode\",\"label\":\"故障码P0877\"}",
+      "domain": "",
+      "kind": "FaultCode",
+      "label": "故障码P0877"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1115",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1115\",\"kind\":\"FaultCode\",\"label\":\"故障码P0989\"}",
+      "domain": "",
+      "kind": "FaultCode",
+      "label": "故障码P0989"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1116",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1116\",\"kind\":\"Component\",\"label\":\"TCC锁止离合器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "TCC锁止离合器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1117",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "新款（第二代）通用6档变速器",
+      "canonicalJson": "{\"applicability\":\"新款（第二代）通用6档变速器\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1117\",\"kind\":\"Method\",\"label\":\"离合器脉冲学习\"}",
+      "domain": "",
+      "kind": "Method",
+      "label": "离合器脉冲学习"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1118",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1118\",\"kind\":\"Tool\",\"label\":\"压力开关测试台\"}",
+      "domain": "",
+      "kind": "Tool",
+      "label": "压力开关测试台"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1119",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1119\",\"kind\":\"Component\",\"label\":\"阀体密封隔板\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "阀体密封隔板"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1120",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1120\",\"kind\":\"Symptom\",\"label\":\"不可能的档位/错误传动比类故障码\"}",
+      "domain": "",
+      "kind": "Symptom",
+      "label": "不可能的档位/错误传动比类故障码"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1121",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "6T40阀体",
+      "canonicalJson": "{\"applicability\":\"6T40阀体\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1121\",\"kind\":\"Component\",\"label\":\"电磁阀调压阀\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "电磁阀调压阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1122",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "6T40阀体",
+      "canonicalJson": "{\"applicability\":\"6T40阀体\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1122\",\"kind\":\"Component\",\"label\":\"离合器增压阀\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "离合器增压阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1123",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1123\",\"kind\":\"Tool\",\"label\":\"欧姆表\"}",
+      "domain": "",
+      "kind": "Tool",
+      "label": "欧姆表"
     },
     {
       "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k12",
@@ -17661,6 +17891,1356 @@
       "value": "输入电控单元的档位信息由每个压力开关的状态决定；每个压力开关各与一个离合器及一个离合器调压阀相连；电控单元监视压力开关动作并结合输入速度传感器的变化，测定离合器接合与释放的正时。"
     },
     {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0001",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 通用6档自动变速器\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0001\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"压力开关的设计功能之一是告诉变速器电控单元目前变速器选择在哪个档位。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"unknowns\":\"\",\"value\":\"向变速器电控单元报告目前变速器选择的档位\"}",
+      "conditions": [
+        "适用对象: 通用6档自动变速器"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "压力开关的设计功能之一是告诉变速器电控单元目前变速器选择在哪个档位。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "unknowns": "",
+      "value": "向变速器电控单元报告目前变速器选择的档位"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0002",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 通用6档自动变速器\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0002\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"压力开关的设计功能之二是告诉电控单元关于离合器换档的正时信息。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"unknowns\":\"\",\"value\":\"向电控单元提供离合器换档的正时信息\"}",
+      "conditions": [
+        "适用对象: 通用6档自动变速器"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "压力开关的设计功能之二是告诉电控单元关于离合器换档的正时信息。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "unknowns": "",
+      "value": "向电控单元提供离合器换档的正时信息"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0003",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 通用6档自动变速器\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0003\",\"object_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1103\",\"predicate\":\"connected_to\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"每个压力开关都和一个离合器及相应的离合器调压阀相连，输入电控单元的档位信息由各压力开关的通断状态决定。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 通用6档自动变速器"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1103",
+      "predicate": "connected_to",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "每个压力开关都和一个离合器及相应的离合器调压阀相连，输入电控单元的档位信息由各压力开关的通断状态决定。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0004",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 通用6档自动变速器\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0004\",\"object_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"predicate\":\"monitors\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"变速器电控单元通过监视各压力开关的动作并结合输入速度传感器的变化信息，来测量离合器接合与释放的正时性。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1102\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 通用6档自动变速器"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "predicate": "monitors",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "变速器电控单元通过监视各压力开关的动作并结合输入速度传感器的变化信息，来测量离合器接合与释放的正时性。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1102",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0005",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 通用6档自动变速器\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0005\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"由于离合器作用油压受调节控制，电控单元依据压力传感器传来的信息监测离合器随时间产生的磨损，并判断是否需要对离合器的正时性进行调整和补偿。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1102\",\"unknowns\":\"\",\"value\":\"根据压力传感器信息跟踪离合器磨损并判断是否需要正时补偿\"}",
+      "conditions": [
+        "适用对象: 通用6档自动变速器"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "由于离合器作用油压受调节控制，电控单元依据压力传感器传来的信息监测离合器随时间产生的磨损，并判断是否需要对离合器的正时性进行调整和补偿。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1102",
+      "unknowns": "",
+      "value": "根据压力传感器信息跟踪离合器磨损并判断是否需要正时补偿"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0006",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"压\",\"力\",\"开\",\"关\",\"失\",\"效\",\"时\",\"适用对象: 通用6档自动变速器\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0006\",\"object_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1112\",\"predicate\":\"triggers\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"一个压力开关失效时会引发故障码P0752（书中列为可能引发的故障码之一）。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "压",
+        "力",
+        "开",
+        "关",
+        "失",
+        "效",
+        "时",
+        "适用对象: 通用6档自动变速器"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1112",
+      "predicate": "triggers",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "一个压力开关失效时会引发故障码P0752（书中列为可能引发的故障码之一）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0007",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"压\",\"力\",\"开\",\"关\",\"失\",\"效\",\"时\",\"适用对象: 通用6档自动变速器\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0007\",\"object_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1113\",\"predicate\":\"triggers\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"一个压力开关失效时会引发故障码P0872（书中列为可能引发的故障码之一）。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "压",
+        "力",
+        "开",
+        "关",
+        "失",
+        "效",
+        "时",
+        "适用对象: 通用6档自动变速器"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1113",
+      "predicate": "triggers",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "一个压力开关失效时会引发故障码P0872（书中列为可能引发的故障码之一）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0008",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"压\",\"力\",\"开\",\"关\",\"失\",\"效\",\"时\",\"适用对象: 通用6档自动变速器\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0008\",\"object_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1114\",\"predicate\":\"triggers\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"一个压力开关失效时会引发故障码P0877（书中列为可能引发的故障码之一）。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "压",
+        "力",
+        "开",
+        "关",
+        "失",
+        "效",
+        "时",
+        "适用对象: 通用6档自动变速器"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1114",
+      "predicate": "triggers",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "一个压力开关失效时会引发故障码P0877（书中列为可能引发的故障码之一）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0009",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"压\",\"力\",\"开\",\"关\",\"失\",\"效\",\"时\",\"适用对象: 通用6档自动变速器\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0009\",\"object_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1115\",\"predicate\":\"triggers\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"一个压力开关失效时会引发故障码P0989（书中列为可能引发的故障码之一）。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "压",
+        "力",
+        "开",
+        "关",
+        "失",
+        "效",
+        "时",
+        "适用对象: 通用6档自动变速器"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1115",
+      "predicate": "triggers",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "一个压力开关失效时会引发故障码P0989（书中列为可能引发的故障码之一）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0010",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"压\",\"力\",\"开\",\"关\",\"失\",\"效\",\"时\",\"适用对象: 通用6档自动变速器\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0010\",\"object_id\":null,\"predicate\":\"failure_symptoms\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"出现上述压力开关故障码的车辆还会进入爬行模式。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"unknowns\":\"\",\"value\":\"压力开关失效的车辆会进入爬行模式\"}",
+      "conditions": [
+        "压",
+        "力",
+        "开",
+        "关",
+        "失",
+        "效",
+        "时",
+        "适用对象: 通用6档自动变速器"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1"
+      ],
+      "measurement": null,
+      "predicate": "failure_symptoms",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "出现上述压力开关故障码的车辆还会进入爬行模式。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "unknowns": "",
+      "value": "压力开关失效的车辆会进入爬行模式"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0011",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"翻\",\"新\",\"6\",\"T\",\"系\",\"列\",\"变\",\"速\",\"器\",\"时\",\"适用对象: 通用6T系列变速器\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0011\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"翻新6T系列变速器时需要检查变速器电控单元里的各个压力开关，查看其薄膜是否有折皱或者破损。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"unknowns\":\"\",\"value\":\"翻新6T系列变速器时检查电控单元内各压力开关薄膜是否有折皱或破损\"}",
+      "conditions": [
+        "翻",
+        "新",
+        "6",
+        "T",
+        "系",
+        "列",
+        "变",
+        "速",
+        "器",
+        "时",
+        "适用对象: 通用6T系列变速器"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "翻新6T系列变速器时需要检查变速器电控单元里的各个压力开关，查看其薄膜是否有折皱或者破损。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "unknowns": "",
+      "value": "翻新6T系列变速器时检查电控单元内各压力开关薄膜是否有折皱或破损"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0012",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 通用6档自动变速器\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0012\",\"object_id\":null,\"predicate\":\"failure_cause\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"油压过高，或ATF中混入的杂质与颗粒，会损伤薄膜的密封和保护能力，使其下方的金属活塞与触头直接暴露于污染物之中。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1105\",\"unknowns\":\"\",\"value\":\"油压过高或ATF混入杂质颗粒破坏薄膜，使金属活塞和触头暴露于污染物\"}",
+      "conditions": [
+        "适用对象: 通用6档自动变速器"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1"
+      ],
+      "measurement": null,
+      "predicate": "failure_cause",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "油压过高，或ATF中混入的杂质与颗粒，会损伤薄膜的密封和保护能力，使其下方的金属活塞与触头直接暴露于污染物之中。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1105",
+      "unknowns": "",
+      "value": "油压过高或ATF混入杂质颗粒破坏薄膜，使金属活塞和触头暴露于污染物"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0013",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6T40、第一代6T70\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0013\",\"object_id\":null,\"predicate\":\"has_structure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"6T40的压力开关存在新旧两种设计，第一代6T70只有一种压力开关设计；这三种设计都是常闭型的。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"unknowns\":\"\",\"value\":\"6T40有新旧两种设计，第一代6T70只有一种设计；三种均为常闭型\"}",
+      "conditions": [
+        "适用对象: 6T40、第一代6T70"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_structure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "6T40的压力开关存在新旧两种设计，第一代6T70只有一种压力开关设计；这三种设计都是常闭型的。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "unknowns": "",
+      "value": "6T40有新旧两种设计，第一代6T70只有一种设计；三种均为常闭型"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0014",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 通用6档自动变速器\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0014\",\"object_id\":null,\"predicate\":\"working_principle\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"常闭型压力开关在没有液压作用时允许电流通过；当液压导向压力开关时，薄膜被液压压下并压在活塞和金属片上，使上下触点分离，从而阻隔电流。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"unknowns\":\"\",\"value\":\"常闭型：无液压时导通；液压压下薄膜使上下触点分离而断电\"}",
+      "conditions": [
+        "适用对象: 通用6档自动变速器"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e2"
+      ],
+      "measurement": null,
+      "predicate": "working_principle",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "常闭型压力开关在没有液压作用时允许电流通过；当液压导向压力开关时，薄膜被液压压下并压在活塞和金属片上，使上下触点分离，从而阻隔电流。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "unknowns": "",
+      "value": "常闭型：无液压时导通；液压压下薄膜使上下触点分离而断电"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0015",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 通用6档自动变速器\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0015\",\"object_id\":null,\"predicate\":\"failure_mode\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"薄膜或密封圈一旦磨损，污染物便会侵入开关的接触区域，从而妨碍电流正常通过。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1105\",\"unknowns\":\"\",\"value\":\"薄膜或密封圈磨损后杂质进入接触区域，影响电流流通\"}",
+      "conditions": [
+        "适用对象: 通用6档自动变速器"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e2"
+      ],
+      "measurement": null,
+      "predicate": "failure_mode",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "薄膜或密封圈一旦磨损，污染物便会侵入开关的接触区域，从而妨碍电流正常通过。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1105",
+      "unknowns": "",
+      "value": "薄膜或密封圈磨损后杂质进入接触区域，影响电流流通"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0016",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 通用6档自动变速器\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p102:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0016\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"压力开关损坏时不再需要更换整个电控单元，只要拆开压力开关，更换其中的O形圈、D形圈、压片和金属垫圈即可，通过维修可避免购买昂贵的变速器电控单元。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"unknowns\":\"\",\"value\":\"拆开压力开关，更换O形圈、D形圈、压片和金属垫圈即可修复，无需更换整个电控单元\"}",
+      "conditions": [
+        "适用对象: 通用6档自动变速器"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p102:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "压力开关损坏时不再需要更换整个电控单元，只要拆开压力开关，更换其中的O形圈、D形圈、压片和金属垫圈即可，通过维修可避免购买昂贵的变速器电控单元。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "unknowns": "",
+      "value": "拆开压力开关，更换O形圈、D形圈、压片和金属垫圈即可修复，无需更换整个电控单元"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0017",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6T40\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p102:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0017\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"书中图6-5所示为6T40压力开关修复包，其索奈克斯零件号为144510-09K。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1110\",\"unknowns\":\"\",\"value\":\"索奈克斯零件号144510-09K\"}",
+      "conditions": [
+        "适用对象: 6T40"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p102:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "书中图6-5所示为6T40压力开关修复包，其索奈克斯零件号为144510-09K。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1110",
+      "unknowns": "",
+      "value": "索奈克斯零件号144510-09K"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0018",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"更\",\"换\",\"压\",\"力\",\"开\",\"关\",\"内\",\"部\",\"零\",\"件\",\"时\",\"适用对象: 6T70、6L45系列\"],\"counterexamples\":\"6T40系列不需要专用安装工具\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p102:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0018\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"6T70和6L45系列压力开关因结构不同，更换O形圈等零件时需使用专用安装工具（书中图6-6所示工具包124740-TL30），而6T40系列不需要该工具。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1111\",\"unknowns\":\"\",\"value\":\"6T70和6L45系列更换压力开关零件需专用安装工具124740-TL30，6T40不需要\"}",
+      "conditions": [
+        "更",
+        "换",
+        "压",
+        "力",
+        "开",
+        "关",
+        "内",
+        "部",
+        "零",
+        "件",
+        "时",
+        "适用对象: 6T70、6L45系列"
+      ],
+      "counterexamples": "6T40系列不需要专用安装工具",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p102:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "6T70和6L45系列压力开关因结构不同，更换O形圈等零件时需使用专用安装工具（书中图6-6所示工具包124740-TL30），而6T40系列不需要该工具。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1111",
+      "unknowns": "",
+      "value": "6T70和6L45系列更换压力开关零件需专用安装工具124740-TL30，6T40不需要"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0019",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 通用6档自动变速器\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p102:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0019\",\"object_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1103\",\"predicate\":\"supplied_by\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"共有4个离合器调压阀，各自把液压送往对应的一个压力开关，即4个调压阀与4个压力开关一一对应。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 通用6档自动变速器"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p102:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1103",
+      "predicate": "supplied_by",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "共有4个离合器调压阀，各自把液压送往对应的一个压力开关，即4个调压阀与4个压力开关一一对应。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0020",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 通用6档自动变速器\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p102:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0020\",\"object_id\":null,\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"与四个压力开关相连的调压阀为：1-2-3-4档、2-6档、3-5-R档和R-1/4-5-6档离合器调压阀（即每个档位组合各有一个调压阀）。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1103\",\"unknowns\":\"\",\"value\":\"1-2-3-4档、R-1/4-5-6档、2-6档、3-5-R档离合器调压阀\"}",
+      "conditions": [
+        "适用对象: 通用6档自动变速器"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p102:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "与四个压力开关相连的调压阀为：1-2-3-4档、2-6档、3-5-R档和R-1/4-5-6档离合器调压阀（即每个档位组合各有一个调压阀）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1103",
+      "unknowns": "",
+      "value": "1-2-3-4档、R-1/4-5-6档、2-6档、3-5-R档离合器调压阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0021",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 通用6档自动变速器\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0021\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"离合器调压阀响应电磁阀输出的调制油压并据此动作，调节送往相应离合器的供油压力；换言之，离合器的作用油压由这类调压阀控制。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1103\",\"unknowns\":\"\",\"value\":\"在电磁阀调制油压作用下调节流向相应离合器的供给油压\"}",
+      "conditions": [
+        "适用对象: 通用6档自动变速器"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "离合器调压阀响应电磁阀输出的调制油压并据此动作，调节送往相应离合器的供油压力；换言之，离合器的作用油压由这类调压阀控制。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1103",
+      "unknowns": "",
+      "value": "在电磁阀调制油压作用下调节流向相应离合器的供给油压"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0022",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"离\",\"合\",\"器\",\"调\",\"压\",\"阀\",\"处\",\"于\",\"休\",\"息\",\"位\",\"置\",\"时\",\"适用对象: 通用6档自动变速器\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0022\",\"object_id\":null,\"predicate\":\"working_principle\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"离合器调压阀的另一作用：当它处于休息位置时，把油压导向相应的压力开关，使开关中的薄膜被压下、开关处于打开位置，这样电控单元就知道该离合器目前处于释放状态。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1103\",\"unknowns\":\"\",\"value\":\"调压阀在休息位置时将油压导向压力开关，使其薄膜压下、开关打开，表示该离合器处于释放状态\"}",
+      "conditions": [
+        "离",
+        "合",
+        "器",
+        "调",
+        "压",
+        "阀",
+        "处",
+        "于",
+        "休",
+        "息",
+        "位",
+        "置",
+        "时",
+        "适用对象: 通用6档自动变速器"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e1"
+      ],
+      "measurement": null,
+      "predicate": "working_principle",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "离合器调压阀的另一作用：当它处于休息位置时，把油压导向相应的压力开关，使开关中的薄膜被压下、开关处于打开位置，这样电控单元就知道该离合器目前处于释放状态。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1103",
+      "unknowns": "",
+      "value": "调压阀在休息位置时将油压导向压力开关，使其薄膜压下、开关打开，表示该离合器处于释放状态"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0023",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 通用6档自动变速器\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0023\",\"object_id\":null,\"predicate\":\"has_method\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"电控单元根据哪些离合器在工作、哪些没在工作来判别变速器目前处于哪个档位；表6-1所列各压力开关在不同档位下的状态正是电控单元判别档位的依据。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1102\",\"unknowns\":\"\",\"value\":\"按各离合器是否工作（压力开关状态组合）判别当前档位，依据为表6-1\"}",
+      "conditions": [
+        "适用对象: 通用6档自动变速器"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_method",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "电控单元根据哪些离合器在工作、哪些没在工作来判别变速器目前处于哪个档位；表6-1所列各压力开关在不同档位下的状态正是电控单元判别档位的依据。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1102",
+      "unknowns": "",
+      "value": "按各离合器是否工作（压力开关状态组合）判别当前档位，依据为表6-1"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0024",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6T40（第一代）、6T70（第一代）\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0024\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表6-1的表注规定：符号x表示离合器调压阀被推动、压力开关受压并处于打开位置。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"unknowns\":\"该表注表述与正文“调压阀在休息位置时把油压导向压力开关使其打开”存在张力，reader无图像输入未能看图核对\",\"value\":\"表6-1中x=离合器调压阀被推动、压力开关受压、处于打开位置\"}",
+      "conditions": [
+        "适用对象: 6T40（第一代）、6T70（第一代）"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表6-1的表注规定：符号x表示离合器调压阀被推动、压力开关受压并处于打开位置。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "unknowns": "该表注表述与正文“调压阀在休息位置时把油压导向压力开关使其打开”存在张力，reader无图像输入未能看图核对",
+      "value": "表6-1中x=离合器调压阀被推动、压力开关受压、处于打开位置"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0025",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"档\",\"位\",\"P\",\"适用对象: 6T40（第一代）、6T70（第一代）\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0025\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表6-1中P档时标x（压力开关打开）的列为：6T40（第一代）的3-5-R，6T70（第一代）的3-5-R。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"unknowns\":\"\",\"value\":\"P档：6T40为3-5-R；6T70为3-5-R\"}",
+      "conditions": [
+        "档",
+        "位",
+        "P",
+        "适用对象: 6T40（第一代）、6T70（第一代）"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表6-1中P档时标x（压力开关打开）的列为：6T40（第一代）的3-5-R，6T70（第一代）的3-5-R。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "unknowns": "",
+      "value": "P档：6T40为3-5-R；6T70为3-5-R"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0026",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"档\",\"位\",\"R\",\"适用对象: 6T40（第一代）、6T70（第一代）\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0026\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表6-1中R档一行的压力开关状态：PDF文字层中该行未见任何x标记。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"unknowns\":\"R档行在文字层无x标记，无法确认原表即空白还是标记以图形方式绘制而丢失；reader无图像输入未能看图核对\",\"value\":\"表6-1中R档一行的压力开关状态：PDF文字层中该行未见任何x标记。\"}",
+      "conditions": [
+        "档",
+        "位",
+        "R",
+        "适用对象: 6T40（第一代）、6T70（第一代）"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表6-1中R档一行的压力开关状态：PDF文字层中该行未见任何x标记。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "unknowns": "R档行在文字层无x标记，无法确认原表即空白还是标记以图形方式绘制而丢失；reader无图像输入未能看图核对",
+      "value": "表6-1中R档一行的压力开关状态：PDF文字层中该行未见任何x标记。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0027",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"档\",\"位\",\"N\",\"适用对象: 6T40（第一代）、6T70（第一代）\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0027\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表6-1中N档时标x（压力开关打开）的列为：6T40（第一代）的3-5-R，6T70（第一代）的3-5-R。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"unknowns\":\"\",\"value\":\"N档：6T40为3-5-R；6T70为3-5-R\"}",
+      "conditions": [
+        "档",
+        "位",
+        "N",
+        "适用对象: 6T40（第一代）、6T70（第一代）"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表6-1中N档时标x（压力开关打开）的列为：6T40（第一代）的3-5-R，6T70（第一代）的3-5-R。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "unknowns": "",
+      "value": "N档：6T40为3-5-R；6T70为3-5-R"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0028",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"档\",\"位\",\"D\",\"1\",\"发\",\"动\",\"机\",\"制\",\"动\",\"档\",\"适用对象: 6T40（第一代）、6T70（第一代）\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0028\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表6-1中D1发动机制动档时标x的列为：6T40（第一代）的2-6与3-5-R，6T70（第一代）的3-5-R与2-6。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"unknowns\":\"\",\"value\":\"D1发动机制动档：6T40为2-6、3-5-R；6T70为3-5-R、2-6\"}",
+      "conditions": [
+        "档",
+        "位",
+        "D",
+        "1",
+        "发",
+        "动",
+        "机",
+        "制",
+        "动",
+        "档",
+        "适用对象: 6T40（第一代）、6T70（第一代）"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表6-1中D1发动机制动档时标x的列为：6T40（第一代）的2-6与3-5-R，6T70（第一代）的3-5-R与2-6。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "unknowns": "",
+      "value": "D1发动机制动档：6T40为2-6、3-5-R；6T70为3-5-R、2-6"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0029",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"档\",\"位\",\"D\",\"1\",\"适用对象: 6T40（第一代）、6T70（第一代）\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0029\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表6-1中D1档时标x的列为：6T40（第一代）的2-6、3-5-R、R-1/4-5-6，6T70（第一代）的3-5-R、2-6、R-1/4-5-6。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"unknowns\":\"\",\"value\":\"D1：6T40为2-6、3-5-R、R-1/4-5-6；6T70为3-5-R、2-6、R-1/4-5-6\"}",
+      "conditions": [
+        "档",
+        "位",
+        "D",
+        "1",
+        "适用对象: 6T40（第一代）、6T70（第一代）"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表6-1中D1档时标x的列为：6T40（第一代）的2-6、3-5-R、R-1/4-5-6，6T70（第一代）的3-5-R、2-6、R-1/4-5-6。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "unknowns": "",
+      "value": "D1：6T40为2-6、3-5-R、R-1/4-5-6；6T70为3-5-R、2-6、R-1/4-5-6"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0030",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"档\",\"位\",\"D\",\"2\",\"适用对象: 6T40（第一代）、6T70（第一代）\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0030\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表6-1中D2档时标x的列为：6T40（第一代）的3-5-R、R-1/4-5-6，6T70（第一代）的3-5-R、R-1/4-5-6。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"unknowns\":\"\",\"value\":\"D2：6T40为3-5-R、R-1/4-5-6；6T70为3-5-R、R-1/4-5-6\"}",
+      "conditions": [
+        "档",
+        "位",
+        "D",
+        "2",
+        "适用对象: 6T40（第一代）、6T70（第一代）"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表6-1中D2档时标x的列为：6T40（第一代）的3-5-R、R-1/4-5-6，6T70（第一代）的3-5-R、R-1/4-5-6。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "unknowns": "",
+      "value": "D2：6T40为3-5-R、R-1/4-5-6；6T70为3-5-R、R-1/4-5-6"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0031",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"档\",\"位\",\"D\",\"3\",\"适用对象: 6T40（第一代）、6T70（第一代）\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0031\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表6-1中D3档时标x的列为：6T40（第一代）的2-6、R-1/4-5-6，6T70（第一代）的2-6、R-1/4-5-6。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"unknowns\":\"\",\"value\":\"D3：6T40为2-6、R-1/4-5-6；6T70为2-6、R-1/4-5-6\"}",
+      "conditions": [
+        "档",
+        "位",
+        "D",
+        "3",
+        "适用对象: 6T40（第一代）、6T70（第一代）"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表6-1中D3档时标x的列为：6T40（第一代）的2-6、R-1/4-5-6，6T70（第一代）的2-6、R-1/4-5-6。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "unknowns": "",
+      "value": "D3：6T40为2-6、R-1/4-5-6；6T70为2-6、R-1/4-5-6"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0032",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"档\",\"位\",\"D\",\"4\",\"适用对象: 6T40（第一代）、6T70（第一代）\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0032\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表6-1中D4档时标x的列为：6T40（第一代）的2-6、3-5-R，6T70（第一代）的3-5-R、2-6。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"unknowns\":\"\",\"value\":\"D4：6T40为2-6、3-5-R；6T70为3-5-R、2-6\"}",
+      "conditions": [
+        "档",
+        "位",
+        "D",
+        "4",
+        "适用对象: 6T40（第一代）、6T70（第一代）"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表6-1中D4档时标x的列为：6T40（第一代）的2-6、3-5-R，6T70（第一代）的3-5-R、2-6。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "unknowns": "",
+      "value": "D4：6T40为2-6、3-5-R；6T70为3-5-R、2-6"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0033",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"档\",\"位\",\"D\",\"5\",\"适用对象: 6T40（第一代）、6T70（第一代）\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0033\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表6-1中D5档时标x的列为：6T40（第一代）的1-2-3-4、2-6，6T70（第一代）的1-2-3-4、2-6。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"unknowns\":\"\",\"value\":\"D5：6T40为1-2-3-4、2-6；6T70为1-2-3-4、2-6\"}",
+      "conditions": [
+        "档",
+        "位",
+        "D",
+        "5",
+        "适用对象: 6T40（第一代）、6T70（第一代）"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表6-1中D5档时标x的列为：6T40（第一代）的1-2-3-4、2-6，6T70（第一代）的1-2-3-4、2-6。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "unknowns": "",
+      "value": "D5：6T40为1-2-3-4、2-6；6T70为1-2-3-4、2-6"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0034",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"档\",\"位\",\"D\",\"6\",\"适用对象: 6T40（第一代）、6T70（第一代）\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0034\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表6-1中D6档时标x的列为：6T40（第一代）的1-2-3-4、3-5-R，6T70（第一代）的1-2-3-4、3-5-R。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"unknowns\":\"\",\"value\":\"D6：6T40为1-2-3-4、3-5-R；6T70为1-2-3-4、3-5-R\"}",
+      "conditions": [
+        "档",
+        "位",
+        "D",
+        "6",
+        "适用对象: 6T40（第一代）、6T70（第一代）"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表6-1中D6档时标x的列为：6T40（第一代）的1-2-3-4、3-5-R，6T70（第一代）的1-2-3-4、3-5-R。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "unknowns": "",
+      "value": "D6：6T40为1-2-3-4、3-5-R；6T70为1-2-3-4、3-5-R"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0035",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 美国市场6T40（2012年起）、6T70（2013年起）\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0035\",\"object_id\":null,\"predicate\":\"has_change\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"以美国市场为例，6T40自2012年、6T70自2013年起变速器设计出现较大改动，部分新款（第二代）变速器电脑已取消压力开关。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1106\",\"unknowns\":\"\",\"value\":\"美国市场6T40自2012年、6T70自2013年起设计大改，部分第二代变速器电脑不再带压力开关\"}",
+      "conditions": [
+        "适用对象: 美国市场6T40（2012年起）、6T70（2013年起）"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_change",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "以美国市场为例，6T40自2012年、6T70自2013年起变速器设计出现较大改动，部分新款（第二代）变速器电脑已取消压力开关。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1106",
+      "unknowns": "",
+      "value": "美国市场6T40自2012年、6T70自2013年起设计大改，部分第二代变速器电脑不再带压力开关"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0036",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 通用6档自动变速器\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0036\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"快速区别新旧电控单元的方法：老款（第一代）电控单元ID的第8位是数字（1、2、3），新款的第8位是字母（B、C、D）。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1102\",\"unknowns\":\"\",\"value\":\"第一代电控单元ID第8位为数字（1、2、3），新款为字母（B、C、D）\"}",
+      "conditions": [
+        "适用对象: 通用6档自动变速器"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "快速区别新旧电控单元的方法：老款（第一代）电控单元ID的第8位是数字（1、2、3），新款的第8位是字母（B、C、D）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1102",
+      "unknowns": "",
+      "value": "第一代电控单元ID第8位为数字（1、2、3），新款为字母（B、C、D）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0037",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 新款（第二代）通用6档变速器\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0037\",\"object_id\":null,\"predicate\":\"working_principle\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"新款变速器电控单元不再使用压力开关，改用离合器脉冲学习来监测换档正时性与离合器磨损：约每隔2000km由电控单元输出脉冲液压使离合器接合，读取当时的工作电流，据此判断是否需要调整离合器的接合时点。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1117\",\"unknowns\":\"\",\"value\":\"约每2000km发脉冲液压接合离合器，检查工作电流并判断是否需要调整接合时点\"}",
+      "conditions": [
+        "适用对象: 新款（第二代）通用6档变速器"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e2"
+      ],
+      "measurement": null,
+      "predicate": "working_principle",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "新款变速器电控单元不再使用压力开关，改用离合器脉冲学习来监测换档正时性与离合器磨损：约每隔2000km由电控单元输出脉冲液压使离合器接合，读取当时的工作电流，据此判断是否需要调整离合器的接合时点。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1117",
+      "unknowns": "",
+      "value": "约每2000km发脉冲液压接合离合器，检查工作电流并判断是否需要调整接合时点"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0038",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 新款（第二代）通用6档变速器\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0038\",\"object_id\":null,\"predicate\":\"has_change\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"在新款通用变速器中，离合器调压阀不再为压力开关提供液压，因此新的离合器调压阀设计更简化，只需要为离合器调节油压。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1103\",\"unknowns\":\"\",\"value\":\"新款离合器调压阀不再为压力开关供压，设计更简化，只调节离合器油压\"}",
+      "conditions": [
+        "适用对象: 新款（第二代）通用6档变速器"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_change",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "在新款通用变速器中，离合器调压阀不再为压力开关提供液压，因此新的离合器调压阀设计更简化，只需要为离合器调节油压。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1103",
+      "unknowns": "",
+      "value": "新款离合器调压阀不再为压力开关供压，设计更简化，只调节离合器油压"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0039",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6T40、6T70\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0039\",\"object_id\":null,\"predicate\":\"has_limit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"比较书中图6-9与图6-7可见新款2款6T40离合器调压阀油路的改变，因此新旧阀体不可互换；新款6T70也做了相同的油路改变；维修通用6档变速器（尤其维修阀体或电脑）时需先搞清楚版本。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1106\",\"unknowns\":\"\",\"value\":\"新款6T40离合器调压阀油路已改变，阀体与老款不可互换；新款6T70同样改动；维修前需先确认版本\"}",
+      "conditions": [
+        "适用对象: 6T40、6T70"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_limit",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "比较书中图6-9与图6-7可见新款2款6T40离合器调压阀油路的改变，因此新旧阀体不可互换；新款6T70也做了相同的油路改变；维修通用6档变速器（尤其维修阀体或电脑）时需先搞清楚版本。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1106",
+      "unknowns": "",
+      "value": "新款6T40离合器调压阀油路已改变，阀体与老款不可互换；新款6T70同样改动；维修前需先确认版本"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0040",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 通用6档自动变速器\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0040\",\"object_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1120\",\"predicate\":\"may_cause\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"压力开关失效是常见的问题，它会引发不可能的档位类故障码或者错误传动比类故障码。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 通用6档自动变速器"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1120",
+      "predicate": "may_cause",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "压力开关失效是常见的问题，它会引发不可能的档位类故障码或者错误传动比类故障码。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0041",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"有\",\"时\",\"适用对象: 通用6档自动变速器\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0041\",\"object_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1116\",\"predicate\":\"may_cause\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"压力开关的失效有时也会导致TCC锁止工作不正常。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "有",
+        "时",
+        "适用对象: 通用6档自动变速器"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1116",
+      "predicate": "may_cause",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "压力开关的失效有时也会导致TCC锁止工作不正常。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0042",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 通用6档自动变速器\"],\"counterexamples\":\"阀体中控制离合器的阀故障同样会引发压力开关故障码\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0042\",\"object_id\":null,\"predicate\":\"has_counterexample\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"必须注意：并不是所有的压力开关故障码都是由于压力开关造成的；出现这种故障码时检查压力开关，它们有可能是好的，问题可能是阀体中控制离合器的阀出现故障而引发的。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"unknowns\":\"\",\"value\":\"并非所有压力开关故障码都由压力开关造成，开关可能完好而问题在阀体控制离合器的阀上\"}",
+      "conditions": [
+        "适用对象: 通用6档自动变速器"
+      ],
+      "counterexamples": "阀体中控制离合器的阀故障同样会引发压力开关故障码",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_counterexample",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "必须注意：并不是所有的压力开关故障码都是由于压力开关造成的；出现这种故障码时检查压力开关，它们有可能是好的，问题可能是阀体中控制离合器的阀出现故障而引发的。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "unknowns": "",
+      "value": "并非所有压力开关故障码都由压力开关造成，开关可能完好而问题在阀体控制离合器的阀上"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0043",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6T40\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0043\",\"object_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1120\",\"predicate\":\"may_cause\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"书中图6-10显示，6T40阀体中电磁阀调压阀的失效也会引发压力开关故障码。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1121\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 6T40"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1120",
+      "predicate": "may_cause",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "书中图6-10显示，6T40阀体中电磁阀调压阀的失效也会引发压力开关故障码。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1121",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0044",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6T40\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0044\",\"object_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1120\",\"predicate\":\"may_cause\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"书中图6-10显示，6T40阀体中离合器增压阀的失效也会引发压力开关故障码。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1122\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 6T40"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1120",
+      "predicate": "may_cause",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "书中图6-10显示，6T40阀体中离合器增压阀的失效也会引发压力开关故障码。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1122",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0045",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"压\",\"力\",\"开\",\"关\",\"处\",\"于\",\"静\",\"止\",\"位\",\"置\",\"适用对象: 6T70\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p105:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0045\",\"object_id\":null,\"predicate\":\"has_parameter\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"对于6T70的压力开关，其静止位置时每个压力开关的电阻是2.2～3.4Ω。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"unknowns\":\"\",\"value\":\"静止位置时每个压力开关电阻为2.2～3.4Ω\"}",
+      "conditions": [
+        "压",
+        "力",
+        "开",
+        "关",
+        "处",
+        "于",
+        "静",
+        "止",
+        "位",
+        "置",
+        "适用对象: 6T70"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p105:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_parameter",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "对于6T70的压力开关，其静止位置时每个压力开关的电阻是2.2～3.4Ω。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "unknowns": "",
+      "value": "静止位置时每个压力开关电阻为2.2～3.4Ω"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0046",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6T70\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p105:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0046\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"6T70压力开关是常闭型的，可用铅笔橡皮头压下来打开压力开关；书中原文称压力开关打开后电阻变成0Ω。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"unknowns\":\"此处的0Ω与印刷页98（pdf106）对6T70/75“压下开关后电阻应变为无穷大”的说法矛盾，疑为原书笔误；已经PDF文字层核对两处原文确实如此，reader无图像输入无法再核实\",\"value\":\"常闭型开关可用铅笔橡皮头压下打开；书中称打开后电阻变成0Ω\"}",
+      "conditions": [
+        "适用对象: 6T70"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p105:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "6T70压力开关是常闭型的，可用铅笔橡皮头压下来打开压力开关；书中原文称压力开关打开后电阻变成0Ω。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "unknowns": "此处的0Ω与印刷页98（pdf106）对6T70/75“压下开关后电阻应变为无穷大”的说法矛盾，疑为原书笔误；已经PDF文字层核对两处原文确实如此，reader无图像输入无法再核实",
+      "value": "常闭型开关可用铅笔橡皮头压下打开；书中称打开后电阻变成0Ω"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0047",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6T70\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p105:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0047\",\"object_id\":null,\"predicate\":\"has_connector\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"按书中对图6-11的描述，6T70阀体总成上压力开关的搭铁针脚在最右方，且每个压力开关都有自己的电源接脚。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"unknowns\":\"针脚布局引自正文对图6-11的描述，reader无图像输入未能看图核对\",\"value\":\"搭铁针脚在最右方，每个压力开关各有自己的电源接脚\"}",
+      "conditions": [
+        "适用对象: 6T70"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p105:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_connector",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "按书中对图6-11的描述，6T70阀体总成上压力开关的搭铁针脚在最右方，且每个压力开关都有自己的电源接脚。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "unknowns": "针脚布局引自正文对图6-11的描述，reader无图像输入未能看图核对",
+      "value": "搭铁针脚在最右方，每个压力开关各有自己的电源接脚"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0048",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p105:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0048\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"压力开关可以用专用的测试台来进行测试和记录；书中图6-12显示6T40各压力开关在各档位变化过程中的测试曲线，其中粉色曲线代表所在档位的变化。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1118\",\"unknowns\":\"曲线细节（各开关波形）未能看图读取\",\"value\":\"对压力开关进行测试和记录；图6-12为6T40各压力开关随档位变化的测试曲线，粉色曲线代表档位变化\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p105:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "压力开关可以用专用的测试台来进行测试和记录；书中图6-12显示6T40各压力开关在各档位变化过程中的测试曲线，其中粉色曲线代表所在档位的变化。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1118",
+      "unknowns": "曲线细节（各开关波形）未能看图读取",
+      "value": "对压力开关进行测试和记录；图6-12为6T40各压力开关随档位变化的测试曲线，粉色曲线代表档位变化"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0049",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"修\",\"复\",\"压\",\"力\",\"开\",\"关\",\"之\",\"前\",\"适用对象: 6T70/75、6L45～6L90\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p106:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0049\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"压力开关最常见的问题是薄膜损坏和密封圈泄压，但在修复之前先要检查它的电路是否正常；6T70/75和6L45～6L90系列压力开关的电路连接头位于不同的位置。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"unknowns\":\"\",\"value\":\"修复前先检查压力开关电路是否正常；6T70/75与6L45～6L90电路连接头位置不同\"}",
+      "conditions": [
+        "修",
+        "复",
+        "压",
+        "力",
+        "开",
+        "关",
+        "之",
+        "前",
+        "适用对象: 6T70/75、6L45～6L90"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p106:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "压力开关最常见的问题是薄膜损坏和密封圈泄压，但在修复之前先要检查它的电路是否正常；6T70/75和6L45～6L90系列压力开关的电路连接头位于不同的位置。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "unknowns": "",
+      "value": "修复前先检查压力开关电路是否正常；6T70/75与6L45～6L90电路连接头位置不同"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0050",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6T70/75\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p106:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0050\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"6T70/75电路测试：先找到带5个针脚的电路接头，其中最左侧的是搭铁线，其余4个依次为4个压力开关的电源线；测量时把欧姆表负表笔接搭铁针脚、正表笔依次接各压力开关的电源针脚。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"unknowns\":\"\",\"value\":\"找到5针脚接头，最左为搭铁线，其右4个为各压力开关电源线；欧姆表负极接搭铁脚、正极接各电源脚\"}",
+      "conditions": [
+        "适用对象: 6T70/75"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p106:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "6T70/75电路测试：先找到带5个针脚的电路接头，其中最左侧的是搭铁线，其余4个依次为4个压力开关的电源线；测量时把欧姆表负表笔接搭铁针脚、正表笔依次接各压力开关的电源针脚。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "unknowns": "",
+      "value": "找到5针脚接头，最左为搭铁线，其右4个为各压力开关电源线；欧姆表负极接搭铁脚、正极接各电源脚"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0051",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"欧\",\"姆\",\"表\",\"负\",\"极\",\"接\",\"搭\",\"铁\",\"针\",\"脚\",\"、\",\"正\",\"极\",\"接\",\"压\",\"力\",\"开\",\"关\",\"电\",\"源\",\"针\",\"脚\",\"适用对象: 6T70/75\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p106:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0051\",\"object_id\":null,\"predicate\":\"has_parameter\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"按5针脚接头法测量时，6T70/75压力开关的电阻应该是2.2～3.4Ω；再用铅笔的橡皮头压下压力开关，读到的电阻值应该是无穷大。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"unknowns\":\"\",\"value\":\"6T70/75压力开关电阻应为2.2～3.4Ω；铅笔橡皮头压下后读数应为无穷大\"}",
+      "conditions": [
+        "欧",
+        "姆",
+        "表",
+        "负",
+        "极",
+        "接",
+        "搭",
+        "铁",
+        "针",
+        "脚",
+        "、",
+        "正",
+        "极",
+        "接",
+        "压",
+        "力",
+        "开",
+        "关",
+        "电",
+        "源",
+        "针",
+        "脚",
+        "适用对象: 6T70/75"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p106:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_parameter",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "按5针脚接头法测量时，6T70/75压力开关的电阻应该是2.2～3.4Ω；再用铅笔的橡皮头压下压力开关，读到的电阻值应该是无穷大。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "unknowns": "",
+      "value": "6T70/75压力开关电阻应为2.2～3.4Ω；铅笔橡皮头压下后读数应为无穷大"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0052",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6L45～6L90\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p106:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0052\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"6L45～6L90压力开关的测量点不同：首先将阀体的密封隔板拆下，露出压力开关的电路；图中黑色电笔对应搭铁线、红色电笔对应压力开关的火线；这些接头上带小孔的塑料盖正好用来固定欧姆表的电笔头部。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"unknowns\":\"该测量的正常电阻值印在下一页（pdf107，超出本章页范围），本句在页末截断\",\"value\":\"拆下阀体密封隔板露出电路；黑电笔对应搭铁线、红电笔对应火线；塑料盖小孔用于固定欧姆表电笔头\"}",
+      "conditions": [
+        "适用对象: 6L45～6L90"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p106:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "6L45～6L90压力开关的测量点不同：首先将阀体的密封隔板拆下，露出压力开关的电路；图中黑色电笔对应搭铁线、红色电笔对应压力开关的火线；这些接头上带小孔的塑料盖正好用来固定欧姆表的电笔头部。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "unknowns": "该测量的正常电阻值印在下一页（pdf107，超出本章页范围），本句在页末截断",
+      "value": "拆下阀体密封隔板露出电路；黑电笔对应搭铁线、红电笔对应火线；塑料盖小孔用于固定欧姆表电笔头"
+    },
+    {
       "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p100:e1",
       "@type": "auto:Evidence",
       "assetId": "c05d-100-b02",
@@ -17688,6 +19268,201 @@
       "pdfPageIndex": 100,
       "printedPageLabel": "92",
       "sectionId": "c05d",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c06a-101-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c06a-101-1\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1\",\"locator\":\"MD page:101 + PDF 文本层（reader 无图像输入）\",\"observation_summary\":\"支持压力开关的两个功能、与离合器调压阀的连接关系、电控单元的正时监测与磨损补偿、失效故障码P0752/P0872/P0877/P0989与爬行模式、翻新时检查薄膜折皱破损、薄膜受损原因等正文陈述\",\"pdf_page_index\":101,\"printed_page_label\":\"93\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c06a\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:101 + PDF 文本层（reader 无图像输入）",
+      "observationSummary": "支持压力开关的两个功能、与离合器调压阀的连接关系、电控单元的正时监测与磨损补偿、失效故障码P0752/P0872/P0877/P0989与爬行模式、翻新时检查薄膜折皱破损、薄膜受损原因等正文陈述",
+      "pdfPageIndex": 101,
+      "printedPageLabel": "93",
+      "sectionId": "c06a",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c06a-101-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c06a-101-2\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e2\",\"locator\":\"MD page:101 + PDF 文本层（reader 无图像输入）\",\"observation_summary\":\"支持6T40两种设计与第一代6T70一种设计、三种均为常闭型、常闭工作原理及薄膜密封圈磨损后杂质影响电流的正文陈述\",\"pdf_page_index\":101,\"printed_page_label\":\"93\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c06a\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:101 + PDF 文本层（reader 无图像输入）",
+      "observationSummary": "支持6T40两种设计与第一代6T70一种设计、三种均为常闭型、常闭工作原理及薄膜密封圈磨损后杂质影响电流的正文陈述",
+      "pdfPageIndex": 101,
+      "printedPageLabel": "93",
+      "sectionId": "c06a",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p102:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c06a-102-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c06a-102-1\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p102:e1\",\"locator\":\"MD page:102 + PDF 文本层（reader 无图像输入）\",\"observation_summary\":\"支持压力开关可拆开换件修复（O形圈、D形圈、压片、金属垫圈）、6T40修复包零件号144510-09K、6T70与6L45系列需专用工具124740-TL30而6T40不需要的正文陈述\",\"pdf_page_index\":102,\"printed_page_label\":\"94\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c06a\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:102 + PDF 文本层（reader 无图像输入）",
+      "observationSummary": "支持压力开关可拆开换件修复（O形圈、D形圈、压片、金属垫圈）、6T40修复包零件号144510-09K、6T70与6L45系列需专用工具124740-TL30而6T40不需要的正文陈述",
+      "pdfPageIndex": 102,
+      "printedPageLabel": "94",
+      "sectionId": "c06a",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p102:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c06a-102-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c06a-102-1\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p102:e2\",\"locator\":\"MD page:102 + PDF 文本层（reader 无图像输入）\",\"observation_summary\":\"支持液压经四个离合器调压阀分别传到四个压力开关、四个调压阀名称（1-2-3-4档、R-1/4-5-6档、2-6档、3-5-R档）的正文陈述\",\"pdf_page_index\":102,\"printed_page_label\":\"94\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c06a\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:102 + PDF 文本层（reader 无图像输入）",
+      "observationSummary": "支持液压经四个离合器调压阀分别传到四个压力开关、四个调压阀名称（1-2-3-4档、R-1/4-5-6档、2-6档、3-5-R档）的正文陈述",
+      "pdfPageIndex": 102,
+      "printedPageLabel": "94",
+      "sectionId": "c06a",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c06a-103-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c06a-103-1\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e1\",\"locator\":\"MD page:103 + PDF 文本层（reader 无图像输入）\",\"observation_summary\":\"支持离合器调压阀调节供给油压、休息位置时把油压导向压力开关使其打开、电控单元按各离合器工作状态判别档位且表6-1为判别依据的正文陈述\",\"pdf_page_index\":103,\"printed_page_label\":\"95\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c06a\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:103 + PDF 文本层（reader 无图像输入）",
+      "observationSummary": "支持离合器调压阀调节供给油压、休息位置时把油压导向压力开关使其打开、电控单元按各离合器工作状态判别档位且表6-1为判别依据的正文陈述",
+      "pdfPageIndex": 103,
+      "printedPageLabel": "95",
+      "sectionId": "c06a",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c06a-103-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c06a-103-2\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e2\",\"locator\":\"MD page:103 + PDF 文本层（reader 无图像输入；表6-1的x位置经PDF文字层坐标重建）\",\"observation_summary\":\"支持表6-1前半（P、R、N、D1发动机制动档、D1各行）在6T40与6T70八列上的x分布；R档行文字层无x标记\",\"pdf_page_index\":103,\"printed_page_label\":\"95\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c06a\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_TABLE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:103 + PDF 文本层（reader 无图像输入；表6-1的x位置经PDF文字层坐标重建）",
+      "observationSummary": "支持表6-1前半（P、R、N、D1发动机制动档、D1各行）在6T40与6T70八列上的x分布；R档行文字层无x标记",
+      "pdfPageIndex": 103,
+      "printedPageLabel": "95",
+      "sectionId": "c06a",
+      "sourceKind": "BOOK_TABLE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c06a-104-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c06a-104-1\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e1\",\"locator\":\"MD page:104 + PDF 文本层（reader 无图像输入；表6-1续表x位置经PDF文字层坐标重建）\",\"observation_summary\":\"支持表6-1后半（D2至D6各行）的x分布及表注x的含义（调压阀被推动、压力开关受压、处于打开位置）\",\"pdf_page_index\":104,\"printed_page_label\":\"96\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c06a\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_TABLE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:104 + PDF 文本层（reader 无图像输入；表6-1续表x位置经PDF文字层坐标重建）",
+      "observationSummary": "支持表6-1后半（D2至D6各行）的x分布及表注x的含义（调压阀被推动、压力开关受压、处于打开位置）",
+      "pdfPageIndex": 104,
+      "printedPageLabel": "96",
+      "sectionId": "c06a",
+      "sourceKind": "BOOK_TABLE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c06a-104-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c06a-104-2\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e2\",\"locator\":\"MD page:104 + PDF 文本层（reader 无图像输入）\",\"observation_summary\":\"支持美国市场2012/2013年起的设计改动、电控单元ID第8位区分新旧、离合器脉冲学习方法（约每2000km）、新款调压阀简化、新旧阀体不可互换需先确认版本的正文陈述\",\"pdf_page_index\":104,\"printed_page_label\":\"96\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c06a\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:104 + PDF 文本层（reader 无图像输入）",
+      "observationSummary": "支持美国市场2012/2013年起的设计改动、电控单元ID第8位区分新旧、离合器脉冲学习方法（约每2000km）、新款调压阀简化、新旧阀体不可互换需先确认版本的正文陈述",
+      "pdfPageIndex": 104,
+      "printedPageLabel": "96",
+      "sectionId": "c06a",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e3",
+      "@type": "auto:Evidence",
+      "assetId": "c06a-104-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c06a-104-2\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e3\",\"locator\":\"MD page:104 + PDF 文本层（reader 无图像输入）\",\"observation_summary\":\"支持压力开关失效引发不可能的档位或错误传动比故障码、可致TCC锁止异常、并非所有此类故障码都源于压力开关本身、6T40阀体电磁阀调压阀与离合器增压阀失效也可引发该类故障码的正文陈述\",\"pdf_page_index\":104,\"printed_page_label\":\"96\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c06a\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:104 + PDF 文本层（reader 无图像输入）",
+      "observationSummary": "支持压力开关失效引发不可能的档位或错误传动比故障码、可致TCC锁止异常、并非所有此类故障码都源于压力开关本身、6T40阀体电磁阀调压阀与离合器增压阀失效也可引发该类故障码的正文陈述",
+      "pdfPageIndex": 104,
+      "printedPageLabel": "96",
+      "sectionId": "c06a",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p105:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c06a-105-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c06a-105-1\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p105:e1\",\"locator\":\"MD page:105 + PDF 文本层（reader 无图像输入）\",\"observation_summary\":\"支持6T70压力开关静止电阻2.2～3.4Ω、常闭型可用铅笔橡皮头压开、原文称打开后电阻变0Ω、搭铁针脚在最右方且各开关有独立电源接脚的正文陈述\",\"pdf_page_index\":105,\"printed_page_label\":\"97\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c06a\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:105 + PDF 文本层（reader 无图像输入）",
+      "observationSummary": "支持6T70压力开关静止电阻2.2～3.4Ω、常闭型可用铅笔橡皮头压开、原文称打开后电阻变0Ω、搭铁针脚在最右方且各开关有独立电源接脚的正文陈述",
+      "pdfPageIndex": 105,
+      "printedPageLabel": "97",
+      "sectionId": "c06a",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p105:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c06a-105-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c06a-105-1\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p105:e2\",\"locator\":\"MD page:105 + PDF 文本层（reader 无图像输入）\",\"observation_summary\":\"支持压力开关可用专用测试台测试记录、图6-12为6T40各压力开关随档位变化的测试曲线且粉色曲线代表档位变化的正文陈述\",\"pdf_page_index\":105,\"printed_page_label\":\"97\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c06a\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:105 + PDF 文本层（reader 无图像输入）",
+      "observationSummary": "支持压力开关可用专用测试台测试记录、图6-12为6T40各压力开关随档位变化的测试曲线且粉色曲线代表档位变化的正文陈述",
+      "pdfPageIndex": 105,
+      "printedPageLabel": "97",
+      "sectionId": "c06a",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p106:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c06a-106-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c06a-106-1\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p106:e1\",\"locator\":\"MD page:106 + PDF 文本层（reader 无图像输入）\",\"observation_summary\":\"支持修复前先查电路、6T70/75的5针脚接头布局（最左搭铁、右四为各开关电源）、欧姆表接法、电阻2.2～3.4Ω及压下后为无穷大的正文陈述\",\"pdf_page_index\":106,\"printed_page_label\":\"98\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c06a\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:106 + PDF 文本层（reader 无图像输入）",
+      "observationSummary": "支持修复前先查电路、6T70/75的5针脚接头布局（最左搭铁、右四为各开关电源）、欧姆表接法、电阻2.2～3.4Ω及压下后为无穷大的正文陈述",
+      "pdfPageIndex": 106,
+      "printedPageLabel": "98",
+      "sectionId": "c06a",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p106:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c06a-106-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c06a-106-1\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p106:e2\",\"locator\":\"MD page:106 + PDF 文本层（reader 无图像输入）\",\"observation_summary\":\"支持6L45～6L90需拆阀体密封隔板露出电路、黑电笔对搭铁红电笔对火线、塑料盖小孔固定电笔头的正文陈述；测量结果数值在本页末截断（在pdf107）\",\"pdf_page_index\":106,\"printed_page_label\":\"98\",\"reader_model\":\"kimi-executor\",\"section_id\":\"c06a\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:106 + PDF 文本层（reader 无图像输入）",
+      "observationSummary": "支持6L45～6L90需拆阀体密封隔板露出电路、黑电笔对搭铁红电笔对火线、塑料盖小孔固定电笔头的正文陈述；测量结果数值在本页末截断（在pdf107）",
+      "pdfPageIndex": 106,
+      "printedPageLabel": "98",
+      "sectionId": "c06a",
       "sourceKind": "BOOK_BODY_DIRECT"
     },
     {
@@ -22294,6 +24069,116 @@
       "predicate": "is_a",
       "status": null,
       "to": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1009"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0118",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0003\",\"from_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0118\",\"predicate\":\"connected_to\",\"to_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1103\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0003",
+      "from": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "predicate": "connected_to",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1103"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0119",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0004\",\"from_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1102\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0119\",\"predicate\":\"monitors\",\"to_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0004",
+      "from": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1102",
+      "predicate": "monitors",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0120",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0006\",\"from_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0120\",\"predicate\":\"triggers\",\"to_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1112\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0006",
+      "from": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "predicate": "triggers",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1112"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0121",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0007\",\"from_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0121\",\"predicate\":\"triggers\",\"to_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1113\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0007",
+      "from": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "predicate": "triggers",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1113"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0122",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0008\",\"from_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0122\",\"predicate\":\"triggers\",\"to_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1114\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0008",
+      "from": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "predicate": "triggers",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1114"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0123",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0009\",\"from_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0123\",\"predicate\":\"triggers\",\"to_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1115\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0009",
+      "from": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "predicate": "triggers",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1115"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0124",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0019\",\"from_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0124\",\"predicate\":\"supplied_by\",\"to_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1103\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0019",
+      "from": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "predicate": "supplied_by",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1103"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0125",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0040\",\"from_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0125\",\"predicate\":\"may_cause\",\"to_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1120\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0040",
+      "from": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "predicate": "may_cause",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1120"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0126",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0041\",\"from_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0126\",\"predicate\":\"may_cause\",\"to_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1116\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0041",
+      "from": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1101",
+      "predicate": "may_cause",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1116"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0127",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0043\",\"from_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1121\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0127\",\"predicate\":\"may_cause\",\"to_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1120\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0043",
+      "from": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1121",
+      "predicate": "may_cause",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1120"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0128",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0044\",\"from_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1122\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0128\",\"predicate\":\"may_cause\",\"to_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1120\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c06a:0044",
+      "from": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1122",
+      "predicate": "may_cause",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1120"
     }
   ]
 }

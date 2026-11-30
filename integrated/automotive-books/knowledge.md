@@ -6126,6 +6126,93 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p185:e1.  
 - **applied_in**: 万向传动装置在汽车上的应用包括：变速器与驱动桥之间、变速器与分动器之间、转向驱动桥上，以及汽车的转向操纵机构中。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p185:e1.  
+- **has_subtype**: 按扭转方向上是否具有明显弹性，万向节可分为刚性与挠性两类；刚性万向节依靠零件间的铰链式连接来传递动力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e1.  
+- **has_subtype**: 挠性万向节的传力组件采用夹布橡胶盘、橡胶块或橡胶环等弹性组件，因而能保证相交两轴之间不发生机械干涉。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e1.  
+- **classified_as**: 刚性万向节按运动特性包括三类：不等速型（如十字轴式）、准等速型（如双联式、三销轴式）和等速型（如球笼式、球叉式）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e1.  
+- **applicable_to**: 由于弹性组件的变形量有限，挠性万向节一般只用于两轴夹角较小（3°～5°）且存在微量轴向位移的传动场合。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e1.  
+- **has_application**: 挠性万向节的典型用法是装在固定于车架的两个部件（发动机与变速器之间，或变速器与分动器之间）之间，使装配时不必严格对正轴线，并可削弱工作中车架变形对传动的不利影响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e1.  
+- **has_limit**: 十字轴式刚性万向节是汽车传动系中应用最广泛的一种万向节，其允许相邻两轴的最大交角为15°～20°。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e2.  
+- **has_part**: 十字轴式刚性万向节的典型结构包括一根十字轴、两个万向节叉以及四套滚针轴承等机件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e2.  
+- **has_part**: 万向节叉用四个螺栓与前传动轴后端的凸缘盘相连接；为防止滚针轴承在离心力作用下被甩出，万向节叉上以螺钉固定轴承盖，并用锁紧垫锁紧防松。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e2.  
+- **has_part**: 两个万向节叉上的两对孔各经一套滚针轴承（由滚针和套筒组成）与十字轴的两对轴颈相铰接，因此主动轴转动时从动轴既能随之转动，又能绕十字轴中心向任意方向摆动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e2.  
+- **has_feature**: 十字轴制成中空并开有通向轴颈的润滑油道；轴颈上套有装在金属座圈内的毛毡油封，以防润滑油外流或灰尘侵入轴承；安全阀用于防止油压过高而损坏密封。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e2.  
+- **has_property**: 刚性万向节结构简单、传动效率较高，所以应用广泛；其不足在于：单个万向节在两轴之间存在夹角时，输入轴与输出轴的角速度并不相等，即单个万向节具有不等速性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e3.  
+- **has_formula**: 当主动叉处于垂直位置、十字轴平面与主动轴垂直时（图8-65a），十字轴上A点的瞬时圆周速度满足 v_A = ω1·r = ω2·r·cosα，由此得 ω1 = ω2·cosα，此时 ω1<ω2，即从动轴转速高于主动轴转速。（ω1、ω2 分别为主动叉与从动叉的角速度，r 为十字轴旋转半径，α 为两轴夹角）  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e4.  
+- **has_formula**: 当主动叉转到水平位置、十字轴平面与从动轴垂直时（图8-65b），十字轴上B点的瞬时圆周速度满足 v_B = ω1·r·cosα = ω2·r，由此得 ω2 = ω1·cosα，此时 ω1>ω2，即从动轴转速低于主动轴转速。（符号含义同前式）  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p187:e1.  
+- **has_characteristic**: 主动叉自0°起匀速转动时，从动叉的角速度先由快变慢，主动叉转过90°之后又由慢变快；即主动叉每转过半圈，从动叉角速度就完成一个变化周期。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p187:e2.  
+- **has_characteristic**: 主动叉每转过90°，从动叉也转过相同角度；主动叉转角 ψ1 从0°转到90°期间，从动叉转角 ψ2 相对超前（ψ2>ψ1），两角差在 ψ1=45° 时达到最大；ψ1 从90°转到180°期间 ψ2 滞后（ψ2<ψ1），角差在 ψ1=135° 时达到最大；后半圈与前半圈规律相同（变化曲线见图8-66）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p187:e3.  
+- **has_application**: 汽车上的万向传动装置常采用双十字轴万向节来实现等速传动，但其布置必须满足两个条件（见图8-67）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p187:e4.  
+- **requires**: 双十字轴万向节实现等速传动的条件之一：第一万向节两轴间的夹角 α1 与第二万向节两轴间的夹角 α2 必须相等，即 α1 = α2。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p188:e1.  
+- **requires**: 双十字轴万向节实现等速传动的条件之二：传动轴两端的两个万向节叉——即第一万向节的从动叉与第二万向节的主动叉——必须处在同一平面内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p188:e2.  
+- **has_principle**: 等速万向节的基本原理是：从结构上保证万向节在工作时其传力点始终落在两轴交角的平分面上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p188:e3.  
+- **has_principle**: 原理示例（图8-68）：一对大小相同的锥齿轮传动中，接触点P位于两齿轮轴线交角α的平分面上，P到两轴的垂直距离都等于r，因此P点处两齿轮的圆周速度相等、旋转角速度也相同；若万向节的传力点始终处于两轴夹角的平分面上，该万向节即为等速万向节。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p188:e3.  
+- **has_subtype**: 汽车上应用较广泛的等速万向节有球笼式、球叉式以及组合式等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p188:e4.  
+- **has_structure**: 球笼式等速万向节（图8-69）主要由钢球、星形套、球形壳和保持架（球笼）组成；星形套以其内花键与主动轴连接，各传力钢球分别置于星形套与球形壳形成的六条凹槽内，并由保持架保持在同一平面内；动力由主动轴输入，经钢球和球形壳输出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p188:e4.  
+- **has_principle**: 球笼式万向节的等速原理（图8-70）：外滚道中心A与内滚道中心B分居万向节中心O的两侧且到O的距离相等，钢球中心C到A、B两点的距离也相等；保持架的内、外球面以及内环外球面、外环内球面均以O为球心，两轴交角变化时保持架可沿球面滑动，使六个钢球保持在同一平面内。由OA=OB、CA=CB且CO为公共边，△COA与△COB全等，故∠COA=∠COB，即钢球中心C始终位于两轴交角α的角平分面上，钢球中心到主动轴与从动轴的距离a、b始终相等，主、从动轴因而以相等角速度旋转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e1.  
+- **has_limit**: 球笼式万向节中六个钢球全部参与传力，受力均匀、承载能力强，允许两轴的最大夹角达42°，各种轿车上多采用这种万向节。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e2.  
+- **has_function**: 传动轴的作用是把变速器输出的转矩传递给驱动桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e3.  
+- **has_structure**: 传动轴普遍采用管式结构，因为用料少、重量轻；但在转向驱动桥、断开式驱动桥或微型汽车上，传动轴常做成实心轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e3.  
+  Counterexamples: 转；向；驱；动；桥；、；断；开；式；驱；动；桥；或；微；型；汽；车；中；常；用；实；心；轴
+- **requires**: 传动轴高速旋转时会因离心力作用而产生剧烈振动，所以传动轴与万向节装配之后必须满足动平衡要求。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e4.  
+- **has_feature**: 以CA1092型载货汽车传动轴（图8-72）为例：中间传动轴上的平衡片是动平衡用的零件；平衡后，在万向节滑动叉与主传动轴上刻有装配位置标记，以便拆卸后重新装配时保持二者的相对角位置不变。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e4.  
+- **has_structure**: 传动轴过长时自振频率较低、容易产生共振，因此通常把传动轴分为两段并加装中间支承；前段称为中间传动轴，后段称为主传动轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e4.  
+- **has_feature**: 传动轴分段时必须加装中间支承；中间支承一般安装在车架横梁上，它应能补偿传动轴在轴向和角度方向的安装误差，以及车辆行驶中因发动机窜动或车架等变形所引起的位移。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e5.  
+- **has_function**: 驱动桥的功用是：把万向传动装置传来的发动机动力降速增矩并改变传动方向之后，分配给左、右驱动轮，同时允许左、右驱动轮以不同转速旋转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p190:e1.  
+- **has_part**: 驱动桥通常由主减速器、差速器、半轴和驱动桥壳组成（图8-73）；其中主减速器可降速增矩，并能改变发动机转矩的传递方向，以适应汽车的行驶方向。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p190:e2.  
+- **has_part**: 差速器是驱动桥的组成部分，可保证左、右驱动轮以不同的转速旋转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p190:e2.  
+- **has_part**: 半轴是驱动桥的组成部分，其作用是把转矩从差速器传至驱动轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p190:e2.  
+- **has_part**: 驱动桥壳是驱动桥的组成件：它支承汽车的部分质量，承受驱动轮上的各种力及力矩，并起到保护主减速器、差速器和半轴的作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e1.  
+- **has_subtype**: 按驱动轮与桥壳的连接关系，驱动桥分为非断开式驱动桥与断开式驱动桥两种，非断开式驱动桥是其中一类。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e2.  
+- **has_subtype**: 按驱动轮与桥壳的连接关系划分的另一类驱动桥是断开式驱动桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e2.  
+- **has_structure**: 非断开式驱动桥的整个车桥经弹性悬架与车架相连，桥壳为刚性整体结构（图8-73），两根半轴和驱动轮在横向平面内没有相对运动；载货汽车多采用这种驱动桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e2.  
+- **has_structure**: 一些轿车或越野汽车为改善行驶平顺性或通过性，在其全部或部分驱动轮上采用独立悬架：两侧驱动轮分别经弹性悬架与车架相连，可彼此独立地相对车架或车身上下跳动；此时主减速器固定在车架或车身上，驱动桥壳做成分段并以铰链相连，半轴也分段且各段之间用万向节连接（图8-74）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e3.  
+- **has_function**: 主减速器的功用是将输入转矩加以增大并相应降低其转速，同时可根据需要改变转矩的传递方向。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e4.  
+- **has_subtype**: 主减速器种类很多：有单级式和双级式，有单速式和双速式，还有贯通式和轮边式等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e4.  
+- **has_structure**: 单级主减速器仅由一对锥齿轮传动，因而具有结构简单、重量轻、体积小、传动效率高等特点（图8-75）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e5.  
+- **has_formula**: 东风EQ1090E型汽车的主减速器（图8-76）中，主动锥齿轮与从动锥齿轮为一对准双曲面齿轮，其传动比 i0 = 6.33。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e6.  
 - **defined_as**: 二冲程汽油机的换气过程指：燃烧后的废气先靠自身压力从排气孔排出，随后换气孔开启，曲轴箱内已预压的混合气进入气缸并把残余废气扫出；该过程一直持续到下一行程活塞再次上行、重新关闭换气孔和排气孔时才结束。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e1.  
 - **has_property**: 二冲程汽油机两个行程的分工：第一行程中活塞上方进行换气和压缩、活塞下方进行进气；第二行程中活塞上方进行作功和换气、活塞下方预压混合气；换气过程跨越两个行程。  
@@ -8925,6 +9012,144 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p55:e2.  
 - **has_outcome**: 案例 7 处理结果：换上新的空调压力开关再起动空调系统，压缩机恢复工作，故障完全消除。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p55:e2.  
+- **has_symptom**: 一辆2006年款广州本田雅阁2.4L轿车行驶约8万km，新装的蓄电池仅用了一个星期就反复亏电，发动机无法正常起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p56:e1.  
+- **has_note**: 书中分析该车蓄电池亏电主要有三类原因：车辆后加装的防盗器、音响、倒车雷达及导航等设备引起漏电；交流发电机不发电；原车音响、座椅加热器等电气元器件故障引起漏电。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p56:e1.  
+- **may_indicate**: 书中列出蓄电池亏电的可能原因之一：车辆后加装设备（如防盗器、音响、倒车雷达及导航设备）导致漏电。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p56:e1.  
+- **may_indicate**: 书中列出蓄电池亏电的可能原因之一：交流发电机不发电。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p56:e1.  
+- **may_indicate**: 书中列出蓄电池亏电的可能原因之一：原车某些电气元器件（如音响和座椅加热器）故障导致漏电。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p56:e1.  
+- **has_diagnosis_step**: 拆下蓄电池负极线，把试灯串接在负极接线柱与负极线之间；试灯接入时闪几次后熄灭，约5s后重新点亮且不再熄灭，据此确认电路中确实存在漏电。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p56:e2.  
+- **has_diagnosis_step**: 确认车辆无后加装设备，挂入P位、拔出点火钥匙并关闭所有用电设备后再次串入试灯；试灯点亮后先拔发动机舱熔丝/继电器盒内22号熔丝，试灯立即熄灭，由此判定22号熔丝所辖支路中存在漏电。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p56:e2.  
+- **has_finding**: 查电路图知22号熔丝分出2条支路，其中一条去往交流发电机；实测发电机输出电压正常，该支路故障被排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p56:e2.  
+- **has_diagnosis_step**: 22号熔丝的另一条支路经4号、8号、10号、15号、19号、20号和23号熔丝供电；依次拔下这些熔丝，拔到20号熔丝时试灯立即熄灭，由此确定漏电点在20号熔丝之后的线路中。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p56:e2.  
+- **has_diagnosis_step**: 20号熔丝经12～17号熔丝为6条支路供电；将20号熔丝装复原位后依次拔下12～17号熔丝，拔到17号熔丝时试灯立即熄灭，由此确定17号熔丝所辖支路漏电。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p56:e2.  
+- **has_finding**: 查电路图发现17号熔丝为前排乘客侧电动座椅滑动电动机供电；检查发现该座椅前后移动电动机开关的开关盖将开关卡滞在前移位置，把开关盖装回原位后试灯熄灭，反复试验故障未再出现。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e1.  
+- **has_outcome**: 修复右前座椅电动机前后移动开关后，蓄电池亏电故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e1.  
+- **has_symptom**: 一辆2008年款广州本田雅阁2.0L轿车（配置R20A3发动机）早上无法正常起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e2.  
+- **has_diagnosis_step**: 现场确认起动机能运转但运转无力；用万用表测得蓄电池电压在12.4V以上，说明蓄电池没有故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e2.  
+- **has_diagnosis_step**: 用试灯检查起动线路并更换起动机断电继电器后进行起动试车，故障依旧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e2.  
+- **has_finding**: 起动几次后发现蓄电池负极连接接头异常过热，说明车身搭铁存在接触不良；进一步检查发现蓄电池负极导线与发动机机体的搭铁连接松动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e2.  
+- **has_outcome**: 将松动的搭铁连接重新紧固后，发动机正常起动，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e2.  
+- **has_symptom**: 一辆2007年款广州本田雅阁2.4L轿车行驶约9.6万km，出现发动机起动困难。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e3.  
+- **has_diagnosis_step**: 检查蓄电池电压正常；火花塞无潮湿或积炭现象；把燃油压力表接入燃油管路起动发动机，测得油压360kPa，在正常技术范围内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e3.  
+- **has_finding**: 起动时感觉起动机运转无力；考虑到该车已行驶约10万km，怀疑起动机保养不当，拆下起动机单独测试，仍运转无力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e3.  
+- **has_finding**: 分解起动机后发现电刷磨损严重，已经达到极限位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e3.  
+- **has_outcome**: 用细砂纸把换向器表面打磨一遍，再装回去，发动机便能正常起动，故障随之排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e3.  
+- **has_symptom**: 一辆2008年款广州本田雅阁2.0L轿车的起动机出现异常的响声。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e4.  
+- **has_finding**: 起动发动机时，起动瞬间出现咔哒的响声，发动机正常起动后异响消除；根据故障现象确认为起动机齿轮损坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e4.  
+- **has_finding**: 拆下并分解起动机，发现起动机齿轮严重磨损且齿轮上有裂痕；由于齿轮不能单独拆开，需要更换超速离合器总成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e4.  
+- **has_outcome**: 装复时给内部轴承添加润滑剂进行保养，之后起动发动机一切正常，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p57:e4.  
+- **has_symptom**: 一辆2008年款广州本田雅阁2.0L轿车行驶4.9万km后，出现充电指示灯间歇性点亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e1.  
+- **has_finding**: 起动发动机并将转速升至2000r/min，接通前照灯后用万用表测交流发电机端电压，电压在12.5～14.5V之间变化，低于13.9～15.1V的标准值，说明发电机发电量稍微偏低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e1.  
+- **has_finding**: 拆下并分解发电机，内部有较多黑色粉末状异物，电刷严重磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e1.  
+- **has_diagnosis_step**: 更换发电机电刷装复后起动检查，电压恢复正常但指示灯仍间歇点亮，说明充电电路仍有故障；用HDS对仪表控制模块做自诊断测试，进入自诊断模式时充电系统指示灯闪烁正常，说明仪表没有故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e1.  
+- **has_outcome**: 查看维修手册并对电路测试均未发现故障，对ECM/PCM进行升级后，故障指示灯恢复正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e1.  
+- **has_symptom**: 一辆2007年款广州本田雅阁2.4L轿车行车中充电指示灯突然亮起；在修配厂被判定为发电机电压调节器损坏并加装了外置式外搭铁电压调节器，试车正常，但行驶不久发动机突然熄火；检查发现给ECM/PCM供电的一个7.5A熔丝烧断，换用仅有的15A熔丝后一开点火开关该熔丝立即烧断，车辆无法起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e2.  
+- **has_finding**: 检查确认发电机电压调节器已被烧坏：其安装位置距发动机排气管太近，散热困难加上排气管高温，导致内部磁场晶体管击穿短路，磁场失控使发电机输出电压异常升高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e2.  
+- **has_finding**: 拆解ECM/PCM检测，发现其电源稳压二极管已被击穿短路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e2.  
+- **has_outcome**: 对电压调节器修理后，更换被击穿的电源稳压二极管，装复电脑并重新更换7.5A熔丝，试车一切正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e2.  
+- **has_symptom**: 一辆2008年款广州本田雅阁2.0L轿车仅行驶4500km就出现发动机故障指示灯点亮、加速性能不良；熄火后再次起动车辆恢复正常，行驶一段时间后故障指示灯再次点亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e3.  
+- **has_diagnosis_step**: 使用HDS读取故障码，得P0351：1号气缸点火线圈电路故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e3.  
+- **may_indicate**: 书中分析产生P0351的可能原因之一：点火线圈控制线断路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e3.  
+- **may_indicate**: 书中分析产生P0351的可能原因之一：搭铁线断路或短路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e3.  
+- **may_indicate**: 书中分析产生P0351的可能原因之一：电源线断路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e3.  
+- **may_indicate**: 书中分析产生P0351的可能原因之一：点火线圈搭铁线断路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e3.  
+- **may_indicate**: 书中分析产生P0351的可能原因之一：ECM/PCM内部电路故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e3.  
+- **may_indicate**: 书中分析产生P0351的可能原因之一：点火开关电路故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p58:e3.  
+- **has_diagnosis_step**: 对书中列出的6项可能原因分别检查，各项均正常；根据以往经验更换1缸点火线圈及火花塞并试车，故障指示灯未点亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e1.  
+- **has_diagnosis_step**: 交车次日故障复发；查看2008年款雅阁维修手册按其步骤排查，先记录定格数据及车载快摄数据再用HDS清除故障码；复查无任何DTC，说明是间歇性故障、此时系统正常，应检查点火线圈和ECM/PCM是否连接不良或端子松动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e1.  
+- **has_finding**: 起动发动机通过数据列表观察各缸失火情况，1缸全部失火数达29次，明显多于其他气缸且运行中不断失火；将1缸点火线圈插头稍用力拉一下，1缸立即连续失火，用力按紧插头失火消失，由此判断是该插头连接不良造成1缸失火；当1缸失火次数超过规定次数后故障指示灯点亮、1缸停止工作，所以灯亮后车辆加速无力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e1.  
+- **has_outcome**: 将1缸点火线圈插头的每个插脚都拔出，重新钳紧后装回；起动车辆再次轻拉该插头，通过HDS未再发现异常失火，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e1.  
+- **has_note**: 维修小结①：对于带有故障码的车辆，应当按照维修手册的步骤进行故障排查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e1.  
+- **has_note**: 维修小结②：维修完成后应在与故障码产生时相似的行驶条件下试车，以确认故障已排除；定格数据记录了故障码产生时车辆的行驶状态，因此保存定格数据非常重要。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e1.  
+- **has_note**: 维修小结③：HDS数据列表中包含失火参数的信息，掌握失火判定方法非常重要。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e1.  
+- **has_symptom**: 一辆2008年款广州本田雅阁2.0L轿车（配置R20A3发动机）出现MIL（故障指示灯）异常亮起。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e2.  
+- **has_diagnosis_step**: 用HDS读取发动机故障码，显示DTC P0563：ECM/PCM电源电路电压故障；用HDS清除DTC后重新检查仍出现P0563，说明系统确实存在故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e2.  
+- **has_diagnosis_step**: 查看ECM/PCM电路图，对ECM/PCM供电端子A6及PGM-FI主继电器1进行检查：将蓄电池正极接至继电器4号端子、负极接3号端子时，用万用表测得1号与2号端子之间导通；但断开正极线后1号与2号端子之间仍然导通，说明PGM-FI主继电器1工作不正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e2.  
+- **has_finding**: 打开该PGM-FI主继电器1，发现其内部有烧结现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e2.  
+- **has_outcome**: 重新更换PGM-FI主继电器1并清除故障码后，指示灯恢复正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e2.  
+- **has_symptom**: 一辆2007年款广州本田雅阁2.4L轿车，车主反映怠速过高；在4S店做了发动机免拆清洗后怠速恢复正常，但要转动2～3次点火开关才能正常起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e1.  
+- **has_diagnosis_step**: 拆下火花塞检查技术状况未发现异常；连接燃油压力表，打开点火开关起动车辆并把发动机转速提高到3500r/min，此时油压为360kPa，说明工作油压正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e1.  
+- **has_finding**: 关闭点火开关后发现燃油保持压力下降，2min内燃油压力降到250kPa，说明燃油泄压严重；根据维修经验判断一般为燃油压力调节器损坏，建议车主进行油路保养。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e1.  
+- **has_outcome**: 拆下电动燃油泵总成，更换汽油油泵滤网、汽油滤清器和油压调节阀后装回试车，首次起动发动机即能马上起动；路试加速性能良好，故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e1.  
+- **has_symptom**: 一辆2007年款广州本田雅阁2.4L轿车（配置K24A4发动机，行驶里程11.2万km）在行驶过程中突然熄火，且熄火后起动困难。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e2.  
+- **has_diagnosis_step**: 拆检火花塞无异常；检查高压火发现时有时无，说明点火系统工作异常；起动发动机用燃油压力表测得工作油压约310kPa，为正常状态；拆下节气门体未发现积炭；关闭点火开关断开喷油器插头，测得喷油器工作电压与点火系统一样呈间歇性工作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e2.  
+- **has_finding**: 查找电路图，根据故障共同点同时出现在点火系统和油路上的情况并结合维修经验检查，发现搭铁线端G101未安装到位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e2.  
+- **has_outcome**: 重新安装搭铁线后，发动机起动正常，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e2.  
+- **has_note**: 书中把起动困难的故障分为几类来处理：查故障时既离不开维修资料，也要靠平时积累的诊断经验。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e2.  
+- **has_symptom**: 一辆2007年款广州本田雅阁2.4L轿车（配置K24A4发动机）行驶8.5万km后，发动机动力性越来越差、急加速无力，并且冷车时起动困难、怠速发抖。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e3.  
+- **has_diagnosis_step**: 用HDS读取发动机故障码无任何显示；把燃油压力表接入管路，起动发动机时燃油压力为340kPa，在规定技术标准内；发动机运转时用手指触摸各喷油器均有振动感，说明喷油器工作正常；拆检火花塞为原厂铂金火花塞，间隙1.0mm，符合标准。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e3.  
+- **has_finding**: 征求车主同意后对发动机进行油电路清洗，拆下喷油器时发现其中2个喷油器旁边附有胶状物质，说明喷油器存在堵塞故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e3.  
+- **has_diagnosis_step**: 用超声波清洗机把 4 个喷油器洗净后，喷油量和雾化都已恢复正常；随后清洗并装复节气门体，再用 HDS 完成发动机怠速匹配。（本案例在本页末尾截断，后续内容在下一页）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p61:e3.  
+- **has_note**: 书中将发动机起动困难分为曲轴不能转动或转动很慢、曲轴转动正常但不能起动两大类，并分别给出诊断流程（图3-1、图3-2，流程图内部文字本次无法读取）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p59:e3.  
 - **lists_dtc**: 表 1-2 中故障码 P0301 对应的检测项目是「检测到1号气缸缺火」，MIL 状态为点亮。  
   Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
 - **lists_dtc**: 表 1-2 中故障码 P0302 对应的检测项目是「检测到2号气缸缺火」，MIL 状态为点亮。  
@@ -10982,6 +11207,112 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p100:e2.  
 - **has_design_feature**: 每个压力开关连接一个离合器及其调压阀，其状态决定档位信息；电控单元结合压力开关动作与输入速度传感器变化来判定离合器接合、释放的正时。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p100:e2.  
+- **has_function**: 压力开关的设计功能之一是告诉变速器电控单元目前变速器选择在哪个档位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1.  
+- **has_function**: 压力开关的设计功能之二是告诉电控单元关于离合器换档的正时信息。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1.  
+- **connected_to**: 每个压力开关都和一个离合器及相应的离合器调压阀相连，输入电控单元的档位信息由各压力开关的通断状态决定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1.  
+- **monitors**: 变速器电控单元通过监视各压力开关的动作并结合输入速度传感器的变化信息，来测量离合器接合与释放的正时性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1.  
+- **has_function**: 由于离合器作用油压受调节控制，电控单元依据压力传感器传来的信息监测离合器随时间产生的磨损，并判断是否需要对离合器的正时性进行调整和补偿。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1.  
+- **triggers**: 一个压力开关失效时会引发故障码P0752（书中列为可能引发的故障码之一）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1.  
+- **triggers**: 一个压力开关失效时会引发故障码P0872（书中列为可能引发的故障码之一）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1.  
+- **triggers**: 一个压力开关失效时会引发故障码P0877（书中列为可能引发的故障码之一）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1.  
+- **triggers**: 一个压力开关失效时会引发故障码P0989（书中列为可能引发的故障码之一）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1.  
+- **failure_symptoms**: 出现上述压力开关故障码的车辆还会进入爬行模式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1.  
+- **has_step**: 翻新6T系列变速器时需要检查变速器电控单元里的各个压力开关，查看其薄膜是否有折皱或者破损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1.  
+- **failure_cause**: 油压过高，或ATF中混入的杂质与颗粒，会损伤薄膜的密封和保护能力，使其下方的金属活塞与触头直接暴露于污染物之中。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1.  
+- **has_structure**: 6T40的压力开关存在新旧两种设计，第一代6T70只有一种压力开关设计；这三种设计都是常闭型的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e2.  
+- **working_principle**: 常闭型压力开关在没有液压作用时允许电流通过；当液压导向压力开关时，薄膜被液压压下并压在活塞和金属片上，使上下触点分离，从而阻隔电流。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e2.  
+- **failure_mode**: 薄膜或密封圈一旦磨损，污染物便会侵入开关的接触区域，从而妨碍电流正常通过。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e2.  
+- **has_step**: 压力开关损坏时不再需要更换整个电控单元，只要拆开压力开关，更换其中的O形圈、D形圈、压片和金属垫圈即可，通过维修可避免购买昂贵的变速器电控单元。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p102:e1.  
+- **has_value**: 书中图6-5所示为6T40压力开关修复包，其索奈克斯零件号为144510-09K。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p102:e1.  
+- **has_value**: 6T70和6L45系列压力开关因结构不同，更换O形圈等零件时需使用专用安装工具（书中图6-6所示工具包124740-TL30），而6T40系列不需要该工具。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p102:e1.  
+  Counterexamples: 6；T；4；0；系；列；不；需；要；专；用；安；装；工；具
+- **supplied_by**: 共有4个离合器调压阀，各自把液压送往对应的一个压力开关，即4个调压阀与4个压力开关一一对应。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p102:e2.  
+- **has_part**: 与四个压力开关相连的调压阀为：1-2-3-4档、2-6档、3-5-R档和R-1/4-5-6档离合器调压阀（即每个档位组合各有一个调压阀）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p102:e2.  
+- **has_function**: 离合器调压阀响应电磁阀输出的调制油压并据此动作，调节送往相应离合器的供油压力；换言之，离合器的作用油压由这类调压阀控制。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e1.  
+- **working_principle**: 离合器调压阀的另一作用：当它处于休息位置时，把油压导向相应的压力开关，使开关中的薄膜被压下、开关处于打开位置，这样电控单元就知道该离合器目前处于释放状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e1.  
+- **has_method**: 电控单元根据哪些离合器在工作、哪些没在工作来判别变速器目前处于哪个档位；表6-1所列各压力开关在不同档位下的状态正是电控单元判别档位的依据。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e1.  
+- **has_value**: 表6-1的表注规定：符号x表示离合器调压阀被推动、压力开关受压并处于打开位置。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e1.  
+- **has_value**: 表6-1中P档时标x（压力开关打开）的列为：6T40（第一代）的3-5-R，6T70（第一代）的3-5-R。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e2.  
+- **has_value**: 表6-1中R档一行的压力开关状态：PDF文字层中该行未见任何x标记。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e2.  
+- **has_value**: 表6-1中N档时标x（压力开关打开）的列为：6T40（第一代）的3-5-R，6T70（第一代）的3-5-R。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e2.  
+- **has_value**: 表6-1中D1发动机制动档时标x的列为：6T40（第一代）的2-6与3-5-R，6T70（第一代）的3-5-R与2-6。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e2.  
+- **has_value**: 表6-1中D1档时标x的列为：6T40（第一代）的2-6、3-5-R、R-1/4-5-6，6T70（第一代）的3-5-R、2-6、R-1/4-5-6。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e2.  
+- **has_value**: 表6-1中D2档时标x的列为：6T40（第一代）的3-5-R、R-1/4-5-6，6T70（第一代）的3-5-R、R-1/4-5-6。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e1.  
+- **has_value**: 表6-1中D3档时标x的列为：6T40（第一代）的2-6、R-1/4-5-6，6T70（第一代）的2-6、R-1/4-5-6。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e1.  
+- **has_value**: 表6-1中D4档时标x的列为：6T40（第一代）的2-6、3-5-R，6T70（第一代）的3-5-R、2-6。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e1.  
+- **has_value**: 表6-1中D5档时标x的列为：6T40（第一代）的1-2-3-4、2-6，6T70（第一代）的1-2-3-4、2-6。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e1.  
+- **has_value**: 表6-1中D6档时标x的列为：6T40（第一代）的1-2-3-4、3-5-R，6T70（第一代）的1-2-3-4、3-5-R。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e1.  
+- **has_change**: 以美国市场为例，6T40自2012年、6T70自2013年起变速器设计出现较大改动，部分新款（第二代）变速器电脑已取消压力开关。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e2.  
+- **has_value**: 快速区别新旧电控单元的方法：老款（第一代）电控单元ID的第8位是数字（1、2、3），新款的第8位是字母（B、C、D）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e2.  
+- **working_principle**: 新款变速器电控单元不再使用压力开关，改用离合器脉冲学习来监测换档正时性与离合器磨损：约每隔2000km由电控单元输出脉冲液压使离合器接合，读取当时的工作电流，据此判断是否需要调整离合器的接合时点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e2.  
+- **has_change**: 在新款通用变速器中，离合器调压阀不再为压力开关提供液压，因此新的离合器调压阀设计更简化，只需要为离合器调节油压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e2.  
+- **has_limit**: 比较书中图6-9与图6-7可见新款2款6T40离合器调压阀油路的改变，因此新旧阀体不可互换；新款6T70也做了相同的油路改变；维修通用6档变速器（尤其维修阀体或电脑）时需先搞清楚版本。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e2.  
+- **may_cause**: 压力开关失效是常见的问题，它会引发不可能的档位类故障码或者错误传动比类故障码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e3.  
+- **may_cause**: 压力开关的失效有时也会导致TCC锁止工作不正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e3.  
+- **has_counterexample**: 必须注意：并不是所有的压力开关故障码都是由于压力开关造成的；出现这种故障码时检查压力开关，它们有可能是好的，问题可能是阀体中控制离合器的阀出现故障而引发的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e3.  
+  Counterexamples: 阀；体；中；控；制；离；合；器；的；阀；故；障；同；样；会；引；发；压；力；开；关；故；障；码
+- **may_cause**: 书中图6-10显示，6T40阀体中电磁阀调压阀的失效也会引发压力开关故障码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e3.  
+- **may_cause**: 书中图6-10显示，6T40阀体中离合器增压阀的失效也会引发压力开关故障码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e3.  
+- **has_parameter**: 对于6T70的压力开关，其静止位置时每个压力开关的电阻是2.2～3.4Ω。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p105:e1.  
+- **has_step**: 6T70压力开关是常闭型的，可用铅笔橡皮头压下来打开压力开关；书中原文称压力开关打开后电阻变成0Ω。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p105:e1.  
+- **has_connector**: 按书中对图6-11的描述，6T70阀体总成上压力开关的搭铁针脚在最右方，且每个压力开关都有自己的电源接脚。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p105:e1.  
+- **has_function**: 压力开关可以用专用的测试台来进行测试和记录；书中图6-12显示6T40各压力开关在各档位变化过程中的测试曲线，其中粉色曲线代表所在档位的变化。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p105:e2.  
+- **has_step**: 压力开关最常见的问题是薄膜损坏和密封圈泄压，但在修复之前先要检查它的电路是否正常；6T70/75和6L45～6L90系列压力开关的电路连接头位于不同的位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p106:e1.  
+- **has_step**: 6T70/75电路测试：先找到带5个针脚的电路接头，其中最左侧的是搭铁线，其余4个依次为4个压力开关的电源线；测量时把欧姆表负表笔接搭铁针脚、正表笔依次接各压力开关的电源针脚。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p106:e1.  
+- **has_parameter**: 按5针脚接头法测量时，6T70/75压力开关的电阻应该是2.2～3.4Ω；再用铅笔的橡皮头压下压力开关，读到的电阻值应该是无穷大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p106:e1.  
+- **has_step**: 6L45～6L90压力开关的测量点不同：首先将阀体的密封隔板拆下，露出压力开关的电路；图中黑色电笔对应搭铁线、红色电笔对应压力开关的火线；这些接头上带小孔的塑料盖正好用来固定欧姆表的电笔头部。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p106:e2.  
 - **part_of**: 冷却系统（冷却系）是发动机的组成系统；本书第四章研究对象为『发动机冷却系统的构造与维修』。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p37:e1.  
 - **has_component**: 冷却系统的组成包括冷却装置（知识网络『组成』分支之一）。  

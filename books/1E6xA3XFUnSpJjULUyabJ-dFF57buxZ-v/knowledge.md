@@ -1289,3 +1289,109 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p100:e2.  
 - **has_design_feature**: 每个压力开关连接一个离合器及其调压阀，其状态决定档位信息；电控单元结合压力开关动作与输入速度传感器变化来判定离合器接合、释放的正时。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p100:e2.  
+- **has_function**: 压力开关的设计功能之一是告诉变速器电控单元目前变速器选择在哪个档位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1.  
+- **has_function**: 压力开关的设计功能之二是告诉电控单元关于离合器换档的正时信息。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1.  
+- **connected_to**: 每个压力开关都和一个离合器及相应的离合器调压阀相连，输入电控单元的档位信息由各压力开关的通断状态决定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1.  
+- **monitors**: 变速器电控单元通过监视各压力开关的动作并结合输入速度传感器的变化信息，来测量离合器接合与释放的正时性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1.  
+- **has_function**: 由于离合器作用油压受调节控制，电控单元依据压力传感器传来的信息监测离合器随时间产生的磨损，并判断是否需要对离合器的正时性进行调整和补偿。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1.  
+- **triggers**: 一个压力开关失效时会引发故障码P0752（书中列为可能引发的故障码之一）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1.  
+- **triggers**: 一个压力开关失效时会引发故障码P0872（书中列为可能引发的故障码之一）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1.  
+- **triggers**: 一个压力开关失效时会引发故障码P0877（书中列为可能引发的故障码之一）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1.  
+- **triggers**: 一个压力开关失效时会引发故障码P0989（书中列为可能引发的故障码之一）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1.  
+- **failure_symptoms**: 出现上述压力开关故障码的车辆还会进入爬行模式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1.  
+- **has_step**: 翻新6T系列变速器时需要检查变速器电控单元里的各个压力开关，查看其薄膜是否有折皱或者破损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1.  
+- **failure_cause**: 油压过高，或ATF中混入的杂质与颗粒，会损伤薄膜的密封和保护能力，使其下方的金属活塞与触头直接暴露于污染物之中。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e1.  
+- **has_structure**: 6T40的压力开关存在新旧两种设计，第一代6T70只有一种压力开关设计；这三种设计都是常闭型的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e2.  
+- **working_principle**: 常闭型压力开关在没有液压作用时允许电流通过；当液压导向压力开关时，薄膜被液压压下并压在活塞和金属片上，使上下触点分离，从而阻隔电流。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e2.  
+- **failure_mode**: 薄膜或密封圈一旦磨损，污染物便会侵入开关的接触区域，从而妨碍电流正常通过。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p101:e2.  
+- **has_step**: 压力开关损坏时不再需要更换整个电控单元，只要拆开压力开关，更换其中的O形圈、D形圈、压片和金属垫圈即可，通过维修可避免购买昂贵的变速器电控单元。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p102:e1.  
+- **has_value**: 书中图6-5所示为6T40压力开关修复包，其索奈克斯零件号为144510-09K。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p102:e1.  
+- **has_value**: 6T70和6L45系列压力开关因结构不同，更换O形圈等零件时需使用专用安装工具（书中图6-6所示工具包124740-TL30），而6T40系列不需要该工具。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p102:e1.  
+  Counterexamples: 6；T；4；0；系；列；不；需；要；专；用；安；装；工；具
+- **supplied_by**: 共有4个离合器调压阀，各自把液压送往对应的一个压力开关，即4个调压阀与4个压力开关一一对应。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p102:e2.  
+- **has_part**: 与四个压力开关相连的调压阀为：1-2-3-4档、2-6档、3-5-R档和R-1/4-5-6档离合器调压阀（即每个档位组合各有一个调压阀）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p102:e2.  
+- **has_function**: 离合器调压阀响应电磁阀输出的调制油压并据此动作，调节送往相应离合器的供油压力；换言之，离合器的作用油压由这类调压阀控制。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e1.  
+- **working_principle**: 离合器调压阀的另一作用：当它处于休息位置时，把油压导向相应的压力开关，使开关中的薄膜被压下、开关处于打开位置，这样电控单元就知道该离合器目前处于释放状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e1.  
+- **has_method**: 电控单元根据哪些离合器在工作、哪些没在工作来判别变速器目前处于哪个档位；表6-1所列各压力开关在不同档位下的状态正是电控单元判别档位的依据。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e1.  
+- **has_value**: 表6-1的表注规定：符号x表示离合器调压阀被推动、压力开关受压并处于打开位置。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e1.  
+- **has_value**: 表6-1中P档时标x（压力开关打开）的列为：6T40（第一代）的3-5-R，6T70（第一代）的3-5-R。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e2.  
+- **has_value**: 表6-1中R档一行的压力开关状态：PDF文字层中该行未见任何x标记。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e2.  
+- **has_value**: 表6-1中N档时标x（压力开关打开）的列为：6T40（第一代）的3-5-R，6T70（第一代）的3-5-R。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e2.  
+- **has_value**: 表6-1中D1发动机制动档时标x的列为：6T40（第一代）的2-6与3-5-R，6T70（第一代）的3-5-R与2-6。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e2.  
+- **has_value**: 表6-1中D1档时标x的列为：6T40（第一代）的2-6、3-5-R、R-1/4-5-6，6T70（第一代）的3-5-R、2-6、R-1/4-5-6。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p103:e2.  
+- **has_value**: 表6-1中D2档时标x的列为：6T40（第一代）的3-5-R、R-1/4-5-6，6T70（第一代）的3-5-R、R-1/4-5-6。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e1.  
+- **has_value**: 表6-1中D3档时标x的列为：6T40（第一代）的2-6、R-1/4-5-6，6T70（第一代）的2-6、R-1/4-5-6。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e1.  
+- **has_value**: 表6-1中D4档时标x的列为：6T40（第一代）的2-6、3-5-R，6T70（第一代）的3-5-R、2-6。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e1.  
+- **has_value**: 表6-1中D5档时标x的列为：6T40（第一代）的1-2-3-4、2-6，6T70（第一代）的1-2-3-4、2-6。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e1.  
+- **has_value**: 表6-1中D6档时标x的列为：6T40（第一代）的1-2-3-4、3-5-R，6T70（第一代）的1-2-3-4、3-5-R。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e1.  
+- **has_change**: 以美国市场为例，6T40自2012年、6T70自2013年起变速器设计出现较大改动，部分新款（第二代）变速器电脑已取消压力开关。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e2.  
+- **has_value**: 快速区别新旧电控单元的方法：老款（第一代）电控单元ID的第8位是数字（1、2、3），新款的第8位是字母（B、C、D）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e2.  
+- **working_principle**: 新款变速器电控单元不再使用压力开关，改用离合器脉冲学习来监测换档正时性与离合器磨损：约每隔2000km由电控单元输出脉冲液压使离合器接合，读取当时的工作电流，据此判断是否需要调整离合器的接合时点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e2.  
+- **has_change**: 在新款通用变速器中，离合器调压阀不再为压力开关提供液压，因此新的离合器调压阀设计更简化，只需要为离合器调节油压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e2.  
+- **has_limit**: 比较书中图6-9与图6-7可见新款2款6T40离合器调压阀油路的改变，因此新旧阀体不可互换；新款6T70也做了相同的油路改变；维修通用6档变速器（尤其维修阀体或电脑）时需先搞清楚版本。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e2.  
+- **may_cause**: 压力开关失效是常见的问题，它会引发不可能的档位类故障码或者错误传动比类故障码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e3.  
+- **may_cause**: 压力开关的失效有时也会导致TCC锁止工作不正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e3.  
+- **has_counterexample**: 必须注意：并不是所有的压力开关故障码都是由于压力开关造成的；出现这种故障码时检查压力开关，它们有可能是好的，问题可能是阀体中控制离合器的阀出现故障而引发的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e3.  
+  Counterexamples: 阀；体；中；控；制；离；合；器；的；阀；故；障；同；样；会；引；发；压；力；开；关；故；障；码
+- **may_cause**: 书中图6-10显示，6T40阀体中电磁阀调压阀的失效也会引发压力开关故障码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e3.  
+- **may_cause**: 书中图6-10显示，6T40阀体中离合器增压阀的失效也会引发压力开关故障码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p104:e3.  
+- **has_parameter**: 对于6T70的压力开关，其静止位置时每个压力开关的电阻是2.2～3.4Ω。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p105:e1.  
+- **has_step**: 6T70压力开关是常闭型的，可用铅笔橡皮头压下来打开压力开关；书中原文称压力开关打开后电阻变成0Ω。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p105:e1.  
+- **has_connector**: 按书中对图6-11的描述，6T70阀体总成上压力开关的搭铁针脚在最右方，且每个压力开关都有自己的电源接脚。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p105:e1.  
+- **has_function**: 压力开关可以用专用的测试台来进行测试和记录；书中图6-12显示6T40各压力开关在各档位变化过程中的测试曲线，其中粉色曲线代表所在档位的变化。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p105:e2.  
+- **has_step**: 压力开关最常见的问题是薄膜损坏和密封圈泄压，但在修复之前先要检查它的电路是否正常；6T70/75和6L45～6L90系列压力开关的电路连接头位于不同的位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p106:e1.  
+- **has_step**: 6T70/75电路测试：先找到带5个针脚的电路接头，其中最左侧的是搭铁线，其余4个依次为4个压力开关的电源线；测量时把欧姆表负表笔接搭铁针脚、正表笔依次接各压力开关的电源针脚。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p106:e1.  
+- **has_parameter**: 按5针脚接头法测量时，6T70/75压力开关的电阻应该是2.2～3.4Ω；再用铅笔的橡皮头压下压力开关，读到的电阻值应该是无穷大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p106:e1.  
+- **has_step**: 6L45～6L90压力开关的测量点不同：首先将阀体的密封隔板拆下，露出压力开关的电路；图中黑色电笔对应搭铁线、红色电笔对应压力开关的火线；这些接头上带小孔的塑料盖正好用来固定欧姆表的电笔头部。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p106:e2.  

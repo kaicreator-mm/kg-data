@@ -2138,3 +2138,90 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p185:e1.  
 - **applied_in**: 万向传动装置在汽车上的应用包括：变速器与驱动桥之间、变速器与分动器之间、转向驱动桥上，以及汽车的转向操纵机构中。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p185:e1.  
+- **has_subtype**: 按扭转方向上是否具有明显弹性，万向节可分为刚性与挠性两类；刚性万向节依靠零件间的铰链式连接来传递动力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e1.  
+- **has_subtype**: 挠性万向节的传力组件采用夹布橡胶盘、橡胶块或橡胶环等弹性组件，因而能保证相交两轴之间不发生机械干涉。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e1.  
+- **classified_as**: 刚性万向节按运动特性包括三类：不等速型（如十字轴式）、准等速型（如双联式、三销轴式）和等速型（如球笼式、球叉式）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e1.  
+- **applicable_to**: 由于弹性组件的变形量有限，挠性万向节一般只用于两轴夹角较小（3°～5°）且存在微量轴向位移的传动场合。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e1.  
+- **has_application**: 挠性万向节的典型用法是装在固定于车架的两个部件（发动机与变速器之间，或变速器与分动器之间）之间，使装配时不必严格对正轴线，并可削弱工作中车架变形对传动的不利影响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e1.  
+- **has_limit**: 十字轴式刚性万向节是汽车传动系中应用最广泛的一种万向节，其允许相邻两轴的最大交角为15°～20°。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e2.  
+- **has_part**: 十字轴式刚性万向节的典型结构包括一根十字轴、两个万向节叉以及四套滚针轴承等机件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e2.  
+- **has_part**: 万向节叉用四个螺栓与前传动轴后端的凸缘盘相连接；为防止滚针轴承在离心力作用下被甩出，万向节叉上以螺钉固定轴承盖，并用锁紧垫锁紧防松。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e2.  
+- **has_part**: 两个万向节叉上的两对孔各经一套滚针轴承（由滚针和套筒组成）与十字轴的两对轴颈相铰接，因此主动轴转动时从动轴既能随之转动，又能绕十字轴中心向任意方向摆动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e2.  
+- **has_feature**: 十字轴制成中空并开有通向轴颈的润滑油道；轴颈上套有装在金属座圈内的毛毡油封，以防润滑油外流或灰尘侵入轴承；安全阀用于防止油压过高而损坏密封。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e2.  
+- **has_property**: 刚性万向节结构简单、传动效率较高，所以应用广泛；其不足在于：单个万向节在两轴之间存在夹角时，输入轴与输出轴的角速度并不相等，即单个万向节具有不等速性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e3.  
+- **has_formula**: 当主动叉处于垂直位置、十字轴平面与主动轴垂直时（图8-65a），十字轴上A点的瞬时圆周速度满足 v_A = ω1·r = ω2·r·cosα，由此得 ω1 = ω2·cosα，此时 ω1<ω2，即从动轴转速高于主动轴转速。（ω1、ω2 分别为主动叉与从动叉的角速度，r 为十字轴旋转半径，α 为两轴夹角）  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p186:e4.  
+- **has_formula**: 当主动叉转到水平位置、十字轴平面与从动轴垂直时（图8-65b），十字轴上B点的瞬时圆周速度满足 v_B = ω1·r·cosα = ω2·r，由此得 ω2 = ω1·cosα，此时 ω1>ω2，即从动轴转速低于主动轴转速。（符号含义同前式）  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p187:e1.  
+- **has_characteristic**: 主动叉自0°起匀速转动时，从动叉的角速度先由快变慢，主动叉转过90°之后又由慢变快；即主动叉每转过半圈，从动叉角速度就完成一个变化周期。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p187:e2.  
+- **has_characteristic**: 主动叉每转过90°，从动叉也转过相同角度；主动叉转角 ψ1 从0°转到90°期间，从动叉转角 ψ2 相对超前（ψ2>ψ1），两角差在 ψ1=45° 时达到最大；ψ1 从90°转到180°期间 ψ2 滞后（ψ2<ψ1），角差在 ψ1=135° 时达到最大；后半圈与前半圈规律相同（变化曲线见图8-66）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p187:e3.  
+- **has_application**: 汽车上的万向传动装置常采用双十字轴万向节来实现等速传动，但其布置必须满足两个条件（见图8-67）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p187:e4.  
+- **requires**: 双十字轴万向节实现等速传动的条件之一：第一万向节两轴间的夹角 α1 与第二万向节两轴间的夹角 α2 必须相等，即 α1 = α2。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p188:e1.  
+- **requires**: 双十字轴万向节实现等速传动的条件之二：传动轴两端的两个万向节叉——即第一万向节的从动叉与第二万向节的主动叉——必须处在同一平面内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p188:e2.  
+- **has_principle**: 等速万向节的基本原理是：从结构上保证万向节在工作时其传力点始终落在两轴交角的平分面上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p188:e3.  
+- **has_principle**: 原理示例（图8-68）：一对大小相同的锥齿轮传动中，接触点P位于两齿轮轴线交角α的平分面上，P到两轴的垂直距离都等于r，因此P点处两齿轮的圆周速度相等、旋转角速度也相同；若万向节的传力点始终处于两轴夹角的平分面上，该万向节即为等速万向节。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p188:e3.  
+- **has_subtype**: 汽车上应用较广泛的等速万向节有球笼式、球叉式以及组合式等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p188:e4.  
+- **has_structure**: 球笼式等速万向节（图8-69）主要由钢球、星形套、球形壳和保持架（球笼）组成；星形套以其内花键与主动轴连接，各传力钢球分别置于星形套与球形壳形成的六条凹槽内，并由保持架保持在同一平面内；动力由主动轴输入，经钢球和球形壳输出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p188:e4.  
+- **has_principle**: 球笼式万向节的等速原理（图8-70）：外滚道中心A与内滚道中心B分居万向节中心O的两侧且到O的距离相等，钢球中心C到A、B两点的距离也相等；保持架的内、外球面以及内环外球面、外环内球面均以O为球心，两轴交角变化时保持架可沿球面滑动，使六个钢球保持在同一平面内。由OA=OB、CA=CB且CO为公共边，△COA与△COB全等，故∠COA=∠COB，即钢球中心C始终位于两轴交角α的角平分面上，钢球中心到主动轴与从动轴的距离a、b始终相等，主、从动轴因而以相等角速度旋转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e1.  
+- **has_limit**: 球笼式万向节中六个钢球全部参与传力，受力均匀、承载能力强，允许两轴的最大夹角达42°，各种轿车上多采用这种万向节。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e2.  
+- **has_function**: 传动轴的作用是把变速器输出的转矩传递给驱动桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e3.  
+- **has_structure**: 传动轴普遍采用管式结构，因为用料少、重量轻；但在转向驱动桥、断开式驱动桥或微型汽车上，传动轴常做成实心轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e3.  
+  Counterexamples: 转；向；驱；动；桥；、；断；开；式；驱；动；桥；或；微；型；汽；车；中；常；用；实；心；轴
+- **requires**: 传动轴高速旋转时会因离心力作用而产生剧烈振动，所以传动轴与万向节装配之后必须满足动平衡要求。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e4.  
+- **has_feature**: 以CA1092型载货汽车传动轴（图8-72）为例：中间传动轴上的平衡片是动平衡用的零件；平衡后，在万向节滑动叉与主传动轴上刻有装配位置标记，以便拆卸后重新装配时保持二者的相对角位置不变。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e4.  
+- **has_structure**: 传动轴过长时自振频率较低、容易产生共振，因此通常把传动轴分为两段并加装中间支承；前段称为中间传动轴，后段称为主传动轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e4.  
+- **has_feature**: 传动轴分段时必须加装中间支承；中间支承一般安装在车架横梁上，它应能补偿传动轴在轴向和角度方向的安装误差，以及车辆行驶中因发动机窜动或车架等变形所引起的位移。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p189:e5.  
+- **has_function**: 驱动桥的功用是：把万向传动装置传来的发动机动力降速增矩并改变传动方向之后，分配给左、右驱动轮，同时允许左、右驱动轮以不同转速旋转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p190:e1.  
+- **has_part**: 驱动桥通常由主减速器、差速器、半轴和驱动桥壳组成（图8-73）；其中主减速器可降速增矩，并能改变发动机转矩的传递方向，以适应汽车的行驶方向。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p190:e2.  
+- **has_part**: 差速器是驱动桥的组成部分，可保证左、右驱动轮以不同的转速旋转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p190:e2.  
+- **has_part**: 半轴是驱动桥的组成部分，其作用是把转矩从差速器传至驱动轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p190:e2.  
+- **has_part**: 驱动桥壳是驱动桥的组成件：它支承汽车的部分质量，承受驱动轮上的各种力及力矩，并起到保护主减速器、差速器和半轴的作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e1.  
+- **has_subtype**: 按驱动轮与桥壳的连接关系，驱动桥分为非断开式驱动桥与断开式驱动桥两种，非断开式驱动桥是其中一类。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e2.  
+- **has_subtype**: 按驱动轮与桥壳的连接关系划分的另一类驱动桥是断开式驱动桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e2.  
+- **has_structure**: 非断开式驱动桥的整个车桥经弹性悬架与车架相连，桥壳为刚性整体结构（图8-73），两根半轴和驱动轮在横向平面内没有相对运动；载货汽车多采用这种驱动桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e2.  
+- **has_structure**: 一些轿车或越野汽车为改善行驶平顺性或通过性，在其全部或部分驱动轮上采用独立悬架：两侧驱动轮分别经弹性悬架与车架相连，可彼此独立地相对车架或车身上下跳动；此时主减速器固定在车架或车身上，驱动桥壳做成分段并以铰链相连，半轴也分段且各段之间用万向节连接（图8-74）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e3.  
+- **has_function**: 主减速器的功用是将输入转矩加以增大并相应降低其转速，同时可根据需要改变转矩的传递方向。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e4.  
+- **has_subtype**: 主减速器种类很多：有单级式和双级式，有单速式和双速式，还有贯通式和轮边式等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e4.  
+- **has_structure**: 单级主减速器仅由一对锥齿轮传动，因而具有结构简单、重量轻、体积小、传动效率高等特点（图8-75）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e5.  
+- **has_formula**: 东风EQ1090E型汽车的主减速器（图8-76）中，主动锥齿轮与从动锥齿轮为一对准双曲面齿轮，其传动比 i0 = 6.33。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p191:e6.  
