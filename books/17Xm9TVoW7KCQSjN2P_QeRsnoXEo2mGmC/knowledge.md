@@ -1439,3 +1439,295 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p160:e3.  
 - **illustrated_by**: 倒档动力传动路线示于图8-27。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p160:e5.  
+- **has_design_characteristic**: 输出轴上的齿轮有两种装法：一部分齿轮经滚针轴承空套在轴上，三、四、五档齿轮则通过花键套装在轴上；一、二档同步器同样装在输出轴上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p162:e1.  
+- **located_at**: 变速器壳体的右端还装有一根倒档轴，轴上经滚针轴承套装着倒档中间齿轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p162:e1.  
+- **labelled_as**: 图中编号 1 所指的零件是「后轴承的罩盖」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p162:e2.  
+- **labelled_as**: 图中编号 2 所指的零件是「变速器后盖」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p162:e2.  
+- **labelled_as**: 图中编号 3 所指的零件是「输入轴后轴承」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p162:e2.  
+- **labelled_as**: 图中编号 4 所指的零件是「卡环」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p162:e2.  
+- **labelled_as**: 图中编号 5 所指的零件是「挡油圈」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p162:e2.  
+- **labelled_as**: 图中编号 6 所指的零件是「五档同步套管」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p162:e2.  
+- **labelled_as**: 图中编号 7 所指的零件是「五档同步环」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p162:e2.  
+- **labelled_as**: 图中编号 8 所指的零件是「五档同步器和齿轮」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p162:e2.  
+- **labelled_as**: 图中编号 9 所指的零件是「五档齿轮滚针轴承」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p162:e2.  
+- **labelled_as**: 图中编号 10 所指的零件是「五档齿轮滚针轴承内座圈」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p162:e2.  
+- **labelled_as**: 图中编号 11 所指的零件是「固定垫圈」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p162:e2.  
+- **labelled_as**: 图中编号 12 所指的零件是「卡环」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p162:e2.  
+- **labelled_as**: 图中编号 13 所指的零件是「中间轴承」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p162:e2.  
+- **labelled_as**: 图中编号 14 所指的零件是「轴承支座」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p162:e2.  
+- **labelled_as**: 图中编号 15 所指的零件是「中间轴承内座圈」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p162:e2.  
+- **labelled_as**: 图中编号 16 所指的零件是「输入轴」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p162:e2.  
+- **labelled_as**: 图中编号 17 所指的零件是「三档齿轮滚针轴承」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p162:e2.  
+- **labelled_as**: 图中编号 18 所指的零件是「三档齿轮」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p162:e2.  
+- **labelled_as**: 图中编号 19 所指的零件是「三档同步环」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p162:e2.  
+- **labelled_as**: 图中编号 20 所指的零件是「三档和四档同步器」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p162:e2.  
+- **labelled_as**: 图中编号 21 所指的零件是「卡环」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p162:e2.  
+- **labelled_as**: 图中编号 22 所指的零件是「四档同步环」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p162:e2.  
+- **labelled_as**: 图中编号 23 所指的零件是「四档齿轮滚针轴承」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p162:e2.  
+- **labelled_as**: 图中编号 24 所指的零件是「四档齿轮」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p162:e2.  
+- **labelled_as**: 图中编号 25 所指的零件是「卡环」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p162:e2.  
+- **labelled_as**: 图中编号 26 所指的零件是「输入轴滚针轴承」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p162:e2.  
+- **has_specification_note**: 图 8-30 在变速器后盖（编号 2）的固定螺栓旁标注了拧紧力矩 45N·m。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p162:e2.  
+- **labelled_as**: 图中编号 1 所指的零件是「五档齿轮」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p163:e1.  
+- **labelled_as**: 图中编号 2 所指的零件是「输出轴外后轴承」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p163:e1.  
+- **labelled_as**: 图中编号 3 所指的零件是「壳体」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p163:e1.  
+- **labelled_as**: 图中编号 4 所指的零件是「调整垫片」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p163:e1.  
+- **labelled_as**: 图中编号 5 所指的零件是「后轴承外圈」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p163:e1.  
+- **labelled_as**: 图中编号 6 所指的零件是「轴承保持架」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p163:e1.  
+- **labelled_as**: 图中编号 7 所指的零件是「输出轴内后轴承」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p163:e1.  
+- **labelled_as**: 图中编号 8 所指的零件是「一档齿轮滚针轴承」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p163:e1.  
+- **labelled_as**: 图中编号 9 所指的零件是「一档齿轮滚针轴承内座圈」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p163:e1.  
+- **labelled_as**: 图中编号 10 所指的零件是「一档齿轮」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p163:e1.  
+- **labelled_as**: 图中编号 11 所指的零件是「一档同步环」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p163:e1.  
+- **labelled_as**: 图中编号 12 所指的零件是「一档和二档同步器」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p163:e1.  
+- **labelled_as**: 图中编号 13 所指的零件是「二档同步环」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p163:e1.  
+- **labelled_as**: 图中编号 14 所指的零件是「二档齿轮」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p163:e1.  
+- **labelled_as**: 图中编号 15 所指的零件是「二档齿轮滚针轴承」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p163:e1.  
+- **labelled_as**: 图中编号 16 所指的零件是「挡环」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p163:e1.  
+- **labelled_as**: 图注写明：编号 17 是三档齿轮，并提醒其凸缘应朝向四档齿轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p163:e1.  
+- **labelled_as**: 图中编号 18 所指的零件是「挡环」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p163:e1.  
+- **labelled_as**: 图注写明：编号 19 是四档齿轮，并提醒其凸缘应朝向主动锥齿轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p163:e1.  
+- **labelled_as**: 图中编号 20 所指的零件是「输出轴前轴承」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p163:e1.  
+- **labelled_as**: 图中编号 21 所指的零件是「圆柱销」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p163:e1.  
+- **labelled_as**: 图中编号 22 所指的零件是「输出轴前轴承外圈」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p163:e1.  
+- **labelled_as**: 图中编号 23 所指的零件是「输出轴」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p163:e1.  
+- **has_specification_note**: 图 8-31 在输出轴顶端画出了两个紧固件，并分别标注拧紧力矩 100N·m 和 25N·m。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p163:e1.  
+- **has_reference**: 各档的动力传动路线被整理在表 8-1 中，并配合图 8-29 阅读。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p163:e2.  
+- **has_route**: 表 8-1 的一档一行：操纵杆由空档向左再向前推；此档的动力传递情况是——动力由输入轴传入，经输入轴上的一档齿轮传给输出轴上的一档齿轮，再经输出轴上的一、二档同步器，最后由输出轴输出。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e1.  
+- **has_route**: 表 8-1 的二档一行：操纵杆由空档向左再向后拉；此档的动力传递情况是——动力由输入轴传入，经输入轴上的二档齿轮传给输出轴上的二档齿轮，再经输出轴上的一、二档同步器，最后由输出轴输出。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e1.  
+- **has_route**: 表 8-1 的三档一行：操纵杆由空档向前推；此档的动力传递情况是——动力由输入轴传入，先经输入轴上的三、四档同步器，再经输入轴上的三档齿轮传给输出轴上的三档齿轮，最后由输出轴输出。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e1.  
+- **has_route**: 表 8-1 的四档一行：操纵杆由空档向后拉；此档的动力传递情况是——动力由输入轴传入，先经输入轴上的三、四档同步器，再经输入轴上的四档齿轮传给输出轴上的四档齿轮，最后由输出轴输出。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e1.  
+- **has_route**: 表 8-1 的五档一行：操纵杆由空档向右再向前推；此档的动力传递情况是——动力由输入轴传入，先经输入轴上的五档同步器，再经输入轴上的五档齿轮传给输出轴上的五档齿轮，最后由输出轴输出。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e1.  
+- **has_route**: 表 8-1 的倒档一行：换档操纵杆由空档向右再向后拉；此档的动力传递情况是——动力由输入轴传入，经输入轴上的倒档齿轮传给倒档轴上的倒档齿轮，再传给输出轴上的倒档齿轮，最后由输出轴反向输出。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e1.  
+- **applies_to**: 三轴式变速器装用在发动机前置、后轮驱动的汽车上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e2.  
+- **has_design_characteristic**: 解放 CA1092 中型货车的六档变速器有六个前进档和一个倒档；它有三根主要的传动轴——一轴、二轴和中间轴，因此被称为三轴式，另外还有一根倒档轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e2.  
+- **labelled_as**: 图中编号 1 所指的零件是「第一轴」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 2 所指的零件是「第一轴常啮合齿轮」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 3 所指的零件是「第一轴齿轮齿圈」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 4 所指的零件是「六档同步器锁环」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 5 所指的零件是「接合套」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 6 所指的零件是「五档同步器锁环」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 7 所指的零件是「五档齿轮齿圈」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 8 所指的零件是「第二轴五档齿轮」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 9 所指的零件是「第二轴四档齿轮」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 10 所指的零件是「四档齿轮齿圈」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 11 所指的零件是「四档同步器锁环」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 12 所指的零件是「接合套」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 13 所指的零件是「花键毂」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 14 所指的零件是「三档同步器锁环」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 15 所指的零件是「三档齿轮接合齿圈」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 16 所指的零件是「第二轴三档齿轮」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 17 所指的零件是「第二轴二档齿轮」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 18 所指的零件是「二档齿轮齿圈」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 19 所指的零件是「二档同步器锁环」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 20 所指的零件是「接合套」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 21 所指的零件是「一档齿轮齿圈」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 22 所指的零件是「第二轴一档齿轮」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 23 所指的零件是「接合套」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 24 所指的零件是「倒档齿轮齿圈」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 25 所指的零件是「第二轴倒档齿轮」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 26 所指的零件是「第二轴」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 27 所指的零件是「花键毂」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 28 所指的零件是「花键毂」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 29 所指的零件是「中间轴倒档齿轮」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 30 所指的零件是「中间轴」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 31 所指的零件是「倒档轴」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 32 所指的零件是「倒档中间齿轮」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 33 所指的零件是「中间轴一档齿轮」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 34 所指的零件是「中间轴二档齿轮」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 35 所指的零件是「中间轴三档齿轮」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 36 所指的零件是「中间轴四档齿轮」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 37 所指的零件是「中间轴五档齿轮」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 38 所指的零件是「中间轴常啮合齿轮」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 39 所指的零件是「变速器壳体」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **labelled_as**: 图中编号 40 所指的零件是「花键毂」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p164:e3.  
+- **supported_by**: 第一轴的前端用深沟球轴承支承在飞轮的中心孔里，后端则用圆柱滚子轴承支承在变速器壳体上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p165:e1.  
+- **has_component**: 第一轴常啮合齿轮与第一轴做成一体，它和中间轴常啮合齿轮组成一对常啮合传动齿轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p165:e1.  
+- **has_feature**: 第一轴的前端带有花键，用来与离合器从动盘的花键毂相配。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p165:e1.  
+- **supported_by**: 第二轴的前端靠滚针轴承支承在第一轴常啮合齿轮的内孔中，后端同样用圆柱滚子轴承支承在壳体上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p165:e1.  
+- **has_component**: 第二轴上空套着五档、四档、三档、二档、一档这五个档位的齿轮，以及倒档齿轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p165:e1.  
+- **supported_by**: 中间轴的两端都采用圆柱滚子轴承支承在壳体上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p165:e1.  
+- **has_component**: 中间轴上固定安装着常啮合齿轮、五档、四档、三档、二档、一档齿轮和倒档齿轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p165:e1.  
+- **has_design_characteristic**: 花键毂靠内花键孔套在第二轴的外花键齿上，并用卡环锁止以限制其轴向移动；花键毂外圆是外花键，齿形与相邻齿轮接合套的齿形完全一样，各自与带内花键的接合套相配。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p165:e1.  
+- **has_function**: 接合套可以在拨叉的推动下沿着花键毂做轴向移动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p165:e1.  
+- **has_design_characteristic**: 为了实现倒车，在中间轴一侧设了一根较短的倒档轴，轴上空套着倒档中间齿轮，它与中间轴倒档齿轮也是一对常啮合斜齿轮；倒档轴后端用锁片固定在壳体上，防止它相对壳体转动和轴向移动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p165:e1.  
+- **has_function**: 同步器的作用是在换档时让接合套与待啮合的齿圈很快达到同步，从而缩短换档时间，并避免待啮合齿轮的轮齿受到冲击。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p165:e2.  
+- **has_type**: 同步器有常压式、惯性式和自行增力式等几种；目前广泛使用的几乎全是摩擦式惯性同步器，按锁止装置的不同又分为锁环式和锁销式两种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p165:e2.  
+- **has_component**: 花键毂用内花键套在二轴的外花键上，并用垫圈和卡环做轴向定位；在花键毂两端与两侧齿轮之间，各放着一个用青铜制成的锁环（也叫同步环）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p165:e3.  
+- **has_design_characteristic**: 锁环上带有短花键齿圈，其花键尺寸和齿数与花键毂及两侧齿轮的外花键齿一致；两侧齿轮和锁环上的花键齿，靠近接合套的那一端都做有倒角（锁止角），并且与接合套齿端的倒角相同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p165:e3.  
+- **has_design_characteristic**: 锁环的内锥面与两侧齿轮的外锥面锥度相同；内锥面上加工出细密的螺纹（或直槽），锥面一接触就能及时破坏油膜，使锥面间的摩擦力增大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p165:e3.  
+- **has_component**: 锁环的内锥面摩擦副是摩擦件，外沿带倒角的齿圈是锁止件；锁环上还有三个均布的缺口；三个滑块分别装在花键毂上三个均布的轴向槽内，能沿槽做轴向移动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p165:e3.  
+- **has_design_characteristic**: 两个弹簧圈用径向力把滑块压向接合套，滑块中部的凸起部分嵌在接合套中部的环槽里；滑块和弹簧起推动件的作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p165:e3.  
+- **has_design_characteristic**: 滑块的两端伸进锁环的缺口中；滑块比缺口窄，两者宽度之差正好等于锁环花键齿的宽度，所以锁环相对滑块无论顺转还是逆转都只能转过半个齿宽；只有滑块处在缺口正中时，接合套才能与锁环接合。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p165:e3.  
+- **labelled_as**: 图中编号 1 所指的零件是「一轴常啮合齿轮」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p166:e1.  
+- **labelled_as**: 图中编号 2 所指的零件是「滑块」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p166:e1.  
+- **labelled_as**: 图中编号 3 所指的零件是「拨叉」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p166:e1.  
+- **labelled_as**: 图中编号 4 所指的零件是「二轴齿轮」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p166:e1.  
+- **labelled_as**: 图中编号 5 所指的零件是「锁环（同步环）」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p166:e1.  
+- **labelled_as**: 图中编号 6 所指的零件是「弹簧圈」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p166:e1.  
+- **labelled_as**: 图中编号 7 所指的零件是「花键毂」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p166:e1.  
+- **labelled_as**: 图中编号 8 所指的零件是「接合套」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p166:e1.  
+- **labelled_as**: 图中编号 9 所指的零件是「锁环（同步环）」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p166:e1.  
+- **labelled_as**: 图中编号 10 所指的零件是「环槽」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p166:e1.  
+- **labelled_as**: 图中编号 11 所指的零件是「三个轴向槽」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p166:e1.  
+- **labelled_as**: 图中编号 12 所指的零件是「缺口」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p166:e1.  
+- **has_reference**: 同步器的工作原理以二档换三档为例来说明，见图 8-35。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p166:e2.  
+- **has_state**: 空档位置：接合套刚从二档退到空档时，三档齿轮、接合套、锁环以及与它们相连的运动件因惯性继续朝原方向旋转；因为三档齿轮相对二档齿轮是高档齿轮，所以接合套和锁环的转速低于三档齿轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p166:e2.  
+- **has_reference**: 图 8-35 用 a、b、c、d 四幅分图依次表示空档位置、挂档时、锁止和同步啮合四个阶段；图左侧的受力简图标出了正压力 N（N′）、分力 P1、P2 以及锁止角 α（β）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p167:e1.  
+- **labelled_as**: 图中编号 1 所指的零件是「待啮合齿轮的接合齿圈」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p167:e1.  
+- **labelled_as**: 图中编号 2 所指的零件是「滑块」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p167:e1.  
+- **labelled_as**: 图中编号 8 所指的零件是「接合套」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p167:e1.  
+- **labelled_as**: 图中编号 9 所指的零件是「锁环（同步环）」。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p167:e1.  
+- **has_process**: 挂档：驾驶人通过变速杆让拨叉推动接合套，接合套带着滑块一起向左移动，滑块又把锁环推向三档齿轮，使两锥面接触；轴向推力使锥面之间产生正压力，加上两者存在转速差，于是产生摩擦力矩；在摩擦作用下，三档齿轮带动锁环相对接合套向前转过一个角度，直到锁环缺口靠在滑块的另一侧（上侧），此时接合套内齿与锁环错开约半个齿宽，两者的齿端倒角面互相顶住。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p167:e2.  
+- **has_process**: 锁止：驾驶人的轴向推力使接合套与锁环的齿端倒角面之间产生正压力，形成一个想让锁环相对接合套反转的力矩，称为拨环力矩；此时锁环上同时作用着方向相反的摩擦力矩和拨环力矩，而同步器的结构参数保证在同步之前拨环力矩始终小于摩擦力矩，所以在同步之前不论驾驶人施加多大的操纵力都挂不上档，这就是锁止作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p167:e2.  
+- **has_process**: 同步啮合：随着推力加大，摩擦力矩不断增加，三档齿轮的转速迅速下降；当三档齿轮、接合套和锁环达到同步时，作用在锁环上的摩擦力矩消失。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p167:e3.  
+- **has_process**: 摩擦力矩消失后，在拨环力矩的作用下，锁环、三档齿轮及与之相连的零件相对接合套反转一个角度，滑块回到锁环缺口的正中，键齿不再抵触，锁止作用被消除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p167:e3.  
+- **has_process**: 随后接合套压下弹簧圈继续左移（滑块则脱离接合套的内环槽而不能再左移），先与锁环的花键齿圈啮合，接着再与三档齿轮啮合，从而换入三档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p167:e3.  
+- **applies_to**: 锁环式同步器尺寸小、结构紧凑、摩擦力矩也小，多用在小轿车和轻型车辆上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p167:e3.  
+- **applies_to**: 大、中型货车普遍采用锁销式惯性同步器；书中以东风 EQ1092 汽车五档变速器为例（说明在 pdf 168 起，本页截断）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p167:e3.  
