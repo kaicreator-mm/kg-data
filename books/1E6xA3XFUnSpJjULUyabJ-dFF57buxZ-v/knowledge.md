@@ -802,3 +802,77 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p64:e4.  
 - **shown_in_figure**: 图 4-18 为修复 01M/01N 主调压阀孔时阀体的定位，图 4-19 为用 C 形钳和木块固定阀体，图 4-20 的图内文字提醒不要让导引销在此处偏离阀孔中心。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p64:e5.  
+- **has_step**: 上一页末句的接续：松开夹头会让原来铰刀的定位完全改变。阀体和铰刀都正确定位以后，打开切割液，铰孔时用进速手柄或气钻都可以。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p65:e1.  
+- **has_step**: 图 4-21 是用气钻铰孔的方式：需要用转向接头（图内标注为“可转回接头”）和套筒来驱动铰刀；转向接头能上下自由晃动，手上气钻的晃动就不会影响铰刀的连续转动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p65:e1.  
+- **has_consequence**: 铰孔完成后，阀孔边缘（尤其是出刀口）有时会留下一些毛刺（图 4-22）；不清除的话，新滑阀装进去就会立刻损坏，它的工作表面会被毛刺刮伤。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p65:e3.  
+- **has_remedy**: 每次铰孔后、安装滑阀前都要检查阀孔边缘有没有毛刺。简单有效的清除办法：用一把尼龙毛刷，或者把百洁布接到一根铁丝上，用气钻带着它在阀孔里快速旋转，来回移动几次就能把毛刺清掉；用百洁布这样做还能让阀孔内表面的光洁度更好（图 4-23）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p65:e3.  
+- **shown_in_figure**: 图 4-22 的放大照片标出了阀孔边缘的毛刺，图 4-23 是用百洁布去毛刺的操作。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p65:e4.  
+- **has_use**: 这套平台用途多样，既能修主阀板，也能修油泵体——通用系列的变速器里，主调压阀和增压阀一般就在油泵体内；图 4-24 是在该平台上修通用 5L40E 油泵的情形。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p65:e5.  
+- **has_use**: 在通用 4T65E 变速器里，除主阀板外，阀体盖板上的 AFL 阀也是常见的失效点；这块盖板面积不小，但同样能稳稳地定位在阀体万用夹具上，铰刀方向可随夹具上的球形轴承按阀孔方向灵活调节（图 4-25）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p65:e5.  
+- **shown_in_figure**: 图 4-24 为修复 5L40E 油泵体；图 4-25 为修复 4T65E 阀体盖板上的 AFL 阀，图中标出铰刀定位套与定位销。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p66:e2.  
+- **has_advantage**: 这个平台自制起来花不了多少钱，零件都能从市场上买到，却很灵活，所有阀体修复工作都能在它上面完成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p66:e1.  
+- **has_reference**: 作者的看法：变速器专业维修的一大特点是最需要的不是资金而是技术；以为只有昂贵的自动化机器才能修阀体，是一种只会浪费财力的误区。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p66:e1.  
+- **has_reference**: 铰刀成本较高，频繁更换会大幅推高维修成本，使铰孔修复难以有效使用；其实铰刀寿命与使用和保养关系很大——用对、保养得当，一把铰刀至少能用 60 次，一般可以用到 100 次以上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p66:e3.  
+- **has_limitation**: 从初学者的实际情况看，让铰刀寿命大幅缩短的原因主要有 2 个：一是铰刀没定位准确，二是刀刃表面堆积了切屑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p66:e3.  
+- **has_cause**: 影响铰刀寿命最大的人为因素是定位不准：铰刀深入到阀孔底部时如果转动越来越费劲，说明它从一开始就没定准，越往里走离阀孔中线越偏；这时还硬转，铰刀就会卡住而损坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p66:e3.  
+- **has_symptom**: 用电钻或气钻带动时，会看到铰刀越转越慢；不及时抽出来，刀头就会因过热损坏。抽出时若刀刃已经发黑，说明过热了——应该用切割液冷却并清理铰刀，再放回阀孔往复几次。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p66:e3.  
+- **has_reference**: 铰 5HP19 主调压阀孔时这种情况出现得最多，所以一开始就要把铰刀仔细定位好；有时把阀体竖起来定位会更准一些。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p66:e3.  
+- **has_cause**: 图 4-26 所示：阀孔最后一段要切削的金属厚度是变化的，铰刀切到这部分时，不同的厚度会对铰刀产生横向拉力，使它越走越偏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p66:e4.  
+- **shown_in_figure**: 图 4-26 为定位不准使铰刀深入阀孔后偏离中线的照片（箭头指示处）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p66:e5.  
+- **has_requirement**: 对这类阀孔一定要仔细定位铰刀：调定位销时，必须让定位销在阀孔里滑动得非常顺、没有拖拽感。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p67:e1.  
+- **has_reference**: 如果调定位销时发现它总是不太顺，很可能是阀体本身变形了，这时怎样用夹子固定阀体就很有讲究（参见图 4-19）：用一个还是两个夹子、夹子夹在哪里，都会改变定位销的滑顺程度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p67:e1.  
+- **has_cause**: 图 4-27 是铰刀被拉向一边、铰出的阀孔不圆：原因是铰刀没定位准，或者铰刀穿过铰刀定位套时因磨损而间隙过大；所以铰孔时也要往铰刀定位套处加些切割液来润滑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p67:e2.  
+- **has_cause**: 图 4-28 是铰孔后粗糙的表面，原因主要有两个：一是铰刀已经变钝；二是铰孔时润滑不佳、切割液用得不够——铰孔时一定要从多个角度施加切割液，把刀刃充分润滑和冷却。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p67:e3, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p68:e1.  
+- **has_cause**: 图 4-29 是铰孔后阀孔偏小，原因之一：铰孔时把铰刀太用力往里推——正常情况下铰刀只需很小的推力就能自己往里走，推得太快会让切削不均匀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p68:e2.  
+- **has_cause**: 原因之二：切割液润滑不足、铰刀过热，可能是切割液本身质量有问题，也可能是流量太小，需要提高液泵的容量。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p68:e2.  
+- **has_cause**: 原因之三：铰刀变钝后也会铰出偏小的阀孔；原因之四：铰刀在孔内定位不正确。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p68:e2.  
+- **has_condition**: 图 4-30 是一个完美的铰孔，圆度和表面光洁度都很好，它意味着：润滑液的润滑冷却效果很好，铰刀定位正确，转速正确，推力正确，而且铰刀锋利。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p68:e3, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p69:e1.  
+- **shown_in_figure**: 图 4-27 至图 4-30 依次为不圆的铰孔、粗糙的表面光洁度、铰孔后阀孔尺寸偏小和完美的铰孔。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p68:e4.  
+- **has_symptom**: 另一种常遇到的情况：铰刀刚切削时一切正常，越往深处越不切削，也不再自己往里走——这往往是阀孔内和刀刃上堆了铝屑；摸起来像铰刀钝了，其实并没有真正变钝，而是切屑粘在切割刃上，让铰刀失去了应有的切削力（图 4-31）；要及时抽出铰刀清洗，否则很快就会真的变钝。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p69:e2.  
+- **shown_in_figure**: 图 4-31 的图内文字写明“每次铰孔后，都会有切屑粘着在刀刃上”，并标出铝屑在刀口上堆积的部位。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p69:e3.  
+- **has_limitation**: 很多人想当然地以为能看到粘在刀头的铝屑、并用切削液把铰刀洗净；实际上这些铝屑往往肉眼很难看见，在放大镜或电子显微镜下才清清楚楚（图 4-31），而且碎屑是熔化在刀头上的，粘得很紧，一般的切削液洗不掉。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p69:e4.  
+- **has_use**: 可以用图 4-32 里那把细锉刀（索奈克斯零件号 EZE-LAP-HONE）顺着刀刃把碎屑剔出来——锉刀碰到粘在刀刃上的铝屑时，手上会有明显的感觉（图 4-33）；每次用完铰刀都拿这个工具把刀刃清一遍，光这一步就能让铰刀多用很久。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p69:e4.  
+- **shown_in_figure**: 图 4-32 是铰刀维护工具 EZE-LAP-HONE（实物上印有 EZE-LAP DIAMOND HONE & STONE），图 4-33 是清理铰刀刀刃的操作。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p69:e5.  
+- **has_step**: 抽出铰刀后，还要用压缩气把阀孔内部的切屑清理干净，然后再把铰刀插入继续铰孔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p69:e6.  
+- **has_reference**: 有些阀体带盲孔，比如大众 01M/01N 的主调压阀孔末端是封闭的，铰刀进入这一段时切屑很难及时排出（尤其是图 4-34 中圆圈标出的位置），为了防止切屑堆积不得不反复抽出铰刀清洁。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p69:e6.  
+- **has_step**: 这时可以用吹气法代替切割液：把压缩气从阀孔末端的一个小节流孔吹进阀孔，切屑就能被有效地、不断地吹出来；刀头上没有切屑粘着，铰刀可以轻松地一直切到阀孔底部，直到铰刀头部碰到孔底（铰刀头部是不切削的）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p69:e6, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p70:e1.  
+- **shown_in_figure**: 图 4-34 标出了大众 01M/01N 阀体中的 8 个盲孔（编号 1 至 8）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p70:e2.  
+- **has_reference**: 图 4-35 是国外专业阀体再制造厂对大众 01M 阀体铰孔修复所用的吹气法：塑料软管用普通的压缩空气对铰孔部位散热和清洁，以此代替液体的切割液（本句在 pdf 70 页末截断，余文在 pdf 71）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p70:e3.  
+- **shown_in_figure**: 图 4-35 标出了铰刀、阀体夹具和压缩空气。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p70:e4.  

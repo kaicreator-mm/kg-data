@@ -1,10 +1,10 @@
-# QA report — book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v (revision 4)
+# QA report — book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v (revision 5)
 
-- Scope: c03s123, c03s3, c04a, c04b; whole-book status BOOK_IN_PROGRESS (partial, not complete).
-- Pages: 33/303 processed (blocked/pending 270 honestly PENDING in ledger).
-- Assets: 41/52 INTERPRETED_SCOPED.
-- Claims: 369 total = 368 book-direct + 1 model-inference; all EXTRACTED_UNCHECKED (no self-promotion).
-- Evidence records: 131; every direct claim carries matching-kind evidence registered in page ledger.
+- Scope: c03s123, c03s3, c04a, c04b, c04c; whole-book status BOOK_IN_PROGRESS (partial, not complete).
+- Pages: 39/303 processed (blocked/pending 264 honestly PENDING in ledger).
+- Assets: 49/60 INTERPRETED_SCOPED.
+- Claims: 406 total = 405 book-direct + 1 model-inference; all EXTRACTED_UNCHECKED (no self-promotion).
+- Evidence records: 158; every direct claim carries matching-kind evidence registered in page ledger.
 - Open questions (unknowns carried, not fabricated): see chapter bundles / graph claims.
 - External API upload: NONE (local processing only). Rights: UNKNOWN, recorded not assumed.
 
@@ -419,9 +419,94 @@
 - claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04b:0051: no object and no value -> value set to the statement text (honest duplicate)
 - claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04b:0052: string applicability moved to conditions (not a vehicle tuple)
 - claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04b:0052: no object and no value -> value set to the statement text (honest duplicate)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k01 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0501 (cross-chapter id dedup, chapter serial 5)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k02 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0502 (cross-chapter id dedup, chapter serial 5)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k03 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0503 (cross-chapter id dedup, chapter serial 5)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k04 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0504 (cross-chapter id dedup, chapter serial 5)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k05 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0505 (cross-chapter id dedup, chapter serial 5)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k06 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0506 (cross-chapter id dedup, chapter serial 5)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k07 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0507 (cross-chapter id dedup, chapter serial 5)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k08 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0508 (cross-chapter id dedup, chapter serial 5)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k09 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0509 (cross-chapter id dedup, chapter serial 5)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k10 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0510 (cross-chapter id dedup, chapter serial 5)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k11 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0511 (cross-chapter id dedup, chapter serial 5)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k12 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k0512 (cross-chapter id dedup, chapter serial 5)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0001: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0001: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0002: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0002: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0003: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0003: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0004: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0004: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0005: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0005: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0006: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0006: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0007: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0007: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0008: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0008: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0009: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0009: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0010: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0010: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0011: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0012: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0013: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0013: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0014: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0014: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0015: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0015: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0016: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0016: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0017: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0017: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0018: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0018: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0019: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0019: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0020: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0020: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0021: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0021: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0022: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0022: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0023: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0023: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0024: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0024: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0025: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0025: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0026: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0026: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0027: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0027: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0028: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0028: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0029: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0029: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0030: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0030: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0031: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0031: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0032: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0032: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0033: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0033: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0034: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0034: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0035: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0036: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0036: no object and no value -> value set to the statement text (honest duplicate)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0037: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0037: no object and no value -> value set to the statement text (honest duplicate)
 - claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04a:0037: narrowed mixed-kind citations to BOOK_BODY_DIRECT (dropped redundant ['book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p56:e3'])
 - claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04b:0002: narrowed mixed-kind citations to BOOK_BODY_DIRECT (dropped redundant ['book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p59:e3'])
 - claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04b:0023: narrowed mixed-kind citations to BOOK_BODY_DIRECT (dropped redundant ['book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p61:e5'])
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0002: narrowed mixed-kind citations to BOOK_BODY_DIRECT (dropped redundant ['book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p65:e2'])
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04c:0016: source_kind BOOK_FIGURE_DIRECT -> BOOK_BODY_DIRECT (follows cited evidence)
 
 ## Residual risks / unfinished
 - Remaining pages are PENDING (not silently skipped); completion requires full-page accounting per SKILL section 5.
@@ -430,6 +515,6 @@
 - 原书疑似误植处按原文登记：p48 '12in'（图内为 12inHg，另列 MODEL_INFERENCE）；p49 '不需要实现对阀体进行清洗'；p52 'TC740 故障码'、'最后在常温下使用'
 - p42 页首两段属第二节收尾、p52 下半属第四节开头，已按页范围登记
 - pdf 53-58（c04a）由主会话抽取：pdf 53-54 为纯文字页只读文字层；图 4-4 图内文字的钻头直径印作「1/4m」，疑为 1/4 in，按图照录并另列 MODEL_INFERENCE 之外的 unknowns；图 4-5 工具照片只登记为 IDENTIFIED，各件与清单条目的对应未逐一核对
-- 「4. 密封圈的安装工具」段落与图 4-8 已由 c04b 自 pdf 59 续抽；图 4-8 图内文字（端塞直径 17/13/12mm、修包编号 95740-19K、95740-25K）只按图登记；01M/01N 铰孔修复过程自 pdf 65 起 PENDING
-- 第四节 pdf 65 起、其余章节 PENDING
-- RIGHTS GATE PASS: no published text field shares >= 25 identical characters with the book text (898 fields checked against pdf text-layer dump).
+- 「4. 密封圈的安装工具」段落与图 4-8 已由 c04b 自 pdf 59 续抽；图 4-8 图内文字（端塞直径 17/13/12mm、修包编号 95740-19K、95740-25K）只按图登记；01M/01N 铰孔修复过程（定位与夹紧）见 c04b；pdf 65-70（c04c）由主会话抽取：图 4-27 至图 4-30 只按图题登记；关于吹气法的末段在 pdf 70 页末截断，续于 pdf 71
+- pdf 71 起、其余章节 PENDING
+- RIGHTS GATE PASS: no published text field shares >= 25 identical characters with the book text (1024 fields checked against pdf text-layer dump).
