@@ -229,10 +229,59 @@ pilot_scope:
   printed_pages:
   - '136'
   - '141'
+- chapter_id: c04q10up
+  label: 第四篇 Q10 捷达近光灯常亮（变光继电器 J12 触点回位弹簧偶发不回位、零件号 1GD 919 313）+ Q11 长安羚羊故障灯常亮（P0030/P0134、信号恒
+    6.47V、加热器电源仅 6.19V、5A 熔丝插接器断路）+ Q12 金龙客车空调发电机开头（主 8SC3238VC/副 8LA3099VC、副发 20V、IGN
+    励磁截断；图 4-17~4-22）
+  pdf_pages_range:
+  - 152
+  - 157
+  printed_pages:
+  - '142'
+  - '147'
+- chapter_id: c04q12up
+  label: 第四篇 Q12 收尾（IGN 18.5V、他励 1500r/min→26V、12V/24V 经验试验法、定子一相铆接发黑焊复、星形连接分析）+ Q13
+    解放发电不稳（27～31V 摆 2s、F 接线接地、熔断器盒过热）+ Q14 昌河北斗星 K14B 数据流（表4-3 十六项/表4-4 三项异常、EGR 阀积炭常开）+
+    Q15 捷达废气排放灯（16724、G40、2.55V 非周期波形截断；图 4-23~4-27）
+  pdf_pages_range:
+  - 158
+  - 163
+  printed_pages:
+  - '148'
+  - '153'
+- chapter_id: c04q15up
+  label: 第四篇 Q15 收尾（截止态 2.5V 判 ECU 内部、换 ECU 后波形正常）+ Q16 比亚迪 F6 刮水无间歇档（CAN 电路五档位分析、RCM-8/9/14→KM1-KM3、X224
+    检查、换前舱配电盒总成排除）+ Q17 捷达 ABS 灯开头（图 4-26~4-32）
+  pdf_pages_range:
+  - 164
+  - 169
+  printed_pages:
+  - '154'
+  - '159'
+- chapter_id: c04q17up
+  label: 第四篇 Q17 捷达 ABS 收尾（敲泵右后基准归 0、换控制器 O3604）+ Q18 昌河北斗星 7140（端子 13 松动）+ Q19 捷达
+    SDI（17663/18027、一体式水温传感器 3MΩ/∞）+ Q20 EQ2102 缸垫后无法起动（输油泵铜垫片压痕）+ Q21 长安奔奔电子节气门（P1271/P2106、2
+    倍相关性 0.76/0.41 与 1.5/0.53；图 4-33~4-35）
+  pdf_pages_range:
+  - 170
+  - 175
+  printed_pages:
+  - '160'
+  - '165'
+- chapter_id: c04q21up
+  label: 第四篇 Q21 收尾（6 线电阻 4×1.5/4.6/4.2Ω 对 ≤0.5Ω、发动机舱线束更换）+ Q22 桑塔纳时代超人空调压缩机反复停机（试灯逐段、空调切断继电器触点热断冷通）+
+    Q23 长安志翔里程表不走（U0415、TCS 搭铁 G303 改接蓄电池负极）+ Q24 长安羚羊怠速 900（所需怠速 878、A/C 误开、空调放大器、表4-5）+
+    Q25 捷达 GIF 怠速偏高（62 号脚 12.6V 对 13.8V、15/30 号线短接试验、82 号接点 41 号熔丝截断；图 4-36~4-38）
+  pdf_pages_range:
+  - 176
+  - 181
+  printed_pages:
+  - '166'
+  - '171'
 page_offset_printed_minus_pdfindex: 10
 historical_artifacts: '#60 lane-4 M01-M03 TOC-only candidates exist (MODEL_GENERATED_UNVERIFIED);
   not reused as body evidence; separate historical path preserved'
-graph_revision: 23
+graph_revision: 28
 review_status: GENERATED_REVIEW_PENDING
 markdown_layer: md-books/15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y.md (206p text layer, permanent)
 rights_gate:
@@ -241,6 +290,6 @@ rights_gate:
   flagged: 0
   max_run: 24
   corpus_source: pdf text-layer dump
-  applied_rewrites: 98
+  applied_rewrites: 109
   skipped_rewrites: 0
   note: null

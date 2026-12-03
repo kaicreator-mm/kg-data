@@ -1,7 +1,7 @@
 book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
 schema_version: 1.0.0
 ontology_version: automotive-books-kg-ontology-1.0
-graph_revision: 17
+graph_revision: 18
 source:
   drive_file_id: 17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
   title: 汽车构造（第2版）
@@ -3799,6 +3799,174 @@ entities:
 - id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2030
   label: 后制动蹄
   kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2101
+  label: 串联双腔活塞式制动阀
+  kind: Component
+  applicability: CA1092
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2102
+  label: 下腔阀门
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2103
+  label: 下腔小活塞总成
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2104
+  label: 下腔大活塞
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2105
+  label: 上腔活塞
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2106
+  label: 上腔阀门
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2107
+  label: 平衡弹簧
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2108
+  label: 前制动气室
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2109
+  label: 后制动气室
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2110
+  label: 制动踏板自由行程
+  kind: Concept
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2111
+  label: 行程调整螺钉
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2112
+  label: 制动气室
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2113
+  label: 膜片式单制动气室
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2114
+  label: 膜片
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2115
+  label: 推杆
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2116
+  label: 凸轮式制动器
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2117
+  label: 制动凸轮
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2118
+  label: 凸轮轴
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2119
+  label: 制动鼓
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2120
+  label: 制动蹄
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2121
+  label: 制动调整臂
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2122
+  label: 汽车制动防抱死系统（ABS）
+  kind: System
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2123
+  label: 车轮滑移率
+  kind: Parameter
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2124
+  label: 滑移率计算公式
+  kind: Formula
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2125
+  label: 附着系数
+  kind: Parameter
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2126
+  label: 车轮转速传感器
+  kind: Sensor
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2127
+  label: ABS电子控制单元（ECU）
+  kind: ECU
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2128
+  label: 制动压力调节器
+  kind: Actuator
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2129
+  label: MK20-I型制动防抱死系统
+  kind: System
+  applicability: 轿车
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2130
+  label: 液压电子控制器
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2131
+  label: 液压控制单元
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2132
+  label: ABS电动机
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2133
+  label: 液压储能器
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2134
+  label: 进液电磁阀（常开阀）
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2135
+  label: 出液电磁阀（常闭阀）
+  kind: Component
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2136
+  label: 低选原则
+  kind: Concept
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2137
+  label: 图11-21 串联双腔活塞式制动阀工作情况（制动状态）
+  kind: Document
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2138
+  label: 图11-22 膜片式单制动气室
+  kind: Document
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2139
+  label: 图11-23 凸轮式制动器
+  kind: Document
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2140
+  label: 图11-24 附着系数与滑移率的一般关系（干燥硬实路面）
+  kind: Document
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2141
+  label: 图11-25 MK20-Ⅰ型制动防抱死系统的组成
+  kind: Document
+  applicability: ''
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2142
+  label: 图11-26 MK20-Ⅰ型制动防抱死系统原理
+  kind: Document
   applicability: ''
 claims:
 - id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c07:0001
@@ -31433,6 +31601,1083 @@ claims:
   - '适用对象: 解放CA1092型汽车'
   counterexamples: ''
   unknowns: 图形本体未目检（reader 无图像输入）
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0001
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2137
+  predicate: depicts
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2101
+  value: null
+  statement: 图11-21给出串联双腔活塞式制动阀在制动状态下的工作情况，其图注与图11-20相同。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p258:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: CA1092'
+  counterexamples: ''
+  unknowns: 图未目检（reader 无图像输入），仅按图题登记。
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0002
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2101
+  predicate: has_working_stage
+  object_id: null
+  value: 开始制动（下腔动作）
+  statement: 开始制动过程中，G腔压缩空气经通气孔F流入下腔大活塞与下腔小活塞总成的上方并推动两者下行，先消除下腔小活塞总成芯管下端同上腔阀门之间的排气间隙，随后顶开下腔阀门。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p258:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 踩
+  - 下
+  - 制
+  - 动
+  - 踏
+  - 板
+  - 开
+  - 始
+  - 制
+  - 动
+  - '适用对象: CA1092'
+  counterexamples: ''
+  unknowns: 本段自上一页延续，句首“使后轮制动”属上页句子的结尾。
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0003
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2109
+  predicate: is_actuated_by
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2101
+  value: null
+  statement: 开始制动阶段，制动阀输出的压缩空气最终使后轮制动；该句自上一页延续，本范围仅见其结尾“使后轮制动”。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p258:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 踩
+  - 下
+  - 制
+  - 动
+  - 踏
+  - 板
+  - 开
+  - 始
+  - 制
+  - 动
+  - '适用对象: CA1092'
+  counterexamples: ''
+  unknowns: 后轮制动的具体气路（上腔动作）在上一章段范围（c10d）内描述。
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0004
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2108
+  predicate: is_actuated_by
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2101
+  value: null
+  statement: 下腔阀门开启后，储气筒后腔的压缩空气经进气口A2、下腔阀门与下阀体阀座之间形成的进气间隙进入H腔，再由出气口B2充入前制动气室，使前轮产生制动。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p258:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 踩
+  - 下
+  - 制
+  - 动
+  - 踏
+  - 板
+  - 开
+  - 始
+  - 制
+  - 动
+  - '适用对象: CA1092'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0005
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2101
+  predicate: has_working_stage
+  object_id: null
+  value: 维持制动
+  statement: 维持制动时踏板保持在某一位置不动，压缩空气除进入G腔外还经通气孔E进入上腔活塞下方并推动其上移；当上腔回位弹簧张力与G腔气压作用力之和同平衡弹簧压紧力相平衡、下腔侧回位弹簧张力与H腔气压作用力之和同下腔活塞上方气压作用力相平衡时，上腔阀门与下腔阀门都关闭，G腔和H腔气压保持稳定，制动阀即处于平衡位置。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p258:e1
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p259:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 制
+  - 动
+  - 踏
+  - 板
+  - 保
+  - 持
+  - 在
+  - 某
+  - 一
+  - 位
+  - 置
+  - 不
+  - 动
+  - '适用对象: CA1092'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0006
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2101
+  predicate: has_working_stage
+  object_id: null
+  value: 加强制动
+  statement: 需要加强制动时，驾驶人继续踩下踏板一段行程，上腔阀门和下腔阀门重新开启，中阀体G腔、下阀体H腔以及制动气室进一步充气，直至前述平衡状态重新出现；新平衡下制动气室保持的稳定压力更高，平衡弹簧压缩量和踏板力也更大，制动阀进入制动强度增加的新平衡状态。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p259:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 驾
+  - 驶
+  - 人
+  - 继
+  - 续
+  - 踩
+  - 下
+  - 踏
+  - 板
+  - 一
+  - 定
+  - 行
+  - 程
+  - '适用对象: CA1092'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0007
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2101
+  predicate: has_working_stage
+  object_id: null
+  value: 解除制动（上腔）
+  statement: 解除制动时松开踏板，拉臂复位、平衡弹簧恢复到原装配长度；上腔活塞在上腔活塞回位弹簧作用下上移，上腔阀门在其回位弹簧作用下随之上移并与中阀体阀座接触，切断储气筒与后制动气室之间的通路；上腔活塞继续上移后其下端与上腔阀门之间出现排气间隙，后制动气室的压缩空气从B1口流出，经G腔排气间隙、下腔小活塞总成上端芯管上的径向孔和芯管内孔，由制动阀最下端排气口C排入大气。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p259:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 松
+  - 开
+  - 制
+  - 动
+  - 踏
+  - 板
+  - '适用对象: CA1092'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0008
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2101
+  predicate: has_working_stage
+  object_id: null
+  value: 解除制动（下腔）
+  statement: 与此同时，下腔大活塞和下腔小活塞总成在下腔小活塞回位弹簧作用下上移，下腔阀门在其回位弹簧作用下随之上移并与下阀体阀座接触，切断储气筒与前制动气室之间的通路；下腔小活塞总成继续上移后其下端与下腔阀门之间出现排气间隙，前制动气室的压缩空气经B2口流出，经H腔排气间隙和下腔小活塞总成由制动阀最下端排气口C排入大气，制动作用随之解除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p259:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 松
+  - 开
+  - 制
+  - 动
+  - 踏
+  - 板
+  - '适用对象: CA1092'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0009
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2101
+  predicate: has_failure_behavior
+  object_id: null
+  value: 前制动管路损坏漏气
+  statement: 若前制动管路损坏漏气，制动阀上腔的工作不受影响，后制动器依然能够起到制动作用。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p259:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 前
+  - 制
+  - 动
+  - 管
+  - 路
+  - 损
+  - 坏
+  - 漏
+  - 气
+  - '适用对象: CA1092'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0010
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2101
+  predicate: has_failure_behavior
+  object_id: null
+  value: 后制动管路损坏漏气
+  statement: 若后制动管路损坏漏气，下腔活塞上方无法建立控制气压而不能动作，上腔平衡弹簧便通过上腔活塞直接推动下腔小活塞总成相对下腔大活塞下移，顶开下腔阀门，使前制动器起作用。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p259:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 后
+  - 制
+  - 动
+  - 管
+  - 路
+  - 损
+  - 坏
+  - 漏
+  - 气
+  - '适用对象: CA1092'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0011
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2110
+  predicate: is_defined_as
+  object_id: null
+  value: 制动踏板自由行程
+  statement: 为消除上腔活塞与上腔阀门之间的排气间隙[（1.2±0.2）mm]所需要踩下的制动踏板行程，称为制动踏板自由行程。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p259:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: CA1092'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0012
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2111
+  predicate: has_function
+  object_id: null
+  value: 调整排气间隙
+  statement: 行程调整螺钉用于调整上述排气间隙，出厂时已经调整好，使用中不得任意拧动。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p259:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: CA1092'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0013
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2112
+  predicate: has_function
+  object_id: null
+  value: 气压转换为机械能输出
+  statement: 制动气室的作用是把输入的气压转换为机械能再输出，使制动器产生制动作用。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p259:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0014
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2112
+  predicate: has_classification
+  object_id: null
+  value: 单制动气室/复合制动气室；膜片式/活塞式
+  statement: 制动气室分为单制动气室与复合制动气室，按结构又有膜片式和活塞式两类。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p259:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0015
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2113
+  predicate: has_structure
+  object_id: null
+  value: 膜片式单制动气室中，橡胶膜片夹装在外壳与盖之间并用卡箍夹紧；推杆与膜片支承盘焊接成一体，弹簧把推杆、支承盘连同膜片推到左极限位置；推杆右端通过连接叉与制动调整臂相连。
+  statement: 膜片式单制动气室中，橡胶膜片夹装在外壳与盖之间并用卡箍夹紧；推杆与膜片支承盘焊接成一体，弹簧把推杆、支承盘连同膜片推到左极限位置；推杆右端通过连接叉与制动调整臂相连。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p259:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0016
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2113
+  predicate: has_chamber_layout
+  object_id: null
+  value: 膜片分隔左右两腔
+  statement: 膜片把制动气室分隔成左右两腔：左腔经通气孔接制动阀的输出管路，右腔由通气孔通向大气。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p259:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0017
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2113
+  predicate: operates_by
+  object_id: null
+  value: 制动过程
+  statement: 踩下制动踏板后，制动阀输出的压缩空气由通气孔进入气室左腔，气压克服弹簧作用力，推动膜片向右拱曲并带动推杆右移，进而使制动调整臂和制动凸轮转动，实现制动。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p259:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 踩
+  - 下
+  - 制
+  - 动
+  - 踏
+  - 板
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0018
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2113
+  predicate: operates_by
+  object_id: null
+  value: 解除制动过程
+  statement: 放松制动踏板后，左腔压缩空气经制动阀排气口排入大气，推杆与膜片在弹簧作用下回到原位，制动作用随之解除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p259:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 放
+  - 松
+  - 制
+  - 动
+  - 踏
+  - 板
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0019
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2138
+  predicate: depicts
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2113
+  value: null
+  statement: 图11-22为膜片式单制动气室的结构图。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p260:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图未目检（reader 无图像输入），仅按图题登记。
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0020
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2138
+  predicate: has_legend
+  object_id: null
+  value: 1—膜片；2—盖；3—外壳；4—弹簧；5—推杆；6—连接叉；7—卡箍；8—螺栓；9—螺母
+  statement: 图11-22图注给出的零件编号对应为：1—膜片、2—盖、3—外壳、4—弹簧、5—推杆、6—连接叉、7—卡箍、8—螺栓、9—螺母。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p260:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图未目检（reader 无图像输入），编号对应按文字层图注登记。
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0021
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2116
+  predicate: has_feature
+  object_id: null
+  value: 凸轮促动、多为领从蹄式
+  statement: 气压制动系普遍采用由凸轮促动的车轮制动器，且多为领从蹄式；这类制动器除用制动凸轮作张开装置外，其余部分的结构与液压制动系领从蹄式制动器大致相同。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p260:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0022
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2116
+  predicate: has_structure
+  object_id: null
+  value: 凸轮轴经调整臂与制动气室推杆上的连接叉相连，制动蹄外圆弧面上铆接着石棉摩擦片。
+  statement: 凸轮轴经调整臂与制动气室推杆上的连接叉相连，制动蹄外圆弧面上铆接着石棉摩擦片。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p260:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0023
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2139
+  predicate: depicts
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2116
+  value: null
+  statement: 图11-23为凸轮式制动器的结构图。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p260:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图未目检（reader 无图像输入），仅按图题登记。
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0024
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2139
+  predicate: has_legend
+  object_id: null
+  value: 1—制动气室 2—凸轮轴 3—制动鼓
+  statement: 图11-23图注给出的编号对应为：1—制动气室、2—凸轮轴、3—制动鼓。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p260:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图未目检（reader 无图像输入），编号对应按文字层图注登记。
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0025
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2116
+  predicate: operates_by
+  object_id: null
+  value: 制动与解除
+  statement: 不制动时摩擦片与制动鼓之间留有适当间隙，制动鼓能随车轮自由转动；制动时，制动调整臂在制动气室推杆的作用下带动凸轮轴转动，使两个制动蹄压靠到制动鼓上实现制动。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p260:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0026
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2116
+  predicate: has_adjustment
+  object_id: null
+  value: 局部调整/全面调整
+  statement: 该制动器的间隙可按需要进行局部或全面调整；局部调整时，借助调整制动调整臂来改变制动凸轮的原始角位置，进而改变制动器间隙。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p260:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0027
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2122
+  predicate: is_defined_as
+  object_id: null
+  value: 汽车制动防抱死系统（ABS）
+  statement: ABS（Antilock Braking System，汽车制动防抱死系统）在制动过程中防止车轮抱死，避免车轮在路面上纯粹滑移，从而提高汽车制动时的方向稳定性和转向操纵能力，并缩短制动距离。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p260:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0028
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2123
+  predicate: is_defined_as
+  object_id: null
+  value: 车速与车轮速度的差异
+  statement: 制动时地面制动力使车轮速度减小，车轮处于既滚动又滑动的状态，实际车速便与车轮速度不再相等，两者的差异称为滑移；制动系压力越大滑移成分越大，车轮抱死后在地面作完全滑动。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p261:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0029
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2124
+  predicate: calculates
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2123
+  value: S=(v−vw)/v×100%=(v−rω)/v×100%
+  statement: 车轮滑移率按 S=(v−vw)/v×100%=(v−rω)/v×100% 计算。式中：S为车轮滑移率；v为车速（车轮中心纵向速度，单位m/s）；vw为车轮速度（车轮瞬时圆周速度，vw=rω，单位m/s）；r为车轮半径（单位m）；ω为车轮转动角速度（单位rad/s）。
+  source_kind: BOOK_FORMULA_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p261:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: MD 文字层公式符号顺序散乱，已按源 PDF 词坐标重建确认；公式在书中未印编号。
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0030
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2123
+  predicate: has_value_range
+  object_id: null
+  value: 纯滚动S=0；抱死纯滑动S=100%；边滚边滑0<S<100%
+  statement: 车轮在路面纯滚动时v=vw、滑移率S=0；车轮抱死作纯滑动时vw=0、S=100%；边滚动边滑动时v>vw、0<S<100%。滑移率越大，说明车轮运动中滑动成分所占比例越大。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p261:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0031
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2125
+  predicate: varies_with
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2123
+  value: null
+  statement: 在干燥硬实路面上，滑移率为10%～30%时，纵向附着系数φx与横向附着系数φy都很大，在此区间制动既能获得较大制动力和良好制动效能，又能保证汽车有良好的操纵性能。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p261:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 干
+  - 燥
+  - 硬
+  - 实
+  - 路
+  - 面
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0032
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2122
+  predicate: controls
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2123
+  value: null
+  statement: ABS系统的功用是在汽车制动时自动地把滑移率控制在上述10%～30%的区域之内。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p261:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 汽
+  - 车
+  - 制
+  - 动
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0033
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2140
+  predicate: depicts
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2125
+  value: null
+  statement: 图11-24给出干燥硬实路面上附着系数与滑移率的一般关系：实线表示制动时纵向附着系数同滑移率的关系，虚线表示横向附着系数同滑移率的关系。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p261:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 干
+  - 燥
+  - 硬
+  - 实
+  - 路
+  - 面
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图未目检（reader 无图像输入），曲线形态未核对。
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0034
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2140
+  predicate: has_legend
+  object_id: null
+  value: φ—附着系数；φx—纵向附着系数；φy—横向附着系数；S—车轮滑移率；φp—峰值附着系数；Sp—峰值附着系数时的滑移率；φs—车轮抱死时纵向滑动附着系数
+  statement: 图11-24图注中各符号含义：φ为附着系数，φx为纵向附着系数，φy为横向附着系数，S为车轮滑移率，φp为峰值附着系数，Sp为峰值附着系数对应的滑移率，φs为车轮抱死时的纵向滑动附着系数。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p261:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图未目检（reader 无图像输入），符号说明按文字层图注登记。
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0035
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2122
+  predicate: has_composition
+  object_id: null
+  value: 传感器、电子控制单元（ECU）、执行器
+  statement: 电子控制制动防抱死系统（ABS）都由传感器、电子控制单元（ECU）与执行器三部分组成。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p262:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0036
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2122
+  predicate: has_component
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2126
+  value: null
+  statement: ABS系统的组成部分之一是传感器（车轮转速信息由轮速传感器提供）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p262:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0037
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2122
+  predicate: has_component
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2127
+  value: null
+  statement: ABS系统的组成部分之一是电子控制单元（ECU）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p262:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0038
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2122
+  predicate: has_component
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2128
+  value: null
+  statement: ABS系统的组成部分之一是执行器（制动压力调节器）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p262:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0039
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2122
+  predicate: operates_by
+  object_id: null
+  value: 增压过程
+  statement: 制动时ABS电控单元从轮速传感器取得车轮转速信息，经分析处理判断是否有车轮即将抱死拖滑；若车轮未处于该状态，制动压力调节器不工作，制动系统按普通制动过程工作，制动轮缸压力继续增大，这就是增压过程。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p262:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 制
+  - 动
+  - 时
+  - 车
+  - 轮
+  - 未
+  - 处
+  - 于
+  - 即
+  - 将
+  - 抱
+  - 死
+  - 拖
+  - 滑
+  - 状
+  - 态
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0040
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2122
+  predicate: operates_by
+  object_id: null
+  value: 保压状态
+  statement: 若电控单元判断某车轮即将抱死拖滑，便立即命令制动压力调节器关闭制动主缸与该轮缸之间的通道，使该轮缸压力不再升高，这就是保压状态。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p262:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 电
+  - 控
+  - 单
+  - 元
+  - 判
+  - 断
+  - 某
+  - 一
+  - 车
+  - 轮
+  - 即
+  - 将
+  - 抱
+  - 死
+  - 拖
+  - 滑
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0041
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2122
+  predicate: operates_by
+  object_id: null
+  value: 减压状态
+  statement: 若电控单元判断该车轮仍将抱死拖滑，则命令打开该轮缸与储液室或储能器之间的通道，使该轮缸油压降低，这就是减压状态；ABS制动就是在高频的增压、保压、减压往复过程中完成的。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p262:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 电
+  - 控
+  - 单
+  - 元
+  - 判
+  - 断
+  - 该
+  - 车
+  - 轮
+  - 仍
+  - 将
+  - 抱
+  - 死
+  - 拖
+  - 滑
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0042
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2129
+  predicate: has_component
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2126
+  value: null
+  statement: MK20-I型ABS（轿车上广泛采用）的组成部件包括车轮转速传感器。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p262:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0043
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2129
+  predicate: has_component
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2130
+  value: null
+  statement: MK20-I型ABS的组成部件包括液压电子控制器（图11-25、图11-26）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p262:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0044
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2141
+  predicate: depicts
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2129
+  value: null
+  statement: 图11-25为MK20-Ⅰ型制动防抱死系统的组成图。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p262:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 轿车'
+  counterexamples: ''
+  unknowns: 图未目检（reader 无图像输入），仅按图题登记。
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0045
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2126
+  predicate: has_type
+  object_id: null
+  value: 磁脉冲式
+  statement: MK20-I ABS的车轮转速传感器为磁脉冲式，各传感器之间不能互换。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p262:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 轿车（MK20-I ABS）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0046
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2126
+  predicate: installed_at
+  object_id: null
+  value: 前轮传感器在轮毂邻近；后轮传感器在制动鼓附近
+  statement: 前轮速度传感器装在轮毂邻近，后轮速度传感器装在制动鼓附近。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p262:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 轿车（MK20-I ABS）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0047
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2126
+  predicate: has_failure_effect
+  object_id: null
+  value: 单个失灵：ABS中断、EBD保持、报警灯亮；两个以上失灵：ABS/EBD中断、报警灯亮
+  statement: 单个传感器失灵时ABS功能中断，但EBD仍保持工作，ABS报警灯点亮；两个以上传感器失灵时ABS与EBD功能都中断，ABS报警灯点亮。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p262:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 轿车（MK20-I ABS）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0048
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2130
+  predicate: has_component
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2131
+  value: null
+  statement: MK20-I的控制器包括液压控制单元（即执行器）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p263:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 轿车（MK20-I ABS）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0049
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2130
+  predicate: has_component
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2127
+  value: null
+  statement: MK20-I的控制器还包括电子控制单元。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p263:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 轿车（MK20-I ABS）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0050
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2131
+  predicate: has_component
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2132
+  value: null
+  statement: 液压控制单元包含ABS电动机。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p263:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 轿车（MK20-I ABS）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0051
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2131
+  predicate: has_component
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2133
+  value: null
+  statement: 液压控制单元包含液压储能器。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p263:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 轿车（MK20-I ABS）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0052
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2131
+  predicate: has_component
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2134
+  value: null
+  statement: 液压控制单元包含进液电磁阀（二位二通常开阀）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p263:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 轿车（MK20-I ABS）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0053
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2131
+  predicate: has_component
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2135
+  value: null
+  statement: 液压控制单元包含出液电磁阀（二位二通常闭阀）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p263:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 轿车（MK20-I ABS）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0054
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2132
+  predicate: has_function
+  object_id: null
+  value: 驱动ABS泵
+  statement: ABS泵为柱塞式结构，由永磁直流电动机驱动，其作用是把第二回路的制动液泵回制动主缸。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p263:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 轿车（MK20-I ABS）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0055
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2133
+  predicate: has_structure
+  object_id: null
+  value: 弹簧活塞式
+  statement: 液压储能器采用弹簧活塞式结构，用于暂时储存ABS泵来不及泵出的制动液。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p263:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 轿车（MK20-I ABS）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0056
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2134
+  predicate: has_feature
+  object_id: null
+  value: 与常闭阀成组控制每轮制动力
+  statement: MK20-I ABS中，每个车轮制动器的制动力各由一组二位二通阀控制，其中进液电磁阀为常开阀、出液电磁阀为常闭阀，电磁阀的线圈集成于控制器内部。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p263:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 轿车（MK20-I ABS）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0057
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2142
+  predicate: depicts
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2129
+  value: null
+  statement: 图11-26为MK20-Ⅰ型制动防抱死系统的原理图。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p263:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 轿车'
+  counterexamples: ''
+  unknowns: 图未目检（reader 无图像输入），仅按图题登记。
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0058
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2129
+  predicate: controls_by_principle
+  object_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2136
+  value: null
+  statement: MK20-I ABS属于三通道四传感器系统，控制原则是前轮独立控制、后轮按低选原则集中控制，即ABS依据两后轮中附着系数较低的车轮来调节后轴液压。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p263:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 轿车（MK20-I ABS）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0059
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2129
+  predicate: has_working_stage
+  object_id: null
+  value: 常规制动阶段
+  statement: 常规制动阶段：制动时常开阀打开、常闭阀关闭，制动压力随之进入车轮制动器，车轮速度迅速下降，直到电子控制单元通过转速传感器的信号识别出车轮有抱死倾向（书中此处指向图11-27）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p263:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 制
+  - 动
+  - 时
+  - '适用对象: 轿车（MK20-I ABS）'
+  counterexamples: ''
+  unknowns: 图11-27位于下一页，超出本范围，未登记。
+- id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0060
+  subject_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2129
+  predicate: has_working_stage
+  object_id: null
+  value: 制动压力保持阶段（起始段）
+  statement: 制动压力保持阶段：随着制动压力增加，车轮被制动减速；当车轮趋于抱死时，轮速传感器发出抱死危险信号，电子控制单元随即向液压控制单元下达保持压力指令，给常开阀通电使其关闭，常闭阀因无电仍保持关闭。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p263:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 被
+  - 制
+  - 动
+  - 的
+  - 车
+  - 轮
+  - 趋
+  - 于
+  - 抱
+  - 死
+  - 时
+  - '适用对象: 轿车（MK20-I ABS）'
+  counterexamples: ''
+  unknowns: 该阶段叙述在本页末尾未完，后续内容在下一页（超出本范围）。
 edges:
 - id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0001
   from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k01
@@ -35184,6 +36429,121 @@ edges:
   to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2006
   predicate: has_subtype
   claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0009
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0763
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2137
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2101
+  predicate: depicts
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0001
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0764
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2109
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2101
+  predicate: is_actuated_by
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0003
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0765
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2108
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2101
+  predicate: is_actuated_by
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0004
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0766
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2138
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2113
+  predicate: depicts
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0019
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0767
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2139
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2116
+  predicate: depicts
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0023
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0768
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2124
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2123
+  predicate: calculates
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0029
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0769
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2125
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2123
+  predicate: varies_with
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0031
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0770
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2122
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2123
+  predicate: controls
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0032
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0771
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2140
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2125
+  predicate: depicts
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0033
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0772
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2122
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2126
+  predicate: has_component
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0036
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0773
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2122
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2127
+  predicate: has_component
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0037
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0774
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2122
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2128
+  predicate: has_component
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0038
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0775
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2129
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2126
+  predicate: has_component
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0042
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0776
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2129
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2130
+  predicate: has_component
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0043
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0777
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2141
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2129
+  predicate: depicts
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0044
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0778
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2130
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2131
+  predicate: has_component
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0048
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0779
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2130
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2127
+  predicate: has_component
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0049
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0780
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2131
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2132
+  predicate: has_component
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0050
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0781
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2131
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2133
+  predicate: has_component
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0051
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0782
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2131
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2134
+  predicate: has_component
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0052
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0783
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2131
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2135
+  predicate: has_component
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0053
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0784
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2142
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2129
+  predicate: depicts
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0057
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0785
+  from_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2129
+  to_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2136
+  predicate: controls_by_principle
+  claim_id: claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10e:0058
 evidence:
 - id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p139:e1
   source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
@@ -40205,6 +41565,136 @@ evidence:
   source_kind: BOOK_FIGURE_DIRECT
   observation_summary: 图11-20 解放CA1092型汽车制动阀（结构/外形）的图题、19个件号与A1-F气口标注；图本体未目检。
   reader_model: glm-flash-free
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p258:e1
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 258
+  printed_page_label: '252'
+  section_id: c10e
+  asset_id: c10e-258-b03
+  locator: MD page:258（文字层）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 制动阀开始制动后半段（G腔经通气孔F推动下腔活塞、顶开下腔阀门、A2进H腔经B2充前制动气室）及维持制动起始段（通气孔E进上腔活塞下方）
+  reader_model: kimi-for-coding
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p258:e2
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 258
+  printed_page_label: '252'
+  section_id: c10e
+  asset_id: c10e-258-1
+  locator: MD page:258 图11-21（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图11-21题注：串联双腔活塞式制动阀制动状态工作情况，图注同图11-20；图未目检
+  reader_model: kimi-for-coding
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p259:e1
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 259
+  printed_page_label: '253'
+  section_id: c10e
+  asset_id: c10e-259-b02
+  locator: MD page:259（文字层）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 维持制动平衡条件与结论、加强制动新平衡、解除制动上下腔排气路径、前后管路损坏漏气时的行为、踏板自由行程定义与调整螺钉、制动气室作用分类及膜片式单制动气室结构与工作
+  reader_model: kimi-for-coding
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p260:e1
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 260
+  printed_page_label: '254'
+  section_id: c10e
+  asset_id: c10e-260-b03
+  locator: MD page:260（文字层）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 凸轮式制动器的特点、结构（调整臂-连接叉-凸轮轴、石棉摩擦片）、工作过程与间隙调整；第四节ABS的名称与功用
+  reader_model: kimi-for-coding
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p260:e2
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 260
+  printed_page_label: '254'
+  section_id: c10e
+  asset_id: c10e-260-1
+  locator: MD page:260 图11-22（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图11-22题注：膜片式单制动气室，图注含1—膜片至9—螺母九个零件编号；图未目检
+  reader_model: kimi-for-coding
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p260:e3
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 260
+  printed_page_label: '254'
+  section_id: c10e
+  asset_id: c10e-260-2
+  locator: MD page:260 图11-23（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图11-23题注：凸轮式制动器，图注含1—制动气室、2—凸轮轴、3—制动鼓；图未目检
+  reader_model: kimi-for-coding
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p261:e1
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 261
+  printed_page_label: '255'
+  section_id: c10e
+  asset_id: c10e-261-b02
+  locator: MD page:261（文字层）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 滑移概念、滑移率三种取值情形、干燥硬实路面上10%～30%滑移率区间纵横向附着系数都很大、ABS把滑移率自动控制在该区域
+  reader_model: kimi-for-coding
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p261:e2
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 261
+  printed_page_label: '255'
+  section_id: c10e
+  asset_id: c10e-261-1
+  locator: MD page:261（文字层；公式经源 PDF 词坐标重建）
+  source_kind: BOOK_FORMULA_DIRECT
+  observation_summary: 滑移率公式 S=(v−vw)/v×100%=(v−rω)/v×100% 及各符号含义与单位（v、vw、r、ω、S）
+  reader_model: kimi-for-coding
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p261:e3
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 261
+  printed_page_label: '255'
+  section_id: c10e
+  asset_id: c10e-261-2
+  locator: MD page:261 图11-24（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图11-24题注：干燥硬实路面上附着系数与滑移率的一般关系，图注含φ、φx、φy、S、φp、Sp、φs符号说明；图未目检
+  reader_model: kimi-for-coding
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p262:e1
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 262
+  printed_page_label: '256'
+  section_id: c10e
+  asset_id: c10e-262-b03
+  locator: MD page:262（文字层）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: ABS由传感器、ECU、执行器组成；增压/保压/减压三状态的判定与动作；MK20-I由车轮转速传感器与液压电子控制器组成；磁脉冲式传感器安装位置与失灵影响
+  reader_model: kimi-for-coding
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p262:e2
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 262
+  printed_page_label: '256'
+  section_id: c10e
+  asset_id: c10e-262-1
+  locator: MD page:262 图11-25（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图11-25题注：MK20-Ⅰ型制动防抱死系统的组成；图未目检
+  reader_model: kimi-for-coding
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p263:e1
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 263
+  printed_page_label: '257'
+  section_id: c10e
+  asset_id: c10e-263-b02
+  locator: MD page:263（文字层）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 控制器组成（液压控制单元+电子控制单元；ABS电动机、储能器、电磁阀）、ABS泵与储能器结构、二位二通常开/常闭阀、三通道四传感器与低选原则、常规制动阶段与保持阶段起始段
+  reader_model: kimi-for-coding
+- id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p263:e2
+  source_book_id: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC
+  pdf_page_index: 263
+  printed_page_label: '257'
+  section_id: c10e
+  asset_id: c10e-263-1
+  locator: MD page:263 图11-26（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图11-26题注：MK20-Ⅰ型制动防抱死系统原理；图未目检
+  reader_model: kimi-for-coding
 sections:
 - id: c07
   label: 第七章 发动机点火系与起动系
@@ -40306,14 +41796,19 @@ sections:
   start_pdf_page: 252
   end_pdf_page: 257
   section_status: EXTRACTED
+- id: c10e
+  label: 第十一章（续）CA1092 制动阀工作过程收尾（维持/加强/解除制动、前后管路漏气行为、踏板自由行程 (1.2±0.2)mm）+ 制动气室（膜片式）+ 凸轮式制动器间隙调整 + 第四节 ABS 定义（滑移率公式 S=(v−rω)/v×100% 词坐标重建、10%～30% 区间、MK20-I 三通道四传感器+低选原则、磁脉冲轮速传感器；图11-21~11-26；保持阶段续于 pdf 264）
+  start_pdf_page: 258
+  end_pdf_page: 263
+  section_status: EXTRACTED
 coverage_summary:
   pages_total: 300
-  pages_processed: 133
-  pages_blocked: 167
-  assets_total: 350
-  assets_processed: 214
-  sections_total: 20
-  sections_closed: 20
+  pages_processed: 139
+  pages_blocked: 161
+  assets_total: 363
+  assets_processed: 221
+  sections_total: 21
+  sections_closed: 21
 review_status: GENERATED_REVIEW_PENDING
 page_ledger_ref: page-ledger.yaml
 generation_receipt:
@@ -40326,7 +41821,7 @@ generation_receipt:
   - main-session (GLM-5.4)
   - main-session (kimi-executor observations; claims completed by main session after kimi 5h-quota interruption)
   - zcode-subagent (kimi-for-coding)
-  generated_utc: '2026-12-03T20:28:08+00:00'
+  generated_utc: '2026-12-03T20:43:20+00:00'
   source_pdf_sha256: dcb4645196ba230f157282899851b8c4a5d1de8d11bcbee7e1b67cac5df7c862
   chapters:
   - c07
@@ -40349,5 +41844,6 @@ generation_receipt:
   - c10b
   - c10c
   - c10d
+  - c10e
   observations: local-private (not committed); evidence observation_summary in graph
   rights_note: local processing only; no external API upload performed

@@ -3578,3 +3578,123 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p256:e1.  
 - **has_figure**: 图11-20为解放CA1092型汽车制动阀，分a）结构与b）外形两部分；图注标注的件号为：1—下腔小活塞回位弹簧，2—下腔大活塞，3—滚轮，4—推杆，5—平衡弹簧，6—上盖，7—上阀体，8—上腔活塞，9—上腔活塞回位弹簧，10—中阀体，11—上腔阀门，12—下腔小活塞总成，13—下阀体，14—下腔阀门，15—防尘片，16—调整螺钉，17—锁紧螺母，18—拉臂，19—销轴；气口标注为：A1、A2—进气口，B1、B2—出气口，C—排气口，D—上腔排气孔，E、F—通气孔（仅按图注登记，图未目检）。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p257:e1.  
+- **depicts**: 图11-21给出串联双腔活塞式制动阀在制动状态下的工作情况，其图注与图11-20相同。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p258:e2.  
+- **has_working_stage**: 开始制动过程中，G腔压缩空气经通气孔F流入下腔大活塞与下腔小活塞总成的上方并推动两者下行，先消除下腔小活塞总成芯管下端同上腔阀门之间的排气间隙，随后顶开下腔阀门。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p258:e1.  
+- **is_actuated_by**: 开始制动阶段，制动阀输出的压缩空气最终使后轮制动；该句自上一页延续，本范围仅见其结尾“使后轮制动”。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p258:e1.  
+- **is_actuated_by**: 下腔阀门开启后，储气筒后腔的压缩空气经进气口A2、下腔阀门与下阀体阀座之间形成的进气间隙进入H腔，再由出气口B2充入前制动气室，使前轮产生制动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p258:e1.  
+- **has_working_stage**: 维持制动时踏板保持在某一位置不动，压缩空气除进入G腔外还经通气孔E进入上腔活塞下方并推动其上移；当上腔回位弹簧张力与G腔气压作用力之和同平衡弹簧压紧力相平衡、下腔侧回位弹簧张力与H腔气压作用力之和同下腔活塞上方气压作用力相平衡时，上腔阀门与下腔阀门都关闭，G腔和H腔气压保持稳定，制动阀即处于平衡位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p258:e1, book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p259:e1.  
+- **has_working_stage**: 需要加强制动时，驾驶人继续踩下踏板一段行程，上腔阀门和下腔阀门重新开启，中阀体G腔、下阀体H腔以及制动气室进一步充气，直至前述平衡状态重新出现；新平衡下制动气室保持的稳定压力更高，平衡弹簧压缩量和踏板力也更大，制动阀进入制动强度增加的新平衡状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p259:e1.  
+- **has_working_stage**: 解除制动时松开踏板，拉臂复位、平衡弹簧恢复到原装配长度；上腔活塞在上腔活塞回位弹簧作用下上移，上腔阀门在其回位弹簧作用下随之上移并与中阀体阀座接触，切断储气筒与后制动气室之间的通路；上腔活塞继续上移后其下端与上腔阀门之间出现排气间隙，后制动气室的压缩空气从B1口流出，经G腔排气间隙、下腔小活塞总成上端芯管上的径向孔和芯管内孔，由制动阀最下端排气口C排入大气。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p259:e1.  
+- **has_working_stage**: 与此同时，下腔大活塞和下腔小活塞总成在下腔小活塞回位弹簧作用下上移，下腔阀门在其回位弹簧作用下随之上移并与下阀体阀座接触，切断储气筒与前制动气室之间的通路；下腔小活塞总成继续上移后其下端与下腔阀门之间出现排气间隙，前制动气室的压缩空气经B2口流出，经H腔排气间隙和下腔小活塞总成由制动阀最下端排气口C排入大气，制动作用随之解除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p259:e1.  
+- **has_failure_behavior**: 若前制动管路损坏漏气，制动阀上腔的工作不受影响，后制动器依然能够起到制动作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p259:e1.  
+- **has_failure_behavior**: 若后制动管路损坏漏气，下腔活塞上方无法建立控制气压而不能动作，上腔平衡弹簧便通过上腔活塞直接推动下腔小活塞总成相对下腔大活塞下移，顶开下腔阀门，使前制动器起作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p259:e1.  
+- **is_defined_as**: 为消除上腔活塞与上腔阀门之间的排气间隙[（1.2±0.2）mm]所需要踩下的制动踏板行程，称为制动踏板自由行程。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p259:e1.  
+- **has_function**: 行程调整螺钉用于调整上述排气间隙，出厂时已经调整好，使用中不得任意拧动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p259:e1.  
+- **has_function**: 制动气室的作用是把输入的气压转换为机械能再输出，使制动器产生制动作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p259:e1.  
+- **has_classification**: 制动气室分为单制动气室与复合制动气室，按结构又有膜片式和活塞式两类。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p259:e1.  
+- **has_structure**: 膜片式单制动气室中，橡胶膜片夹装在外壳与盖之间并用卡箍夹紧；推杆与膜片支承盘焊接成一体，弹簧把推杆、支承盘连同膜片推到左极限位置；推杆右端通过连接叉与制动调整臂相连。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p259:e1.  
+- **has_chamber_layout**: 膜片把制动气室分隔成左右两腔：左腔经通气孔接制动阀的输出管路，右腔由通气孔通向大气。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p259:e1.  
+- **operates_by**: 踩下制动踏板后，制动阀输出的压缩空气由通气孔进入气室左腔，气压克服弹簧作用力，推动膜片向右拱曲并带动推杆右移，进而使制动调整臂和制动凸轮转动，实现制动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p259:e1.  
+- **operates_by**: 放松制动踏板后，左腔压缩空气经制动阀排气口排入大气，推杆与膜片在弹簧作用下回到原位，制动作用随之解除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p259:e1.  
+- **depicts**: 图11-22为膜片式单制动气室的结构图。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p260:e2.  
+- **has_legend**: 图11-22图注给出的零件编号对应为：1—膜片、2—盖、3—外壳、4—弹簧、5—推杆、6—连接叉、7—卡箍、8—螺栓、9—螺母。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p260:e2.  
+- **has_feature**: 气压制动系普遍采用由凸轮促动的车轮制动器，且多为领从蹄式；这类制动器除用制动凸轮作张开装置外，其余部分的结构与液压制动系领从蹄式制动器大致相同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p260:e1.  
+- **has_structure**: 凸轮轴经调整臂与制动气室推杆上的连接叉相连，制动蹄外圆弧面上铆接着石棉摩擦片。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p260:e1.  
+- **depicts**: 图11-23为凸轮式制动器的结构图。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p260:e3.  
+- **has_legend**: 图11-23图注给出的编号对应为：1—制动气室、2—凸轮轴、3—制动鼓。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p260:e3.  
+- **operates_by**: 不制动时摩擦片与制动鼓之间留有适当间隙，制动鼓能随车轮自由转动；制动时，制动调整臂在制动气室推杆的作用下带动凸轮轴转动，使两个制动蹄压靠到制动鼓上实现制动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p260:e1.  
+- **has_adjustment**: 该制动器的间隙可按需要进行局部或全面调整；局部调整时，借助调整制动调整臂来改变制动凸轮的原始角位置，进而改变制动器间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p260:e1.  
+- **is_defined_as**: ABS（Antilock Braking System，汽车制动防抱死系统）在制动过程中防止车轮抱死，避免车轮在路面上纯粹滑移，从而提高汽车制动时的方向稳定性和转向操纵能力，并缩短制动距离。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p260:e1.  
+- **is_defined_as**: 制动时地面制动力使车轮速度减小，车轮处于既滚动又滑动的状态，实际车速便与车轮速度不再相等，两者的差异称为滑移；制动系压力越大滑移成分越大，车轮抱死后在地面作完全滑动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p261:e1.  
+- **calculates**: 车轮滑移率按 S=(v−vw)/v×100%=(v−rω)/v×100% 计算。式中：S为车轮滑移率；v为车速（车轮中心纵向速度，单位m/s）；vw为车轮速度（车轮瞬时圆周速度，vw=rω，单位m/s）；r为车轮半径（单位m）；ω为车轮转动角速度（单位rad/s）。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p261:e2.  
+- **has_value_range**: 车轮在路面纯滚动时v=vw、滑移率S=0；车轮抱死作纯滑动时vw=0、S=100%；边滚动边滑动时v>vw、0<S<100%。滑移率越大，说明车轮运动中滑动成分所占比例越大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p261:e1.  
+- **varies_with**: 在干燥硬实路面上，滑移率为10%～30%时，纵向附着系数φx与横向附着系数φy都很大，在此区间制动既能获得较大制动力和良好制动效能，又能保证汽车有良好的操纵性能。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p261:e1.  
+- **controls**: ABS系统的功用是在汽车制动时自动地把滑移率控制在上述10%～30%的区域之内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p261:e1.  
+- **depicts**: 图11-24给出干燥硬实路面上附着系数与滑移率的一般关系：实线表示制动时纵向附着系数同滑移率的关系，虚线表示横向附着系数同滑移率的关系。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p261:e3.  
+- **has_legend**: 图11-24图注中各符号含义：φ为附着系数，φx为纵向附着系数，φy为横向附着系数，S为车轮滑移率，φp为峰值附着系数，Sp为峰值附着系数对应的滑移率，φs为车轮抱死时的纵向滑动附着系数。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p261:e3.  
+- **has_composition**: 电子控制制动防抱死系统（ABS）都由传感器、电子控制单元（ECU）与执行器三部分组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p262:e1.  
+- **has_component**: ABS系统的组成部分之一是传感器（车轮转速信息由轮速传感器提供）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p262:e1.  
+- **has_component**: ABS系统的组成部分之一是电子控制单元（ECU）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p262:e1.  
+- **has_component**: ABS系统的组成部分之一是执行器（制动压力调节器）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p262:e1.  
+- **operates_by**: 制动时ABS电控单元从轮速传感器取得车轮转速信息，经分析处理判断是否有车轮即将抱死拖滑；若车轮未处于该状态，制动压力调节器不工作，制动系统按普通制动过程工作，制动轮缸压力继续增大，这就是增压过程。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p262:e1.  
+- **operates_by**: 若电控单元判断某车轮即将抱死拖滑，便立即命令制动压力调节器关闭制动主缸与该轮缸之间的通道，使该轮缸压力不再升高，这就是保压状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p262:e1.  
+- **operates_by**: 若电控单元判断该车轮仍将抱死拖滑，则命令打开该轮缸与储液室或储能器之间的通道，使该轮缸油压降低，这就是减压状态；ABS制动就是在高频的增压、保压、减压往复过程中完成的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p262:e1.  
+- **has_component**: MK20-I型ABS（轿车上广泛采用）的组成部件包括车轮转速传感器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p262:e1.  
+- **has_component**: MK20-I型ABS的组成部件包括液压电子控制器（图11-25、图11-26）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p262:e1.  
+- **depicts**: 图11-25为MK20-Ⅰ型制动防抱死系统的组成图。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p262:e2.  
+- **has_type**: MK20-I ABS的车轮转速传感器为磁脉冲式，各传感器之间不能互换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p262:e1.  
+- **installed_at**: 前轮速度传感器装在轮毂邻近，后轮速度传感器装在制动鼓附近。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p262:e1.  
+- **has_failure_effect**: 单个传感器失灵时ABS功能中断，但EBD仍保持工作，ABS报警灯点亮；两个以上传感器失灵时ABS与EBD功能都中断，ABS报警灯点亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p262:e1.  
+- **has_component**: MK20-I的控制器包括液压控制单元（即执行器）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p263:e1.  
+- **has_component**: MK20-I的控制器还包括电子控制单元。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p263:e1.  
+- **has_component**: 液压控制单元包含ABS电动机。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p263:e1.  
+- **has_component**: 液压控制单元包含液压储能器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p263:e1.  
+- **has_component**: 液压控制单元包含进液电磁阀（二位二通常开阀）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p263:e1.  
+- **has_component**: 液压控制单元包含出液电磁阀（二位二通常闭阀）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p263:e1.  
+- **has_function**: ABS泵为柱塞式结构，由永磁直流电动机驱动，其作用是把第二回路的制动液泵回制动主缸。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p263:e1.  
+- **has_structure**: 液压储能器采用弹簧活塞式结构，用于暂时储存ABS泵来不及泵出的制动液。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p263:e1.  
+- **has_feature**: MK20-I ABS中，每个车轮制动器的制动力各由一组二位二通阀控制，其中进液电磁阀为常开阀、出液电磁阀为常闭阀，电磁阀的线圈集成于控制器内部。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p263:e1.  
+- **depicts**: 图11-26为MK20-Ⅰ型制动防抱死系统的原理图。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p263:e2.  
+- **controls_by_principle**: MK20-I ABS属于三通道四传感器系统，控制原则是前轮独立控制、后轮按低选原则集中控制，即ABS依据两后轮中附着系数较低的车轮来调节后轴液压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p263:e1.  
+- **has_working_stage**: 常规制动阶段：制动时常开阀打开、常闭阀关闭，制动压力随之进入车轮制动器，车轮速度迅速下降，直到电子控制单元通过转速传感器的信号识别出车轮有抱死倾向（书中此处指向图11-27）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p263:e1.  
+- **has_working_stage**: 制动压力保持阶段：随着制动压力增加，车轮被制动减速；当车轮趋于抱死时，轮速传感器发出抱死危险信号，电子控制单元随即向液压控制单元下达保持压力指令，给常开阀通电使其关闭，常闭阀因无电仍保持关闭。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p263:e1.  

@@ -1,10 +1,10 @@
-# QA report — book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv (revision 11)
+# QA report — book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv (revision 12)
 
-- Scope: c03s2t4, c03s1, c03s4, c03s5e, m04, m05, m05b, m05c, m05d, m05e, m05f; whole-book status BOOK_IN_PROGRESS (partial, not complete).
-- Pages: 78/404 processed (blocked/pending 326 honestly PENDING in ledger).
-- Assets: 125/164 INTERPRETED_SCOPED.
-- Claims: 999 total = 997 book-direct + 2 model-inference; all EXTRACTED_UNCHECKED (no self-promotion).
-- Evidence records: 353; every direct claim carries matching-kind evidence registered in page ledger.
+- Scope: c03s2t4, c03s1, c03s4, c03s5e, m04, m05, m05b, m05c, m05d, m05e, m05f, m05g; whole-book status BOOK_IN_PROGRESS (partial, not complete).
+- Pages: 84/404 processed (blocked/pending 320 honestly PENDING in ledger).
+- Assets: 153/198 INTERPRETED_SCOPED.
+- Claims: 1070 total = 1068 book-direct + 2 model-inference; all EXTRACTED_UNCHECKED (no self-promotion).
+- Evidence records: 379; every direct claim carries matching-kind evidence registered in page ledger.
 - Open questions (unknowns carried, not fabricated): see chapter bundles / graph claims.
 - External API upload: NONE (local processing only). Rights: UNKNOWN, recorded not assumed.
 
@@ -1602,6 +1602,115 @@
 - edge book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0014 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0305 (cross-chapter id dedup)
 - edge book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0015 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0306 (cross-chapter id dedup)
 - edge book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0016 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0307 (cross-chapter id dedup)
+- entity book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k01 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1201 (cross-chapter id dedup, chapter serial 12)
+- entity book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k02 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1202 (cross-chapter id dedup, chapter serial 12)
+- entity book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k03 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1203 (cross-chapter id dedup, chapter serial 12)
+- entity book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k04 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1204 (cross-chapter id dedup, chapter serial 12)
+- entity book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k05 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1205 (cross-chapter id dedup, chapter serial 12)
+- entity book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k06 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1206 (cross-chapter id dedup, chapter serial 12)
+- entity book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k07 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1207 (cross-chapter id dedup, chapter serial 12)
+- entity book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k08 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1208 (cross-chapter id dedup, chapter serial 12)
+- entity book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k09 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1209 (cross-chapter id dedup, chapter serial 12)
+- entity book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k10 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1210 (cross-chapter id dedup, chapter serial 12)
+- entity book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k11 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1211 (cross-chapter id dedup, chapter serial 12)
+- entity book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k12 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1212 (cross-chapter id dedup, chapter serial 12)
+- entity book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k13 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1213 (cross-chapter id dedup, chapter serial 12)
+- entity book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k14 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1214 (cross-chapter id dedup, chapter serial 12)
+- entity book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k15 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1215 (cross-chapter id dedup, chapter serial 12)
+- entity book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k16 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1216 (cross-chapter id dedup, chapter serial 12)
+- entity book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k17 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1217 (cross-chapter id dedup, chapter serial 12)
+- entity book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k18 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1218 (cross-chapter id dedup, chapter serial 12)
+- entity book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k19 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1219 (cross-chapter id dedup, chapter serial 12)
+- entity book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k20 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1220 (cross-chapter id dedup, chapter serial 12)
+- entity book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k21 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1221 (cross-chapter id dedup, chapter serial 12)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0001: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0002: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0003: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0004: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0005: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0006: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0007: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0008: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0009: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0010: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0011: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0012: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0013: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0014: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0015: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0016: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0017: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0018: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0019: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0020: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0021: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0022: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0023: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0024: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0025: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0026: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0027: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0028: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0029: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0030: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0031: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0032: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0033: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0034: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0035: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0036: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0037: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0038: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0039: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0040: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0041: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0042: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0043: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0044: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0045: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0046: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0047: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0048: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0049: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0050: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0051: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0052: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0053: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0054: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0055: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0056: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0057: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0058: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0059: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0060: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0061: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0062: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0063: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0064: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0065: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0066: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0067: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0068: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0069: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0070: string applicability moved to conditions (not a vehicle tuple)
+- claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0071: string applicability moved to conditions (not a vehicle tuple)
+- edge book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0001 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0308 (cross-chapter id dedup)
+- edge book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0002 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0309 (cross-chapter id dedup)
+- edge book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0003 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0310 (cross-chapter id dedup)
+- edge book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0004 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0311 (cross-chapter id dedup)
+- edge book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0005 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0312 (cross-chapter id dedup)
+- edge book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0006 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0313 (cross-chapter id dedup)
+- edge book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0007 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0314 (cross-chapter id dedup)
+- edge book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0008 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0315 (cross-chapter id dedup)
+- edge book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0009 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0316 (cross-chapter id dedup)
+- edge book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0010 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0317 (cross-chapter id dedup)
+- edge book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0011 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0318 (cross-chapter id dedup)
+- edge book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0012 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0319 (cross-chapter id dedup)
+- edge book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0013 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0320 (cross-chapter id dedup)
+- edge book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0014 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0321 (cross-chapter id dedup)
+- edge book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0015 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0322 (cross-chapter id dedup)
+- edge book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0016 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0323 (cross-chapter id dedup)
+- edge book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0017 -> book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0324 (cross-chapter id dedup)
 - evidence book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p93:e1: asset m05-93-b04 is a reading-order block -> registered as a TEXT asset
 - evidence book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e1: asset m05-94-b02 is a reading-order block -> registered as a TEXT asset
 - evidence book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p94:e2: asset m05-94-b03 is a reading-order block -> registered as a TEXT asset
@@ -1683,6 +1792,32 @@
 - evidence book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e3: asset m05f-127-b03 is a reading-order block -> registered as a TEXT asset
 - evidence book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e5: asset m05f-127-b05 is a reading-order block -> registered as a TEXT asset
 - evidence book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e7: asset m05f-127-b07 is a reading-order block -> registered as a TEXT asset
+- evidence book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e1: asset m05g-128-b02 is a reading-order block -> registered as a TEXT asset
+- evidence book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e2: asset m05g-128-b03 is a reading-order block -> registered as a TEXT asset
+- evidence book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e3: asset m05g-128-b04 is a reading-order block -> registered as a TEXT asset
+- evidence book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e4: asset m05g-128-b05 is a reading-order block -> registered as a TEXT asset
+- evidence book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e5: asset m05g-128-b07 is a reading-order block -> registered as a TEXT asset
+- evidence book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e6: asset m05g-128-b08 is a reading-order block -> registered as a TEXT asset
+- evidence book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p129:e1: asset m05g-129-b02 is a reading-order block -> registered as a TEXT asset
+- evidence book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p129:e2: asset m05g-129-b03 is a reading-order block -> registered as a TEXT asset
+- evidence book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p130:e1: asset m05g-130-b02 is a reading-order block -> registered as a TEXT asset
+- evidence book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p130:e2: asset m05g-130-b03 is a reading-order block -> registered as a TEXT asset
+- evidence book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p130:e3: asset m05g-130-b04 is a reading-order block -> registered as a TEXT asset
+- evidence book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p130:e4: asset m05g-130-b05 is a reading-order block -> registered as a TEXT asset
+- evidence book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p130:e5: asset m05g-130-b06 is a reading-order block -> registered as a TEXT asset
+- evidence book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p131:e1: asset m05g-131-b02 is a reading-order block -> registered as a TEXT asset
+- evidence book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p131:e2: asset m05g-131-b03 is a reading-order block -> registered as a TEXT asset
+- evidence book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p131:e3: asset m05g-131-b04 is a reading-order block -> registered as a TEXT asset
+- evidence book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p131:e4: asset m05g-131-b05 is a reading-order block -> registered as a TEXT asset
+- evidence book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p131:e5: asset m05g-131-b06 is a reading-order block -> registered as a TEXT asset
+- evidence book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p132:e1: asset m05g-132-b02 is a reading-order block -> registered as a TEXT asset
+- evidence book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p132:e2: asset m05g-132-b03 is a reading-order block -> registered as a TEXT asset
+- evidence book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p132:e3: asset m05g-132-b04 is a reading-order block -> registered as a TEXT asset
+- evidence book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p132:e4: asset m05g-132-b05 is a reading-order block -> registered as a TEXT asset
+- evidence book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p132:e5: asset m05g-132-b07 is a reading-order block -> registered as a TEXT asset
+- evidence book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p133:e1: asset m05g-133-b03 is a reading-order block -> registered as a TEXT asset
+- evidence book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p133:e2: asset m05g-133-b04 is a reading-order block -> registered as a TEXT asset
+- evidence book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p133:e3: asset m05g-133-b05 is a reading-order block -> registered as a TEXT asset
 - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0060:e01: kind 'TEXT' -> source_kind BOOK_BODY_DIRECT (field-name drift)
 - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0060:e02: kind 'TEXT' -> source_kind BOOK_BODY_DIRECT (field-name drift)
 - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0060:e03: kind 'TEXT' -> source_kind BOOK_BODY_DIRECT (field-name drift)
@@ -1942,5 +2077,6 @@
 - pdf 110-115（m05d）由 kimi-executor 恢复后完成：带式制动器检修收尾、单向离合器（应用车型建 applied_to 边）、课题三开头与 A341E 执行元件；表5-3 十二行经源 PDF 词坐标重建（●/○ 建议图像复核）；图5-22~5-27 只按图题/图注登记；R 位动力传递分析在 pdf 115 末未完，续于 pdf 116
 - pdf 116-121（m05e）同法完成：A341E R 位收尾与 D1-D3 传递、换档过程；表5-4 经词坐标重建（未印适用车型，依上下文归 A341E 并注明）；图5-27~5-36 只按图题登记；R 位残句「圈也逆时针转动」主语元件在 pdf 115 无法确认；D4 降 D3 过程在 pdf 122 起
 - pdf 122-127（m05f）同法完成：改进辛普森与 FN4A-EL 各档路线；表5-5 失速转矩比 2.250/2.300 列归属不完全确定（ZM 疑合并单元格）、表5-6 十三行含 D4 TCC 接通行；单向离合器 F 功用句「逆时针制动」疑为「转动」之误照录注明；图5-37~5-44 未目检；3 档路线止于「同时3-4档离合器C2」，续于 pdf 128
-- 模块五课题三 3 档续于 pdf 128 起、其余各模块 PENDING
-- RIGHTS GATE PASS: no published text field shares >= 25 identical characters with the book text (2270 fields checked against pdf text-layer dump).
+- pdf 128-133（m05g）同法完成：FN4A-EL 3/4 档收尾、凯越 4HP-16 与别克 4T65E 开头；表5-7 经词坐标重建并纠正 MD 层离合器 E 首个 ● 错排，结果与正文各档分析互证一致；图5-55 图注经坐标确认止于「25—输出轴」；单向离合器侧 10 幅图未目检；4T65E 机械部件清单共 8 项，本范围仅 1-5 项，6-8 项在 pdf 134
+- 模块五课题三 4T65E 部件清单续于 pdf 134 起、其余各模块 PENDING
+- RIGHTS GATE PASS: no published text field shares >= 25 identical characters with the book text (2427 fields checked against pdf text-layer dump).

@@ -2005,3 +2005,145 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e6.  
 - **drives**: 3档时，前进档离合器C3投入工作，带动前排太阳轮朝顺时针方向转动；书中同时提到3-4档离合器C2，但其接合后的完整描述超出本章页范围。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e7.  
+- **drives**: 承接上一章末尾：3-4档离合器C2接合，驱动前排内齿圈与后排行星架连成一体的组件（前圈后架）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e1.  
+- **outputs_power**: 前排行星排的内齿圈与太阳轮两个部件被同时驱动时，整个行星齿轮机构作为一个整体同向等速旋转，构成直接传动档，动力由后排内齿圈与前排行星架组件（前架后圈）同向等速输出，传动比为1:1。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e1.  
+- **has_value**: 该档动力传递过程没有单向离合器参与工作，所以有发动机制动效果，只是不明显。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e1.  
+- **depicted_in**: 图5-45示出FN4A-EL自动变速器3档的动力传递路线。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e2.  
+- **drives**: 4档时，3-4档离合器C2接合，驱动前排内齿圈与后排行星架组件（前圈后架）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e3.  
+- **fixes**: 4档时，2-4档带式制动器投入工作，把后排太阳轮固定住。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e3.  
+- **outputs_power**: 4档时动力由后排内齿圈与前排行星架组件（前架后圈）朝同方向增速输出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e3.  
+- **has_value**: 该档动力传递过程同样没有单向离合器参与工作，因此也有发动机制动效果，但很不明显。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e3.  
+- **depicted_in**: 图5-46示出FN4A-EL自动变速器4档的动力传递路线。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e4.  
+- **is_defined_as**: 4HP-16由ZF公司开发，并授权大宇公司生产，是一款电控四速自动变速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e5.  
+- **has_application**: 上海通用生产的凯越1.8与雪佛兰2.0轿车配备该变速器，它还用于大宇美男爵轿车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e5.  
+- **has_value**: 该变速器内部没有单向离合器，换档动作依靠离合器或制动器来实现。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e5.  
+- **has_value**: 取消单向离合器使该变速器结构紧凑、重量更轻、换档零件数量减少，拖滞损耗随之降低，传动效率提高，作用在部件与传动系上的峰值转矩也较低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e5.  
+- **has_value**: 这种取消单向离合器的设计，需要精密加工的机械部件、高性能软件和精确的发动机控制信号来保证。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e5.  
+- **has_structure**: 4HP-16采用改进辛普森式行星齿轮机构：后排行星架同前排内齿圈连成一体，后排内齿圈同前排行星架连成一体并作为动力输出端，前、后两排太阳轮各自独立。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e6.  
+- **is_output_of**: 后排内齿圈与前排行星架连成一体的组件，是整个变速器的动力输出端。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e6.  
+- **has_component**: 变速器内部装有2个离合器与3个制动器，各执行元件的作用与工作状态列于表5-7，传递路线简图见图5-48。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e6.  
+- **depicted_in**: 图5-47给出4HP-16自动变速器的总体构造，图注标注17个部件：1为输入轴、2为液力变矩器、3为油泵、4为制动器F、5为变速器阀体、6为输出速度传感器、7为制动器D、8为制动器C、9为离合器B、10为输入速度传感器、11为离合器E、12为后行星排、13为前行星排、14为锁定斜齿轮、15为初级齿轮、16为次级齿轮、17为差速器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p129:e1.  
+- **has_value**: 表5-7中，离合器B的作用是驱动后排太阳轮，在P/N位、R位、1档和3档投入工作。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p129:e2.  
+- **has_value**: 表5-7中，离合器E的作用是驱动后排行星架与前排内齿圈，在2档、3档和4档投入工作。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p129:e2.  
+- **has_value**: 表5-7中，制动器C的作用是固定后排太阳轮，在4档投入工作。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p130:e1.  
+- **has_value**: 表5-7中，制动器D的作用是固定后排行星架与前排内齿圈，在R位投入工作。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p130:e1.  
+- **has_value**: 表5-7中，制动器F的作用是固定前排太阳轮，在1档和2档投入工作。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p130:e1.  
+- **depicted_in**: 图5-48示出4HP-16自动变速器的动力传递路线简图。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p130:e2.  
+- **drives**: 变速杆位于P位或N位时，离合器B投入工作，驱动后排太阳轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p130:e3.  
+- **has_value**: P位或N位时没有制动元件参与，整个行星齿轮机构只是空转，因而没有动力输出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p130:e3.  
+- **has_value**: P/N位动力走向：发动机→变矩器泵轮→涡轮→输入轴，再经离合器B传至后排太阳轮；此后行星齿轮机构空转，动力不再向外输出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p130:e3.  
+- **depicted_in**: 图5-49示出4HP-16自动变速器P/N位的动力传递路线。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p130:e4.  
+- **drives**: 变速杆位于R位时，离合器B投入工作，驱动后排太阳轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p130:e5.  
+- **fixes**: R位时制动器D投入工作，把后排行星架与前排内齿圈组件固定住。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p130:e5.  
+- **outputs_power**: R位时由后排内齿圈与前排行星架组件朝反方向减速输出动力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p130:e5.  
+- **has_value**: R位动力走向：发动机→变矩器泵轮→涡轮→输入轴，经离合器B驱动后排太阳轮；制动器D固定后排行星架与前排内齿圈后，由后排内齿圈与前排行星架反向减速输出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p130:e5.  
+- **depicted_in**: 图5-50示出4HP-16自动变速器R位的动力传递路线。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p131:e1.  
+- **has_value**: 在D、3、2、1各位置中的1档，换档执行元件的工作状态完全相同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p131:e2.  
+- **drives**: 1档时离合器B投入工作，驱动后排太阳轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p131:e2.  
+- **fixes**: 1档时制动器F投入工作，把前排太阳轮固定住。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p131:e2.  
+- **outputs_power**: 1档时动力由后排内齿圈与前排行星架组件朝同方向减速输出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p131:e2.  
+- **has_value**: 该档动力走向：发动机→变矩器泵轮→涡轮→输入轴，经离合器B驱动后排太阳轮，再经制动器F固定前排太阳轮，最后由后排内齿圈与前排行星架同向减速输出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p131:e2.  
+- **depicted_in**: 图5-51示出4HP-16自动变速器1档的动力传递路线。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p131:e3.  
+- **has_value**: 在D、3、2各位置中的2档，换档执行元件的工作状态完全相同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p131:e4.  
+- **drives**: 2档时离合器E投入工作，驱动后排行星架与前排内齿圈组件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p131:e4.  
+- **fixes**: 2档时制动器F投入工作，把前排太阳轮固定住。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p131:e4.  
+- **outputs_power**: 2档时动力由后排内齿圈与前排行星架组件朝同方向减速输出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p131:e4.  
+- **has_value**: 该档动力走向：发动机→变矩器泵轮→涡轮→输入轴，经离合器E驱动后排行星架与前排内齿圈，再经制动器F固定前排太阳轮，最后由后排内齿圈与前排行星架同向减速输出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p131:e4.  
+- **depicted_in**: 图5-52示出4HP-16自动变速器2档的动力传递路线。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p131:e5.  
+- **has_value**: 在D、3两个位置中的3档，换档执行元件的工作状态完全相同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p132:e1.  
+- **drives**: 3档时离合器E投入工作，驱动后排行星架与前排内齿圈组件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p132:e1.  
+- **drives**: 3档时离合器B投入工作，驱动后排太阳轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p132:e1.  
+- **has_value**: 该档没有任何零件被固定，后排行星架与后排太阳轮这两个部件同时被驱动，于是整个行星排作为一个整体同向等速旋转，形成直接传动档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p132:e1.  
+- **outputs_power**: 动力由后排内齿圈与前排行星架组件朝同方向等速输出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p132:e1.  
+- **has_value**: 该档动力走向：发动机→变矩器泵轮→涡轮→输入轴，经离合器E驱动后排行星架与前排内齿圈，同时经离合器B驱动后排太阳轮，最后由后排内齿圈与前排行星架同向等速输出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p132:e1.  
+- **depicted_in**: 图5-53示出4HP-16自动变速器3档的动力传递路线。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p132:e2.  
+- **drives**: D位4档时离合器E投入工作，驱动后排行星架与前排内齿圈组件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p132:e3.  
+- **fixes**: D位4档时制动器C投入工作，把后排太阳轮固定住。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p132:e3.  
+- **outputs_power**: 动力由后排内齿圈与前排行星架组件朝同方向增速输出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p132:e3.  
+- **has_value**: 该档动力走向：发动机→变矩器泵轮→涡轮→输入轴，经离合器E驱动后排行星架与前排内齿圈，再经制动器C固定后排太阳轮，最后由后排内齿圈与前排行星架同向增速输出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p132:e3.  
+- **depicted_in**: 图5-54示出4HP-16自动变速器4档的动力传递路线。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p132:e4.  
+- **is_defined_as**: 4T65E是通用公司生产的典型改进辛普森式行星齿轮自动变速器，适用于发动机横置、前轮驱动的车辆。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p132:e5.  
+- **has_application**: 4T65E用于上海通用生产的别克、别克君威轿车和GL8、陆尊，还用于凯迪拉克、庞蒂克、奥兹莫比尔与雪佛兰等品牌。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p132:e5.  
+- **has_value**: 4T65E属于前轮驱动电控液力式四速自动变速器，设有4个前进档与1个倒档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p133:e1.  
+- **is_defined_as**: 4T65E把发动机电脑与自动变速器电脑合为一体，称为动力控制模块PCM，可同时控制发动机与自动变速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p133:e1.  
+- **controls**: 换档时刻、换档时间与换档油液压力由PCM统一精确控制，执行部件为两个换档电磁阀和一个油压控制电磁阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p133:e1.  
+- **controls**: 油压控制电磁阀与两个换档电磁阀一起接受PCM指挥，参与换档时刻、换档时间和换档油压的精确控制，使换档快速、平稳。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p133:e1.  
+- **has_value**: 变矩器中的锁止离合器采用脉冲调制电子控制方式，精确控制下允许锁止离合器与变矩器壳体之间存在很小的滑动，接合更平稳，行驶平顺性得到改善。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p133:e1.  
+- **has_structure**: 4T65E的总体构造由机械部件与电器部件两大部分组成，总体构造见图5-55。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p133:e1.  
+- **depicted_in**: 图5-55给出4T65E自动变速器的总体构造，图注标注25个部件：1为变速器油泵、2为壳体盖、3为阀体总成、4为驱动链轮、5为液力变矩器、6为倒档制动带、7为3档单向离合器、8为输入单向离合器、9为前行星排、10为低速档制动带、11为后行星排、12为低速档单向离合器、13为车速传感器、14为主减速器及差速器、15为前进档制动带、16为低速档制动带伺服器、17为输入离合器、18为3档离合器、19为2档离合器、20为ATF滤芯、21为从动链轮支座、22为从动链轮、23为传动链、24为4档制动器、25为输出轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p133:e2.  
+- **has_component**: 机械部件包括带有电子控制锁止离合器的变矩器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p133:e3.  
+- **has_component**: 机械部件包括叶片式油泵及其传动链、链轮传动机构。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p133:e3.  
+- **has_component**: 机械部件包括3个多片式离合器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p133:e3.  
+- **has_component**: 机械部件包括3个带式制动器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p133:e3.  
+- **has_component**: 机械部件包括1个多片式制动器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p133:e3.  

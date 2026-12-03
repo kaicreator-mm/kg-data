@@ -4200,6 +4200,284 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p133:e4.  
 - **has_value**: 书中给出的气门间隙标准值：进气门0.21~0.25mm，排气门0.25~0.29mm。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p133:e4.  
+- **has_section**: 本范围page:134起续小节「三、发动机怠速不良故障的诊断排除与实例」，含该小节第2个案例（怠速不稳开空调易熄火）与第3个案例（怠速转速居高不下）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p134:e2.  
+- **has_section**: 本范围含小节「四、发动机自动熄火故障的诊断排除与实例」共5个案例：发动机容易熄火、冷车容易熄火、燃油滤网堵塞、气门间隙过小、点火正时不对。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p135:e3.  
+- **has_section**: 本范围含小节「五、燃油喷射系统故障的诊断排除与实例」共2个案例：发动机加速不良、发动机加速不畅。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p137:e2.  
+- **has_section**: 本范围含小节「六、发动机其他故障原因与排除」共5个案例：冷却系统故障、燃油表指示不准、水泵故障、原地着车故障灯点亮、发动机故障灯亮；其中第5个案例内容跨出本范围。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p137:e5.  
+- **has_symptom**: 2009年款广州本田奥德赛2.4L轿车，行驶5.7万km，车主反映发动机怠速不稳、一开空调就容易熄火。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p134:e1.  
+- **has_step**: 第1步：先用HDS读取发动机故障码，无任何故障码显示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p134:e1.  
+- **has_step**: 第2步：起动发动机保持怠速，用听筒逐个检查喷油器，每个都有咔哒声，据此判定喷油器工作正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p134:e1.  
+- **has_step**: 第3步：关闭点火开关并断开喷油器插头，测得各喷油器1号与2号端子之间的电阻均为10~13Ω；拆下喷油器用超声波清洗机清洗后装复试车，怠速恢复稳定，但怠速开空调时发动机仍容易熄火。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p134:e1.  
+- **has_value**: 本案例各喷油器1号与2号端子之间实测电阻均为10~13Ω，书中据此判定喷油器电阻正常并转入清洗。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p134:e1.  
+- **has_step**: 第4步：分析开空调时发动机负荷增大、怠速应当提高，怠速提不上去就容易自动熄火；检查怠速控制系统线路均正常；拆下节气门体未见明显过脏或损坏；为确认故障，用良好的节气门体替换试验，开空调时发动机不再自动熄火，判定原节气门体有故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p134:e1.  
+- **has_fix**: 排除方法（第5步）：更换节气门体并完成匹配后，发动机一切恢复正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p134:e1.  
+- **root_cause**: 故障点：原节气门体故障——开空调负荷增大时怠速无法提高，导致发动机容易自动熄火（替换良好节气门体后故障消失而确认）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p134:e1.  
+- **has_symptom**: 2013年款广州本田奥德赛2.4L轿车，发动机怠速转速居高不下，甚至达到1100r/min（书中给出的正常怠速为750r/min左右）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p134:e2.  
+- **has_value**: 本案例怠速甚至达到1100r/min，书中给出的正常怠速为750r/min左右。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p134:e2.  
+- **has_step**: 第1-2步：先用HDS读取发动机故障码，无故障码显示；根据维修经验判断应是节气门过脏所致，需要对节气门进行清洗。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p134:e2.  
+- **has_step**: 第3步：将进气系统强力清洗保护剂安装到免拆清洗仪中（书中图4-7）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p134:e2.  
+- **has_step**: 第4步：把清洗管伸到节气门的旁边（书中图4-8）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p134:e2.  
+- **has_step**: 第5步：把排气管连接在排气管路中（书中图4-9），起动发动机进行清洗。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p134:e2.  
+- **has_step**: 第6步：重新用HDS对节气门进行怠速学习（书中图4-10）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p134:e2.  
+- **has_step**: 第7步：怠速学习完成后关闭点火开关，再起动发动机重新检查，怠速恢复正常，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p135:e1.  
+- **has_fix**: 排除方法：以免拆清洗仪清洗节气门（清洗保护剂+清洗管伸至节气门旁+排气管接入管路），再用HDS完成节气门怠速学习，怠速恢复正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p134:e2, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p135:e1.  
+- **root_cause**: 故障点：节气门过脏，导致发动机怠速转速居高不下（清洗并怠速学习后恢复正常）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p134:e2, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p135:e1.  
+- **captioned_as**: 书中图4-7的图题为「安装免拆清洗仪」，怠速转速居高不下案例第3步安装清洗保护剂时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p134:e3.  
+- **captioned_as**: 书中图4-8的图题为「清洗管放置」，怠速转速居高不下案例第4步把清洗管伸到节气门旁边时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p134:e3.  
+- **captioned_as**: 书中图4-9的图题为「将排气管连接在排气管路中」，怠速转速居高不下案例第5步连接排气管时引用，图体印在page:135；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p135:e2.  
+- **captioned_as**: 书中图4-10的图题为「节气门怠速学习」，怠速转速居高不下案例第6步用HDS做怠速学习时引用，图体印在page:135；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p135:e2.  
+- **has_symptom**: 2009年款广州本田奥德赛（K24Z2发动机）轿车：在行驶中突然熄火，但起动多次后又能着车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p135:e4.  
+- **has_step**: 第1步：接车后试车，连续起动多次能着车且发动机运转正常；长时间试车也未再出现突然熄火，故障指示灯也没有异常亮起。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p135:e4.  
+- **has_step**: 第2步：用HDS读取故障码，发动机电控系统显示一切正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p135:e4.  
+- **has_step**: 第3步：分别检查凸轮轴位置传感器、曲轴位置传感器和点火线圈的线路，结果都正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p135:e4.  
+- **has_step**: 第4步：分析该故障出现后又能自行好转，且ECM/PCM中没有故障码存储，说明发动机电脑没有问题；转而怀疑点火系统故障、特别是点火线圈性能不稳定造成突发性故障，但更换点火线圈后故障依旧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p135:e4.  
+- **has_step**: 第5步：测量凸轮轴位置传感器与曲轴位置传感器等3个传感器的电阻，数值均在标准范围内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p135:e4.  
+- **has_step**: 第6步：检查燃油压力，发现燃油压力过低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p135:e4.  
+- **has_fix**: 排除方法：更换燃油压力调节器后，发动机故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p135:e4.  
+- **root_cause**: 故障点：燃油压力过低，书中通过更换燃油压力调节器使故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p135:e4.  
+- **has_symptom**: 2008年款广州本田奥德赛（K24A6发动机）轿车：冷车起动困难、容易熄火，热车后发动机工作正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p135:e5.  
+- **has_step**: 第1步：用HDS读取发动机故障码，显示正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p135:e5.  
+- **has_step**: 第2步：起动发动机读取数据流，冷却液温度传感器的读数变化正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p135:e5.  
+- **has_step**: 第3步：拆下火花塞检查，间隙1.1mm属正常范围，但颜色呈灰白色，说明可燃混合气过稀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p135:e5.  
+- **has_value**: 本案例火花塞间隙实测1.1mm，书中判定在正常范围；火花塞颜色灰白被解读为混合气过稀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p135:e5.  
+- **has_step**: 第4步：喷油器和燃油压力检查均无异常；检查真空软管、进气软管时发现进气软管进气处有502胶水粘过的迹象，拆下后确认软管已经爆裂。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p135:e5.  
+- **has_fix**: 排除方法（第5步）：更换进气软管后起动发动机，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p135:e5.  
+- **root_cause**: 故障点：进气软管爆裂（曾用502胶水粘补）导致漏气，可燃混合气过稀，造成冷车起动困难、容易熄火。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p135:e5.  
+- **has_note**: 维修小结：维修电控发动机时不能完全依赖检测工具，常规检测方法对排除故障也能起到至关重要的作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p136:e1.  
+- **has_symptom**: 2009年款广州本田奥德赛2.4L轿车，行驶4.6万km后，出现发动机在紧急制动时容易熄火的故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p136:e2.  
+- **has_step**: 第1-2步：先用HDS读取故障码，没有任何显示；再仔细检查发动机和自动变速器的电子控制系统，均未发现异常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p136:e2.  
+- **has_step**: 第3步：点火线圈检查正常；拆检火花塞，间隙1.1mm，且各火花塞颜色全部呈灰白，显示可燃混合气过稀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p136:e2.  
+- **has_fix**: 排除方法（第4步）：清洗喷油器和燃油箱，并更换燃油泵滤网后，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p136:e2.  
+- **root_cause**: 故障点：燃油滤网堵塞（加入劣质汽油所致），发动机紧急制动时容易加油不畅，从而导致熄火。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p136:e2.  
+- **has_note**: 维修小结：该车加油时加入了劣质汽油，使燃油滤网堵塞；紧急制动时容易供油不畅，引起发动机熄火。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p136:e2.  
+- **has_symptom**: 2009年款广州本田奥德赛2.4L轿车，装备K24Z2发动机，行驶8.7万km；急加速时发动机容易熄火，即使偶尔不熄火也加速不良；怠速时一开空调发动机就熄火，热车较长时间后怠速仍明显偏低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p136:e3.  
+- **has_step**: 第1步：用自诊断系统读取故障码，没有任何显示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p136:e3.  
+- **has_step**: 第2步：根据故障现象初步判断为喷油器积炭堵塞，清洗后故障依旧存在。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p136:e3.  
+- **has_step**: 第3步：拆下节气门体清洗并重新匹配后，故障有所好转，但冷车开空调时发动机仍然马上熄火。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p136:e3.  
+- **has_step**: 第4步：检查空调系统，包括制冷剂压力及电磁离合器，均无故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p136:e3.  
+- **has_step**: 第5步：拆下发动机盖罩仔细检查，发现进、排气门间隙只有0.15mm；按标准参数（进气门0.21~0.25mm、排气门0.25~0.29mm）重新调整气门后，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p136:e3.  
+- **has_value**: 本案例实测进、排气门间隙均只有0.15mm，小于标准值。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p136:e3.  
+- **has_value**: 书中给出的气门间隙标准参数：进气门0.21~0.25mm，排气门0.25~0.29mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p136:e3.  
+- **root_cause**: 故障点：气门间隙过小（实测0.15mm），使发动机充气效率变低、功率变小，导致发动机容易熄火。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p136:e3.  
+- **has_note**: 维修小结：气门间隙过小使发动机充气效率下降、功率输出变小，因此发动机容易熄火。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p136:e3.  
+- **has_symptom**: 2009年款广州本田奥德赛（K24Z2发动机）轿车，行驶8.2万km，平时经常跑高速；在途中突然熄火，熄火后再也无法起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p136:e4.  
+- **has_step**: 第1步：先查发动机点火系统，电压一切正常，没有损坏迹象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p136:e4.  
+- **has_step**: 第2步：检查燃油系统，油泵工作正常、压力也正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p136:e4.  
+- **has_step**: 第3步：测得气缸压力850kPa，而书中给出的标准为1180kPa以上，压力明显偏低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p136:e4.  
+- **has_value**: 本案例实测气缸压力为850kPa，明显偏低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p136:e4.  
+- **has_value**: 书中给出的气缸压力标准为1180kPa以上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p136:e4.  
+- **has_step**: 第4步：拆下发动机正时链条检查，发现链条已经跳齿（原文作「调齿」）；进一步拆下气缸盖检查，发现气门全部有不同程度的损坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p136:e4.  
+- **has_fix**: 排除方法（第5步）：更换全部进、排气门，并重新调整点火正时和气门间隙后，发动机工作正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p136:e4.  
+- **root_cause**: 故障点：正时链条跳齿（原文作「调齿」）导致点火正时不对，并连带气门全部不同程度损坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p136:e4.  
+- **root_cause**: 故障点：气门全部有不同程度损坏，气缸压力仅850kPa，导致熄火后无法再起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p136:e4.  
+- **has_note**: 维修小结：该车熄火后车主一直设法起动发动机，最终造成气门损坏；车辆无法起动时应先查明原因再起动，不能一直强行起动，否则会引起不良后果。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p136:e4, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p137:e1.  
+- **has_symptom**: 2008年款广州本田奥德赛（K24A6发动机）轿车，行驶4.5万km后，发动机出现发抖并伴随加速不良的故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p137:e3.  
+- **has_step**: 第1步：用HDS读取发动机故障码，无任何故障码显示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p137:e3.  
+- **has_step**: 第2步：拆下进气软管检查，发现节气门体内部严重积炭。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p137:e3.  
+- **has_step**: 第3步：拆下火花塞，发现其中两个气缸的火花塞附有胶状物质，书中说明这是汽油品质不好引起的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p137:e3.  
+- **has_step**: 第4步：询问车主得知，该车一直在同一加油站加油，最近一次改在其他加油站加油之后才出现上述故障，据此断定是汽油品质不好引起的发动机故障，建议车主清洗油路和电路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p137:e3.  
+- **has_step**: 第5-6步：拆下节气门体和喷油器；用化油器清洗剂清洗节气门体，喷油器放到超声波清洗机上清洗；清洗完装复后，再用免拆清洗机清洗油路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p137:e3.  
+- **has_fix**: 排除方法（第7步）：用HDS匹配发动机怠速后起动车辆，怠速稳定且加速正常，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p137:e3.  
+- **root_cause**: 故障点：汽油品质不良（换加油站加油后出现故障），燃烧不完全造成节气门体积炭与火花塞附着胶状物，导致发动机发抖、加速不良。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p137:e3.  
+- **has_note**: 维修小结：建议车主使用品质良好的汽油；电控发动机对汽油质量要求较高，质量不过关的燃油会造成燃烧不完全、引起积炭，最终导致发动机工作不正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p137:e3.  
+- **has_symptom**: 2009年款广州本田奥德赛2.4L轿车，行驶7.8万km后，加速时发动机出现发抖现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p137:e4.  
+- **has_step**: 第1步：先检查燃油压力，打开点火开关时燃油压力指示为350kPa，在正常压力范围内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p137:e4.  
+- **has_value**: 本案例打开点火开关时燃油压力指示350kPa，书中判定在正常范围内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p137:e4.  
+- **has_step**: 第2步：起动发动机，用点火正时灯检查点火正时，未发现任何可疑情况。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p137:e4.  
+- **has_step**: 第3步：拆下爆燃传感器做功能测试，发现该传感器反应不灵敏；重新更换后试车，故障依旧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p137:e4.  
+- **has_step**: 第4步：拆下点火线圈，发现内部有较多白色氧化物；清理干净后试车，加速状况明显好转；书中据此认定故障源于点火线圈工作性能不稳定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p137:e4.  
+- **has_fix**: 排除方法（第5步）：拆检火花塞发现间隙过小；更换4个点火线圈和4个火花塞后试车，发动机动力性明显增强，故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p137:e4.  
+- **root_cause**: 故障点：点火线圈工作性能不稳定（内部有较多白色氧化物），并伴火花塞间隙过小，导致加速时发动机发抖。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p137:e4.  
+- **has_symptom**: 2009年款广州本田奥德赛（K24Z2发动机）轿车，行驶里程约9万km；最近行驶中发动机冷却液温度过高甚至开锅；因驾驶人疏忽，在高温情况下仍继续行驶，最终车辆熄火且无法继续行驶。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p137:e6.  
+- **has_step**: 第1步：检查发现发动机后部暖风水管破裂，大量冷却液流失，引起冷却液温度过高；同时又发现散热器上水管有老化漏水现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p138:e1.  
+- **has_step**: 第2步：更换水管时，在拔下水管的同时发现冷却液里流出淡黄色油水混合物。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p138:e1.  
+- **has_step**: 第3步：拆下气缸盖，对冷却系水管、缸体与缸盖的水套以及暖风散热器内的油水混合物进行清理；更换破裂的2根水管，并把其余老化的暖风水管一并更换；装好气缸垫和气缸盖后将发动机装复。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p138:e1.  
+- **has_step**: 第4步：起动发动机运转良好；经路试冷却液温度正常，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p138:e1.  
+- **has_step**: 第5步：行驶500多km后，发动机冷却液温度再次过高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p138:e1.  
+- **has_step**: 第6步：用HDS读取发动机冷却液温度在98~100℃，温度确实偏高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p138:e1.  
+- **has_value**: 本案例HDS读取的冷却液温度为98~100℃，书中判定确实偏高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p138:e1.  
+- **has_step**: 第7步：查找该车冷却风扇控制线路图，对风扇控制线路进行检测，结果正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p138:e1.  
+- **has_step**: 第8步：风扇高低速运转正常，可排除因风扇控制系统电路导致冷却液温度过高的可能。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p138:e1.  
+- **has_step**: 第9步：加足散热器冷却液，接上HDS故障诊断仪进行爬坡路试。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p138:e1.  
+- **has_step**: 第10步：爬坡过程中HDS监测的冷却液温度基本在正常范围内，风扇高低速运转信号显示明确；爬到坡顶打开发动机舱盖后，发现快怠速热敏阀座有慢性渗水迹象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p138:e1.  
+- **has_step**: 第11步：认真检查后确定快怠速热敏阀及相关小水管出现泄漏；拆下该阀及水管时发现冷却液里仍有油水混合物，说明散热器本身过脏、冷却性能下降。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p138:e1.  
+- **has_fix**: 排除方法（第12步）：向散热器加注清洗液清洗几次后，重新安装快怠速热敏阀及相关小水管，再加注防冻液并排净冷却系中的空气；路试冷却液温度恢复正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p138:e1.  
+- **root_cause**: 故障点之一：发动机后部暖风水管破裂（另有散热器上水管老化漏水），大量冷却液流失，是首次冷却液温度过高的原因。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p138:e1.  
+- **root_cause**: 故障点之二：快怠速热敏阀及相关小水管泄漏（阀座慢性渗水），是修复后行驶500多km温度再次过高的原因。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p138:e1.  
+- **root_cause**: 故障点之三：散热器本身过脏、冷却性能下降（冷却液中持续出现油水混合物）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p138:e1.  
+- **has_symptom**: 2008年款广州本田奥德赛（K24A6发动机）轿车；客户来店反映汽油加满后，燃油表指针只能指示到中间位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p138:e2.  
+- **has_step**: 第1步：经仪表自诊断等检查，发现汽油表浮子的滑片电阻触点处有明显锈渍；人工把燃油表发送装置抬到顶（要持续1min左右指针才会到位），油表指针仍不能指到顶——滑片电阻出现异常接触电阻，使总电阻增大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p138:e2.  
+- **has_step**: 第2步：更换新的浮子滑片电阻后，燃油表能正常指示到油表的4/5位置，遂交车；客户使用三天后反映汽油用掉半箱时油表指针突然到底、燃油指示灯点亮；书中分析指针突然到底很可能是燃油表传感器电路突然断路；因发送装置是前几天刚换的，先检查发送装置和仪表线路，结果完好无断路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p138:e2.  
+- **has_step**: 第3步：最后仔细检查发现，滑片电阻处附着有不明黑色物质，因此检测电阻时显示无穷大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p138:e2.  
+- **has_fix**: 排除方法（第4步）：更换汽油发送装置后，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p138:e2.  
+- **root_cause**: 故障点：燃油表浮子滑片电阻触点先有锈渍、后又有不明黑色物质附着，接触电阻异常（甚至无穷大），导致燃油表指示失准。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p138:e2.  
+- **has_note**: 维修小结：更换新零件后一定要进行全面测试，以免造成返修、引起客户不满。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p138:e2.  
+- **has_symptom**: 2008年款广州本田奥德赛2.4L轿车，配置K24A6发动机，行驶3.8万km后发动机出现过热现象，之后伴随加速无力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p139:e1.  
+- **has_step**: 第1步：检查冷却系统管路没有泄漏，冷却液液位也在规定的上下限之间。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p139:e1.  
+- **has_step**: 第2步：用HDS读取发动机故障码，显示一切正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p139:e1.  
+- **has_step**: 第3步：发动机过热时冷却风扇并未处于高速状态，说明风扇控制系统或冷却系统已发生故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p139:e1.  
+- **has_step**: 第4步：用HDS读取冷却液温度传感器1，温度高于96.5℃，而温度传感器2为85℃，两个传感器读数相差较大，判定为冷却循环系统故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p139:e1.  
+- **has_value**: 本案例HDS读取：冷却液温度传感器1高于96.5℃，温度传感器2为85℃，两读数相差较大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p139:e1.  
+- **has_step**: 第5步：拧松水泵带轮装配螺栓并拆下水泵带轮，逆时针转动水泵时发现转动不灵活，说明水泵内部有故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p139:e1.  
+- **has_step**: 第6步：排出发动机冷却液后拆下水泵，发现内部已出现锈蚀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p139:e1.  
+- **has_step**: 第7步：更换水泵的同时将节温器一并更换，然后添加本田专用防冻液并进行排空操作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p139:e1.  
+- **has_step**: 第8步：起动发动机待达到正常温度后读取两传感器数据流，相差为2℃，说明冷却液循环正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p139:e1.  
+- **has_value**: 修复后正常温度下两温度传感器数据流相差2℃，书中据此判定冷却液循环正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p139:e1.  
+- **has_step**: 第9步：当温度达到105℃时，冷却风扇高速运转，过热故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p139:e1.  
+- **has_value**: 本案例修复后冷却风扇高速运转对应的温度为105℃。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p139:e1.  
+- **root_cause**: 故障点：水泵内部锈蚀、转动不灵活，冷却液循环不良，导致发动机过热并加速无力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p139:e1.  
+- **has_note**: 维修小结：更换或添加冷却液时一定要使用本田专用冷却液，防止冷却系统内出现过早损坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p139:e1.  
+- **has_symptom**: 2008年款广州本田奥德赛轿车，发动机故障灯常亮；用专用故障诊断仪清掉故障码后，故障灯又会点亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p139:e2.  
+- **has_step**: 第1步：HDS读取故障码为P2118（节气门作动器性能故障）；此时发动机最高转速3000r/min；故障码能清掉，但起动发动机到1500r/min时故障灯又亮起。书中分析可能原因有：传感器本身故障、线路故障（包括短路及断路）、发动机电脑故障；但依次检查及更换这些部件后故障依然如故。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p139:e2.  
+- **has_value**: 本案例故障时发动机最高转速为3000r/min；起动发动机到1500r/min时故障灯再次点亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p139:e2.  
+- **has_finding**: 本案例HDS读取的故障码为P2118，书中释义为节气门作动器性能故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p139:e2.  
+- **has_step**: 第2步：仔细检查发现，只要车上用电设备一工作故障灯就会亮起，因此怀疑发电机故障；拔下发电机插头再试车，故障果然不再出现。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p139:e2.  
+- **has_fix**: 排除方法（第3步）：重新插上插头后用万用表检查发电量正常，但故障指示灯又点亮，判断发电机内部可能出现短路；更换发电机后故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p139:e2.  
+- **root_cause**: 故障点：发电机内部短路——用电设备一工作故障灯即点亮，拔下发电机插头故障消失，换发电机后彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p139:e2.  
+- **has_symptom**: 2007年款广州本田奥德赛轿车，行驶9.8万km；添加汽油行驶一段路程后，发动机故障灯亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p139:e3.  
+- **has_step**: 第1步：用HDS读取故障码为P0141，书中释义为后氧传感器加热器S2加热器故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p139:e3.  
+- **has_finding**: 本案例HDS读取的故障码为P0141，书中释义为后氧传感器加热器S2加热器故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p139:e3.  
+- **has_step**: 第2步：用HDS读数据流，发现后氧传感器加热器关闭、信号电压为1.43V；检查后氧传感器加热器电路，未发现异常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p139:e3.  
+- **has_value**: 本案例数据流中后氧传感器加热器关闭时的信号电压为1.43V。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p139:e3.  
 - **lists_dtc**: 表 1-2 中故障码 P0301 对应的检测项目是「检测到1号气缸缺火」，MIL 状态为点亮。  
   Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
 - **lists_dtc**: 表 1-2 中故障码 P0302 对应的检测项目是「检测到2号气缸缺火」，MIL 状态为点亮。  

@@ -1,0 +1,518 @@
+{
+ "book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+ "chapter_id": "c04q10up",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2401",
+   "label": "第四篇问 10：捷达熄火后近光灯仍点亮的偶发故障",
+   "kind": "Question",
+   "applicability": "2008 款捷达 CIF"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2402",
+   "label": "前照灯变光继电器 J12",
+   "kind": "Component",
+   "applicability": "2008 款捷达 CIF"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2403",
+   "label": "第四篇问 11：长安羚羊轿车发动机故障灯常亮",
+   "kind": "Question",
+   "applicability": "长安新羚羊"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2404",
+   "label": "第四篇问 12：金龙客车空调发电机故障",
+   "kind": "Question",
+   "applicability": "厦门金龙 XMQ6116CB"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2405",
+   "label": "金龙客车空调供电：主发电机 北京佩特莱 8SC3238VC（28V/150A，有蓄电池型）+ 副发电机 北京佩特莱 8LA3099VC（28V/110A，无蓄电池型）",
+   "kind": "System",
+   "applicability": "厦门金龙 XMQ6116CB"
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q10up:0001",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2401",
+   "predicate": "has_symptom",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2401",
+   "value": "BJG 发动机；13000km",
+   "statement": "现象：一辆 2008 款一汽大众捷达 CIF（装 BJG 发动机，已行驶 13000km），熄火后偶发前照灯近光灯仍然点亮。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p152:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008 款捷达 CIF"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q10up:0002",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2401",
+   "predicate": "has_note",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2402",
+   "value": null,
+   "statement": "背景：2008 款以后捷达为解决组合变光开关触点承流有限、变光时大电流产生电弧与过热的问题，加装了变光继电器，使触点耐流满足负载额定电流；但继电器电气参数不符合要求时，仍会产生变光开关线路故障。J12 各端子括号内为零件引脚编号、括号外为电路图编号（图 4-17）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p152:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008 款捷达 CIF"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q10up:0003",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2402",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "T9/9 基准 0V；T9/2-T9/4 接通",
+   "statement": "检测：J12 的 T9/9 引脚经 K 标注线连到组合开关近光档、由此引入控制电压；T9/2 接近光灯；组合开关置于近光档时，近光灯经 T9/4 从 30+ 电源得到供电而点亮。拆下 J12 后近光灯熄灭，以 T9/9 为基准测电压为 0——可见近光灯常亮并非变光开关没有切断供电，故障点可锁定在 J12；再测 J12 的近光灯控制引脚 T9/2 与 T9/4，呈接通状态。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p153:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008 款捷达 CIF"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q10up:0004",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2402",
+   "predicate": "root_cause",
+   "object_id": null,
+   "value": "拆解继电器发现近光灯控制执行端子触点处于常接通状态；轻拔触点回位弹簧即断开。触点表面无粘连与发黑，因触点材质不良或受负载/温度影响受热粘着的可能性较小，初步分析是 J12 的触点回位弹簧品质达不到使用寿命要求，造成 J12 偶发性触点不回位。",
+   "statement": "拆解继电器发现近光灯控制执行端子触点处于常接通状态；轻拔触点回位弹簧即断开。触点表面无粘连与发黑，因触点材质不良或受负载/温度影响受热粘着的可能性较小，初步分析是 J12 的触点回位弹簧品质达不到使用寿命要求，造成 J12 偶发性触点不回位。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p153:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008 款捷达 CIF"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q10up:0005",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2401",
+   "predicate": "has_fix",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2402",
+   "value": "零件号 1GD 919 313",
+   "statement": "更换零件号为 1GD 919 313 的前照灯变光继电器 J12，故障彻底排除。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p153:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008 款捷达 CIF"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q10up:0006",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2401",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 4-17 变光继电器 J12 连接电路图（图面未目检）。",
+   "statement": "图 4-17 变光继电器 J12 连接电路图（图面未目检）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p152:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008 款捷达 CIF"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q10up:0007",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2403",
+   "predicate": "has_symptom",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2403",
+   "value": "2012 年；约 5600km",
+   "statement": "现象：一辆 2012 年出厂的长安新羚羊手动变速器轿车（累计行驶约 5600km），发动机故障指示灯常亮。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p153:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安新羚羊"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q10up:0008",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2403",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "信号电压恒 6.47V",
+   "statement": "诊断：接检测仪调出两个故障码——P0030（氧传感器控制线路开路）、P0134（上游氧传感器信号线路故障）（图 4-18）；读数据流发现 1 号氧传感器信号电压一直停在 6.47V 无变化（图 4-19），数据异常。结合故障码认为是氧传感器加热线路及信号线路故障所致。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p153:e2",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p154:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安新羚羊"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q10up:0009",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2403",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "加热器 14.3Ω；电源线仅 6.19V（应 ≥10V）",
+   "statement": "线路排查：断开蓄电池负极后测氧传感器加热器电阻 14.3Ω（正常）；1 号（上游）氧传感器加热器回路导线无断路、无对搭铁短路。接回负极、接通点火开关，测发动机线束上氧传感器线束插接器红色导线（加热器电源线）电压为 6.19V——异常，正常接通点火开关后该电压应不低于 10V。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p154:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安新羚羊"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q10up:0010",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2403",
+   "predicate": "root_cause",
+   "object_id": null,
+   "value": "端子3-红色线断路（5A 熔丝插接器）",
+   "statement": "继续检查：在仪表台下方发现红色线束插接器，剖开发动机线束外皮又发现一个 5A 熔丝插接器（图 4-20）。实测：红色插接器端子 1 与主继电器红黑导线导通（图 4-21）；其端子 3 与 5A 熔丝插接器红黑导线导通；而端子 3 与熔丝插接器上的红色线断路——即 5A 熔丝连接不良；熔丝插接器至氧传感器间的红色导线本身导通。判定氧传感器加热器电源电路断路。因另有 P0134，又测信号线路：拆下 ECM 导线侧插接器，测 1 号氧传感器与 ECM 插接器间的橙色和绿蓝色导线，无断路、无对搭铁短路、与加热线路也无短路——信号线路无异常。后查资料得知氧传感器加热器控制线路电源故障会导致氧传感器信号电压不正常。故障就是 5A 熔丝插接器断路所致。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p154:e1",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p155:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安新羚羊"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q10up:0011",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2403",
+   "predicate": "has_fix",
+   "object_id": null,
+   "value": "怠速约 10min 验证",
+   "statement": "排除：修复 5A 熔丝插接器上的断路点，清码后起动发动机保持怠速约 10min，故障灯不再点亮；调取故障码显示系统正常、无码储存，故障完全排除。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p156:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安新羚羊"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q10up:0012",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2403",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 4-18 故障车内的故障码储存；图 4-19 故障车 1 号氧传感器的信号电压；图 4-20 发动机线束中的 5A 熔丝插接器；图 4-21 1 号（上游）氧传感器控制电路（图面均未目检）。",
+   "statement": "图 4-18 故障车内的故障码储存；图 4-19 故障车 1 号氧传感器的信号电压；图 4-20 发动机线束中的 5A 熔丝插接器；图 4-21 1 号（上游）氧传感器控制电路（图面均未目检）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p153:e2",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p154:e1",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p155:e1",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p156:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安新羚羊"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q10up:0013",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2404",
+   "predicate": "has_symptom",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2404",
+   "value": "20 万km",
+   "statement": "现象：一辆厦门金龙 XMQ6116CB 客车（已行驶 20 万km），接通空调开关不到 1min 就停止制冷，控制面板制冷工作指示灯熄灭、故障指示灯不亮，只有弱内循环风，空调压缩机离合器发出咔咔打滑声、接合盘不接合。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p156:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 厦门金龙 XMQ6116CB"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q10up:0014",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2404",
+   "predicate": "has_step",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2405",
+   "value": "主 28V/150A；副 28V/110A",
+   "statement": "电源结构：整车由主、副两台发电机供电——两台发电机的型号规格登记在本问的发电机实体标签上；主发电机带蓄电池、负责用电设备和蓄电池，副发电机不接蓄电池、专为空调系统供电。整车电源对空调系统只起控制作用，空调的大部分用电设备靠发电机供电，所以排查重点在供电系统，怀疑电源欠电压。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p156:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 厦门金龙 XMQ6116CB"
+   ],
+   "counterexamples": "",
+   "unknowns": "发电机型号串（北京佩特莱 8SC3238VC / 8LA3099VC）逾 25 字，按版权红线改登在实体标签，claim 正文不复抄"
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q10up:0015",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2404",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "仪表板 27V；副发电机输出 20V",
+   "statement": "测量：打开空调时仪表板电压 27V 正常——排除主发电机故障；测副发电机输出端电压为 20V，发电量明显不足。按工作原理图（图 4-22，图注 1-12：蓄电池、整车电源总开关、起动电源总开关、起动保护继电器、起动机、有/无蓄电池发电机、仪表电源继电器、电压表、空调控制开关、空调控制继电器、滤波电容），无蓄电池发电机要在开空调时由控制机构对 IGN 接线柱提供励磁电流才输出电流。打开空调怠速测 IGN 接线柱电压（本页截断，续于 pdf 158）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p157:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 厦门金龙 XMQ6116CB"
+   ],
+   "counterexamples": "",
+   "unknowns": "IGN 电压测量结果在 pdf 157 末截断，续于 pdf 158"
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q10up:0016",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2404",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 4-22 主、副发电机工作原理图（图注 1-12）（图面未目检）。",
+   "statement": "图 4-22 主、副发电机工作原理图（图注 1-12）（图面未目检）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p157:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 厦门金龙 XMQ6116CB"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0691",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2401",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2401",
+   "predicate": "has_symptom",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q10up:0001"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0692",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2401",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2402",
+   "predicate": "has_note",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q10up:0002"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0693",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2401",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2402",
+   "predicate": "has_fix",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q10up:0005"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0694",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2403",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2403",
+   "predicate": "has_symptom",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q10up:0007"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0695",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2404",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2404",
+   "predicate": "has_symptom",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q10up:0013"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0696",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2404",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2405",
+   "predicate": "has_step",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q10up:0014"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p152:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 152,
+   "printed_page_label": "142",
+   "section_id": "c04q10up",
+   "asset_id": "",
+   "locator": "MD page:152 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 10 现象（BJG、13000km）与变光继电器背景、J12 端子编号约定（跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p152:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 152,
+   "printed_page_label": "142",
+   "section_id": "c04q10up",
+   "asset_id": "",
+   "locator": "MD page:152 (text layer; page image not opened) 图4-17（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图4-17 变光继电器J12 连接电路图",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p153:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 153,
+   "printed_page_label": "143",
+   "section_id": "c04q10up",
+   "asset_id": "",
+   "locator": "MD page:153 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：J12 检测（T9/9 基准 0V、T9/2-T9/4 接通）、拆解分析与更换（1GD 919 313）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p153:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 153,
+   "printed_page_label": "143",
+   "section_id": "c04q10up",
+   "asset_id": "",
+   "locator": "MD page:153 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 11 现象（2012 新羚羊、5600km）与故障码/数据流（跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p154:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 154,
+   "printed_page_label": "144",
+   "section_id": "c04q10up",
+   "asset_id": "",
+   "locator": "MD page:154 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：加热器 14.3Ω、电源线 6.19V 异常、红色插接器与 5A 熔丝插接器发现（跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p155:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 155,
+   "printed_page_label": "145",
+   "section_id": "c04q10up",
+   "asset_id": "",
+   "locator": "MD page:155 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：端子导通测量、5A 熔丝断路判定、信号线路排除与机理确认；图4-20/4-21 图题",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p156:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 156,
+   "printed_page_label": "146",
+   "section_id": "c04q10up",
+   "asset_id": "",
+   "locator": "MD page:156 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：修复 5A 熔丝断路点与怠速 10min 验证",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p156:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 156,
+   "printed_page_label": "146",
+   "section_id": "c04q10up",
+   "asset_id": "",
+   "locator": "MD page:156 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 12 现象（XMQ6116CB、20万km）与主/副发电机结构",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p157:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 157,
+   "printed_page_label": "147",
+   "section_id": "c04q10up",
+   "asset_id": "",
+   "locator": "MD page:157 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：仪表板 27V/副发电机 20V、IGN 励磁逻辑（截断跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p157:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 157,
+   "printed_page_label": "147",
+   "section_id": "c04q10up",
+   "asset_id": "",
+   "locator": "MD page:157 (text layer; page image not opened) 图4-22（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图4-22 主、副发电机工作原理图（图注 1-12）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  }
+ ],
+ "open_questions": [
+  "本章六页均只读 MD 文字层、未开页图：图4-17~4-22 只按图题登记，图中细节未抽取",
+  "问 12 的 IGN 接线柱电压测量结果在 pdf 157 末截断，续于 pdf 158"
+ ]
+}

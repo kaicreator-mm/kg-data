@@ -1,0 +1,504 @@
+{
+ "book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+ "chapter_id": "c04q15up",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2601",
+   "label": "第四篇问 15：捷达废气排放灯报警（续）",
+   "kind": "Question",
+   "applicability": "2009 款捷达伙伴"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2602",
+   "label": "第四篇问 16：比亚迪 F6 刮水系统无间歇档故障",
+   "kind": "Question",
+   "applicability": "比亚迪 F6 1.8L MT 豪华型"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2603",
+   "label": "第四篇问 17：捷达 ABS 灯行驶中突然亮起又自动熄灭",
+   "kind": "Question",
+   "applicability": "捷达两气门"
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q15up:0001",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2601",
+   "predicate": "root_cause",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2601",
+   "value": "截止态输出 2.5V（标准 5V）",
+   "statement": "划界结论：线路断开后截止状态的信号电压直接反映发动机控制单元 T80/80 脚的输出电压——标准应为 5V，实际只有 2.5V，可见故障在发动机控制单元内部。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p164:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2009 款捷达伙伴"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q15up:0002",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2601",
+   "predicate": "has_fix",
+   "object_id": null,
+   "value": "换 ECU 后周期方波正常",
+   "statement": "排除：更换发动机控制单元后再测同一信号（图 4-28），波形为正常的周期性方波脉冲，故障排除。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p164:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2009 款捷达伙伴"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q15up:0003",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2601",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 4-26 控制电路图；图 4-27 凸轮轴位置传感器信号异常波形；图 4-28 凸轮轴位置传感器信号正常波形（图面均未目检）。",
+   "statement": "图 4-26 控制电路图；图 4-27 凸轮轴位置传感器信号异常波形；图 4-28 凸轮轴位置传感器信号正常波形（图面均未目检）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p164:e2",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p165:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2009 款捷达伙伴"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q15up:0004",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2602",
+   "predicate": "has_symptom",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2602",
+   "value": "1.8L MT 豪华型；约 6000km",
+   "statement": "现象：一辆 2009 年产的比亚迪 1.8L MT 豪华型 F6（行驶约 6000km），刮水系统无间歇档，其他档位工作正常。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p165:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 比亚迪 F6"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q15up:0005",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2602",
+   "predicate": "has_note",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2602",
+   "value": null,
+   "statement": "电路特点：该车刮水系统采用 CAN 通信技术，控制方式与普通刮水电路不同。刮水组合开关（图 4-30）共 5 个档位——高速 HI、低速 LO、间歇 INT、关闭 OFF、点动 MIST；未用时停在 OFF，只有点火开关接通时刮水器才能有效使用。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p165:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 比亚迪 F6"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q15up:0006",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2602",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "间歇档电路（1）：OFF 向上拨 1 个位置到 INT——组合开关内 CPU 收到该档位信息（搭铁信号）后，经 X224 插接件 1#、2# 针脚穿过仪表板下熔丝/继电器盒中的多路集成控制模块，用 CAN 通信把档位信号送到继电器控制模块 RCM（位于前舱配电盒内，图 4-31）。",
+   "statement": "间歇档电路（1）：OFF 向上拨 1 个位置到 INT——组合开关内 CPU 收到该档位信息（搭铁信号）后，经 X224 插接件 1#、2# 针脚穿过仪表板下熔丝/继电器盒中的多路集成控制模块，用 CAN 通信把档位信号送到继电器控制模块 RCM（位于前舱配电盒内，图 4-31）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p165:e2",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p167:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 比亚迪 F6"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q15up:0007",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2602",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "RCM-9→KM2",
+   "statement": "间歇档电路（2）：RCM 收到信号后经内部电路处理，通过 RCM-9 端子控制 KM2 继电器线圈接地，KM2 常开触点闭合，经 KM1 常闭触点使刮水器高速转动；同时 RCM 按设定程序控制 RCMJ 端子的搭铁时间，实现固定间隔刮水，并给出信号使复位器工作。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p167:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 比亚迪 F6"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q15up:0008",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2602",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "RCM-8→KM2+KM1→X106-2",
+   "statement": "低速档电路（2）：OFF 向上拨 2 个位置到 LO——CPU 经 CAN 传给 RCM，RCM 经 RCM-8 端子控制 KM2 线圈接地使 KM2 常开触点闭合，同时经 RCM-8 端子控制 KM1 线圈接地使 KM1 常开触点闭合，刮水电动机 X106-2 端子通电、低速转动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p167:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 比亚迪 F6"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q15up:0009",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2602",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "RCM-9→KM2→KM1 常闭→X106-1#",
+   "statement": "高速档电路（3）：OFF 向上拨 3 个位置到 HI——CPU 经 CAN 传给 RCM，RCM 经 RCM-9 端子控制 KM2 线圈接地、KM2 常开触点闭合，并经 KM1 常闭触点使刮水电动机 X106-1# 端子通电、高速转动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p167:e3",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p168:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 比亚迪 F6"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q15up:0010",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2602",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "点动档（4）：OFF 向下拨到 MIST——手不松开开关则刮水器一直工作，松手后开关自动回 OFF、刮水器停止。",
+   "statement": "点动档（4）：OFF 向下拨到 MIST——手不松开开关则刮水器一直工作，松手后开关自动回 OFF、刮水器停止。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p168:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 比亚迪 F6"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q15up:0011",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2602",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "RCM-14→KM3",
+   "statement": "洗涤（5）：开关手柄拉向转向盘并保持——清洗液从风窗前喷嘴喷出、刮水器同时动作；放开后立即停止喷水但刮水器仍动作数下。洗涤信号 ON 时 CPU 经 CAN 传给 RCM，RCM 经 RCM-14 端子控制 KM3 线圈接地、KM3 常开触点闭合、洗涤器电动机转动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p168:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 比亚迪 F6"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q15up:0012",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2602",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "诊断思路（6）：间歇档工作依赖电源与接地正常、组合开关发出档位信号、CAN 总线传输至 RCM、RCM 处理后控制内部刮水器开关继电器 KM2 触点吸合。只是间歇档失效而其他档正常，可确定电源（含熔丝）与搭铁正常——检修重点在信号输出（组合开关）、信号处理（RCM）及相关线路。",
+   "statement": "诊断思路（6）：间歇档工作依赖电源与接地正常、组合开关发出档位信号、CAN 总线传输至 RCM、RCM 处理后控制内部刮水器开关继电器 KM2 触点吸合。只是间歇档失效而其他档正常，可确定电源（含熔丝）与搭铁正常——检修重点在信号输出（组合开关）、信号处理（RCM）及相关线路。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p168:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 比亚迪 F6"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q15up:0013",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2602",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "X224 8PIN；线路/CAN 正常",
+   "statement": "组合开关检查（7）：断开点火开关拔下 8PIN 插接件 X224（图 4-32），端子无弯曲、松脱或腐蚀；测组合开关 1# 端子与前舱配电盒 I 接口 10PIN 插接件端子间电阻，确定线路与 CAN 传输（组合开关至前舱配电盒）正常。换新组合开关试验故障依旧。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p168:e1",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p169:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 比亚迪 F6"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q15up:0014",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2602",
+   "predicate": "has_fix",
+   "object_id": null,
+   "value": "换前舱配电盒总成（RCM 一体）",
+   "statement": "排除（3）：组合开关信号输出完整仍无间歇档，判断继电器控制模块 RCM 内部电路故障、不能正确给出指令。因 RCM 与前舱配电盒总成为整体式、不能单独更换，更换前舱配电盒总成后故障排除；把旧组合开关装回，刮水系统工作正常。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p169:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 比亚迪 F6"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q15up:0015",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2602",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 4-29 刮水系统电路图；图 4-30 刮水器组合开关；图 4-31 继电器控制模块 RCM；图 4-32 刮水器组合开关 8PIN 插接件（图面均未目检）。",
+   "statement": "图 4-29 刮水系统电路图；图 4-30 刮水器组合开关；图 4-31 继电器控制模块 RCM；图 4-32 刮水器组合开关 8PIN 插接件（图面均未目检）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p166:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 比亚迪 F6"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q15up:0016",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2603",
+   "predicate": "has_symptom",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2603",
+   "value": null,
+   "statement": "现象：捷达两气门发动机车型，ABS 灯有时在行驶途中突然亮起、有时又自动熄灭，毫无规律（后续诊断在 pdf 170 起）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p169:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 捷达两气门"
+   ],
+   "counterexamples": "",
+   "unknowns": "本问诊断步骤在 pdf 169 末刚开始，续于 pdf 170"
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0700",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2601",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2601",
+   "predicate": "root_cause",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q15up:0001"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0701",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2602",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2602",
+   "predicate": "has_symptom",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q15up:0004"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0702",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2602",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2602",
+   "predicate": "has_note",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q15up:0005"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0703",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2603",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2603",
+   "predicate": "has_symptom",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q15up:0016"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p164:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 164,
+   "printed_page_label": "154",
+   "section_id": "c04q15up",
+   "asset_id": "",
+   "locator": "MD page:164 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：截止态 2.5V 对标准 5V 判 ECU 内部故障、更换 ECU 后波形正常（图4-26/4-27 图题）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p164:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 164,
+   "printed_page_label": "154",
+   "section_id": "c04q15up",
+   "asset_id": "",
+   "locator": "MD page:164 (text layer; page image not opened) 图4-26、4-27（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图4-26 控制电路图；图4-27 信号异常波形",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p165:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 165,
+   "printed_page_label": "155",
+   "section_id": "c04q15up",
+   "asset_id": "",
+   "locator": "MD page:165 (text layer; page image not opened) 图4-28（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图4-28 信号正常波形",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p165:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 165,
+   "printed_page_label": "155",
+   "section_id": "c04q15up",
+   "asset_id": "",
+   "locator": "MD page:165 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 16 现象、CAN 电路特点与五档位、间歇档电路前半（跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p166:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 166,
+   "printed_page_label": "156",
+   "section_id": "c04q15up",
+   "asset_id": "",
+   "locator": "MD page:166 (text layer; page image not opened) 图4-29、4-30（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图4-29 刮水系统电路图；图4-30 刮水器组合开关",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p167:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 167,
+   "printed_page_label": "157",
+   "section_id": "c04q15up",
+   "asset_id": "",
+   "locator": "MD page:167 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：间歇档后半（RCM-9→KM2、RCMJ 间隔）、低速档、高速档开头（跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p167:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 167,
+   "printed_page_label": "157",
+   "section_id": "c04q15up",
+   "asset_id": "",
+   "locator": "MD page:167 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：低速档电路（RCM-8、X106-2）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p167:e3",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 167,
+   "printed_page_label": "157",
+   "section_id": "c04q15up",
+   "asset_id": "",
+   "locator": "MD page:167 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：高速档电路开头（跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p168:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 168,
+   "printed_page_label": "158",
+   "section_id": "c04q15up",
+   "asset_id": "",
+   "locator": "MD page:168 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：高速档收尾、点动档、洗涤（RCM-14→KM3）、诊断思路与组合开关检查（跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p169:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 169,
+   "printed_page_label": "159",
+   "section_id": "c04q15up",
+   "asset_id": "",
+   "locator": "MD page:169 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：组合开关收尾（换新无效）、RCM 与前舱配电盒一体更换排除",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p169:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 169,
+   "printed_page_label": "159",
+   "section_id": "c04q15up",
+   "asset_id": "",
+   "locator": "MD page:169 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 17 捷达 ABS 灯现象开头（诊断续下页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  }
+ ],
+ "open_questions": [
+  "本章六页均只读 MD 文字层、未开页图：图4-26~4-32 只按图题登记，图中细节未抽取",
+  "问 17 诊断步骤在 pdf 169 末刚开始，续于 pdf 170",
+  "比亚迪刮水五档位与 RCM 端子映射按文字层照录，未做电路正确性推断"
+ ]
+}

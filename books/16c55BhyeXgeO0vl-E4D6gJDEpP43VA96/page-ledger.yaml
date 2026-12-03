@@ -1321,41 +1321,78 @@ pages:
   note: scanned book; fault-code tables by kimi-executor, MD 行序+语义校验 (no image input);
     37 行 PARTIAL
 - pdf_index: 92
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c04e
+  assets:
+  - asset_id: c04e-92-1
+    asset_kind: TABLE
+    asset_status: PARTIAL
+    bbox: 整页
+    note: 续表3-4 行序在 OCR 中打散，现象/灯态/原因的配对按语义重建; 制动灯列（表题含制动灯，OCR 未见对应列）
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p92:e1
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p92:e2
+  note: scanned book; 制动液表与排气 by kimi-executor (no image input); 表3-4/3-5 PARTIAL
 - pdf_index: 93
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c04e
+  assets:
+  - asset_id: c04e-93-1
+    asset_kind: TABLE
+    asset_status: PARTIAL
+    bbox: 整页
+    note: 产地列内容（OCR 缺失）; 两组 DOT 行与产地的对应关系; 第一组 DOT3 行运动粘度值（OCR 残片「1229」归属不明）; DOT5
+      行粘度单位（OCR 作「900℃以下」，单位应为 cSt）
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p93:e1
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p93:e2
+  note: scanned book; 制动液表与排气 by kimi-executor (no image input); 表3-4/3-5 PARTIAL
 - pdf_index: 94
-  page_status: PENDING
-  section_ids: []
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c04e
   assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p94:e1
+  note: scanned book; 制动液表与排气 by kimi-executor (no image input); 表3-4/3-5 PARTIAL
 - pdf_index: 95
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c04e
+  assets:
+  - asset_id: c04e-95-1
+    asset_kind: FIGURE
+    asset_status: PARTIAL
+    bbox: 整页
+    note: 曲线图形与坐标轴读数
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p95:e1
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p95:e2
+  note: scanned book; 制动液表与排气 by kimi-executor (no image input); 表3-4/3-5 PARTIAL
 - pdf_index: 96
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c04e
+  assets:
+  - asset_id: c04e-96-1
+    asset_kind: FIGURE
+    asset_status: PARTIAL
+    bbox: 整页
+    note: 放气螺钉位置图形细节
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p96:e1
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p96:e2
+  note: scanned book; 制动液表与排气 by kimi-executor (no image input); 表3-4/3-5 PARTIAL
 - pdf_index: 97
-  page_status: PENDING
-  section_ids: []
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c04e
   assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p97:e1
+  note: scanned book; 制动液表与排气 by kimi-executor (no image input); 表3-4/3-5 PARTIAL
 - pdf_index: 98
   page_status: PENDING
   section_ids: []

@@ -1153,3 +1153,96 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p91:e2.  
 - **may_indicate**: 表3-4首行：奔驰车系 ABS 警告灯灯亮、故障现象为 ABS 不起作用时，表中列出的原因有车轮速度传感器不良、电磁阀不良、电磁阀继电器不良、电动液压泵电动机继电器不良、ABS 系统电子控制器（ECU）不良共 5 项。  
   Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p91:e3.  
+- **requires**: 防抱死制动系统工作速度高，减压、保压、增压的反复动作在1 s内可达8～12次，因此与常规制动装置相比，它对制动液性能提出了更严格的要求。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p92:e2.  
+- **has_limit**: ABS系统所用制动液的沸点应在260℃以上，这样在炎热夏季或制动频率高（如下坡制动）的场合才不会发生气阻。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p92:e2.  
+- **has_value**: 日本各公司生产的DOT3制动液，其沸点在250℃以上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p92:e2.  
+- **has_value**: 日本各公司生产的DOT4制动液，其沸点为260℃以上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p92:e2.  
+- **has_recommendation**: 波许公司推荐ABS系统选用DOT4制动液；各种规格制动液的性能指标见表3-5。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p92:e2.  
+- **has_value**: 表3-5第一组（限值组）DOT3行：沸点205℃以上，吸湿沸点140℃以上，运动粘度1500以下。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p93:e1.  
+- **has_value**: 表3-5第一组（限值组）DOT4行：沸点230℃以上，吸湿沸点155℃以上，运动粘度1800以下。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p93:e1.  
+- **has_value**: 表3-5第一组（限值组）DOT5行：沸点260℃以上，吸湿沸点180℃以上，运动粘度900以下。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p93:e1.  
+- **has_value**: 表3-5第二组（实测值组）DOT3行：沸点252℃以上，吸湿沸点153℃；运动粘度值在 OCR 中只剩残片「1229」，归属无法确认。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p93:e1.  
+- **has_value**: 表3-5第二组（实测值组）DOT4行：沸点261℃，吸湿沸点169℃，运动粘度1071。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p93:e1.  
+- **has_value**: 表3-5第二组（实测值组）DOT5行：沸点283℃，吸湿沸点182℃（OCR 作「182t」，按 ℃ 重建），运动粘度732。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p93:e1.  
+- **has_note**: 表3-5说明列给出三条注释：沸点指不吸湿状态下的沸点，又称干沸点；含湿沸点指含水3.5%状态下的沸点，又称湿沸点；运动粘度指-40℃下的流动粘度，用cSt（厘斯）表示。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p93:e1.  
+- **has_note**: 表3-5表注：DOT 为美国汽车安全标准所规定，数字越大表示等级越高。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p93:e1.  
+- **has_property**: ABS系统要求制动器反应良好，因此所用制动液的运动粘度应低一些，即低温流动性要好、更不能被冻结；运动粘度的单位为厘斯（cSt）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p93:e2.  
+- **has_property**: 制动液对橡胶件和金属制品件的腐蚀要尽可能小，以免制动总泵与分泵里的皮碗、油封或垫圈、活塞和制动管路被腐蚀而损坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p93:e2.  
+- **has_note**: 尽管如此，制动液对油漆面、树脂件和一般橡胶件仍有比较强的侵蚀作用；一旦沾到其他部件或油漆表面上，应立即用清水冲洗干净。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p93:e2.  
+- **has_property**: ABS系统用制动液应能长期有效保存，使用中经受冷却与加热的温度变化时化学性能稳定、不易变质报废；但制动液吸湿性强，会吸收大气中的水分，使用超过一定时间后含水量过多会使沸点降低，因此为保证制动性能良好必须定期更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p93:e2.  
+- **has_note**: 制动液启封后即开始吸湿，所以启封后放置多年的制动液不能再使用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p93:e2, book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p94:e1.  
+- **has_value**: 吸湿沸点是相对于干沸点而言的（未开封的制动液用干沸点表示）；吸湿率为3.5%时测得的沸点称为湿沸点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p94:e1.  
+- **has_property**: DOT3制动液与DOT4制动液的干沸点、湿沸点相差较小；日本某些公司不销售DOT4制动液，原因正是DOT3与DOT4的性能大体接近。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p94:e1.  
+- **requires**: 紧急制动使ABS系统工作时，制动液温度容易升高，所以吸湿沸点高的制动液适合ABS系统使用；用了吸湿沸点偏低的制动液时，制动管路很容易产生气阻，非常危险，必须注意避免。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p94:e1.  
+- **requires**: 由于ABS系统结构较复杂、管路较长，所以装备ABS系统的汽车都选用DOT3或DOT4醇基型制动液。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p94:e1.  
+- **has_limit**: DOT3和DOT4制动液吸湿性强，随汽车运行时间延长，制动液含水量逐渐增多；实验证明吸湿率达到3%时制动液的理化性能即恶化变质，若继续使用变质制动液，会损伤制动总泵、分泵、压力调节器等部件，且制动管路中易产生气阻；因此规定吸湿率达到3%时必须更换制动液。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p94:e1.  
+- **has_value**: 按吸湿率3%的标准，在一般环境下运行的汽车经过1～2年时间需要更换制动液（见图3-8）；若常年在恶劣环境下运行，更换周期还要提前；为确保制动可靠，一般要求DOT3和DOT4制动液在使用12个月后更换一次同规格制动液。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p94:e1.  
+- **has_caption**: 图3-8为制动液吸湿率与更换周期关系图；OCR 文字层残留「1年时」「2年时」、300/275/165（℃）与3.2/2.2（吸湿率%）等坐标碎片，曲线图形未目检，仅按图题登记。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p95:e1.  
+- **may_cause**: 液压制动系统中进入空气后，会让制动踏板踩上去无力、制动力不足、制动停车距离变长、制动效能变差；严重时还会干扰压力调节器，导致ABS无法正常工作。所以当系统中进入空气或经过维修之后，都必须给系统排气。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p95:e2.  
+- **performed_as**: 由于ABS系统不工作或出现异常时其工作与常规制动系统相同，所以制动液的更换与排气同样按常规制动系统进行；但由于压力调节器的存在，给ABS系统放气时往往要把制动管路里的空气和压力调节器里的空气分开排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p95:e2.  
+- **has_method**: 制动系统排气包含压力调节器内空气的排除：这项作业通常要借助专用仪器并按既定程序进行；例如给达科（VI）ABS系统压力调节器排气时，要用T-100或TECH-1型专用设备。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p95:e2.  
+- **has_method**: 制动系统排气还包含车轮制动分泵及其制动管路内空气的排除：可以按常规液压制动系统的人工排气方式，逐条制动管路分别排气。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p96:e2.  
+- **uses_tool**: 给达科（VI）ABS系统压力调节器排气时，需用T-100或TECH-1型专用设备，让压力调节器上的电动液压泵电动机定位、单向阀处于开启位置，使空气能完全排出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p95:e2, book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p96:e2.  
+- **has_step**: 排除压力调节器中空气前，先用专用设备使压力调节器上的电动液压泵电动机定位、单向阀处于开启位置，以便空气完全排出；然后找到压力调节器上的前放气螺钉和后放气螺钉（见图3-9）再按顺序操作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p96:e2.  
+- **has_step**: 压力调节器放气操作顺序：（1）在前放气螺钉上安装泄油管，油管另一端插入用小瓶盛装的制动液中；（2）缓慢拧松放气螺钉1/2～3/4圈，让带有空气的制动液流出；（3）待流出的制动液没有气泡时把放气螺钉拧紧；（4）再按（1）～（3）的步骤在后放气螺钉处排气。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p96:e2.  
+- **has_value**: 车轮制动分泵及其制动管路中的空气，可按常规液压制动系统的人工排气方法分别对各制动管路排除，排气顺序通常为右后轮、左后轮、右前轮、左前轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p96:e2.  
+- **has_caption**: 图3-9示出压力调节器上的放气螺钉；OCR 文字层残留「前放气螺钉」「后放气螺钉」两处标注，图形未目检，仅按图题与标注登记。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p96:e1.  
+- **has_note**: 排除ABS制动系统的空气，既可用传统人工排气方法，也可借助专用工具；但实际作业时，各车型ABS压力调节器的结构形式不一样，排气程序也随之不同，要按各车型维修手册里的排气说明来操作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p96:e2.  
+- **has_prerequisite**: 在排除空气之前，通常应先检查并排除制动系统中存在的故障，特别要注意制动管路及其接头有无破裂和松动，必要时先修理。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p96:e2, book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p97:e1.  
+- **has_step**: 排气作业中应检查并按要求向储液箱加注制动液。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p97:e1.  
+- **has_prerequisite**: 开始排除制动管路空气前，要先把压力调节器或ABS继电器的导线插接器拔掉，以免排气过程中压力调节器动作、让大量空气渗进压力调节器内部（压力调节器内空气的排除更费时间）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p97:e1.  
+- **has_failure_mode**: 车轮速度传感器的导线、插接器或传感头若松动，电磁线圈若出现接触不良、断路、短路、脏污，或间隙不正常，都会影响传感器工作、使ABS系统工作异常；当ABS自诊断系统报出车轮速度传感器故障的代码时，应按下列内容检查维护。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p97:e1.  
+- **has_check**: 车轮速度传感器导线及其插接器的检查：查看传感器导线（带屏蔽线）是否良好、插接器连接是否牢固、接触是否良好；若有锈蚀、脏污应清除并涂少许防护剂，然后把导线插接器重新装牢再检测；若检查良好则进行下一步检查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p97:e1.  
+- **has_limit**: 传感头装在传感头支架安装孔的衬套里，与齿圈齿顶端面相对；通常其磁铁（心）头部端面与齿圈齿顶部端面之间要留出1mm上下的间隙，可用无磁性厚薄规或合适的硬纸片来测量；间隙不正常时应重新调整（部分车型此间隙不能调整），调整方法见本节五。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p97:e1.  
+  Counterexamples: 部；分；车；型；此；间；隙；不；能；调；整
+- **has_check**: 传感头的检测第（1）项为检测传感头电磁线圈的电阻值，需先拔下传感器导线插接器；后续拆装与测量内容跨页至 pdf 98，超出本范围。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p97:e1.  
+- **may_indicate**: 续表3-4：故障现象为踩制动踏板时踏板振动强烈、ABS警告灯不亮时，表中列出的原因有车轮速度传感器信号不良、ABS电子控制器（ECU）不良、电动液压泵电动机继电器不良、制动毂（盘）变形共 4 项。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p92:e1.  
+- **may_indicate**: 续表3-4：故障现象为ABS作用正常、ABS警告灯亮时，表中列出的原因有发电机供电量不足（电压过低）、发电机整流二极管不良共 2 项。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p92:e1.  
+- **may_indicate**: 续表3-4：故障现象为ABS作用正常、当点火开关由OFF再ON时ABS警告灯即熄灭（灯偶尔或间歇性亮）时，表中列出的原因有ABS电子控制器（ECU）插接器插头松动、车轮速度传感器导线受干扰、车轮速度传感器内部不良、车轮轮毂轴承不良、制动蹄摩擦衬片不良、制动分泵不良、制动管路中有空气共 7 项。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p92:e1.  
+- **may_indicate**: 续表3-4：故障现象为灯亮时ABS不起作用、灯熄灭后ABS作用正常（车辆运行中灯亮、后又熄灭）时，表中列出的原因有发动机供电量不足（电压过低）、ABS电源连接点不良（电源电压低于10.5V）共 2 项。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p92:e1.  

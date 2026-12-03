@@ -1,7 +1,7 @@
 book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
 schema_version: 1.0.0
 ontology_version: automotive-books-kg-ontology-1.0
-graph_revision: 11
+graph_revision: 12
 source:
   drive_file_id: 1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
   title: 汽车自动变速器精品学习教程
@@ -1536,6 +1536,90 @@ entities:
   label: 环形齿轮
   kind: Component
   applicability: FN4A-EL
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1201
+  label: 马自达FN4A-EL四速自动变速器
+  kind: Component
+  applicability: 一汽马自达6、海南马自达轿车
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1202
+  label: 3-4档离合器C2
+  kind: Component
+  applicability: FN4A-EL
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1203
+  label: 2-4档带式制动器B1
+  kind: Component
+  applicability: FN4A-EL
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1204
+  label: 前圈后架组件（前排内齿圈与后排行星架一体）
+  kind: Component
+  applicability: FN4A-EL
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1205
+  label: 前架后圈组件（后排内齿圈与前排行星架一体，动力输出端）
+  kind: Component
+  applicability: FN4A-EL
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1206
+  label: 后排太阳轮
+  kind: Component
+  applicability: FN4A-EL
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1207
+  label: 凯越4HP-16四速自动变速器
+  kind: Component
+  applicability: 凯越1.8、雪佛兰2.0、大宇美男爵
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1208
+  label: 离合器B
+  kind: Component
+  applicability: 4HP-16
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1209
+  label: 离合器E
+  kind: Component
+  applicability: 4HP-16
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1210
+  label: 制动器C
+  kind: Component
+  applicability: 4HP-16
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1211
+  label: 制动器D
+  kind: Component
+  applicability: 4HP-16
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1212
+  label: 制动器F
+  kind: Component
+  applicability: 4HP-16
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1213
+  label: 后排太阳轮
+  kind: Component
+  applicability: 4HP-16
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1214
+  label: 前排太阳轮
+  kind: Component
+  applicability: 4HP-16
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1215
+  label: 后排行星架与前排内齿圈组件
+  kind: Component
+  applicability: 4HP-16
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1216
+  label: 后排内齿圈与前排行星架组件（动力输出端）
+  kind: Component
+  applicability: 4HP-16
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1217
+  label: 别克4T65E四速自动变速器
+  kind: Component
+  applicability: 发动机横置、前轮驱动车辆；别克、别克君威、GL8、陆尊、凯迪拉克、庞蒂克、奥兹莫比尔、雪佛兰等
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1218
+  label: 动力控制模块PCM
+  kind: ECU
+  applicability: 4T65E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1219
+  label: 换档电磁阀（2个）
+  kind: Component
+  applicability: 4T65E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1220
+  label: 油压控制电磁阀
+  kind: Component
+  applicability: 4T65E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1221
+  label: 变矩器锁止离合器
+  kind: Component
+  applicability: 4T65E
 claims:
 - subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k01
   predicate: operating_characteristic
@@ -17689,6 +17773,1283 @@ claims:
   - '适用对象: FN4A-EL'
   counterexamples: ''
   unknowns: 3档动力传递路线的完整描述跨页至pdf 128（下一章范围），此处仅抽取本页范围内的部分
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0001
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1202
+  predicate: drives
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1204
+  value: null
+  statement: 承接上一章末尾：3-4档离合器C2接合，驱动前排内齿圈与后排行星架连成一体的组件（前圈后架）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '3'
+  - 档
+  - '适用对象: FN4A-EL'
+  counterexamples: ''
+  unknowns: 本页仅为3档描述的后半句，C2的称谓承接自pdf 127末（上一章范围）
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0002
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1205
+  predicate: outputs_power
+  object_id: null
+  value: 同向等速输出，传动比1:1（直接传动档）
+  statement: 前排行星排的内齿圈与太阳轮两个部件被同时驱动时，整个行星齿轮机构作为一个整体同向等速旋转，构成直接传动档，动力由后排内齿圈与前排行星架组件（前架后圈）同向等速输出，传动比为1:1。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '3'
+  - 档
+  - '适用对象: FN4A-EL'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0003
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1201
+  predicate: has_value
+  object_id: null
+  value: 3档有发动机制动效果但不明显
+  statement: 该档动力传递过程没有单向离合器参与工作，所以有发动机制动效果，只是不明显。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '3'
+  - 档
+  - '适用对象: FN4A-EL'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0004
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1201
+  predicate: depicted_in
+  object_id: null
+  value: 图5-45
+  statement: 图5-45示出FN4A-EL自动变速器3档的动力传递路线。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '3'
+  - 档
+  - '适用对象: FN4A-EL'
+  counterexamples: ''
+  unknowns: 图形本体未目检（reader无图像输入），仅登记图题
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0005
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1202
+  predicate: drives
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1204
+  value: null
+  statement: 4档时，3-4档离合器C2接合，驱动前排内齿圈与后排行星架组件（前圈后架）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '4'
+  - 档
+  - '适用对象: FN4A-EL'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0006
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1203
+  predicate: fixes
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1206
+  value: null
+  statement: 4档时，2-4档带式制动器投入工作，把后排太阳轮固定住。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '4'
+  - 档
+  - '适用对象: FN4A-EL'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0007
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1205
+  predicate: outputs_power
+  object_id: null
+  value: 同向增速输出
+  statement: 4档时动力由后排内齿圈与前排行星架组件（前架后圈）朝同方向增速输出。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '4'
+  - 档
+  - '适用对象: FN4A-EL'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0008
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1201
+  predicate: has_value
+  object_id: null
+  value: 4档有发动机制动效果但很不明显
+  statement: 该档动力传递过程同样没有单向离合器参与工作，因此也有发动机制动效果，但很不明显。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '4'
+  - 档
+  - '适用对象: FN4A-EL'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0009
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1201
+  predicate: depicted_in
+  object_id: null
+  value: 图5-46
+  statement: 图5-46示出FN4A-EL自动变速器4档的动力传递路线。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '4'
+  - 档
+  - '适用对象: FN4A-EL'
+  counterexamples: ''
+  unknowns: 图形本体未目检（reader无图像输入），仅登记图题
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0010
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1207
+  predicate: is_defined_as
+  object_id: null
+  value: ZF公司开发、授权大宇公司生产的电控四速自动变速器
+  statement: 4HP-16由ZF公司开发，并授权大宇公司生产，是一款电控四速自动变速器。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0011
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1207
+  predicate: has_application
+  object_id: null
+  value: 凯越1.8、雪佛兰2.0、大宇美男爵
+  statement: 上海通用生产的凯越1.8与雪佛兰2.0轿车配备该变速器，它还用于大宇美男爵轿车。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0012
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1207
+  predicate: has_value
+  object_id: null
+  value: 内部无单向离合器，换档靠离合器或制动器实现
+  statement: 该变速器内部没有单向离合器，换档动作依靠离合器或制动器来实现。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0013
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1207
+  predicate: has_value
+  object_id: null
+  value: 结构紧凑、重量轻、换档零件少、拖滞损耗低、传动效率高、峰值转矩低
+  statement: 取消单向离合器使该变速器结构紧凑、重量更轻、换档零件数量减少，拖滞损耗随之降低，传动效率提高，作用在部件与传动系上的峰值转矩也较低。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0014
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1207
+  predicate: has_value
+  object_id: null
+  value: 需精密机械部件、高性能软件与精确发动机控制信号作保证
+  statement: 这种取消单向离合器的设计，需要精密加工的机械部件、高性能软件和精确的发动机控制信号来保证。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0015
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1207
+  predicate: has_structure
+  object_id: null
+  value: 后排行星架与前排内齿圈一体；后排内齿圈与前排行星架一体（输出端）；两太阳轮独立
+  statement: 4HP-16采用改进辛普森式行星齿轮机构：后排行星架同前排内齿圈连成一体，后排内齿圈同前排行星架连成一体并作为动力输出端，前、后两排太阳轮各自独立。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e6
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0016
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1216
+  predicate: is_output_of
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1207
+  value: null
+  statement: 后排内齿圈与前排行星架连成一体的组件，是整个变速器的动力输出端。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e6
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0017
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1207
+  predicate: has_component
+  object_id: null
+  value: 2个离合器和3个制动器
+  statement: 变速器内部装有2个离合器与3个制动器，各执行元件的作用与工作状态列于表5-7，传递路线简图见图5-48。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e6
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0018
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1207
+  predicate: depicted_in
+  object_id: null
+  value: 图5-47
+  statement: 图5-47给出4HP-16自动变速器的总体构造，图注标注17个部件：1为输入轴、2为液力变矩器、3为油泵、4为制动器F、5为变速器阀体、6为输出速度传感器、7为制动器D、8为制动器C、9为离合器B、10为输入速度传感器、11为离合器E、12为后行星排、13为前行星排、14为锁定斜齿轮、15为初级齿轮、16为次级齿轮、17为差速器。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p129:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: 图形本体未目检（reader无图像输入），仅按图题与图注文字登记
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0019
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1208
+  predicate: has_value
+  object_id: null
+  value: 作用：驱动后排太阳轮；工作档位：P/N、R、1、3
+  statement: 表5-7中，离合器B的作用是驱动后排太阳轮，在P/N位、R位、1档和3档投入工作。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p129:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0020
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1209
+  predicate: has_value
+  object_id: null
+  value: 作用：驱动后排行星架/前排内齿圈；工作档位：2、3、4
+  statement: 表5-7中，离合器E的作用是驱动后排行星架与前排内齿圈，在2档、3档和4档投入工作。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p129:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0021
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1210
+  predicate: has_value
+  object_id: null
+  value: 作用：固定后排太阳轮；工作档位：4
+  statement: 表5-7中，制动器C的作用是固定后排太阳轮，在4档投入工作。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p130:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0022
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1211
+  predicate: has_value
+  object_id: null
+  value: 作用：固定后排行星架/前排内齿圈；工作档位：R
+  statement: 表5-7中，制动器D的作用是固定后排行星架与前排内齿圈，在R位投入工作。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p130:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0023
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1212
+  predicate: has_value
+  object_id: null
+  value: 作用：固定前排太阳轮；工作档位：1、2
+  statement: 表5-7中，制动器F的作用是固定前排太阳轮，在1档和2档投入工作。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p130:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0024
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1207
+  predicate: depicted_in
+  object_id: null
+  value: 图5-48
+  statement: 图5-48示出4HP-16自动变速器的动力传递路线简图。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p130:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: 图形本体未目检（reader无图像输入），仅登记图题
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0025
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1208
+  predicate: drives
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1213
+  value: null
+  statement: 变速杆位于P位或N位时，离合器B投入工作，驱动后排太阳轮。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p130:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - P
+  - /
+  - N
+  - 位
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0026
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1207
+  predicate: has_value
+  object_id: null
+  value: P/N位行星齿轮机构空转、无动力输出
+  statement: P位或N位时没有制动元件参与，整个行星齿轮机构只是空转，因而没有动力输出。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p130:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - P
+  - /
+  - N
+  - 位
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0027
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1207
+  predicate: has_value
+  object_id: null
+  value: P/N位传递路线：发动机→泵轮→涡轮→输入轴→离合器B→后排太阳轮→空转
+  statement: P/N位动力走向：发动机→变矩器泵轮→涡轮→输入轴，再经离合器B传至后排太阳轮；此后行星齿轮机构空转，动力不再向外输出。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p130:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - P
+  - /
+  - N
+  - 位
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0028
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1207
+  predicate: depicted_in
+  object_id: null
+  value: 图5-49
+  statement: 图5-49示出4HP-16自动变速器P/N位的动力传递路线。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p130:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - P
+  - /
+  - N
+  - 位
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: 图形本体未目检（reader无图像输入），仅登记图题
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0029
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1208
+  predicate: drives
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1213
+  value: null
+  statement: 变速杆位于R位时，离合器B投入工作，驱动后排太阳轮。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p130:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - R
+  - 位
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0030
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1211
+  predicate: fixes
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1215
+  value: null
+  statement: R位时制动器D投入工作，把后排行星架与前排内齿圈组件固定住。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p130:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - R
+  - 位
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0031
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1216
+  predicate: outputs_power
+  object_id: null
+  value: 反向减速输出
+  statement: R位时由后排内齿圈与前排行星架组件朝反方向减速输出动力。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p130:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - R
+  - 位
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0032
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1207
+  predicate: has_value
+  object_id: null
+  value: R位传递路线：发动机→泵轮→涡轮→输入轴→离合器B→后排太阳轮；制动器D固定后架/前圈；后圈/前架反向减速输出
+  statement: R位动力走向：发动机→变矩器泵轮→涡轮→输入轴，经离合器B驱动后排太阳轮；制动器D固定后排行星架与前排内齿圈后，由后排内齿圈与前排行星架反向减速输出。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p130:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - R
+  - 位
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0033
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1207
+  predicate: depicted_in
+  object_id: null
+  value: 图5-50
+  statement: 图5-50示出4HP-16自动变速器R位的动力传递路线。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p131:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - R
+  - 位
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: 图形本体未目检（reader无图像输入），仅登记图题
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0034
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1207
+  predicate: has_value
+  object_id: null
+  value: D、3、2、1位之1档执行元件工作状态完全相同
+  statement: 在D、3、2、1各位置中的1档，换档执行元件的工作状态完全相同。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p131:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - 、
+  - '3'
+  - 、
+  - '2'
+  - 、
+  - '1'
+  - 位
+  - 之
+  - '1'
+  - 档
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0035
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1208
+  predicate: drives
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1213
+  value: null
+  statement: 1档时离合器B投入工作，驱动后排太阳轮。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p131:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - 、
+  - '3'
+  - 、
+  - '2'
+  - 、
+  - '1'
+  - 位
+  - 之
+  - '1'
+  - 档
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0036
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1212
+  predicate: fixes
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1214
+  value: null
+  statement: 1档时制动器F投入工作，把前排太阳轮固定住。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p131:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - 、
+  - '3'
+  - 、
+  - '2'
+  - 、
+  - '1'
+  - 位
+  - 之
+  - '1'
+  - 档
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0037
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1216
+  predicate: outputs_power
+  object_id: null
+  value: 同向减速输出
+  statement: 1档时动力由后排内齿圈与前排行星架组件朝同方向减速输出。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p131:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - 、
+  - '3'
+  - 、
+  - '2'
+  - 、
+  - '1'
+  - 位
+  - 之
+  - '1'
+  - 档
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0038
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1207
+  predicate: has_value
+  object_id: null
+  value: 1档传递路线：发动机→泵轮→涡轮→输入轴→离合器B→后排太阳轮；制动器F固定前排太阳轮；后圈/前架同向减速输出
+  statement: 该档动力走向：发动机→变矩器泵轮→涡轮→输入轴，经离合器B驱动后排太阳轮，再经制动器F固定前排太阳轮，最后由后排内齿圈与前排行星架同向减速输出。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p131:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - 、
+  - '3'
+  - 、
+  - '2'
+  - 、
+  - '1'
+  - 位
+  - 之
+  - '1'
+  - 档
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0039
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1207
+  predicate: depicted_in
+  object_id: null
+  value: 图5-51
+  statement: 图5-51示出4HP-16自动变速器1档的动力传递路线。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p131:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '1'
+  - 档
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: 图形本体未目检（reader无图像输入），仅登记图题
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0040
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1207
+  predicate: has_value
+  object_id: null
+  value: D、3、2位之2档执行元件工作状态完全相同
+  statement: 在D、3、2各位置中的2档，换档执行元件的工作状态完全相同。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p131:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - 、
+  - '3'
+  - 、
+  - '2'
+  - 位
+  - 之
+  - '2'
+  - 档
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0041
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1209
+  predicate: drives
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1215
+  value: null
+  statement: 2档时离合器E投入工作，驱动后排行星架与前排内齿圈组件。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p131:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - 、
+  - '3'
+  - 、
+  - '2'
+  - 位
+  - 之
+  - '2'
+  - 档
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0042
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1212
+  predicate: fixes
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1214
+  value: null
+  statement: 2档时制动器F投入工作，把前排太阳轮固定住。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p131:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - 、
+  - '3'
+  - 、
+  - '2'
+  - 位
+  - 之
+  - '2'
+  - 档
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0043
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1216
+  predicate: outputs_power
+  object_id: null
+  value: 同向减速输出
+  statement: 2档时动力由后排内齿圈与前排行星架组件朝同方向减速输出。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p131:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - 、
+  - '3'
+  - 、
+  - '2'
+  - 位
+  - 之
+  - '2'
+  - 档
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0044
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1207
+  predicate: has_value
+  object_id: null
+  value: 2档传递路线：发动机→泵轮→涡轮→输入轴→离合器E→后架/前圈；制动器F固定前排太阳轮；后圈/前架同向减速输出
+  statement: 该档动力走向：发动机→变矩器泵轮→涡轮→输入轴，经离合器E驱动后排行星架与前排内齿圈，再经制动器F固定前排太阳轮，最后由后排内齿圈与前排行星架同向减速输出。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p131:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - 、
+  - '3'
+  - 、
+  - '2'
+  - 位
+  - 之
+  - '2'
+  - 档
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0045
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1207
+  predicate: depicted_in
+  object_id: null
+  value: 图5-52
+  statement: 图5-52示出4HP-16自动变速器2档的动力传递路线。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p131:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '2'
+  - 档
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: 图形本体未目检（reader无图像输入），仅登记图题
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0046
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1207
+  predicate: has_value
+  object_id: null
+  value: D、3位之3档执行元件工作状态完全相同
+  statement: 在D、3两个位置中的3档，换档执行元件的工作状态完全相同。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p132:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - 、
+  - '3'
+  - 位
+  - 之
+  - '3'
+  - 档
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0047
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1209
+  predicate: drives
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1215
+  value: null
+  statement: 3档时离合器E投入工作，驱动后排行星架与前排内齿圈组件。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p132:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - 、
+  - '3'
+  - 位
+  - 之
+  - '3'
+  - 档
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0048
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1208
+  predicate: drives
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1213
+  value: null
+  statement: 3档时离合器B投入工作，驱动后排太阳轮。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p132:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - 、
+  - '3'
+  - 位
+  - 之
+  - '3'
+  - 档
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0049
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1207
+  predicate: has_value
+  object_id: null
+  value: 3档为直接传动档（无零件固定，行星排整体同向等速旋转）
+  statement: 该档没有任何零件被固定，后排行星架与后排太阳轮这两个部件同时被驱动，于是整个行星排作为一个整体同向等速旋转，形成直接传动档。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p132:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - 、
+  - '3'
+  - 位
+  - 之
+  - '3'
+  - 档
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0050
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1216
+  predicate: outputs_power
+  object_id: null
+  value: 同向等速输出
+  statement: 动力由后排内齿圈与前排行星架组件朝同方向等速输出。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p132:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - 、
+  - '3'
+  - 位
+  - 之
+  - '3'
+  - 档
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0051
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1207
+  predicate: has_value
+  object_id: null
+  value: 3档传递路线：发动机→泵轮→涡轮→输入轴→离合器E→后架/前圈；离合器B→后排太阳轮；后圈/前架同向等速输出
+  statement: 该档动力走向：发动机→变矩器泵轮→涡轮→输入轴，经离合器E驱动后排行星架与前排内齿圈，同时经离合器B驱动后排太阳轮，最后由后排内齿圈与前排行星架同向等速输出。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p132:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - 、
+  - '3'
+  - 位
+  - 之
+  - '3'
+  - 档
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0052
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1207
+  predicate: depicted_in
+  object_id: null
+  value: 图5-53
+  statement: 图5-53示出4HP-16自动变速器3档的动力传递路线。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p132:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '3'
+  - 档
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: 图形本体未目检（reader无图像输入），仅登记图题
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0053
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1209
+  predicate: drives
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1215
+  value: null
+  statement: D位4档时离合器E投入工作，驱动后排行星架与前排内齿圈组件。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p132:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - 位
+  - '4'
+  - 档
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0054
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1210
+  predicate: fixes
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1213
+  value: null
+  statement: D位4档时制动器C投入工作，把后排太阳轮固定住。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p132:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - 位
+  - '4'
+  - 档
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0055
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1216
+  predicate: outputs_power
+  object_id: null
+  value: 同向增速输出
+  statement: 动力由后排内齿圈与前排行星架组件朝同方向增速输出。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p132:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - 位
+  - '4'
+  - 档
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0056
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1207
+  predicate: has_value
+  object_id: null
+  value: 4档传递路线：发动机→泵轮→涡轮→输入轴→离合器E→后架/前圈；制动器C固定后排太阳轮；后圈/前架同向增速输出
+  statement: 该档动力走向：发动机→变矩器泵轮→涡轮→输入轴，经离合器E驱动后排行星架与前排内齿圈，再经制动器C固定后排太阳轮，最后由后排内齿圈与前排行星架同向增速输出。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p132:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - 位
+  - '4'
+  - 档
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0057
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1207
+  predicate: depicted_in
+  object_id: null
+  value: 图5-54
+  statement: 图5-54示出4HP-16自动变速器4档的动力传递路线。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p132:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - 位
+  - '4'
+  - 档
+  - '适用对象: 4HP-16'
+  counterexamples: ''
+  unknowns: 图形本体未目检（reader无图像输入），仅登记图题
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0058
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1217
+  predicate: is_defined_as
+  object_id: null
+  value: 典型的改进辛普森式行星齿轮自动变速器，适用于发动机横置、前轮驱动车辆
+  statement: 4T65E是通用公司生产的典型改进辛普森式行星齿轮自动变速器，适用于发动机横置、前轮驱动的车辆。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p132:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0059
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1217
+  predicate: has_application
+  object_id: null
+  value: 别克、别克君威、GL8、陆尊、凯迪拉克、庞蒂克、奥兹莫比尔、雪佛兰
+  statement: 4T65E用于上海通用生产的别克、别克君威轿车和GL8、陆尊，还用于凯迪拉克、庞蒂克、奥兹莫比尔与雪佛兰等品牌。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p132:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0060
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1217
+  predicate: has_value
+  object_id: null
+  value: 前轮驱动电控液力式四速，4个前进档和1个倒档
+  statement: 4T65E属于前轮驱动电控液力式四速自动变速器，设有4个前进档与1个倒档。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p133:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 4T65E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0061
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1218
+  predicate: is_defined_as
+  object_id: null
+  value: 发动机电脑与自动变速器电脑一体化的控制模块
+  statement: 4T65E把发动机电脑与自动变速器电脑合为一体，称为动力控制模块PCM，可同时控制发动机与自动变速器。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p133:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 4T65E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0062
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1218
+  predicate: controls
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1219
+  value: null
+  statement: 换档时刻、换档时间与换档油液压力由PCM统一精确控制，执行部件为两个换档电磁阀和一个油压控制电磁阀。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p133:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 4T65E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0063
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1218
+  predicate: controls
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1220
+  value: null
+  statement: 油压控制电磁阀与两个换档电磁阀一起接受PCM指挥，参与换档时刻、换档时间和换档油压的精确控制，使换档快速、平稳。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p133:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 4T65E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0064
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1221
+  predicate: has_value
+  object_id: null
+  value: 脉冲调制电子控制，允许与变矩器壳体间很小滑动
+  statement: 变矩器中的锁止离合器采用脉冲调制电子控制方式，精确控制下允许锁止离合器与变矩器壳体之间存在很小的滑动，接合更平稳，行驶平顺性得到改善。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p133:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 4T65E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0065
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1217
+  predicate: has_structure
+  object_id: null
+  value: 由机械部件和电器部件两大部分组成
+  statement: 4T65E的总体构造由机械部件与电器部件两大部分组成，总体构造见图5-55。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p133:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 4T65E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0066
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1217
+  predicate: depicted_in
+  object_id: null
+  value: 图5-55
+  statement: 图5-55给出4T65E自动变速器的总体构造，图注标注25个部件：1为变速器油泵、2为壳体盖、3为阀体总成、4为驱动链轮、5为液力变矩器、6为倒档制动带、7为3档单向离合器、8为输入单向离合器、9为前行星排、10为低速档制动带、11为后行星排、12为低速档单向离合器、13为车速传感器、14为主减速器及差速器、15为前进档制动带、16为低速档制动带伺服器、17为输入离合器、18为3档离合器、19为2档离合器、20为ATF滤芯、21为从动链轮支座、22为从动链轮、23为传动链、24为4档制动器、25为输出轴。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p133:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 4T65E'
+  counterexamples: ''
+  unknowns: 图形本体未目检（reader无图像输入），仅按图题与图注文字登记
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0067
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1217
+  predicate: has_component
+  object_id: null
+  value: 带有电子控制锁止离合器的变矩器
+  statement: 机械部件包括带有电子控制锁止离合器的变矩器。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p133:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 4T65E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0068
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1217
+  predicate: has_component
+  object_id: null
+  value: 叶片式油泵及其传动链、链轮传动机构
+  statement: 机械部件包括叶片式油泵及其传动链、链轮传动机构。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p133:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 4T65E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0069
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1217
+  predicate: has_component
+  object_id: null
+  value: 3个多片式离合器
+  statement: 机械部件包括3个多片式离合器。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p133:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 4T65E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0070
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1217
+  predicate: has_component
+  object_id: null
+  value: 3个带式制动器
+  statement: 机械部件包括3个带式制动器。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p133:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 4T65E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0071
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1217
+  predicate: has_component
+  object_id: null
+  value: 1个多片式制动器
+  statement: 机械部件包括1个多片式制动器。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p133:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 4T65E'
+  counterexamples: ''
+  unknowns: 机械部件清单共8项，第6至8项在pdf 134（下一章范围）
 edges:
 - predicate: occurs_in
   claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s2t4:0002
@@ -19225,6 +20586,91 @@ edges:
   to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1113
   predicate: drives
   claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0079
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0308
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1202
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1204
+  predicate: drives
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0001
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0309
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1202
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1204
+  predicate: drives
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0005
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0310
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1203
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1206
+  predicate: fixes
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0006
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0311
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1216
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1207
+  predicate: is_output_of
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0016
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0312
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1208
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1213
+  predicate: drives
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0025
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0313
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1208
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1213
+  predicate: drives
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0029
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0314
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1211
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1215
+  predicate: fixes
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0030
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0315
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1208
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1213
+  predicate: drives
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0035
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0316
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1212
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1214
+  predicate: fixes
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0036
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0317
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1209
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1215
+  predicate: drives
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0041
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0318
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1212
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1214
+  predicate: fixes
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0042
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0319
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1209
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1215
+  predicate: drives
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0047
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0320
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1208
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1213
+  predicate: drives
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0048
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0321
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1209
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1215
+  predicate: drives
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0053
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0322
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1210
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1213
+  predicate: fixes
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0054
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0323
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1218
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1219
+  predicate: controls
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0062
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0324
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1218
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1220
+  predicate: controls
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05g:0063
 evidence:
 - id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0060:e01
   source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
@@ -22756,6 +24202,266 @@ evidence:
   source_kind: BOOK_BODY_DIRECT
   observation_summary: 支持3档时C3工作驱动前排太阳轮顺时针转动的开头部分；3档后续描述跨页超出本章范围
   reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e1
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 128
+  printed_page_label: '120'
+  section_id: m05g
+  asset_id: m05g-128-b02
+  locator: MD page:128（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持FN4A-EL 3档收尾：C2接合驱动前圈后架、行星机构整体等速旋转成直接档、传动比1:1、有发动机制动但不明显
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e2
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 128
+  printed_page_label: '120'
+  section_id: m05g
+  asset_id: m05g-128-b03
+  locator: MD page:128 图5-45（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图5-45图题登记：FN4A-EL自动变速器3档动力传递路线
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e3
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 128
+  printed_page_label: '120'
+  section_id: m05g
+  asset_id: m05g-128-b04
+  locator: MD page:128（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持FN4A-EL 4档分析：C2接合、2-4档带式制动器固定后排太阳轮、同向增速输出、有发动机制动但很不明显
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e4
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 128
+  printed_page_label: '120'
+  section_id: m05g
+  asset_id: m05g-128-b05
+  locator: MD page:128 图5-46（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图5-46图题登记：FN4A-EL自动变速器4档动力传递路线
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e5
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 128
+  printed_page_label: '120'
+  section_id: m05g
+  asset_id: m05g-128-b07
+  locator: MD page:128（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持4HP-16的来源（ZF开发授权大宇生产）、适用车型、无单向离合器设计及优缺点介绍
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p128:e6
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 128
+  printed_page_label: '120'
+  section_id: m05g
+  asset_id: m05g-128-b08
+  locator: MD page:128（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持4HP-16改进辛普森机构连接关系、输出端、太阳轮独立及2个离合器3个制动器的组成
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p129:e1
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 129
+  printed_page_label: '121'
+  section_id: m05g
+  asset_id: m05g-129-b02
+  locator: MD page:129 图5-47（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图5-47图题与图注登记：4HP-16总体构造及17个标注部件名称
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p129:e2
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 129
+  printed_page_label: '121'
+  section_id: m05g
+  asset_id: m05g-129-b03
+  locator: MD page:129 表5-7（文字层；reader 无图像输入；表格经PyMuPDF词坐标重建）
+  source_kind: BOOK_TABLE_DIRECT
+  observation_summary: 支持表5-7前半：离合器B在P/N、R、1、3档工作（驱动后排太阳轮），离合器E在2、3、4档工作（驱动后排行星架/前排内齿圈）
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p130:e1
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 130
+  printed_page_label: '122'
+  section_id: m05g
+  asset_id: m05g-130-b02
+  locator: MD page:130 表5-7续（文字层；reader 无图像输入；表格经PyMuPDF词坐标重建）
+  source_kind: BOOK_TABLE_DIRECT
+  observation_summary: 支持表5-7后半：制动器C在4档工作、制动器D在R位工作、制动器F在1和2档工作，及表注圆点表示工作
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p130:e2
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 130
+  printed_page_label: '122'
+  section_id: m05g
+  asset_id: m05g-130-b03
+  locator: MD page:130 图5-48（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图5-48图题登记：4HP-16自动变速器动力传递路线简图
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p130:e3
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 130
+  printed_page_label: '122'
+  section_id: m05g
+  asset_id: m05g-130-b04
+  locator: MD page:130（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持4HP-16 P/N位分析：离合器B驱动后排太阳轮、无制动元件、行星机构空转无动力输出及传递路线
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p130:e4
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 130
+  printed_page_label: '122'
+  section_id: m05g
+  asset_id: m05g-130-b05
+  locator: MD page:130 图5-49（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图5-49图题登记：4HP-16自动变速器P/N位动力传递路线
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p130:e5
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 130
+  printed_page_label: '122'
+  section_id: m05g
+  asset_id: m05g-130-b06
+  locator: MD page:130（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持4HP-16 R位分析：离合器B与制动器D工作、后排内齿圈/前排行星架反向减速输出及传递路线
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p131:e1
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 131
+  printed_page_label: '123'
+  section_id: m05g
+  asset_id: m05g-131-b02
+  locator: MD page:131 图5-50（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图5-50图题登记：4HP-16自动变速器R位动力传递路线
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p131:e2
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 131
+  printed_page_label: '123'
+  section_id: m05g
+  asset_id: m05g-131-b03
+  locator: MD page:131（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持4HP-16 1档分析：D、3、2、1位之1档执行元件状态相同，离合器B与制动器F工作，同向减速输出及传递路线
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p131:e3
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 131
+  printed_page_label: '123'
+  section_id: m05g
+  asset_id: m05g-131-b04
+  locator: MD page:131 图5-51（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图5-51图题登记：4HP-16自动变速器1档动力传递路线
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p131:e4
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 131
+  printed_page_label: '123'
+  section_id: m05g
+  asset_id: m05g-131-b05
+  locator: MD page:131（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持4HP-16 2档分析：D、3、2位之2档执行元件状态相同，离合器E与制动器F工作，同向减速输出及传递路线
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p131:e5
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 131
+  printed_page_label: '123'
+  section_id: m05g
+  asset_id: m05g-131-b06
+  locator: MD page:131 图5-52（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图5-52图题登记：4HP-16自动变速器2档动力传递路线
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p132:e1
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 132
+  printed_page_label: '124'
+  section_id: m05g
+  asset_id: m05g-132-b02
+  locator: MD page:132（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持4HP-16 3档分析：D、3位之3档，离合器E与离合器B工作、无零件固定、直接传动档、同向等速输出及传递路线
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p132:e2
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 132
+  printed_page_label: '124'
+  section_id: m05g
+  asset_id: m05g-132-b03
+  locator: MD page:132 图5-53（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图5-53图题登记：4HP-16自动变速器3档动力传递路线
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p132:e3
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 132
+  printed_page_label: '124'
+  section_id: m05g
+  asset_id: m05g-132-b04
+  locator: MD page:132（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持4HP-16 4档分析：D位之4档，离合器E与制动器C工作，同向增速输出及传递路线
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p132:e4
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 132
+  printed_page_label: '124'
+  section_id: m05g
+  asset_id: m05g-132-b05
+  locator: MD page:132 图5-54（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图5-54图题登记：4HP-16自动变速器4档动力传递路线
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p132:e5
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 132
+  printed_page_label: '124'
+  section_id: m05g
+  asset_id: m05g-132-b07
+  locator: MD page:132（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持4T65E的定位（典型改进辛普森式、横置前驱）与适用车型（别克系列及凯迪拉克等品牌）
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p133:e1
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 133
+  printed_page_label: '125'
+  section_id: m05g
+  asset_id: m05g-133-b03
+  locator: MD page:133（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持4T65E结构特点：前驱电控液力四速、4个前进档1个倒档、PCM一体化、电磁阀精确控制换档、锁止离合器脉冲调制控制
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p133:e2
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 133
+  printed_page_label: '125'
+  section_id: m05g
+  asset_id: m05g-133-b04
+  locator: MD page:133 图5-55（文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图5-55图题与图注登记：4T65E总体构造及25个标注部件名称
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p133:e3
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 133
+  printed_page_label: '125'
+  section_id: m05g
+  asset_id: m05g-133-b05
+  locator: MD page:133（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 支持4T65E由机械部件与电器部件两大部分组成，及机械部件清单第1至5项
+  reader_model: kimi-for-coding
 sections:
 - id: c03s2t4
   label: 模块三 课题二 液力变矩器、课题三 综合式液力变矩器（工作特性）+ 课题四 带锁止离合器的综合式液力变矩器首页（pdf 60-71）
@@ -22812,14 +24518,19 @@ sections:
   start_pdf_page: 122
   end_pdf_page: 127
   section_status: EXTRACTED
+- id: m05g
+  label: 模块五 课题三（续）FN4A-EL 3/4 档收尾 + 凯越 4HP-16（图5-47 十七部件、表5-7 词坐标重建：B/E/C/D/F 执行元件分工、P/N/R/1/2 档）+ 别克 4T65E 开头（PCM/换档电磁阀/油压控制电磁阀/锁止离合器、图5-55 二十五部件、机械部件 1-5 项；图5-45~5-55）
+  start_pdf_page: 128
+  end_pdf_page: 133
+  section_status: EXTRACTED
 coverage_summary:
   pages_total: 404
-  pages_processed: 78
-  pages_blocked: 326
-  assets_total: 164
-  assets_processed: 125
-  sections_total: 11
-  sections_closed: 11
+  pages_processed: 84
+  pages_blocked: 320
+  assets_total: 198
+  assets_processed: 153
+  sections_total: 12
+  sections_closed: 12
 review_status: GENERATED_REVIEW_PENDING
 page_ledger_ref: page-ledger.yaml
 generation_receipt:
@@ -22829,7 +24540,7 @@ generation_receipt:
   - glm-flash-user
   - kimi-for-coding
   - main-session (GLM-5.4)
-  generated_utc: '2026-12-03T20:28:14+00:00'
+  generated_utc: '2026-12-03T20:47:57+00:00'
   source_pdf_sha256: ae8b6048e6b8b7a2adc001bc0fca19826e895c4f74f8a26d9cf616b1b6ed1f69
   chapters:
   - c03s2t4
@@ -22843,5 +24554,6 @@ generation_receipt:
   - m05d
   - m05e
   - m05f
+  - m05g
   observations: local-private (not committed); evidence observation_summary in graph
   rights_note: local processing only; no external API upload performed

@@ -1,0 +1,522 @@
+{
+ "book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+ "chapter_id": "c04q17up",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2701",
+   "label": "第四篇问 17：捷达 ABS 灯行驶中突然亮起又自动熄灭（续）",
+   "kind": "Question",
+   "applicability": "捷达两气门"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2702",
+   "label": "第四篇问 18：昌河北斗星发动机抖动、怠速易熄火、冒黑烟",
+   "kind": "Question",
+   "applicability": "昌河北斗星 7140 K140B"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2703",
+   "label": "第四篇问 19：捷达 SDI 冒黑烟且预热指示灯闪烁",
+   "kind": "Question",
+   "applicability": "捷达 SDI 柴油"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2704",
+   "label": "第四篇问 20：东风 EQ2102 更换缸垫后无法起动",
+   "kind": "Question",
+   "applicability": "东风 EQ2102"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2705",
+   "label": "第四篇问 21：长安奔奔踩加速踏板无反应",
+   "kind": "Question",
+   "applicability": "长安奔奔 1.3L 电子节气门"
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q17up:0001",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2701",
+   "predicate": "has_step",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2701",
+   "value": null,
+   "statement": "诊断：VAG1552 调码只有一个右后轮转速传感器故障码，清码路试正常，但车主开走后 ABS 灯又亮、仍是同一码。可能成因六条：①右后轮传感器故障；②右后轮轴承间隙过大致信号波形错误；③传感器和齿圈过脏使间隙变小；④ABS 线束断路/短路；⑤ABS 控制器内部故障；⑥其他电子信号干扰。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p170:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 捷达两气门"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q17up:0002",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2701",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "传感器 1100Ω；端子 1-17 约 1100Ω",
+   "statement": "逐一排查：拆后座找到两后轮传感器插头——电阻 1100Ω 在规定范围；示波器测两后轮信号波形基本一致；拆右后轮见制动片内大量脱落铁锈粘在传感器上，彻底清除脏污并查轴承无松旷，装复清码试车——四轮转速显示一致，但途中 ABS 灯又亮、仍是右后轮传感器码；把两后轮传感器互换试车故障依旧；拔 ABS 控制器总线插，测前端线插端子 1 与端子 17 间电阻约 1100Ω 且拉伸线束阻值稳定——基本排除线束短路。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p170:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 捷达两气门"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q17up:0003",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2701",
+   "predicate": "root_cause",
+   "object_id": null,
+   "value": "基准 2.4V；敲泵右后归 0→回升；控制器编码 O3604",
+   "statement": "定位：点火开关 ON 时测各轮速传感器基准电压标准约 2.4V、四轮数值基本一致；用扳手轻敲 ABS 泵，右后轮电压值突降为 0 后又慢慢回升到 2.4V，其他三轮无论怎样敲打都无变化——故障点固定在 ABS 控制器。更换 ABS 控制器（编码为 O3604）后试车故障排除。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p171:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 捷达两气门"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q17up:0004",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2701",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 4-33 ABS 电路简图；图 4-34 ABS 线束端子（图面均未目检）。",
+   "statement": "图 4-33 ABS 电路简图；图 4-34 ABS 线束端子（图面均未目检）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p171:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 捷达两气门"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q17up:0005",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2702",
+   "predicate": "has_symptom",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2702",
+   "value": "K140B；3000km",
+   "statement": "现象：昌河北斗星 7140（K140B 发动机，累计 3000km）发动机工作抖动、怠速易熄火、排气管冒黑烟。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p171:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 昌河北斗星 7140"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q17up:0006",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2702",
+   "predicate": "root_cause",
+   "object_id": null,
+   "value": "节气门开度 40%；进气压力 60kPa；端子 13 松动（黑/白线，1、4 缸点火控制）",
+   "statement": "检查分析：检测仪无故障码；火花塞发黑判混合气过浓；汽油颜色不对，换油后故障依旧；换发动机电控单元仍依旧；读数据流见节气门开度 40%、进气压力 60kPa 且不停变化、不正常，节气门位置传感器信号变化不灵敏——但换传感器后故障依旧；最终检查发动机电控单元导线侧插接器，发现端子 13 连接松动——与其相连的黑/白色导线是第 1、4 缸点火线圈的控制线，因此造成工作抖动、怠速易熄火。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p172:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 昌河北斗星 7140"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q17up:0007",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2702",
+   "predicate": "has_fix",
+   "object_id": null,
+   "value": "排除：处理好连接松动的发动机电控单元导线侧连接端子。",
+   "statement": "排除：处理好连接松动的发动机电控单元导线侧连接端子。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p172:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 昌河北斗星 7140"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q17up:0008",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2703",
+   "predicate": "has_symptom",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2703",
+   "value": null,
+   "statement": "现象：一汽大众捷达 SDI 自然吸气直喷柴油机冷机起动困难、预热时间过长，着车后排气管冒黑烟、动力下降，仪表板预热指示灯闪烁。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p172:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 捷达 SDI"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q17up:0009",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2703",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "故障码 17663 与 18027；001 组读数为 1050r/min 与 11.5g/S、3.0V 以及 -4.5℃；端子 1-2 电阻 3MΩ，端子 3-4 电阻 ∞",
+   "statement": "检查分析：调出的故障码为 17663——冷却液温度传感器对地短路；以及 18027——预热继电器断路或对地短路。清码后重新起动，到仪表显示的水温约 85℃ 时读取 001 组数据流：转速 1050r/min、喷油量 11.5g/S、某电压 3.0V、水温 -4.5℃——仪表所显数值与电控单元内的数据流对不上。该车采用一体式冷却液温度传感器，把两个传感器做成一体，插接器共有 4 个端子：其中 1、2 两端子向组合仪表送水温信号，3、4 两端子向发动机电控单元送水温信号；ECU 一旦监测到该传感器信号错误，会存下故障码，并改用燃油温度传感器信号替代水温信号、或把数值稳定在 4.5℃。实测：插接器端子 1-2 之间的电阻为 3MΩ（正常），端子 3-4 之间的电阻为 ∞——传感器确实已经损坏。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p172:e2",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p173:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 捷达 SDI"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q17up:0010",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2703",
+   "predicate": "has_fix",
+   "object_id": null,
+   "value": "排除：更换一体式冷却液温度传感器。",
+   "statement": "排除：更换一体式冷却液温度传感器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p173:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 捷达 SDI"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q17up:0011",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2704",
+   "predicate": "has_symptom",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2704",
+   "value": null,
+   "statement": "现象：东风 EQ2102 行驶中气缸垫被冲坏，更换缸垫后发动机无法起动着机。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p173:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风 EQ2102"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q17up:0012",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2704",
+   "predicate": "root_cause",
+   "object_id": null,
+   "value": "运转 2min 熄火；铜垫片不规则压痕",
+   "statement": "检查：起动时明显感觉燃油系统有空气——按动输油泵排气，果然大量气泡溢出；空气排净后能着车，但运转 2min 又自动熄火，仍有空气进入。再次检查高低压管路与相关部件：喷油泵调节器、各缸喷油器、输油泵、柴油滤清器均工作良好；顺管路检查发现输油泵至燃油滤清器间管接头处的铜垫片有不规则压痕，导致此处漏气。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p173:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风 EQ2102"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q17up:0013",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2704",
+   "predicate": "has_fix",
+   "object_id": null,
+   "value": "排除：更换输油泵至燃油滤清器间有问题的铜垫片。",
+   "statement": "排除：更换输油泵至燃油滤清器间有问题的铜垫片。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p174:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风 EQ2102"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q17up:0014",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2705",
+   "predicate": "has_symptom",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2705",
+   "value": "P1271×2、P2106",
+   "statement": "现象：1.3L 电子节气门奔奔踩加速踏板车速提不起来；此前服务站已经更换过电子节气门体、电子节气门和发动机 ECU，问题依旧没有解决。调取的故障码为：P1271 加速踏板位置信号错误、P1271 第 1 路加速踏板信号低、P2106 电子节流阀体被限制。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p174:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安奔奔 1.3L"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q17up:0015",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2705",
+   "predicate": "has_note",
+   "object_id": null,
+   "value": "踏板信号→4/18 脚；驱动→68/78 脚；位置反馈→54/55 脚",
+   "statement": "工作原理：加速踏板位置传感器装在踏板上，节气门位置传感器与节气门驱动电动机整体装于节气门体。踩踏板时踏板位置传感器向 ECU 第 4 针脚与第 18 针脚输入两路位置信号，ECU 作相关性比较、算出目标开度后经第 68 与 78 针脚驱动节气门电动机；节气门实际位置由传感器经 54 与 55 针脚回给 ECU，ECU 同样比较两路信号，达到设定位置即停驱。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p174:e1",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p175:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安奔奔 1.3L"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q17up:0016",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2705",
+   "predicate": "has_rule",
+   "object_id": null,
+   "value": "第 2 路约等于第 1 路的一半",
+   "statement": "相关性判据：两路踏板位置信号为 2 倍关系——第 1 路 0.75V 时第 2 路约 0.38V；第 1 路 1.5V 时第 2 路约 0.75V。两路不满足该相关性时，ECU 认为踏板位置信号不对，把节气门开度限制在一个位置，出现踩踏板车速无变化。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p175:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安奔奔 1.3L"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q17up:0017",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2705",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "0.76V/0.41V；1.5V/0.53V",
+   "statement": "实测：第 1 路 0.76V 时第 2 路 0.41V；第 1 路 1.5V 时第 2 路 0.53V——不满足 2 倍相关性、第 1 路明显偏低。已换过电子加速踏板无效，原因只可能是线路问题（本页截断，后续在 pdf 176）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p175:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安奔奔 1.3L"
+   ],
+   "counterexamples": "",
+   "unknowns": "线路检查与最终处理在 pdf 176 起"
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q17up:0018",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2705",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 4-35 为长安奔奔轿车电子节气门系统的工作原理电路图（图面未目检）。",
+   "statement": "图 4-35 为长安奔奔轿车电子节气门系统的工作原理电路图（图面未目检）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p174:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安奔奔 1.3L"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0704",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2701",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2701",
+   "predicate": "has_step",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q17up:0001"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0705",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2702",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2702",
+   "predicate": "has_symptom",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q17up:0005"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0706",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2703",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2703",
+   "predicate": "has_symptom",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q17up:0008"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0707",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2704",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2704",
+   "predicate": "has_symptom",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q17up:0011"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0708",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2705",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2705",
+   "predicate": "has_symptom",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q17up:0014"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p170:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 170,
+   "printed_page_label": "160",
+   "section_id": "c04q17up",
+   "asset_id": "",
+   "locator": "MD page:170 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：诊断六成因与逐一排查（1100Ω、波形一致、铁锈、互换、端子 1-17，跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p171:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 171,
+   "printed_page_label": "161",
+   "section_id": "c04q17up",
+   "asset_id": "",
+   "locator": "MD page:171 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：敲泵定位控制器（基准 2.4V）与更换 O3604；图4-33/4-34 图题；问 18 现象开头（跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p172:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 172,
+   "printed_page_label": "162",
+   "section_id": "c04q17up",
+   "asset_id": "",
+   "locator": "MD page:172 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 18 检查分析（端子 13 松动）与排除；问 19 现象与故障码、001 组数据流（跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p172:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 172,
+   "printed_page_label": "162",
+   "section_id": "c04q17up",
+   "asset_id": "",
+   "locator": "MD page:172 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 19 现象/故障码/数据流起（跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p173:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 173,
+   "printed_page_label": "163",
+   "section_id": "c04q17up",
+   "asset_id": "",
+   "locator": "MD page:173 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：一体式水温传感器 4 端子定义与 3MΩ/∞ 实测、更换；问 20 现象与检查（铜垫片压痕，跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p173:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 173,
+   "printed_page_label": "163",
+   "section_id": "c04q17up",
+   "asset_id": "",
+   "locator": "MD page:173 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 20 检查分析（跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p174:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 174,
+   "printed_page_label": "164",
+   "section_id": "c04q17up",
+   "asset_id": "",
+   "locator": "MD page:174 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 20 排除；问 21 现象（P1271/P2106）与原理电路图（跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p175:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 175,
+   "printed_page_label": "165",
+   "section_id": "c04q17up",
+   "asset_id": "",
+   "locator": "MD page:175 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：奔奔电子节气门工作原理、2 倍相关性判据与实测（截断跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  }
+ ],
+ "open_questions": [
+  "本章六页均只读 MD 文字层、未开页图：图4-33~4-35 只按图题登记，图中细节未抽取",
+  "问 21 的线路检查与最终处理在 pdf 176 起，本页只到实测"
+ ]
+}

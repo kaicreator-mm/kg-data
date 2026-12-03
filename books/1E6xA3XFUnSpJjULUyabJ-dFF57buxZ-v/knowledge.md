@@ -2490,3 +2490,101 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p178:e4.  
 - **results_in**: 主调压阀上的磨损位置不同，主油压会表现为过高或过低，并分别引起换档冲击或打滑。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p178:e4.  
+- **results_in**: 主油压过低还会连带使离合器油压过低，离合器因此容易打滑、烧毁。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p179:e1.  
+- **has_cause**: 主调压阀过早磨损，除了阀芯本身制造工艺不耐磨之外，还因为它的工作状态让阀芯承受偏载、并出现偏离中心线的晃动，这会进一步加快磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p179:e1.  
+- **has_feature**: 为彻底解决主调压阀磨损而给出的改良方案（图12-5）：这款改良主调压阀外形与图12-4的原配阀芯不一样，加长的滑阀工作面让阀芯运动平稳性大为提高，表面又采用硬度高得多的硬阳极电镀层，耐磨能力因此显著提升。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p179:e1.  
+- **labelled_as**: 图12-1的图题标注为6L80油泵和下阀板。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p179:e2.  
+- **labelled_as**: 图12-2的图题标注为6L80上阀板。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p180:e2.  
+- **has_feature**: 该改良方案的另一大特色是借平衡油路的改道让油路设计更合理，而且不必对阀孔做复杂铰孔；只要油泵阀孔磨损不严重，就可以拿改良型主调压阀直接替换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p180:e1.  
+- **has_drawback**: 原配的油路塞装在油泵的一个盲孔里，塞子上的节流孔用来形成油路通道，但这条通道会对主调压阀的耐用性产生不利影响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p180:e1.  
+- **uses**: 改道做法是弃用带节流孔的原配塞，改用无节流孔的油路塞，并在其孔壁钻一个小孔打通主调压阀的平衡油路，让油路改道；所需物件为图12-5所示的一个钻头、一个自攻螺钉和一个改良油路塞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p180:e1.  
+- **has_step**: 拆卸第1步：把原配的定位销、增压阀总成和弹簧拆下来并保留，以便再次使用（参见图12-1）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p181:e1.  
+- **repaired_with**: 拆卸第2步：检查增压阀总成有没有磨损；一旦发现磨损，就以索奈克斯104520-01K增压阀修包予以更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p181:e1.  
+- **has_step**: 拆卸第3步：拆下原配主调压阀并丢弃（不再使用）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p181:e1.  
+- **has_step**: 改道第1步：在主调压阀平衡油路中找出带节流孔的那个塞子，以及它旁边的平衡油路开口。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p181:e1.  
+- **has_step**: 改道第2步：把修包附带的自攻螺钉旋入原配塞子的节流孔，深度要足以让螺钉稳定咬住塞子，然后用一把扁口鲤鱼钳把螺钉连同塞子一起拔出（图12-6）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p181:e1.  
+- **has_step**: 改道第3步：用图12-5中的索奈克斯钻头以45°角伸进已拔去塞子的孔，钻一个小孔穿透隔壁的平衡油路；小孔位置要尽量落在塞子孔上方（图12-6），免得新塞子装入后把它堵死；钻孔完成后彻底清洗该塞孔，清除全部杂质和铝切屑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p181:e1.  
+- **has_step**: 改道第4步：把图12-5中不带节流孔的塞子压进油路板的塞孔，直到完全坐稳，从而把盲孔封住；塞子边缘必须低于新钻小孔的通道，才能保证流量正常（图12-7）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p182:e1.  
+- **has_step**: 安装第1步：装入索奈克斯主调压阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p182:e1.  
+- **has_step**: 安装第2步：装回原配弹簧，顺序是先装小弹簧、再装大弹簧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p182:e1.  
+- **has_step**: 安装第3步：装回原配的增压阀总成，或者改用改良的增压阀104520-01K。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p182:e1.  
+- **has_step**: 安装第4步：装回原配的定位销。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p182:e1.  
+- **has_test_method**: 最后测试：按图12-8在指定端口做真空测试，要求真空压能保持在18inHg或更高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p182:e1.  
+- **labelled_as**: 图12-3的图题标注为6L50的主调压阀和增压阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p181:e2.  
+- **labelled_as**: 图12-4的图题标注为磨损的6L50主调压阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p181:e3.  
+- **labelled_as**: 图12-5的图题标注为改良型的主调压阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p181:e4.  
+- **labelled_as**: 图12-6的图题标注为对主调压阀的油路进行改道。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p182:e2.  
+- **labelled_as**: 图12-7的图题标注为堵住盲孔。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p182:e3.  
+- **controls**: 在6L系列阀体里，离合器增压阀的作用是控制每个离合器的充油速率和释油速率。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p182:e1.  
+- **results_in**: 离合器充油、释油速度一旦不正常，离合器接合与释放的时点就会跟着改变，于是出现各种换档故障，例如换档冲击或者打滑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p182:e1.  
+- **has_part**: 所有6L系列阀体中都装有三个相同的离合器增压阀，其分布位置见图12-9。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p182:e1.  
+- **controls**: 阀体上带“K”钢印位置的那个离合器增压阀，负责1、2、3、4档工作时需要接合的离合器油路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p182:e1.  
+- **controls**: 钢印“F”位置的那个离合器增压阀，负责3、5、倒档起作用时的离合器油路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p182:e1.  
+- **controls**: 钢印“B”位置的那个离合器增压阀，负责4、5、6档工作时的离合器油路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p183:e1.  
+- **results_in**: 这三个滑阀在阀孔内始终处于频繁往复振动的状态，很容易磨损阀体；阀孔在偏载力作用下被磨成不规则形状，离合器油压便从磨损区漏出，需要改变油压时实际控制跟不上，离合器控制对车辆负载转矩的灵敏度也就丧失了。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p183:e1.  
+- **results_in**: 离合器增压阀磨损后驾驶中的典型表现是：车辆轻负载或滑行时出现换档冲击，或者大载荷下换档时间过长而打滑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p183:e1.  
+- **labelled_as**: 图12-8的图题标注为安装后的真空测试。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p183:e2.  
+- **labelled_as**: 图12-9的图题标注为6L系列变速器的离合器增压阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p183:e3.  
+- **has_test_method**: 图12-10标出了这三个离合器增压阀油路的真空检测位置；测量F和B两处油路时，需要先堵住阀体反面的泄油口；图中箭头所指的每个位置都要做真空测试。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p183:e1.  
+- **has_limit**: 上述检测位置的真空压若维持不到16inHg以上，就需要修复阀体，或者直接更换阀体。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p183:e1.  
+- **repaired_with**: 修复方式（见图12-9）是先用专用工具包F-104740-TL，把磨损、失圆的阀孔铰孔修复。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p183:e1.  
+- **repaired_with**: 铰孔之后再配用专用离合器增压阀修包104740-01；这款改良滑阀能大幅延长使用寿命，滑阀与阀孔之间的密封性也更好，对变速器性能提高有帮助。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p183:e1.  
+- **compatible_with**: 这款改良型离合器增压阀可以装在阀体三个位置中的任何一处；适用的阀体涵盖6L45、6L50、6L80、6L90各型号，即全部6L系列阀体。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p183:e1.  
+- **labelled_as**: 图12-10的图题标注为离合器增压阀油路的检测位置。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p183:e4.  
+- **has_common_fault_point**: 6L系列阀体中另一个常见故障点是回位补偿调压阀（见图12-11）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p183:e1.  
+- **addresses**: 离合器需要释放时，其压力腔里的油压会泄掉，但往往仍有残余油留在压力腔中；离合器旋转时，这些残余油受离心力作用会对离合器施加压力，使离合器在本不该作用的时候接合。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p183:e1, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p184:e1.  
+- **controls**: 6L系列变速器的离合器带有帮助它回到释放位置的回位弹簧；需要释放时，经回位补偿调压阀调节后的油压被传送到离合器鼓，用来抵消残余油的离心作用，让离合器保持在释放位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p184:e1.  
+- **results_in**: 该滑阀不断磨损阀孔时，油压会从这里泄漏，滑阀便无法准确调节出合适的回位补偿油压，离合器接合与释放的正时性被破坏；由此产生的驾驶故障有：换档生硬、CPC故障码，还有升档/降档冲击以及换档品质不佳。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p184:e1.  
+- **has_test_method**: 回位补偿油路的测试点见图12-12，该处真空压必须维持在18inHg以上，达不到就要修复或更换阀体。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p184:e1.  
+- **repaired_with**: 此处的修复采用改良的阀套加滑阀设计（图12-11）：使用材质、阀套设计和新标定的弹簧都做了升级改良，使用寿命大幅提高，油压密封性也更好；另一个优点是可以直接替换，不必铰孔或做任何机加工。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p184:e1.  
+- **labelled_as**: 图12-11的图题标注为回位补偿调压阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p184:e2.  
+- **labelled_as**: 图12-12的图题标注为回位补偿调压油路的测试位置。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p184:e3.  

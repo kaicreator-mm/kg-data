@@ -2769,3 +2769,171 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e8.  
 - **has_part**: 断开式转向桥（红旗7560型轿车实例）通过上、下球头销与转向节相连，转向节是其组成部分之一。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e4.  
+- **has_purpose**: 安装车轮时预置一定的外倾角，是为了防止满载后汽车前部承载变形而出现车轮内倾，从而避免轮胎磨损加快。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p163:e1.  
+- **has_purpose**: 地面作用于车轮的垂直反力沿轮毂轴向的分力会把轮毂压向外端小轴承；设置外倾角可减轻外端小轴承及轮毂紧固螺母的负荷，避免严重时车轮脱出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p163:e1.  
+- **has_purpose**: 车轮带有外倾角后还能与拱形路面更好地相适应。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p163:e1.  
+- **has_limit**: 外倾角偏大虽对行驶安全和操纵有利，但过大的外倾角会加剧轮胎的横向偏磨，并使油耗增多。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p163:e1.  
+- **has_value**: 现代汽车的前轮外倾角通常设定为1°左右，部分车型接近垂直，也有的取负值。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p163:e1.  
+- **determined_by**: 前轮外倾角取决于转向节的结构：转向节装到前轴上之后，其轴颈相对水平面向下倾斜，前轮安装后因此形成外倾。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p163:e2.  
+- **has_definition**: 两前轮安装后，在过车轮轴线且与地面平行的平面内，两车轮前端略向内收拢的现象称为前轮前束；左右两轮后方距离A与前方距离B之差（A−B）称为前轮前束值。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p163:e3.  
+- **has_purpose**: 前轮前束用于消除前轮外倾带来的不利影响：外倾使车轮纯滚动时趋向车外一侧运动，两前轮因此产生向内滑动的趋势；设有前束后两轮前滚会产生向外的滑动，两种滑动方向相反、互相抵消，使两前轮近似纯滚动地向前运动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p163:e3.  
+- **has_purpose**: 前轮前束还能抵消滚动阻力造成的两前轮前端向外张开的趋势，使两前轮大体上平行地向前滚动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p163:e3.  
+- **has_figure**: 图20-9 为前轮前束示意图（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p163:e5.  
+- **has_reason**: 随着道路条件改善、现代轿车速度提高，许多高档轿车需设置四轮定位；对前轮驱动汽车和独立后悬架汽车而言，若后轮定位不当，即使前轮定位良好，仍会出现操纵性不良和轮胎早期磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p163:e4.  
+- **includes**: 后轮定位的内容之一是后轮外倾（后轮外倾角）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p163:e4.  
+- **includes**: 后轮定位的内容之二是后轮前束（书中编为第(2)项）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p163:e4.  
+- **includes**: 后轮定位的内容之三是驱动力作用线（书中编为第(3)项）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p164:e3.  
+- **has_value**: 最理想的状况是四个车轮的运动外倾角都为零，此时轮胎与路面接触良好，可获得最佳的牵引性能和操纵性能。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p163:e4.  
+- **has_property**: 车轮外倾角不是静态的，会随悬架上下移动而改变，车辆加载、悬架下沉即引起外倾角变化；为补偿载荷，采用独立悬架的车辆大多带有较小的正后轮外倾角。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p163:e4.  
+- **has_purpose**: 部分前驱汽车的后轮采用负外倾角：可加大车轮接地点的跨度、提高汽车横向稳定性，同时抵消高速行驶且驱动力较大时车轮出现的负前束（前张），以减少轮胎磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p163:e4.  
+- **has_definition**: 后轮前束的定义与前轮前束相似；后轮前束不当时，后轮轮胎会被擦伤，还会引起转向不稳定并降低制动效能。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p163:e4.  
+- **has_property**: 后轮前束也是静态量，悬架摇动和反弹时会发生变化；滚动阻力和发动机转矩对它同样有影响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p163:e4, book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p164:e1.  
+- **has_reason**: 前轮驱动车辆的后轮为从动轮，驱动力经纵臂作用到后轴上，使后轴产生一定弯曲、车轮出现前张趋势（图20-10）；预先设置一定的后轮前束可以抵消这种前张。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p164:e1.  
+- **has_value**: 后轮驱动车辆的后轮适合取负前束；独立悬架的后驱动轮则应尽可能采用负前束。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p164:e1.  
+- **has_value**: 汽车在路面行驶时，最理想的状态是所有车轮的运动前束量都为零，配备防抱死制动系统的车辆尤其如此。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p164:e2.  
+- **may_indicate**: 在滑湿路面上制动时，不正确的前束会影响制动平衡性；为防止滑移，防抱死制动会一开一合地循环工作；没有防抱死制动系统时，地面驱动力受到干扰就可能引发无法控制的滑移。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p164:e2.  
+- **has_definition**: 若两后轮相互平行且与整车平行，驱动力作用线就垂直于后轴并与车辆纵轴线重合；若一个或两个后轮前端偏里、偏外，或一轮相对另一轮略微后缩，作用线便偏离中心线形成驱动力偏离角，车辆会朝与偏离角相反的方向偏行，例如作用线偏右时汽车向左侧跑偏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p164:e3.  
+- **may_indicate**: 驱动力偏离角会使车辆在冰、雪或湿滑路面上的方向稳定性变差，在制动或急剧加速时有时会引起车辆跑偏；用于转向控制的前轮要克服后轮的此种作用，因此偏离角还会加剧轮胎磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p164:e3.  
+- **adjusted_by**: 重新调整后轮前束可使驱动力作用线回到中心；多数前轮驱动车辆可在后轮轮毂轴与后轴之间放置前束/车轮外倾角垫片，或使用偏心轴套组来调整，也可采用厂家提供的方法。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p164:e3.  
+- **has_definition**: 汽车车架也称大梁，上面安装发动机、变速器、传动轴以及前桥、后桥、驾驶室、车厢等总成部件；车架一般由纵梁和横梁组成，用来支承和连接汽车各零部件，并承受汽车的载荷。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p164:e4.  
+- **has_property**: 汽车静止时车架主要承受垂直静载荷；在不平道路上行驶时工作条件大为恶化，车架在动载荷作用下的弯曲应力比静载时大3～4倍。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p164:e4.  
+- **has_requirement**: 对车架的要求之一：满足汽车总体布置要求，在复杂行驶过程中，固定在架上的部件、总成以及管路、支架等附件相互间不得发生运动干涉，以保证汽车正常行驶。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p164:e4.  
+- **has_requirement**: 对车架的要求之二：要有合适的强度，能承受由各总成传来的力和力矩，在各种复杂受力情况下不被破坏，并具备足够的疲劳强度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p164:e4.  
+- **has_requirement**: 对车架的要求之三：要有足够的刚度。在崎岖路面行驶时车架可能发生扭转变形及纵向平面内的弯曲变形；一侧车轮遇到障碍时，还可能使两根纵梁产生纵向相对位移、整个车架呈菱形。这些变形会改变安装在车架上各机件的正确相对位置，破坏机件正常工作并加速其磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p164:e4.  
+- **has_requirement**: 对车架的要求之四：结构应当简单，尽量减少车架重量，并使装在车架上的机件易于拆装。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p164:e4.  
+- **has_requirement**: 对车架的要求之五：形状要尽可能与车身及各总成配合，以降低汽车重心、加大前轮转向角，从而有助于提升行驶稳定性与机动性；这一点对轿车和大客车尤为重要。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p164:e4.  
+- **has_type**: 车架的结构型式之一是边梁式车架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p165:e1.  
+- **has_type**: 车架的结构型式之一是中梁式车架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p165:e3.  
+- **has_type**: 车架的结构型式之一是综合式车架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p166:e2.  
+- **has_type**: 车架的结构型式之一是半车架（短车架）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p166:e2.  
+- **has_type**: 车架的结构型式之一是无梁式车架（承载式车身）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p166:e3.  
+- **has_definition**: 边梁式车架又称梯形车架，由两根纵梁和若干根横梁以铆接或焊接方式连成刚性框架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p165:e1.  
+- **has_structure**: 边梁式车架的纵梁以低合金钢钢板冲压制造，截面多为槽形，也见Z字形与箱形截面；按车型与结构布置需要，纵梁可在水平面或纵向平面内做成弯曲的，断面也可等断面或非等断面。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p165:e1.  
+- **has_structure**: 横梁既用来保证车架的扭转刚度、承受纵向载荷，又用来支承汽车上的主要部件；载重量为5～10t的货车通常约有7～8根横梁。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p165:e1.  
+- **applied_to**: 边梁式车架便于布置其他总成，也有利于改装变型车和发展多品种汽车，因此被广泛采用于货车和大多数特种汽车上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p165:e1.  
+- **has_structure**: X型车架由两段不同的纵梁和X梁等组成；受扭力作用时，X梁能把扭矩转化为弯矩，因而可提高车架的抗扭刚度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p165:e2.  
+- **has_limit**: 狭长的车架上不宜采用X梁，因为X梁太长时，受压的一根可能丧失稳定而失去抗扭能力；目前小客车较多采用X型车架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p165:e2.  
+- **has_definition**: 中梁式车架又称脊骨式车架：中梁为管形，传动轴装在管内；主减速器壳通常固定在中梁尾端，形成断开式驱动桥；中梁前端做成伸出的支架，用来固定发动机。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p165:e3.  
+- **has_advantage**: 中梁式车架的优点：扭转刚度较大，车轮有较大的运动空间，可获得很高的机动性；与同吨位汽车相比车架较短；还能起到封闭传动轴的防尘套作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p166:e1.  
+- **has_disadvantage**: 中梁式车架的缺点：制造工艺复杂、精度要求高，总成安装比较困难，且给保养和修理带来很多不便；目前主要用在小客车和越野汽车上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p166:e1.  
+- **has_definition**: 综合式车架是中梁式车架的变型：纵梁前段为叉形、后段为管式；叉形部分用来安装发动机，悬伸出来的支架用来固定车身。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p166:e2.  
+- **has_definition**: 有些轿车为减轻车架重量、尽量轻量化而采用半车架（又称短车架）：在车身前部设有一段车架，发动机和前悬架安装在它上面，可使车身局部得到加强。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p166:e2.  
+- **has_definition**: 部分轿车和大客车取消车架，以车身兼代车架作用：所有部件固定在车身上，全部力由车身承受，称为无梁式车架，也称承载式车身。一汽奥迪100、上海桑塔纳、捷达/高尔夫和天津夏利均为承载式车身。公共汽车及长途大客车多数采用全金属承载式车身，其中大部分是有骨架式，一部分大客车采用无骨架承载式车身。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p166:e3.  
+- **has_defect**: 车架是汽车的骨架，服役中受力十分复杂，容易出现弯曲变形、裂纹、锈蚀以及连接部位松旷等问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p166:e4.  
+- **may_indicate**: 车架弯曲、扭转变形会破坏各总成的相对位置，引起总成早期损坏，例如影响前轮定位准确性、加速轮胎磨耗、改变变速器/传动轴/悬架的位置、影响行驶稳定性和制动效果，故应及时检修。检验前先把车架清洗干净，查看纵、横梁有无裂纹和折断，再检查是否扭斜或弯曲，最后予以校正。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p166:e4.  
+- **inspected_by**: 车架扭斜多由意外事故使纵梁单侧受力造成；检验车架是否扭斜，一般以测量对角线来判断。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p166:e5.  
+- **includes**: 车架扭斜检验采用三段法：以边梁式车架钢板弹簧支座上的钢板销孔轴线为基准构成三个矩形框（图20-16），通过测量每个矩形框两条对角线的长度差及其位置误差，判断车架在垂直方向和水平方向上的变形；该法优点是定位基准精度高、测量准确。技术标准：车架上钢板销孔中心沿前后、左右方向的距离，其两条对角线长度之差不得超过5mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p166:e5.  
+- **inspected_by**: 车架发生较大弯曲变形时用肉眼即可判断；变形较小时，须借助拉线、直尺和角尺来检查纵梁直线度与垂直度（见图20-17、图20-18）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p166:e6.  
+- **has_limit**: 采用拉线法检查直线度时，车架上平面处的最大弯曲量限值为5mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p167:e1.  
+- **has_limit**: 用角尺检验纵、横梁垂直度时，最大离缝距离不应超过0.5mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p167:e1.  
+- **has_limit**: 以直尺检查纵梁侧面弯曲，其最大弯曲量的限值为5mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p167:e1.  
+- **has_limit**: 为保证前、后桥平行、减少行驶阻力和配合件磨损，相应的左、右钢板弹簧销应处于同一中心线上。检验时用两根外径与销孔滑配、另一端车削成锥状的笔直圆棒，分别插入左、右钢板弹簧销孔中使两圆棒尖端接触，其允差为1mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p167:e2.  
+- **inspected_by**: 把车架彻底清洗并清除锈蚀后，即容易发现车架裂纹；这种断裂损伤通常发生在最大弯曲力矩与最大扭力处。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p167:e3.  
+- **repaired_by**: 车架弯曲、扭曲变形超过允许限度时应予校正：变形不大可用液压机具冷压校正；变形严重时把车架拆散，将纵梁与横梁各自校正后再重新铆接，必要时可加热校正，但要注意控制温度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p167:e4.  
+- **has_step**: 车架出现裂纹应进行手工电弧焊焊修。工艺：先认真清洁除锈，必须彻底清除接头两侧的旧漆层；再在裂纹两端打止裂孔，孔径为3～6mm，并在裂纹处开V形坡口（图20-19）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p167:e4.  
+- **has_step**: 焊修工艺之三：选用碱性低氢型焊条，以直流电源反接、100～140A的大电流施焊，焊后把焊缝边缘修磨光滑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p168:e2.  
+- **has_step**: 焊修工艺之四：裂纹较长或受力较大的部位，焊后应用腹板加强，腹板可焊接或铆接到车架上（图20-20）；采用铆焊结合的方法时应先焊后铆。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p168:e2.  
+- **has_limit**: 车架纵梁焊接时，图20-21所示阴影区禁止施焊；若在环境温度低于0℃的条件下施工，焊接部位应当预热到100～150℃。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p168:e2.  
+- **has_limit**: 焊后应将焊渣清除干净；焊缝应光滑、平整，无气孔、灰渣等缺陷；咬边深度限0.5mm以内，咬边长度不得超过焊缝全长的15%。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p168:e2.  
+- **has_scope**: 汽车车桥包括驱动桥、转向桥、转向驱动桥和支持桥四种，书中本节只介绍转向桥的维修。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p168:e3.  
+- **may_indicate**: 转向桥直接关系汽车行驶的稳定性和安全性；长期运行中因承受路面传来的各种力、力矩及冲击载荷，各零件会发生磨损、变形、裂纹和车轮定位参数改变等耗损，使汽车行驶时出现方向不稳、转向沉重、前轮摇摆、行驶跑偏等不同程度的故障，加大驾驶员劳动强度，甚至影响行驶安全。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p168:e3.  
+- **has_defect**: 前轴的耗损主要是变形、裂纹，以及主销孔、钢板弹簧座与定位孔的磨损；这类损伤会损害前轮定位精度与行车安全，并使轮胎磨损加快。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p168:e4.  
+- **repaired_by**: 前轴裂纹检修：将前轴清洗干净后，用磁力探伤法或浸油敲击法检验；出现裂纹应更换前轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p168:e4.  
+- **has_limit**: 钢板弹簧座用直尺、厚薄规检验平面度（图20-22），平面度误差应不大于0.4mm，超过时应修磨；座平面磨损大于2mm、定位孔磨损大于1mm时，应堆焊修复或换用新件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p168:e4.  
+- **has_figure**: 图20-10 为前驱汽车后轴受力变形示意图（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p164:e5.  
+- **has_figure**: 图20-11 为东风EQ1090E型汽车车架图，图注标注：1保险杠、2挂钩、3前横梁、4发动机前悬置横梁、5发动机后悬置横梁、6纵梁、7驾驶室后悬置横梁、8第四横梁、9后钢板弹簧前支架横梁、10后钢板弹簧后支架横梁、11角撑横梁组件、12后横梁、13拖钩部件、14蓄电池拖架（图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p165:e4.  
+- **has_figure**: 图20-12 为轿车X型车架图，图注标注：1 X梁、2后纵梁、3底板、4中间边梁、5底板纵梁（图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p165:e4.  
+- **has_figure**: 图20-13 为具有中梁式车架的汽车发动机及底盘示意图（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p165:e4.  
+- **has_figure**: 图20-14 为综合式车架图（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p166:e7.  
+- **has_figure**: 图20-15 为半车架（短车架）图（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p166:e7.  
+- **has_figure**: 图20-16 为车架钢板弹簧座孔中心距及对角线的检验示意图（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p167:e5.  
+- **has_figure**: 图20-17 为车架纵梁直线度的检验图，分(a)直尺检验与(b)拉线法检验两式（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p167:e5.  
+- **has_figure**: 图20-18 为车架纵、横梁垂直度的检验图，使用角尺（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p167:e5.  
+- **has_figure**: 图20-19 为焊前裂纹处理图，图注含90°、2/3纵梁厚度、2～2.5等尺寸标注（OCR 数字散落，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p168:e1.  
+- **has_figure**: 图20-20 为腹板的铆接图，图注示纵梁与腹板（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p168:e5.  
+- **has_figure**: 图20-21 为车架纵梁禁焊区图，阴影区禁止施焊（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p168:e5.  
+- **has_figure**: 图20-22 为钢板弹簧座平面度的检验图（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p168:e5.  

@@ -2476,3 +2476,185 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p151:e2.  
 - **shown_in_figure**: 图 4-16 电路图及继电器结构（图面未目检）。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p151:e1.  
+- **has_symptom**: 现象：一辆 2008 款一汽大众捷达 CIF（装 BJG 发动机，已行驶 13000km），熄火后偶发前照灯近光灯仍然点亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p152:e1.  
+- **has_note**: 背景：2008 款以后捷达为解决组合变光开关触点承流有限、变光时大电流产生电弧与过热的问题，加装了变光继电器，使触点耐流满足负载额定电流；但继电器电气参数不符合要求时，仍会产生变光开关线路故障。J12 各端子括号内为零件引脚编号、括号外为电路图编号（图 4-17）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p152:e1.  
+- **has_step**: 检测：J12 的 T9/9 引脚经 K 标注线连到组合开关近光档、由此引入控制电压；T9/2 接近光灯；组合开关置于近光档时，近光灯经 T9/4 从 30+ 电源得到供电而点亮。拆下 J12 后近光灯熄灭，以 T9/9 为基准测电压为 0——可见近光灯常亮并非变光开关没有切断供电，故障点可锁定在 J12；再测 J12 的近光灯控制引脚 T9/2 与 T9/4，呈接通状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p153:e1.  
+- **root_cause**: 拆解继电器发现近光灯控制执行端子触点处于常接通状态；轻拔触点回位弹簧即断开。触点表面无粘连与发黑，因触点材质不良或受负载/温度影响受热粘着的可能性较小，初步分析是 J12 的触点回位弹簧品质达不到使用寿命要求，造成 J12 偶发性触点不回位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p153:e1.  
+- **has_fix**: 更换零件号为 1GD 919 313 的前照灯变光继电器 J12，故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p153:e1.  
+- **shown_in_figure**: 图 4-17 变光继电器 J12 连接电路图（图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p152:e2.  
+- **has_symptom**: 现象：一辆 2012 年出厂的长安新羚羊手动变速器轿车（累计行驶约 5600km），发动机故障指示灯常亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p153:e2.  
+- **has_step**: 诊断：接检测仪调出两个故障码——P0030（氧传感器控制线路开路）、P0134（上游氧传感器信号线路故障）（图 4-18）；读数据流发现 1 号氧传感器信号电压一直停在 6.47V 无变化（图 4-19），数据异常。结合故障码认为是氧传感器加热线路及信号线路故障所致。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p153:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p154:e1.  
+- **has_step**: 线路排查：断开蓄电池负极后测氧传感器加热器电阻 14.3Ω（正常）；1 号（上游）氧传感器加热器回路导线无断路、无对搭铁短路。接回负极、接通点火开关，测发动机线束上氧传感器线束插接器红色导线（加热器电源线）电压为 6.19V——异常，正常接通点火开关后该电压应不低于 10V。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p154:e1.  
+- **root_cause**: 继续检查：在仪表台下方发现红色线束插接器，剖开发动机线束外皮又发现一个 5A 熔丝插接器（图 4-20）。实测：红色插接器端子 1 与主继电器红黑导线导通（图 4-21）；其端子 3 与 5A 熔丝插接器红黑导线导通；而端子 3 与熔丝插接器上的红色线断路——即 5A 熔丝连接不良；熔丝插接器至氧传感器间的红色导线本身导通。判定氧传感器加热器电源电路断路。因另有 P0134，又测信号线路：拆下 ECM 导线侧插接器，测 1 号氧传感器与 ECM 插接器间的橙色和绿蓝色导线，无断路、无对搭铁短路、与加热线路也无短路——信号线路无异常。后查资料得知氧传感器加热器控制线路电源故障会导致氧传感器信号电压不正常。故障就是 5A 熔丝插接器断路所致。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p154:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p155:e1.  
+- **has_fix**: 排除：修复 5A 熔丝插接器上的断路点，清码后起动发动机保持怠速约 10min，故障灯不再点亮；调取故障码显示系统正常、无码储存，故障完全排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p156:e1.  
+- **shown_in_figure**: 图 4-18 故障车内的故障码储存；图 4-19 故障车 1 号氧传感器的信号电压；图 4-20 发动机线束中的 5A 熔丝插接器；图 4-21 1 号（上游）氧传感器控制电路（图面均未目检）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p153:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p154:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p155:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p156:e1.  
+- **has_symptom**: 现象：一辆厦门金龙 XMQ6116CB 客车（已行驶 20 万km），接通空调开关不到 1min 就停止制冷，控制面板制冷工作指示灯熄灭、故障指示灯不亮，只有弱内循环风，空调压缩机离合器发出咔咔打滑声、接合盘不接合。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p156:e2.  
+- **has_step**: 电源结构：整车由主、副两台发电机供电——两台发电机的型号规格登记在本问的发电机实体标签上；主发电机带蓄电池、负责用电设备和蓄电池，副发电机不接蓄电池、专为空调系统供电。整车电源对空调系统只起控制作用，空调的大部分用电设备靠发电机供电，所以排查重点在供电系统，怀疑电源欠电压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p156:e2.  
+- **has_step**: 测量：打开空调时仪表板电压 27V 正常——排除主发电机故障；测副发电机输出端电压为 20V，发电量明显不足。按工作原理图（图 4-22，图注 1-12：蓄电池、整车电源总开关、起动电源总开关、起动保护继电器、起动机、有/无蓄电池发电机、仪表电源继电器、电压表、空调控制开关、空调控制继电器、滤波电容），无蓄电池发电机要在开空调时由控制机构对 IGN 接线柱提供励磁电流才输出电流。打开空调怠速测 IGN 接线柱电压（本页截断，续于 pdf 158）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p157:e1.  
+- **shown_in_figure**: 图 4-22 主、副发电机工作原理图（图注 1-12）（图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p157:e2.  
+- **has_step**: 励磁排查：开空调怠速时 IGN 接线柱电压为 18.5V，怀疑励磁电流不够；拆下副发电机 IGN 线，从蓄电池正极引线对 IGN 接线柱他励励磁——转速 1500r/min 时发电机输出 26V，开空调后降为 20V，显然是副发电机发电量不够。解体后测整流元件正常、调节器静态各接线柱间电阻符合要求、电刷接触磨合良好、铜环径向跳动合格、磁场绕组电阻 8.0Ω 也正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p158:e1.  
+- **has_step**: 经验试验法（不装调节器）：电刷架二插脚串接一试灯，通 12V 时转子磁场绕组生磁、试灯（12V/21W）亮、磁场绕组间电压 6.6V，手转传动带盘时发电机 +B 端电压 2.5～2.7V；通 24V 时磁场绕组间电压 10.7V、手转能有 3.8～4.2V；再接 24V 电源用 24/21W 试灯试验，+B 柱只有 2.8V——输出电压不够，确定不是调节器故障。再次解体重点查定子绕组，发现三相输出线中一相的输出接头有跳火发黑痕迹（铆接不好所致），重新处理接头并用焊锡焊好，装复后一切正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p158:e1.  
+- **has_note**: 故障分析：该型发电机定子绕组为星形连接，三相电势平衡时调节器以二相间电势作为调节电压的依据——只要一相输出不正常，就会限制发电机励磁电流，造成发电不正常。书中点评：对不知调节器好坏又无专用试验设备的发电机，可用上述经验法测静态、动态技术参数来确定好坏，是排故捷径。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p158:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p159:e1.  
+- **has_symptom**: 现象：着车后发电不稳，车上电压表约 2s 一次有规律左右摆动；开灯时大小灯亮度随之有节奏地明暗变化（白天也能分辨）；数字万用表测电压在 27～31V 间变动，与灯光变化同步。调换新发电机和调节器均不能排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p159:e2.  
+- **has_step**: 诊断：该车发电机配外装外接地式电子调节器。怠速时把调节器上的 F 接线拆下直接接地，发电稳定、故障消失——按图 4-23 的电子调节器原理分析：调节器 + 接柱上的电源电压同时是其内部基准/比较电压，调节器据此控制磁场绕组电流通断，把全车电压稳定在规定范围；若此电压因线路原因不能被及时检测，电压就稳定不住。于是把调节器 + 搭铁火线拆下，另用导线从发电机电枢接柱直接引火线到调节器 + 接线柱——发动车后电压稳定，说明原调节器火线有问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p159:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p160:e1.  
+- **root_cause**: 根源：熔断器盒上有两处插座塑料件过热变形——即点火开关来的火线单插头经第 6 道熔丝送到调节器中心火线的插头。拆下熔断器盒发现这两处背面的印制电路板封胶受热熔化脱落、焊锡也已熔化。成因链条：插头插接不牢、松动→通电发热→导体表面受热氧化、电阻增大→更大电流热效应→焊点熔化、电流受阻→调节器对电压变化反应不灵敏、电压波动范围增大、调整速率延长，引发故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p160:e1.  
+- **has_fix**: 修复：用砂纸或钢锯条把过热处打磨干净，重新锡焊，插接件清洁后插牢固——发动车试验一切正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p160:e1.  
+- **has_note**: 故障总结：此类原因也可引起发电量偏大——整车电压超出规定值 1V 左右、调换调节器无效，可按此法查找原因。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p160:e1.  
+- **shown_in_figure**: 图 4-23 电子电压调节器原理图（图面未目检）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p159:e2.  
+- **has_symptom**: 现象：一辆 2007 年江西昌河铃木生产的昌河北斗星（装 K14B 发动机，行驶 8 万多km）怠速不稳，低速排气管有「突突」声并伴发动机抖动，加速和满载能力变差。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p160:e2.  
+- **has_step**: 前段排查：读故障码显示无码；检测传感器、执行器及线路均正常；曾被误判为 ECU 损坏、用原厂件替换故障仍在。接手后询问得知没读过数据流——用车灵通 C186 诊断仪读 K14B（日立系统）怠速动态数据流，诊断报告（瞬时值）见表 4-3。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p160:e2.  
+- **has_reference**: 表 4-3 K14B（日立）诊断数据流（MD 双列交错按配对归位，16 项）：发动机转速 831r/min；目标转速 752r/min；怠速空气控制阀 14%；冷却液温度 88℃；进气温度 82℃；节气门位置传感器 1.0V；EGR 步进电动机负荷 0%；歧管压力 64kPa；大气压力 85kPa；喷油脉宽 4.457ms；氧传感器电压 0.931V；短期燃油修正 B1 -30%；长期燃油修正 B1 6%；总燃油修正 B1 -25%；炭罐净化率负荷 0%；节气门位置 0%；点火提前角 8°；蓄电池电压 13.8V。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p161:e1.  
+- **has_reference**: 表 4-4 诊断数据流中的异常数据（3 项）：1) 进气歧管压力实测 64kPa 对正常 40kPa 左右——进气压力太高；2) 喷油脉宽实测 4.457ms 对正常 2ms 左右——喷油量太多；3) 氧传感器电压始终大于 500mV 对正常 100～900mV——混合气太浓。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p161:e2.  
+- **root_cause**: 分析：进气歧管压力太高导致喷油量太多，氧传感器电压始终大于 500mV 说明混合气太浓——喷油量虽增大，但含氧 21% 的空气量没有增大；而歧管压力太高说明增加压力的部分不是空气而是废气，由此判断废气再循环电磁阀常开。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p162:e1.  
+- **has_fix**: 排除：检查发现废气再循环电磁阀积炭过多、阀门被卡死在常开位置——清除阀体积炭后装复，故障排除（处理前后状态见图 4-24：a 故障状态积炭卡死常开、b 正常状态清洗后阀门复位）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p162:e1.  
+- **shown_in_figure**: 图 4-24 废气再循环电磁阀清洗前后状态（a 故障 b 正常）（图面未目检）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p162:e1.  
+- **has_symptom**: 现象：一辆 2009 年产捷达伙伴（BJG 发动机，行驶 4 万km），表板上废气排放灯报警，行驶中无异常感觉。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p162:e2.  
+- **has_step**: 检查：读出故障码 16724——凸轮轴位置传感器电路故障；怠速时读 01-08-12 组 3 区和 4 区数据均异常，这两个数据分别表示凸轮轴的两个特定位置（含义及正常值见图 4-25）——说明发动机控制单元未得到凸轮轴位置数据。查电路（图 4-26）：凸轮轴位置传感器 G40 的 T3a/1 脚为供电端、T3a/3 脚为控制单元内部搭铁端、T3a/2 脚接控制单元 T80/80 脚提供信号。用诊断仪波形功能测 T80/80 脚信号——波形为非周期脉冲（图 4-27），脉冲幅度仅 2.55V；发动机正常运转时该波形应为周期脉冲、幅度 5V。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p162:e2.  
+- **has_step**: 划界：把 G40 插接器断开后，T80/80 脚的波形变成 2.5V 直流电压。凸轮轴位置传感器属于霍尔器件，可当成一个有导通、截止两种状态的开关看待——把线路断开，就等于模拟了传感器的截止状态；处于截止状态时信（号接下页，续于 pdf 164）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p163:e1.  
+- **shown_in_figure**: 图 4-25 凸轮轴位置数据；图 4-26 电路图；图 4-27 波形（图面均未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p163:e1.  
+- **root_cause**: 划界结论：线路断开后截止状态的信号电压直接反映发动机控制单元 T80/80 脚的输出电压——标准应为 5V，实际只有 2.5V，可见故障在发动机控制单元内部。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p164:e1.  
+- **has_fix**: 排除：更换发动机控制单元后再测同一信号（图 4-28），波形为正常的周期性方波脉冲，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p164:e1.  
+- **shown_in_figure**: 图 4-26 控制电路图；图 4-27 凸轮轴位置传感器信号异常波形；图 4-28 凸轮轴位置传感器信号正常波形（图面均未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p164:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p165:e1.  
+- **has_symptom**: 现象：一辆 2009 年产的比亚迪 1.8L MT 豪华型 F6（行驶约 6000km），刮水系统无间歇档，其他档位工作正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p165:e2.  
+- **has_note**: 电路特点：该车刮水系统采用 CAN 通信技术，控制方式与普通刮水电路不同。刮水组合开关（图 4-30）共 5 个档位——高速 HI、低速 LO、间歇 INT、关闭 OFF、点动 MIST；未用时停在 OFF，只有点火开关接通时刮水器才能有效使用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p165:e2.  
+- **has_step**: 间歇档电路（1）：OFF 向上拨 1 个位置到 INT——组合开关内 CPU 收到该档位信息（搭铁信号）后，经 X224 插接件 1#、2# 针脚穿过仪表板下熔丝/继电器盒中的多路集成控制模块，用 CAN 通信把档位信号送到继电器控制模块 RCM（位于前舱配电盒内，图 4-31）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p165:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p167:e1.  
+- **has_step**: 间歇档电路（2）：RCM 收到信号后经内部电路处理，通过 RCM-9 端子控制 KM2 继电器线圈接地，KM2 常开触点闭合，经 KM1 常闭触点使刮水器高速转动；同时 RCM 按设定程序控制 RCMJ 端子的搭铁时间，实现固定间隔刮水，并给出信号使复位器工作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p167:e1.  
+- **has_step**: 低速档电路（2）：OFF 向上拨 2 个位置到 LO——CPU 经 CAN 传给 RCM，RCM 经 RCM-8 端子控制 KM2 线圈接地使 KM2 常开触点闭合，同时经 RCM-8 端子控制 KM1 线圈接地使 KM1 常开触点闭合，刮水电动机 X106-2 端子通电、低速转动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p167:e2.  
+- **has_step**: 高速档电路（3）：OFF 向上拨 3 个位置到 HI——CPU 经 CAN 传给 RCM，RCM 经 RCM-9 端子控制 KM2 线圈接地、KM2 常开触点闭合，并经 KM1 常闭触点使刮水电动机 X106-1# 端子通电、高速转动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p167:e3, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p168:e1.  
+- **has_step**: 点动档（4）：OFF 向下拨到 MIST——手不松开开关则刮水器一直工作，松手后开关自动回 OFF、刮水器停止。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p168:e1.  
+- **has_step**: 洗涤（5）：开关手柄拉向转向盘并保持——清洗液从风窗前喷嘴喷出、刮水器同时动作；放开后立即停止喷水但刮水器仍动作数下。洗涤信号 ON 时 CPU 经 CAN 传给 RCM，RCM 经 RCM-14 端子控制 KM3 线圈接地、KM3 常开触点闭合、洗涤器电动机转动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p168:e1.  
+- **has_step**: 诊断思路（6）：间歇档工作依赖电源与接地正常、组合开关发出档位信号、CAN 总线传输至 RCM、RCM 处理后控制内部刮水器开关继电器 KM2 触点吸合。只是间歇档失效而其他档正常，可确定电源（含熔丝）与搭铁正常——检修重点在信号输出（组合开关）、信号处理（RCM）及相关线路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p168:e1.  
+- **has_step**: 组合开关检查（7）：断开点火开关拔下 8PIN 插接件 X224（图 4-32），端子无弯曲、松脱或腐蚀；测组合开关 1# 端子与前舱配电盒 I 接口 10PIN 插接件端子间电阻，确定线路与 CAN 传输（组合开关至前舱配电盒）正常。换新组合开关试验故障依旧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p168:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p169:e1.  
+- **has_fix**: 排除（3）：组合开关信号输出完整仍无间歇档，判断继电器控制模块 RCM 内部电路故障、不能正确给出指令。因 RCM 与前舱配电盒总成为整体式、不能单独更换，更换前舱配电盒总成后故障排除；把旧组合开关装回，刮水系统工作正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p169:e1.  
+- **shown_in_figure**: 图 4-29 刮水系统电路图；图 4-30 刮水器组合开关；图 4-31 继电器控制模块 RCM；图 4-32 刮水器组合开关 8PIN 插接件（图面均未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p166:e1.  
+- **has_symptom**: 现象：捷达两气门发动机车型，ABS 灯有时在行驶途中突然亮起、有时又自动熄灭，毫无规律（后续诊断在 pdf 170 起）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p169:e2.  
+- **has_step**: 诊断：VAG1552 调码只有一个右后轮转速传感器故障码，清码路试正常，但车主开走后 ABS 灯又亮、仍是同一码。可能成因六条：①右后轮传感器故障；②右后轮轴承间隙过大致信号波形错误；③传感器和齿圈过脏使间隙变小；④ABS 线束断路/短路；⑤ABS 控制器内部故障；⑥其他电子信号干扰。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p170:e1.  
+- **has_step**: 逐一排查：拆后座找到两后轮传感器插头——电阻 1100Ω 在规定范围；示波器测两后轮信号波形基本一致；拆右后轮见制动片内大量脱落铁锈粘在传感器上，彻底清除脏污并查轴承无松旷，装复清码试车——四轮转速显示一致，但途中 ABS 灯又亮、仍是右后轮传感器码；把两后轮传感器互换试车故障依旧；拔 ABS 控制器总线插，测前端线插端子 1 与端子 17 间电阻约 1100Ω 且拉伸线束阻值稳定——基本排除线束短路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p170:e1.  
+- **root_cause**: 定位：点火开关 ON 时测各轮速传感器基准电压标准约 2.4V、四轮数值基本一致；用扳手轻敲 ABS 泵，右后轮电压值突降为 0 后又慢慢回升到 2.4V，其他三轮无论怎样敲打都无变化——故障点固定在 ABS 控制器。更换 ABS 控制器（编码为 O3604）后试车故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p171:e1.  
+- **shown_in_figure**: 图 4-33 ABS 电路简图；图 4-34 ABS 线束端子（图面均未目检）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p171:e1.  
+- **has_symptom**: 现象：昌河北斗星 7140（K140B 发动机，累计 3000km）发动机工作抖动、怠速易熄火、排气管冒黑烟。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p171:e1.  
+- **root_cause**: 检查分析：检测仪无故障码；火花塞发黑判混合气过浓；汽油颜色不对，换油后故障依旧；换发动机电控单元仍依旧；读数据流见节气门开度 40%、进气压力 60kPa 且不停变化、不正常，节气门位置传感器信号变化不灵敏——但换传感器后故障依旧；最终检查发动机电控单元导线侧插接器，发现端子 13 连接松动——与其相连的黑/白色导线是第 1、4 缸点火线圈的控制线，因此造成工作抖动、怠速易熄火。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p172:e1.  
+- **has_fix**: 排除：处理好连接松动的发动机电控单元导线侧连接端子。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p172:e1.  
+- **has_symptom**: 现象：一汽大众捷达 SDI 自然吸气直喷柴油机冷机起动困难、预热时间过长，着车后排气管冒黑烟、动力下降，仪表板预热指示灯闪烁。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p172:e2.  
+- **has_step**: 检查分析：调出的故障码为 17663——冷却液温度传感器对地短路；以及 18027——预热继电器断路或对地短路。清码后重新起动，到仪表显示的水温约 85℃ 时读取 001 组数据流：转速 1050r/min、喷油量 11.5g/S、某电压 3.0V、水温 -4.5℃——仪表所显数值与电控单元内的数据流对不上。该车采用一体式冷却液温度传感器，把两个传感器做成一体，插接器共有 4 个端子：其中 1、2 两端子向组合仪表送水温信号，3、4 两端子向发动机电控单元送水温信号；ECU 一旦监测到该传感器信号错误，会存下故障码，并改用燃油温度传感器信号替代水温信号、或把数值稳定在 4.5℃。实测：插接器端子 1-2 之间的电阻为 3MΩ（正常），端子 3-4 之间的电阻为 ∞——传感器确实已经损坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p172:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p173:e1.  
+- **has_fix**: 排除：更换一体式冷却液温度传感器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p173:e1.  
+- **has_symptom**: 现象：东风 EQ2102 行驶中气缸垫被冲坏，更换缸垫后发动机无法起动着机。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p173:e2.  
+- **root_cause**: 检查：起动时明显感觉燃油系统有空气——按动输油泵排气，果然大量气泡溢出；空气排净后能着车，但运转 2min 又自动熄火，仍有空气进入。再次检查高低压管路与相关部件：喷油泵调节器、各缸喷油器、输油泵、柴油滤清器均工作良好；顺管路检查发现输油泵至燃油滤清器间管接头处的铜垫片有不规则压痕，导致此处漏气。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p173:e2.  
+- **has_fix**: 排除：更换输油泵至燃油滤清器间有问题的铜垫片。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p174:e1.  
+- **has_symptom**: 现象：1.3L 电子节气门奔奔踩加速踏板车速提不起来；此前服务站已经更换过电子节气门体、电子节气门和发动机 ECU，问题依旧没有解决。调取的故障码为：P1271 加速踏板位置信号错误、P1271 第 1 路加速踏板信号低、P2106 电子节流阀体被限制。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p174:e1.  
+- **has_note**: 工作原理：加速踏板位置传感器装在踏板上，节气门位置传感器与节气门驱动电动机整体装于节气门体。踩踏板时踏板位置传感器向 ECU 第 4 针脚与第 18 针脚输入两路位置信号，ECU 作相关性比较、算出目标开度后经第 68 与 78 针脚驱动节气门电动机；节气门实际位置由传感器经 54 与 55 针脚回给 ECU，ECU 同样比较两路信号，达到设定位置即停驱。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p174:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p175:e1.  
+- **has_rule**: 相关性判据：两路踏板位置信号为 2 倍关系——第 1 路 0.75V 时第 2 路约 0.38V；第 1 路 1.5V 时第 2 路约 0.75V。两路不满足该相关性时，ECU 认为踏板位置信号不对，把节气门开度限制在一个位置，出现踩踏板车速无变化。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p175:e1.  
+- **has_step**: 实测：第 1 路 0.76V 时第 2 路 0.41V；第 1 路 1.5V 时第 2 路 0.53V——不满足 2 倍相关性、第 1 路明显偏低。已换过电子加速踏板无效，原因只可能是线路问题（本页截断，后续在 pdf 176）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p175:e1.  
+- **shown_in_figure**: 图 4-35 为长安奔奔轿车电子节气门系统的工作原理电路图（图面未目检）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p174:e1.  
+- **has_step**: 线路测量：从加速踏板位置传感器到发动机 ECU 共 6 根线——4 根为 1.5Ω、1 根为 4.6Ω、1 根为 4.2Ω，明显与正常阻值不大于 0.5Ω 不符，确定线路有问题。检查线束插接器插接、针脚腐蚀及断针并处理后问题依旧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p176:e1.  
+- **root_cause**: 分段定位：由电路图知传感器到 ECU 要经过发动机舱线束和仪表板线束——单独测仪表板线束电阻正常，单独测发动机舱线束电阻明显偏大，确定该线束本身有问题，更换后问题解决。案例点评：只有真正掌握部件的工作原理，才可能对故障做出准确判定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p176:e1.  
+- **has_symptom**: 现象：上海大众 2001 年产的桑塔纳时代超人（行驶 8 万～9 万km，装日立 HITACⅢ 型空调），压缩机工作半分钟就停、马上又恢复，再工作半分钟再停，如此反复。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p176:e2.  
+- **has_step**: 诊断：起动发动机接通 A/C 开关，电磁离合器反复吸合断开而散热风扇一直运转正常——故障应在室外温度开关以下的电器电路上（相关线路见图 4-36）。用低压试灯笔逐段测试：①风扇控制器到电磁离合器之间导线——试灯一闪一闪，故障在风扇控制器之前；②拔下空调组合压力开关，离合器停止吸合；测其低压端子线路，一端常亮一端不亮；断开 A/C 开关常亮端随之断电——问题可能在组合压力开关低压开关到空调切断继电器或到风扇控制器之间；③插好开关接通 A/C，测组合压力开关及其到空调切断继电器之间线路——试灯常亮；测空调切断继电器到风扇控制器线路——试灯一闪一闪。故障范围锁定在继电器本身和线路，线路一般不出问题，先做继电器替换试验。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p176:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p177:e1.  
+- **root_cause**: 故障总结：本例起因是此前更换空调压缩机和熔丝后，系统虽能正常工作，但压缩机不定期抱死——电磁离合器必然打滑、线圈电流过大。空调切断继电器因先前电流过大、触点严重受损：一段时间后接通部位温度增高、电阻增大导致断电；断电后温度下降、电阻减小，电路又被接通，从而形成反复停机现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p177:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p178:e1.  
+- **has_fix**: 更换新继电器后，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p177:e1.  
+- **shown_in_figure**: 图 4-36 桑塔纳时代超人空调相关电器线路图（图面未目检）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p177:e1.  
+- **has_symptom**: 现象：一辆长安志翔 S1238 轿车（行驶 3000km），车速里程表不动作，发动机故障灯与 TCS/ABS/EBD 指示灯全都点亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p178:e1.  
+- **has_step**: 诊断：长安电喷检查仪读发动机控制模块（ME797）故障码为 U0415——ECU 与 ABS 通信不正常（发动机没收到 ABS 信号）；读 TCS 控制模块显示无法形成通信；查 ABS 两个熔丝（SB11 和 F3）均正常；把故障车 TCS 控制器总成装到新车上试验，系统正常——问题在线路。按 TCS 控制模块线路原理图（图 4-37）分步检查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p178:e1.  
+- **has_step**: 供电检查：拔掉 TCS 插头，试灯一端接蓄电池负极、另一端接 TCS 的 46、16 号接脚——试灯均正常发光，供电正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p179:e1.  
+- **root_cause**: 搭铁检查：拔掉插头，试灯一端接蓄电池正极、另一端接 TCS 的 1、31 号接脚——试灯均不亮，搭铁不正常。对照线路图，TCS 搭铁线是 G303、位于 TCS 下方；万用表测量螺钉与搭铁线不导通。因该搭铁点不好处理，改把搭铁线固定在蓄电池负极上，搭铁恢复正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p179:e1.  
+- **has_fix**: 装复后重新接通点火开关，TCS/EBD/ABS 灯均熄灭；读 TCS 与 ME797 系统均显示系统正常；试车车速里程表显示正常，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p179:e1.  
+- **shown_in_figure**: 图 4-37 控制模块线路原理图（图面未目检）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p178:e1.  
+- **has_symptom**: 现象：长安铃木羚羊（累计约 3 万km）发动机怠速转速达 900r/min 居高不下。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p179:e2.  
+- **has_step**: 排查：检测仪查无故障码；数据流显示怠速约 880r/min。点火系统（火花塞、点火线圈）、燃油系统（油压、喷油器）、电控系统（怠速控制阀、节气门位置传感器、歧管绝对压力传感器、水温传感器）、PCV 阀均正常；换发动机 ECU 无效。再次仔细读数据流：所需怠速显示「878」（表 4-5），未开空调时 A/C 开关却显示「开」；查空调线路均正常——判断为空调放大器故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p179:e2.  
+- **has_reference**: 表 4-5 长安轿车维修前后数据流对比（12 行重复 pattern）：维修前所需怠速 878r/min、A/C 开关「开」；维修后所需怠速 752r/min、A/C 开关「关」。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p180:e1.  
+- **has_fix**: 更换空调放大器后故障排除；再读数据流如表 4-5 所列一切正常。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p180:e1.  
+- **has_symptom**: 现象：2006 年产捷达 GIF（BJG 发动机，行驶 30 万km），怠速转速偏高：冷车 1200r/min 逐渐降到 800r/min 左右，约 10s 后又缓慢升到 960r/min 并稳定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p181:e1.  
+- **has_step**: 此前处理经过：维修人员处理过整车搭铁点，先后换装节气门、发动机控制单元、发动机线束、发电机与点火开关等零件，均未排除故障。用 VAG1552 检测，无故障码存储；数据流的其他数据块都正常，唯独 004 区第二组的电压数值不正常——为 12.6V，而正常值应是 13.8V。查维修手册获知：该数值是发动机控制单元 62 号脚上的电压，来自点火开关的 15 号线正电。分析其机理：起动后控制单元收到的15 号线电压偏低（不足 12.8V），控制单元为把电压提上去便主动调高怠速——怠速偏高正是这一调节的结果。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p181:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p181:e2.  
+- **has_step**: 追查：发电机发电电压 14.1V 正常。观察规律：怠速升高后急踩几脚加速踏板转速可降下来，但工作一段时间、散热器风扇运转后转速再次上升，风扇停转后转速仍保持 960r/min 降不下来。测 62 号脚 12.6V；着车状态直接把 15 号线与 30 号线短接无效；熄火后把 15 与 30 号线直接短接再着车，转速不再上升——问题在 30 号线或 15 号线上存在电压降。从 15 号线入手：测 62 号脚 12.6V，向前查到 62 号脚至 15 号线的 82 号接点（图 4-38）——这一接点由 41 号熔丝供电，供电对象是发动机控制单元、制动灯开关与离合器开关，测此处电压仍（为 12.6V，本页截断，续于 pdf 182）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p181:e2.  
+- **shown_in_figure**: 图 4-38（62 号脚至 15 号线的 82 号接点位置，图面未目检）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p181:e2.  
