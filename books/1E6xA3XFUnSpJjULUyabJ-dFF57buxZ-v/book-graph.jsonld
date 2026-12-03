@@ -35,7 +35,7 @@
     {
       "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
       "@type": "auto:KnowledgeGraph",
-      "canonicalJson": "{\"book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"coverage_summary\":{\"assets_processed\":131,\"assets_total\":294,\"pages_blocked\":168,\"pages_processed\":135,\"pages_total\":303,\"sections_closed\":21,\"sections_total\":21},\"generation_receipt\":{\"chapters\":[\"c03s123\",\"c03s3\",\"c04a\",\"c04b\",\"c04c\",\"c04d\",\"c05a\",\"c05b\",\"c05c\",\"c05d\",\"c06a\",\"c06b\",\"c07a\",\"c07b\",\"c07c\",\"c08a\",\"c09zf\",\"c09zg\",\"c09zh\",\"c09zi\",\"c10a\"],\"extractors\":[\"glm-flash-free\",\"kimi-executor\",\"kimi-for-coding\",\"main-session (GLM-5.4)\",\"main-session (k3.1-pro-highspeed)\",\"main-session (k3.1-pro-highspeed, text layer only; chapter taken over after kimi 5h-quota interruption)\"],\"generated_utc\":\"2026-12-03T19:52:48+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"b0d3c1dde4b05b9fdf8a2def34f8bab3a34709cf984bc0b106ec5d70406c53fd\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":18,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":41,\"id\":\"c03s123\",\"label\":\"第三章 阀体的失效与检测 一、二节及三节开头\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":36},{\"end_pdf_page\":52,\"id\":\"c03s3\",\"label\":\"第三章 三、阀体检测方法（续：湿气/真空/气压/光照/摆动等测试法、真空测试台及校验、流量测试）+ 四、巧用油压表开头（pdf 42-52）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":42},{\"end_pdf_page\":58,\"id\":\"c04a\",\"label\":\"第三章末：使用油压表诊断（解码器油压值的局限、油压测试口、使用油压表的五种情况与五条规则、主油压与离合器油路检测口、10% 判据、油泵检查、换档冲击与电控单元命令、读数波动）+ 第四章 阀体的翻新工艺 一、工具的使用：1. 阀体零件卡死后使用的工具（图4-1~4-4）、2. 其他实用小工具（图4-5 清单 1-18，图4-6）、3. 阀体的清洁工具（图4-7）、4. 密封圈的安装工具（起始）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":53},{\"end_pdf_page\":64,\"id\":\"c04b\",\"label\":\"第四章 一、4. 密封圈的安装工具（续：O-Lube 润滑膏与 PTFE 环，图4-8~4-10）+ 二、阀体平面的平整（图4-11~4-15）+ 三、如何建立一个简单实用的阀体修复平台（图4-16、4-17）+ 01M/01N 主调压阀孔铰孔修复的定位与夹紧（图4-18~4-20，未完）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":59},{\"end_pdf_page\":70,\"id\":\"c04c\",\"label\":\"第四章 三（续）铰孔的驱动与去毛刺、平台用于油泵体与 AFL 阀盖板（图4-21~4-25）+ 四、如何延长铰刀的使用寿命（定位不准、失圆、粗糙、偏小的原因，铝屑堆积与 EZE-LAP-HONE，吹气法；图4-26~4-35，末句截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":65},{\"end_pdf_page\":76,\"id\":\"c04d\",\"label\":\"第四章末：吹气法收尾与手工铰孔（图4-36、4-37）+ 第五章 变速器的电磁阀：一、电磁阀的失效与检测（机械/电路失效、供油、加热检查）+ 1. 开关电磁阀（阻值、供电、底座、输入油压、欧姆表/气压/示波器测试）+ 2. 电磁阀组（5R55N）+ 3. 脉宽调制电磁阀开头\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":71},{\"end_pdf_page\":82,\"id\":\"c05a\",\"label\":\"第五章 变速器的电磁阀：3. 脉宽调制电磁阀收尾 + 4. 线性电磁阀（原理对比、表5-1、GM 4T60E 32Hz、AW55-50SN 300Hz、应用与安装、检查要点、09G/AW6 真空测试与热态卡滞检测）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":77},{\"end_pdf_page\":88,\"id\":\"c05b\",\"label\":\"第五章（续）通用 6T40 VFS 电磁阀（600～900Hz、常开/常闭）、ZF6HP 900～1200Hz、有效占空比、低频 250～600Hz、供油与淹没机理、09G N90/N92/N93、AFL 阀与真空测试、6HP 锁止油路、调压阀修复（01M/01N 句截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":83},{\"end_pdf_page\":94,\"id\":\"c05c\",\"label\":\"第五章（续）01M/01N 调压阀磨损、奔驰 722.9 双调压阀、5HP19/01V 小阀板降压阀、09G 双调压阀与阀套改良、爱信线性电磁阀的再制造（分解、铜套更换、压合、接头修复件 59947-60）+ 四、不同流量设计对离合器的作用（引言截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":89},{\"end_pdf_page\":100,\"id\":\"c05d\",\"label\":\"第五章 四、电磁阀不同流量的设计对离合器的作用：1. 线性电磁阀（09G/N92 K1 油路、U660E 高流量直接控制）+ 2. EDS 电磁阀（ZF6HP/6T40/6R80，流量波段与互换性、污染清洗、节流孔扩大法失效）+ 第六章 通用6档变速器的压力开关 第一页\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":95},{\"end_pdf_page\":106,\"id\":\"c06a\",\"label\":\"第六章 通用6档变速器的压力开关：结构与功能、失效与翻新检查、常闭原理、修复包 144510-09K 与工具 124740-TL30、压力开关与油路关系（表6-1）、第二代改动、6T70 电阻与测试台 + 二、维修技巧 1. 电路测试（6T70/75 完整，6L45-6L90 截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":101},{\"end_pdf_page\":112,\"id\":\"c06b\",\"label\":\"第六章（续）6L45-6L90 电路正常值 3.5-6.2Ω + 2. 拆卸密封圈和薄膜 + 3. 组装压力开关（10 步，含 6T40 O 形圈无需专用工具）+ 第七章 大众09G油路故障分析和维修：引言与一、阀体的测试位置首段\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":107},{\"end_pdf_page\":118,\"id\":\"c07a\",\"label\":\"第七章 一、阀体的测试位置：真空测试台保持干燥、图7-1~7-3 测试点、最早失效点与维修菜单 + 二、电磁阀调压阀的检测与修复开头\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":113},{\"end_pdf_page\":124,\"id\":\"c07b\",\"label\":\"第七章 二、电磁阀调压阀的检测与修复收尾（F-15741-TL29PL、阀套安装与乐泰胶、自制工具）+ 三、K2/K3/B1 离合器控制阀（18inHg 真空测试与铰孔改良）+ 四、锁止控制阀（4档与爱信6档差异、降档冲击）+ 五、次级调压阀（SLT/调制油压交叉渗漏、18inHg 与带阀套修复件）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":119},{\"end_pdf_page\":130,\"id\":\"c07c\",\"label\":\"第七章 六、主调压阀和增压阀的检测与修复（09G）+ 七、09G 阀体故障诊断思路（5 条）+ 八、变速器壳体上的 K2 离合器衬套的修复方式（改良衬套 15759-01K、安装 10 步、防滑销孔径 1.58mm 深 9.65mm、最终检验 3 项）+ 第八章 大众09D：引言与一、主调压阀（≥18inHg、铰孔改良）+ 二、次级调压阀开头\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":125},{\"end_pdf_page\":136,\"id\":\"c08a\",\"label\":\"第八章 大众09D：二、次级调压阀收尾（16inHg/18inHg、图8-3/8-4）+ 三、电磁阀调压阀（图8-5/8-6）+ 四、锁止控制阀（图8-7/8-8）+ 图8-9 与表8-1 09D 阀体常见故障诊断 10 行 + 第九章 宝马ZF6HP系列开头与版本识别前半\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":131},{\"end_pdf_page\":142,\"id\":\"c09zf\",\"label\":\"第九章 宝马ZF6HP：版本识别收尾（表9-1 六档型号、图9-1~9-3 两代阀体）+ 电磁阀失效形式 + 油封/密封件 + 五、阀体拆卸 + 六、阀体解体开头（步骤1-2，步骤3 续于 pdf 143）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":137},{\"end_pdf_page\":148,\"id\":\"c09zg\",\"label\":\"第九章 ZF6HP：六、阀体解体收尾（步骤3 撬阀板 图9-17、步骤4 更换阀体隔板、A036/B036 与 A051/B051 隔板互换、95740-051）+ 表9-2 隔板匹配 9 行 + 清洗吹干与真空测试 + 七、阀体检测（一/二代区分、电磁阀调压阀两位置测试、变矩器释放调压阀、第二代 A/E 离合器油压调节阀测试螺栓定位；「最常见磨损位置」续于 pdf 149）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":143},{\"end_pdf_page\":154,\"id\":\"c09zh\",\"label\":\"第九章 ZF6HP：七、阀体检测 1-6 小节（阀体蓄能器老化 图9-27、端塞泄漏、锁止离合器控制阀与变矩器释放调压阀、电磁阀调压阀 6bar/800mA、主调压阀 14/16/18inHg、A 离合器控制阀）+ 表9-3 修包 95740-19K/25K 十六行（词坐标重建）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":149},{\"end_pdf_page\":160,\"id\":\"c09zi\",\"label\":\"第九章 ZF6HP 收尾：七、阀体检测 7-8 小节（D1/E 离合器控制阀 18inHg、润滑控制阀 16inHg、平衡活塞、共用铰刀 F-95740-TL8）+ 图9-42/9-43 十二失效点 + 表9-4 修理方案 12 行（跨页词坐标重建）——第九章完，pdf 160 已进入第十章（仅登记）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":155},{\"end_pdf_page\":166,\"id\":\"c10a\",\"label\":\"第十章 奥迪CVT（01J/01T）油路故障分析和修复：一、UV 可调端塞（螺旋线部位断裂、改良件 33741B-10）+ 二、UV 降压阀（18inHg、33741B-08K + F-33741B-TL8）+ 三、SIV 安全阀（20inHg、33741B-01 + F-33741B-TL1）+ 四、流量速率阀（16inHg、33741B-04K + F-33741B-TL4）+ 五、VSTV 导向阀（01J 33741B-06 / 01T 33741B-07 缺口区分、18inHg）+ 六、KSV 离合器控制阀（两版本、F-33741B-TL2、14/16inHg）+ 七、01T VSPV 阀开头（pdf 166 末截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":161}],\"source\":{\"drive_file_id\":\"1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"edition\":\"第2版\",\"isbn\":null,\"pdf_page_count\":303,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"b0d3c1dde4b05b9fdf8a2def34f8bab3a34709cf984bc0b106ec5d70406c53fd\",\"title\":\"汽车自动变速器阀体诊断与修复技术（第2版）\"}}",
+      "canonicalJson": "{\"book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"coverage_summary\":{\"assets_processed\":152,\"assets_total\":327,\"pages_blocked\":162,\"pages_processed\":141,\"pages_total\":303,\"sections_closed\":22,\"sections_total\":22},\"generation_receipt\":{\"chapters\":[\"c03s123\",\"c03s3\",\"c04a\",\"c04b\",\"c04c\",\"c04d\",\"c05a\",\"c05b\",\"c05c\",\"c05d\",\"c06a\",\"c06b\",\"c07a\",\"c07b\",\"c07c\",\"c08a\",\"c09zf\",\"c09zg\",\"c09zh\",\"c09zi\",\"c10a\",\"c10b\"],\"extractors\":[\"glm-flash-free\",\"kimi-executor\",\"kimi-for-coding\",\"main-session (GLM-5.4)\",\"main-session (k3.1-pro-highspeed)\",\"main-session (k3.1-pro-highspeed, text layer only; chapter taken over after kimi 5h-quota interruption)\"],\"generated_utc\":\"2026-12-03T20:10:34+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"b0d3c1dde4b05b9fdf8a2def34f8bab3a34709cf984bc0b106ec5d70406c53fd\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":19,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":41,\"id\":\"c03s123\",\"label\":\"第三章 阀体的失效与检测 一、二节及三节开头\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":36},{\"end_pdf_page\":52,\"id\":\"c03s3\",\"label\":\"第三章 三、阀体检测方法（续：湿气/真空/气压/光照/摆动等测试法、真空测试台及校验、流量测试）+ 四、巧用油压表开头（pdf 42-52）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":42},{\"end_pdf_page\":58,\"id\":\"c04a\",\"label\":\"第三章末：使用油压表诊断（解码器油压值的局限、油压测试口、使用油压表的五种情况与五条规则、主油压与离合器油路检测口、10% 判据、油泵检查、换档冲击与电控单元命令、读数波动）+ 第四章 阀体的翻新工艺 一、工具的使用：1. 阀体零件卡死后使用的工具（图4-1~4-4）、2. 其他实用小工具（图4-5 清单 1-18，图4-6）、3. 阀体的清洁工具（图4-7）、4. 密封圈的安装工具（起始）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":53},{\"end_pdf_page\":64,\"id\":\"c04b\",\"label\":\"第四章 一、4. 密封圈的安装工具（续：O-Lube 润滑膏与 PTFE 环，图4-8~4-10）+ 二、阀体平面的平整（图4-11~4-15）+ 三、如何建立一个简单实用的阀体修复平台（图4-16、4-17）+ 01M/01N 主调压阀孔铰孔修复的定位与夹紧（图4-18~4-20，未完）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":59},{\"end_pdf_page\":70,\"id\":\"c04c\",\"label\":\"第四章 三（续）铰孔的驱动与去毛刺、平台用于油泵体与 AFL 阀盖板（图4-21~4-25）+ 四、如何延长铰刀的使用寿命（定位不准、失圆、粗糙、偏小的原因，铝屑堆积与 EZE-LAP-HONE，吹气法；图4-26~4-35，末句截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":65},{\"end_pdf_page\":76,\"id\":\"c04d\",\"label\":\"第四章末：吹气法收尾与手工铰孔（图4-36、4-37）+ 第五章 变速器的电磁阀：一、电磁阀的失效与检测（机械/电路失效、供油、加热检查）+ 1. 开关电磁阀（阻值、供电、底座、输入油压、欧姆表/气压/示波器测试）+ 2. 电磁阀组（5R55N）+ 3. 脉宽调制电磁阀开头\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":71},{\"end_pdf_page\":82,\"id\":\"c05a\",\"label\":\"第五章 变速器的电磁阀：3. 脉宽调制电磁阀收尾 + 4. 线性电磁阀（原理对比、表5-1、GM 4T60E 32Hz、AW55-50SN 300Hz、应用与安装、检查要点、09G/AW6 真空测试与热态卡滞检测）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":77},{\"end_pdf_page\":88,\"id\":\"c05b\",\"label\":\"第五章（续）通用 6T40 VFS 电磁阀（600～900Hz、常开/常闭）、ZF6HP 900～1200Hz、有效占空比、低频 250～600Hz、供油与淹没机理、09G N90/N92/N93、AFL 阀与真空测试、6HP 锁止油路、调压阀修复（01M/01N 句截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":83},{\"end_pdf_page\":94,\"id\":\"c05c\",\"label\":\"第五章（续）01M/01N 调压阀磨损、奔驰 722.9 双调压阀、5HP19/01V 小阀板降压阀、09G 双调压阀与阀套改良、爱信线性电磁阀的再制造（分解、铜套更换、压合、接头修复件 59947-60）+ 四、不同流量设计对离合器的作用（引言截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":89},{\"end_pdf_page\":100,\"id\":\"c05d\",\"label\":\"第五章 四、电磁阀不同流量的设计对离合器的作用：1. 线性电磁阀（09G/N92 K1 油路、U660E 高流量直接控制）+ 2. EDS 电磁阀（ZF6HP/6T40/6R80，流量波段与互换性、污染清洗、节流孔扩大法失效）+ 第六章 通用6档变速器的压力开关 第一页\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":95},{\"end_pdf_page\":106,\"id\":\"c06a\",\"label\":\"第六章 通用6档变速器的压力开关：结构与功能、失效与翻新检查、常闭原理、修复包 144510-09K 与工具 124740-TL30、压力开关与油路关系（表6-1）、第二代改动、6T70 电阻与测试台 + 二、维修技巧 1. 电路测试（6T70/75 完整，6L45-6L90 截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":101},{\"end_pdf_page\":112,\"id\":\"c06b\",\"label\":\"第六章（续）6L45-6L90 电路正常值 3.5-6.2Ω + 2. 拆卸密封圈和薄膜 + 3. 组装压力开关（10 步，含 6T40 O 形圈无需专用工具）+ 第七章 大众09G油路故障分析和维修：引言与一、阀体的测试位置首段\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":107},{\"end_pdf_page\":118,\"id\":\"c07a\",\"label\":\"第七章 一、阀体的测试位置：真空测试台保持干燥、图7-1~7-3 测试点、最早失效点与维修菜单 + 二、电磁阀调压阀的检测与修复开头\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":113},{\"end_pdf_page\":124,\"id\":\"c07b\",\"label\":\"第七章 二、电磁阀调压阀的检测与修复收尾（F-15741-TL29PL、阀套安装与乐泰胶、自制工具）+ 三、K2/K3/B1 离合器控制阀（18inHg 真空测试与铰孔改良）+ 四、锁止控制阀（4档与爱信6档差异、降档冲击）+ 五、次级调压阀（SLT/调制油压交叉渗漏、18inHg 与带阀套修复件）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":119},{\"end_pdf_page\":130,\"id\":\"c07c\",\"label\":\"第七章 六、主调压阀和增压阀的检测与修复（09G）+ 七、09G 阀体故障诊断思路（5 条）+ 八、变速器壳体上的 K2 离合器衬套的修复方式（改良衬套 15759-01K、安装 10 步、防滑销孔径 1.58mm 深 9.65mm、最终检验 3 项）+ 第八章 大众09D：引言与一、主调压阀（≥18inHg、铰孔改良）+ 二、次级调压阀开头\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":125},{\"end_pdf_page\":136,\"id\":\"c08a\",\"label\":\"第八章 大众09D：二、次级调压阀收尾（16inHg/18inHg、图8-3/8-4）+ 三、电磁阀调压阀（图8-5/8-6）+ 四、锁止控制阀（图8-7/8-8）+ 图8-9 与表8-1 09D 阀体常见故障诊断 10 行 + 第九章 宝马ZF6HP系列开头与版本识别前半\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":131},{\"end_pdf_page\":142,\"id\":\"c09zf\",\"label\":\"第九章 宝马ZF6HP：版本识别收尾（表9-1 六档型号、图9-1~9-3 两代阀体）+ 电磁阀失效形式 + 油封/密封件 + 五、阀体拆卸 + 六、阀体解体开头（步骤1-2，步骤3 续于 pdf 143）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":137},{\"end_pdf_page\":148,\"id\":\"c09zg\",\"label\":\"第九章 ZF6HP：六、阀体解体收尾（步骤3 撬阀板 图9-17、步骤4 更换阀体隔板、A036/B036 与 A051/B051 隔板互换、95740-051）+ 表9-2 隔板匹配 9 行 + 清洗吹干与真空测试 + 七、阀体检测（一/二代区分、电磁阀调压阀两位置测试、变矩器释放调压阀、第二代 A/E 离合器油压调节阀测试螺栓定位；「最常见磨损位置」续于 pdf 149）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":143},{\"end_pdf_page\":154,\"id\":\"c09zh\",\"label\":\"第九章 ZF6HP：七、阀体检测 1-6 小节（阀体蓄能器老化 图9-27、端塞泄漏、锁止离合器控制阀与变矩器释放调压阀、电磁阀调压阀 6bar/800mA、主调压阀 14/16/18inHg、A 离合器控制阀）+ 表9-3 修包 95740-19K/25K 十六行（词坐标重建）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":149},{\"end_pdf_page\":160,\"id\":\"c09zi\",\"label\":\"第九章 ZF6HP 收尾：七、阀体检测 7-8 小节（D1/E 离合器控制阀 18inHg、润滑控制阀 16inHg、平衡活塞、共用铰刀 F-95740-TL8）+ 图9-42/9-43 十二失效点 + 表9-4 修理方案 12 行（跨页词坐标重建）——第九章完，pdf 160 已进入第十章（仅登记）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":155},{\"end_pdf_page\":166,\"id\":\"c10a\",\"label\":\"第十章 奥迪CVT（01J/01T）油路故障分析和修复：一、UV 可调端塞（螺旋线部位断裂、改良件 33741B-10）+ 二、UV 降压阀（18inHg、33741B-08K + F-33741B-TL8）+ 三、SIV 安全阀（20inHg、33741B-01 + F-33741B-TL1）+ 四、流量速率阀（16inHg、33741B-04K + F-33741B-TL4）+ 五、VSTV 导向阀（01J 33741B-06 / 01T 33741B-07 缺口区分、18inHg）+ 六、KSV 离合器控制阀（两版本、F-33741B-TL2、14/16inHg）+ 七、01T VSPV 阀开头（pdf 166 末截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":161},{\"end_pdf_page\":172,\"id\":\"c10b\",\"label\":\"第十章（续）七、VSPV 阀收尾（01T 独有磨损、01J/01T 阀芯差异、18inHg、33741B-11K）+ 第十一章 日产RE0F10A/RE0F09A：油泵流量控制阀（14inHg、33510N-02/01 与 F-33510N-TL、铰孔 4 点要求 200r/min 上限）、电磁阀供油不足 4 症状与电磁阀调压阀 113741-01K（18inHg）+ 第三节滑轮协调控制开头（图10-16~10-19、11-1~11-8）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":167}],\"source\":{\"drive_file_id\":\"1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"edition\":\"第2版\",\"isbn\":null,\"pdf_page_count\":303,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"b0d3c1dde4b05b9fdf8a2def34f8bab3a34709cf984bc0b106ec5d70406c53fd\",\"title\":\"汽车自动变速器阀体诊断与修复技术（第2版）\"}}",
       "ontologyVersion": "automotive-books-kg-ontology-1.0",
       "reviewStatus": "GENERATED_REVIEW_PENDING",
       "schemaVersion": "1.0.0"
@@ -4983,6 +4983,196 @@
       "domain": "",
       "kind": "failure_mode",
       "label": "电泳腐蚀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2201",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "奥迪 01T/01J CVT 阀体",
+      "canonicalJson": "{\"applicability\":\"奥迪 01T/01J CVT 阀体\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2201\",\"kind\":\"Component\",\"label\":\"VSPV 阀\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "VSPV 阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2202",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "奥迪 CVT",
+      "canonicalJson": "{\"applicability\":\"奥迪 CVT\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2202\",\"kind\":\"Component\",\"label\":\"01T 变速器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "01T 变速器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2203",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "奥迪 CVT（老款）",
+      "canonicalJson": "{\"applicability\":\"奥迪 CVT（老款）\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2203\",\"kind\":\"Component\",\"label\":\"01J 变速器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "01J 变速器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2204",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "奥迪 01T/01J CVT",
+      "canonicalJson": "{\"applicability\":\"奥迪 01T/01J CVT\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2204\",\"kind\":\"Component\",\"label\":\"锥轮\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "锥轮"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2205",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "奥迪 01T CVT",
+      "canonicalJson": "{\"applicability\":\"奥迪 01T CVT\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2205\",\"kind\":\"Component\",\"label\":\"改良型 VSPV 阀（33741B-11K）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "改良型 VSPV 阀（33741B-11K）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2206",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "日产 2.5L 排量以下发动机（JACTO 称 JF011E）",
+      "canonicalJson": "{\"applicability\":\"日产 2.5L 排量以下发动机（JACTO 称 JF011E）\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2206\",\"kind\":\"Component\",\"label\":\"RE0F10A 变速器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "RE0F10A 变速器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2207",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "日产 3.5L 排量发动机（JACTO 称 JF010E）",
+      "canonicalJson": "{\"applicability\":\"日产 3.5L 排量发动机（JACTO 称 JF010E）\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2207\",\"kind\":\"Component\",\"label\":\"RE0F09A 变速器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "RE0F09A 变速器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2208",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "日产 RE0F10A 油泵",
+      "canonicalJson": "{\"applicability\":\"日产 RE0F10A 油泵\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2208\",\"kind\":\"Component\",\"label\":\"RE0F10A 油泵流量控制阀\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "RE0F10A 油泵流量控制阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2209",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "日产 RE0F10A 油泵（铰孔修复后配套）",
+      "canonicalJson": "{\"applicability\":\"日产 RE0F10A 油泵（铰孔修复后配套）\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2209\",\"kind\":\"Component\",\"label\":\"改良型油泵流量控制阀（33510N-01）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "改良型油泵流量控制阀（33510N-01）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2210",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "日产 RE0F10A 油泵流量控制阀孔",
+      "canonicalJson": "{\"applicability\":\"日产 RE0F10A 油泵流量控制阀孔\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2210\",\"kind\":\"Tool\",\"label\":\"专用铰刀 F-33510N-TL\"}",
+      "domain": "",
+      "kind": "Tool",
+      "label": "专用铰刀 F-33510N-TL"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2211",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2211\",\"kind\":\"Tool\",\"label\":\"阀体夹具 VB-FIX\"}",
+      "domain": "",
+      "kind": "Tool",
+      "label": "阀体夹具 VB-FIX"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2212",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "日产 RE0F09A 油泵",
+      "canonicalJson": "{\"applicability\":\"日产 RE0F09A 油泵\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2212\",\"kind\":\"Component\",\"label\":\"RE0F09A 油泵流量控制阀\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "RE0F09A 油泵流量控制阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2213",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "日产 RE0F09A 油泵",
+      "canonicalJson": "{\"applicability\":\"日产 RE0F09A 油泵\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2213\",\"kind\":\"Component\",\"label\":\"改良型流量控制阀（113741-07K）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "改良型流量控制阀（113741-07K）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2214",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "日产 CVT 阀体",
+      "canonicalJson": "{\"applicability\":\"日产 CVT 阀体\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2214\",\"kind\":\"Component\",\"label\":\"电磁阀调压阀\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "电磁阀调压阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2215",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "日产 CVT 阀体",
+      "canonicalJson": "{\"applicability\":\"日产 CVT 阀体\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2215\",\"kind\":\"Component\",\"label\":\"带阀套电磁阀调压阀（索奈克斯 113741-01K）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "带阀套电磁阀调压阀（索奈克斯 113741-01K）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2216",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "日产 CVT",
+      "canonicalJson": "{\"applicability\":\"日产 CVT\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2216\",\"kind\":\"Actuator\",\"label\":\"线性油压电磁阀\"}",
+      "domain": "",
+      "kind": "Actuator",
+      "label": "线性油压电磁阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2217",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "日产 CVT",
+      "canonicalJson": "{\"applicability\":\"日产 CVT\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2217\",\"kind\":\"Component\",\"label\":\"主滑轮\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "主滑轮"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2218",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "日产 CVT",
+      "canonicalJson": "{\"applicability\":\"日产 CVT\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2218\",\"kind\":\"Component\",\"label\":\"次滑轮\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "次滑轮"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2219",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "日产 CVT（RE0F09A/RE0F10A）",
+      "canonicalJson": "{\"applicability\":\"日产 CVT（RE0F09A/RE0F10A）\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2219\",\"kind\":\"Component\",\"label\":\"阀体（日产 CVT）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "阀体（日产 CVT）"
     },
     {
       "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k23",
@@ -33653,6 +33843,1259 @@
       "unknowns": "第七节正文在 pdf 166 末刚开始，具体内容在 pdf 167"
     },
     {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0001",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 奥迪 01T CVT\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0001\",\"object_id\":null,\"predicate\":\"has_symptom\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"01T 变速器常出现的故障表现有打滑、锥轮与钢链磨损、传动比故障以及燃油经济性变差；书中指出这些症状是主、次锥轮和钢链控制失灵所造成的后果。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2202\",\"unknowns\":\"\",\"value\":\"打滑、锥轮和钢链磨损、传动比故障、燃油经济性差\"}",
+      "conditions": [
+        "适用对象: 奥迪 01T CVT"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_symptom",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "01T 变速器常出现的故障表现有打滑、锥轮与钢链磨损、传动比故障以及燃油经济性变差；书中指出这些症状是主、次锥轮和钢链控制失灵所造成的后果。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2202",
+      "unknowns": "",
+      "value": "打滑、锥轮和钢链磨损、传动比故障、燃油经济性差"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0002",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 奥迪 01T CVT\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0002\",\"object_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2204\",\"predicate\":\"controls\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"在 01T 阀体中，VSPV 阀承担操控锥轮的作用。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2201\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 奥迪 01T CVT"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2204",
+      "predicate": "controls",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "在 01T 阀体中，VSPV 阀承担操控锥轮的作用。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2201",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0003",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 奥迪 01T CVT\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0003\",\"object_id\":null,\"predicate\":\"results_in\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"01T 阀体中经常能见到 VSPV 阀孔严重磨损；磨损会使关键的锥轮控制油路发生泄漏，最终造成锥轮与钢链的磨损和打滑。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2201\",\"unknowns\":\"\",\"value\":\"锥轮控制油路泄漏，导致锥轮和钢链磨损、打滑\"}",
+      "conditions": [
+        "适用对象: 奥迪 01T CVT"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e1"
+      ],
+      "measurement": null,
+      "predicate": "results_in",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "01T 阀体中经常能见到 VSPV 阀孔严重磨损；磨损会使关键的锥轮控制油路发生泄漏，最终造成锥轮与钢链的磨损和打滑。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2201",
+      "unknowns": "",
+      "value": "锥轮控制油路泄漏，导致锥轮和钢链磨损、打滑"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0004",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 奥迪 01T CVT\"],\"counterexamples\":\"老款 01J 阀体中该阀孔很少磨损\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0004\",\"object_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2202\",\"predicate\":\"commonly_worn_in\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"书中特别指出，VSPV 阀孔的普遍性磨损只在 01T 阀体上出现。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2201\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 奥迪 01T CVT"
+      ],
+      "counterexamples": "老款 01J 阀体中该阀孔很少磨损",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2202",
+      "predicate": "commonly_worn_in",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "书中特别指出，VSPV 阀孔的普遍性磨损只在 01T 阀体上出现。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2201",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0005",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 奥迪 01T/01J CVT\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0005\",\"object_id\":null,\"predicate\":\"design_differs_between\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"两个版本中 VSPV 阀的结构不同：01J 上该阀由两个不同的阀芯组成，01T 上则改为单一的长整体阀芯；整体式阀芯加大了制造难度，反而使阀体寿命降低。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2201\",\"unknowns\":\"\",\"value\":\"01J 为两个不同的阀芯；01T 为一个长的整体阀芯\"}",
+      "conditions": [
+        "适用对象: 奥迪 01T/01J CVT"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e2"
+      ],
+      "measurement": null,
+      "predicate": "design_differs_between",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "两个版本中 VSPV 阀的结构不同：01J 上该阀由两个不同的阀芯组成，01T 上则改为单一的长整体阀芯；整体式阀芯加大了制造难度，反而使阀体寿命降低。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2201",
+      "unknowns": "",
+      "value": "01J 为两个不同的阀芯；01T 为一个长的整体阀芯"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0006",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 奥迪 01T/01J CVT\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e5\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0006\",\"object_id\":null,\"predicate\":\"depicts\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图10-16 对比展示了 VSPV 阀在 01J 与 01T 两种阀体中的不同设计（仅按图题登记，图面未目检）。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2201\",\"unknowns\":\"图面未目检（reader 无图像输入），图内细节未抽取\",\"value\":\"图10-16：VSPV 阀在 01J 和 01T 中的不同设计\"}",
+      "conditions": [
+        "适用对象: 奥迪 01T/01J CVT"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e5"
+      ],
+      "measurement": null,
+      "predicate": "depicts",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图10-16 对比展示了 VSPV 阀在 01J 与 01T 两种阀体中的不同设计（仅按图题登记，图面未目检）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2201",
+      "unknowns": "图面未目检（reader 无图像输入），图内细节未抽取",
+      "value": "图10-16：VSPV 阀在 01J 和 01T 中的不同设计"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0007",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 奥迪 01T/01J CVT\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0007\",\"object_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2203\",\"predicate\":\"distinguished_from\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"01J 与 01T 阀体存在许多细微差别；就上阀板（油泵壳体）而言，不必拆出阀芯，仅从外观即可把两者区分开，区分部位见图10-17。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2202\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 奥迪 01T/01J CVT"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2203",
+      "predicate": "distinguished_from",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "01J 与 01T 阀体存在许多细微差别；就上阀板（油泵壳体）而言，不必拆出阀芯，仅从外观即可把两者区分开，区分部位见图10-17。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2202",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0008",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 奥迪 01T/01J CVT\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e6\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0008\",\"object_id\":null,\"predicate\":\"depicts\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图10-17 给出了 01J 与 01T 上阀板在外观上的区别部位（仅按图题登记，图面未目检）。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2202\",\"unknowns\":\"图面未目检（reader 无图像输入），图内细节未抽取\",\"value\":\"图10-17：01J 和 01T 上阀板的区别\"}",
+      "conditions": [
+        "适用对象: 奥迪 01T/01J CVT"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e6"
+      ],
+      "measurement": null,
+      "predicate": "depicts",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图10-17 给出了 01J 与 01T 上阀板在外观上的区别部位（仅按图题登记，图面未目检）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2202",
+      "unknowns": "图面未目检（reader 无图像输入），图内细节未抽取",
+      "value": "图10-17：01J 和 01T 上阀板的区别"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0009",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"按\",\"图\",\"1\",\"0\",\"-\",\"1\",\"8\",\" \",\"所\",\"示\",\"位\",\"置\",\"对\",\"阀\",\"孔\",\"两\",\"端\",\"分\",\"别\",\"测\",\"试\",\"适用对象: 奥迪 01T CVT\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e4\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0009\",\"object_id\":null,\"predicate\":\"vacuum_test_requirement\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"VSPV 阀较长，阀孔磨损一般出现在两端，因此检测时须按图10-18 所示位置对阀孔两端分别做真空测试；两端都必须达到 18inHg 的真空压，任一端不达标就需要修复该阀孔。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2201\",\"unknowns\":\"\",\"value\":\"阀孔两端均须达到 18inHg\"}",
+      "conditions": [
+        "按",
+        "图",
+        "1",
+        "0",
+        "-",
+        "1",
+        "8",
+        " ",
+        "所",
+        "示",
+        "位",
+        "置",
+        "对",
+        "阀",
+        "孔",
+        "两",
+        "端",
+        "分",
+        "别",
+        "测",
+        "试",
+        "适用对象: 奥迪 01T CVT"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e4"
+      ],
+      "measurement": null,
+      "predicate": "vacuum_test_requirement",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "VSPV 阀较长，阀孔磨损一般出现在两端，因此检测时须按图10-18 所示位置对阀孔两端分别做真空测试；两端都必须达到 18inHg 的真空压，任一端不达标就需要修复该阀孔。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2201",
+      "unknowns": "",
+      "value": "阀孔两端均须达到 18inHg"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0010",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 奥迪 01T CVT\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e7\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0010\",\"object_id\":null,\"predicate\":\"depicts\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图10-18 标出了 01T 阀体上 VSPV 阀的真空检测位置（仅按图题登记，图面未目检）。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2201\",\"unknowns\":\"图面未目检（reader 无图像输入），图内细节未抽取\",\"value\":\"图10-18：01T 阀体上的 VSPV 阀的检测位置\"}",
+      "conditions": [
+        "适用对象: 奥迪 01T CVT"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e7"
+      ],
+      "measurement": null,
+      "predicate": "depicts",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图10-18 标出了 01T 阀体上 VSPV 阀的真空检测位置（仅按图题登记，图面未目检）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2201",
+      "unknowns": "图面未目检（reader 无图像输入），图内细节未抽取",
+      "value": "图10-18：01T 阀体上的 VSPV 阀的检测位置"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0011",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"须\",\"先\",\"铰\",\"孔\",\"再\",\"配\",\"改\",\"良\",\"阀\",\"适用对象: 奥迪 01T CVT\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p168:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0011\",\"object_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2205\",\"predicate\":\"repaired_with\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"修复 VSPV 阀孔时，先用图10-19 所示的铰刀工具对磨损阀孔做铰孔，然后配装改良后的 VSPV 阀 33741B-11K，方能彻底修复这一失效点。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2201\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "须",
+        "先",
+        "铰",
+        "孔",
+        "再",
+        "配",
+        "改",
+        "良",
+        "阀",
+        "适用对象: 奥迪 01T CVT"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p168:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2205",
+      "predicate": "repaired_with",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "修复 VSPV 阀孔时，先用图10-19 所示的铰刀工具对磨损阀孔做铰孔，然后配装改良后的 VSPV 阀 33741B-11K，方能彻底修复这一失效点。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2201",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0012",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 奥迪 01T CVT\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p168:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0012\",\"object_id\":null,\"predicate\":\"depicts\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图10-19 展示了 01T 的 VSPV 阀修复所用的铰刀工具与改良阀等零件（仅按图题登记，图面未目检）。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2201\",\"unknowns\":\"图面未目检（reader 无图像输入），图内细节未抽取\",\"value\":\"图10-19：01T 的 VSPV 阀的修复零件\"}",
+      "conditions": [
+        "适用对象: 奥迪 01T CVT"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p168:e3"
+      ],
+      "measurement": null,
+      "predicate": "depicts",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图10-19 展示了 01T 的 VSPV 阀修复所用的铰刀工具与改良阀等零件（仅按图题登记，图面未目检）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2201",
+      "unknowns": "图面未目检（reader 无图像输入），图内细节未抽取",
+      "value": "图10-19：01T 的 VSPV 阀的修复零件"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0013",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 奥迪 01T/01J CVT\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p168:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0013\",\"object_id\":null,\"predicate\":\"repairability\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"奥迪 01J 与 01T 变速器的阀体过去无法修复、只能更换总成；随着阀体旧件成色越来越差，直接换总成的成本变高、可靠性变低；借助新的专业技术，专业维修厂可对旧阀体进行再制造，既降低维修成本又提高维修质量。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2202\",\"unknowns\":\"\",\"value\":\"旧阀体可再制造，替代直接更换总成\"}",
+      "conditions": [
+        "适用对象: 奥迪 01T/01J CVT"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p168:e2"
+      ],
+      "measurement": null,
+      "predicate": "repairability",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "奥迪 01J 与 01T 变速器的阀体过去无法修复、只能更换总成；随着阀体旧件成色越来越差，直接换总成的成本变高、可靠性变低；借助新的专业技术，专业维修厂可对旧阀体进行再制造，既降低维修成本又提高维修质量。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2202",
+      "unknowns": "",
+      "value": "旧阀体可再制造，替代直接更换总成"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0014",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 日产 3.5L 排量发动机\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0014\",\"object_id\":null,\"predicate\":\"also_known_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"RE0F09A 是日产用于 3.5L 排量发动机的 CVT，变速器制造厂 JACTO 把它叫作 JF010E。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2207\",\"unknowns\":\"正文中型号常排印为 REOF09A（字母 O），与章首 RE0F09A（数字 0）为同一型号\",\"value\":\"JF010E（JACTO 命名）\"}",
+      "conditions": [
+        "适用对象: 日产 3.5L 排量发动机"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e1"
+      ],
+      "measurement": null,
+      "predicate": "also_known_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "RE0F09A 是日产用于 3.5L 排量发动机的 CVT，变速器制造厂 JACTO 把它叫作 JF010E。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2207",
+      "unknowns": "正文中型号常排印为 REOF09A（字母 O），与章首 RE0F09A（数字 0）为同一型号",
+      "value": "JF010E（JACTO 命名）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0015",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 日产 2.5L 排量以下发动机\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0015\",\"object_id\":null,\"predicate\":\"also_known_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"RE0F10A 是日产用于 2.5L 排量以下发动机的 CVT，JACTO 把它叫作 JF011E。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2206\",\"unknowns\":\"正文中型号常排印为 REOF10A（字母 O），与章首 RE0F10A（数字 0）为同一型号\",\"value\":\"JF011E（JACTO 命名）\"}",
+      "conditions": [
+        "适用对象: 日产 2.5L 排量以下发动机"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e1"
+      ],
+      "measurement": null,
+      "predicate": "also_known_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "RE0F10A 是日产用于 2.5L 排量以下发动机的 CVT，JACTO 把它叫作 JF011E。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2206",
+      "unknowns": "正文中型号常排印为 REOF10A（字母 O），与章首 RE0F10A（数字 0）为同一型号",
+      "value": "JF011E（JACTO 命名）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0016",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 日产 QUEST、TEANA（3.5L）\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0016\",\"object_id\":null,\"predicate\":\"used_in\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"3.5L 排量的日产 QUEST 与 TEANA 使用的是 JF010E 变速器。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2207\",\"unknowns\":\"\",\"value\":\"3.5L 日产 QUEST、TEANA\"}",
+      "conditions": [
+        "适用对象: 日产 QUEST、TEANA（3.5L）"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e1"
+      ],
+      "measurement": null,
+      "predicate": "used_in",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "3.5L 排量的日产 QUEST 与 TEANA 使用的是 JF010E 变速器。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2207",
+      "unknowns": "",
+      "value": "3.5L 日产 QUEST、TEANA"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0017",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 日产轩逸、颐达、奇骏、逍客等\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0017\",\"object_id\":null,\"predicate\":\"used_in\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"轩逸、颐达、奇骏、逍客等排量较小的日产车型使用的是 JF011E 变速器。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2206\",\"unknowns\":\"\",\"value\":\"轩逸、颐达、奇骏、逍客等较小排量车型\"}",
+      "conditions": [
+        "适用对象: 日产轩逸、颐达、奇骏、逍客等"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e1"
+      ],
+      "measurement": null,
+      "predicate": "used_in",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "轩逸、颐达、奇骏、逍客等排量较小的日产车型使用的是 JF011E 变速器。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2206",
+      "unknowns": "",
+      "value": "轩逸、颐达、奇骏、逍客等较小排量车型"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0018",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"达\",\"到\",\"一\",\"定\",\"里\",\"程\",\"进\",\"入\",\"正\",\"常\",\"维\",\"修\",\"期\",\"后\",\"适用对象: 日产 CVT（RE0F09A/RE0F10A）\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0018\",\"object_id\":null,\"predicate\":\"failure_relevance\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"维修经验显示，这两款日产 CVT 达到一定里程进入正常维修期后，阀体与油泵的失效往往和常见的换档品质问题有关；CVT 的换档本应连续变化，传动带与滑轮的控制一旦失效就会产生颤抖、异响等问题，而传动带和滑轮的运行与作用其上的油压关系密切，这些液压控制正是由阀体和油泵完成的。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2219\",\"unknowns\":\"\",\"value\":\"阀体和油泵失效与换档品质问题相关\"}",
+      "conditions": [
+        "达",
+        "到",
+        "一",
+        "定",
+        "里",
+        "程",
+        "进",
+        "入",
+        "正",
+        "常",
+        "维",
+        "修",
+        "期",
+        "后",
+        "适用对象: 日产 CVT（RE0F09A/RE0F10A）"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e1"
+      ],
+      "measurement": null,
+      "predicate": "failure_relevance",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "维修经验显示，这两款日产 CVT 达到一定里程进入正常维修期后，阀体与油泵的失效往往和常见的换档品质问题有关；CVT 的换档本应连续变化，传动带与滑轮的控制一旦失效就会产生颤抖、异响等问题，而传动带和滑轮的运行与作用其上的油压关系密切，这些液压控制正是由阀体和油泵完成的。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2219",
+      "unknowns": "",
+      "value": "阀体和油泵失效与换档品质问题相关"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0019",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"拆\",\"开\",\"阀\",\"体\",\"检\",\"查\",\"有\",\"时\",\"无\",\"明\",\"显\",\"磨\",\"损\",\"时\",\"需\",\"重\",\"点\",\"检\",\"查\",\"油\",\"泵\",\"适用对象: 日产 RE0F10A（JF011E）\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0019\",\"object_id\":null,\"predicate\":\"has_symptom\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"RE0F10A 变速器常出现打滑，有时挂前进档或倒档还会入档接合延迟；拆开阀体检查时有时看不到明显磨损，此时需要特别注意它的油泵（图11-1）。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2206\",\"unknowns\":\"\",\"value\":\"打滑；挂前进档或倒档时入档接合延迟\"}",
+      "conditions": [
+        "拆",
+        "开",
+        "阀",
+        "体",
+        "检",
+        "查",
+        "有",
+        "时",
+        "无",
+        "明",
+        "显",
+        "磨",
+        "损",
+        "时",
+        "需",
+        "重",
+        "点",
+        "检",
+        "查",
+        "油",
+        "泵",
+        "适用对象: 日产 RE0F10A（JF011E）"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_symptom",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "RE0F10A 变速器常出现打滑，有时挂前进档或倒档还会入档接合延迟；拆开阀体检查时有时看不到明显磨损，此时需要特别注意它的油泵（图11-1）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2206",
+      "unknowns": "",
+      "value": "打滑；挂前进档或倒档时入档接合延迟"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0020",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 日产 RE0F10A（JF011E）\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0020\",\"object_id\":null,\"predicate\":\"wear_mechanism\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"油泵上的流量控制阀和阀孔需要仔细检查，上述症状往往与这里的磨损有关；拆下流量控制阀常可见滑阀因频繁往复运动被阀孔磨损、表面带有明显划痕（图11-2），阀孔同时也会磨损，由正圆被偏磨成不规则形状，油泵油压便从磨损部位泄漏到油泵油压较低的一侧。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2208\",\"unknowns\":\"\",\"value\":\"滑阀被阀孔磨出划痕；阀孔偏磨失圆，油压漏向低压侧\"}",
+      "conditions": [
+        "适用对象: 日产 RE0F10A（JF011E）"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e2"
+      ],
+      "measurement": null,
+      "predicate": "wear_mechanism",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "油泵上的流量控制阀和阀孔需要仔细检查，上述症状往往与这里的磨损有关；拆下流量控制阀常可见滑阀因频繁往复运动被阀孔磨损、表面带有明显划痕（图11-2），阀孔同时也会磨损，由正圆被偏磨成不规则形状，油泵油压便从磨损部位泄漏到油泵油压较低的一侧。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2208",
+      "unknowns": "",
+      "value": "滑阀被阀孔磨出划痕；阀孔偏磨失圆，油压漏向低压侧"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0021",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 日产 RE0F10A（JF011E）\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0021\",\"object_id\":null,\"predicate\":\"wear_aggravated_by\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"变速器油中容易被污染而混入各种杂质，杂质颗粒随油流进入流量控制阀孔后会进一步加剧滑阀与阀孔的磨损，使油泵油压泄漏更严重，从而导致换档时工作油压不足，出现换档打滑以及入档接合延迟。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2208\",\"unknowns\":\"\",\"value\":\"变速器油中的杂质颗粒\"}",
+      "conditions": [
+        "适用对象: 日产 RE0F10A（JF011E）"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e2"
+      ],
+      "measurement": null,
+      "predicate": "wear_aggravated_by",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "变速器油中容易被污染而混入各种杂质，杂质颗粒随油流进入流量控制阀孔后会进一步加剧滑阀与阀孔的磨损，使油泵油压泄漏更严重，从而导致换档时工作油压不足，出现换档打滑以及入档接合延迟。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2208",
+      "unknowns": "",
+      "value": "变速器油中的杂质颗粒"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0022",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"堵\",\"住\",\"图\",\"中\",\"标\",\"识\",\"的\",\"另\",\"一\",\"端\",\"开\",\"口\",\"，\",\"用\",\"真\",\"空\",\"测\",\"试\",\"板\",\"从\",\"阀\",\"孔\",\"一\",\"端\",\"测\",\"试\",\"（\",\"图\",\"1\",\"1\",\"-\",\"3\",\"）\",\"适用对象: 日产 RE0F10A（JF011E）\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0022\",\"object_id\":null,\"predicate\":\"vacuum_test_requirement\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"除目测外还可用真空测试更精确地检查此处状态，测试位置见图11-3；检测时须先堵住图中标识的另一端开口，再用真空测试板从阀孔一端抽真空；若测得真空压保持不到 14inHg，就必须维修或更换油泵。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2208\",\"unknowns\":\"\",\"value\":\"真空压须维持 14inHg 以上\"}",
+      "conditions": [
+        "堵",
+        "住",
+        "图",
+        "中",
+        "标",
+        "识",
+        "的",
+        "另",
+        "一",
+        "端",
+        "开",
+        "口",
+        "，",
+        "用",
+        "真",
+        "空",
+        "测",
+        "试",
+        "板",
+        "从",
+        "阀",
+        "孔",
+        "一",
+        "端",
+        "测",
+        "试",
+        "（",
+        "图",
+        "1",
+        "1",
+        "-",
+        "3",
+        "）",
+        "适用对象: 日产 RE0F10A（JF011E）"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e3"
+      ],
+      "measurement": null,
+      "predicate": "vacuum_test_requirement",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "除目测外还可用真空测试更精确地检查此处状态，测试位置见图11-3；检测时须先堵住图中标识的另一端开口，再用真空测试板从阀孔一端抽真空；若测得真空压保持不到 14inHg，就必须维修或更换油泵。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2208",
+      "unknowns": "",
+      "value": "真空压须维持 14inHg 以上"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0023",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"按\",\"阀\",\"孔\",\"磨\",\"损\",\"状\",\"态\",\"选\",\"择\",\"直\",\"接\",\"替\",\"换\",\"或\",\"铰\",\"孔\",\"修\",\"复\",\"适用对象: 日产 RE0F10A（JF011E）\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e4\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0023\",\"object_id\":null,\"predicate\":\"repair_options\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"常规维修方式是更换油泵总成，但许多旧拆车油泵在此位置往往已有磨损，即使更换全新油泵总成此处也未必耐用、仍是易损点；新的维修技术按阀孔磨损状态二选一：或直接换用改良的流量控制阀 33510N-02（见图11-1），或用专用铰刀 F-33510N-TL（见图11-4）铰孔修复后再配改良阀。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2208\",\"unknowns\":\"\",\"value\":\"直接替换改良阀 33510N-02，或用铰刀 F-33510N-TL 铰孔后配改良阀\"}",
+      "conditions": [
+        "按",
+        "阀",
+        "孔",
+        "磨",
+        "损",
+        "状",
+        "态",
+        "选",
+        "择",
+        "直",
+        "接",
+        "替",
+        "换",
+        "或",
+        "铰",
+        "孔",
+        "修",
+        "复",
+        "适用对象: 日产 RE0F10A（JF011E）"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e4"
+      ],
+      "measurement": null,
+      "predicate": "repair_options",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "常规维修方式是更换油泵总成，但许多旧拆车油泵在此位置往往已有磨损，即使更换全新油泵总成此处也未必耐用、仍是易损点；新的维修技术按阀孔磨损状态二选一：或直接换用改良的流量控制阀 33510N-02（见图11-1），或用专用铰刀 F-33510N-TL（见图11-4）铰孔修复后再配改良阀。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2208",
+      "unknowns": "",
+      "value": "直接替换改良阀 33510N-02，或用铰刀 F-33510N-TL 铰孔后配改良阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0024",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"依\",\"据\",\"阀\",\"孔\",\"磨\",\"损\",\"状\",\"态\",\"与\",\"是\",\"否\",\"有\",\"半\",\"月\",\"形\",\"磨\",\"损\",\"印\",\"记\",\"适用对象: 日产 RE0F10A（JF011E）\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0024\",\"object_id\":null,\"predicate\":\"repair_decision\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"该油泵材质的硬度比阀芯高很多，因此选择直接替换的改良阀（33510N-01）还是铰孔修复取决于阀孔状态：经检查确认阀孔磨损不明显时，可直接换用改良阀；若阀孔内壁已经能看到明显的半月形磨损印记，则需要做铰孔修复。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2208\",\"unknowns\":\"\",\"value\":\"磨损不明显→直接替换改良阀；见明显半月形磨损印记→铰孔修复\"}",
+      "conditions": [
+        "依",
+        "据",
+        "阀",
+        "孔",
+        "磨",
+        "损",
+        "状",
+        "态",
+        "与",
+        "是",
+        "否",
+        "有",
+        "半",
+        "月",
+        "形",
+        "磨",
+        "损",
+        "印",
+        "记",
+        "适用对象: 日产 RE0F10A（JF011E）"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e1"
+      ],
+      "measurement": null,
+      "predicate": "repair_decision",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "该油泵材质的硬度比阀芯高很多，因此选择直接替换的改良阀（33510N-01）还是铰孔修复取决于阀孔状态：经检查确认阀孔磨损不明显时，可直接换用改良阀；若阀孔内壁已经能看到明显的半月形磨损印记，则需要做铰孔修复。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2208",
+      "unknowns": "",
+      "value": "磨损不明显→直接替换改良阀；见明显半月形磨损印记→铰孔修复"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0025",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 日产 RE0F10A（JF011E）\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0025\",\"object_id\":null,\"predicate\":\"improvement_over\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"改良阀在形状和材质上都较原配阀做了改进：滑阀运动过程中更稳定、不易摆动，因而不易产生偏磨；表面采用硬阳极电镀工艺（从图11-1 与图11-2 可见不同的表面镀膜颜色），表面硬度远大于普通钢制品，从而大幅增加滑阀的使用寿命。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2209\",\"unknowns\":\"\",\"value\":\"原配阀\"}",
+      "conditions": [
+        "适用对象: 日产 RE0F10A（JF011E）"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e1"
+      ],
+      "measurement": null,
+      "predicate": "improvement_over",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "改良阀在形状和材质上都较原配阀做了改进：滑阀运动过程中更稳定、不易摆动，因而不易产生偏磨；表面采用硬阳极电镀工艺（从图11-1 与图11-2 可见不同的表面镀膜颜色），表面硬度远大于普通钢制品，从而大幅增加滑阀的使用寿命。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2209",
+      "unknowns": "",
+      "value": "原配阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0026",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 日产 CVT\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0026\",\"object_id\":null,\"predicate\":\"repair_economics\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"日产 CVT 的旧油泵在维修市场上价格便宜，维修厂基本都直接拿旧油泵解决，但这样流量控制阀很快又会被磨损，旧泵使用寿命不长；用铰孔并配改良阀的方法维修虽然费时、成本也不低，但使用寿命更有保证，甚至比新油泵还耐用。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2208\",\"unknowns\":\"\",\"value\":\"旧泵替换省事但不耐用；铰孔加改良阀寿命更有保证\"}",
+      "conditions": [
+        "适用对象: 日产 CVT"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e2"
+      ],
+      "measurement": null,
+      "predicate": "repair_economics",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "日产 CVT 的旧油泵在维修市场上价格便宜，维修厂基本都直接拿旧油泵解决，但这样流量控制阀很快又会被磨损，旧泵使用寿命不长；用铰孔并配改良阀的方法维修虽然费时、成本也不低，但使用寿命更有保证，甚至比新油泵还耐用。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2208",
+      "unknowns": "",
+      "value": "旧泵替换省事但不耐用；铰孔加改良阀寿命更有保证"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0027",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 日产 RE0F10A（JF011E）\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0027\",\"object_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2211\",\"predicate\":\"used_with\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"修复此阀孔的铰孔过程见图11-5，操作中采用 VB-FIX 阀体夹具与 F-33510N-TL 铰刀。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2210\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 日产 RE0F10A（JF011E）"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2211",
+      "predicate": "used_with",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "修复此阀孔的铰孔过程见图11-5，操作中采用 VB-FIX 阀体夹具与 F-33510N-TL 铰刀。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2210",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0028",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"铰\",\"孔\",\"修\",\"复\",\" \",\"R\",\"E\",\"0\",\"F\",\"1\",\"0\",\"A\",\" \",\"油\",\"泵\",\"流\",\"量\",\"控\",\"制\",\"阀\",\"孔\",\"时\",\"适用对象: 日产 RE0F10A（JF011E）\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e3\",\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p171:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0028\",\"object_id\":null,\"predicate\":\"operating_requirements\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"铰孔前必须做到 4 点：1）待铰阀孔彻底清洗；2）铰孔时用金属切割液不断冲洗切割点；3）可用手工摇柄或高转矩、低转速气钻，转速必须维持在 200r/min 以下；4）铰孔后彻底清洗阀孔、检查表面光洁度并做去毛刺处理——阀孔边缘任何细小毛刺都会影响滑阀运动并损坏滑阀，可用百洁布固定在电钻上高速旋转去除阀孔边角毛刺，之后再次清洗阀体，确保其中不残留金属切屑。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2210\",\"unknowns\":\"\",\"value\":\"铰前清洗、切割液连续冲洗、转速 200r/min 以下、铰后清洗并去毛刺\"}",
+      "conditions": [
+        "铰",
+        "孔",
+        "修",
+        "复",
+        " ",
+        "R",
+        "E",
+        "0",
+        "F",
+        "1",
+        "0",
+        "A",
+        " ",
+        "油",
+        "泵",
+        "流",
+        "量",
+        "控",
+        "制",
+        "阀",
+        "孔",
+        "时",
+        "适用对象: 日产 RE0F10A（JF011E）"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e3",
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p171:e1"
+      ],
+      "measurement": null,
+      "predicate": "operating_requirements",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "铰孔前必须做到 4 点：1）待铰阀孔彻底清洗；2）铰孔时用金属切割液不断冲洗切割点；3）可用手工摇柄或高转矩、低转速气钻，转速必须维持在 200r/min 以下；4）铰孔后彻底清洗阀孔、检查表面光洁度并做去毛刺处理——阀孔边缘任何细小毛刺都会影响滑阀运动并损坏滑阀，可用百洁布固定在电钻上高速旋转去除阀孔边角毛刺，之后再次清洗阀体，确保其中不残留金属切屑。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2210",
+      "unknowns": "",
+      "value": "铰前清洗、切割液连续冲洗、转速 200r/min 以下、铰后清洗并去毛刺"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0029",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 日产 RE0F10A（JF011E）\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e4\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0029\",\"object_id\":null,\"predicate\":\"depicts\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图11-1 展示了 RE0F10A 油泵的流量控制阀（含改良阀）（仅按图题登记，图面未目检）。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2208\",\"unknowns\":\"图面未目检（reader 无图像输入），图内细节未抽取\",\"value\":\"图11-1：RE0F10A 的油泵流量控制阀\"}",
+      "conditions": [
+        "适用对象: 日产 RE0F10A（JF011E）"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e4"
+      ],
+      "measurement": null,
+      "predicate": "depicts",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图11-1 展示了 RE0F10A 油泵的流量控制阀（含改良阀）（仅按图题登记，图面未目检）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2208",
+      "unknowns": "图面未目检（reader 无图像输入），图内细节未抽取",
+      "value": "图11-1：RE0F10A 的油泵流量控制阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0030",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 日产 RE0F10A（JF011E）\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e5\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0030\",\"object_id\":null,\"predicate\":\"depicts\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图11-2 展示了磨损后的原配油泵流量控制阀（仅按图题登记，图面未目检）。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2208\",\"unknowns\":\"图面未目检（reader 无图像输入），图内细节未抽取\",\"value\":\"图11-2：磨损的原配油泵流量控制阀\"}",
+      "conditions": [
+        "适用对象: 日产 RE0F10A（JF011E）"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e5"
+      ],
+      "measurement": null,
+      "predicate": "depicts",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图11-2 展示了磨损后的原配油泵流量控制阀（仅按图题登记，图面未目检）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2208",
+      "unknowns": "图面未目检（reader 无图像输入），图内细节未抽取",
+      "value": "图11-2：磨损的原配油泵流量控制阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0031",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 日产 RE0F10A（JF011E）\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e6\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0031\",\"object_id\":null,\"predicate\":\"depicts\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图11-3 标出了流量控制阀的真空测试位置（仅按图题登记，图面未目检）。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2208\",\"unknowns\":\"图面未目检（reader 无图像输入），图内细节未抽取\",\"value\":\"图11-3：流量控制阀的真空测试位置\"}",
+      "conditions": [
+        "适用对象: 日产 RE0F10A（JF011E）"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e6"
+      ],
+      "measurement": null,
+      "predicate": "depicts",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图11-3 标出了流量控制阀的真空测试位置（仅按图题登记，图面未目检）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2208",
+      "unknowns": "图面未目检（reader 无图像输入），图内细节未抽取",
+      "value": "图11-3：流量控制阀的真空测试位置"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0032",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 日产 RE0F10A（JF011E）\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e7\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0032\",\"object_id\":null,\"predicate\":\"depicts\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图11-4 展示了增大型的流量控制阀（仅按图题登记，图面未目检）。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2208\",\"unknowns\":\"图面未目检（reader 无图像输入），图内细节未抽取\",\"value\":\"图11-4：增大型的流量控制阀\"}",
+      "conditions": [
+        "适用对象: 日产 RE0F10A（JF011E）"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e7"
+      ],
+      "measurement": null,
+      "predicate": "depicts",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图11-4 展示了增大型的流量控制阀（仅按图题登记，图面未目检）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2208",
+      "unknowns": "图面未目检（reader 无图像输入），图内细节未抽取",
+      "value": "图11-4：增大型的流量控制阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0033",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 日产 RE0F10A（JF011E）\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p171:e4\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0033\",\"object_id\":null,\"predicate\":\"depicts\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图11-5 展示了用 VB-FIX 夹具与 F-33510N-TL 铰刀修复阀孔的铰孔过程（仅按图题登记，图面未目检）。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2210\",\"unknowns\":\"图面未目检（reader 无图像输入），图内细节未抽取\",\"value\":\"图11-5：铰孔修复过程\"}",
+      "conditions": [
+        "适用对象: 日产 RE0F10A（JF011E）"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p171:e4"
+      ],
+      "measurement": null,
+      "predicate": "depicts",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图11-5 展示了用 VB-FIX 夹具与 F-33510N-TL 铰刀修复阀孔的铰孔过程（仅按图题登记，图面未目检）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2210",
+      "unknowns": "图面未目检（reader 无图像输入），图内细节未抽取",
+      "value": "图11-5：铰孔修复过程"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0034",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"铰\",\"孔\",\"修\",\"复\",\"完\",\"成\",\"后\",\"适用对象: 日产 RE0F10A（JF011E）\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p171:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0034\",\"object_id\":null,\"predicate\":\"post_repair_verification\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"铰孔完成后按图11-1 所示安装改良的配套滑阀，要确保滑阀能在阀孔内自由滑行，然后装回原来的弹簧和端塞；为进一步检验铰孔修复效果，可再次按图11-3 的位置做真空测试，检查真空压能否维持在 14inHg 以上。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2208\",\"unknowns\":\"\",\"value\":\"复测真空压须维持 14inHg 以上\"}",
+      "conditions": [
+        "铰",
+        "孔",
+        "修",
+        "复",
+        "完",
+        "成",
+        "后",
+        "适用对象: 日产 RE0F10A（JF011E）"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p171:e2"
+      ],
+      "measurement": null,
+      "predicate": "post_repair_verification",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "铰孔完成后按图11-1 所示安装改良的配套滑阀，要确保滑阀能在阀孔内自由滑行，然后装回原来的弹簧和端塞；为进一步检验铰孔修复效果，可再次按图11-3 的位置做真空测试，检查真空压能否维持在 14inHg 以上。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2208",
+      "unknowns": "",
+      "value": "复测真空压须维持 14inHg 以上"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0035",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 日产 RE0F09A（JF010E）\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p171:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0035\",\"object_id\":null,\"predicate\":\"pump_failure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"由于与 RE0F09A 匹配的发动机排量较大，其油泵容易出现输出压力不够的问题，使传动链条作用在滑轮上的压力不足，表现为链条打滑、挂前进档或倒档延迟等；故障点同样在流量控制阀，该控制阀与配合的孔都容易磨损，进而导致油泵压力泄漏，检测点见图11-6 左侧。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2207\",\"unknowns\":\"\",\"value\":\"油泵输出压力不足，导致链条打滑、入前进档或倒档延迟\"}",
+      "conditions": [
+        "适用对象: 日产 RE0F09A（JF010E）"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p171:e3"
+      ],
+      "measurement": null,
+      "predicate": "pump_failure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "由于与 RE0F09A 匹配的发动机排量较大，其油泵容易出现输出压力不够的问题，使传动链条作用在滑轮上的压力不足，表现为链条打滑、挂前进档或倒档延迟等；故障点同样在流量控制阀，该控制阀与配合的孔都容易磨损，进而导致油泵压力泄漏，检测点见图11-6 左侧。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2207",
+      "unknowns": "",
+      "value": "油泵输出压力不足，导致链条打滑、入前进档或倒档延迟"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0036",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 日产 RE0F09A（JF010E）\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p171:e5\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0036\",\"object_id\":null,\"predicate\":\"depicts\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图11-6 展示了 RE0F09A 油泵的流量控制阀，左侧为检测点、右侧为修复所需的专用铰孔工具与改良阀（仅按图题登记，图面未目检）。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2212\",\"unknowns\":\"图面未目检（reader 无图像输入），图内细节未抽取\",\"value\":\"图11-6：RE0F09A 油泵流量控制阀\"}",
+      "conditions": [
+        "适用对象: 日产 RE0F09A（JF010E）"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p171:e5"
+      ],
+      "measurement": null,
+      "predicate": "depicts",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图11-6 展示了 RE0F09A 油泵的流量控制阀，左侧为检测点、右侧为修复所需的专用铰孔工具与改良阀（仅按图题登记，图面未目检）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2212",
+      "unknowns": "图面未目检（reader 无图像输入），图内细节未抽取",
+      "value": "图11-6：RE0F09A 油泵流量控制阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0037",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"检\",\"测\",\"点\",\"见\",\"图\",\"1\",\"1\",\"-\",\"6\",\" \",\"左\",\"侧\",\"适用对象: 日产 RE0F09A（JF010E）\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0037\",\"object_id\":null,\"predicate\":\"repair_threshold\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"对 RE0F09A 油泵流量控制阀做真空测试时，若测得真空压力低于 14inHg，就必须修复该阀或更换油泵总成。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2207\",\"unknowns\":\"\",\"value\":\"真空压力小于 14inHg 需修复此阀或更换油泵总成\"}",
+      "conditions": [
+        "检",
+        "测",
+        "点",
+        "见",
+        "图",
+        "1",
+        "1",
+        "-",
+        "6",
+        " ",
+        "左",
+        "侧",
+        "适用对象: 日产 RE0F09A（JF010E）"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e1"
+      ],
+      "measurement": null,
+      "predicate": "repair_threshold",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "对 RE0F09A 油泵流量控制阀做真空测试时，若测得真空压力低于 14inHg，就必须修复该阀或更换油泵总成。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2207",
+      "unknowns": "",
+      "value": "真空压力小于 14inHg 需修复此阀或更换油泵总成"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0038",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 日产 RE0F09A（JF010E）\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0038\",\"object_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2212\",\"predicate\":\"repairs\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"修复 RE0F09A 油泵需使用专用铰孔工具铰孔，并配改良型流量控制阀（113741-07K），见图11-6 右侧；修复后使用寿命更长、更耐用。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2213\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 日产 RE0F09A（JF010E）"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2212",
+      "predicate": "repairs",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "修复 RE0F09A 油泵需使用专用铰孔工具铰孔，并配改良型流量控制阀（113741-07K），见图11-6 右侧；修复后使用寿命更长、更耐用。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2213",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0039",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 日产 CVT\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0039\",\"object_id\":null,\"predicate\":\"supply_issue\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"研究发现，日产 CVT 阀体中的电磁阀供油油路容易因磨损而产生泄漏；电磁阀供油不足会直接影响电磁阀对油压的调节，从而引起与变速器加速性能变差有关的故障。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2216\",\"unknowns\":\"\",\"value\":\"供油油路磨损泄漏导致电磁阀供油不足\"}",
+      "conditions": [
+        "适用对象: 日产 CVT"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e2"
+      ],
+      "measurement": null,
+      "predicate": "supply_issue",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "研究发现，日产 CVT 阀体中的电磁阀供油油路容易因磨损而产生泄漏；电磁阀供油不足会直接影响电磁阀对油压的调节，从而引起与变速器加速性能变差有关的故障。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2216",
+      "unknowns": "",
+      "value": "供油油路磨损泄漏导致电磁阀供油不足"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0040",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 日产 CVT\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0040\",\"object_id\":null,\"predicate\":\"has_symptom\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"电磁阀供油不足引起的故障现象有 4 类：1）加速时颤抖或出现异响；2）传动比没有变化；3）链条打滑；4）链条与滑轮磨损的概率增大。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2216\",\"unknowns\":\"\",\"value\":\"1）加速时颤抖或有异响；2）传动比没有变化；3）链条打滑；4）链条和滑轮磨损的概率增大\"}",
+      "conditions": [
+        "适用对象: 日产 CVT"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_symptom",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "电磁阀供油不足引起的故障现象有 4 类：1）加速时颤抖或出现异响；2）传动比没有变化；3）链条打滑；4）链条与滑轮磨损的概率增大。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2216",
+      "unknowns": "",
+      "value": "1）加速时颤抖或有异响；2）传动比没有变化；3）链条打滑；4）链条和滑轮磨损的概率增大"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0041",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"达\",\"到\",\"一\",\"定\",\"里\",\"程\",\"数\",\"后\",\"适用对象: 日产 CVT\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0041\",\"object_id\":null,\"predicate\":\"failure_mechanism\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"控制电磁阀供油的主要控制元件是图11-7 所示的电磁阀调压阀；原配阀不带阀套，达到一定里程数后滑阀往往把阀孔磨损，各线性油压电磁阀的供油因此不正常；由于阀孔磨损位置和程度不同，产生的症状也不同——有的使电磁阀油压过低，有的则无法对过高的电磁阀油压进行调节。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2214\",\"unknowns\":\"\",\"value\":\"原配阀不带阀套，滑阀磨损阀孔导致各线性油压电磁阀供油不正常\"}",
+      "conditions": [
+        "达",
+        "到",
+        "一",
+        "定",
+        "里",
+        "程",
+        "数",
+        "后",
+        "适用对象: 日产 CVT"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e3"
+      ],
+      "measurement": null,
+      "predicate": "failure_mechanism",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "控制电磁阀供油的主要控制元件是图11-7 所示的电磁阀调压阀；原配阀不带阀套，达到一定里程数后滑阀往往把阀孔磨损，各线性油压电磁阀的供油因此不正常；由于阀孔磨损位置和程度不同，产生的症状也不同——有的使电磁阀油压过低，有的则无法对过高的电磁阀油压进行调节。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2214",
+      "unknowns": "",
+      "value": "原配阀不带阀套，滑阀磨损阀孔导致各线性油压电磁阀供油不正常"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0042",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 日产 CVT\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0042\",\"object_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2214\",\"predicate\":\"replaces\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"针对此处磨损，图11-7 中给出的带阀套方案——索奈克斯零件号 113741-01K——可直接替换原配阀，无需对磨损的阀孔做任何修复；其特殊的滑阀加阀套结构大幅延长了使用寿命，是既简单又有效的修复方法。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2215\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 日产 CVT"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2214",
+      "predicate": "replaces",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "针对此处磨损，图11-7 中给出的带阀套方案——索奈克斯零件号 113741-01K——可直接替换原配阀，无需对磨损的阀孔做任何修复；其特殊的滑阀加阀套结构大幅延长了使用寿命，是既简单又有效的修复方法。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2215",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0043",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"检\",\"测\",\"位\",\"置\",\"见\",\"图\",\"1\",\"1\",\"-\",\"8\",\"适用对象: 日产 CVT\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e4\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0043\",\"object_id\":null,\"predicate\":\"vacuum_test_requirement\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"除目测检查阀孔磨损外，还可用湿气测试法或真空测试法；电磁阀调压阀孔的检测位置见图11-8，用真空测试法时，图中所标位置须维持 18inHg 以上的真空压力，达不到就必须修复此处。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2214\",\"unknowns\":\"\",\"value\":\"标识处真空压力须保持 18inHg 以上\"}",
+      "conditions": [
+        "检",
+        "测",
+        "位",
+        "置",
+        "见",
+        "图",
+        "1",
+        "1",
+        "-",
+        "8",
+        "适用对象: 日产 CVT"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e4"
+      ],
+      "measurement": null,
+      "predicate": "vacuum_test_requirement",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "除目测检查阀孔磨损外，还可用湿气测试法或真空测试法；电磁阀调压阀孔的检测位置见图11-8，用真空测试法时，图中所标位置须维持 18inHg 以上的真空压力，达不到就必须修复此处。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2214",
+      "unknowns": "",
+      "value": "标识处真空压力须保持 18inHg 以上"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0044",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 日产 CVT\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e5\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0044\",\"object_id\":null,\"predicate\":\"depicts\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图11-7 展示了控制电磁阀供油的电磁阀调压阀（含带阀套设计）（仅按图题登记，图面未目检）。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2214\",\"unknowns\":\"图面未目检（reader 无图像输入），图内细节未抽取\",\"value\":\"图11-7：电磁阀调压阀\"}",
+      "conditions": [
+        "适用对象: 日产 CVT"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e5"
+      ],
+      "measurement": null,
+      "predicate": "depicts",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图11-7 展示了控制电磁阀供油的电磁阀调压阀（含带阀套设计）（仅按图题登记，图面未目检）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2214",
+      "unknowns": "图面未目检（reader 无图像输入），图内细节未抽取",
+      "value": "图11-7：电磁阀调压阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0045",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 日产 CVT\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e6\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0045\",\"object_id\":null,\"predicate\":\"depicts\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图11-8 标出了电磁阀调压阀孔的检测位置（仅按图题登记，图面未目检）。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2214\",\"unknowns\":\"图面未目检（reader 无图像输入），图内细节未抽取\",\"value\":\"图11-8：电磁阀调压阀孔的检测位置\"}",
+      "conditions": [
+        "适用对象: 日产 CVT"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e6"
+      ],
+      "measurement": null,
+      "predicate": "depicts",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图11-8 标出了电磁阀调压阀孔的检测位置（仅按图题登记，图面未目检）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2214",
+      "unknowns": "图面未目检（reader 无图像输入），图内细节未抽取",
+      "value": "图11-8：电磁阀调压阀孔的检测位置"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0046",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 日产 CVT\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e7\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0046\",\"object_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2218\",\"predicate\":\"coordinated_with\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"CVT 传动比的变化依靠主滑轮与次滑轮两者协调来控制；主滑轮和次滑轮必须同时张开、同时收缩，才能向传动链条加载载荷并提供对传动比的控制。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2217\",\"unknowns\":\"作用油压过高/过低的后果句跨页至 pdf 173（超出本范围），由下一章范围接续\",\"value\":null}",
+      "conditions": [
+        "适用对象: 日产 CVT"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e7"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2218",
+      "predicate": "coordinated_with",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "CVT 传动比的变化依靠主滑轮与次滑轮两者协调来控制；主滑轮和次滑轮必须同时张开、同时收缩，才能向传动链条加载载荷并提供对传动比的控制。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2217",
+      "unknowns": "作用油压过高/过低的后果句跨页至 pdf 173（超出本范围），由下一章范围接续"
+    },
+    {
       "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p100:e1",
       "@type": "auto:Evidence",
       "assetId": "c05d-100-b02",
@@ -35780,6 +37223,501 @@
       "pdfPageIndex": 166,
       "printedPageLabel": "158",
       "sectionId": "c10a",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c10b-167-b02",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c10b-167-b02\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e1\",\"locator\":\"MD page:167（文字层；reader 无图像输入）\",\"observation_summary\":\"01T 常见打滑等症状源于锥轮钢链控制失灵；VSPV 阀操控锥轮，其阀孔严重磨损会泄漏锥轮控制油路\",\"pdf_page_index\":167,\"printed_page_label\":\"159\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:167（文字层；reader 无图像输入）",
+      "observationSummary": "01T 常见打滑等症状源于锥轮钢链控制失灵；VSPV 阀操控锥轮，其阀孔严重磨损会泄漏锥轮控制油路",
+      "pdfPageIndex": 167,
+      "printedPageLabel": "159",
+      "sectionId": "c10b",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c10b-167-b03",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c10b-167-b03\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e2\",\"locator\":\"MD page:167（文字层；reader 无图像输入）\",\"observation_summary\":\"VSPV 阀孔普遍磨损仅见于 01T；01J 为双阀芯、01T 为单一长整体阀芯，整体式更难制造且寿命更低\",\"pdf_page_index\":167,\"printed_page_label\":\"159\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:167（文字层；reader 无图像输入）",
+      "observationSummary": "VSPV 阀孔普遍磨损仅见于 01T；01J 为双阀芯、01T 为单一长整体阀芯，整体式更难制造且寿命更低",
+      "pdfPageIndex": 167,
+      "printedPageLabel": "159",
+      "sectionId": "c10b",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e3",
+      "@type": "auto:Evidence",
+      "assetId": "c10b-167-b05",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c10b-167-b05\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e3\",\"locator\":\"MD page:167（文字层；reader 无图像输入）\",\"observation_summary\":\"01J 与 01T 阀体有细微差别，上阀板（油泵壳体）不拆阀芯从外观即可区分\",\"pdf_page_index\":167,\"printed_page_label\":\"159\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:167（文字层；reader 无图像输入）",
+      "observationSummary": "01J 与 01T 阀体有细微差别，上阀板（油泵壳体）不拆阀芯从外观即可区分",
+      "pdfPageIndex": 167,
+      "printedPageLabel": "159",
+      "sectionId": "c10b",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e4",
+      "@type": "auto:Evidence",
+      "assetId": "c10b-167-b06",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c10b-167-b06\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e4\",\"locator\":\"MD page:167（文字层；reader 无图像输入）\",\"observation_summary\":\"VSPV 阀较长、磨损多在阀孔两端，须按图10-18 对两端分别做真空测试，两端均须达 18inHg\",\"pdf_page_index\":167,\"printed_page_label\":\"159\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:167（文字层；reader 无图像输入）",
+      "observationSummary": "VSPV 阀较长、磨损多在阀孔两端，须按图10-18 对两端分别做真空测试，两端均须达 18inHg",
+      "pdfPageIndex": 167,
+      "printedPageLabel": "159",
+      "sectionId": "c10b",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e5",
+      "@type": "auto:Evidence",
+      "assetId": "c10b-167-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c10b-167-1\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e5\",\"locator\":\"MD page:167 图10-16（文字层；reader 无图像输入）\",\"observation_summary\":\"图10-16 图题：VSPV 阀在 01J 和 01T 中的不同设计（图面未目检）\",\"pdf_page_index\":167,\"printed_page_label\":\"159\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:167 图10-16（文字层；reader 无图像输入）",
+      "observationSummary": "图10-16 图题：VSPV 阀在 01J 和 01T 中的不同设计（图面未目检）",
+      "pdfPageIndex": 167,
+      "printedPageLabel": "159",
+      "sectionId": "c10b",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e6",
+      "@type": "auto:Evidence",
+      "assetId": "c10b-167-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c10b-167-2\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e6\",\"locator\":\"MD page:167 图10-17（文字层；reader 无图像输入）\",\"observation_summary\":\"图10-17 图题：01J 和 01T 上阀板的区别（图面未目检）\",\"pdf_page_index\":167,\"printed_page_label\":\"159\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:167 图10-17（文字层；reader 无图像输入）",
+      "observationSummary": "图10-17 图题：01J 和 01T 上阀板的区别（图面未目检）",
+      "pdfPageIndex": 167,
+      "printedPageLabel": "159",
+      "sectionId": "c10b",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e7",
+      "@type": "auto:Evidence",
+      "assetId": "c10b-167-3",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c10b-167-3\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e7\",\"locator\":\"MD page:167 图10-18（文字层；reader 无图像输入）\",\"observation_summary\":\"图10-18 图题：01T 阀体上的 VSPV 阀的检测位置（图面未目检）\",\"pdf_page_index\":167,\"printed_page_label\":\"159\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:167 图10-18（文字层；reader 无图像输入）",
+      "observationSummary": "图10-18 图题：01T 阀体上的 VSPV 阀的检测位置（图面未目检）",
+      "pdfPageIndex": 167,
+      "printedPageLabel": "159",
+      "sectionId": "c10b",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p168:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c10b-168-b02",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c10b-168-b02\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p168:e1\",\"locator\":\"MD page:168（文字层；reader 无图像输入）\",\"observation_summary\":\"修复 VSPV 阀孔须先用图10-19 铰刀工具铰孔，再配改良 VSPV 阀 33741B-11K 才能彻底修复\",\"pdf_page_index\":168,\"printed_page_label\":\"160\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:168（文字层；reader 无图像输入）",
+      "observationSummary": "修复 VSPV 阀孔须先用图10-19 铰刀工具铰孔，再配改良 VSPV 阀 33741B-11K 才能彻底修复",
+      "pdfPageIndex": 168,
+      "printedPageLabel": "160",
+      "sectionId": "c10b",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p168:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c10b-168-b03",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c10b-168-b03\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p168:e2\",\"locator\":\"MD page:168（文字层；reader 无图像输入）\",\"observation_summary\":\"01J/01T 阀体原只能换总成，旧件成色变差推高成本；新专业技术支持旧阀体再制造\",\"pdf_page_index\":168,\"printed_page_label\":\"160\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:168（文字层；reader 无图像输入）",
+      "observationSummary": "01J/01T 阀体原只能换总成，旧件成色变差推高成本；新专业技术支持旧阀体再制造",
+      "pdfPageIndex": 168,
+      "printedPageLabel": "160",
+      "sectionId": "c10b",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p168:e3",
+      "@type": "auto:Evidence",
+      "assetId": "c10b-168-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c10b-168-1\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p168:e3\",\"locator\":\"MD page:168 图10-19（文字层；reader 无图像输入）\",\"observation_summary\":\"图10-19 图题：01T 的 VSPV 阀的修复零件（图面未目检）\",\"pdf_page_index\":168,\"printed_page_label\":\"160\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:168 图10-19（文字层；reader 无图像输入）",
+      "observationSummary": "图10-19 图题：01T 的 VSPV 阀的修复零件（图面未目检）",
+      "pdfPageIndex": 168,
+      "printedPageLabel": "160",
+      "sectionId": "c10b",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c10b-169-b02",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c10b-169-b02\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e1\",\"locator\":\"MD page:169（文字层；reader 无图像输入）\",\"observation_summary\":\"日产两款常用 CVT 的型号、JACTO 别名与对应车型；阀体和油泵失效与换档品质问题相关\",\"pdf_page_index\":169,\"printed_page_label\":\"161\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:169（文字层；reader 无图像输入）",
+      "observationSummary": "日产两款常用 CVT 的型号、JACTO 别名与对应车型；阀体和油泵失效与换档品质问题相关",
+      "pdfPageIndex": 169,
+      "printedPageLabel": "161",
+      "sectionId": "c10b",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c10b-169-b04",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c10b-169-b04\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e2\",\"locator\":\"MD page:169（文字层；reader 无图像输入）\",\"observation_summary\":\"RE0F10A 打滑与入档延迟症状；油泵流量控制阀及阀孔磨损机理，油中杂质加剧磨损致油压泄漏\",\"pdf_page_index\":169,\"printed_page_label\":\"161\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:169（文字层；reader 无图像输入）",
+      "observationSummary": "RE0F10A 打滑与入档延迟症状；油泵流量控制阀及阀孔磨损机理，油中杂质加剧磨损致油压泄漏",
+      "pdfPageIndex": 169,
+      "printedPageLabel": "161",
+      "sectionId": "c10b",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e3",
+      "@type": "auto:Evidence",
+      "assetId": "c10b-169-b05",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c10b-169-b05\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e3\",\"locator\":\"MD page:169（文字层；reader 无图像输入）\",\"observation_summary\":\"流量控制阀真空测试方法（图11-3 位置、堵住另一端），真空压维持不了 14inHg 以上须维修或换泵\",\"pdf_page_index\":169,\"printed_page_label\":\"161\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:169（文字层；reader 无图像输入）",
+      "observationSummary": "流量控制阀真空测试方法（图11-3 位置、堵住另一端），真空压维持不了 14inHg 以上须维修或换泵",
+      "pdfPageIndex": 169,
+      "printedPageLabel": "161",
+      "sectionId": "c10b",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e4",
+      "@type": "auto:Evidence",
+      "assetId": "c10b-169-b06",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c10b-169-b06\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e4\",\"locator\":\"MD page:169（文字层；reader 无图像输入）\",\"observation_summary\":\"换油泵总成的局限；按阀孔磨损状态选改良阀 33510N-02 直接替换或铰刀 F-33510N-TL 铰孔后配改良阀\",\"pdf_page_index\":169,\"printed_page_label\":\"161\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:169（文字层；reader 无图像输入）",
+      "observationSummary": "换油泵总成的局限；按阀孔磨损状态选改良阀 33510N-02 直接替换或铰刀 F-33510N-TL 铰孔后配改良阀",
+      "pdfPageIndex": 169,
+      "printedPageLabel": "161",
+      "sectionId": "c10b",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c10b-170-b02",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c10b-170-b02\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e1\",\"locator\":\"MD page:170（文字层；reader 无图像输入）\",\"observation_summary\":\"直接替换改良阀 33510N-01 与铰孔修复的选择判据（半月形磨损印记）；改良阀形状材质与硬阳极电镀改进\",\"pdf_page_index\":170,\"printed_page_label\":\"162\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:170（文字层；reader 无图像输入）",
+      "observationSummary": "直接替换改良阀 33510N-01 与铰孔修复的选择判据（半月形磨损印记）；改良阀形状材质与硬阳极电镀改进",
+      "pdfPageIndex": 170,
+      "printedPageLabel": "162",
+      "sectionId": "c10b",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c10b-170-b05",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c10b-170-b05\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e2\",\"locator\":\"MD page:170（文字层；reader 无图像输入）\",\"observation_summary\":\"直接用旧油泵省事但寿命短；铰孔加改良阀费时费钱但比新油泵更耐用\",\"pdf_page_index\":170,\"printed_page_label\":\"162\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:170（文字层；reader 无图像输入）",
+      "observationSummary": "直接用旧油泵省事但寿命短；铰孔加改良阀费时费钱但比新油泵更耐用",
+      "pdfPageIndex": 170,
+      "printedPageLabel": "162",
+      "sectionId": "c10b",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e3",
+      "@type": "auto:Evidence",
+      "assetId": "c10b-170-b06",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c10b-170-b06\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e3\",\"locator\":\"MD page:170（文字层；reader 无图像输入）\",\"observation_summary\":\"铰孔用 VB-FIX 夹具与 F-33510N-TL 铰刀；铰孔前 4 点要求含切割液冲洗与 200r/min 转速上限\",\"pdf_page_index\":170,\"printed_page_label\":\"162\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:170（文字层；reader 无图像输入）",
+      "observationSummary": "铰孔用 VB-FIX 夹具与 F-33510N-TL 铰刀；铰孔前 4 点要求含切割液冲洗与 200r/min 转速上限",
+      "pdfPageIndex": 170,
+      "printedPageLabel": "162",
+      "sectionId": "c10b",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e4",
+      "@type": "auto:Evidence",
+      "assetId": "c10b-170-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c10b-170-1\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e4\",\"locator\":\"MD page:170 图11-1（文字层；reader 无图像输入）\",\"observation_summary\":\"图11-1 图题：RE0F10A 的油泵流量控制阀（图面未目检）\",\"pdf_page_index\":170,\"printed_page_label\":\"162\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:170 图11-1（文字层；reader 无图像输入）",
+      "observationSummary": "图11-1 图题：RE0F10A 的油泵流量控制阀（图面未目检）",
+      "pdfPageIndex": 170,
+      "printedPageLabel": "162",
+      "sectionId": "c10b",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e5",
+      "@type": "auto:Evidence",
+      "assetId": "c10b-170-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c10b-170-2\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e5\",\"locator\":\"MD page:170 图11-2（文字层；reader 无图像输入）\",\"observation_summary\":\"图11-2 图题：磨损的原配油泵流量控制阀（图面未目检）\",\"pdf_page_index\":170,\"printed_page_label\":\"162\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:170 图11-2（文字层；reader 无图像输入）",
+      "observationSummary": "图11-2 图题：磨损的原配油泵流量控制阀（图面未目检）",
+      "pdfPageIndex": 170,
+      "printedPageLabel": "162",
+      "sectionId": "c10b",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e6",
+      "@type": "auto:Evidence",
+      "assetId": "c10b-170-3",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c10b-170-3\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e6\",\"locator\":\"MD page:170 图11-3（文字层；reader 无图像输入）\",\"observation_summary\":\"图11-3 图题：流量控制阀的真空测试位置（图面未目检）\",\"pdf_page_index\":170,\"printed_page_label\":\"162\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:170 图11-3（文字层；reader 无图像输入）",
+      "observationSummary": "图11-3 图题：流量控制阀的真空测试位置（图面未目检）",
+      "pdfPageIndex": 170,
+      "printedPageLabel": "162",
+      "sectionId": "c10b",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e7",
+      "@type": "auto:Evidence",
+      "assetId": "c10b-170-4",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c10b-170-4\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e7\",\"locator\":\"MD page:170 图11-4（文字层；reader 无图像输入）\",\"observation_summary\":\"图11-4 图题：增大型的流量控制阀（图面未目检）\",\"pdf_page_index\":170,\"printed_page_label\":\"162\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:170 图11-4（文字层；reader 无图像输入）",
+      "observationSummary": "图11-4 图题：增大型的流量控制阀（图面未目检）",
+      "pdfPageIndex": 170,
+      "printedPageLabel": "162",
+      "sectionId": "c10b",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p171:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c10b-171-b02",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c10b-171-b02\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p171:e1\",\"locator\":\"MD page:171（文字层；reader 无图像输入）\",\"observation_summary\":\"去毛刺用百洁布固定在电钻上高速旋转完成，之后清洗阀体确保无金属切屑残留\",\"pdf_page_index\":171,\"printed_page_label\":\"163\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:171（文字层；reader 无图像输入）",
+      "observationSummary": "去毛刺用百洁布固定在电钻上高速旋转完成，之后清洗阀体确保无金属切屑残留",
+      "pdfPageIndex": 171,
+      "printedPageLabel": "163",
+      "sectionId": "c10b",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p171:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c10b-171-b04",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c10b-171-b04\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p171:e2\",\"locator\":\"MD page:171（文字层；reader 无图像输入）\",\"observation_summary\":\"铰孔后装改良滑阀并确认自由滑行，装回弹簧端塞，再按图11-3 复测真空须维持 14inHg 以上\",\"pdf_page_index\":171,\"printed_page_label\":\"163\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:171（文字层；reader 无图像输入）",
+      "observationSummary": "铰孔后装改良滑阀并确认自由滑行，装回弹簧端塞，再按图11-3 复测真空须维持 14inHg 以上",
+      "pdfPageIndex": 171,
+      "printedPageLabel": "163",
+      "sectionId": "c10b",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p171:e3",
+      "@type": "auto:Evidence",
+      "assetId": "c10b-171-b05",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c10b-171-b05\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p171:e3\",\"locator\":\"MD page:171（文字层；reader 无图像输入）\",\"observation_summary\":\"RE0F09A 油泵易输出压力不足致链条打滑、入档延迟；流量控制阀及配合孔磨损泄漏（图11-6 左侧检测点）\",\"pdf_page_index\":171,\"printed_page_label\":\"163\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:171（文字层；reader 无图像输入）",
+      "observationSummary": "RE0F09A 油泵易输出压力不足致链条打滑、入档延迟；流量控制阀及配合孔磨损泄漏（图11-6 左侧检测点）",
+      "pdfPageIndex": 171,
+      "printedPageLabel": "163",
+      "sectionId": "c10b",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p171:e4",
+      "@type": "auto:Evidence",
+      "assetId": "c10b-171-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c10b-171-1\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p171:e4\",\"locator\":\"MD page:171 图11-5（文字层；reader 无图像输入）\",\"observation_summary\":\"图11-5 图题：铰孔修复过程（图面未目检）\",\"pdf_page_index\":171,\"printed_page_label\":\"163\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:171 图11-5（文字层；reader 无图像输入）",
+      "observationSummary": "图11-5 图题：铰孔修复过程（图面未目检）",
+      "pdfPageIndex": 171,
+      "printedPageLabel": "163",
+      "sectionId": "c10b",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p171:e5",
+      "@type": "auto:Evidence",
+      "assetId": "c10b-171-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c10b-171-2\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p171:e5\",\"locator\":\"MD page:171 图11-6（文字层；reader 无图像输入）\",\"observation_summary\":\"图11-6 图题：RE0F09A 油泵流量控制阀（图面未目检）\",\"pdf_page_index\":171,\"printed_page_label\":\"163\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:171 图11-6（文字层；reader 无图像输入）",
+      "observationSummary": "图11-6 图题：RE0F09A 油泵流量控制阀（图面未目检）",
+      "pdfPageIndex": 171,
+      "printedPageLabel": "163",
+      "sectionId": "c10b",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c10b-172-b02",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c10b-172-b02\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e1\",\"locator\":\"MD page:172（文字层；reader 无图像输入）\",\"observation_summary\":\"RE0F09A 真空压力小于 14inHg 须修复或换泵；图11-6 右侧为专用铰孔工具与改良阀 113741-07K\",\"pdf_page_index\":172,\"printed_page_label\":\"164\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:172（文字层；reader 无图像输入）",
+      "observationSummary": "RE0F09A 真空压力小于 14inHg 须修复或换泵；图11-6 右侧为专用铰孔工具与改良阀 113741-07K",
+      "pdfPageIndex": 172,
+      "printedPageLabel": "164",
+      "sectionId": "c10b",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c10b-172-b04",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c10b-172-b04\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e2\",\"locator\":\"MD page:172（文字层；reader 无图像输入）\",\"observation_summary\":\"电磁阀供油油路磨损泄漏致供油不足；加速故障的 4 条现象（颤抖异响、传动比不变、链条打滑、磨损概率增大）\",\"pdf_page_index\":172,\"printed_page_label\":\"164\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:172（文字层；reader 无图像输入）",
+      "observationSummary": "电磁阀供油油路磨损泄漏致供油不足；加速故障的 4 条现象（颤抖异响、传动比不变、链条打滑、磨损概率增大）",
+      "pdfPageIndex": 172,
+      "printedPageLabel": "164",
+      "sectionId": "c10b",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e3",
+      "@type": "auto:Evidence",
+      "assetId": "c10b-172-b05",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c10b-172-b05\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e3\",\"locator\":\"MD page:172（文字层；reader 无图像输入）\",\"observation_summary\":\"电磁阀调压阀（图11-7）原配无阀套、高里程磨阀孔致供油异常；带阀套修包 113741-01K 可直接替换\",\"pdf_page_index\":172,\"printed_page_label\":\"164\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:172（文字层；reader 无图像输入）",
+      "observationSummary": "电磁阀调压阀（图11-7）原配无阀套、高里程磨阀孔致供油异常；带阀套修包 113741-01K 可直接替换",
+      "pdfPageIndex": 172,
+      "printedPageLabel": "164",
+      "sectionId": "c10b",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e4",
+      "@type": "auto:Evidence",
+      "assetId": "c10b-172-b07",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c10b-172-b07\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e4\",\"locator\":\"MD page:172（文字层；reader 无图像输入）\",\"observation_summary\":\"电磁阀调压阀孔检测（图11-8）：可用湿气或真空测试，真空法标识处须保持 18inHg 以上否则必须修复\",\"pdf_page_index\":172,\"printed_page_label\":\"164\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:172（文字层；reader 无图像输入）",
+      "observationSummary": "电磁阀调压阀孔检测（图11-8）：可用湿气或真空测试，真空法标识处须保持 18inHg 以上否则必须修复",
+      "pdfPageIndex": 172,
+      "printedPageLabel": "164",
+      "sectionId": "c10b",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e5",
+      "@type": "auto:Evidence",
+      "assetId": "c10b-172-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c10b-172-1\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e5\",\"locator\":\"MD page:172 图11-7（文字层；reader 无图像输入）\",\"observation_summary\":\"图11-7 图题：电磁阀调压阀（图面未目检）\",\"pdf_page_index\":172,\"printed_page_label\":\"164\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:172 图11-7（文字层；reader 无图像输入）",
+      "observationSummary": "图11-7 图题：电磁阀调压阀（图面未目检）",
+      "pdfPageIndex": 172,
+      "printedPageLabel": "164",
+      "sectionId": "c10b",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e6",
+      "@type": "auto:Evidence",
+      "assetId": "c10b-172-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c10b-172-2\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e6\",\"locator\":\"MD page:172 图11-8（文字层；reader 无图像输入）\",\"observation_summary\":\"图11-8 图题：电磁阀调压阀孔的检测位置（图面未目检）\",\"pdf_page_index\":172,\"printed_page_label\":\"164\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:172 图11-8（文字层；reader 无图像输入）",
+      "observationSummary": "图11-8 图题：电磁阀调压阀孔的检测位置（图面未目检）",
+      "pdfPageIndex": 172,
+      "printedPageLabel": "164",
+      "sectionId": "c10b",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e7",
+      "@type": "auto:Evidence",
+      "assetId": "c10b-172-b10",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c10b-172-b10\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e7\",\"locator\":\"MD page:172（文字层；reader 无图像输入）\",\"observation_summary\":\"CVT 传动比靠主、次滑轮协调控制，两滑轮须同时张开收缩以向传动链条加载载荷\",\"pdf_page_index\":172,\"printed_page_label\":\"164\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:172（文字层；reader 无图像输入）",
+      "observationSummary": "CVT 传动比靠主、次滑轮协调控制，两滑轮须同时张开收缩以向传动链条加载载荷",
+      "pdfPageIndex": 172,
+      "printedPageLabel": "164",
+      "sectionId": "c10b",
       "sourceKind": "BOOK_BODY_DIRECT"
     },
     {
@@ -41706,6 +43644,86 @@
       "predicate": "has_part",
       "status": null,
       "to": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2108"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0250",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0002\",\"from_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2201\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0250\",\"predicate\":\"controls\",\"to_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2204\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0002",
+      "from": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2201",
+      "predicate": "controls",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2204"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0251",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0004\",\"from_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2201\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0251\",\"predicate\":\"commonly_worn_in\",\"to_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2202\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0004",
+      "from": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2201",
+      "predicate": "commonly_worn_in",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2202"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0252",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0007\",\"from_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2202\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0252\",\"predicate\":\"distinguished_from\",\"to_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2203\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0007",
+      "from": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2202",
+      "predicate": "distinguished_from",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2203"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0253",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0011\",\"from_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2201\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0253\",\"predicate\":\"repaired_with\",\"to_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2205\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0011",
+      "from": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2201",
+      "predicate": "repaired_with",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2205"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0254",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0027\",\"from_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2210\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0254\",\"predicate\":\"used_with\",\"to_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2211\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0027",
+      "from": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2210",
+      "predicate": "used_with",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2211"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0255",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0038\",\"from_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2213\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0255\",\"predicate\":\"repairs\",\"to_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2212\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0038",
+      "from": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2213",
+      "predicate": "repairs",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2212"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0256",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0042\",\"from_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2215\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0256\",\"predicate\":\"replaces\",\"to_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2214\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0042",
+      "from": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2215",
+      "predicate": "replaces",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2214"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0257",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0046\",\"from_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2217\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0257\",\"predicate\":\"coordinated_with\",\"to_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2218\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0046",
+      "from": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2217",
+      "predicate": "coordinated_with",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2218"
     }
   ]
 }

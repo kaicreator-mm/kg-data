@@ -2501,3 +2501,131 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p150:e4.  
 - **has_cause**: 轮胎磨损还与底盘技术状况相关：轮毂轴承松旷、轮辋变形会使汽车行驶中轮胎摆动，磨损加剧；钢板弹簧过软会缩小轮胎与汽车凸出部分的距离，满载行驶于不平道路时轮胎会与挡泥板、车厢或其他凸出部分摩擦，造成机械损伤；制动器调整不当、各轮制动力不均匀或制动拖滞同样会造成胎面异常磨损，缩短轮胎寿命。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p150:e5.  
+- **applies_to**: 汽车使用充气式轮胎时，行驶中被尖锐物件刺穿会使胎内空气泄漏、车辆无法正常行驶，此时应当立即停车并对轮胎进行修补。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p151:e1.  
+- **classified_as**: 漏气轮胎的补胎方法按轮胎受损程度大致分为三类：冷补（也称内补或粘贴补）、热补和胶条法。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p151:e1.  
+- **has_procedure**: 冷补要先把受伤轮胎从轮辋上卸下，找到创口并清除其中异物，再在轮胎内层贴上专用补胎橡胶完成补漏；作业需要专用扒胎机和补胎橡胶。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p151:e1.  
+- **has_advantage**: 冷补的优点是能够修补较大的创口。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p151:e1.  
+- **has_disadvantage**: 冷补不够耐用：经过一段时间后若遇水浸或车辆高速行驶，修补处很可能再次出现漏气。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p151:e1.  
+- **has_procedure**: 热补同样要先把轮胎从轮辋上卸下，把专用生胶片贴附到创口上，再用烘烤机烘烤创口，直到生胶片与轮胎完全贴合。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p151:e1.  
+- **has_advantage**: 热补是较为彻底的补胎措施，非常耐用，基本不必担心创口处重复漏气。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p151:e1.  
+- **has_disadvantage**: 热补施工的技术要求较高：烘烤火候一旦控制不好，可能把轮胎烤焦，严重时还会使轮胎变形。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p151:e1.  
+- **has_procedure**: 胶条法不需要卸胎，在轮胎破裂处钻孔后直接塞入胶条即可。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p151:e1.  
+- **has_disadvantage**: 胶条法很不安全：钻孔会破坏轮胎内部的帘子布和钢丝层，破裂会随时间推移扩大，胶条也会老化，所以只能用于应急。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p151:e1.  
+- **shown_in**: 图19-19 给出扒胎机的基本结构，图注编号部件包括调节旋钮、锁紧杆、摆动臂、扒胎卡头、内嵌式滚轮、卡具、滑轨、卡盘、转换踏板、闭合盘上卡爪踏板、张开盘上卡爪踏板、轮胎挤压臂踏板、保护支承垫、轮胎挤压板与轮胎挤压臂。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p151:e2.  
+- **has_procedure**: 拆卸车轮总成前先把车辆停稳并用三角木塞紧各车轮，取下车轮装饰罩，确认左、右两侧车轮与轮毂连接螺栓的旋向，再用车轮螺母拆装机或套筒扳手把各连接螺母初步松开。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p151:e3.  
+- **has_procedure**: 随后用千斤顶顶住车轴，让被拆车轮稍稍离开地面（轿车上千斤顶必须顶在指定位置），拧下车轮与轮毂间的全部螺母并取下垫圈摆放整齐，再边向外拉边左右晃动，把车轮总成从车轴上取下。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p151:e3.  
+- **requires_tool**: 轮胎的拆卸必须使用扒胎机等专门的轮胎装卸工具。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p151:e4.  
+- **has_procedure**: 拆胎第一步：放尽胎内空气并去掉钢圈上的所有铅块；再把轮胎摆到挤压工位，边反复转动边压下轮胎挤压板、踩下轮胎挤压臂踏板，使轮胎与钢圈彻底分离。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p151:e4.  
+- **has_procedure**: 把钢圈放到卡盘上并踩踏板锁紧，在轮胎内圈抹好润滑脂；拉下拆装臂让卡头内滚轮贴住钢圈边缘，再用锁紧杆把扒胎臂卡紧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p151:e4.  
+- **has_procedure**: 用撬棍把轮胎挑到卡头上方，踩踏板让卡盘旋转，把一侧轮胎扒出；另一侧用相同方法扒出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p151:e4.  
+- **has_inspection**: 拆下后应检查轮辋有无锈蚀、变形、裂纹或其他损坏；同时检查轮胎有无漏气、气门嘴是否完好以及轮胎的磨损情况。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p152:e1.  
+- **has_procedure**: 装胎前把外胎内壁和内胎外表面擦净，并在轮胎内侧边缘抹上润滑脂；用与拆胎相同的方法把钢圈固定到卡盘上，将轮胎搁到钢圈上沿并定好气门嘴位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p152:e2.  
+- **has_procedure**: 移动拆装臂压住轮胎边缘，踩下踏板把轮胎逐渐压进钢圈；上侧轮胎用同样方法压入钢圈，即完成安装。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p152:e2.  
+- **shown_in**: 图19-20 示轮胎与轮圈分离的操作（图注部件为轮胎挤压臂踏板、轮胎挤压板、卡盘、张开盘上卡爪踏板），图19-21 示卡盘旋转扒出轮胎，图19-22 示卡盘旋转压入轮胎。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p152:e3.  
+- **has_safety_requirement**: 给轮胎充气时务必注意安全并盯紧压力表，防止轮胎跳起伤人；必要时可以给轮胎装上安全带。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p152:e4.  
+- **shown_in**: 图19-23 示充气时发生的轮胎跳起事故，图19-24 示充气时给轮胎装上安全带以防跳起。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p152:e5.  
+- **has_caution**: 拆装轮胎的工具不得带有尖刃、尖角或毛刺；不允许用大锤敲击胎体，以免砸坏轮胎或轮辋。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p152:e6.  
+- **has_caution**: 装带内胎的轮胎时，内胎不要塞进外胎圈与轮辋之间，否则容易被夹住卡坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p152:e6.  
+- **has_caution**: 后桥并装双胎时，两条胎必须花纹相同、直径相同且气压一致，不得混装。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p152:e6.  
+- **has_assembly_requirement**: 带方向花纹的轮胎要按规定方向装配；装人字形花纹胎时，地面印痕要让人字尖指向车后，以保证汽车获得最大的驱动力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p153:e1.  
+- **has_caution**: 拆装无内胎轮胎时不得损坏胎圈与轮辋台肩的配合面，否则可能引起漏气。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p153:e1.  
+- **has_purpose**: 为了延长轮胎使用寿命，进行二级维护时需要把轮胎换位使用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p153:e1.  
+- **has_procedure**: 安装车轮总成前先清洁车轮连接螺栓、螺母和轮盘，在螺纹处涂上润滑脂；顶起车桥后套上车轮，把螺母预先拧到螺栓上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p153:e2.  
+- **has_tightening_requirement**: 放下车轮并在其前后用三角木塞紧，借助指针式扭力扳手（或车轮螺母安装机），沿对角线次序分 2～3 次把车轮螺母拧到规定力矩；螺母数为 4、5、6 时各自的正确拧紧顺序见图19-25。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p153:e2.  
+- **has_procedure**: 装后轮双胎时先拧紧内侧车轮的内螺母，再装外侧轮胎；安装中用千斤顶分两次顶起车轴，分别装上内、外两个车轮；双胎按高低搭配，一般较低的胎装内侧、较高的胎装外侧；内、外侧轮胎的气门嘴要互成 180°。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p153:e2.  
+- **shown_in**: 图19-25 示车轮螺母的拧紧顺序，分图标注了 4 螺母与 5 螺母两种情形。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p153:e3.  
+- **has_harm**: 车轮与轮胎是高速旋转组件，不平衡时汽车超过某一速度行驶会产生共振，高速公路行车甚至可能爆胎、引发交通事故；不平衡还会使转向球节磨损加剧，并令减振器等悬架元件变形，所以车轮必须做平衡检测。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p153:e4.  
+- **has_definition**: 车轮质心与旋转中心不重合即为静不平衡；此时不平衡质量随车轮旋转产生离心力，离心力大小取决于不平衡质量、不平衡点到旋转中心的距离和车轮转速。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p153:e4.  
+- **has_definition**: 车轮有一定宽度，若质量分布相对车轮纵向中心面不对称，便造成动不平衡；静平衡的车轮若动不平衡，各不平衡质量的离心力虽可互相抵消，但力矩不为零。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p153:e4.  
+- **has_harm**: 动不平衡会让车轮产生跳动和偏摆，损坏汽车相关零件、缩短整车使用寿命；对高速行驶的汽车还容易危及行驶安全。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p153:e4.  
+- **has_cause**: 动不平衡原因之一是质量分布不均，例如轮胎产品质量欠佳、翻新胎、补胎、胎面磨损不均匀，以及在外胎与内胎之间加垫带等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p153:e5.  
+- **has_cause**: 其余原因包括：轮辋、制动鼓变形；轮毂与轮辋加工质量差，如中心不准、轮胎螺栓孔分布不均、螺栓质量欠佳；安装位置不对，如内胎气门嘴位置不符合安装要求。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p153:e5.  
+- **has_prerequisite**: 动平衡的车轮必然处于静平衡状态，所以只要测过动平衡，就无需再单独检测静平衡。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p154:e1.  
+- **classified_as**: 车轮动平衡检测分离车式和就车式两种方法；按平衡机转轴形式分软式、硬式两种平衡机；按测量装置分机械式和电测式两种动平衡机。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p154:e1.  
+- **has_principle**: 机械式动平衡机依靠平衡锤的相位和倾斜角测出不平衡质量及其相位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p154:e1.  
+- **has_principle**: 电测式动平衡机把车轮不平衡引起的振动转换成电信号加以显示，目前应用比较广泛。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p154:e1.  
+- **has_component**: 离车式车轮动平衡机由驱动装置，转轴与支承装置，显示与控制装置，制动装置和防护罩组成；检测时输入轮辋直径、轮辋宽度以及轮辋边缘到机箱的距离，显示装置便给出应加在轮辋边缘的不平衡质量和相位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p154:e2.  
+- **shown_in**: 图19-26 示一台电脑化离车式车轮动平衡机的外观。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p154:e3.  
+- **has_procedure**: 离车式检测先清洗被测车轮，除去泥土、砂石并拆掉旧平衡块；把轮胎充到规定气压后装上平衡机；接通电源，确认指示装置显示正确。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p154:e4.  
+- **has_procedure**: 键入轮辋直径与宽度，量出轮辋边缘到机箱的距离后也键入；放下防护罩按启动键开始测量；车轮自动停转后，从指示装置读出内、外两侧的不平衡量和位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p154:e4.  
+- **has_procedure**: 用手缓慢转动车轮，指示装置发出信号时停住；把显示的不平衡量按内、外位置装卡到轮辋边缘的最高点并卡牢；再次启动机器复测，直到不平衡量小于 5g、机器显示合格；最后取下车轮并关闭电源。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p154:e4.  
+- **has_component**: 就车式车轮动平衡机不必拆下车轮就能测量车轮平衡状况，一般由驱动装置，测量装置，指示与控制装置，制动装置和小车组成；驱动装置含电动机与转轮，用来带动支离地面的车轮转动；测量装置由传感磁头、可调支杆、底座和传感器构成，把不平衡产生的振动转成电信号送往指示与控制装置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p154:e5.  
+- **shown_in**: 图19-27 示就车式车轮动平衡机的组成示意，图注编号部件为转向节、传感磁头、可调支杆、底座、转轮、电动机、频闪灯和不平衡度表。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p154:e6.  
+- **has_function**: 频闪灯负责指示车轮不平衡点的位置，不平衡度表或数字显示屏负责指示不平衡量；仪器通常设两个挡位，第一挡用于初查指示，第二挡用于装好平衡块后的复查指示；制动装置使车轮停转；除测量装置外其余装置都装在小车上，便于移动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p155:e1.  
+- **has_procedure**: 就车检测的准备工作：轮胎气压必须充到规定值；用千斤顶支起车轴并使两边车轮离地间隙相等；检查轮毂轴承是否松旷并调到规定的松紧度；清掉被测车轮上的泥土、石子与旧平衡块；在胎侧任意位置用白粉笔或白胶布留下记号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p155:e2.  
+- **has_procedure**: 前从动轮静平衡检测：先用三角木固定后轴车轮和对面车轮；把传感磁头吸附在被测车轮悬架下方或转向节下方，调节可调支杆高度并锁紧；把平衡机推到车轮侧面或前面（因机型而异），使转轮接触轮胎，启动电动机带动车轮转动，转向与汽车前进方向一致。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p155:e3.  
+- **has_procedure**: 待车轮转速达到规定值，观察并记下频闪灯照射下轮胎标记的位置，从指示装置第一挡读出不平衡量数值；随后操纵制动装置让车轮停转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p155:e3.  
+- **has_procedure**: 用手转动车轮，让标记仍处在刚才的观察位置，此时轮辋最上方即时钟 12 点处就是加装平衡块的位置；按显示的不平衡量选好平衡块并牢固装卡到轮辋边缘；重新驱动车轮复查，指示装置用第二挡显示，若平衡度仍不符就调整平衡块的质量和位置，直到符合要求。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p155:e3.  
+- **has_procedure**: 前从动轮动平衡检测时把传感磁头吸到制动底板边缘的平整处；用平衡机转轮驱动车轮转到规定转速，之后观察标记、读取不平衡量、停转找加装位置、加装平衡块并复查，这些做法与静平衡相同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p155:e4.  
+- **has_procedure**: 驱动轮平衡检测时对面车轮不用三角木塞紧；改用发动机和传动系统驱动车轮，加速到 60km/h 左右并保持某一转速稳定运转；测完后用汽车制动器让车轮停转；其余做法与从动轮的动、静平衡测试相同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p155:e5.  
+- **has_significance**: 轮毂轴承间隙太紧会加快机件磨损并发热，太松则使汽车行驶不稳，所以轮毂轴承间隙必须调整合适。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p155:e6.  
+- **has_procedure**: 前轮毂轴承预紧度调整第一步：支起前轮后拧下轮毂盖螺钉，卸下前轮毂盖与衬垫；打平锁片，旋下锁紧螺母，再拆下止动垫圈和锁紧垫圈。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p155:e6.  
+- **has_procedure**: 转动调整螺母即可改变轮毂轴承间隙：旋进时间隙变小，旋出时变大；通常把调整螺母旋紧到底后再退回 1/3 圈；调好的车轮应能自由转动且没有明显的轴向间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p155:e6.  
+- **has_procedure**: 调整好后依次装回锁紧垫圈与止动垫圈，用 196～245N·m 的规定力矩拧紧锁紧螺母，再把止动垫圈的一边翻卷起来锁住螺母；然后装上衬垫和轮毂盖并用螺钉紧固，最后放下车轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p156:e1.  
+- **has_procedure**: 后轮毂轴承预紧度调整第一步：支起后轮，卸下后轮毂盖，再取下开口销和开槽垫圈（见图19-28a）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p156:e2.  
+- **has_procedure**: 一边拧动螺母一边转动轮毂，以一字螺丝刀在手指压力下刚好能拨动止推垫圈为最佳（见图19-28b）；随后装回开槽垫圈，换上新开口销并装好轮毂盖，放下车轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p156:e2.  
+- **shown_in**: 图19-28 示桑塔纳汽车后轮毂轴承预紧度调整的两个操作画面，分图（a）与（b）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p156:e3.  

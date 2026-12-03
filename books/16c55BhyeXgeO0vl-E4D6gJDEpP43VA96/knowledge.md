@@ -849,3 +849,89 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p79:e7.  
 - **has_caution**: 维护注意：对ABS做维护时要把全车制动装置当作整体来考虑，不能只盯着ECU和轮速传感器  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p79:e8.  
+- **may_cause**: 维护注意(2)收尾：常规制动部件出了毛病——比如车轮轮毂轴承松旷、制动蹄衬片与制动鼓的间隙不对、制动盘磨损超出极限——同样会把制动效果拉差  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p80:e1.  
+- **has_caution**: 维护制动分泵要防污垢进入泵腔；更换制动摩擦衬片、把分泵活塞压回之前，先拧松放气螺钉，免得污垢被压进制动管路导致系统工作失灵  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p80:e2.  
+- **has_caution**: 维护注意(3)：动手拆卸制动管路或与其关联的部件之前，先把ABS系统蓄压器里的压力释放掉，防止高压制动液喷出伤人  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p80:e3.  
+- **has_requirement**: 维护注意(4)：换ABS系统的制动管路或橡胶件时，要按规定选用标准件（高压耐腐蚀件），避免管路破损引起制动突然失灵  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p80:e4.  
+- **has_caution**: 维护注意(5)：为保证维护质量，维修场地和拆卸下来的器件都要保持清洁，别让尘埃脏物混进压力调节器或制动管路  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p80:e5.  
+- **has_procedure**: 维护注意(6)：排查ABS系统故障按这个顺序来——先查机械故障再查电器故障，先处理简单的再处理复杂的，先查外部再查内部  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p80:e6.  
+- **has_caution**: 维护注意(7)：制动液对油漆的侵蚀能力较强，检修液压部件或加注制动液时要防止溅到油漆表面，否则漆面会失去光泽并变色  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p80:e7.  
+- **has_caution**: 维护注意(8)：检修车轮速度传感器时，要防止碰伤齿圈的轮齿和传感头，也不能拿齿圈当支点来撬动；否则轮齿会变形，使车轮速度信号不正常，进而影响ABS系统的正常工作  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p80:e8.  
+- **has_requirement**: 维护注意(9)：防抱死制动系统(ABS)的制动管路要经受得住较高的制动压力；管路一旦出现凹陷、扭曲、破裂或者接头损坏，就必须换用同规格的高压管，不得拿无ABS系统汽车用的普通制动管路来代用  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p80:e9.  
+- **defined_as**: 跨接线就是两端各带一个插接端子的一根导线；有些跨接线还在中段装了熔断器（俗称保险管）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p81:e1.  
+- **illustrated_by**: 图3-1「诊断用跨接线」给出两种跨接线的图示：(a)普通跨接线；(b)带有熔断器的跨接线  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p81:e3.  
+- **used_to_read**: 多数ABS系统设有故障自诊断接口；系统出故障需要读取故障代码时，用跨接线把诊断接口中的相应端子接通，再根据ABS警告灯（或电子控制器ECU上的发光二极管）的闪烁规律读出故障代码  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p81:e2.  
+- **used_for**: 维修手册是ABS故障诊断和维修的重要工具：读出故障代码之后，要确切弄清代码含义、要对系统正确地做故障检测诊断与排除，都得依据维修手册查对核实，才能有的放矢  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p81:e4.  
+- **defined_as**: 万用表（又称多用表）是对ABS系统做测试的基本工具，分为指针式和数字式两大类  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p81:e5.  
+- **has_property**: 两类万用表各有适用面：指针式能反映电参数的动态变化，适合检查ABS系统电路；高阻抗的数字表测量精确度高，适合测变化较小的电参数  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p81:e5, book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p82:e1.  
+- **used_for**: 汽车电路专用示波器除了能较准确地测试交、直流电路的电参数，还能把交、直流电压的波形同时显示出来；因此拿它检测ABS车轮速度传感器的工作电压信号比较合适，可以准确测知转速信号电压的大小、以及波形是否正确  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p82:e2.  
+- **defined_as**: 电路分析盒（也叫接线端子盒）是一种用来测试ABS电路的辅助工具  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p82:e3.  
+- **illustrated_by**: 图3-2「电路分析盒」的图注列出五个部分：1.电路分析盒；2.端子35；3.端子21；4.线束；5.电路分析盒线束插头  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p82:e5.  
+- **has_rationale**: 配电路分析盒的原因：ABS电子控制器(ECU)受装车位置限制，维修测试时难以接近它的线束插接器，而且ECU线束插头里的端子没有标号，给电路测试带来困难；为了测试方便、保证测试准确无误、防止各端子变形损坏，不少车型都配有与ABS系统ECU插接器在端子数目、端子排列顺序、插头形式上完全相同的电路分析盒  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p82:e3.  
+- **used_with**: 用电路分析盒测试ABS系统电路时，先拆下系统ECU上的线束插头，再把电路分析盒的线束插头与系统ECU的线束插头对插；这样分析盒上的端子标号便与ECU线束插头里的端子号一一对应，测试时直接测分析盒上的端子即可  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p82:e4.  
+- **used_to_measure**: 检测防抱死制动系统(ABS)液压装置的工作性能时，往往需要借助液压表来测试制动系统中制动液的压力  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p83:e1.  
+- **illustrated_by**: 图3-3「液压表」的图注列出三个部分：1.压力表；2.压力引入管；3.管接头  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p83:e2.  
+- **used_to_diagnose**: 检测某些车型的ABS系统时，需要用到专用诊断测试仪  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p83:e3.  
+- **has_category**: 目前的专用诊断测试仪分两大类：第一类能直接顶替ABS系统的电子控制器(ECU)，对系统的工作性能做模拟和检查，波许ABS诊断测试仪和丰田ABS诊断测试器就属于这一类；第二类是故障代码解码器（也叫扫描仪）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p83:e3.  
+- **illustrated_by**: 图3-4「专用诊断测试仪(1)」含两幅：(a)波许ABS诊断测试仪；(b)丰田ABS诊断测试器(SST)；图注列出六个部分：1.显示屏；2.说明书；3.线束；4.线束插头；5.诊断测试仪；6.控制按钮  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p83:e4.  
+- **has_capability**: 故障代码解码器这一类测试仪工作时借助ABS系统的电子控制器(ECU)进行双向沟通：一方面能读出ECU里存储的故障代码、并把代码含义（故障情况）显示出来，部分顶替了维修手册的作用；另一方面还能向系统ECU输入某个控制指令，对系统做工作性能的模拟检查；美国通用TECH-I、克莱斯勒DRB-Ⅱ等都属于这一类  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p84:e1.  
+- **illustrated_by**: 图3-5「专用诊断测试仪(2)」展示的是解码器(scanner)类测试仪  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p84:e2.  
+- **defined_as**: 初步检查的定义：当ABS警告灯点亮不熄灭、系统不能正常工作时，为了快速缩小并确定故障所在范围而采取的一种简单易行的检测方法；检测ABS系统通常按「二、检测程序及内容」给出的步骤进行，初步检查是第一步  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p84:e3.  
+- **checks**: 初步检查内容(1)：查看储液箱里的制动液液面高度是否落在规定范围之内  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p84:e4.  
+- **checks**: 初步检查内容(2)：查看驻车制动器是否已完全放松  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p84:e4.  
+- **checks**: 初步检查内容(3)：查看ABS系统电子控制器(ECU)的导线插接器连接是否良好，导线有没有断路或短路  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p84:e4, book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p85:e1.  
+- **checks**: 初步检查内容(4)：查看压力调节器上电磁阀体插接器与主控制阀插接器的连接，以及相关导线是否可靠  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p85:e1.  
+- **checks**: 初步检查内容(5)：查看电动液压泵、车轮速度传感器、液面高度指示开关、压力警告开关以及压力控制开关这五个部件的插接器连接是否良好  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p85:e1.  
+- **checks**: 初步检查内容(6)：查看ABS系统所有保险熔断器有没有烧断，继电器插接器连接是否牢靠  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p85:e2.  
+- **checks**: 初步检查内容(7)：查看蓄电池存电足不足、电压是否落在规定范围内，正负极柱上的电缆线连接是否牢固、清洁  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p85:e2.  
+- **checks**: 初步检查内容(8)：查看电子控制器(ECU)、压力调节器等部位的搭铁线连接是否可靠、接触是否良好  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p85:e2.  
+- **checks**: 初步检查内容(9)：查看轮胎磨损有没有超过限度，也就是胎面花纹槽的深度是否还符合规定  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p85:e2.  
+- **followed_by**: 若初步检查的上述各项都良好，就应转入下一步检查（即自我诊断）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p85:e2.  
+- **has_self_diagnosis**: 自我诊断的原理：ABS系统自带故障自诊断功能，它能把系统不正常的工作信号以某种符号形式记录到存储器里；检修人员只要按规定的操作程序操作，故障信号（代码）就会显示出来  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p85:e3.  
+- **has_format**: 故障代码的形式：存进电子控制器(ECU)存储器里的故障信号（代码），一般由三种形式构成——阿拉伯数字、英语字母，或者英语字母与阿拉伯数字的组合  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p85:e4.  
+- **has_property**: 故障代码的含义因车型不同而有差别，检修人员可以在随车维修手册中查到对应含义  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p85:e4.  
+- **stored_in**: 故障信号（代码）是存入电子控制器(ECU)的存储器中的  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p85:e4.  
+- **has_reference**: 书中举例：奔驰车系的ABS系统故障代码列在表3-1，达科(VI)ABS系统的故障代码及其含义列在表3-2  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p85:e4.  

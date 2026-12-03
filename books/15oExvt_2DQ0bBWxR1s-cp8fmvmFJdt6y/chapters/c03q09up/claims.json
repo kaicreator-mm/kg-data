@@ -1,0 +1,803 @@
+{
+ "book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+ "chapter_id": "c03q09up",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1701",
+   "label": "第三篇问 9：气缸压力检测（续）",
+   "kind": "Question",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1703",
+   "label": "第三篇问 10：排气冒黑烟、蓝烟、白烟的诊断与排除",
+   "kind": "Question",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1704",
+   "label": "柴油机正常排烟",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1705",
+   "label": "连续排黑烟",
+   "kind": "Fault",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1706",
+   "label": "断续排黑烟",
+   "kind": "Fault",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1707",
+   "label": "排气冒蓝烟",
+   "kind": "Fault",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1708",
+   "label": "排气管冒白烟",
+   "kind": "Fault",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1709",
+   "label": "第三篇问 11：柴油机「游车」「飞车」的诊断与排除",
+   "kind": "Question",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1710",
+   "label": "游车",
+   "kind": "Fault",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1711",
+   "label": "飞车",
+   "kind": "Fault",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1712",
+   "label": "第三篇问 12：东风货车涡轮增压器故障的诊断与排除",
+   "kind": "Question",
+   "applicability": "东风货车"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1713",
+   "label": "压气机喘振",
+   "kind": "Fault",
+   "applicability": "东风货车"
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q09up:0001",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1701",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "3～5s、≥150r/min、每缸 2～3 次",
+   "statement": "测量收尾：用起动机带动曲轴转 3～5s（转速不低于 150r/min，且应符合原厂规定），等压力表指针指示并保持最大压力后停止转动，记下读数；按下单向阀按钮让指针回零。按同样方法逐缸测量，每缸不少于 2 次（另一处写 2～3 次），取平均值。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p110:e1",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p110:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "每缸测量次数书中先后写「不少于两次」与「2～3 次」，按原文分别照录"
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q09up:0002",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1701",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "汽油 10%/10%，柴油 20%/8%",
+   "statement": "诊断标准（以海平面为准）：汽油机气缸压缩压力应符合原厂规定范围，或不低于原厂标准值的 10%；柴油机不低于标准值的 20%。为保证运转平稳，各缸压力差：汽油机不超过平均值的 10%，柴油机不超过平均值的 8%。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p110:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q09up:0003",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1701",
+   "predicate": "has_rule",
+   "object_id": null,
+   "value": "结果分析（压力偏高）：测得压力超过原厂规定时，原因一般为燃烧室内积炭过多、气缸衬垫过薄，或缸体与缸盖结合平面经多次修理磨削过甚所致。",
+   "statement": "结果分析（压力偏高）：测得压力超过原厂规定时，原因一般为燃烧室内积炭过多、气缸衬垫过薄，或缸体与缸盖结合平面经多次修理磨削过甚所致。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p110:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q09up:0004",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1701",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "注入 20～30mL 新机油",
+   "statement": "结果分析（压力偏低）：可向该缸火花塞（喷油器）孔里灌入 20～30mL 新机油再测一次——若第二次读数比第一次高、接近标准值，说明气缸、活塞环、活塞磨损过大，或活塞环对口、卡死、断裂及缸壁拉伤等造成了不密封；若第二次与第一次基本一样（仍低于标准），则是进、排气门或气缸衬垫不密封。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p110:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q09up:0005",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1703",
+   "predicate": "has_definition",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1704",
+   "value": null,
+   "statement": "柴油机正常排烟为无色或淡灰色；突加负荷或超负荷（如爬坡）时出现深灰或黑烟，短时间内属正常。正常负荷下冒黑烟、白烟或蓝烟均为排烟不正常。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p110:e3",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p111:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 柴油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q09up:0006",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1703",
+   "predicate": "has_part",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1705",
+   "value": null,
+   "statement": "（1）连续排黑烟：是发动机所有缸或大多数缸燃烧不完全所致。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p111:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 柴油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q09up:0007",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1705",
+   "predicate": "root_cause",
+   "object_id": null,
+   "value": "四个原因：①多数喷油器喷雾质量严重恶化（常伴排柴油、排火、放炮等现象）；②活塞环与气缸壁严重磨损、气体渗漏增多（排蓝烟、机油温度偏高）；③空气滤清器脏污；④供油时间过晚。",
+   "statement": "四个原因：①多数喷油器喷雾质量严重恶化（常伴排柴油、排火、放炮等现象）；②活塞环与气缸壁严重磨损、气体渗漏增多（排蓝烟、机油温度偏高）；③空气滤清器脏污；④供油时间过晚。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p111:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 柴油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q09up:0008",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1705",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "判断：先看排气管黑烟是否伴排油、排火或排蓝烟，机油温度是否升高、机油消耗是否增加——有则可能是喷油器喷雾不良或活塞环与缸壁严重磨损，可逐个拆喷油器或用气缸压力表查气缸密封性进一步判断；无则检查空气滤清器是否脏污，滤清器不脏时故障原因就是供油时间过晚。",
+   "statement": "判断：先看排气管黑烟是否伴排油、排火或排蓝烟，机油温度是否升高、机油消耗是否增加——有则可能是喷油器喷雾不良或活塞环与缸壁严重磨损，可逐个拆喷油器或用气缸压力表查气缸密封性进一步判断；无则检查空气滤清器是否脏污，滤清器不脏时故障原因就是供油时间过晚。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p111:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 柴油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q09up:0009",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1703",
+   "predicate": "has_part",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1706",
+   "value": null,
+   "statement": "（2）断续排黑烟：是发动机个别缸燃烧不完全所致。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p111:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 柴油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q09up:0010",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1706",
+   "predicate": "root_cause",
+   "object_id": null,
+   "value": "三个原因：①个别缸喷油器喷雾质量不良；②个别缸活塞环与气缸壁磨损或气门漏气；③个别缸供油时间过晚。",
+   "statement": "三个原因：①个别缸喷油器喷雾质量不良；②个别缸活塞环与气缸壁磨损或气门漏气；③个别缸供油时间过晚。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p111:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 柴油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q09up:0011",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1706",
+   "predicate": "has_fix",
+   "object_id": null,
+   "value": "排除：逐缸断油找出冒黑烟的缸，更换喷油器——黑烟消失即排除；未消失则两种可能：供油时间晚（检查调整供油正时），或缸密封不良（用气缸压力表检查密封性）。",
+   "statement": "排除：逐缸断油找出冒黑烟的缸，更换喷油器——黑烟消失即排除；未消失则两种可能：供油时间晚（检查调整供油正时），或缸密封不良（用气缸压力表检查密封性）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p112:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 柴油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q09up:0012",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1703",
+   "predicate": "has_part",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1707",
+   "value": null,
+   "statement": "（3）排气冒蓝烟：蓝烟是大量机油进入燃烧室、蒸发后未能燃烧的结果。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p112:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 柴油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q09up:0013",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1707",
+   "predicate": "has_fix",
+   "object_id": null,
+   "value": "排除三条：①查润滑油液面——机油过多、油位太高时放掉多余的即可；②查活塞、活塞环和气缸套磨损——活塞环卡死或折断时拆下气缸盖与活塞连杆组件检查并调整间隙；③查气门杆与气门导管磨损、气门导管凸出缸盖部位是否断裂——先拆气缸盖罩壳观察是否松旷，再拆缸盖更换导管。",
+   "statement": "排除三条：①查润滑油液面——机油过多、油位太高时放掉多余的即可；②查活塞、活塞环和气缸套磨损——活塞环卡死或折断时拆下气缸盖与活塞连杆组件检查并调整间隙；③查气门杆与气门导管磨损、气门导管凸出缸盖部位是否断裂——先拆气缸盖罩壳观察是否松旷，再拆缸盖更换导管。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p112:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 柴油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q09up:0014",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1703",
+   "predicate": "has_part",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1708",
+   "value": null,
+   "statement": "（4）排气管冒白烟：白烟由柴油蒸汽或水蒸气产生——一种是喷入的柴油未着火燃烧就被排出（灰白色烟雾），另一种是水分进入燃烧室受热蒸发排出（颜色比柴油蒸汽淡）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p112:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 柴油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q09up:0015",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1708",
+   "predicate": "root_cause",
+   "object_id": null,
+   "value": "四种情形：1) 喷油器雾化不良、喷油压力低或严重滴油——多发生在起动阶段或起动运转初期，随温度升高白烟减弱或消失，大负荷时可能转冒黑烟，多缸机上往往只发生在个别缸；2) 冬天刚起动时气温太低、个别缸未着火或燃烧不良，加上排烟管内冷凝水蒸发，也会冒白烟——适当提高转速多运转一会儿白烟能自行消失；3) 柴油中有水分；4) 气缸盖、气缸套有裂纹或排烟管内壁腐蚀穿孔（水冷排烟管），冷却水进入燃烧室或排烟管。",
+   "statement": "四种情形：1) 喷油器雾化不良、喷油压力低或严重滴油——多发生在起动阶段或起动运转初期，随温度升高白烟减弱或消失，大负荷时可能转冒黑烟，多缸机上往往只发生在个别缸；2) 冬天刚起动时气温太低、个别缸未着火或燃烧不良，加上排烟管内冷凝水蒸发，也会冒白烟——适当提高转速多运转一会儿白烟能自行消失；3) 柴油中有水分；4) 气缸盖、气缸套有裂纹或排烟管内壁腐蚀穿孔（水冷排烟管），冷却水进入燃烧室或排烟管。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p112:e1",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p112:e2",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p113:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 柴油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q09up:0016",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1708",
+   "predicate": "has_fix",
+   "object_id": null,
+   "value": "处理：情形 1 用单缸断油法找出冒烟的缸，拆下该缸喷油器检修调试；情形 3 从油箱底部放少量柴油检查，有水先放尽箱底的水，再查燃油滤清器及系统管路——滤清器有水从底部放出，管路和喷油泵也有水时松开喷油泵低压腔放气螺钉、用手压输油泵泵油直至排尽再旋紧；情形 4 若缸盖或缸套裂纹使冷却水渗入燃烧室，散热器（膨胀罐）内有气泡溢出且冷却液温度高——需分别拆检，对可疑件做水压试验找出裂纹机件修理或更换。",
+   "statement": "处理：情形 1 用单缸断油法找出冒烟的缸，拆下该缸喷油器检修调试；情形 3 从油箱底部放少量柴油检查，有水先放尽箱底的水，再查燃油滤清器及系统管路——滤清器有水从底部放出，管路和喷油泵也有水时松开喷油泵低压腔放气螺钉、用手压输油泵泵油直至排尽再旋紧；情形 4 若缸盖或缸套裂纹使冷却水渗入燃烧室，散热器（膨胀罐）内有气泡溢出且冷却液温度高——需分别拆检，对可疑件做水压试验找出裂纹机件修理或更换。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p113:e1",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p113:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 柴油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q09up:0017",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1709",
+   "predicate": "has_definition",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1710",
+   "value": null,
+   "statement": "「游车」指柴油机转速忽高忽低、飘忽不定且呈现一定规律性，通常出现在低速或中速范围；发生时打开喷油泵边盖可见调节齿杆有规律地往复移动，轻微时齿杆抖动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p113:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 柴油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q09up:0018",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1710",
+   "predicate": "root_cause",
+   "object_id": null,
+   "value": "三个原因：①柱塞转动、控制套筒阻滞，调节齿杆与齿圈间有异物、齿杆在衬套中移动阻滞，使调节齿条发涩；②调速弹簧失效、各铰链磨损使综合间隙增大、运动件卡住；③调速器内润滑油过多、粘度过大。",
+   "statement": "三个原因：①柱塞转动、控制套筒阻滞，调节齿杆与齿圈间有异物、齿杆在衬套中移动阻滞，使调节齿条发涩；②调速弹簧失效、各铰链磨损使综合间隙增大、运动件卡住；③调速器内润滑油过多、粘度过大。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p113:e2",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p114:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 柴油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q09up:0019",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1710",
+   "predicate": "has_fix",
+   "object_id": null,
+   "value": "排除：先查调速器内润滑油是否过多、粘度过大——多的放出、粘度过大更换；再查调速器铰链连接处的松旷程度，间隙过大应排除；最后拆掉齿杆与调速器的联接销，转动曲轴并用手移动齿杆——喷油泵齿轮轴转至任何位置齿杆都能灵活平顺移动说明故障在调速器，若凸轮轴转到某位置齿杆被卡滞则故障在齿杆（停机状态）。",
+   "statement": "排除：先查调速器内润滑油是否过多、粘度过大——多的放出、粘度过大更换；再查调速器铰链连接处的松旷程度，间隙过大应排除；最后拆掉齿杆与调速器的联接销，转动曲轴并用手移动齿杆——喷油泵齿轮轴转至任何位置齿杆都能灵活平顺移动说明故障在调速器，若凸轮轴转到某位置齿杆被卡滞则故障在齿杆（停机状态）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p114:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 柴油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q09up:0020",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1709",
+   "predicate": "has_definition",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1711",
+   "value": null,
+   "statement": "「飞车」指柴油机在车辆运行或空转中，尤其全负荷或超负荷突然卸荷后，转速自动升高超过额定转速而失去控制的现象；会发出巨大声响，严重时零部件损坏报废，十分危险。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p114:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 柴油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q09up:0021",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1711",
+   "predicate": "root_cause",
+   "object_id": null,
+   "value": "主因是喷油泵有故障或调速器失去作用：①油量调节齿杆卡死在最大（或较大）油量位置；②喷油泵柱塞与柱塞套筒装配不正确或卡死，齿杆不能移动、不能自动减油；③油量调节齿杆与调速器拉杆的连接件脱落或拉杆螺钉脱落，调速器失去作用；④调速器调整不当或最高转速限制螺钉松脱，超过标定转速时不能自动减油。",
+   "statement": "主因是喷油泵有故障或调速器失去作用：①油量调节齿杆卡死在最大（或较大）油量位置；②喷油泵柱塞与柱塞套筒装配不正确或卡死，齿杆不能移动、不能自动减油；③油量调节齿杆与调速器拉杆的连接件脱落或拉杆螺钉脱落，调速器失去作用；④调速器调整不当或最高转速限制螺钉松脱，超过标定转速时不能自动减油。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p114:e2",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p115:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 柴油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q09up:0022",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1711",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "判断与排除：发现飞车苗头应立即熄火（未彻底排除前不准再起动）。紧急熄火方法：迅速收回加速踏板；有减压装置的迅速把减压手柄拉到减压位置；进、排气道装有阀门的关阀，无阀门可拆下空气滤清器堵阻进气管切断空气；迅速松开各缸高压油管或低压油路管接头停止供油；行驶中及时挂高速档、踏制动、缓抬离合器使发动机熄火。",
+   "statement": "判断与排除：发现飞车苗头应立即熄火（未彻底排除前不准再起动）。紧急熄火方法：迅速收回加速踏板；有减压装置的迅速把减压手柄拉到减压位置；进、排气道装有阀门的关阀，无阀门可拆下空气滤清器堵阻进气管切断空气；迅速松开各缸高压油管或低压油路管接头停止供油；行驶中及时挂高速档、踏制动、缓抬离合器使发动机熄火。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p115:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 柴油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q09up:0023",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1711",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "停机检查：①松开加速踏板看能否迅速回位，不能则为加速踏板操纵机构故障；②用手扳喷油泵操纵臂，扳不动时看是否漏油、低温起动预热电磁阀是否漏油，踏板不能迅速回位则为加速踏板操纵机构喷油泵故障。",
+   "statement": "停机检查：①松开加速踏板看能否迅速回位，不能则为加速踏板操纵机构故障；②用手扳喷油泵操纵臂，扳不动时看是否漏油、低温起动预热电磁阀是否漏油，踏板不能迅速回位则为加速踏板操纵机构喷油泵故障。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p115:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q09up:0024",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1712",
+   "predicate": "has_part",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1713",
+   "value": null,
+   "statement": "问 12 第（1）项是压气机喘振。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p115:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风货车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q09up:0025",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1713",
+   "predicate": "has_symptom",
+   "object_id": null,
+   "value": "现象：增压器向气缸输送空气量不足、空气压力产生较大波动时，压气机端发出气喘似的异响即喘振；喘振使发动机工作不平稳、功率下降、排气冒黑烟。",
+   "statement": "现象：增压器向气缸输送空气量不足、空气压力产生较大波动时，压气机端发出气喘似的异响即喘振；喘振使发动机工作不平稳、功率下降、排气冒黑烟。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p115:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风货车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q09up:0026",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1713",
+   "predicate": "root_cause",
+   "object_id": null,
+   "value": "原因及排除：进气系统堵塞（空气滤清器滤芯严重阻塞、进气管内油污太多阻塞），以及增压器喷嘴环流通道发生变形也会造成喘振；最好每次更换空气滤芯时清洗进气（系统，本页截断，续于 pdf 116）。",
+   "statement": "原因及排除：进气系统堵塞（空气滤清器滤芯严重阻塞、进气管内油污太多阻塞），以及增压器喷嘴环流通道发生变形也会造成喘振；最好每次更换空气滤芯时清洗进气（系统，本页截断，续于 pdf 116）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p115:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风货车"
+   ],
+   "counterexamples": "",
+   "unknowns": "排除措施末句在 pdf 115 末截断，续于 pdf 116"
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0650",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1703",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1704",
+   "predicate": "has_definition",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q09up:0005"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0651",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1703",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1705",
+   "predicate": "has_part",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q09up:0006"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0652",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1703",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1706",
+   "predicate": "has_part",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q09up:0009"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0653",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1703",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1707",
+   "predicate": "has_part",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q09up:0012"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0654",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1703",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1708",
+   "predicate": "has_part",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q09up:0014"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0655",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1709",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1710",
+   "predicate": "has_definition",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q09up:0017"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0656",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1709",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1711",
+   "predicate": "has_definition",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q09up:0020"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0657",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1712",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1713",
+   "predicate": "has_part",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q09up:0024"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p110:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 110,
+   "printed_page_label": "100",
+   "section_id": "c03q09up",
+   "asset_id": "",
+   "locator": "MD page:110 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：测量收尾（150r/min、单向阀回零、每缸 2 次）与 3) 2～3 次",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p110:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 110,
+   "printed_page_label": "100",
+   "section_id": "c03q09up",
+   "asset_id": "",
+   "locator": "MD page:110 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：诊断标准（10%/20%/10%/8%）、结果分析（偏高原因、注入 20～30mL 机油再测的两种判别）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p110:e3",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 110,
+   "printed_page_label": "100",
+   "section_id": "c03q09up",
+   "asset_id": "",
+   "locator": "MD page:110 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 10 开头——柴油机正常排烟定义（跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p111:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 111,
+   "printed_page_label": "101",
+   "section_id": "c03q09up",
+   "asset_id": "",
+   "locator": "MD page:111 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：连续排黑烟的四原因与判断流程",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p111:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 111,
+   "printed_page_label": "101",
+   "section_id": "c03q09up",
+   "asset_id": "",
+   "locator": "MD page:111 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：断续排黑烟三原因（排除接下页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p112:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 112,
+   "printed_page_label": "102",
+   "section_id": "c03q09up",
+   "asset_id": "",
+   "locator": "MD page:112 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：断续黑烟排除、蓝烟成因与三条排除、白烟定义与情形 1)（跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p112:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 112,
+   "printed_page_label": "102",
+   "section_id": "c03q09up",
+   "asset_id": "",
+   "locator": "MD page:112 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：白烟情形 1) 收尾与 2) 冬季白烟",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p113:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 113,
+   "printed_page_label": "103",
+   "section_id": "c03q09up",
+   "asset_id": "",
+   "locator": "MD page:113 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：情形 1) 的单缸断油检修、情形 3) 柴油含水处理流程",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p113:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 113,
+   "printed_page_label": "103",
+   "section_id": "c03q09up",
+   "asset_id": "",
+   "locator": "MD page:113 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：情形 4) 裂纹渗水与水压试验；问 11 游车定义与原因 ①（跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p114:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 114,
+   "printed_page_label": "104",
+   "section_id": "c03q09up",
+   "asset_id": "",
+   "locator": "MD page:114 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：游车原因 ②③ 与排除三步（齿杆/调速器判别）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p114:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 114,
+   "printed_page_label": "104",
+   "section_id": "c03q09up",
+   "asset_id": "",
+   "locator": "MD page:114 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：飞车定义与原因 ①②③（④ 接下页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p115:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 115,
+   "printed_page_label": "105",
+   "section_id": "c03q09up",
+   "asset_id": "",
+   "locator": "MD page:115 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：飞车原因 ④、紧急熄火五法与停机检查两项",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p115:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 115,
+   "printed_page_label": "105",
+   "section_id": "c03q09up",
+   "asset_id": "",
+   "locator": "MD page:115 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 12 开头——东风货车涡轮增压器压气机喘振现象/原因（截断）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  }
+ ],
+ "open_questions": [
+  "本章六页均只读 MD 文字层、未开页图，本范围无图题",
+  "每缸测量次数书中先后写「不少于两次」与「2～3 次」，按原文分别照录",
+  "问 12 压气机喘振的排除措施在 pdf 115 末截断，续于 pdf 116"
+ ]
+}

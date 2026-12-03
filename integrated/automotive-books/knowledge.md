@@ -2093,6 +2093,100 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e3.  
 - **has_figure**: 图5-27给出的是A341E四速辛普森式自动变速器的动力传递路线（本页文字层仅见图题，图本体未目检）。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e4.  
+- **achieves_reverse_by**: R 位动力传递分析的收尾（承接上一页残句）指出：该档位下输入轴与输出轴转向相反，据此实现倒档传动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p116:e1.  
+- **provides_engine_braking**: R 位没有使用单向离合器，因此在倒档行车时可以获得发动机制动效果。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p116:e1.  
+- **has_working_elements**: 变速杆在 N 位时只有离合器 C0 和单向离合器 F0 工作，离合器 C1 与 C2 均不参与，因而没有动力传递过程，行星齿轮机构处于空档状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p116:e1.  
+- **same_operation_as**: D1 档与 21 档的工作情况完全相同，书中将二者合并分析；D 与 2 代表变速杆位置，下脚标 1 代表 1 档传动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p116:e1.  
+- **has_working_elements**: D1 档和 21 档行车时，参与工作的执行元件为离合器 C0、C2 与单向离合器 F0、F1。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p116:e1.  
+- **depicts**: 图5-27 给出丰田 A341E 四速辛普森式自动变速器的动力传递路线（按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p116:e2.  
+- **depicts**: 图5-28 给出丰田 A341E 自动变速器 P 位的动力传递路线（按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p116:e3.  
+- **depicts**: 图5-29 给出丰田 A341E 自动变速器 R 位的动力传递路线（按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p116:e4.  
+- **power_flow**: D1/21 档时，C0 与 F0 工作使超速行星排整体顺时针转动；C2 工作把发动机动力经 C0、F0 传给前内齿圈并使其顺时针旋转。起步瞬间前行星架与后内齿圈因连接输出轴阻力大而转速为零，起步后转速也很低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p117:e1.  
+- **locks**: D1/21 档中，前内齿圈顺时针转带动前行星轮使共用太阳轮逆时针转，太阳轮再带动后行星轮顺时针转并有沿后内齿圈内壁逆时针爬行的趋势；单向离合器 F1 的锁止使后行星架不能逆时针转动，且 F1 产生的力大于汽车输出轴阻力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p117:e1.  
+- **power_flow_type**: D1/21 档时后行星轮的顺时针转动驱动后内齿圈把动力输出，同时前内齿圈带动前行星架顺时针转动也分担一部分动力输出，因此该档属于双排传力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p117:e1.  
+- **has_working_elements**: D2 档和 22 档行车时，参与工作的执行元件为离合器 C0、C2，单向离合器 F0、F2 以及制动器 B1。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p117:e1.  
+- **is_held_by**: D2/22 档时共用太阳轮有逆时针转动趋势，但制动器 B1 与单向离合器 F2 共同阻止其逆时针转动，使共用太阳轮被固定；前行星轮顺时针转动的同时在固定的共用太阳轮上向前滚动，使前行星架顺时针转动输出动力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p117:e1.  
+- **power_flow_type**: D2/22 档时与输出轴相连的后内齿圈顺时针转动并带动后行星轮在固定的共用太阳轮上向前滚动，因 F1 不能阻止后行星架顺时针转动，后排行星架未被固定而顺时针空转、不参与传力，因此该档属于单排传力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p117:e1.  
+- **depicts**: 图5-30 给出丰田 A341E 自动变速器 N 位的动力传递路线（按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p117:e2.  
+- **depicts**: 图5-31 给出丰田 A341E 自动变速器 D1 档和 21 档的动力传递路线（按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p117:e3.  
+- **has_working_elements**: D3 档和 23 档行车时，参与工作的执行元件为离合器 C0、C1、C2，单向离合器 F0 以及制动器 B1。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p118:e1.  
+- **has_transmission_ratio**: D3/23 档时 C0 与 F0 使超速行星排整体顺时针转，C1 与 C2 把来自变矩器涡轮的转矩经 C0、F0 分别传给共用太阳轮和前内齿圈并使其同速旋转，前行星轮无自转，后行星架转速也与机构相同，整个行星齿轮机构形成整体、与输入轴转速相同，传动比等于 1，为直接档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p118:e1.  
+- **has_working_elements**: D4 档行车时，参与工作的执行元件为离合器 C1、C2 与制动器 B0、B1。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p118:e1.  
+- **depicts**: 图5-32 给出丰田 A341E 自动变速器 D2 档和 22 档的动力传递路线（按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p118:e2.  
+- **depicts**: 图5-33 给出丰田 A341E 自动变速器 D3 档和 23 档的动力传递路线（按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p118:e3.  
+- **depicts**: 图5-34 给出丰田 A341E 自动变速器 D4 档的动力传递路线（按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p118:e4.  
+- **fixes**: D4 档时超速制动器 B0 进入工作、固定超速太阳轮，由超速行星架驱动超速内齿圈转动，超速行星排传动比小于 1；C1 与 C2 工作使前后行星排传动比为 1，故整个行星齿轮机构传动比小于 1，实现第 4 个前进档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p119:e1.  
+- **also_known_as**: D4 档一般被称为超速档，简称 OD 档（Over/Drive）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p119:e1.  
+- **has_working_elements**: L1 档行车时，参与工作的执行元件为离合器 C0、C2，制动器 B2 以及单向离合器 F0。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p119:e1.  
+- **replaces**: L1 档的传动比与 D1 档、21 档相同，区别在于用制动器 B2 代替单向离合器 F1，使汽车产生发动机制动效果。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p119:e1.  
+- **defined_as**: 发动机制动指车辆行驶中驾驶人放松加速踏板后，因汽车质量较大、惯性使车辆仍按原速行驶，并经传动系反拖处于怠速运转的发动机曲轴，以此消耗汽车动能达到减速目的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p119:e1.  
+- **lacks_engine_braking_because**: D1 档和 21 档没有发动机制动：放松加速踏板时前内齿圈以怠速转速运转，前行星架因整车惯性转速大降并带动前行星轮、共用太阳轮转动，使后行星架加速顺时针转动；但单向离合器 F1 不能阻止后行星架顺时针转动，靠质量很小的后行星架加速运转来消耗整车动能效果十分有限。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p119:e1.  
+- **engine_braking_mechanism**: L1 档时制动器 B2 与单向离合器 F1 并联、双向固定后行星架：前进时 B2 阻止后行星架逆时针转动的功能与 F1 相同，保证动力从输出轴传出；放松加速踏板时后行星架被 B2 固定，车辆惯性前冲使后内齿圈带动后行星轮顺时针转、太阳轮被驱动逆时针转，前排中前行星轮加速转动，驱动前内齿圈以高于发动机怠速的转速运转并从输入轴传出动力，产生发动机制动效果。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p119:e1, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p120:e1.  
+- **depicts**: 图5-35 给出丰田 A341E 自动变速器 L1 档的动力传递路线（按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p119:e2.  
+- **has_working_elements**: L2 档行车时，参与工作的执行元件为离合器 C0、C2，制动器 B1、B3 以及单向离合器 F0。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p120:e1.  
+- **differs_from**: L2 档的传动比与 D2 档、22 档相同，不同之处在于以制动器 B3 取代原先共同起作用的制动器 B1 与单向离合器 F2，从而让汽车获得发动机制动效果。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p120:e1.  
+- **lacks_engine_braking_because**: D2 档和 22 档在完全放松加速踏板时，自动变速器内部发生的情况与 D1 档、21 档完全相同；制动器 B1 与单向离合器 F2 均无法阻止太阳轮沿顺时针方向转动，故可认为这两个档位没有发动机制动效果。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p120:e1.  
+- **grounds**: L2 档时制动器 B3 把共用太阳轮与变速器壳体相连：行车时 B3 使共用太阳轮不能逆时针转动的作用与 B1 加 F2 相同；驾驶人完全放松加速踏板时，前行星架带动前行星轮在被 B3 固定的共用太阳轮上滚动，同时驱动后内齿圈以超过发动机怠速的转速运转，并把动力从输入轴送出，产生发动机制动效果。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p120:e1.  
+- **usage_guidance**: 档位有无发动机制动由车辆使用要求决定，不能一概而论其好坏：正常使用中放松加速踏板滑行时，无发动机制动的档车速下降较少、经济性较好；在下坡弯道行驶需要控制车速时，有发动机制动的档更好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p120:e1.  
+- **general_rule**: 由各档分析可得普遍结论：靠单向离合器实现固定的档位（如 D1、21、D2、22 档）没有发动机制动效果；用制动器代替单向离合器的档位（如 L1、L2 档等）具有发动机制动效果。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p120:e1.  
+- **also_used_for**: D3 档、23 档、D4 档本不需要制动器 B1 工作，但为了减小换档的冲击和振动，仍需要制动器 B1 参与工作——这是单向离合器之外保证换档平顺的安排。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p120:e1.  
+- **shift_constraint**: 手动变速器换档需经过空档，但自动变速器换档不能经过空档：驾驶人只能用加速踏板控制车速、并不知道何时换档而不会放松踏板，若换档经过空档位置会引起发动机转速突然变化。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p120:e1.  
+- **depicts**: 图5-36 给出丰田 A341E 自动变速器 L2 档的动力传递路线（按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p120:e2.  
+- **failure_mode**: D2 档换 D3 档若同时操作制动器 B1 与离合器 C1 而同步精度不足：当 B1 泄油速度快于 C1 加油速度时，会有一段时间 B1 与 C1 均不起作用，此时仅 C0、F0、C2 工作且单向离合器无需液压力即可工作，变速器会进入 D1 档，引起严重的换档冲击。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p121:e1.  
+- **failure_mode**: D2 档换 D3 档时若制动器 B1 泄油速度低于离合器 C1 加油速度，会有一段时间 B1 与 C1 同时起作用，行星齿轮机构如同手动变速器被同时挂入两个档位一般产生运动干涉，换档执行元件被迫打滑，导致元件过度磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p121:e1.  
+- **shift_sequence**: D1 档时共用太阳轮逆时针转动；D1 升 D2 即向 B1 加油，加油完成前太阳轮仍可逆时针转、车辆保持 D1 档；B1 通过固定 F2 外圈单向固定太阳轮，加油一结束 F2 立即阻止太阳轮逆时针转，故升档无空档环节。D2 降 D1 时，B1 未丧失固定 F2 外圈功能前 F2 在逆时针方向阻止太阳轮转动；B1 失效后太阳轮即可逆时针转，而 F1 无需液压力促动便立即阻止后行星架逆时针转，以 D1 档传动比行驶，同样不出现空档阶段。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p121:e1.  
+- **has_value**: 表5-4 中 D1 档一行：共用太阳轮的旋转方向为逆时针，该档工作的执行元件为 C0、F0、C2、F1。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p121:e2.  
+- **has_value**: 表5-4 中 D2 档一行：共用太阳轮处于固定状态，该档工作的执行元件为 C0、F0、C2、B1、F2。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p121:e2.  
+- **has_value**: 表5-4 中 D3 档一行：共用太阳轮的旋转方向为顺时针，该档工作的执行元件为 C0、F0、C1、C2、B1。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p121:e2.  
+- **shift_sequence**: D2 升 D3 是在原有执行元件组合（C0、F0、C2、B1、F2）之上再投入离合器 C1 的过程：C1 把动力传给共用太阳轮，其连接未完成时太阳轮固定、车辆以 D2 档行驶；C1 一旦接合，变矩器输出的转矩便马上带动共用太阳轮顺时针转，升入 D3 档；若 C1 因泄油丧失传递转矩功能，因 B1 一直工作，F2 立即阻止共用太阳轮逆时针转，即降回 D2 档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p121:e1.  
+- **shift_sequence**: D3 与 D4 之间变换需要单向离合器 F0 在中间协调：离合器 C0 的泄油和制动器 B0 的加油必须同时进行；为防止同时挂入两个档引起运动干涉，液压元件泄油速度快于加油速度，故 D3 升 D4 中会出现 C0 与 B0 均不工作的阶段，此时超速太阳轮既不与超速行星架连接也不被固定，F0 阻止超速太阳轮转速超过超速行星架而将其连在一起（如同 C0 仍在工作）；B0 接合后超速太阳轮被固定，F0 不妨碍超速行星架转动，自动变速器进入 D4 档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p121:e1.  
 - **feeds_power_through**: 蓄电池正极经 FL MAIN 3.0W 主熔丝向起动机及全车配电母线供电（printed 3 配电图与 printed 4 启动/充电图一致）。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p6:e4, book:144Tg2v0fgnu-b_n6hAXE8UMVtUUyfif8:ev:p7:e4.  
 - **feeds_power_through**: 蓄电池经 120A ALT 熔丝向点火开关 AM1/AM2 支路供电。  
@@ -4659,6 +4753,212 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p103:e2.  
 - **shown_in_figure**: 图 3-5 两片轴瓦分隔区域附近的磨损；图 3-6 轴瓦分隔区域变形的成因（图面均未目检）。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p103:e2.  
+- **has_symptom**: 现象：活塞环的标记面显示安装时被装反——带「TOP」标记的侧面被朝向活塞环槽的下表面安装（图 3-7）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p104:e1.  
+- **has_consequence**: 后果：活塞环一旦装反就起不到应有作用——燃烧室里的空气向曲轴箱泄漏，使混合气空燃比失准，曲轴箱的压力与机油温度随之升高；而且装反的环不是向下刮油、反而向上泵油，机油与混合气一起在燃烧室内烧掉，既加重机油污染、缩短机油寿命，还会损坏其他发动机部件（主要是连杆、轴瓦和衬套）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p104:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p105:e1.  
+- **has_fix**: 纠正：更换活塞环组件，安装新活塞环时使侧面上的标记朝向活塞顶部。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p105:e1.  
+- **shown_in_figure**: 图 3-7 为活塞环装反（图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p104:e2.  
+- **has_definition**: 拉缸指气缸与活塞或活塞环相对运动表面相互作用造成的严重表面损伤，多发生在新机或大修后的初期。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p105:e2.  
+- **has_symptom**: 现象：气缸拉伤后润滑油窜入燃烧室，排气管排蓝黑烟，燃烧室大量积炭；可燃气体漏入曲轴箱稀释润滑油；严重时从润滑油加油口可见「喘气」现象并窜出油烟；活塞有敲击声，内燃机功率不足。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p105:e2.  
+- **root_cause**: 六个原因：1) 活塞或气缸套的配合间隙过小；2) 活塞和气缸套之间润滑不良甚至干摩擦；3) 活塞环折断、咬死在活塞上；4) 润滑油不清洁含大量杂质；5) 冷却不良以致机温过高；6) 大修后没经磨合试验而长时间高速大负荷运转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p105:e2.  
+- **has_fix**: 预防：1) 活塞与气缸、活塞与活塞环保持合理配合间隙；2) 严格控制工作温度；3) 保证润滑油品质与油道清洁；4) 起动前检查润滑油面，油量必须达到规定要求；5) 合理使用、及时维修。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p105:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p106:e1.  
+- **has_note**: 合理使用要点：①让滤清器保持正常工作，这是降低气缸磨损的关键；②操作者的水平影响也不小——尽量少做冷起动、不让柴油机超负荷，坚持预热升温、平稳起步并及时换档，这些都能减少气缸磨损；③换活塞环是解决窜油既有效又简单的办法，但是否能彻底解决，还要看气缸磨损量与活塞状态——气缸圆度误差小时换环效果较好；若磨损量不大而活塞配合间隙已到极限，则应把活塞和活塞环一起换掉，否则收不到应有效果。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p106:e1.  
+- **has_definition**: 烧瓦是指曲轴的主轴颈同主轴瓦之间、或连杆轴颈同连杆轴瓦之间，因缺乏润滑油润滑而咬死的现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p106:e2.  
+- **has_symptom**: 现象——同时出现以下三种情况表明已烧瓦：1) 润滑油温度急剧升到 90℃ 以上；2) 润滑油压力在原正常时突然大幅回落；3) 拆开机油滤清器或清洗油底壳时看到许多轴瓦合金碎末。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p106:e2.  
+- **root_cause**: 原因四项：1) 缺润滑油——油底壳油量不足、油路脏堵油流不畅；2) 润滑油压力过低——机油泵不能正常供油；3) 轴瓦和轴颈间隙过大或过小；4) 不正确起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p106:e2.  
+- **has_step**: 听诊定位：用螺钉旋具在气缸体中下部、中上部两侧逐道听诊比较，找出响声最大的主轴颈或连杆轴颈；或打开曲轴箱通气孔盖用耳侧听。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p106:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p107:e1.  
+- **has_fix**: 确认主轴承有敲击声后：停机拆下油底壳和故障可能性大的轴承下盖检查轴瓦磨损——合金层烧损或剥落必须更换；同时检查轴颈表面，有磨痕、拉伤、变色等损坏时应拆下曲轴修磨或更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p107:e1.  
+- **has_symptom**: 现象与影响：气门与气门座密封不严漏气时，气缸压缩力不足、燃烧不良，排气有规律地冒黑烟或白烟，耗油量增大、功率下降；漏气严重时发动机甚至无法起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p107:e2.  
+- **root_cause**: 原因五项：1) 气门座的磨损和变形；2) 气门和气门座大量积炭；3) 气门间隙过小；4) 排气门锥面烧蚀、头部蠕变、起槽、偏磨等；5) 气门弹簧共振折断，或弹力不足使气门飞脱、反跳及气门压座不紧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p107:e2.  
+- **has_step**: 检查方法 1：摇转曲轴使第 1 缸位于压缩行程上止点，把 500～600kPa 压缩空气从喷油器安装孔压入气缸，同时在进气管和排气管处查听，按漏气声响判断故障在进气门还是排气门；其他各缸用同样方法。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p107:e2.  
+- **has_step**: 检查方法 2：揭气门盖拆下气门直接察看气门与气门座接触情况——接触面有一条灰黑色不间断的光带表示密封良好；有断续积炭痕迹或烧蚀斑点则不密封。轻微磨损或烧蚀可用气门与气门座研磨的方法恢复密封性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p108:e1.  
+- **has_answer**: 问 8：确定第 1 缸压缩行程上止点的思路是先找到压缩行程、再确定压缩上止点，书中给出四种找压缩行程的方法。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p108:e2.  
+- **has_step**: 方法 1)：用棉球把 1 缸火花塞（或喷油器）座孔堵住（也可用手扶住一把一字旋具），再摇转曲轴——棉球被缸内的压缩气体弹出（或一字旋具被活塞顶至上止点位置）时，就说明该缸进入了压缩行程。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p108:e2.  
+- **has_step**: 方法 2)：摇转曲轴看 1 缸气门动作，进气门关闭时该缸进入压缩行程；找到后慢慢摇转曲轴使 1 缸上止点记号对齐，此时 1 缸活塞所处位置即压缩行程上止点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p108:e2.  
+- **has_step**: 方法 3)：按发动机上的第 1 缸上止点记号确定——很多发动机在曲轴后端或前端制有该记号，两记号对齐时 1 缸活塞处于压缩或排气上止点位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p108:e2.  
+- **has_step**: 方法 4) 逆推法：转动曲轴，观察与 1 缸曲轴连杆轴颈同方位的最后缸（直列六缸机的第 6 缸或 4 缸机的第 4 缸）的排气门打开又逐渐关闭到进气门动作的瞬间，即 6、4 缸排气上止点，也就是 1 缸压缩上止点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p108:e2.  
+- **has_definition**: 问 9：气缸压力表是检测气缸压缩压力的专用压力表，由压力表头、导管、单向阀和接头等组成（图 3-8）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p109:e1.  
+- **has_type**: 接头有两种：螺纹接头可拧在火花塞孔内，一般配软导管；锥形或阶梯橡胶接头可压紧在火花塞或喷油器孔内，一般配硬导管。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p109:e1.  
+- **has_function**: 表上装有通大气的单向阀：测试后单向阀关闭，使指针位置保持不变以便读数；读数后按下单向阀使指针回零。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p109:e1.  
+- **shown_in_figure**: 图 3-8 为缸压检测（图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p109:e2.  
+- **has_answer**: 检测方法 1)：测量时应先把发动机运转到正常工作温度（冷却液温度 80～90℃）再熄火测量。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p109:e1.  
+- **has_step**: 检测准备：汽油机应拆掉全部火花塞、将节气门全开；柴油机应拆掉全部喷油器；随后把气缸压力表的锥形橡皮头扶正并压紧在火花塞（喷油器）孔上，用起动机带动曲轴旋转 3～5s（转速要求接下页）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p109:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p109:e3.  
+- **has_step**: 测量收尾：用起动机带动曲轴转 3～5s（转速不低于 150r/min，且应符合原厂规定），等压力表指针指示并保持最大压力后停止转动，记下读数；按下单向阀按钮让指针回零。按同样方法逐缸测量，每缸不少于 2 次（另一处写 2～3 次），取平均值。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p110:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p110:e2.  
+- **has_limit**: 诊断标准（以海平面为准）：汽油机气缸压缩压力应符合原厂规定范围，或不低于原厂标准值的 10%；柴油机不低于标准值的 20%。为保证运转平稳，各缸压力差：汽油机不超过平均值的 10%，柴油机不超过平均值的 8%。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p110:e2.  
+- **has_rule**: 结果分析（压力偏高）：测得压力超过原厂规定时，原因一般为燃烧室内积炭过多、气缸衬垫过薄，或缸体与缸盖结合平面经多次修理磨削过甚所致。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p110:e2.  
+- **has_step**: 结果分析（压力偏低）：可向该缸火花塞（喷油器）孔里灌入 20～30mL 新机油再测一次——若第二次读数比第一次高、接近标准值，说明气缸、活塞环、活塞磨损过大，或活塞环对口、卡死、断裂及缸壁拉伤等造成了不密封；若第二次与第一次基本一样（仍低于标准），则是进、排气门或气缸衬垫不密封。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p110:e2.  
+- **has_definition**: 柴油机正常排烟为无色或淡灰色；突加负荷或超负荷（如爬坡）时出现深灰或黑烟，短时间内属正常。正常负荷下冒黑烟、白烟或蓝烟均为排烟不正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p110:e3, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p111:e1.  
+- **has_part**: （1）连续排黑烟：是发动机所有缸或大多数缸燃烧不完全所致。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p111:e1.  
+- **root_cause**: 四个原因：①多数喷油器喷雾质量严重恶化（常伴排柴油、排火、放炮等现象）；②活塞环与气缸壁严重磨损、气体渗漏增多（排蓝烟、机油温度偏高）；③空气滤清器脏污；④供油时间过晚。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p111:e1.  
+- **has_step**: 判断：先看排气管黑烟是否伴排油、排火或排蓝烟，机油温度是否升高、机油消耗是否增加——有则可能是喷油器喷雾不良或活塞环与缸壁严重磨损，可逐个拆喷油器或用气缸压力表查气缸密封性进一步判断；无则检查空气滤清器是否脏污，滤清器不脏时故障原因就是供油时间过晚。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p111:e1.  
+- **has_part**: （2）断续排黑烟：是发动机个别缸燃烧不完全所致。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p111:e2.  
+- **root_cause**: 三个原因：①个别缸喷油器喷雾质量不良；②个别缸活塞环与气缸壁磨损或气门漏气；③个别缸供油时间过晚。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p111:e2.  
+- **has_fix**: 排除：逐缸断油找出冒黑烟的缸，更换喷油器——黑烟消失即排除；未消失则两种可能：供油时间晚（检查调整供油正时），或缸密封不良（用气缸压力表检查密封性）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p112:e1.  
+- **has_part**: （3）排气冒蓝烟：蓝烟是大量机油进入燃烧室、蒸发后未能燃烧的结果。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p112:e1.  
+- **has_fix**: 排除三条：①查润滑油液面——机油过多、油位太高时放掉多余的即可；②查活塞、活塞环和气缸套磨损——活塞环卡死或折断时拆下气缸盖与活塞连杆组件检查并调整间隙；③查气门杆与气门导管磨损、气门导管凸出缸盖部位是否断裂——先拆气缸盖罩壳观察是否松旷，再拆缸盖更换导管。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p112:e1.  
+- **has_part**: （4）排气管冒白烟：白烟由柴油蒸汽或水蒸气产生——一种是喷入的柴油未着火燃烧就被排出（灰白色烟雾），另一种是水分进入燃烧室受热蒸发排出（颜色比柴油蒸汽淡）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p112:e1.  
+- **root_cause**: 四种情形：1) 喷油器雾化不良、喷油压力低或严重滴油——多发生在起动阶段或起动运转初期，随温度升高白烟减弱或消失，大负荷时可能转冒黑烟，多缸机上往往只发生在个别缸；2) 冬天刚起动时气温太低、个别缸未着火或燃烧不良，加上排烟管内冷凝水蒸发，也会冒白烟——适当提高转速多运转一会儿白烟能自行消失；3) 柴油中有水分；4) 气缸盖、气缸套有裂纹或排烟管内壁腐蚀穿孔（水冷排烟管），冷却水进入燃烧室或排烟管。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p112:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p112:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p113:e1.  
+- **has_fix**: 处理：情形 1 用单缸断油法找出冒烟的缸，拆下该缸喷油器检修调试；情形 3 从油箱底部放少量柴油检查，有水先放尽箱底的水，再查燃油滤清器及系统管路——滤清器有水从底部放出，管路和喷油泵也有水时松开喷油泵低压腔放气螺钉、用手压输油泵泵油直至排尽再旋紧；情形 4 若缸盖或缸套裂纹使冷却水渗入燃烧室，散热器（膨胀罐）内有气泡溢出且冷却液温度高——需分别拆检，对可疑件做水压试验找出裂纹机件修理或更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p113:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p113:e2.  
+- **has_definition**: 「游车」指柴油机转速忽高忽低、飘忽不定且呈现一定规律性，通常出现在低速或中速范围；发生时打开喷油泵边盖可见调节齿杆有规律地往复移动，轻微时齿杆抖动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p113:e2.  
+- **root_cause**: 三个原因：①柱塞转动、控制套筒阻滞，调节齿杆与齿圈间有异物、齿杆在衬套中移动阻滞，使调节齿条发涩；②调速弹簧失效、各铰链磨损使综合间隙增大、运动件卡住；③调速器内润滑油过多、粘度过大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p113:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p114:e1.  
+- **has_fix**: 排除：先查调速器内润滑油是否过多、粘度过大——多的放出、粘度过大更换；再查调速器铰链连接处的松旷程度，间隙过大应排除；最后拆掉齿杆与调速器的联接销，转动曲轴并用手移动齿杆——喷油泵齿轮轴转至任何位置齿杆都能灵活平顺移动说明故障在调速器，若凸轮轴转到某位置齿杆被卡滞则故障在齿杆（停机状态）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p114:e1.  
+- **has_definition**: 「飞车」指柴油机在车辆运行或空转中，尤其全负荷或超负荷突然卸荷后，转速自动升高超过额定转速而失去控制的现象；会发出巨大声响，严重时零部件损坏报废，十分危险。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p114:e2.  
+- **root_cause**: 主因是喷油泵有故障或调速器失去作用：①油量调节齿杆卡死在最大（或较大）油量位置；②喷油泵柱塞与柱塞套筒装配不正确或卡死，齿杆不能移动、不能自动减油；③油量调节齿杆与调速器拉杆的连接件脱落或拉杆螺钉脱落，调速器失去作用；④调速器调整不当或最高转速限制螺钉松脱，超过标定转速时不能自动减油。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p114:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p115:e1.  
+- **has_step**: 判断与排除：发现飞车苗头应立即熄火（未彻底排除前不准再起动）。紧急熄火方法：迅速收回加速踏板；有减压装置的迅速把减压手柄拉到减压位置；进、排气道装有阀门的关阀，无阀门可拆下空气滤清器堵阻进气管切断空气；迅速松开各缸高压油管或低压油路管接头停止供油；行驶中及时挂高速档、踏制动、缓抬离合器使发动机熄火。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p115:e1.  
+- **has_step**: 停机检查：①松开加速踏板看能否迅速回位，不能则为加速踏板操纵机构故障；②用手扳喷油泵操纵臂，扳不动时看是否漏油、低温起动预热电磁阀是否漏油，踏板不能迅速回位则为加速踏板操纵机构喷油泵故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p115:e1.  
+- **has_part**: 问 12 第（1）项是压气机喘振。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p115:e2.  
+- **has_symptom**: 现象：增压器向气缸输送空气量不足、空气压力产生较大波动时，压气机端发出气喘似的异响即喘振；喘振使发动机工作不平稳、功率下降、排气冒黑烟。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p115:e2.  
+- **root_cause**: 原因及排除：进气系统堵塞（空气滤清器滤芯严重阻塞、进气管内油污太多阻塞），以及增压器喷嘴环流通道发生变形也会造成喘振；最好每次更换空气滤芯时清洗进气（系统，本页截断，续于 pdf 116）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p115:e2.  
+- **has_symptom**: （2）增压器发响：运转中产生杂音、金属撞击或摩擦声，或产生振动——这是增压器转子与蜗壳之间的间隙发生了变化，应拆卸转子检修、调整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p116:e1.  
+- **has_symptom**: （3）增压器振动：运转中出现强烈振动，由转子组不平衡、轴承损坏造成，应更换轴承并对转子组做动平衡校验。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p116:e1.  
+- **has_symptom**: （4）增压压力下降：主要原因是进气道被堵塞——进入中冷器的进气道连接软管松脱或破裂。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p116:e1.  
+- **has_symptom**: （5）增压器轴承损坏：增压器突然停止运行、发动机功率下降——轴承损坏、转子组烧死所致；应更换轴承，损坏严重时更换增压器总成；油封漏油也应及时检修更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p116:e1.  
+- **root_cause**: 故障原因：针阀体密封锥面长期遭受针阀频繁冲击，密封性受损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p116:e2.  
+- **has_symptom**: 现象：机温低时排气管冒股股白烟，机温上升后变成黑烟，缸内或排气管发出不规则放炮声；停止向该缸供油后，排烟与放炮声消失。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p116:e2.  
+- **has_fix**: 排除：在针阀头部蘸少许氧化铬细研磨膏（注意不要沾到针阀孔内）研磨锥面，最后在柴油中洗净装复；上喷油器试验台试验仍不合格则更换针阀偶件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p116:e2.  
+- **has_step**: 伴随检查四项：①确认燃油质量，燃油质量差、有水时应更换；②用断缸法找出有故障的喷油器并排除；③检查气缸压力，排除活塞拉缸、活塞环损坏及气门严重烧蚀等气缸故障；④排除喷油泵和调速器故障——分解后按规定要求维修，并在试验台上对各项性能认真调试。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p116:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p117:e1.  
+- **has_definition**: 气阻指柴油供给油路中进入空气，造成柴油机起动困难、工作无力或中途熄火。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p117:e2.  
+- **root_cause**: 五个原因：1) 装配或更换管路时管路中积存空气；2) 油箱存油不足时输油泵从油箱吸入空气；3) 管路接头密封不严、衬垫损坏或油管破裂使空气进入；4) 更换柴油滤清器时未把滤清器用柴油充满；5) 发动机长时间未工作后再起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p117:e2.  
+- **has_step**: 排除操作（排气前先加足油箱燃油并确保管路密封良好）：1) 旋松柴油滤清器上的放气螺塞（康明斯车即进油管接头上的放气螺钉），反复压动手动油泵，直至放气螺塞孔流出的柴油不带气泡（图 3-9），再趁柴油溢流之势旋紧放气螺塞；2) 旋松喷油泵上部的两个放气螺钉，用同样方法排净喷油泵内的空气后旋紧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p117:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p117:e3.  
+- **shown_in_figure**: 图 3-9 为压动手油泵进行排气（图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p118:e1.  
+- **has_definition**: 火花塞折断在维修中偶有发生（图 3-10），中置火花塞最容易出现；主要原因有热机时冲洗发动机、使用劣质火花塞、装配使用不当和长时间使用疲劳损伤等。书中介绍两种无专用工具时的巧取方法。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p118:e2.  
+- **has_step**: 方法 1) 电焊取出法：找一根长约 10cm、直径比残余火花塞略小的六角螺栓，用电焊把螺纹端与残余火花塞焊牢（图 3-11），再用扳手把残余火花塞旋出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p119:e1.  
+- **has_step**: 方法 2) 铰刀取出法：取一把直径 10mm 的旧铰刀，把刀口一端用砂轮磨成四角锥形（图 3-12），然后取出火花塞。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p119:e2.  
+- **shown_in_figure**: 图 3-10 断头火花塞；图 3-11 用扳手旋出残余火花塞；图 3-12 铰刀取出（图面均未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p119:e2.  
+- **has_step**: 润滑系统的清洗一般在更换润滑油时进行：把系统各部件及油管拆下，放到煤油或柴油中清洗，擦净吹干后装复。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p119:e3.  
+- **has_step**: 循环清洗法：停机后立即放出曲轴箱和滤清器内的润滑油，加注相当于润滑系统容量 60%～70% 的混合油（润滑油中渗入 15%～20% 的柴油或煤油），发动机以 700r/min 空转 5～8min，停机放出混合油，再清洗润滑油滤网、机油滤清器和冷却器等机件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p119:e3, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p120:e1.  
+- **has_step**: 清洗后按季节加注规定牌号润滑油，转动曲轴使润滑油充满油路，起动发动机低速运转 2～3min；停机 0.5h 后复检润滑油液面。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p120:e1.  
+- **has_answer**: （1）故障码为 14/P1935（氧传感器带预热）的检查方法。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p120:e2.  
+- **has_step**: 检查步骤：1) 关闭点火开关、安装故障诊断仪；2) 起动发动机至正常工作温度；3) 保持转速 2000r/min 下 60s；4) 用诊断仪数据再现功能，在 2000r/min 时观察氧传感器输出电压是否在 0.55V 左右；5) 检查是间歇性故障或 ECM 有故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p120:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p120:e3.  
+- **has_part**: （2）氧传感器检查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p120:e3.  
+- **has_step**: 1) 起动发动机至正常工作温度；2) 关闭点火开关并断开氧传感器插接器，检查每个端子连接是否合适；3) 连接良好时，电压表正极接插接器 c 端子、负极接 b 端子（图 3-13）；4) 起动发动机在 2000r/min 下保持 60s；5) 发动机反复空转时（连续反复踩加速踏板 5～6 次使混合气加浓），检查电压表是否立刻显示 0.55V 甚至更高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p120:e3.  
+- **has_step**: （3）电线线束的检查：1) 点火开关关掉后，把 ECM 插接器与氧传感器插接器都断开；2) 查 R 线和 BI 线有没有断路、短路；3) 诊断思路——遇到 ECM 插接器接触不良或混合气过稀/过浓的情况，要检查 MAP 传感器、ETC 传感器、燃油压力以及喷油器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p121:e1.  
+- **has_fix**: （4）故障排除：若检查不是 ECU 故障，更换氧传感器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p121:e1.  
+- **has_note**: 说明：检查修理完成后清除故障码——点火开关旋至 OFF、安装诊断仪、起动发动机并在 2000r/min 运转 60s，用诊断仪检测该转速下的氧传感器输出电压，确认稳定在 0.55V 上不变动，否则重新检查排除故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p121:e1.  
+- **shown_in_figure**: 图 3-13 氧传感器电路图，图注：1 氧传感器（带预热）、2 氧传感器插接器、3 ECM 插接器 A、4 ECM 插接器 B、5 ECM、6 主继电器提供的电源（图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p121:e2.  
+- **has_answer**: 问 18 检测凸轮轴位置传感器：故障码 15/P00340 的含义是从曲轴位置传感器收到 30 个脉冲时，凸轮轴位置传感器没有信号——该码原文两处分别印作「P00340」和「P0340」，疑其中一处多印了 0，均照录。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p122:e1.  
+- **shown_in_figure**: 图 3-14 凸轮轴位置传感器电路图，图注：1 CMP 信号转子、2 CMP 传感器、3 插接器、4 来自主继电器的电源、5 ECM 插接器 A、6 ECM 插接器 B、7 ECM（图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p122:e2.  
+- **has_step**: 车上检测 ①②③：关闭点火开关拆下 CMP 传感器插接器；接通点火开关、发动机不运转；测插接器端子 c 与 a 之间的电压，应在 10～14V（检查 B/R 或 B 线断路/短路、ECM 插接器端子接触不良）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p122:e1.  
+- **has_step**: 车上检测 ④：测端子 b 与搭铁之间的电压，应在 4～5V——异常时查 Br/R 线断路或短路、ECM 插接器端子接触不良；接触良好则更换 ECM 并重新检查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p123:e1.  
+- **has_step**: 离车检查：断开点火开关拆下 CMP 传感器，转动曲轴目测信号转子有无损坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p123:e1.  
+- **has_fix**: 排除验证：更换新的 CMP 传感器；起动发动机运转 5s；停机检查故障码是否仍显示 15/P0340。检查修理完成后清除故障码——起动运转 5s 或更长时间后停机，复查故障码确认故障已排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p123:e1.  
+- **has_definition**: 燃油供给系统（图 3-15）里，燃油压力调节器给喷油器提供 290kPa 的燃油压力，此压力高于进气歧管处的压力或大气压力；在排除燃油压力故障之前，须先确认蓄电池电压高于 11V——电压偏低时，即使燃油泵与输油管都正常，燃油压力也会低于规定值。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p123:e2.  
+- **shown_in_figure**: 图 3-15 为燃油供给系统组成（图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p124:e1.  
+- **has_part**: （1）检测一（静态油压）：先拔下油泵熔丝、起动发动机烧掉管内残余燃油，以降低进油管压力，从输送管断开进油软管；按图 3-15 把燃油压力表接到进油管上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p123:e2.  
+- **has_limit**: 接通点火开关（发动机不转）3s 后关闭，重复 3～4 次，观察油压应在 270～310kPa（蓄电池电压 11V 以上）；油泵停止后观察压力表 1min，压力应保持 200kPa 或以上——低于 200kPa 应检查喷油器、燃油压力调节器或燃油泵的燃油泄漏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p124:e2.  
+- **has_part**: （2）检测二（怠速油压）：起动发动机到正常工作温度后怠速运转，观察油压是否在 210～260kPa。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p124:e3.  
+- **has_rule**: 怠速油压不符时，可能为进气歧管到燃油压力调节器的真空管故障、真空开关阀故障或燃油压力调节器故障；再让油泵工作、卡住燃油回油软管查油压——应在 441～637kPa，否则油泵有故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p124:e3, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p125:e1.  
+- **has_part**: （3）检测三（调节器 isolated）：把回油软管从燃油压力调节器上断开，接新软管；接通点火开关（发动机不运转），观察油压是否在 270～310kPa。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p125:e2.  
+- **has_rule**: 不符时的七个可能故障点：①燃油压力调节器有故障；②燃油过滤器阻塞；③缺油；④燃油进油软管或管道受阻；⑤燃油泵有故障；⑥油箱上软管连接处漏油；⑦燃油泵电路有故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p125:e2.  
+- **has_note**: 安全注意：检查完燃油压力拆表时，先把燃油容器放到三通接头处，用抹布裹住接头慢慢松开连接螺母逐渐泄压；装回进油软管并夹紧；接通点火开关让油泵运行 3s 后停止，重复 3～4 次后检查有无泄漏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p125:e2.  
+- **has_part**: （4）燃油泵的检测：1) 打开燃油注油口盖、接通点火开关（发动机不运转），在注油口处听燃油泵工作声音（检查完关好盖）；2) 关闭再打开点火开关，接通 2s 后用手在回油软管处感觉应有燃油压力（图 3-16）——无压力则做燃油压力检查，听不到工作声则查燃油泵电路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p125:e3.  
+- **shown_in_figure**: 图 3-16 为燃油泵的检测（图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p126:e1.  
+- **has_definition**: 原理：质心高度与轴距比值较小的汽车制动时前后轮载荷转移较小，只用限压阀会使后轮制动力远小于后轮附着力、附着力利用率太低；因此需采用比例阀或特性随轴载质量变化的感载比例阀，使前后轮附着力得到充分利用，提高制动效果。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p126:e2.  
+- **has_step**: 检查调整：1) 把汽车置于平地；2) 用手向上推 LSPV 杆到停止，拉出螺旋弹簧并测量其长度（图 3-17）；3) 弹簧长度 L 应符合规定（L=243mm）；测量时不得踩制动踏板。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p126:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p126:e3.  
+- **has_fix**: 弹簧长度不符时通过改变调整螺栓 4 的位置调到规定尺寸，再按规定力矩拧紧螺栓 4——拧紧力矩 20N·m。同时检查确保 LSPV 座和制动管接头不漏液，有泄漏应更换损坏元件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p127:e1.  
+- **shown_in_figure**: 图 3-17 感载比例阀的检查与调整，图注：1 LSPV 杆、2 螺母、3 弹簧、4 调整螺栓、L 弹簧长度（图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p127:e2.  
 - **has_part**: 图2-9整体式压力调节器分解图中编号1标注的部件是固定螺栓。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p44:e1.  
 - **has_part**: 图2-9整体式压力调节器分解图中编号2标注的部件是储油箱固定支架。  
@@ -5502,6 +5802,92 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p79:e7.  
 - **has_caution**: 维护注意：对ABS做维护时要把全车制动装置当作整体来考虑，不能只盯着ECU和轮速传感器  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p79:e8.  
+- **may_cause**: 维护注意(2)收尾：常规制动部件出了毛病——比如车轮轮毂轴承松旷、制动蹄衬片与制动鼓的间隙不对、制动盘磨损超出极限——同样会把制动效果拉差  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p80:e1.  
+- **has_caution**: 维护制动分泵要防污垢进入泵腔；更换制动摩擦衬片、把分泵活塞压回之前，先拧松放气螺钉，免得污垢被压进制动管路导致系统工作失灵  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p80:e2.  
+- **has_caution**: 维护注意(3)：动手拆卸制动管路或与其关联的部件之前，先把ABS系统蓄压器里的压力释放掉，防止高压制动液喷出伤人  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p80:e3.  
+- **has_requirement**: 维护注意(4)：换ABS系统的制动管路或橡胶件时，要按规定选用标准件（高压耐腐蚀件），避免管路破损引起制动突然失灵  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p80:e4.  
+- **has_caution**: 维护注意(5)：为保证维护质量，维修场地和拆卸下来的器件都要保持清洁，别让尘埃脏物混进压力调节器或制动管路  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p80:e5.  
+- **has_procedure**: 维护注意(6)：排查ABS系统故障按这个顺序来——先查机械故障再查电器故障，先处理简单的再处理复杂的，先查外部再查内部  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p80:e6.  
+- **has_caution**: 维护注意(7)：制动液对油漆的侵蚀能力较强，检修液压部件或加注制动液时要防止溅到油漆表面，否则漆面会失去光泽并变色  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p80:e7.  
+- **has_caution**: 维护注意(8)：检修车轮速度传感器时，要防止碰伤齿圈的轮齿和传感头，也不能拿齿圈当支点来撬动；否则轮齿会变形，使车轮速度信号不正常，进而影响ABS系统的正常工作  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p80:e8.  
+- **has_requirement**: 维护注意(9)：防抱死制动系统(ABS)的制动管路要经受得住较高的制动压力；管路一旦出现凹陷、扭曲、破裂或者接头损坏，就必须换用同规格的高压管，不得拿无ABS系统汽车用的普通制动管路来代用  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p80:e9.  
+- **defined_as**: 跨接线就是两端各带一个插接端子的一根导线；有些跨接线还在中段装了熔断器（俗称保险管）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p81:e1.  
+- **illustrated_by**: 图3-1「诊断用跨接线」给出两种跨接线的图示：(a)普通跨接线；(b)带有熔断器的跨接线  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p81:e3.  
+- **used_to_read**: 多数ABS系统设有故障自诊断接口；系统出故障需要读取故障代码时，用跨接线把诊断接口中的相应端子接通，再根据ABS警告灯（或电子控制器ECU上的发光二极管）的闪烁规律读出故障代码  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p81:e2.  
+- **used_for**: 维修手册是ABS故障诊断和维修的重要工具：读出故障代码之后，要确切弄清代码含义、要对系统正确地做故障检测诊断与排除，都得依据维修手册查对核实，才能有的放矢  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p81:e4.  
+- **defined_as**: 万用表（又称多用表）是对ABS系统做测试的基本工具，分为指针式和数字式两大类  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p81:e5.  
+- **has_property**: 两类万用表各有适用面：指针式能反映电参数的动态变化，适合检查ABS系统电路；高阻抗的数字表测量精确度高，适合测变化较小的电参数  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p81:e5, book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p82:e1.  
+- **used_for**: 汽车电路专用示波器除了能较准确地测试交、直流电路的电参数，还能把交、直流电压的波形同时显示出来；因此拿它检测ABS车轮速度传感器的工作电压信号比较合适，可以准确测知转速信号电压的大小、以及波形是否正确  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p82:e2.  
+- **defined_as**: 电路分析盒（也叫接线端子盒）是一种用来测试ABS电路的辅助工具  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p82:e3.  
+- **illustrated_by**: 图3-2「电路分析盒」的图注列出五个部分：1.电路分析盒；2.端子35；3.端子21；4.线束；5.电路分析盒线束插头  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p82:e5.  
+- **has_rationale**: 配电路分析盒的原因：ABS电子控制器(ECU)受装车位置限制，维修测试时难以接近它的线束插接器，而且ECU线束插头里的端子没有标号，给电路测试带来困难；为了测试方便、保证测试准确无误、防止各端子变形损坏，不少车型都配有与ABS系统ECU插接器在端子数目、端子排列顺序、插头形式上完全相同的电路分析盒  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p82:e3.  
+- **used_with**: 用电路分析盒测试ABS系统电路时，先拆下系统ECU上的线束插头，再把电路分析盒的线束插头与系统ECU的线束插头对插；这样分析盒上的端子标号便与ECU线束插头里的端子号一一对应，测试时直接测分析盒上的端子即可  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p82:e4.  
+- **used_to_measure**: 检测防抱死制动系统(ABS)液压装置的工作性能时，往往需要借助液压表来测试制动系统中制动液的压力  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p83:e1.  
+- **illustrated_by**: 图3-3「液压表」的图注列出三个部分：1.压力表；2.压力引入管；3.管接头  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p83:e2.  
+- **used_to_diagnose**: 检测某些车型的ABS系统时，需要用到专用诊断测试仪  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p83:e3.  
+- **has_category**: 目前的专用诊断测试仪分两大类：第一类能直接顶替ABS系统的电子控制器(ECU)，对系统的工作性能做模拟和检查，波许ABS诊断测试仪和丰田ABS诊断测试器就属于这一类；第二类是故障代码解码器（也叫扫描仪）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p83:e3.  
+- **illustrated_by**: 图3-4「专用诊断测试仪(1)」含两幅：(a)波许ABS诊断测试仪；(b)丰田ABS诊断测试器(SST)；图注列出六个部分：1.显示屏；2.说明书；3.线束；4.线束插头；5.诊断测试仪；6.控制按钮  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p83:e4.  
+- **has_capability**: 故障代码解码器这一类测试仪工作时借助ABS系统的电子控制器(ECU)进行双向沟通：一方面能读出ECU里存储的故障代码、并把代码含义（故障情况）显示出来，部分顶替了维修手册的作用；另一方面还能向系统ECU输入某个控制指令，对系统做工作性能的模拟检查；美国通用TECH-I、克莱斯勒DRB-Ⅱ等都属于这一类  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p84:e1.  
+- **illustrated_by**: 图3-5「专用诊断测试仪(2)」展示的是解码器(scanner)类测试仪  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p84:e2.  
+- **defined_as**: 初步检查的定义：当ABS警告灯点亮不熄灭、系统不能正常工作时，为了快速缩小并确定故障所在范围而采取的一种简单易行的检测方法；检测ABS系统通常按「二、检测程序及内容」给出的步骤进行，初步检查是第一步  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p84:e3.  
+- **checks**: 初步检查内容(1)：查看储液箱里的制动液液面高度是否落在规定范围之内  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p84:e4.  
+- **checks**: 初步检查内容(2)：查看驻车制动器是否已完全放松  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p84:e4.  
+- **checks**: 初步检查内容(3)：查看ABS系统电子控制器(ECU)的导线插接器连接是否良好，导线有没有断路或短路  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p84:e4, book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p85:e1.  
+- **checks**: 初步检查内容(4)：查看压力调节器上电磁阀体插接器与主控制阀插接器的连接，以及相关导线是否可靠  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p85:e1.  
+- **checks**: 初步检查内容(5)：查看电动液压泵、车轮速度传感器、液面高度指示开关、压力警告开关以及压力控制开关这五个部件的插接器连接是否良好  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p85:e1.  
+- **checks**: 初步检查内容(6)：查看ABS系统所有保险熔断器有没有烧断，继电器插接器连接是否牢靠  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p85:e2.  
+- **checks**: 初步检查内容(7)：查看蓄电池存电足不足、电压是否落在规定范围内，正负极柱上的电缆线连接是否牢固、清洁  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p85:e2.  
+- **checks**: 初步检查内容(8)：查看电子控制器(ECU)、压力调节器等部位的搭铁线连接是否可靠、接触是否良好  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p85:e2.  
+- **checks**: 初步检查内容(9)：查看轮胎磨损有没有超过限度，也就是胎面花纹槽的深度是否还符合规定  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p85:e2.  
+- **followed_by**: 若初步检查的上述各项都良好，就应转入下一步检查（即自我诊断）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p85:e2.  
+- **has_self_diagnosis**: 自我诊断的原理：ABS系统自带故障自诊断功能，它能把系统不正常的工作信号以某种符号形式记录到存储器里；检修人员只要按规定的操作程序操作，故障信号（代码）就会显示出来  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p85:e3.  
+- **has_format**: 故障代码的形式：存进电子控制器(ECU)存储器里的故障信号（代码），一般由三种形式构成——阿拉伯数字、英语字母，或者英语字母与阿拉伯数字的组合  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p85:e4.  
+- **has_property**: 故障代码的含义因车型不同而有差别，检修人员可以在随车维修手册中查到对应含义  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p85:e4.  
+- **stored_in**: 故障信号（代码）是存入电子控制器(ECU)的存储器中的  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p85:e4.  
+- **has_reference**: 书中举例：奔驰车系的ABS系统故障代码列在表3-1，达科(VI)ABS系统的故障代码及其含义列在表3-2  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p85:e4.  
 - **performs_function**: 当发动机工作时，润滑系要连续不断地把数量充足、压力与温度均合适的洁净润滑油输往全部运动副的摩擦表面，同时在这些摩擦表面之间建立起油膜，从而实现液体摩擦，这就是润滑系的功用。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p128:e1.  
 - **achieves_goal**: 润滑系借助在摩擦表面上形成的油膜来实现液体摩擦，由此使摩擦阻力减小、功率消耗降低、机件磨损减轻，目的在于提高发动机工作的可靠性与耐久性。  
@@ -8875,6 +9261,117 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p245:e1.  
 - **shown_in_figure**: 图 11-3 图注：1 盘式制动器、2 双腔制动主缸、3 单轮缸鼓式制动器、4 制动力调节器；分图 a）前后分开式、b）交叉式（图面未目检）。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p245:e3.  
+- **has_application**: 前后独立布置的双回路液压制动传动装置，主要用于后轮制动依赖性较大的后置发动机、后轮驱动汽车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1.  
+- **has_application**: 交叉式双回路液压制动传动装置，主要用于前轮制动依赖性较大的前置发动机、前轮驱动汽车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1.  
+- **has_function**: 制动主缸的功能是把驾驶人踩踏板的力转换成液压力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1.  
+- **is_adopted_because**: 由于现代汽车的行车制动系采用双回路制动系，液压制动系因而都采用串联双腔式制动主缸。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1.  
+- **has_part**: 串联双腔式制动主缸的组成主要包括：储液罐、主缸壳体、前后两个活塞、前后活塞弹簧、推杆以及皮碗等（见图11-4）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1.  
+- **has_structure**: 主缸壳体内装有两个活塞（前、后）和回位弹簧；两个活塞各用皮碗密封，前活塞的正确位置由限位螺钉保证。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1.  
+- **has_fluid_connection**: 储液罐与主缸的前腔、后腔分别相通；前出油口与后出油口则分别连通轮缸。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1.  
+- **has_actuation**: 后活塞由推杆直接推动；前活塞则依靠后活塞产生的液压力和弹簧力来推动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1.  
+- **depicts**: 图11-4 为串联双腔式制动主缸结构示意图（仅按图题与图注登记，图面未目检）。图注编号对应：件1 前活塞弹簧，件2 前活塞，件3 与件10 皮碗，件4 储液罐，件5 后活塞弹簧，件6 后活塞，件7 壳体，件8 固定螺钉，件9 推杆，件11 后出油口，件12 限位螺钉，件13 前出油口。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e2.  
+- **has_working_stage**: 工作过程（1）不制动时：两个活塞前部的皮碗都遮盖不住各自的旁通孔，制动液得以由储油罐进入主缸（图11-5a）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1.  
+- **has_working_stage**: 工作过程（2）正常状态下制动时：操纵踏板经推杆使推杆活塞右移，其皮碗遮住旁通孔后后工作腔油压升高；油液一路经出油阀进入制动管路，一路推动中间活塞右移；在后腔液压与弹簧力作用下前腔油压也随之升高，油液推开出油阀进入管路，两条制动管路于是在相等压力下使汽车制动（图11-5b）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1.  
+- **depicts**: 图11-5 为串联双腔式制动主缸的工作过程示意图（仅按图题登记，图面未目检），含四个子图：a）不制动状态，b）正常制动状态，c）接后腔的制动管路漏油，d）接前腔的制动管路漏油。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e2.  
+- **has_release_process**: 解除制动时抬起制动踏板，活塞借弹簧力复位，高压油液由制动管路流回主缸。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1.  
+- **has_release_process**: 若活塞复位过快，工作腔容积骤增，而管路中的油液因阻力来不及充分回流，腔内油压快速下降形成真空；储油罐的油液便经平衡孔（补偿孔）与活塞上的轴向小孔，顶开垫片和皮碗进入工作腔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1.  
+- **has_release_process**: 活塞完全复位时旁通孔随之开放，从制动管路回流到工作腔的多余油液则经补偿孔回到储油罐。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1.  
+- **has_failure_mode**: 工作过程（3）与后腔相连的制动管路损坏漏油时：踩下踏板起初只有推杆活塞前移，推不动中间活塞，后腔无法建立工作油压；待推杆活塞直接顶触中间活塞后，中间活塞前移，前腔建立起必要的油压实现制动（图11-5c）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1.  
+- **has_failure_mode**: 工作过程（4）与前腔相连的制动管路损坏漏油时：踩下踏板只有后腔能建立液压，前腔没有压力；压差使前活塞迅速前移、直到其前端顶住主缸缸体，此后后工作腔的液压才升高到制动所需的数值（图11-5d）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1.  
+- **has_function**: 制动轮缸的功能是把制动主缸传来的液压力转换成使制动蹄向外张开的机械推力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1.  
+- **has_part**: 制动轮缸的结构主要包括缸体、活塞、皮碗、弹簧以及放气螺钉（见图11-6）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1.  
+- **has_structure**: 轮缸缸体一般用螺钉固装在制动底板上，处于两个制动蹄之间；缸内装铝合金活塞，密封皮碗的刃口朝内，由弹簧压靠在活塞上并随其同步运动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1.  
+- **has_structure**: 活塞外端压装有顶块，与制动蹄的上端抵紧；缸体另一端装有防护罩，用以阻挡尘土侵入；缸体上方设有放气螺塞，用来排出液压系统中的空气。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1.  
+- **has_type**: 常见的轮缸类型有双活塞式、单活塞式、阶梯式等（见图11-7），其中双活塞式应用最为广泛。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1.  
+- **depicts**: 图11-6 为双活塞制动轮缸的分解图（仅按图题与图注登记，图面未目检）。图注编号对应：件1 与件9 防尘罩，件2 与件8 活塞，件3 与件7 皮碗，件4 回位弹簧总成，件5 放气螺钉，件6 轮缸缸体。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p248:e2.  
+- **depicts**: 图11-7 为制动轮缸图（仅按图题登记，图面未目检），含三个子图：a）双活塞式制动轮缸，b）单活塞式制动轮缸，c）阶梯式制动轮缸。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p248:e3.  
+- **has_working_process**: 轮缸受液压作用后顶出活塞，使制动蹄扩张；松开制动踏板后液压力消失，制动蹄回位弹簧的力使活塞回到原位（见图11-8）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p248:e1.  
+- **depicts**: 图11-8 的图题为制动轮缸的工作，正文介绍轮缸工作情况时引用该图；无编号图注；图面未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p248:e4.  
+- **has_definition**: 真空助力器是借助真空能（负气压能）为制动踏板提供助力的装置，其控制由踏板机构直接操纵来实现。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p248:e1.  
+- **has_mounting**: 单膜片真空助力器与制动主缸一起用螺钉固定在车身前围上，并借推杆与制动踏板相连（见图11-9）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1.  
+- **has_structure**: 伺服气室由前、后两个壳体组成，两者之间夹装膜片和膜片座；气室前腔经单向阀与进气歧管或真空罐相通。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1.  
+- **has_structure**: 后腔的膜片座毂筒内装有控制阀：空气阀（件2）与推杆（件6）固接；橡胶阀门（件8）同膜片座上加工出来的阀座一起构成真空阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1.  
+- **depicts**: 图11-9 为单膜片真空助力器的结构图（仅按图题与图注登记，图面未目检）。图注编号对应：件1 推杆，件2 空气阀，件3 真空通道，件4 真空阀座，件5 回位弹簧，件6 制动踏板推杆，件7 空气滤芯，件8 橡胶阀门，件9 空气阀座，件10 通气道，件11 伺服气室后腔，件12 膜片座，件13 伺服气室前腔，件14 橡胶反作用盘，件15 膜片回位弹簧，件16 真空口和单向阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e2.  
+- **has_working_process**: 踩下制动踏板时，踏板推杆左移并带动空气阀柱塞左移，膜片右侧 B 腔的真空被空气压力取代；膜片左侧 A 腔仍保持真空，两侧压差推动膜片左移，从而对制动主缸及其活塞施加一个额外的推力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1.  
+- **has_working_mode**: 真空助力器有保持、助力、释放三种工作模式；通常情况下整个助力器内部处于真空状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1.  
+- **has_failure_mode**: 真空助力器失效或真空管路中没有真空度时，空气阀柱塞会经空气阀直接推动膜片座与制动主缸推杆，使制动主缸产生制动压力，但踏板上需要施加更大的力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1.  
+- **has_definition**: 制动器是制动系中用来产生阻止车辆运动或运动趋势的力的部件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1.  
+- **has_definition**: 一般汽车制动器的制动力矩来自固定元件与旋转元件工作表面之间的摩擦，这类制动器即摩擦式制动器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1.  
+- **has_type**: 摩擦制动器按摩擦工作表面的不同分类，鼓式制动器是其中一类。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1.  
+- **has_type**: 摩擦制动器按摩擦工作表面的不同分类，盘式制动器是其中一类。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1.  
+- **has_composition**: 鼓式制动器摩擦副中，旋转元件为制动鼓，其工作表面是内圆柱面；固定元件为制动蹄，制动蹄的张开由液压机构控制的制动轮缸来驱动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1.  
+- **has_type**: 轮缸式鼓式制动器按结构与工作特点的不同，分为领从蹄式、双领蹄式与双从蹄式、双向双领蹄式、自增力式制动器四类。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1.  
+- **has_definition**: 制动蹄绕支承点张开时，若其旋转方向与制动鼓的旋转方向相同，具有这种属性的制动蹄称为领蹄。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1.  
+- **has_definition**: 制动蹄绕支承点张开时，若其旋转方向与制动鼓的旋转方向相反，具有这种属性的制动蹄称为从蹄。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1.  
+- **has_definition**: 在制动鼓正向旋转与反向旋转时都各有一个领蹄、一个从蹄的制动器，称为领从蹄式制动器；汽车倒驶（制动鼓反向旋转）时，原来的领蹄变成从蹄，原来的从蹄变成领蹄（见图11-10）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1.  
+- **has_working_process**: 轿车的鼓式领从蹄式制动器（见图11-11）中，制动鼓装在轮毂上、随车轮一起旋转；每个制动器内一般只装一个轮缸，制动时轮缸受到来自制动主缸的液压后，两端活塞同时顶向左右制动蹄的蹄端，把带摩擦衬片的制动蹄压紧到制动鼓上，制动鼓因摩擦而减速，迫使车轮停止转动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1.  
+- **has_definition**: 汽车前进时两个制动蹄都是领蹄的制动器，称为双领蹄式制动器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1.  
+- **has_structure**: 双领蹄式鼓式制动器的总体构造与领从蹄式相差不大，区别在于采用两个单活塞式制动轮缸并上下反向布置；每个制动蹄一端卡装在轮缸活塞上，另一端为固定支承（受力简化见图11-12）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1.  
+- **has_performance**: 双领蹄式制动器前进制动时效能高；倒车制动时两蹄均转为从蹄，效能下降很多。采用它作前轮制动器的车型有解放 CA1020F、CA6440 型汽车和北京 BJ2020N 型汽车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1.  
+  Counterexamples: 倒；车；制；动；时；效；能；下；降；很；多
+- **has_structure**: 双向双领蹄式制动器（见图11-13）的结构特点是：制动蹄、制动轮缸、复位弹簧都成对地对称布置；两个制动蹄的两端采用浮式支承，支点在径向位置浮动，并由复位弹簧拉紧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1.  
+- **has_performance**: 双向双领蹄式制动器在汽车前进或倒车制动时，两个制动蹄都是领蹄，均有较强的增力作用，制动效果好且蹄片磨损均匀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1.  
+- **depicts**: 图11-10 为领从蹄式制动器受力分析图（仅按图题与图注登记，图面未目检）。图注编号对应：件1 领蹄，件2 与件3 支承点，件4 从蹄，件5 制动鼓，件6 制动轮缸。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e2.  
+- **depicts**: 图11-11 的图题为鼓式领从蹄式制动器，正文介绍轿车鼓式领从蹄式制动器时引用该图；无编号图注；图面未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p251:e2.  
+- **depicts**: 图11-12 的图题为双领蹄式制动蹄受力分析，正文说明双领蹄式制动器受力简化时引用该图；无编号图注；图面未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p251:e3.  
+- **depicts**: 图11-13 的图题为双向双领蹄式制动器结构，正文介绍双向双领蹄式制动器时引用该图；无编号图注；图面未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p251:e4.  
+- **has_type**: 自增力式制动器分为单向自增力与双向自增力两种，二者在结构上仅是轮缸中的活塞数目不同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p251:e1.  
+- **has_working_process**: 双向自增力式制动器（结构原理见图11-14）行车制动时，两个制动蹄在相同的轮缸促动力 Fs 作用下一起向外张开并压靠到旋转的制动鼓上，摩擦力使两蹄都沿顺时针方向移动；在后制动蹄（件3）尚未顶靠支承销（件5）之前，前制动蹄（件1）与制动鼓产生的切向合力绕下支点的力矩同促动力造成的力矩同向，因此前蹄为领蹄。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p251:e1.  
 - **defined_as**: 二冲程汽油机的换气过程指：燃烧后的废气先靠自身压力从排气孔排出，随后换气孔开启，曲轴箱内已预压的混合气进入气缸并把残余废气扫出；该过程一直持续到下一行程活塞再次上行、重新关闭换气孔和排气孔时才结束。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ev:p15:e1.  
 - **has_property**: 二冲程汽油机两个行程的分工：第一行程中活塞上方进行换气和压缩、活塞下方进行进气；第二行程中活塞上方进行作功和换气、活塞下方预压混合气；换气过程跨越两个行程。  
@@ -13267,6 +13764,148 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p119:e2.  
 - **captioned_as**: 书中图3-63的图题为“本田智能钥匙系统指示灯不亮诊断流程”，第十节（一）故障排除方法第1条引用该流程图；reader无图像输入，流程图内容未目检。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p121:e2.  
+- **has_part**: 发动机防盗锁止钥匙注册按三种情形分别给出流程，第一种情形是更换所有的钥匙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_part**: 发动机防盗锁止钥匙注册的第二种情形是所有钥匙丢失时的重新注册。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_part**: 发动机防盗锁止钥匙注册的第三种情形是发动机防盗锁止无钥匙控制单元本身的注册。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_note**: 书中注意事项：发动机防盗锁止无钥匙控制单元最多可以存储6个发动机防盗锁止钥匙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第1步：备好至少一把原始钥匙、其余所有待注册的钥匙，以及发动机防盗锁止ECM/PCM代码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第2步：把HDS连接到数据传输插头上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第3步：把点火开关转到ON（Ⅱ）位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第4步：在HDS的SYSTEM SELECTION（系统选项）菜单里选择进入IMMOBILIZER（发动机防盗锁止）项。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第5步：进入IMMOBILIZER（发动机防盗锁止）菜单，先点选KEYS（钥匙）项，接着再点REWRITE KEYS（重写钥匙）项。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第6步：在KEYS（钥匙）菜单中选择REWRITE KEYS（重写钥匙）执行重写。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第7步：按照HDS界面上给出的指示完成注册操作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第8步：检查发动机是否能用所有已注册的钥匙起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第1步：备好所有的新钥匙，并且已经取得发动机防盗锁止ECM/PCM代码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第2步：把HDS连接到数据传输插头上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第3步：把点火开关转到ON（Ⅱ）位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第4步：在HDS的SYSTEM SELECTION（系统选项）菜单里选择进入IMMOBILIZER（发动机防盗锁止）项。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第5步：进入IMMOBILIZER（发动机防盗锁止）菜单，先点选KEYS（钥匙）项，接着再点REWRITE KEYS（重写钥匙）项。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第6步：在KEYS（钥匙）菜单中选择ALL KEYS LOST（所有钥匙丢失）项。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第7步：按照HDS界面上给出的指示完成注册操作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第8步：检查发动机是否能用所有已注册的钥匙起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第1步：用发动机防盗锁止钥匙（内置钥匙）把点火开关转到ON（Ⅱ）位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第2步：把HDS连接到数据传输插头上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第3步：在HDS的SYSTEM SELECT（系统选项）菜单里选择进入IMMOBILIZER（发动机防盗锁止）项。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第4步：先在MODE（模式）菜单里点IMMOBILIZER SETUP（即发动机防盗锁止设置）项，接着在IMMOBILIZER（发动机防盗锁止）菜单里点REPLACE IMM UNIT（更换IMM单元）项。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第5步：按照HDS屏幕上给出的指示完成注册操作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第6步：检查是否能用注册好的发动机防盗锁止无钥匙控制单元起动发动机。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_symptom**: 一辆2008年款广州本田雅阁2.0L轿车行李箱灯不亮；检查见灯泡灯丝已经熔断，更换灯泡后一切正常，但把灯座安装回去之后，行李箱灯再次熄灭。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第1步：先检查行李箱灯泡，确认灯泡良好无损坏；测量插头的电源端子，发现电压为0V；同时还发现车内顶灯、阅读灯、化妆镜灯都无法点亮，这些灯泡经检查也都良好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1.  
+- **has_step**: 第2步：查看电路图得知，上述几个用电器统一由发动机舱盖下熔断器/继电器盒内的16号熔丝供电。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1.  
+- **has_step**: 第3步：检查16号熔丝发现已经熔断，更换新熔丝后故障排除；考虑熔丝熔断应是电路短路所致，但检查线束与灯座均良好、未发现短路；进一步观察发现问题出在灯座结构上——灯座上连接灯泡正负极的裸露金属片卡在行李箱顶部安装孔内，安装过程中金属片不慎与车体发生接触，从而造成短路、熔丝熔断。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1.  
+- **root_cause**: 故障点在行李箱灯灯座：灯座上连接灯泡正负极的裸露金属片在安装时与车体发生接触，导致短路、16号熔丝熔断。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1.  
+- **has_fix**: 第4步：更换新的熔丝，并把行李箱灯小心安装回灯座，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1.  
+- **has_note**: 维修小结：本案例技术难度不大，但反映出维修中易犯的两类错误——其一，操作不规范或不细致会造出新的故障，且新故障有时被误归结为之前的故障，使诊断思路发生偏差；其二，发现一个故障点之后就不再深挖，往往只找到表面原因，没有考虑更深层的原因，最终找不到根本问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1.  
+- **has_symptom**: 一辆2008年款广州本田雅阁2.0L轿车，行驶里程3500km，仪表上所有故障灯点亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1.  
+- **has_step**: 第1步：先连接HDS诊断，发现HDS无法与车辆通信；不能通信应首先排查F-CAN故障——可能是F-CAN总线出现断路，也可能是车身多路控制单元内部故障造成F-CAN短路或电压异常。于是先拔掉ABS控制单元插头，此时仪表内故障指示灯发生变化，除ABS灯外其余全部熄灭，据此初步判断是ABS控制单元内部故障导致F-CAN问题，从而使HDS无法与车辆连接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1.  
+- **has_step**: 第2步：更换ABS总泵后再连接HDS，发现仍然无法与车辆连接，此时HIM指示灯的显示如图3-66所示；由于HIM本身没有问题，由此判断可能是DLC某些端子电压异常导致HIM显示异常，需要对各端子电压进行排查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1.  
+- **has_step**: 第3步：在诊断插头处测得K线电压12V，比正常值偏高；据此推测要么K线某处搭上了电源，要么是与K线相连的某个单元内部出了故障，把K线电位抬到了电源电压。随后对照维修手册，对所有与K线相连的系统逐一排查；当拔下CD主机插头时，HDS指示灯显示恢复正常，并且可以同车辆连接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1.  
+- **has_step**: 第4步：拆开CD机插头检查，见其中两条相邻导线搭接在一起：一条为K（A3）线，另一条为CD的ACC（A14）线；K线因此被长期抬在12V，HIM显示随之异常，HDS也进不了车辆系统。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1.  
+- **root_cause**: 故障点在CD主机插头处加装的转换插头：该车在外加装导航，导航主机与CD主机之间有一个加装的转换插头，其内部端子比较软，加装人员安装插头时没有装正，使K（A3）线与CD的ACC（A14）线相搭短路，K线因此长期带上ACC电压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p125:e1.  
+- **has_fix**: 第5步：处理CD插头处K线（A3）与ACC线（A14）之间的短路，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1.  
+- **has_note**: 维修小结②：ABS控制单元之所以损坏，有可能是K线长时间带上ACC电压所致，但也不排除别的原因。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p125:e1.  
+- **has_note**: 维修小结③：F-CAN正常是保证HDS与车辆正常通信的前提——若K线对搭铁短路，HDS依然可以进入车辆系统，只是不能与和K线相连的系统（如车身电气、防起动系统）通信；但若K线对电源短路，那么不管F-CAN好还是坏，HIM指示灯上都会呈现HDS与车辆连不上的状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p125:e1.  
+- **has_symptom**: 一辆2008年款广州本田雅阁3.5L轿车，驻车制动灯、ABS灯、VSA灯点亮，HDS无法进入车辆系统。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p125:e1.  
+- **has_step**: 第1步：该车HDS无法进入，更换HIM以及HDS之后仍然无法进入；HDS或HIM是借助车辆的一些通信线与车上的电脑进行通信的——对CP3车型而言，HDS同PCM之间的通信走的是F-CAN通信线，而HDS同ABS、SRS、车身电气、防起动单元之间的通信走的是K线，参见图3-67。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p125:e1.  
+- **has_step**: 第2步：书中列出此车型HDS无法进入的三类原因及检查方法——一是F-CAN短路或者断路，检查方法是测量F-CAN电压；二是K线短路、通过网关导致HDS无法与车辆通信，检查方法是测量K线电压；三是DLC上的SCS线被反向供电（即车上某电脑无主搭铁），检查方法是测量SCS线电压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1.  
+- **has_value**: 排查HDS无法进入故障时，F-CAN电压的正常值为2.5V。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1.  
+- **has_value**: 排查HDS无法进入故障时，K线电压的正常值为系统电压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1.  
+- **has_value**: SCS线未对搭铁短接时电压为5V；要是DLC上的SCS线被反向供电——也就是车上某个电脑缺少主搭铁——SCS线电压便会高过5V。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1.  
+- **has_step**: 第3步：按上述方法实测——F-CAN电压2.4V，此车F-CAN无短路现象；K线电压11.5V，K线正常；SCS线电压为8V，说明有某个电脑的主搭铁出现问题；先从简单的入手拔下ABS线束，HDS可以进入车辆系统，因此确定该车故障原因为无ABS主搭铁。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1.  
+- **root_cause**: 故障点为无ABS主搭铁：SCS线电压被反向抬升到8V，拔下ABS线束后HDS即可进入车辆系统，据此确认。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1.  
+- **has_fix**: 第4步：重新处理ABS线束后，故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1.  
+- **has_note**: 维修小结：借助SCS线来排查车辆故障的案例通常很复杂，故障点不好定位，所以必须吃透F-CAN系统的原理。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1.  
+- **has_symptom**: 一辆2008年款广州本田雅阁3.5L轿车，点火开关转到ON（Ⅱ）位置时，近光灯和小灯常亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1.  
+- **has_step**: 第1步：首先确认故障现象——点火开关转至ON（Ⅱ）位置时近光灯自动常亮，此时小灯也自动常亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1.  
+- **has_step**: 第2步：点火开关转到ON（Ⅱ）位置后的2s之内，仪表上小灯、远光灯、转向灯三个指示灯都没点亮，属于异常；接着做仪表自诊断，屏幕显示ERROR2——书中注明该代码表示B-CAN与仪表之间的通信线路存在故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1.  
+- **has_finding**: 第2步仪表自诊断显示ERROR2，书中注明其含义是B-CAN与仪表之间的通信线路存在故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1.  
+- **has_step**: 第3步：接上HDS确认具体故障码——车身电气系统、防起动系统、SRS系统这三个系统都能与HDS正常通信；读取车身电气系统的故障码，DTC为U1280，即通信总线故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1.  
+- **has_finding**: 第3步用HDS读取车身电气系统的故障码，DTC为U1280，含义是通信总线故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1.  
+- **has_step**: 第4步：全面确认故障现象时还发现该车另有若干异常：左前门的车窗玻璃升降不起作用（其余车门升降正常）；刮水器喷不出水；遥控功能也失效，遥控钥匙锁不了车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1.  
+- **has_step**: 第5步：综合上述故障现象和维修经验，先初步判定为B-CAN通信故障；再对照该车多路集成控制系统的结构图分析，故障应出在与B-CAN通信的线路、相关控制器或其线路之中，可能的故障位置在图3-68上以标注点示出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1.  
+- **has_step**: 第6步：把钥匙开关转到0档，先断开乘客侧MICU，用HDS清掉故障码后再查故障码是否还在；随后用同样的手法逐个断开其余单元——先断仪表控制单元，再断空调控制单元，然后依次是防起动单元、前照灯调平控制单元、雨水传感器，最后是车门多路控制单元；每断一个就清码重读一次，看故障码会不会再冒出来。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1.  
+- **has_step**: 第7步：当断开车门多路控制单元插接器时，故障码不再出现，初步判断为车门多路控制单元故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1.  
+- **has_step**: 第8步：把车门多路控制单元断开，给它做输入测试，结果其电源与搭铁都正常；至此可判定故障原因是车门多路控制单元内部出了问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1.  
+- **has_step**: 第9步：为进一步确认，按图3-69测量车门多路控制单元33号端子与35号端子（这两个端子就是B-CAN通信线）之间的导通情况，结果二者导通；由此确定故障是车门多路控制单元内部故障，造成B-CAN的两根通信线短路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p127:e1.  
+- **root_cause**: 故障点为车门多路控制单元内部故障：其33号端子与35号端子（B-CAN的两根通信线）之间导通，造成B-CAN两根通信线短路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p127:e1.  
+- **captioned_as**: 书中图3-64的图题为「发动机防盗锁止指示灯不点亮诊断流程」，第十节（一）故障排除方法第2条引用该流程图（上一章c03cases11已登记正文引用指引，图题与图体位于本页）；reader无图像输入，流程图内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p122:e1.  
+- **captioned_as**: 书中图3-65的图题为「发动机防盗锁止钥匙不能起动发动机诊断流程」，第十节（一）故障排除方法第3条引用该流程图（上一章c03cases11已登记正文引用指引，图题与图体位于本页）；reader无图像输入，流程图内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p122:e2.  
+- **captioned_as**: 书中图3-66的图题为「HIM指示灯」，K线与ACC线短路案例第2步描述HIM指示灯显示状态时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e2.  
+- **captioned_as**: 书中图3-67的图题为「F-CAN系统」，HDS无法进入案例第1步讲解CP3车型HDS与PCM间F-CAN、与其余单元间K线的通信关系时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p125:e2.  
+- **captioned_as**: 书中图3-68的图题为「B-CAN系统」，B-CAN短路案例第5步标注可能故障位置时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p127:e2.  
+- **captioned_as**: 书中图3-69的图题为「测量车门多路控制单元端子」，B-CAN短路案例第9步测量33号与35号端子导通性时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p127:e3.  
 - **lists_dtc**: 表 1-2 中故障码 P0301 对应的检测项目是「检测到1号气缸缺火」，MIL 状态为点亮。  
   Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
 - **lists_dtc**: 表 1-2 中故障码 P0302 对应的检测项目是「检测到2号气缸缺火」，MIL 状态为点亮。  
@@ -16316,6 +16955,99 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p166:e3.  
 - **has_part**: 第七节的对象是 01T 阀体的 VSPV 阀：01T 变速器常见问题有打滑、锥轮与钢链磨损、传动比故障以及燃油经济性差等（本页截断，续于 pdf 167）。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p166:e4.  
+- **has_symptom**: 01T 变速器常出现的故障表现有打滑、锥轮与钢链磨损、传动比故障以及燃油经济性变差；书中指出这些症状是主、次锥轮和钢链控制失灵所造成的后果。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e1.  
+- **controls**: 在 01T 阀体中，VSPV 阀承担操控锥轮的作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e1.  
+- **results_in**: 01T 阀体中经常能见到 VSPV 阀孔严重磨损；磨损会使关键的锥轮控制油路发生泄漏，最终造成锥轮与钢链的磨损和打滑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e1.  
+- **commonly_worn_in**: 书中特别指出，VSPV 阀孔的普遍性磨损只在 01T 阀体上出现。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e2.  
+  Counterexamples: 老；款； ；0；1；J； ；阀；体；中；该；阀；孔；很；少；磨；损
+- **design_differs_between**: 两个版本中 VSPV 阀的结构不同：01J 上该阀由两个不同的阀芯组成，01T 上则改为单一的长整体阀芯；整体式阀芯加大了制造难度，反而使阀体寿命降低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e2.  
+- **depicts**: 图10-16 对比展示了 VSPV 阀在 01J 与 01T 两种阀体中的不同设计（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e5.  
+- **distinguished_from**: 01J 与 01T 阀体存在许多细微差别；就上阀板（油泵壳体）而言，不必拆出阀芯，仅从外观即可把两者区分开，区分部位见图10-17。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e3.  
+- **depicts**: 图10-17 给出了 01J 与 01T 上阀板在外观上的区别部位（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e6.  
+- **vacuum_test_requirement**: VSPV 阀较长，阀孔磨损一般出现在两端，因此检测时须按图10-18 所示位置对阀孔两端分别做真空测试；两端都必须达到 18inHg 的真空压，任一端不达标就需要修复该阀孔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e4.  
+- **depicts**: 图10-18 标出了 01T 阀体上 VSPV 阀的真空检测位置（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e7.  
+- **repaired_with**: 修复 VSPV 阀孔时，先用图10-19 所示的铰刀工具对磨损阀孔做铰孔，然后配装改良后的 VSPV 阀 33741B-11K，方能彻底修复这一失效点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p168:e1.  
+- **depicts**: 图10-19 展示了 01T 的 VSPV 阀修复所用的铰刀工具与改良阀等零件（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p168:e3.  
+- **repairability**: 奥迪 01J 与 01T 变速器的阀体过去无法修复、只能更换总成；随着阀体旧件成色越来越差，直接换总成的成本变高、可靠性变低；借助新的专业技术，专业维修厂可对旧阀体进行再制造，既降低维修成本又提高维修质量。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p168:e2.  
+- **also_known_as**: RE0F09A 是日产用于 3.5L 排量发动机的 CVT，变速器制造厂 JACTO 把它叫作 JF010E。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e1.  
+- **also_known_as**: RE0F10A 是日产用于 2.5L 排量以下发动机的 CVT，JACTO 把它叫作 JF011E。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e1.  
+- **used_in**: 3.5L 排量的日产 QUEST 与 TEANA 使用的是 JF010E 变速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e1.  
+- **used_in**: 轩逸、颐达、奇骏、逍客等排量较小的日产车型使用的是 JF011E 变速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e1.  
+- **failure_relevance**: 维修经验显示，这两款日产 CVT 达到一定里程进入正常维修期后，阀体与油泵的失效往往和常见的换档品质问题有关；CVT 的换档本应连续变化，传动带与滑轮的控制一旦失效就会产生颤抖、异响等问题，而传动带和滑轮的运行与作用其上的油压关系密切，这些液压控制正是由阀体和油泵完成的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e1.  
+- **has_symptom**: RE0F10A 变速器常出现打滑，有时挂前进档或倒档还会入档接合延迟；拆开阀体检查时有时看不到明显磨损，此时需要特别注意它的油泵（图11-1）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e2.  
+- **wear_mechanism**: 油泵上的流量控制阀和阀孔需要仔细检查，上述症状往往与这里的磨损有关；拆下流量控制阀常可见滑阀因频繁往复运动被阀孔磨损、表面带有明显划痕（图11-2），阀孔同时也会磨损，由正圆被偏磨成不规则形状，油泵油压便从磨损部位泄漏到油泵油压较低的一侧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e2.  
+- **wear_aggravated_by**: 变速器油中容易被污染而混入各种杂质，杂质颗粒随油流进入流量控制阀孔后会进一步加剧滑阀与阀孔的磨损，使油泵油压泄漏更严重，从而导致换档时工作油压不足，出现换档打滑以及入档接合延迟。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e2.  
+- **vacuum_test_requirement**: 除目测外还可用真空测试更精确地检查此处状态，测试位置见图11-3；检测时须先堵住图中标识的另一端开口，再用真空测试板从阀孔一端抽真空；若测得真空压保持不到 14inHg，就必须维修或更换油泵。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e3.  
+- **repair_options**: 常规维修方式是更换油泵总成，但许多旧拆车油泵在此位置往往已有磨损，即使更换全新油泵总成此处也未必耐用、仍是易损点；新的维修技术按阀孔磨损状态二选一：或直接换用改良的流量控制阀 33510N-02（见图11-1），或用专用铰刀 F-33510N-TL（见图11-4）铰孔修复后再配改良阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e4.  
+- **repair_decision**: 该油泵材质的硬度比阀芯高很多，因此选择直接替换的改良阀（33510N-01）还是铰孔修复取决于阀孔状态：经检查确认阀孔磨损不明显时，可直接换用改良阀；若阀孔内壁已经能看到明显的半月形磨损印记，则需要做铰孔修复。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e1.  
+- **improvement_over**: 改良阀在形状和材质上都较原配阀做了改进：滑阀运动过程中更稳定、不易摆动，因而不易产生偏磨；表面采用硬阳极电镀工艺（从图11-1 与图11-2 可见不同的表面镀膜颜色），表面硬度远大于普通钢制品，从而大幅增加滑阀的使用寿命。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e1.  
+- **repair_economics**: 日产 CVT 的旧油泵在维修市场上价格便宜，维修厂基本都直接拿旧油泵解决，但这样流量控制阀很快又会被磨损，旧泵使用寿命不长；用铰孔并配改良阀的方法维修虽然费时、成本也不低，但使用寿命更有保证，甚至比新油泵还耐用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e2.  
+- **used_with**: 修复此阀孔的铰孔过程见图11-5，操作中采用 VB-FIX 阀体夹具与 F-33510N-TL 铰刀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e3.  
+- **operating_requirements**: 铰孔前必须做到 4 点：1）待铰阀孔彻底清洗；2）铰孔时用金属切割液不断冲洗切割点；3）可用手工摇柄或高转矩、低转速气钻，转速必须维持在 200r/min 以下；4）铰孔后彻底清洗阀孔、检查表面光洁度并做去毛刺处理——阀孔边缘任何细小毛刺都会影响滑阀运动并损坏滑阀，可用百洁布固定在电钻上高速旋转去除阀孔边角毛刺，之后再次清洗阀体，确保其中不残留金属切屑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e3, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p171:e1.  
+- **depicts**: 图11-1 展示了 RE0F10A 油泵的流量控制阀（含改良阀）（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e4.  
+- **depicts**: 图11-2 展示了磨损后的原配油泵流量控制阀（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e5.  
+- **depicts**: 图11-3 标出了流量控制阀的真空测试位置（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e6.  
+- **depicts**: 图11-4 展示了增大型的流量控制阀（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e7.  
+- **depicts**: 图11-5 展示了用 VB-FIX 夹具与 F-33510N-TL 铰刀修复阀孔的铰孔过程（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p171:e4.  
+- **post_repair_verification**: 铰孔完成后按图11-1 所示安装改良的配套滑阀，要确保滑阀能在阀孔内自由滑行，然后装回原来的弹簧和端塞；为进一步检验铰孔修复效果，可再次按图11-3 的位置做真空测试，检查真空压能否维持在 14inHg 以上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p171:e2.  
+- **pump_failure**: 由于与 RE0F09A 匹配的发动机排量较大，其油泵容易出现输出压力不够的问题，使传动链条作用在滑轮上的压力不足，表现为链条打滑、挂前进档或倒档延迟等；故障点同样在流量控制阀，该控制阀与配合的孔都容易磨损，进而导致油泵压力泄漏，检测点见图11-6 左侧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p171:e3.  
+- **depicts**: 图11-6 展示了 RE0F09A 油泵的流量控制阀，左侧为检测点、右侧为修复所需的专用铰孔工具与改良阀（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p171:e5.  
+- **repair_threshold**: 对 RE0F09A 油泵流量控制阀做真空测试时，若测得真空压力低于 14inHg，就必须修复该阀或更换油泵总成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e1.  
+- **repairs**: 修复 RE0F09A 油泵需使用专用铰孔工具铰孔，并配改良型流量控制阀（113741-07K），见图11-6 右侧；修复后使用寿命更长、更耐用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e1.  
+- **supply_issue**: 研究发现，日产 CVT 阀体中的电磁阀供油油路容易因磨损而产生泄漏；电磁阀供油不足会直接影响电磁阀对油压的调节，从而引起与变速器加速性能变差有关的故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e2.  
+- **has_symptom**: 电磁阀供油不足引起的故障现象有 4 类：1）加速时颤抖或出现异响；2）传动比没有变化；3）链条打滑；4）链条与滑轮磨损的概率增大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e2.  
+- **failure_mechanism**: 控制电磁阀供油的主要控制元件是图11-7 所示的电磁阀调压阀；原配阀不带阀套，达到一定里程数后滑阀往往把阀孔磨损，各线性油压电磁阀的供油因此不正常；由于阀孔磨损位置和程度不同，产生的症状也不同——有的使电磁阀油压过低，有的则无法对过高的电磁阀油压进行调节。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e3.  
+- **replaces**: 针对此处磨损，图11-7 中给出的带阀套方案——索奈克斯零件号 113741-01K——可直接替换原配阀，无需对磨损的阀孔做任何修复；其特殊的滑阀加阀套结构大幅延长了使用寿命，是既简单又有效的修复方法。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e3.  
+- **vacuum_test_requirement**: 除目测检查阀孔磨损外，还可用湿气测试法或真空测试法；电磁阀调压阀孔的检测位置见图11-8，用真空测试法时，图中所标位置须维持 18inHg 以上的真空压力，达不到就必须修复此处。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e4.  
+- **depicts**: 图11-7 展示了控制电磁阀供油的电磁阀调压阀（含带阀套设计）（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e5.  
+- **depicts**: 图11-8 标出了电磁阀调压阀孔的检测位置（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e6.  
+- **coordinated_with**: CVT 传动比的变化依靠主滑轮与次滑轮两者协调来控制；主滑轮和次滑轮必须同时张开、同时收缩，才能向传动链条加载载荷并提供对传动比的控制。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e7.  
 - **part_of**: 冷却系统（冷却系）是发动机的组成系统；本书第四章研究对象为『发动机冷却系统的构造与维修』。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ev:p37:e1.  
 - **has_component**: 冷却系统的组成包括冷却装置（知识网络『组成』分支之一）。  
@@ -20606,6 +21338,134 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p150:e4.  
 - **has_cause**: 轮胎磨损还与底盘技术状况相关：轮毂轴承松旷、轮辋变形会使汽车行驶中轮胎摆动，磨损加剧；钢板弹簧过软会缩小轮胎与汽车凸出部分的距离，满载行驶于不平道路时轮胎会与挡泥板、车厢或其他凸出部分摩擦，造成机械损伤；制动器调整不当、各轮制动力不均匀或制动拖滞同样会造成胎面异常磨损，缩短轮胎寿命。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p150:e5.  
+- **applies_to**: 汽车使用充气式轮胎时，行驶中被尖锐物件刺穿会使胎内空气泄漏、车辆无法正常行驶，此时应当立即停车并对轮胎进行修补。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p151:e1.  
+- **classified_as**: 漏气轮胎的补胎方法按轮胎受损程度大致分为三类：冷补（也称内补或粘贴补）、热补和胶条法。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p151:e1.  
+- **has_procedure**: 冷补要先把受伤轮胎从轮辋上卸下，找到创口并清除其中异物，再在轮胎内层贴上专用补胎橡胶完成补漏；作业需要专用扒胎机和补胎橡胶。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p151:e1.  
+- **has_advantage**: 冷补的优点是能够修补较大的创口。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p151:e1.  
+- **has_disadvantage**: 冷补不够耐用：经过一段时间后若遇水浸或车辆高速行驶，修补处很可能再次出现漏气。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p151:e1.  
+- **has_procedure**: 热补同样要先把轮胎从轮辋上卸下，把专用生胶片贴附到创口上，再用烘烤机烘烤创口，直到生胶片与轮胎完全贴合。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p151:e1.  
+- **has_advantage**: 热补是较为彻底的补胎措施，非常耐用，基本不必担心创口处重复漏气。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p151:e1.  
+- **has_disadvantage**: 热补施工的技术要求较高：烘烤火候一旦控制不好，可能把轮胎烤焦，严重时还会使轮胎变形。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p151:e1.  
+- **has_procedure**: 胶条法不需要卸胎，在轮胎破裂处钻孔后直接塞入胶条即可。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p151:e1.  
+- **has_disadvantage**: 胶条法很不安全：钻孔会破坏轮胎内部的帘子布和钢丝层，破裂会随时间推移扩大，胶条也会老化，所以只能用于应急。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p151:e1.  
+- **shown_in**: 图19-19 给出扒胎机的基本结构，图注编号部件包括调节旋钮、锁紧杆、摆动臂、扒胎卡头、内嵌式滚轮、卡具、滑轨、卡盘、转换踏板、闭合盘上卡爪踏板、张开盘上卡爪踏板、轮胎挤压臂踏板、保护支承垫、轮胎挤压板与轮胎挤压臂。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p151:e2.  
+- **has_procedure**: 拆卸车轮总成前先把车辆停稳并用三角木塞紧各车轮，取下车轮装饰罩，确认左、右两侧车轮与轮毂连接螺栓的旋向，再用车轮螺母拆装机或套筒扳手把各连接螺母初步松开。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p151:e3.  
+- **has_procedure**: 随后用千斤顶顶住车轴，让被拆车轮稍稍离开地面（轿车上千斤顶必须顶在指定位置），拧下车轮与轮毂间的全部螺母并取下垫圈摆放整齐，再边向外拉边左右晃动，把车轮总成从车轴上取下。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p151:e3.  
+- **requires_tool**: 轮胎的拆卸必须使用扒胎机等专门的轮胎装卸工具。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p151:e4.  
+- **has_procedure**: 拆胎第一步：放尽胎内空气并去掉钢圈上的所有铅块；再把轮胎摆到挤压工位，边反复转动边压下轮胎挤压板、踩下轮胎挤压臂踏板，使轮胎与钢圈彻底分离。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p151:e4.  
+- **has_procedure**: 把钢圈放到卡盘上并踩踏板锁紧，在轮胎内圈抹好润滑脂；拉下拆装臂让卡头内滚轮贴住钢圈边缘，再用锁紧杆把扒胎臂卡紧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p151:e4.  
+- **has_procedure**: 用撬棍把轮胎挑到卡头上方，踩踏板让卡盘旋转，把一侧轮胎扒出；另一侧用相同方法扒出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p151:e4.  
+- **has_inspection**: 拆下后应检查轮辋有无锈蚀、变形、裂纹或其他损坏；同时检查轮胎有无漏气、气门嘴是否完好以及轮胎的磨损情况。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p152:e1.  
+- **has_procedure**: 装胎前把外胎内壁和内胎外表面擦净，并在轮胎内侧边缘抹上润滑脂；用与拆胎相同的方法把钢圈固定到卡盘上，将轮胎搁到钢圈上沿并定好气门嘴位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p152:e2.  
+- **has_procedure**: 移动拆装臂压住轮胎边缘，踩下踏板把轮胎逐渐压进钢圈；上侧轮胎用同样方法压入钢圈，即完成安装。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p152:e2.  
+- **shown_in**: 图19-20 示轮胎与轮圈分离的操作（图注部件为轮胎挤压臂踏板、轮胎挤压板、卡盘、张开盘上卡爪踏板），图19-21 示卡盘旋转扒出轮胎，图19-22 示卡盘旋转压入轮胎。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p152:e3.  
+- **has_safety_requirement**: 给轮胎充气时务必注意安全并盯紧压力表，防止轮胎跳起伤人；必要时可以给轮胎装上安全带。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p152:e4.  
+- **shown_in**: 图19-23 示充气时发生的轮胎跳起事故，图19-24 示充气时给轮胎装上安全带以防跳起。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p152:e5.  
+- **has_caution**: 拆装轮胎的工具不得带有尖刃、尖角或毛刺；不允许用大锤敲击胎体，以免砸坏轮胎或轮辋。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p152:e6.  
+- **has_caution**: 装带内胎的轮胎时，内胎不要塞进外胎圈与轮辋之间，否则容易被夹住卡坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p152:e6.  
+- **has_caution**: 后桥并装双胎时，两条胎必须花纹相同、直径相同且气压一致，不得混装。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p152:e6.  
+- **has_assembly_requirement**: 带方向花纹的轮胎要按规定方向装配；装人字形花纹胎时，地面印痕要让人字尖指向车后，以保证汽车获得最大的驱动力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p153:e1.  
+- **has_caution**: 拆装无内胎轮胎时不得损坏胎圈与轮辋台肩的配合面，否则可能引起漏气。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p153:e1.  
+- **has_purpose**: 为了延长轮胎使用寿命，进行二级维护时需要把轮胎换位使用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p153:e1.  
+- **has_procedure**: 安装车轮总成前先清洁车轮连接螺栓、螺母和轮盘，在螺纹处涂上润滑脂；顶起车桥后套上车轮，把螺母预先拧到螺栓上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p153:e2.  
+- **has_tightening_requirement**: 放下车轮并在其前后用三角木塞紧，借助指针式扭力扳手（或车轮螺母安装机），沿对角线次序分 2～3 次把车轮螺母拧到规定力矩；螺母数为 4、5、6 时各自的正确拧紧顺序见图19-25。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p153:e2.  
+- **has_procedure**: 装后轮双胎时先拧紧内侧车轮的内螺母，再装外侧轮胎；安装中用千斤顶分两次顶起车轴，分别装上内、外两个车轮；双胎按高低搭配，一般较低的胎装内侧、较高的胎装外侧；内、外侧轮胎的气门嘴要互成 180°。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p153:e2.  
+- **shown_in**: 图19-25 示车轮螺母的拧紧顺序，分图标注了 4 螺母与 5 螺母两种情形。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p153:e3.  
+- **has_harm**: 车轮与轮胎是高速旋转组件，不平衡时汽车超过某一速度行驶会产生共振，高速公路行车甚至可能爆胎、引发交通事故；不平衡还会使转向球节磨损加剧，并令减振器等悬架元件变形，所以车轮必须做平衡检测。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p153:e4.  
+- **has_definition**: 车轮质心与旋转中心不重合即为静不平衡；此时不平衡质量随车轮旋转产生离心力，离心力大小取决于不平衡质量、不平衡点到旋转中心的距离和车轮转速。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p153:e4.  
+- **has_definition**: 车轮有一定宽度，若质量分布相对车轮纵向中心面不对称，便造成动不平衡；静平衡的车轮若动不平衡，各不平衡质量的离心力虽可互相抵消，但力矩不为零。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p153:e4.  
+- **has_harm**: 动不平衡会让车轮产生跳动和偏摆，损坏汽车相关零件、缩短整车使用寿命；对高速行驶的汽车还容易危及行驶安全。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p153:e4.  
+- **has_cause**: 动不平衡原因之一是质量分布不均，例如轮胎产品质量欠佳、翻新胎、补胎、胎面磨损不均匀，以及在外胎与内胎之间加垫带等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p153:e5.  
+- **has_cause**: 其余原因包括：轮辋、制动鼓变形；轮毂与轮辋加工质量差，如中心不准、轮胎螺栓孔分布不均、螺栓质量欠佳；安装位置不对，如内胎气门嘴位置不符合安装要求。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p153:e5.  
+- **has_prerequisite**: 动平衡的车轮必然处于静平衡状态，所以只要测过动平衡，就无需再单独检测静平衡。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p154:e1.  
+- **classified_as**: 车轮动平衡检测分离车式和就车式两种方法；按平衡机转轴形式分软式、硬式两种平衡机；按测量装置分机械式和电测式两种动平衡机。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p154:e1.  
+- **has_principle**: 机械式动平衡机依靠平衡锤的相位和倾斜角测出不平衡质量及其相位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p154:e1.  
+- **has_principle**: 电测式动平衡机把车轮不平衡引起的振动转换成电信号加以显示，目前应用比较广泛。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p154:e1.  
+- **has_component**: 离车式车轮动平衡机由驱动装置，转轴与支承装置，显示与控制装置，制动装置和防护罩组成；检测时输入轮辋直径、轮辋宽度以及轮辋边缘到机箱的距离，显示装置便给出应加在轮辋边缘的不平衡质量和相位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p154:e2.  
+- **shown_in**: 图19-26 示一台电脑化离车式车轮动平衡机的外观。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p154:e3.  
+- **has_procedure**: 离车式检测先清洗被测车轮，除去泥土、砂石并拆掉旧平衡块；把轮胎充到规定气压后装上平衡机；接通电源，确认指示装置显示正确。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p154:e4.  
+- **has_procedure**: 键入轮辋直径与宽度，量出轮辋边缘到机箱的距离后也键入；放下防护罩按启动键开始测量；车轮自动停转后，从指示装置读出内、外两侧的不平衡量和位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p154:e4.  
+- **has_procedure**: 用手缓慢转动车轮，指示装置发出信号时停住；把显示的不平衡量按内、外位置装卡到轮辋边缘的最高点并卡牢；再次启动机器复测，直到不平衡量小于 5g、机器显示合格；最后取下车轮并关闭电源。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p154:e4.  
+- **has_component**: 就车式车轮动平衡机不必拆下车轮就能测量车轮平衡状况，一般由驱动装置，测量装置，指示与控制装置，制动装置和小车组成；驱动装置含电动机与转轮，用来带动支离地面的车轮转动；测量装置由传感磁头、可调支杆、底座和传感器构成，把不平衡产生的振动转成电信号送往指示与控制装置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p154:e5.  
+- **shown_in**: 图19-27 示就车式车轮动平衡机的组成示意，图注编号部件为转向节、传感磁头、可调支杆、底座、转轮、电动机、频闪灯和不平衡度表。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p154:e6.  
+- **has_function**: 频闪灯负责指示车轮不平衡点的位置，不平衡度表或数字显示屏负责指示不平衡量；仪器通常设两个挡位，第一挡用于初查指示，第二挡用于装好平衡块后的复查指示；制动装置使车轮停转；除测量装置外其余装置都装在小车上，便于移动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p155:e1.  
+- **has_procedure**: 就车检测的准备工作：轮胎气压必须充到规定值；用千斤顶支起车轴并使两边车轮离地间隙相等；检查轮毂轴承是否松旷并调到规定的松紧度；清掉被测车轮上的泥土、石子与旧平衡块；在胎侧任意位置用白粉笔或白胶布留下记号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p155:e2.  
+- **has_procedure**: 前从动轮静平衡检测：先用三角木固定后轴车轮和对面车轮；把传感磁头吸附在被测车轮悬架下方或转向节下方，调节可调支杆高度并锁紧；把平衡机推到车轮侧面或前面（因机型而异），使转轮接触轮胎，启动电动机带动车轮转动，转向与汽车前进方向一致。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p155:e3.  
+- **has_procedure**: 待车轮转速达到规定值，观察并记下频闪灯照射下轮胎标记的位置，从指示装置第一挡读出不平衡量数值；随后操纵制动装置让车轮停转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p155:e3.  
+- **has_procedure**: 用手转动车轮，让标记仍处在刚才的观察位置，此时轮辋最上方即时钟 12 点处就是加装平衡块的位置；按显示的不平衡量选好平衡块并牢固装卡到轮辋边缘；重新驱动车轮复查，指示装置用第二挡显示，若平衡度仍不符就调整平衡块的质量和位置，直到符合要求。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p155:e3.  
+- **has_procedure**: 前从动轮动平衡检测时把传感磁头吸到制动底板边缘的平整处；用平衡机转轮驱动车轮转到规定转速，之后观察标记、读取不平衡量、停转找加装位置、加装平衡块并复查，这些做法与静平衡相同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p155:e4.  
+- **has_procedure**: 驱动轮平衡检测时对面车轮不用三角木塞紧；改用发动机和传动系统驱动车轮，加速到 60km/h 左右并保持某一转速稳定运转；测完后用汽车制动器让车轮停转；其余做法与从动轮的动、静平衡测试相同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p155:e5.  
+- **has_significance**: 轮毂轴承间隙太紧会加快机件磨损并发热，太松则使汽车行驶不稳，所以轮毂轴承间隙必须调整合适。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p155:e6.  
+- **has_procedure**: 前轮毂轴承预紧度调整第一步：支起前轮后拧下轮毂盖螺钉，卸下前轮毂盖与衬垫；打平锁片，旋下锁紧螺母，再拆下止动垫圈和锁紧垫圈。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p155:e6.  
+- **has_procedure**: 转动调整螺母即可改变轮毂轴承间隙：旋进时间隙变小，旋出时变大；通常把调整螺母旋紧到底后再退回 1/3 圈；调好的车轮应能自由转动且没有明显的轴向间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p155:e6.  
+- **has_procedure**: 调整好后依次装回锁紧垫圈与止动垫圈，用 196～245N·m 的规定力矩拧紧锁紧螺母，再把止动垫圈的一边翻卷起来锁住螺母；然后装上衬垫和轮毂盖并用螺钉紧固，最后放下车轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p156:e1.  
+- **has_procedure**: 后轮毂轴承预紧度调整第一步：支起后轮，卸下后轮毂盖，再取下开口销和开槽垫圈（见图19-28a）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p156:e2.  
+- **has_procedure**: 一边拧动螺母一边转动轮毂，以一字螺丝刀在手指压力下刚好能拨动止推垫圈为最佳（见图19-28b）；随后装回开槽垫圈，换上新开口销并装好轮毂盖，放下车轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p156:e2.  
+- **shown_in**: 图19-28 示桑塔纳汽车后轮毂轴承预紧度调整的两个操作画面，分图（a）与（b）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p156:e3.  
 - **has_function**: 电脑检测仪能够通过向汽车电脑发出指令的方式清除其内存储的故障码，从而免去拆卸蓄电池电缆的操作。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1jDTXgUQ5NSX-YyBkMFuKnrwmhec4F84E:ev:p13:e1.  
 - **has_storage_behavior**: 故障一经检出，就以故障码形式存在ECU里，要等到蓄电池电缆被拆开才会消除。  

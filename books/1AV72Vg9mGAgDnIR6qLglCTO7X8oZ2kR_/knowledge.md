@@ -3844,6 +3844,148 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p119:e2.  
 - **captioned_as**: 书中图3-63的图题为“本田智能钥匙系统指示灯不亮诊断流程”，第十节（一）故障排除方法第1条引用该流程图；reader无图像输入，流程图内容未目检。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p121:e2.  
+- **has_part**: 发动机防盗锁止钥匙注册按三种情形分别给出流程，第一种情形是更换所有的钥匙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_part**: 发动机防盗锁止钥匙注册的第二种情形是所有钥匙丢失时的重新注册。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_part**: 发动机防盗锁止钥匙注册的第三种情形是发动机防盗锁止无钥匙控制单元本身的注册。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_note**: 书中注意事项：发动机防盗锁止无钥匙控制单元最多可以存储6个发动机防盗锁止钥匙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第1步：备好至少一把原始钥匙、其余所有待注册的钥匙，以及发动机防盗锁止ECM/PCM代码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第2步：把HDS连接到数据传输插头上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第3步：把点火开关转到ON（Ⅱ）位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第4步：在HDS的SYSTEM SELECTION（系统选项）菜单里选择进入IMMOBILIZER（发动机防盗锁止）项。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第5步：进入IMMOBILIZER（发动机防盗锁止）菜单，先点选KEYS（钥匙）项，接着再点REWRITE KEYS（重写钥匙）项。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第6步：在KEYS（钥匙）菜单中选择REWRITE KEYS（重写钥匙）执行重写。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第7步：按照HDS界面上给出的指示完成注册操作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第8步：检查发动机是否能用所有已注册的钥匙起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第1步：备好所有的新钥匙，并且已经取得发动机防盗锁止ECM/PCM代码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第2步：把HDS连接到数据传输插头上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第3步：把点火开关转到ON（Ⅱ）位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第4步：在HDS的SYSTEM SELECTION（系统选项）菜单里选择进入IMMOBILIZER（发动机防盗锁止）项。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第5步：进入IMMOBILIZER（发动机防盗锁止）菜单，先点选KEYS（钥匙）项，接着再点REWRITE KEYS（重写钥匙）项。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第6步：在KEYS（钥匙）菜单中选择ALL KEYS LOST（所有钥匙丢失）项。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第7步：按照HDS界面上给出的指示完成注册操作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第8步：检查发动机是否能用所有已注册的钥匙起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第1步：用发动机防盗锁止钥匙（内置钥匙）把点火开关转到ON（Ⅱ）位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第2步：把HDS连接到数据传输插头上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第3步：在HDS的SYSTEM SELECT（系统选项）菜单里选择进入IMMOBILIZER（发动机防盗锁止）项。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第4步：先在MODE（模式）菜单里点IMMOBILIZER SETUP（即发动机防盗锁止设置）项，接着在IMMOBILIZER（发动机防盗锁止）菜单里点REPLACE IMM UNIT（更换IMM单元）项。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第5步：按照HDS屏幕上给出的指示完成注册操作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第6步：检查是否能用注册好的发动机防盗锁止无钥匙控制单元起动发动机。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_symptom**: 一辆2008年款广州本田雅阁2.0L轿车行李箱灯不亮；检查见灯泡灯丝已经熔断，更换灯泡后一切正常，但把灯座安装回去之后，行李箱灯再次熄灭。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1.  
+- **has_step**: 第1步：先检查行李箱灯泡，确认灯泡良好无损坏；测量插头的电源端子，发现电压为0V；同时还发现车内顶灯、阅读灯、化妆镜灯都无法点亮，这些灯泡经检查也都良好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1.  
+- **has_step**: 第2步：查看电路图得知，上述几个用电器统一由发动机舱盖下熔断器/继电器盒内的16号熔丝供电。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1.  
+- **has_step**: 第3步：检查16号熔丝发现已经熔断，更换新熔丝后故障排除；考虑熔丝熔断应是电路短路所致，但检查线束与灯座均良好、未发现短路；进一步观察发现问题出在灯座结构上——灯座上连接灯泡正负极的裸露金属片卡在行李箱顶部安装孔内，安装过程中金属片不慎与车体发生接触，从而造成短路、熔丝熔断。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1.  
+- **root_cause**: 故障点在行李箱灯灯座：灯座上连接灯泡正负极的裸露金属片在安装时与车体发生接触，导致短路、16号熔丝熔断。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1.  
+- **has_fix**: 第4步：更换新的熔丝，并把行李箱灯小心安装回灯座，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1.  
+- **has_note**: 维修小结：本案例技术难度不大，但反映出维修中易犯的两类错误——其一，操作不规范或不细致会造出新的故障，且新故障有时被误归结为之前的故障，使诊断思路发生偏差；其二，发现一个故障点之后就不再深挖，往往只找到表面原因，没有考虑更深层的原因，最终找不到根本问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1.  
+- **has_symptom**: 一辆2008年款广州本田雅阁2.0L轿车，行驶里程3500km，仪表上所有故障灯点亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1.  
+- **has_step**: 第1步：先连接HDS诊断，发现HDS无法与车辆通信；不能通信应首先排查F-CAN故障——可能是F-CAN总线出现断路，也可能是车身多路控制单元内部故障造成F-CAN短路或电压异常。于是先拔掉ABS控制单元插头，此时仪表内故障指示灯发生变化，除ABS灯外其余全部熄灭，据此初步判断是ABS控制单元内部故障导致F-CAN问题，从而使HDS无法与车辆连接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1.  
+- **has_step**: 第2步：更换ABS总泵后再连接HDS，发现仍然无法与车辆连接，此时HIM指示灯的显示如图3-66所示；由于HIM本身没有问题，由此判断可能是DLC某些端子电压异常导致HIM显示异常，需要对各端子电压进行排查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1.  
+- **has_step**: 第3步：在诊断插头处测得K线电压12V，比正常值偏高；据此推测要么K线某处搭上了电源，要么是与K线相连的某个单元内部出了故障，把K线电位抬到了电源电压。随后对照维修手册，对所有与K线相连的系统逐一排查；当拔下CD主机插头时，HDS指示灯显示恢复正常，并且可以同车辆连接。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1.  
+- **has_step**: 第4步：拆开CD机插头检查，见其中两条相邻导线搭接在一起：一条为K（A3）线，另一条为CD的ACC（A14）线；K线因此被长期抬在12V，HIM显示随之异常，HDS也进不了车辆系统。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1.  
+- **root_cause**: 故障点在CD主机插头处加装的转换插头：该车在外加装导航，导航主机与CD主机之间有一个加装的转换插头，其内部端子比较软，加装人员安装插头时没有装正，使K（A3）线与CD的ACC（A14）线相搭短路，K线因此长期带上ACC电压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p125:e1.  
+- **has_fix**: 第5步：处理CD插头处K线（A3）与ACC线（A14）之间的短路，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1.  
+- **has_note**: 维修小结②：ABS控制单元之所以损坏，有可能是K线长时间带上ACC电压所致，但也不排除别的原因。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p125:e1.  
+- **has_note**: 维修小结③：F-CAN正常是保证HDS与车辆正常通信的前提——若K线对搭铁短路，HDS依然可以进入车辆系统，只是不能与和K线相连的系统（如车身电气、防起动系统）通信；但若K线对电源短路，那么不管F-CAN好还是坏，HIM指示灯上都会呈现HDS与车辆连不上的状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p125:e1.  
+- **has_symptom**: 一辆2008年款广州本田雅阁3.5L轿车，驻车制动灯、ABS灯、VSA灯点亮，HDS无法进入车辆系统。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p125:e1.  
+- **has_step**: 第1步：该车HDS无法进入，更换HIM以及HDS之后仍然无法进入；HDS或HIM是借助车辆的一些通信线与车上的电脑进行通信的——对CP3车型而言，HDS同PCM之间的通信走的是F-CAN通信线，而HDS同ABS、SRS、车身电气、防起动单元之间的通信走的是K线，参见图3-67。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p125:e1.  
+- **has_step**: 第2步：书中列出此车型HDS无法进入的三类原因及检查方法——一是F-CAN短路或者断路，检查方法是测量F-CAN电压；二是K线短路、通过网关导致HDS无法与车辆通信，检查方法是测量K线电压；三是DLC上的SCS线被反向供电（即车上某电脑无主搭铁），检查方法是测量SCS线电压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1.  
+- **has_value**: 排查HDS无法进入故障时，F-CAN电压的正常值为2.5V。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1.  
+- **has_value**: 排查HDS无法进入故障时，K线电压的正常值为系统电压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1.  
+- **has_value**: SCS线未对搭铁短接时电压为5V；要是DLC上的SCS线被反向供电——也就是车上某个电脑缺少主搭铁——SCS线电压便会高过5V。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1.  
+- **has_step**: 第3步：按上述方法实测——F-CAN电压2.4V，此车F-CAN无短路现象；K线电压11.5V，K线正常；SCS线电压为8V，说明有某个电脑的主搭铁出现问题；先从简单的入手拔下ABS线束，HDS可以进入车辆系统，因此确定该车故障原因为无ABS主搭铁。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1.  
+- **root_cause**: 故障点为无ABS主搭铁：SCS线电压被反向抬升到8V，拔下ABS线束后HDS即可进入车辆系统，据此确认。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1.  
+- **has_fix**: 第4步：重新处理ABS线束后，故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1.  
+- **has_note**: 维修小结：借助SCS线来排查车辆故障的案例通常很复杂，故障点不好定位，所以必须吃透F-CAN系统的原理。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1.  
+- **has_symptom**: 一辆2008年款广州本田雅阁3.5L轿车，点火开关转到ON（Ⅱ）位置时，近光灯和小灯常亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1.  
+- **has_step**: 第1步：首先确认故障现象——点火开关转至ON（Ⅱ）位置时近光灯自动常亮，此时小灯也自动常亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1.  
+- **has_step**: 第2步：点火开关转到ON（Ⅱ）位置后的2s之内，仪表上小灯、远光灯、转向灯三个指示灯都没点亮，属于异常；接着做仪表自诊断，屏幕显示ERROR2——书中注明该代码表示B-CAN与仪表之间的通信线路存在故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1.  
+- **has_finding**: 第2步仪表自诊断显示ERROR2，书中注明其含义是B-CAN与仪表之间的通信线路存在故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1.  
+- **has_step**: 第3步：接上HDS确认具体故障码——车身电气系统、防起动系统、SRS系统这三个系统都能与HDS正常通信；读取车身电气系统的故障码，DTC为U1280，即通信总线故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1.  
+- **has_finding**: 第3步用HDS读取车身电气系统的故障码，DTC为U1280，含义是通信总线故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1.  
+- **has_step**: 第4步：全面确认故障现象时还发现该车另有若干异常：左前门的车窗玻璃升降不起作用（其余车门升降正常）；刮水器喷不出水；遥控功能也失效，遥控钥匙锁不了车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1.  
+- **has_step**: 第5步：综合上述故障现象和维修经验，先初步判定为B-CAN通信故障；再对照该车多路集成控制系统的结构图分析，故障应出在与B-CAN通信的线路、相关控制器或其线路之中，可能的故障位置在图3-68上以标注点示出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1.  
+- **has_step**: 第6步：把钥匙开关转到0档，先断开乘客侧MICU，用HDS清掉故障码后再查故障码是否还在；随后用同样的手法逐个断开其余单元——先断仪表控制单元，再断空调控制单元，然后依次是防起动单元、前照灯调平控制单元、雨水传感器，最后是车门多路控制单元；每断一个就清码重读一次，看故障码会不会再冒出来。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1.  
+- **has_step**: 第7步：当断开车门多路控制单元插接器时，故障码不再出现，初步判断为车门多路控制单元故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1.  
+- **has_step**: 第8步：把车门多路控制单元断开，给它做输入测试，结果其电源与搭铁都正常；至此可判定故障原因是车门多路控制单元内部出了问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1.  
+- **has_step**: 第9步：为进一步确认，按图3-69测量车门多路控制单元33号端子与35号端子（这两个端子就是B-CAN通信线）之间的导通情况，结果二者导通；由此确定故障是车门多路控制单元内部故障，造成B-CAN的两根通信线短路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p127:e1.  
+- **root_cause**: 故障点为车门多路控制单元内部故障：其33号端子与35号端子（B-CAN的两根通信线）之间导通，造成B-CAN两根通信线短路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p127:e1.  
+- **captioned_as**: 书中图3-64的图题为「发动机防盗锁止指示灯不点亮诊断流程」，第十节（一）故障排除方法第2条引用该流程图（上一章c03cases11已登记正文引用指引，图题与图体位于本页）；reader无图像输入，流程图内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p122:e1.  
+- **captioned_as**: 书中图3-65的图题为「发动机防盗锁止钥匙不能起动发动机诊断流程」，第十节（一）故障排除方法第3条引用该流程图（上一章c03cases11已登记正文引用指引，图题与图体位于本页）；reader无图像输入，流程图内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p122:e2.  
+- **captioned_as**: 书中图3-66的图题为「HIM指示灯」，K线与ACC线短路案例第2步描述HIM指示灯显示状态时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e2.  
+- **captioned_as**: 书中图3-67的图题为「F-CAN系统」，HDS无法进入案例第1步讲解CP3车型HDS与PCM间F-CAN、与其余单元间K线的通信关系时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p125:e2.  
+- **captioned_as**: 书中图3-68的图题为「B-CAN系统」，B-CAN短路案例第5步标注可能故障位置时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p127:e2.  
+- **captioned_as**: 书中图3-69的图题为「测量车门多路控制单元端子」，B-CAN短路案例第9步测量33号与35号端子导通性时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p127:e3.  
 - **lists_dtc**: 表 1-2 中故障码 P0301 对应的检测项目是「检测到1号气缸缺火」，MIL 状态为点亮。  
   Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
 - **lists_dtc**: 表 1-2 中故障码 P0302 对应的检测项目是「检测到2号气缸缺火」，MIL 状态为点亮。  

@@ -1,0 +1,707 @@
+{
+ "book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+ "chapter_id": "c03q18up",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1901",
+   "label": "第三篇问 18：哈飞微型车凸轮轴传感器故障检测",
+   "kind": "Question",
+   "applicability": "哈飞微型车"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1902",
+   "label": "故障码 15/P0340（CMP 无信号）",
+   "kind": "FaultCode",
+   "applicability": "哈飞微型车"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1903",
+   "label": "第三篇问 19：哈飞微型车燃油系统故障检测",
+   "kind": "Question",
+   "applicability": "哈飞微型车"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1904",
+   "label": "燃油供给系统（哈飞）",
+   "kind": "System",
+   "applicability": "哈飞微型车"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1905",
+   "label": "燃油压力检测与故障排除一",
+   "kind": "Method",
+   "applicability": "哈飞微型车"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1906",
+   "label": "燃油压力检测与故障排除二",
+   "kind": "Method",
+   "applicability": "哈飞微型车"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1907",
+   "label": "燃油压力检测与故障排除三",
+   "kind": "Method",
+   "applicability": "哈飞微型车"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1908",
+   "label": "燃油泵的检测",
+   "kind": "Method",
+   "applicability": "哈飞微型车"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1909",
+   "label": "第三篇问 20：哈飞微型车感载比例阀的调整检查",
+   "kind": "Question",
+   "applicability": "哈飞微型车"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1910",
+   "label": "感载比例阀 LSPV",
+   "kind": "Component",
+   "applicability": "哈飞微型车"
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q18up:0001",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1901",
+   "predicate": "has_answer",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1902",
+   "value": null,
+   "statement": "问 18 检测凸轮轴位置传感器：故障码 15/P00340 的含义是从曲轴位置传感器收到 30 个脉冲时，凸轮轴位置传感器没有信号——该码原文两处分别印作「P00340」和「P0340」，疑其中一处多印了 0，均照录。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p122:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 哈飞微型车"
+   ],
+   "counterexamples": "",
+   "unknowns": "同问内故障码先后印作 P00340 与 P0340，按原文分别照录未裁决"
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q18up:0002",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1902",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 3-14 凸轮轴位置传感器电路图，图注：1 CMP 信号转子、2 CMP 传感器、3 插接器、4 来自主继电器的电源、5 ECM 插接器 A、6 ECM 插接器 B、7 ECM（图面未目检）。",
+   "statement": "图 3-14 凸轮轴位置传感器电路图，图注：1 CMP 信号转子、2 CMP 传感器、3 插接器、4 来自主继电器的电源、5 ECM 插接器 A、6 ECM 插接器 B、7 ECM（图面未目检）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p122:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 哈飞微型车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q18up:0003",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1902",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "c-a 之间 10～14V",
+   "statement": "车上检测 ①②③：关闭点火开关拆下 CMP 传感器插接器；接通点火开关、发动机不运转；测插接器端子 c 与 a 之间的电压，应在 10～14V（检查 B/R 或 B 线断路/短路、ECM 插接器端子接触不良）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p122:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 哈飞微型车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q18up:0004",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1902",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "b-搭铁 4～5V",
+   "statement": "车上检测 ④：测端子 b 与搭铁之间的电压，应在 4～5V——异常时查 Br/R 线断路或短路、ECM 插接器端子接触不良；接触良好则更换 ECM 并重新检查。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p123:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 哈飞微型车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q18up:0005",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1902",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "离车检查：断开点火开关拆下 CMP 传感器，转动曲轴目测信号转子有无损坏。",
+   "statement": "离车检查：断开点火开关拆下 CMP 传感器，转动曲轴目测信号转子有无损坏。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p123:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 哈飞微型车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q18up:0006",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1902",
+   "predicate": "has_fix",
+   "object_id": null,
+   "value": "运转 5s 验证",
+   "statement": "排除验证：更换新的 CMP 传感器；起动发动机运转 5s；停机检查故障码是否仍显示 15/P0340。检查修理完成后清除故障码——起动运转 5s 或更长时间后停机，复查故障码确认故障已排除。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p123:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 哈飞微型车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q18up:0007",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1903",
+   "predicate": "has_definition",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1904",
+   "value": "调节器 290kPa；蓄电池 >11V",
+   "statement": "燃油供给系统（图 3-15）里，燃油压力调节器给喷油器提供 290kPa 的燃油压力，此压力高于进气歧管处的压力或大气压力；在排除燃油压力故障之前，须先确认蓄电池电压高于 11V——电压偏低时，即使燃油泵与输油管都正常，燃油压力也会低于规定值。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p123:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 哈飞微型车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q18up:0008",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1904",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 3-15 为燃油供给系统组成（图面未目检）。",
+   "statement": "图 3-15 为燃油供给系统组成（图面未目检）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p124:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 哈飞微型车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q18up:0009",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1903",
+   "predicate": "has_part",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1905",
+   "value": null,
+   "statement": "（1）检测一（静态油压）：先拔下油泵熔丝、起动发动机烧掉管内残余燃油，以降低进油管压力，从输送管断开进油软管；按图 3-15 把燃油压力表接到进油管上。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p123:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 哈飞微型车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q18up:0010",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1905",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "270～310kPa；保持 ≥200kPa（1min）",
+   "statement": "接通点火开关（发动机不转）3s 后关闭，重复 3～4 次，观察油压应在 270～310kPa（蓄电池电压 11V 以上）；油泵停止后观察压力表 1min，压力应保持 200kPa 或以上——低于 200kPa 应检查喷油器、燃油压力调节器或燃油泵的燃油泄漏。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p124:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 哈飞微型车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q18up:0011",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1903",
+   "predicate": "has_part",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1906",
+   "value": "210～260kPa",
+   "statement": "（2）检测二（怠速油压）：起动发动机到正常工作温度后怠速运转，观察油压是否在 210～260kPa。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p124:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 哈飞微型车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q18up:0012",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1906",
+   "predicate": "has_rule",
+   "object_id": null,
+   "value": "卡回油管 441～637kPa",
+   "statement": "怠速油压不符时，可能为进气歧管到燃油压力调节器的真空管故障、真空开关阀故障或燃油压力调节器故障；再让油泵工作、卡住燃油回油软管查油压——应在 441～637kPa，否则油泵有故障。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p124:e3",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p125:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 哈飞微型车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q18up:0013",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1903",
+   "predicate": "has_part",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1907",
+   "value": "270～310kPa",
+   "statement": "（3）检测三（调节器 isolated）：把回油软管从燃油压力调节器上断开，接新软管；接通点火开关（发动机不运转），观察油压是否在 270～310kPa。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p125:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 哈飞微型车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q18up:0014",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1907",
+   "predicate": "has_rule",
+   "object_id": null,
+   "value": "不符时的七个可能故障点：①燃油压力调节器有故障；②燃油过滤器阻塞；③缺油；④燃油进油软管或管道受阻；⑤燃油泵有故障；⑥油箱上软管连接处漏油；⑦燃油泵电路有故障。",
+   "statement": "不符时的七个可能故障点：①燃油压力调节器有故障；②燃油过滤器阻塞；③缺油；④燃油进油软管或管道受阻；⑤燃油泵有故障；⑥油箱上软管连接处漏油；⑦燃油泵电路有故障。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p125:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 哈飞微型车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q18up:0015",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1903",
+   "predicate": "has_note",
+   "object_id": null,
+   "value": "安全注意：检查完燃油压力拆表时，先把燃油容器放到三通接头处，用抹布裹住接头慢慢松开连接螺母逐渐泄压；装回进油软管并夹紧；接通点火开关让油泵运行 3s 后停止，重复 3～4 次后检查有无泄漏。",
+   "statement": "安全注意：检查完燃油压力拆表时，先把燃油容器放到三通接头处，用抹布裹住接头慢慢松开连接螺母逐渐泄压；装回进油软管并夹紧；接通点火开关让油泵运行 3s 后停止，重复 3～4 次后检查有无泄漏。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p125:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 哈飞微型车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q18up:0016",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1903",
+   "predicate": "has_part",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1908",
+   "value": null,
+   "statement": "（4）燃油泵的检测：1) 打开燃油注油口盖、接通点火开关（发动机不运转），在注油口处听燃油泵工作声音（检查完关好盖）；2) 关闭再打开点火开关，接通 2s 后用手在回油软管处感觉应有燃油压力（图 3-16）——无压力则做燃油压力检查，听不到工作声则查燃油泵电路。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p125:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 哈飞微型车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q18up:0017",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1903",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 3-16 为燃油泵的检测（图面未目检）。",
+   "statement": "图 3-16 为燃油泵的检测（图面未目检）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p126:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 哈飞微型车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q18up:0018",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1909",
+   "predicate": "has_definition",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1910",
+   "value": null,
+   "statement": "原理：质心高度与轴距比值较小的汽车制动时前后轮载荷转移较小，只用限压阀会使后轮制动力远小于后轮附着力、附着力利用率太低；因此需采用比例阀或特性随轴载质量变化的感载比例阀，使前后轮附着力得到充分利用，提高制动效果。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p126:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 哈飞微型车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q18up:0019",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1910",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "L = 243mm",
+   "statement": "检查调整：1) 把汽车置于平地；2) 用手向上推 LSPV 杆到停止，拉出螺旋弹簧并测量其长度（图 3-17）；3) 弹簧长度 L 应符合规定（L=243mm）；测量时不得踩制动踏板。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p126:e2",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p126:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 哈飞微型车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q18up:0020",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1910",
+   "predicate": "has_fix",
+   "object_id": null,
+   "value": "螺栓 4 拧紧 20N·m",
+   "statement": "弹簧长度不符时通过改变调整螺栓 4 的位置调到规定尺寸，再按规定力矩拧紧螺栓 4——拧紧力矩 20N·m。同时检查确保 LSPV 座和制动管接头不漏液，有泄漏应更换损坏元件。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p127:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 哈飞微型车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q18up:0021",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1910",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 3-17 感载比例阀的检查与调整，图注：1 LSPV 杆、2 螺母、3 弹簧、4 调整螺栓、L 弹簧长度（图面未目检）。",
+   "statement": "图 3-17 感载比例阀的检查与调整，图注：1 LSPV 杆、2 螺母、3 弹簧、4 调整螺栓、L 弹簧长度（图面未目检）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p127:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 哈飞微型车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0664",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1901",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1902",
+   "predicate": "has_answer",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q18up:0001"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0665",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1903",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1904",
+   "predicate": "has_definition",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q18up:0007"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0666",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1903",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1905",
+   "predicate": "has_part",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q18up:0009"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0667",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1903",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1906",
+   "predicate": "has_part",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q18up:0011"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0668",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1903",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1907",
+   "predicate": "has_part",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q18up:0013"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0669",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1903",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1908",
+   "predicate": "has_part",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q18up:0016"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0670",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1909",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1910",
+   "predicate": "has_definition",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q18up:0018"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p122:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 122,
+   "printed_page_label": "112",
+   "section_id": "c03q18up",
+   "asset_id": "",
+   "locator": "MD page:122 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 18 故障码定义（P00340/P0340 两处印法）与车上检测 ①②③（c-a 10～14V）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p122:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 122,
+   "printed_page_label": "112",
+   "section_id": "c03q18up",
+   "asset_id": "",
+   "locator": "MD page:122 (text layer; page image not opened) 图3-14（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图3-14 凸轮轴位置传感器电路图（图注 1-7）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p123:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 123,
+   "printed_page_label": "113",
+   "section_id": "c03q18up",
+   "asset_id": "",
+   "locator": "MD page:123 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：检测 ④（b-搭铁 4～5V）、离车检查信号转子、排除验证 5s 与清码提示",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p123:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 123,
+   "printed_page_label": "113",
+   "section_id": "c03q18up",
+   "asset_id": "",
+   "locator": "MD page:123 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 19 燃油系统定义（290kPa、蓄电池 >11V）与检测一 1)-2)（跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p124:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 124,
+   "printed_page_label": "114",
+   "section_id": "c03q18up",
+   "asset_id": "",
+   "locator": "MD page:124 (text layer; page image not opened) 图3-15（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图3-15 燃油供给系统组成",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p124:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 124,
+   "printed_page_label": "114",
+   "section_id": "c03q18up",
+   "asset_id": "",
+   "locator": "MD page:124 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：检测一（270～310kPa、保持 ≥200kPa）与检测二（怠速 210～260kPa、卡回油管 441～637kPa，跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p124:e3",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 124,
+   "printed_page_label": "114",
+   "section_id": "c03q18up",
+   "asset_id": "",
+   "locator": "MD page:124 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：检测二怠速油压与卡回油管段",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p125:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 125,
+   "printed_page_label": "115",
+   "section_id": "c03q18up",
+   "asset_id": "",
+   "locator": "MD page:125 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：卡回油管 441～637kPa 收尾",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p125:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 125,
+   "printed_page_label": "115",
+   "section_id": "c03q18up",
+   "asset_id": "",
+   "locator": "MD page:125 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：检测三（270～310kPa、七个可能故障点）与泄压安全注意、燃油泵检测 1)-2)（跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p125:e3",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 125,
+   "printed_page_label": "115",
+   "section_id": "c03q18up",
+   "asset_id": "",
+   "locator": "MD page:125 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：燃油泵检测开头（跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p126:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 126,
+   "printed_page_label": "116",
+   "section_id": "c03q18up",
+   "asset_id": "",
+   "locator": "MD page:126 (text layer; page image not opened) 图3-16（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图3-16 燃油泵的检测（图题及说明句在本页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p126:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 126,
+   "printed_page_label": "116",
+   "section_id": "c03q18up",
+   "asset_id": "",
+   "locator": "MD page:126 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 20 感载比例阀原理与检查 1)-3)（L=243mm）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p126:e3",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 126,
+   "printed_page_label": "116",
+   "section_id": "c03q18up",
+   "asset_id": "",
+   "locator": "MD page:126 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：弹簧长度测量句（不踩制动踏板注意）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p127:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 127,
+   "printed_page_label": "117",
+   "section_id": "c03q18up",
+   "asset_id": "",
+   "locator": "MD page:127 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：调整螺栓 4 与拧紧力矩 20N·m、漏液检查",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p127:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 127,
+   "printed_page_label": "117",
+   "section_id": "c03q18up",
+   "asset_id": "",
+   "locator": "MD page:127 (text layer; page image not opened) 图3-17（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图3-17 感载比例阀的检查与调整（图注 1-4、L）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  }
+ ],
+ "open_questions": [
+  "本章六页均只读 MD 文字层、未开页图：图3-14~3-17 只按图题/图注登记，图中细节未抽取",
+  "故障码两处分别印作「15 / P00340」与「15 / P0340」，疑其一多印 0，按原文分别照录未裁决"
+ ]
+}

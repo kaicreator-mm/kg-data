@@ -35,7 +35,7 @@
     {
       "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_",
       "@type": "auto:KnowledgeGraph",
-      "canonicalJson": "{\"book_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_\",\"coverage_summary\":{\"assets_processed\":141,\"assets_total\":210,\"pages_blocked\":181,\"pages_processed\":118,\"pages_total\":299,\"sections_closed\":19,\"sections_total\":19},\"generation_receipt\":{\"chapters\":[\"c01\",\"c01t1\",\"c01c3c4\",\"c04dtc\",\"c02cases00\",\"c02cases01\",\"c02cases02\",\"c02cases03\",\"c03cases01\",\"c03cases02\",\"c03cases03\",\"c03cases04\",\"c03cases05\",\"c03cases06\",\"c03cases07\",\"c03cases08\",\"c03cases09\",\"c03cases10\",\"c03cases11\"],\"extractors\":[\"glm-flash-free\",\"kimi-executor\",\"kimi-for-coding\",\"main-session (GLM-5.4)\",\"main-session (evidence reconstruction; claims by kimi-executor)\",\"main-session (k3.1-pro-highspeed)\"],\"generated_utc\":\"2026-12-03T20:01:32+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"9d5b28c5743157c7c0876668a27eb77df77919a9d6bc7720ae64f27b0c5de3fa\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":17,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":13,\"id\":\"c01\",\"label\":\"第一章 新款本田车系概述与发动机故障诊断基础（printed 1-9）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":4},{\"end_pdf_page\":25,\"id\":\"c01t1\",\"label\":\"第一章（续）表1-1 发动机常见故障诊断表（pdf 14-23 上半）+ 五、典型元件故障（pdf 23 下半-25）+ 第三节开头 HDS/HIM 诊断功能（pdf 25）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":14},{\"end_pdf_page\":31,\"id\":\"c01c3c4\",\"label\":\"第一章 第三节 三、HDS 的操作过程（图1-15~1-24）+ 四、HDS 的读取故障与清除指令的运用（图1-25、1-26；三种清除指令与各项操作步骤）+ 第四节 本田故障码表：表 1-2 首页 22 行（续表在 pdf 32 起）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":26},{\"end_pdf_page\":34,\"id\":\"c04dtc\",\"label\":\"第一章 第四节 本田故障码表：表 1-2 续表 pdf 32-34（P0301-U0300，共 72 行）及注意①②；表格在 pdf 34 结束，pdf 35 起为第二章\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":32},{\"end_pdf_page\":37,\"id\":\"c02cases00\",\"label\":\"第二章 新款飞度车系维修案例 第一节 案例 1-4（火花塞发抖、熄火无法起动、怠速抖动、曲轴位置传感器端部磨损；案例 4 末段由 c02cases01 补齐）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":35},{\"end_pdf_page\":43,\"id\":\"c02cases01\",\"label\":\"第二章 新款飞度车系维修案例：上一案例末段 + 案例 5-14（燃油/点火/怠速/蓄电池等）+ 二、发动机机械系统维修实例 1 气门摇臂弹簧异响（未完）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":38},{\"end_pdf_page\":49,\"id\":\"c02cases02\",\"label\":\"第二章（续）机械系统案例 1 复装与试车、案例 2 润滑油进水、变速器案例一至五（冷车前进档、异响、起步离合器磨损、自动熄火、加速冲击）+ 第三节 制动系统表 2-4（可能续于 pdf 50）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":44},{\"end_pdf_page\":55,\"id\":\"c02cases03\",\"label\":\"第二章（续）表 2-4 收尾（制动拖滞、行车制动不良、制动失效、制动发咬、ABS 灯亮）+ 二、故障实例 1-4（ABS 灯常亮、紧急制动发抖、轮缸卡滞、制动钳损坏）+ 第四节 空调系统：表 2-5（出风口温度、压力异常、泄漏）与维修实例 1-3（制冷不良、制冷剂不足、压力开关电路）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":50},{\"end_pdf_page\":61,\"id\":\"c03cases01\",\"label\":\"第三章 新款雅阁车系维修案例 第一节 发动机电气系统故障诊断实例：蓄电池（亏电、电缆接触不良）、起动机（内部故障、异响）、发电机（充电指示灯、电压调节器）、其他电气故障（P0351、P0563）+ 第二节 起动困难分类与故障实例 1-3（燃油泵调压阀、搭铁不良、喷油器过脏，末例截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":56},{\"end_pdf_page\":67,\"id\":\"c03cases02\",\"label\":\"第三章（续）案例 11 喷油器过脏收尾、后续电气/燃油系统案例与 MAP 传感器案例、实例 1 发动机不能起动（碰撞后，脉冲板裂痕，P0335/P0365）+ 实例 2 不着车（1 缸失火，喷油器导线搭铁短路，步骤 8 截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":62},{\"end_pdf_page\":73,\"id\":\"c03cases03\",\"label\":\"第三章（续）实例 2 不着车收尾（喷油器导线搭铁短路、ECM/PCM 更换匹配）+ 第三节 怠速不良：案例 1-5（EGR 卡滞、火花塞间隙、IAC 插接器锈蚀、HO2S 加热器与插头松动）+ 第四节 发动机容易熄火案例 1（前 3 步截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":68},{\"end_pdf_page\":79,\"id\":\"c03cases04\",\"label\":\"第三章（续）发动机容易熄火案例 1 收尾（节气门体更换匹配）+ 案例 2-7（逐渐熄火、电控真空开关、G101 搭铁、A/F 传感器、EGR 卡滞、P2A00）+ 第五节 MAF/IAT 案例 1（前 2 步截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":74},{\"end_pdf_page\":85,\"id\":\"c03cases05\",\"label\":\"第三章 第五节（续）MAF/IAT 案例 1 收尾 + 案例 2-7（动力不足、CKP/发电机干扰、燃油滤清器、地板垫过厚、三元催化堵塞、TP 传感器）+ 第六节 燃油喷射系统故障的诊断与实例（混合气过稀/过浓，案例 8 热车转速受限截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":80},{\"end_pdf_page\":91,\"id\":\"c03cases06\",\"label\":\"第三章 第六节（续）案例 8 收尾（油底壳凹陷变形、VTEC 影响）+ 踏板重 + 七、冷却液温度过高（开锅、气缸垫、温度过高、冷却液温度高）+ 八、发动机其他故障（抖动、转速不稳定、冷车异响、P2238、附件异响）+ 6. 发动机支脚损坏故障（仅标题截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":86},{\"end_pdf_page\":97,\"id\":\"c03cases07\",\"label\":\"第三章（续）发动机支脚案例收尾 + 自动变速器油位/1档离合器辅助轴进油口/弹簧A凸缘C密封圈E 案例 + 表3-2 症状原因配对 + 实例6（2007款雅阁2.4L K24A4 行驶中偶尔抖动，pdf 97 末截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":92},{\"end_pdf_page\":103,\"id\":\"c03cases08\",\"label\":\"第三章（续）实例6 收尾（锁止离合器打滑、换档电磁阀E）+ 实例7（2008款2.4L 换档迟钝难进5档、排气管异物堵塞）+ 实例8（2007款2.4L 1升2冲击、2轴端盖沟槽泄油）+ 实例9（2009款2.0L 热车无倒档、CPCA 插头水迹）+ 实例10（2009款2.4L 制动停车熄火、ETR 突升 251%）+ 第四节开头与表3-3 常规制动系统故障 6 行（词坐标重建）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":98},{\"end_pdf_page\":109,\"id\":\"c03cases09\",\"label\":\"第三章第四节（二）常规制动案例 1-3（制动踏板僵硬 2008雅阁3.5L、驻车制动调整、制动助力器）+ 二、ABS/VSA 案例 4-6（DTC-54/71/83）+ 第五节 暖风空调：基本系统案例 7-9（不制冷 12 步、2A 熔丝、120/1350kPa）+ 控制系统案例 10-13 开头（U0155/U1202/U1203、异常放电 2.82A→0.09A、冷凝器风扇电路截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":104},{\"end_pdf_page\":115,\"id\":\"c03cases10\",\"label\":\"第三章第五节收尾（冷凝器风扇电路步骤4-8、高速电路 E7 导线 12.5V/30号熔丝）+ 第六节 音响/喇叭/面板/SRS：表3-4 六行（词坐标重建）、音响自动退片（密码1342）、电源开关 0.5V/G401、喇叭无声（白色导线）、面板指示灯（J35Z2 24针/32针）、SRS 注意事项与左前碰撞传感器 DTC 41-11 开头\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":110},{\"end_pdf_page\":121,\"id\":\"c03cases11\",\"label\":\"第三章第六节（续）左前碰撞传感器案例步骤7 与小结收尾 + SRS/安全带/安全报警/遥控防盗/通信总线 U1280/MICU/门锁/电动车窗 B1126 等 12 个案例（DTC 42-29/51-20/44-1x/U1280/B1126 建 FaultCode 实体；图3-58~3-63）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":116}],\"source\":{\"drive_file_id\":\"1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_\",\"edition\":\"第2版\",\"isbn\":null,\"pdf_page_count\":299,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"9d5b28c5743157c7c0876668a27eb77df77919a9d6bc7720ae64f27b0c5de3fa\",\"title\":\"新款本田车系维修案例精选（第2版）\"}}",
+      "canonicalJson": "{\"book_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_\",\"coverage_summary\":{\"assets_processed\":146,\"assets_total\":221,\"pages_blocked\":175,\"pages_processed\":124,\"pages_total\":299,\"sections_closed\":20,\"sections_total\":20},\"generation_receipt\":{\"chapters\":[\"c01\",\"c01t1\",\"c01c3c4\",\"c04dtc\",\"c02cases00\",\"c02cases01\",\"c02cases02\",\"c02cases03\",\"c03cases01\",\"c03cases02\",\"c03cases03\",\"c03cases04\",\"c03cases05\",\"c03cases06\",\"c03cases07\",\"c03cases08\",\"c03cases09\",\"c03cases10\",\"c03cases11\",\"c03cases12\"],\"extractors\":[\"glm-flash-free\",\"kimi-executor\",\"kimi-for-coding\",\"main-session (GLM-5.4)\",\"main-session (evidence reconstruction; claims by kimi-executor)\",\"main-session (k3.1-pro-highspeed)\"],\"generated_utc\":\"2026-12-03T20:14:14+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"9d5b28c5743157c7c0876668a27eb77df77919a9d6bc7720ae64f27b0c5de3fa\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":18,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":13,\"id\":\"c01\",\"label\":\"第一章 新款本田车系概述与发动机故障诊断基础（printed 1-9）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":4},{\"end_pdf_page\":25,\"id\":\"c01t1\",\"label\":\"第一章（续）表1-1 发动机常见故障诊断表（pdf 14-23 上半）+ 五、典型元件故障（pdf 23 下半-25）+ 第三节开头 HDS/HIM 诊断功能（pdf 25）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":14},{\"end_pdf_page\":31,\"id\":\"c01c3c4\",\"label\":\"第一章 第三节 三、HDS 的操作过程（图1-15~1-24）+ 四、HDS 的读取故障与清除指令的运用（图1-25、1-26；三种清除指令与各项操作步骤）+ 第四节 本田故障码表：表 1-2 首页 22 行（续表在 pdf 32 起）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":26},{\"end_pdf_page\":34,\"id\":\"c04dtc\",\"label\":\"第一章 第四节 本田故障码表：表 1-2 续表 pdf 32-34（P0301-U0300，共 72 行）及注意①②；表格在 pdf 34 结束，pdf 35 起为第二章\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":32},{\"end_pdf_page\":37,\"id\":\"c02cases00\",\"label\":\"第二章 新款飞度车系维修案例 第一节 案例 1-4（火花塞发抖、熄火无法起动、怠速抖动、曲轴位置传感器端部磨损；案例 4 末段由 c02cases01 补齐）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":35},{\"end_pdf_page\":43,\"id\":\"c02cases01\",\"label\":\"第二章 新款飞度车系维修案例：上一案例末段 + 案例 5-14（燃油/点火/怠速/蓄电池等）+ 二、发动机机械系统维修实例 1 气门摇臂弹簧异响（未完）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":38},{\"end_pdf_page\":49,\"id\":\"c02cases02\",\"label\":\"第二章（续）机械系统案例 1 复装与试车、案例 2 润滑油进水、变速器案例一至五（冷车前进档、异响、起步离合器磨损、自动熄火、加速冲击）+ 第三节 制动系统表 2-4（可能续于 pdf 50）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":44},{\"end_pdf_page\":55,\"id\":\"c02cases03\",\"label\":\"第二章（续）表 2-4 收尾（制动拖滞、行车制动不良、制动失效、制动发咬、ABS 灯亮）+ 二、故障实例 1-4（ABS 灯常亮、紧急制动发抖、轮缸卡滞、制动钳损坏）+ 第四节 空调系统：表 2-5（出风口温度、压力异常、泄漏）与维修实例 1-3（制冷不良、制冷剂不足、压力开关电路）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":50},{\"end_pdf_page\":61,\"id\":\"c03cases01\",\"label\":\"第三章 新款雅阁车系维修案例 第一节 发动机电气系统故障诊断实例：蓄电池（亏电、电缆接触不良）、起动机（内部故障、异响）、发电机（充电指示灯、电压调节器）、其他电气故障（P0351、P0563）+ 第二节 起动困难分类与故障实例 1-3（燃油泵调压阀、搭铁不良、喷油器过脏，末例截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":56},{\"end_pdf_page\":67,\"id\":\"c03cases02\",\"label\":\"第三章（续）案例 11 喷油器过脏收尾、后续电气/燃油系统案例与 MAP 传感器案例、实例 1 发动机不能起动（碰撞后，脉冲板裂痕，P0335/P0365）+ 实例 2 不着车（1 缸失火，喷油器导线搭铁短路，步骤 8 截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":62},{\"end_pdf_page\":73,\"id\":\"c03cases03\",\"label\":\"第三章（续）实例 2 不着车收尾（喷油器导线搭铁短路、ECM/PCM 更换匹配）+ 第三节 怠速不良：案例 1-5（EGR 卡滞、火花塞间隙、IAC 插接器锈蚀、HO2S 加热器与插头松动）+ 第四节 发动机容易熄火案例 1（前 3 步截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":68},{\"end_pdf_page\":79,\"id\":\"c03cases04\",\"label\":\"第三章（续）发动机容易熄火案例 1 收尾（节气门体更换匹配）+ 案例 2-7（逐渐熄火、电控真空开关、G101 搭铁、A/F 传感器、EGR 卡滞、P2A00）+ 第五节 MAF/IAT 案例 1（前 2 步截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":74},{\"end_pdf_page\":85,\"id\":\"c03cases05\",\"label\":\"第三章 第五节（续）MAF/IAT 案例 1 收尾 + 案例 2-7（动力不足、CKP/发电机干扰、燃油滤清器、地板垫过厚、三元催化堵塞、TP 传感器）+ 第六节 燃油喷射系统故障的诊断与实例（混合气过稀/过浓，案例 8 热车转速受限截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":80},{\"end_pdf_page\":91,\"id\":\"c03cases06\",\"label\":\"第三章 第六节（续）案例 8 收尾（油底壳凹陷变形、VTEC 影响）+ 踏板重 + 七、冷却液温度过高（开锅、气缸垫、温度过高、冷却液温度高）+ 八、发动机其他故障（抖动、转速不稳定、冷车异响、P2238、附件异响）+ 6. 发动机支脚损坏故障（仅标题截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":86},{\"end_pdf_page\":97,\"id\":\"c03cases07\",\"label\":\"第三章（续）发动机支脚案例收尾 + 自动变速器油位/1档离合器辅助轴进油口/弹簧A凸缘C密封圈E 案例 + 表3-2 症状原因配对 + 实例6（2007款雅阁2.4L K24A4 行驶中偶尔抖动，pdf 97 末截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":92},{\"end_pdf_page\":103,\"id\":\"c03cases08\",\"label\":\"第三章（续）实例6 收尾（锁止离合器打滑、换档电磁阀E）+ 实例7（2008款2.4L 换档迟钝难进5档、排气管异物堵塞）+ 实例8（2007款2.4L 1升2冲击、2轴端盖沟槽泄油）+ 实例9（2009款2.0L 热车无倒档、CPCA 插头水迹）+ 实例10（2009款2.4L 制动停车熄火、ETR 突升 251%）+ 第四节开头与表3-3 常规制动系统故障 6 行（词坐标重建）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":98},{\"end_pdf_page\":109,\"id\":\"c03cases09\",\"label\":\"第三章第四节（二）常规制动案例 1-3（制动踏板僵硬 2008雅阁3.5L、驻车制动调整、制动助力器）+ 二、ABS/VSA 案例 4-6（DTC-54/71/83）+ 第五节 暖风空调：基本系统案例 7-9（不制冷 12 步、2A 熔丝、120/1350kPa）+ 控制系统案例 10-13 开头（U0155/U1202/U1203、异常放电 2.82A→0.09A、冷凝器风扇电路截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":104},{\"end_pdf_page\":115,\"id\":\"c03cases10\",\"label\":\"第三章第五节收尾（冷凝器风扇电路步骤4-8、高速电路 E7 导线 12.5V/30号熔丝）+ 第六节 音响/喇叭/面板/SRS：表3-4 六行（词坐标重建）、音响自动退片（密码1342）、电源开关 0.5V/G401、喇叭无声（白色导线）、面板指示灯（J35Z2 24针/32针）、SRS 注意事项与左前碰撞传感器 DTC 41-11 开头\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":110},{\"end_pdf_page\":121,\"id\":\"c03cases11\",\"label\":\"第三章第六节（续）左前碰撞传感器案例步骤7 与小结收尾 + SRS/安全带/安全报警/遥控防盗/通信总线 U1280/MICU/门锁/电动车窗 B1126 等 12 个案例（DTC 42-29/51-20/44-1x/U1280/B1126 建 FaultCode 实体；图3-58~3-63）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":116},{\"end_pdf_page\":127,\"id\":\"c03cases12\",\"label\":\"第三章（续）图3-64/3-65 防盗锁止诊断流程与后续案例（按写集实际内容为准）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":122}],\"source\":{\"drive_file_id\":\"1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_\",\"edition\":\"第2版\",\"isbn\":null,\"pdf_page_count\":299,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"9d5b28c5743157c7c0876668a27eb77df77919a9d6bc7720ae64f27b0c5de3fa\",\"title\":\"新款本田车系维修案例精选（第2版）\"}}",
       "ontologyVersion": "automotive-books-kg-ontology-1.0",
       "reviewStatus": "GENERATED_REVIEW_PENDING",
       "schemaVersion": "1.0.0"
@@ -6811,6 +6811,96 @@
       "label": "变矩器及变速器内部不正常"
     },
     {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2001",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "2008年款广州本田雅阁2.0L",
+      "canonicalJson": "{\"applicability\":\"2008年款广州本田雅阁2.0L\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2001\",\"kind\":\"Document\",\"label\":\"案例：行李箱灯故障（2008年款广州本田雅阁2.0L）\"}",
+      "domain": "",
+      "kind": "Document",
+      "label": "案例：行李箱灯故障（2008年款广州本田雅阁2.0L）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2002",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "2008年款广州本田雅阁2.0L",
+      "canonicalJson": "{\"applicability\":\"2008年款广州本田雅阁2.0L\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2002\",\"kind\":\"Document\",\"label\":\"案例：K线与ACC线短路导致仪表所有故障灯亮（2008年款广州本田雅阁2.0L）\"}",
+      "domain": "",
+      "kind": "Document",
+      "label": "案例：K线与ACC线短路导致仪表所有故障灯亮（2008年款广州本田雅阁2.0L）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2003",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "2008年款广州本田雅阁3.5L",
+      "canonicalJson": "{\"applicability\":\"2008年款广州本田雅阁3.5L\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2003\",\"kind\":\"Document\",\"label\":\"案例：HDS无法进入车辆检测系统（2008年款广州本田雅阁3.5L）\"}",
+      "domain": "",
+      "kind": "Document",
+      "label": "案例：HDS无法进入车辆检测系统（2008年款广州本田雅阁3.5L）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2004",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "2008年款广州本田雅阁3.5L",
+      "canonicalJson": "{\"applicability\":\"2008年款广州本田雅阁3.5L\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2004\",\"kind\":\"Document\",\"label\":\"案例：B-CAN通信线路短路造成近光灯、小灯常亮（2008年款广州本田雅阁3.5L）\"}",
+      "domain": "",
+      "kind": "Document",
+      "label": "案例：B-CAN通信线路短路造成近光灯、小灯常亮（2008年款广州本田雅阁3.5L）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2005",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2005\",\"kind\":\"Method\",\"label\":\"发动机防盗锁止钥匙注册（不带本田智能钥匙系统）\"}",
+      "domain": "",
+      "kind": "Method",
+      "label": "发动机防盗锁止钥匙注册（不带本田智能钥匙系统）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2006",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2006\",\"kind\":\"Method\",\"label\":\"更换所有的钥匙（防盗锁止钥匙注册）\"}",
+      "domain": "",
+      "kind": "Method",
+      "label": "更换所有的钥匙（防盗锁止钥匙注册）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2007",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2007\",\"kind\":\"Method\",\"label\":\"所有钥匙丢失（防盗锁止钥匙注册）\"}",
+      "domain": "",
+      "kind": "Method",
+      "label": "所有钥匙丢失（防盗锁止钥匙注册）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2008",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2008\",\"kind\":\"Method\",\"label\":\"发动机防盗锁止无钥匙控制单元注册\"}",
+      "domain": "",
+      "kind": "Method",
+      "label": "发动机防盗锁止无钥匙控制单元注册"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2009",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2009\",\"kind\":\"Component\",\"label\":\"行李箱灯灯座\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "行李箱灯灯座"
+    },
+    {
       "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k201",
       "@type": "auto:Entity",
       "aliases": [],
@@ -6821,6 +6911,106 @@
       "label": "发动机爆燃"
     },
     {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2010",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2010\",\"kind\":\"Connector\",\"label\":\"CD主机加装转换插头\"}",
+      "domain": "",
+      "kind": "Connector",
+      "label": "CD主机加装转换插头"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2011",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2011\",\"kind\":\"GroundPoint\",\"label\":\"ABS主搭铁\"}",
+      "domain": "",
+      "kind": "GroundPoint",
+      "label": "ABS主搭铁"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2012",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2012\",\"kind\":\"ECU\",\"label\":\"车门多路控制单元\"}",
+      "domain": "",
+      "kind": "ECU",
+      "label": "车门多路控制单元"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2013",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2013\",\"kind\":\"FaultCode\",\"label\":\"DTC U1280（通信总线故障）\"}",
+      "domain": "",
+      "kind": "FaultCode",
+      "label": "DTC U1280（通信总线故障）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2014",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2014\",\"kind\":\"FaultCode\",\"label\":\"ERROR2（仪表自诊断显示）\"}",
+      "domain": "",
+      "kind": "FaultCode",
+      "label": "ERROR2（仪表自诊断显示）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2015",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2015\",\"kind\":\"Signal\",\"label\":\"F-CAN\"}",
+      "domain": "",
+      "kind": "Signal",
+      "label": "F-CAN"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2016",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2016\",\"kind\":\"Wire\",\"label\":\"K线\"}",
+      "domain": "",
+      "kind": "Wire",
+      "label": "K线"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2017",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2017\",\"kind\":\"Wire\",\"label\":\"SCS线\"}",
+      "domain": "",
+      "kind": "Wire",
+      "label": "SCS线"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2018",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2018\",\"kind\":\"Document\",\"label\":\"图3-64 发动机防盗锁止指示灯不点亮诊断流程\"}",
+      "domain": "",
+      "kind": "Document",
+      "label": "图3-64 发动机防盗锁止指示灯不点亮诊断流程"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2019",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2019\",\"kind\":\"Document\",\"label\":\"图3-65 发动机防盗锁止钥匙不能起动发动机诊断流程\"}",
+      "domain": "",
+      "kind": "Document",
+      "label": "图3-65 发动机防盗锁止钥匙不能起动发动机诊断流程"
+    },
+    {
       "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k202",
       "@type": "auto:Entity",
       "aliases": [],
@@ -6829,6 +7019,46 @@
       "domain": "",
       "kind": "FailureMode",
       "label": "燃油调整过稀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2020",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2020\",\"kind\":\"Document\",\"label\":\"图3-66 HIM指示灯\"}",
+      "domain": "",
+      "kind": "Document",
+      "label": "图3-66 HIM指示灯"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2021",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2021\",\"kind\":\"Document\",\"label\":\"图3-67 F-CAN系统\"}",
+      "domain": "",
+      "kind": "Document",
+      "label": "图3-67 F-CAN系统"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2022",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2022\",\"kind\":\"Document\",\"label\":\"图3-68 B-CAN系统\"}",
+      "domain": "",
+      "kind": "Document",
+      "label": "图3-68 B-CAN系统"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2023",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2023\",\"kind\":\"Document\",\"label\":\"图3-69 测量车门多路控制单元端子\"}",
+      "domain": "",
+      "kind": "Document",
+      "label": "图3-69 测量车门多路控制单元端子"
     },
     {
       "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k203",
@@ -55392,6 +55622,1750 @@
       "value": "本田智能钥匙系统指示灯不亮诊断流程"
     },
     {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0001",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"不\",\"带\",\"本\",\"田\",\"智\",\"能\",\"钥\",\"匙\",\"系\",\"统\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0001\",\"object_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2006\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"发动机防盗锁止钥匙注册按三种情形分别给出流程，第一种情形是更换所有的钥匙。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2005\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "不",
+        "带",
+        "本",
+        "田",
+        "智",
+        "能",
+        "钥",
+        "匙",
+        "系",
+        "统",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2006",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "发动机防盗锁止钥匙注册按三种情形分别给出流程，第一种情形是更换所有的钥匙。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2005",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0002",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"不\",\"带\",\"本\",\"田\",\"智\",\"能\",\"钥\",\"匙\",\"系\",\"统\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0002\",\"object_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2007\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"发动机防盗锁止钥匙注册的第二种情形是所有钥匙丢失时的重新注册。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2005\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "不",
+        "带",
+        "本",
+        "田",
+        "智",
+        "能",
+        "钥",
+        "匙",
+        "系",
+        "统",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2007",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "发动机防盗锁止钥匙注册的第二种情形是所有钥匙丢失时的重新注册。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2005",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0003",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"不\",\"带\",\"本\",\"田\",\"智\",\"能\",\"钥\",\"匙\",\"系\",\"统\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0003\",\"object_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2008\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"发动机防盗锁止钥匙注册的第三种情形是发动机防盗锁止无钥匙控制单元本身的注册。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2005\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "不",
+        "带",
+        "本",
+        "田",
+        "智",
+        "能",
+        "钥",
+        "匙",
+        "系",
+        "统",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2008",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "发动机防盗锁止钥匙注册的第三种情形是发动机防盗锁止无钥匙控制单元本身的注册。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2005",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0004",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"不\",\"带\",\"本\",\"田\",\"智\",\"能\",\"钥\",\"匙\",\"系\",\"统\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0004\",\"object_id\":null,\"predicate\":\"has_note\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"书中注意事项：发动机防盗锁止无钥匙控制单元最多可以存储6个发动机防盗锁止钥匙。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2005\",\"unknowns\":\"\",\"value\":\"书中注意事项：发动机防盗锁止无钥匙控制单元最多可以存储6个发动机防盗锁止钥匙。\"}",
+      "conditions": [
+        "不",
+        "带",
+        "本",
+        "田",
+        "智",
+        "能",
+        "钥",
+        "匙",
+        "系",
+        "统",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_note",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "书中注意事项：发动机防盗锁止无钥匙控制单元最多可以存储6个发动机防盗锁止钥匙。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2005",
+      "unknowns": "",
+      "value": "书中注意事项：发动机防盗锁止无钥匙控制单元最多可以存储6个发动机防盗锁止钥匙。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0005",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0005\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第1步：备好至少一把原始钥匙、其余所有待注册的钥匙，以及发动机防盗锁止ECM/PCM代码。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2006\",\"unknowns\":\"\",\"value\":\"第1步：备好至少一把原始钥匙、其余所有待注册的钥匙，以及发动机防盗锁止ECM/PCM代码。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第1步：备好至少一把原始钥匙、其余所有待注册的钥匙，以及发动机防盗锁止ECM/PCM代码。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2006",
+      "unknowns": "",
+      "value": "第1步：备好至少一把原始钥匙、其余所有待注册的钥匙，以及发动机防盗锁止ECM/PCM代码。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0006",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0006\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第2步：把HDS连接到数据传输插头上。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2006\",\"unknowns\":\"\",\"value\":\"第2步：把HDS连接到数据传输插头上。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第2步：把HDS连接到数据传输插头上。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2006",
+      "unknowns": "",
+      "value": "第2步：把HDS连接到数据传输插头上。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0007",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0007\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第3步：把点火开关转到ON（Ⅱ）位置。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2006\",\"unknowns\":\"\",\"value\":\"第3步：把点火开关转到ON（Ⅱ）位置。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第3步：把点火开关转到ON（Ⅱ）位置。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2006",
+      "unknowns": "",
+      "value": "第3步：把点火开关转到ON（Ⅱ）位置。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0008",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0008\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第4步：在HDS的SYSTEM SELECTION（系统选项）菜单里选择进入IMMOBILIZER（发动机防盗锁止）项。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2006\",\"unknowns\":\"\",\"value\":\"第4步：在HDS的SYSTEM SELECTION（系统选项）菜单里选择进入IMMOBILIZER（发动机防盗锁止）项。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第4步：在HDS的SYSTEM SELECTION（系统选项）菜单里选择进入IMMOBILIZER（发动机防盗锁止）项。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2006",
+      "unknowns": "",
+      "value": "第4步：在HDS的SYSTEM SELECTION（系统选项）菜单里选择进入IMMOBILIZER（发动机防盗锁止）项。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0009",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0009\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第5步：进入IMMOBILIZER（发动机防盗锁止）菜单，先点选KEYS（钥匙）项，接着再点REWRITE KEYS（重写钥匙）项。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2006\",\"unknowns\":\"\",\"value\":\"第5步：进入IMMOBILIZER（发动机防盗锁止）菜单，先点选KEYS（钥匙）项，接着再点REWRITE KEYS（重写钥匙）项。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第5步：进入IMMOBILIZER（发动机防盗锁止）菜单，先点选KEYS（钥匙）项，接着再点REWRITE KEYS（重写钥匙）项。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2006",
+      "unknowns": "",
+      "value": "第5步：进入IMMOBILIZER（发动机防盗锁止）菜单，先点选KEYS（钥匙）项，接着再点REWRITE KEYS（重写钥匙）项。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0010",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0010\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第6步：在KEYS（钥匙）菜单中选择REWRITE KEYS（重写钥匙）执行重写。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2006\",\"unknowns\":\"\",\"value\":\"第6步：在KEYS（钥匙）菜单中选择REWRITE KEYS（重写钥匙）执行重写。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第6步：在KEYS（钥匙）菜单中选择REWRITE KEYS（重写钥匙）执行重写。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2006",
+      "unknowns": "",
+      "value": "第6步：在KEYS（钥匙）菜单中选择REWRITE KEYS（重写钥匙）执行重写。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0011",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0011\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第7步：按照HDS界面上给出的指示完成注册操作。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2006\",\"unknowns\":\"\",\"value\":\"第7步：按照HDS界面上给出的指示完成注册操作。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第7步：按照HDS界面上给出的指示完成注册操作。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2006",
+      "unknowns": "",
+      "value": "第7步：按照HDS界面上给出的指示完成注册操作。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0012",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0012\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第8步：检查发动机是否能用所有已注册的钥匙起动。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2006\",\"unknowns\":\"\",\"value\":\"第8步：检查发动机是否能用所有已注册的钥匙起动。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第8步：检查发动机是否能用所有已注册的钥匙起动。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2006",
+      "unknowns": "",
+      "value": "第8步：检查发动机是否能用所有已注册的钥匙起动。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0013",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0013\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第1步：备好所有的新钥匙，并且已经取得发动机防盗锁止ECM/PCM代码。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2007\",\"unknowns\":\"\",\"value\":\"第1步：备好所有的新钥匙，并且已经取得发动机防盗锁止ECM/PCM代码。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第1步：备好所有的新钥匙，并且已经取得发动机防盗锁止ECM/PCM代码。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2007",
+      "unknowns": "",
+      "value": "第1步：备好所有的新钥匙，并且已经取得发动机防盗锁止ECM/PCM代码。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0014",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0014\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第2步：把HDS连接到数据传输插头上。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2007\",\"unknowns\":\"\",\"value\":\"第2步：把HDS连接到数据传输插头上。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第2步：把HDS连接到数据传输插头上。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2007",
+      "unknowns": "",
+      "value": "第2步：把HDS连接到数据传输插头上。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0015",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0015\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第3步：把点火开关转到ON（Ⅱ）位置。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2007\",\"unknowns\":\"\",\"value\":\"第3步：把点火开关转到ON（Ⅱ）位置。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第3步：把点火开关转到ON（Ⅱ）位置。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2007",
+      "unknowns": "",
+      "value": "第3步：把点火开关转到ON（Ⅱ）位置。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0016",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0016\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第4步：在HDS的SYSTEM SELECTION（系统选项）菜单里选择进入IMMOBILIZER（发动机防盗锁止）项。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2007\",\"unknowns\":\"\",\"value\":\"第4步：在HDS的SYSTEM SELECTION（系统选项）菜单里选择进入IMMOBILIZER（发动机防盗锁止）项。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第4步：在HDS的SYSTEM SELECTION（系统选项）菜单里选择进入IMMOBILIZER（发动机防盗锁止）项。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2007",
+      "unknowns": "",
+      "value": "第4步：在HDS的SYSTEM SELECTION（系统选项）菜单里选择进入IMMOBILIZER（发动机防盗锁止）项。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0017",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0017\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第5步：进入IMMOBILIZER（发动机防盗锁止）菜单，先点选KEYS（钥匙）项，接着再点REWRITE KEYS（重写钥匙）项。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2007\",\"unknowns\":\"\",\"value\":\"第5步：进入IMMOBILIZER（发动机防盗锁止）菜单，先点选KEYS（钥匙）项，接着再点REWRITE KEYS（重写钥匙）项。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第5步：进入IMMOBILIZER（发动机防盗锁止）菜单，先点选KEYS（钥匙）项，接着再点REWRITE KEYS（重写钥匙）项。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2007",
+      "unknowns": "",
+      "value": "第5步：进入IMMOBILIZER（发动机防盗锁止）菜单，先点选KEYS（钥匙）项，接着再点REWRITE KEYS（重写钥匙）项。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0018",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0018\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第6步：在KEYS（钥匙）菜单中选择ALL KEYS LOST（所有钥匙丢失）项。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2007\",\"unknowns\":\"\",\"value\":\"第6步：在KEYS（钥匙）菜单中选择ALL KEYS LOST（所有钥匙丢失）项。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第6步：在KEYS（钥匙）菜单中选择ALL KEYS LOST（所有钥匙丢失）项。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2007",
+      "unknowns": "",
+      "value": "第6步：在KEYS（钥匙）菜单中选择ALL KEYS LOST（所有钥匙丢失）项。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0019",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0019\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第7步：按照HDS界面上给出的指示完成注册操作。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2007\",\"unknowns\":\"\",\"value\":\"第7步：按照HDS界面上给出的指示完成注册操作。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第7步：按照HDS界面上给出的指示完成注册操作。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2007",
+      "unknowns": "",
+      "value": "第7步：按照HDS界面上给出的指示完成注册操作。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0020",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0020\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第8步：检查发动机是否能用所有已注册的钥匙起动。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2007\",\"unknowns\":\"\",\"value\":\"第8步：检查发动机是否能用所有已注册的钥匙起动。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第8步：检查发动机是否能用所有已注册的钥匙起动。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2007",
+      "unknowns": "",
+      "value": "第8步：检查发动机是否能用所有已注册的钥匙起动。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0021",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0021\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第1步：用发动机防盗锁止钥匙（内置钥匙）把点火开关转到ON（Ⅱ）位置。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2008\",\"unknowns\":\"\",\"value\":\"第1步：用发动机防盗锁止钥匙（内置钥匙）把点火开关转到ON（Ⅱ）位置。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第1步：用发动机防盗锁止钥匙（内置钥匙）把点火开关转到ON（Ⅱ）位置。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2008",
+      "unknowns": "",
+      "value": "第1步：用发动机防盗锁止钥匙（内置钥匙）把点火开关转到ON（Ⅱ）位置。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0022",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0022\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第2步：把HDS连接到数据传输插头上。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2008\",\"unknowns\":\"\",\"value\":\"第2步：把HDS连接到数据传输插头上。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第2步：把HDS连接到数据传输插头上。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2008",
+      "unknowns": "",
+      "value": "第2步：把HDS连接到数据传输插头上。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0023",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0023\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第3步：在HDS的SYSTEM SELECT（系统选项）菜单里选择进入IMMOBILIZER（发动机防盗锁止）项。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2008\",\"unknowns\":\"\",\"value\":\"第3步：在HDS的SYSTEM SELECT（系统选项）菜单里选择进入IMMOBILIZER（发动机防盗锁止）项。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第3步：在HDS的SYSTEM SELECT（系统选项）菜单里选择进入IMMOBILIZER（发动机防盗锁止）项。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2008",
+      "unknowns": "",
+      "value": "第3步：在HDS的SYSTEM SELECT（系统选项）菜单里选择进入IMMOBILIZER（发动机防盗锁止）项。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0024",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0024\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第4步：先在MODE（模式）菜单里点IMMOBILIZER SETUP（即发动机防盗锁止设置）项，接着在IMMOBILIZER（发动机防盗锁止）菜单里点REPLACE IMM UNIT（更换IMM单元）项。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2008\",\"unknowns\":\"\",\"value\":\"第4步：先在MODE（模式）菜单里点IMMOBILIZER SETUP（即发动机防盗锁止设置）项，接着在IMMOBILIZER（发动机防盗锁止）菜单里点REPLACE IMM UNIT（更换IMM单元）项。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第4步：先在MODE（模式）菜单里点IMMOBILIZER SETUP（即发动机防盗锁止设置）项，接着在IMMOBILIZER（发动机防盗锁止）菜单里点REPLACE IMM UNIT（更换IMM单元）项。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2008",
+      "unknowns": "",
+      "value": "第4步：先在MODE（模式）菜单里点IMMOBILIZER SETUP（即发动机防盗锁止设置）项，接着在IMMOBILIZER（发动机防盗锁止）菜单里点REPLACE IMM UNIT（更换IMM单元）项。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0025",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0025\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第5步：按照HDS屏幕上给出的指示完成注册操作。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2008\",\"unknowns\":\"\",\"value\":\"第5步：按照HDS屏幕上给出的指示完成注册操作。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第5步：按照HDS屏幕上给出的指示完成注册操作。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2008",
+      "unknowns": "",
+      "value": "第5步：按照HDS屏幕上给出的指示完成注册操作。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0026",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0026\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第6步：检查是否能用注册好的发动机防盗锁止无钥匙控制单元起动发动机。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2008\",\"unknowns\":\"\",\"value\":\"第6步：检查是否能用注册好的发动机防盗锁止无钥匙控制单元起动发动机。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第6步：检查是否能用注册好的发动机防盗锁止无钥匙控制单元起动发动机。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2008",
+      "unknowns": "",
+      "value": "第6步：检查是否能用注册好的发动机防盗锁止无钥匙控制单元起动发动机。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0027",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 2008年款广州本田雅阁2.0L\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0027\",\"object_id\":null,\"predicate\":\"has_symptom\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"一辆2008年款广州本田雅阁2.0L轿车行李箱灯不亮；检查见灯泡灯丝已经熔断，更换灯泡后一切正常，但把灯座安装回去之后，行李箱灯再次熄灭。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2001\",\"unknowns\":\"\",\"value\":\"一辆2008年款广州本田雅阁2.0L轿车行李箱灯不亮；检查见灯泡灯丝已经熔断，更换灯泡后一切正常，但把灯座安装回去之后，行李箱灯再次熄灭。\"}",
+      "conditions": [
+        "适用对象: 2008年款广州本田雅阁2.0L"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_symptom",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "一辆2008年款广州本田雅阁2.0L轿车行李箱灯不亮；检查见灯泡灯丝已经熔断，更换灯泡后一切正常，但把灯座安装回去之后，行李箱灯再次熄灭。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2001",
+      "unknowns": "",
+      "value": "一辆2008年款广州本田雅阁2.0L轿车行李箱灯不亮；检查见灯泡灯丝已经熔断，更换灯泡后一切正常，但把灯座安装回去之后，行李箱灯再次熄灭。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0028",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 2008年款广州本田雅阁2.0L\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0028\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第1步：先检查行李箱灯泡，确认灯泡良好无损坏；测量插头的电源端子，发现电压为0V；同时还发现车内顶灯、阅读灯、化妆镜灯都无法点亮，这些灯泡经检查也都良好。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2001\",\"unknowns\":\"\",\"value\":\"第1步：先检查行李箱灯泡，确认灯泡良好无损坏；测量插头的电源端子，发现电压为0V；同时还发现车内顶灯、阅读灯、化妆镜灯都无法点亮，这些灯泡经检查也都良好。\"}",
+      "conditions": [
+        "适用对象: 2008年款广州本田雅阁2.0L"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第1步：先检查行李箱灯泡，确认灯泡良好无损坏；测量插头的电源端子，发现电压为0V；同时还发现车内顶灯、阅读灯、化妆镜灯都无法点亮，这些灯泡经检查也都良好。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2001",
+      "unknowns": "",
+      "value": "第1步：先检查行李箱灯泡，确认灯泡良好无损坏；测量插头的电源端子，发现电压为0V；同时还发现车内顶灯、阅读灯、化妆镜灯都无法点亮，这些灯泡经检查也都良好。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0029",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 2008年款广州本田雅阁2.0L\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0029\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第2步：查看电路图得知，上述几个用电器统一由发动机舱盖下熔断器/继电器盒内的16号熔丝供电。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2001\",\"unknowns\":\"\",\"value\":\"第2步：查看电路图得知，上述几个用电器统一由发动机舱盖下熔断器/继电器盒内的16号熔丝供电。\"}",
+      "conditions": [
+        "适用对象: 2008年款广州本田雅阁2.0L"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第2步：查看电路图得知，上述几个用电器统一由发动机舱盖下熔断器/继电器盒内的16号熔丝供电。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2001",
+      "unknowns": "",
+      "value": "第2步：查看电路图得知，上述几个用电器统一由发动机舱盖下熔断器/继电器盒内的16号熔丝供电。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0030",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 2008年款广州本田雅阁2.0L\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0030\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第3步：检查16号熔丝发现已经熔断，更换新熔丝后故障排除；考虑熔丝熔断应是电路短路所致，但检查线束与灯座均良好、未发现短路；进一步观察发现问题出在灯座结构上——灯座上连接灯泡正负极的裸露金属片卡在行李箱顶部安装孔内，安装过程中金属片不慎与车体发生接触，从而造成短路、熔丝熔断。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2001\",\"unknowns\":\"\",\"value\":\"第3步：检查16号熔丝发现已经熔断，更换新熔丝后故障排除；考虑熔丝熔断应是电路短路所致，但检查线束与灯座均良好、未发现短路；进一步观察发现问题出在灯座结构上——灯座上连接灯泡正负极的裸露金属片卡在行李箱顶部安装孔内，安装过程中金属片不慎与车体发生接触，从而造成短路、熔丝熔断。\"}",
+      "conditions": [
+        "适用对象: 2008年款广州本田雅阁2.0L"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第3步：检查16号熔丝发现已经熔断，更换新熔丝后故障排除；考虑熔丝熔断应是电路短路所致，但检查线束与灯座均良好、未发现短路；进一步观察发现问题出在灯座结构上——灯座上连接灯泡正负极的裸露金属片卡在行李箱顶部安装孔内，安装过程中金属片不慎与车体发生接触，从而造成短路、熔丝熔断。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2001",
+      "unknowns": "",
+      "value": "第3步：检查16号熔丝发现已经熔断，更换新熔丝后故障排除；考虑熔丝熔断应是电路短路所致，但检查线束与灯座均良好、未发现短路；进一步观察发现问题出在灯座结构上——灯座上连接灯泡正负极的裸露金属片卡在行李箱顶部安装孔内，安装过程中金属片不慎与车体发生接触，从而造成短路、熔丝熔断。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0031",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 2008年款广州本田雅阁2.0L\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0031\",\"object_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2009\",\"predicate\":\"root_cause\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"故障点在行李箱灯灯座：灯座上连接灯泡正负极的裸露金属片在安装时与车体发生接触，导致短路、16号熔丝熔断。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2001\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 2008年款广州本田雅阁2.0L"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2009",
+      "predicate": "root_cause",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "故障点在行李箱灯灯座：灯座上连接灯泡正负极的裸露金属片在安装时与车体发生接触，导致短路、16号熔丝熔断。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2001",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0032",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 2008年款广州本田雅阁2.0L\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0032\",\"object_id\":null,\"predicate\":\"has_fix\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第4步：更换新的熔丝，并把行李箱灯小心安装回灯座，故障排除。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2001\",\"unknowns\":\"\",\"value\":\"第4步：更换新的熔丝，并把行李箱灯小心安装回灯座，故障排除。\"}",
+      "conditions": [
+        "适用对象: 2008年款广州本田雅阁2.0L"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_fix",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第4步：更换新的熔丝，并把行李箱灯小心安装回灯座，故障排除。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2001",
+      "unknowns": "",
+      "value": "第4步：更换新的熔丝，并把行李箱灯小心安装回灯座，故障排除。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0033",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0033\",\"object_id\":null,\"predicate\":\"has_note\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"维修小结：本案例技术难度不大，但反映出维修中易犯的两类错误——其一，操作不规范或不细致会造出新的故障，且新故障有时被误归结为之前的故障，使诊断思路发生偏差；其二，发现一个故障点之后就不再深挖，往往只找到表面原因，没有考虑更深层的原因，最终找不到根本问题。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2001\",\"unknowns\":\"\",\"value\":\"维修小结：本案例技术难度不大，但反映出维修中易犯的两类错误——其一，操作不规范或不细致会造出新的故障，且新故障有时被误归结为之前的故障，使诊断思路发生偏差；其二，发现一个故障点之后就不再深挖，往往只找到表面原因，没有考虑更深层的原因，最终找不到根本问题。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_note",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "维修小结：本案例技术难度不大，但反映出维修中易犯的两类错误——其一，操作不规范或不细致会造出新的故障，且新故障有时被误归结为之前的故障，使诊断思路发生偏差；其二，发现一个故障点之后就不再深挖，往往只找到表面原因，没有考虑更深层的原因，最终找不到根本问题。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2001",
+      "unknowns": "",
+      "value": "维修小结：本案例技术难度不大，但反映出维修中易犯的两类错误——其一，操作不规范或不细致会造出新的故障，且新故障有时被误归结为之前的故障，使诊断思路发生偏差；其二，发现一个故障点之后就不再深挖，往往只找到表面原因，没有考虑更深层的原因，最终找不到根本问题。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0034",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 2008年款广州本田雅阁2.0L\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0034\",\"object_id\":null,\"predicate\":\"has_symptom\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"一辆2008年款广州本田雅阁2.0L轿车，行驶里程3500km，仪表上所有故障灯点亮。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2002\",\"unknowns\":\"\",\"value\":\"一辆2008年款广州本田雅阁2.0L轿车，行驶里程3500km，仪表上所有故障灯点亮。\"}",
+      "conditions": [
+        "适用对象: 2008年款广州本田雅阁2.0L"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_symptom",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "一辆2008年款广州本田雅阁2.0L轿车，行驶里程3500km，仪表上所有故障灯点亮。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2002",
+      "unknowns": "",
+      "value": "一辆2008年款广州本田雅阁2.0L轿车，行驶里程3500km，仪表上所有故障灯点亮。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0035",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 2008年款广州本田雅阁2.0L\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0035\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第1步：先连接HDS诊断，发现HDS无法与车辆通信；不能通信应首先排查F-CAN故障——可能是F-CAN总线出现断路，也可能是车身多路控制单元内部故障造成F-CAN短路或电压异常。于是先拔掉ABS控制单元插头，此时仪表内故障指示灯发生变化，除ABS灯外其余全部熄灭，据此初步判断是ABS控制单元内部故障导致F-CAN问题，从而使HDS无法与车辆连接。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2002\",\"unknowns\":\"\",\"value\":\"第1步：先连接HDS诊断，发现HDS无法与车辆通信；不能通信应首先排查F-CAN故障——可能是F-CAN总线出现断路，也可能是车身多路控制单元内部故障造成F-CAN短路或电压异常。于是先拔掉ABS控制单元插头，此时仪表内故障指示灯发生变化，除ABS灯外其余全部熄灭，据此初步判断是ABS控制单元内部故障导致F-CAN问题，从而使HDS无法与车辆连接。\"}",
+      "conditions": [
+        "适用对象: 2008年款广州本田雅阁2.0L"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第1步：先连接HDS诊断，发现HDS无法与车辆通信；不能通信应首先排查F-CAN故障——可能是F-CAN总线出现断路，也可能是车身多路控制单元内部故障造成F-CAN短路或电压异常。于是先拔掉ABS控制单元插头，此时仪表内故障指示灯发生变化，除ABS灯外其余全部熄灭，据此初步判断是ABS控制单元内部故障导致F-CAN问题，从而使HDS无法与车辆连接。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2002",
+      "unknowns": "",
+      "value": "第1步：先连接HDS诊断，发现HDS无法与车辆通信；不能通信应首先排查F-CAN故障——可能是F-CAN总线出现断路，也可能是车身多路控制单元内部故障造成F-CAN短路或电压异常。于是先拔掉ABS控制单元插头，此时仪表内故障指示灯发生变化，除ABS灯外其余全部熄灭，据此初步判断是ABS控制单元内部故障导致F-CAN问题，从而使HDS无法与车辆连接。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0036",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 2008年款广州本田雅阁2.0L\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0036\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第2步：更换ABS总泵后再连接HDS，发现仍然无法与车辆连接，此时HIM指示灯的显示如图3-66所示；由于HIM本身没有问题，由此判断可能是DLC某些端子电压异常导致HIM显示异常，需要对各端子电压进行排查。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2002\",\"unknowns\":\"\",\"value\":\"第2步：更换ABS总泵后再连接HDS，发现仍然无法与车辆连接，此时HIM指示灯的显示如图3-66所示；由于HIM本身没有问题，由此判断可能是DLC某些端子电压异常导致HIM显示异常，需要对各端子电压进行排查。\"}",
+      "conditions": [
+        "适用对象: 2008年款广州本田雅阁2.0L"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第2步：更换ABS总泵后再连接HDS，发现仍然无法与车辆连接，此时HIM指示灯的显示如图3-66所示；由于HIM本身没有问题，由此判断可能是DLC某些端子电压异常导致HIM显示异常，需要对各端子电压进行排查。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2002",
+      "unknowns": "",
+      "value": "第2步：更换ABS总泵后再连接HDS，发现仍然无法与车辆连接，此时HIM指示灯的显示如图3-66所示；由于HIM本身没有问题，由此判断可能是DLC某些端子电压异常导致HIM显示异常，需要对各端子电压进行排查。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0037",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 2008年款广州本田雅阁2.0L\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0037\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第3步：在诊断插头处测得K线电压12V，比正常值偏高；据此推测要么K线某处搭上了电源，要么是与K线相连的某个单元内部出了故障，把K线电位抬到了电源电压。随后对照维修手册，对所有与K线相连的系统逐一排查；当拔下CD主机插头时，HDS指示灯显示恢复正常，并且可以同车辆连接。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2002\",\"unknowns\":\"\",\"value\":\"第3步：在诊断插头处测得K线电压12V，比正常值偏高；据此推测要么K线某处搭上了电源，要么是与K线相连的某个单元内部出了故障，把K线电位抬到了电源电压。随后对照维修手册，对所有与K线相连的系统逐一排查；当拔下CD主机插头时，HDS指示灯显示恢复正常，并且可以同车辆连接。\"}",
+      "conditions": [
+        "适用对象: 2008年款广州本田雅阁2.0L"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第3步：在诊断插头处测得K线电压12V，比正常值偏高；据此推测要么K线某处搭上了电源，要么是与K线相连的某个单元内部出了故障，把K线电位抬到了电源电压。随后对照维修手册，对所有与K线相连的系统逐一排查；当拔下CD主机插头时，HDS指示灯显示恢复正常，并且可以同车辆连接。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2002",
+      "unknowns": "",
+      "value": "第3步：在诊断插头处测得K线电压12V，比正常值偏高；据此推测要么K线某处搭上了电源，要么是与K线相连的某个单元内部出了故障，把K线电位抬到了电源电压。随后对照维修手册，对所有与K线相连的系统逐一排查；当拔下CD主机插头时，HDS指示灯显示恢复正常，并且可以同车辆连接。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0038",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 2008年款广州本田雅阁2.0L\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0038\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第4步：拆开CD机插头检查，见其中两条相邻导线搭接在一起：一条为K（A3）线，另一条为CD的ACC（A14）线；K线因此被长期抬在12V，HIM显示随之异常，HDS也进不了车辆系统。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2002\",\"unknowns\":\"\",\"value\":\"第4步：拆开CD机插头检查，见其中两条相邻导线搭接在一起：一条为K（A3）线，另一条为CD的ACC（A14）线；K线因此被长期抬在12V，HIM显示随之异常，HDS也进不了车辆系统。\"}",
+      "conditions": [
+        "适用对象: 2008年款广州本田雅阁2.0L"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第4步：拆开CD机插头检查，见其中两条相邻导线搭接在一起：一条为K（A3）线，另一条为CD的ACC（A14）线；K线因此被长期抬在12V，HIM显示随之异常，HDS也进不了车辆系统。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2002",
+      "unknowns": "",
+      "value": "第4步：拆开CD机插头检查，见其中两条相邻导线搭接在一起：一条为K（A3）线，另一条为CD的ACC（A14）线；K线因此被长期抬在12V，HIM显示随之异常，HDS也进不了车辆系统。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0039",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 2008年款广州本田雅阁2.0L\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1\",\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p125:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0039\",\"object_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2010\",\"predicate\":\"root_cause\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"故障点在CD主机插头处加装的转换插头：该车在外加装导航，导航主机与CD主机之间有一个加装的转换插头，其内部端子比较软，加装人员安装插头时没有装正，使K（A3）线与CD的ACC（A14）线相搭短路，K线因此长期带上ACC电压。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2002\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 2008年款广州本田雅阁2.0L"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1",
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p125:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2010",
+      "predicate": "root_cause",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "故障点在CD主机插头处加装的转换插头：该车在外加装导航，导航主机与CD主机之间有一个加装的转换插头，其内部端子比较软，加装人员安装插头时没有装正，使K（A3）线与CD的ACC（A14）线相搭短路，K线因此长期带上ACC电压。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2002",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0040",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 2008年款广州本田雅阁2.0L\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0040\",\"object_id\":null,\"predicate\":\"has_fix\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第5步：处理CD插头处K线（A3）与ACC线（A14）之间的短路，故障排除。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2002\",\"unknowns\":\"\",\"value\":\"第5步：处理CD插头处K线（A3）与ACC线（A14）之间的短路，故障排除。\"}",
+      "conditions": [
+        "适用对象: 2008年款广州本田雅阁2.0L"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_fix",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第5步：处理CD插头处K线（A3）与ACC线（A14）之间的短路，故障排除。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2002",
+      "unknowns": "",
+      "value": "第5步：处理CD插头处K线（A3）与ACC线（A14）之间的短路，故障排除。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0041",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p125:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0041\",\"object_id\":null,\"predicate\":\"has_note\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"维修小结②：ABS控制单元之所以损坏，有可能是K线长时间带上ACC电压所致，但也不排除别的原因。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2002\",\"unknowns\":\"\",\"value\":\"维修小结②：ABS控制单元之所以损坏，有可能是K线长时间带上ACC电压所致，但也不排除别的原因。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p125:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_note",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "维修小结②：ABS控制单元之所以损坏，有可能是K线长时间带上ACC电压所致，但也不排除别的原因。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2002",
+      "unknowns": "",
+      "value": "维修小结②：ABS控制单元之所以损坏，有可能是K线长时间带上ACC电压所致，但也不排除别的原因。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0042",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p125:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0042\",\"object_id\":null,\"predicate\":\"has_note\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"维修小结③：F-CAN正常是保证HDS与车辆正常通信的前提——若K线对搭铁短路，HDS依然可以进入车辆系统，只是不能与和K线相连的系统（如车身电气、防起动系统）通信；但若K线对电源短路，那么不管F-CAN好还是坏，HIM指示灯上都会呈现HDS与车辆连不上的状态。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2002\",\"unknowns\":\"\",\"value\":\"维修小结③：F-CAN正常是保证HDS与车辆正常通信的前提——若K线对搭铁短路，HDS依然可以进入车辆系统，只是不能与和K线相连的系统（如车身电气、防起动系统）通信；但若K线对电源短路，那么不管F-CAN好还是坏，HIM指示灯上都会呈现HDS与车辆连不上的状态。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p125:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_note",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "维修小结③：F-CAN正常是保证HDS与车辆正常通信的前提——若K线对搭铁短路，HDS依然可以进入车辆系统，只是不能与和K线相连的系统（如车身电气、防起动系统）通信；但若K线对电源短路，那么不管F-CAN好还是坏，HIM指示灯上都会呈现HDS与车辆连不上的状态。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2002",
+      "unknowns": "",
+      "value": "维修小结③：F-CAN正常是保证HDS与车辆正常通信的前提——若K线对搭铁短路，HDS依然可以进入车辆系统，只是不能与和K线相连的系统（如车身电气、防起动系统）通信；但若K线对电源短路，那么不管F-CAN好还是坏，HIM指示灯上都会呈现HDS与车辆连不上的状态。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0043",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 2008年款广州本田雅阁3.5L\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p125:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0043\",\"object_id\":null,\"predicate\":\"has_symptom\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"一辆2008年款广州本田雅阁3.5L轿车，驻车制动灯、ABS灯、VSA灯点亮，HDS无法进入车辆系统。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2003\",\"unknowns\":\"\",\"value\":\"一辆2008年款广州本田雅阁3.5L轿车，驻车制动灯、ABS灯、VSA灯点亮，HDS无法进入车辆系统。\"}",
+      "conditions": [
+        "适用对象: 2008年款广州本田雅阁3.5L"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p125:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_symptom",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "一辆2008年款广州本田雅阁3.5L轿车，驻车制动灯、ABS灯、VSA灯点亮，HDS无法进入车辆系统。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2003",
+      "unknowns": "",
+      "value": "一辆2008年款广州本田雅阁3.5L轿车，驻车制动灯、ABS灯、VSA灯点亮，HDS无法进入车辆系统。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0044",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 2008年款广州本田雅阁3.5L\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p125:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0044\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第1步：该车HDS无法进入，更换HIM以及HDS之后仍然无法进入；HDS或HIM是借助车辆的一些通信线与车上的电脑进行通信的——对CP3车型而言，HDS同PCM之间的通信走的是F-CAN通信线，而HDS同ABS、SRS、车身电气、防起动单元之间的通信走的是K线，参见图3-67。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2003\",\"unknowns\":\"\",\"value\":\"第1步：该车HDS无法进入，更换HIM以及HDS之后仍然无法进入；HDS或HIM是借助车辆的一些通信线与车上的电脑进行通信的——对CP3车型而言，HDS同PCM之间的通信走的是F-CAN通信线，而HDS同ABS、SRS、车身电气、防起动单元之间的通信走的是K线，参见图3-67。\"}",
+      "conditions": [
+        "适用对象: 2008年款广州本田雅阁3.5L"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p125:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第1步：该车HDS无法进入，更换HIM以及HDS之后仍然无法进入；HDS或HIM是借助车辆的一些通信线与车上的电脑进行通信的——对CP3车型而言，HDS同PCM之间的通信走的是F-CAN通信线，而HDS同ABS、SRS、车身电气、防起动单元之间的通信走的是K线，参见图3-67。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2003",
+      "unknowns": "",
+      "value": "第1步：该车HDS无法进入，更换HIM以及HDS之后仍然无法进入；HDS或HIM是借助车辆的一些通信线与车上的电脑进行通信的——对CP3车型而言，HDS同PCM之间的通信走的是F-CAN通信线，而HDS同ABS、SRS、车身电气、防起动单元之间的通信走的是K线，参见图3-67。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0045",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 2008年款广州本田雅阁3.5L\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0045\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第2步：书中列出此车型HDS无法进入的三类原因及检查方法——一是F-CAN短路或者断路，检查方法是测量F-CAN电压；二是K线短路、通过网关导致HDS无法与车辆通信，检查方法是测量K线电压；三是DLC上的SCS线被反向供电（即车上某电脑无主搭铁），检查方法是测量SCS线电压。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2003\",\"unknowns\":\"\",\"value\":\"第2步：书中列出此车型HDS无法进入的三类原因及检查方法——一是F-CAN短路或者断路，检查方法是测量F-CAN电压；二是K线短路、通过网关导致HDS无法与车辆通信，检查方法是测量K线电压；三是DLC上的SCS线被反向供电（即车上某电脑无主搭铁），检查方法是测量SCS线电压。\"}",
+      "conditions": [
+        "适用对象: 2008年款广州本田雅阁3.5L"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第2步：书中列出此车型HDS无法进入的三类原因及检查方法——一是F-CAN短路或者断路，检查方法是测量F-CAN电压；二是K线短路、通过网关导致HDS无法与车辆通信，检查方法是测量K线电压；三是DLC上的SCS线被反向供电（即车上某电脑无主搭铁），检查方法是测量SCS线电压。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2003",
+      "unknowns": "",
+      "value": "第2步：书中列出此车型HDS无法进入的三类原因及检查方法——一是F-CAN短路或者断路，检查方法是测量F-CAN电压；二是K线短路、通过网关导致HDS无法与车辆通信，检查方法是测量K线电压；三是DLC上的SCS线被反向供电（即车上某电脑无主搭铁），检查方法是测量SCS线电压。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0046",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"H\",\"D\",\"S\",\"无\",\"法\",\"进\",\"入\",\"车\",\"辆\",\"检\",\"测\",\"系\",\"统\",\"的\",\"排\",\"查\",\"（\",\"C\",\"P\",\"3\",\"车\",\"型\",\"）\",\"适用对象: 2008年款广州本田雅阁3.5L\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0046\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"排查HDS无法进入故障时，F-CAN电压的正常值为2.5V。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2015\",\"unknowns\":\"\",\"value\":\"2.5V\"}",
+      "conditions": [
+        "H",
+        "D",
+        "S",
+        "无",
+        "法",
+        "进",
+        "入",
+        "车",
+        "辆",
+        "检",
+        "测",
+        "系",
+        "统",
+        "的",
+        "排",
+        "查",
+        "（",
+        "C",
+        "P",
+        "3",
+        "车",
+        "型",
+        "）",
+        "适用对象: 2008年款广州本田雅阁3.5L"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "排查HDS无法进入故障时，F-CAN电压的正常值为2.5V。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2015",
+      "unknowns": "",
+      "value": "2.5V"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0047",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"H\",\"D\",\"S\",\"无\",\"法\",\"进\",\"入\",\"车\",\"辆\",\"检\",\"测\",\"系\",\"统\",\"的\",\"排\",\"查\",\"（\",\"C\",\"P\",\"3\",\"车\",\"型\",\"）\",\"适用对象: 2008年款广州本田雅阁3.5L\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0047\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"排查HDS无法进入故障时，K线电压的正常值为系统电压。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2016\",\"unknowns\":\"\",\"value\":\"系统电压\"}",
+      "conditions": [
+        "H",
+        "D",
+        "S",
+        "无",
+        "法",
+        "进",
+        "入",
+        "车",
+        "辆",
+        "检",
+        "测",
+        "系",
+        "统",
+        "的",
+        "排",
+        "查",
+        "（",
+        "C",
+        "P",
+        "3",
+        "车",
+        "型",
+        "）",
+        "适用对象: 2008年款广州本田雅阁3.5L"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "排查HDS无法进入故障时，K线电压的正常值为系统电压。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2016",
+      "unknowns": "",
+      "value": "系统电压"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0048",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"H\",\"D\",\"S\",\"无\",\"法\",\"进\",\"入\",\"车\",\"辆\",\"检\",\"测\",\"系\",\"统\",\"的\",\"排\",\"查\",\"（\",\"C\",\"P\",\"3\",\"车\",\"型\",\"）\",\"适用对象: 2008年款广州本田雅阁3.5L\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0048\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"SCS线未对搭铁短接时电压为5V；要是DLC上的SCS线被反向供电——也就是车上某个电脑缺少主搭铁——SCS线电压便会高过5V。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2017\",\"unknowns\":\"\",\"value\":\"5V\"}",
+      "conditions": [
+        "H",
+        "D",
+        "S",
+        "无",
+        "法",
+        "进",
+        "入",
+        "车",
+        "辆",
+        "检",
+        "测",
+        "系",
+        "统",
+        "的",
+        "排",
+        "查",
+        "（",
+        "C",
+        "P",
+        "3",
+        "车",
+        "型",
+        "）",
+        "适用对象: 2008年款广州本田雅阁3.5L"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "SCS线未对搭铁短接时电压为5V；要是DLC上的SCS线被反向供电——也就是车上某个电脑缺少主搭铁——SCS线电压便会高过5V。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2017",
+      "unknowns": "",
+      "value": "5V"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0049",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 2008年款广州本田雅阁3.5L\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0049\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第3步：按上述方法实测——F-CAN电压2.4V，此车F-CAN无短路现象；K线电压11.5V，K线正常；SCS线电压为8V，说明有某个电脑的主搭铁出现问题；先从简单的入手拔下ABS线束，HDS可以进入车辆系统，因此确定该车故障原因为无ABS主搭铁。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2003\",\"unknowns\":\"\",\"value\":\"第3步：按上述方法实测——F-CAN电压2.4V，此车F-CAN无短路现象；K线电压11.5V，K线正常；SCS线电压为8V，说明有某个电脑的主搭铁出现问题；先从简单的入手拔下ABS线束，HDS可以进入车辆系统，因此确定该车故障原因为无ABS主搭铁。\"}",
+      "conditions": [
+        "适用对象: 2008年款广州本田雅阁3.5L"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第3步：按上述方法实测——F-CAN电压2.4V，此车F-CAN无短路现象；K线电压11.5V，K线正常；SCS线电压为8V，说明有某个电脑的主搭铁出现问题；先从简单的入手拔下ABS线束，HDS可以进入车辆系统，因此确定该车故障原因为无ABS主搭铁。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2003",
+      "unknowns": "",
+      "value": "第3步：按上述方法实测——F-CAN电压2.4V，此车F-CAN无短路现象；K线电压11.5V，K线正常；SCS线电压为8V，说明有某个电脑的主搭铁出现问题；先从简单的入手拔下ABS线束，HDS可以进入车辆系统，因此确定该车故障原因为无ABS主搭铁。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0050",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 2008年款广州本田雅阁3.5L\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0050\",\"object_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2011\",\"predicate\":\"root_cause\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"故障点为无ABS主搭铁：SCS线电压被反向抬升到8V，拔下ABS线束后HDS即可进入车辆系统，据此确认。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2003\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 2008年款广州本田雅阁3.5L"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2011",
+      "predicate": "root_cause",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "故障点为无ABS主搭铁：SCS线电压被反向抬升到8V，拔下ABS线束后HDS即可进入车辆系统，据此确认。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2003",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0051",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 2008年款广州本田雅阁3.5L\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0051\",\"object_id\":null,\"predicate\":\"has_fix\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第4步：重新处理ABS线束后，故障彻底排除。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2003\",\"unknowns\":\"\",\"value\":\"第4步：重新处理ABS线束后，故障彻底排除。\"}",
+      "conditions": [
+        "适用对象: 2008年款广州本田雅阁3.5L"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_fix",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第4步：重新处理ABS线束后，故障彻底排除。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2003",
+      "unknowns": "",
+      "value": "第4步：重新处理ABS线束后，故障彻底排除。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0052",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0052\",\"object_id\":null,\"predicate\":\"has_note\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"维修小结：借助SCS线来排查车辆故障的案例通常很复杂，故障点不好定位，所以必须吃透F-CAN系统的原理。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2003\",\"unknowns\":\"\",\"value\":\"维修小结：借助SCS线来排查车辆故障的案例通常很复杂，故障点不好定位，所以必须吃透F-CAN系统的原理。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_note",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "维修小结：借助SCS线来排查车辆故障的案例通常很复杂，故障点不好定位，所以必须吃透F-CAN系统的原理。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2003",
+      "unknowns": "",
+      "value": "维修小结：借助SCS线来排查车辆故障的案例通常很复杂，故障点不好定位，所以必须吃透F-CAN系统的原理。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0053",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 2008年款广州本田雅阁3.5L\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0053\",\"object_id\":null,\"predicate\":\"has_symptom\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"一辆2008年款广州本田雅阁3.5L轿车，点火开关转到ON（Ⅱ）位置时，近光灯和小灯常亮。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2004\",\"unknowns\":\"\",\"value\":\"一辆2008年款广州本田雅阁3.5L轿车，点火开关转到ON（Ⅱ）位置时，近光灯和小灯常亮。\"}",
+      "conditions": [
+        "适用对象: 2008年款广州本田雅阁3.5L"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_symptom",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "一辆2008年款广州本田雅阁3.5L轿车，点火开关转到ON（Ⅱ）位置时，近光灯和小灯常亮。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2004",
+      "unknowns": "",
+      "value": "一辆2008年款广州本田雅阁3.5L轿车，点火开关转到ON（Ⅱ）位置时，近光灯和小灯常亮。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0054",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 2008年款广州本田雅阁3.5L\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0054\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第1步：首先确认故障现象——点火开关转至ON（Ⅱ）位置时近光灯自动常亮，此时小灯也自动常亮。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2004\",\"unknowns\":\"\",\"value\":\"第1步：首先确认故障现象——点火开关转至ON（Ⅱ）位置时近光灯自动常亮，此时小灯也自动常亮。\"}",
+      "conditions": [
+        "适用对象: 2008年款广州本田雅阁3.5L"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第1步：首先确认故障现象——点火开关转至ON（Ⅱ）位置时近光灯自动常亮，此时小灯也自动常亮。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2004",
+      "unknowns": "",
+      "value": "第1步：首先确认故障现象——点火开关转至ON（Ⅱ）位置时近光灯自动常亮，此时小灯也自动常亮。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0055",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 2008年款广州本田雅阁3.5L\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0055\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第2步：点火开关转到ON（Ⅱ）位置后的2s之内，仪表上小灯、远光灯、转向灯三个指示灯都没点亮，属于异常；接着做仪表自诊断，屏幕显示ERROR2——书中注明该代码表示B-CAN与仪表之间的通信线路存在故障。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2004\",\"unknowns\":\"\",\"value\":\"第2步：点火开关转到ON（Ⅱ）位置后的2s之内，仪表上小灯、远光灯、转向灯三个指示灯都没点亮，属于异常；接着做仪表自诊断，屏幕显示ERROR2——书中注明该代码表示B-CAN与仪表之间的通信线路存在故障。\"}",
+      "conditions": [
+        "适用对象: 2008年款广州本田雅阁3.5L"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第2步：点火开关转到ON（Ⅱ）位置后的2s之内，仪表上小灯、远光灯、转向灯三个指示灯都没点亮，属于异常；接着做仪表自诊断，屏幕显示ERROR2——书中注明该代码表示B-CAN与仪表之间的通信线路存在故障。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2004",
+      "unknowns": "",
+      "value": "第2步：点火开关转到ON（Ⅱ）位置后的2s之内，仪表上小灯、远光灯、转向灯三个指示灯都没点亮，属于异常；接着做仪表自诊断，屏幕显示ERROR2——书中注明该代码表示B-CAN与仪表之间的通信线路存在故障。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0056",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 2008年款广州本田雅阁3.5L\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0056\",\"object_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2014\",\"predicate\":\"has_finding\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第2步仪表自诊断显示ERROR2，书中注明其含义是B-CAN与仪表之间的通信线路存在故障。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2004\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 2008年款广州本田雅阁3.5L"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2014",
+      "predicate": "has_finding",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第2步仪表自诊断显示ERROR2，书中注明其含义是B-CAN与仪表之间的通信线路存在故障。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2004",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0057",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 2008年款广州本田雅阁3.5L\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0057\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第3步：接上HDS确认具体故障码——车身电气系统、防起动系统、SRS系统这三个系统都能与HDS正常通信；读取车身电气系统的故障码，DTC为U1280，即通信总线故障。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2004\",\"unknowns\":\"\",\"value\":\"第3步：接上HDS确认具体故障码——车身电气系统、防起动系统、SRS系统这三个系统都能与HDS正常通信；读取车身电气系统的故障码，DTC为U1280，即通信总线故障。\"}",
+      "conditions": [
+        "适用对象: 2008年款广州本田雅阁3.5L"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第3步：接上HDS确认具体故障码——车身电气系统、防起动系统、SRS系统这三个系统都能与HDS正常通信；读取车身电气系统的故障码，DTC为U1280，即通信总线故障。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2004",
+      "unknowns": "",
+      "value": "第3步：接上HDS确认具体故障码——车身电气系统、防起动系统、SRS系统这三个系统都能与HDS正常通信；读取车身电气系统的故障码，DTC为U1280，即通信总线故障。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0058",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 2008年款广州本田雅阁3.5L\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0058\",\"object_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2013\",\"predicate\":\"has_finding\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第3步用HDS读取车身电气系统的故障码，DTC为U1280，含义是通信总线故障。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2004\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 2008年款广州本田雅阁3.5L"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2013",
+      "predicate": "has_finding",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第3步用HDS读取车身电气系统的故障码，DTC为U1280，含义是通信总线故障。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2004",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0059",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 2008年款广州本田雅阁3.5L\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0059\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第4步：全面确认故障现象时还发现该车另有若干异常：左前门的车窗玻璃升降不起作用（其余车门升降正常）；刮水器喷不出水；遥控功能也失效，遥控钥匙锁不了车。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2004\",\"unknowns\":\"\",\"value\":\"第4步：全面确认故障现象时还发现该车另有若干异常：左前门的车窗玻璃升降不起作用（其余车门升降正常）；刮水器喷不出水；遥控功能也失效，遥控钥匙锁不了车。\"}",
+      "conditions": [
+        "适用对象: 2008年款广州本田雅阁3.5L"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第4步：全面确认故障现象时还发现该车另有若干异常：左前门的车窗玻璃升降不起作用（其余车门升降正常）；刮水器喷不出水；遥控功能也失效，遥控钥匙锁不了车。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2004",
+      "unknowns": "",
+      "value": "第4步：全面确认故障现象时还发现该车另有若干异常：左前门的车窗玻璃升降不起作用（其余车门升降正常）；刮水器喷不出水；遥控功能也失效，遥控钥匙锁不了车。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0060",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 2008年款广州本田雅阁3.5L\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0060\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第5步：综合上述故障现象和维修经验，先初步判定为B-CAN通信故障；再对照该车多路集成控制系统的结构图分析，故障应出在与B-CAN通信的线路、相关控制器或其线路之中，可能的故障位置在图3-68上以标注点示出。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2004\",\"unknowns\":\"\",\"value\":\"第5步：综合上述故障现象和维修经验，先初步判定为B-CAN通信故障；再对照该车多路集成控制系统的结构图分析，故障应出在与B-CAN通信的线路、相关控制器或其线路之中，可能的故障位置在图3-68上以标注点示出。\"}",
+      "conditions": [
+        "适用对象: 2008年款广州本田雅阁3.5L"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第5步：综合上述故障现象和维修经验，先初步判定为B-CAN通信故障；再对照该车多路集成控制系统的结构图分析，故障应出在与B-CAN通信的线路、相关控制器或其线路之中，可能的故障位置在图3-68上以标注点示出。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2004",
+      "unknowns": "",
+      "value": "第5步：综合上述故障现象和维修经验，先初步判定为B-CAN通信故障；再对照该车多路集成控制系统的结构图分析，故障应出在与B-CAN通信的线路、相关控制器或其线路之中，可能的故障位置在图3-68上以标注点示出。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0061",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 2008年款广州本田雅阁3.5L\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0061\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第6步：把钥匙开关转到0档，先断开乘客侧MICU，用HDS清掉故障码后再查故障码是否还在；随后用同样的手法逐个断开其余单元——先断仪表控制单元，再断空调控制单元，然后依次是防起动单元、前照灯调平控制单元、雨水传感器，最后是车门多路控制单元；每断一个就清码重读一次，看故障码会不会再冒出来。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2004\",\"unknowns\":\"\",\"value\":\"第6步：把钥匙开关转到0档，先断开乘客侧MICU，用HDS清掉故障码后再查故障码是否还在；随后用同样的手法逐个断开其余单元——先断仪表控制单元，再断空调控制单元，然后依次是防起动单元、前照灯调平控制单元、雨水传感器，最后是车门多路控制单元；每断一个就清码重读一次，看故障码会不会再冒出来。\"}",
+      "conditions": [
+        "适用对象: 2008年款广州本田雅阁3.5L"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第6步：把钥匙开关转到0档，先断开乘客侧MICU，用HDS清掉故障码后再查故障码是否还在；随后用同样的手法逐个断开其余单元——先断仪表控制单元，再断空调控制单元，然后依次是防起动单元、前照灯调平控制单元、雨水传感器，最后是车门多路控制单元；每断一个就清码重读一次，看故障码会不会再冒出来。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2004",
+      "unknowns": "",
+      "value": "第6步：把钥匙开关转到0档，先断开乘客侧MICU，用HDS清掉故障码后再查故障码是否还在；随后用同样的手法逐个断开其余单元——先断仪表控制单元，再断空调控制单元，然后依次是防起动单元、前照灯调平控制单元、雨水传感器，最后是车门多路控制单元；每断一个就清码重读一次，看故障码会不会再冒出来。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0062",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 2008年款广州本田雅阁3.5L\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0062\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第7步：当断开车门多路控制单元插接器时，故障码不再出现，初步判断为车门多路控制单元故障。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2004\",\"unknowns\":\"\",\"value\":\"第7步：当断开车门多路控制单元插接器时，故障码不再出现，初步判断为车门多路控制单元故障。\"}",
+      "conditions": [
+        "适用对象: 2008年款广州本田雅阁3.5L"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第7步：当断开车门多路控制单元插接器时，故障码不再出现，初步判断为车门多路控制单元故障。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2004",
+      "unknowns": "",
+      "value": "第7步：当断开车门多路控制单元插接器时，故障码不再出现，初步判断为车门多路控制单元故障。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0063",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 2008年款广州本田雅阁3.5L\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0063\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第8步：把车门多路控制单元断开，给它做输入测试，结果其电源与搭铁都正常；至此可判定故障原因是车门多路控制单元内部出了问题。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2004\",\"unknowns\":\"\",\"value\":\"第8步：把车门多路控制单元断开，给它做输入测试，结果其电源与搭铁都正常；至此可判定故障原因是车门多路控制单元内部出了问题。\"}",
+      "conditions": [
+        "适用对象: 2008年款广州本田雅阁3.5L"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第8步：把车门多路控制单元断开，给它做输入测试，结果其电源与搭铁都正常；至此可判定故障原因是车门多路控制单元内部出了问题。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2004",
+      "unknowns": "",
+      "value": "第8步：把车门多路控制单元断开，给它做输入测试，结果其电源与搭铁都正常；至此可判定故障原因是车门多路控制单元内部出了问题。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0064",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 2008年款广州本田雅阁3.5L\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p127:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0064\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第9步：为进一步确认，按图3-69测量车门多路控制单元33号端子与35号端子（这两个端子就是B-CAN通信线）之间的导通情况，结果二者导通；由此确定故障是车门多路控制单元内部故障，造成B-CAN的两根通信线短路。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2004\",\"unknowns\":\"\",\"value\":\"第9步：为进一步确认，按图3-69测量车门多路控制单元33号端子与35号端子（这两个端子就是B-CAN通信线）之间的导通情况，结果二者导通；由此确定故障是车门多路控制单元内部故障，造成B-CAN的两根通信线短路。\"}",
+      "conditions": [
+        "适用对象: 2008年款广州本田雅阁3.5L"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p127:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第9步：为进一步确认，按图3-69测量车门多路控制单元33号端子与35号端子（这两个端子就是B-CAN通信线）之间的导通情况，结果二者导通；由此确定故障是车门多路控制单元内部故障，造成B-CAN的两根通信线短路。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2004",
+      "unknowns": "",
+      "value": "第9步：为进一步确认，按图3-69测量车门多路控制单元33号端子与35号端子（这两个端子就是B-CAN通信线）之间的导通情况，结果二者导通；由此确定故障是车门多路控制单元内部故障，造成B-CAN的两根通信线短路。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0065",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 2008年款广州本田雅阁3.5L\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1\",\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p127:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0065\",\"object_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2012\",\"predicate\":\"root_cause\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"故障点为车门多路控制单元内部故障：其33号端子与35号端子（B-CAN的两根通信线）之间导通，造成B-CAN两根通信线短路。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2004\",\"unknowns\":\"案例4的处理与验证步骤（更换车门多路控制单元等）印在page:128，超出本范围，本章未抽取\",\"value\":null}",
+      "conditions": [
+        "适用对象: 2008年款广州本田雅阁3.5L"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1",
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p127:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2012",
+      "predicate": "root_cause",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "故障点为车门多路控制单元内部故障：其33号端子与35号端子（B-CAN的两根通信线）之间导通，造成B-CAN两根通信线短路。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2004",
+      "unknowns": "案例4的处理与验证步骤（更换车门多路控制单元等）印在page:128，超出本范围，本章未抽取"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0066",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p122:e1\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0066\",\"object_id\":null,\"predicate\":\"captioned_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"书中图3-64的图题为「发动机防盗锁止指示灯不点亮诊断流程」，第十节（一）故障排除方法第2条引用该流程图（上一章c03cases11已登记正文引用指引，图题与图体位于本页）；reader无图像输入，流程图内容未目检。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2018\",\"unknowns\":\"流程图内容未目检（reader无图像输入）；原书图号排印为全角「图３⁃６４」（全角数字、连字符为⁃），本库照录为「图3-64」\",\"value\":\"发动机防盗锁止指示灯不点亮诊断流程\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p122:e1"
+      ],
+      "measurement": null,
+      "predicate": "captioned_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "书中图3-64的图题为「发动机防盗锁止指示灯不点亮诊断流程」，第十节（一）故障排除方法第2条引用该流程图（上一章c03cases11已登记正文引用指引，图题与图体位于本页）；reader无图像输入，流程图内容未目检。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2018",
+      "unknowns": "流程图内容未目检（reader无图像输入）；原书图号排印为全角「图３⁃６４」（全角数字、连字符为⁃），本库照录为「图3-64」",
+      "value": "发动机防盗锁止指示灯不点亮诊断流程"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0067",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p122:e2\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0067\",\"object_id\":null,\"predicate\":\"captioned_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"书中图3-65的图题为「发动机防盗锁止钥匙不能起动发动机诊断流程」，第十节（一）故障排除方法第3条引用该流程图（上一章c03cases11已登记正文引用指引，图题与图体位于本页）；reader无图像输入，流程图内容未目检。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2019\",\"unknowns\":\"流程图内容未目检（reader无图像输入）；原书图号排印为全角「图３⁃６５」（全角数字、连字符为⁃），本库照录为「图3-65」\",\"value\":\"发动机防盗锁止钥匙不能起动发动机诊断流程\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p122:e2"
+      ],
+      "measurement": null,
+      "predicate": "captioned_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "书中图3-65的图题为「发动机防盗锁止钥匙不能起动发动机诊断流程」，第十节（一）故障排除方法第3条引用该流程图（上一章c03cases11已登记正文引用指引，图题与图体位于本页）；reader无图像输入，流程图内容未目检。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2019",
+      "unknowns": "流程图内容未目检（reader无图像输入）；原书图号排印为全角「图３⁃６５」（全角数字、连字符为⁃），本库照录为「图3-65」",
+      "value": "发动机防盗锁止钥匙不能起动发动机诊断流程"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0068",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e2\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0068\",\"object_id\":null,\"predicate\":\"captioned_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"书中图3-66的图题为「HIM指示灯」，K线与ACC线短路案例第2步描述HIM指示灯显示状态时引用；reader无图像输入，图形内容未目检。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2020\",\"unknowns\":\"图形内容未目检（reader无图像输入）；原书图号排印为全角「图３⁃６６」，本库照录为「图3-66」\",\"value\":\"HIM指示灯\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e2"
+      ],
+      "measurement": null,
+      "predicate": "captioned_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "书中图3-66的图题为「HIM指示灯」，K线与ACC线短路案例第2步描述HIM指示灯显示状态时引用；reader无图像输入，图形内容未目检。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2020",
+      "unknowns": "图形内容未目检（reader无图像输入）；原书图号排印为全角「图３⁃６６」，本库照录为「图3-66」",
+      "value": "HIM指示灯"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0069",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p125:e2\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0069\",\"object_id\":null,\"predicate\":\"captioned_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"书中图3-67的图题为「F-CAN系统」，HDS无法进入案例第1步讲解CP3车型HDS与PCM间F-CAN、与其余单元间K线的通信关系时引用；reader无图像输入，图形内容未目检。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2021\",\"unknowns\":\"图形内容未目检（reader无图像输入）；原书图号排印为全角「图３⁃６７」，本库照录为「图3-67」\",\"value\":\"F-CAN系统\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p125:e2"
+      ],
+      "measurement": null,
+      "predicate": "captioned_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "书中图3-67的图题为「F-CAN系统」，HDS无法进入案例第1步讲解CP3车型HDS与PCM间F-CAN、与其余单元间K线的通信关系时引用；reader无图像输入，图形内容未目检。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2021",
+      "unknowns": "图形内容未目检（reader无图像输入）；原书图号排印为全角「图３⁃６７」，本库照录为「图3-67」",
+      "value": "F-CAN系统"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0070",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p127:e2\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0070\",\"object_id\":null,\"predicate\":\"captioned_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"书中图3-68的图题为「B-CAN系统」，B-CAN短路案例第5步标注可能故障位置时引用；reader无图像输入，图形内容未目检。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2022\",\"unknowns\":\"图形内容未目检（reader无图像输入）；原书图号排印为全角「图３⁃６８」，本库照录为「图3-68」\",\"value\":\"B-CAN系统\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p127:e2"
+      ],
+      "measurement": null,
+      "predicate": "captioned_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "书中图3-68的图题为「B-CAN系统」，B-CAN短路案例第5步标注可能故障位置时引用；reader无图像输入，图形内容未目检。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2022",
+      "unknowns": "图形内容未目检（reader无图像输入）；原书图号排印为全角「图３⁃６８」，本库照录为「图3-68」",
+      "value": "B-CAN系统"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0071",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p127:e3\"],\"id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0071\",\"object_id\":null,\"predicate\":\"captioned_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"书中图3-69的图题为「测量车门多路控制单元端子」，B-CAN短路案例第9步测量33号与35号端子导通性时引用；reader无图像输入，图形内容未目检。\",\"subject_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2023\",\"unknowns\":\"图形内容未目检（reader无图像输入）；原书图号排印为全角「图３⁃６９」，本库照录为「图3-69」\",\"value\":\"测量车门多路控制单元端子\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p127:e3"
+      ],
+      "measurement": null,
+      "predicate": "captioned_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "书中图3-69的图题为「测量车门多路控制单元端子」，B-CAN短路案例第9步测量33号与35号端子导通性时引用；reader无图像输入，图形内容未目检。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2023",
+      "unknowns": "图形内容未目检（reader无图像输入）；原书图号排印为全角「图３⁃６９」，本库照录为「图3-69」",
+      "value": "测量车门多路控制单元端子"
+    },
+    {
       "@id": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c04dtc:0001",
       "@type": "auto:Claim",
       "applicability": null,
@@ -58048,6 +60022,171 @@
       "pdfPageIndex": 121,
       "printedPageLabel": "117",
       "sectionId": "c03cases11",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p122:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c03cases12-122-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_",
+      "canonicalJson": "{\"asset_id\":\"c03cases12-122-1\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p122:e1\",\"locator\":\"MD page:122（文字层；reader 无图像输入）\",\"observation_summary\":\"支持图3-64图题（发动机防盗锁止指示灯不点亮诊断流程）的登记，流程图图体未目检\",\"pdf_page_index\":122,\"printed_page_label\":\"118\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c03cases12\",\"source_book_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:122（文字层；reader 无图像输入）",
+      "observationSummary": "支持图3-64图题（发动机防盗锁止指示灯不点亮诊断流程）的登记，流程图图体未目检",
+      "pdfPageIndex": 122,
+      "printedPageLabel": "118",
+      "sectionId": "c03cases12",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p122:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c03cases12-122-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_",
+      "canonicalJson": "{\"asset_id\":\"c03cases12-122-2\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p122:e2\",\"locator\":\"MD page:122（文字层；reader 无图像输入）\",\"observation_summary\":\"支持图3-65图题（发动机防盗锁止钥匙不能起动发动机诊断流程）的登记，流程图图体未目检\",\"pdf_page_index\":122,\"printed_page_label\":\"118\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c03cases12\",\"source_book_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:122（文字层；reader 无图像输入）",
+      "observationSummary": "支持图3-65图题（发动机防盗锁止钥匙不能起动发动机诊断流程）的登记，流程图图体未目检",
+      "pdfPageIndex": 122,
+      "printedPageLabel": "118",
+      "sectionId": "c03cases12",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c03cases12-123-b04",
+      "bookRef": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_",
+      "canonicalJson": "{\"asset_id\":\"c03cases12-123-b04\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p123:e1\",\"locator\":\"MD page:123 + PDF 文本层（reader 无图像输入）\",\"observation_summary\":\"支持发动机防盗锁止钥匙注册一节（无钥匙控制单元最多存6把钥匙的注意事项，更换所有的钥匙8步、所有钥匙丢失8步、无钥匙控制单元注册6步三套流程）以及行李箱灯故障案例（2008款雅阁2.0L）的故障现象\",\"pdf_page_index\":123,\"printed_page_label\":\"119\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c03cases12\",\"source_book_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:123 + PDF 文本层（reader 无图像输入）",
+      "observationSummary": "支持发动机防盗锁止钥匙注册一节（无钥匙控制单元最多存6把钥匙的注意事项，更换所有的钥匙8步、所有钥匙丢失8步、无钥匙控制单元注册6步三套流程）以及行李箱灯故障案例（2008款雅阁2.0L）的故障现象",
+      "pdfPageIndex": 123,
+      "printedPageLabel": "119",
+      "sectionId": "c03cases12",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c03cases12-124-b02",
+      "bookRef": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_",
+      "canonicalJson": "{\"asset_id\":\"c03cases12-124-b02\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e1\",\"locator\":\"MD page:124 + PDF 文本层（reader 无图像输入）\",\"observation_summary\":\"支持行李箱灯故障案例诊断步骤1-4（电源端子0V、16号熔丝熔断、灯座金属片碰车体短路）与维修小结，以及K线与ACC线短路案例（2008款雅阁2.0L、3500km）的故障现象、步骤1-5（HDS无法通信、拔ABS插头灯变、换总泵无效、K线12V、CD插头A3/A14两线相搭）及排除\",\"pdf_page_index\":124,\"printed_page_label\":\"120\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c03cases12\",\"source_book_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:124 + PDF 文本层（reader 无图像输入）",
+      "observationSummary": "支持行李箱灯故障案例诊断步骤1-4（电源端子0V、16号熔丝熔断、灯座金属片碰车体短路）与维修小结，以及K线与ACC线短路案例（2008款雅阁2.0L、3500km）的故障现象、步骤1-5（HDS无法通信、拔ABS插头灯变、换总泵无效、K线12V、CD插头A3/A14两线相搭）及排除",
+      "pdfPageIndex": 124,
+      "printedPageLabel": "120",
+      "sectionId": "c03cases12",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c03cases12-124-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_",
+      "canonicalJson": "{\"asset_id\":\"c03cases12-124-1\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p124:e2\",\"locator\":\"MD page:124（文字层；reader 无图像输入）\",\"observation_summary\":\"支持图3-66图题（HIM指示灯）的登记，图体未目检\",\"pdf_page_index\":124,\"printed_page_label\":\"120\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c03cases12\",\"source_book_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:124（文字层；reader 无图像输入）",
+      "observationSummary": "支持图3-66图题（HIM指示灯）的登记，图体未目检",
+      "pdfPageIndex": 124,
+      "printedPageLabel": "120",
+      "sectionId": "c03cases12",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p125:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c03cases12-125-b02",
+      "bookRef": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_",
+      "canonicalJson": "{\"asset_id\":\"c03cases12-125-b02\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p125:e1\",\"locator\":\"MD page:125 + PDF 文本层（reader 无图像输入）\",\"observation_summary\":\"支持K线ACC线短路案例维修小结三条（加装转换插头端子软未装正、ABS控制单元损坏或因K线长期ACC电压、K线对搭铁与对电源短路时HDS/HIM表现差异），以及HDS无法进入案例（2008款雅阁3.5L）的症状与步骤1（CP3车型HDS经F-CAN连PCM、经K线连ABS/SRS/车身电气/防起动）\",\"pdf_page_index\":125,\"printed_page_label\":\"121\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c03cases12\",\"source_book_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:125 + PDF 文本层（reader 无图像输入）",
+      "observationSummary": "支持K线ACC线短路案例维修小结三条（加装转换插头端子软未装正、ABS控制单元损坏或因K线长期ACC电压、K线对搭铁与对电源短路时HDS/HIM表现差异），以及HDS无法进入案例（2008款雅阁3.5L）的症状与步骤1（CP3车型HDS经F-CAN连PCM、经K线连ABS/SRS/车身电气/防起动）",
+      "pdfPageIndex": 125,
+      "printedPageLabel": "121",
+      "sectionId": "c03cases12",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p125:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c03cases12-125-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_",
+      "canonicalJson": "{\"asset_id\":\"c03cases12-125-1\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p125:e2\",\"locator\":\"MD page:125（文字层；reader 无图像输入）\",\"observation_summary\":\"支持图3-67图题（F-CAN系统）的登记，图体未目检\",\"pdf_page_index\":125,\"printed_page_label\":\"121\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c03cases12\",\"source_book_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:125（文字层；reader 无图像输入）",
+      "observationSummary": "支持图3-67图题（F-CAN系统）的登记，图体未目检",
+      "pdfPageIndex": 125,
+      "printedPageLabel": "121",
+      "sectionId": "c03cases12",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c03cases12-126-b02",
+      "bookRef": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_",
+      "canonicalJson": "{\"asset_id\":\"c03cases12-126-b02\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p126:e1\",\"locator\":\"MD page:126 + PDF 文本层（reader 无图像输入）\",\"observation_summary\":\"支持HDS无法进入案例的三类原因与检查方法（F-CAN正常2.5V、K线正常为系统电压、SCS线未短接时5V反向供电高于5V）、实测（2.4V/11.5V/8V）与无ABS主搭铁结论、排除与维修小结，以及B-CAN短路案例（2008款雅阁3.5L）的症状与步骤1-8（ERROR2、U1280、伴随故障、逐个断单元排查、车门多路控制单元电源搭铁正常）\",\"pdf_page_index\":126,\"printed_page_label\":\"122\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c03cases12\",\"source_book_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:126 + PDF 文本层（reader 无图像输入）",
+      "observationSummary": "支持HDS无法进入案例的三类原因与检查方法（F-CAN正常2.5V、K线正常为系统电压、SCS线未短接时5V反向供电高于5V）、实测（2.4V/11.5V/8V）与无ABS主搭铁结论、排除与维修小结，以及B-CAN短路案例（2008款雅阁3.5L）的症状与步骤1-8（ERROR2、U1280、伴随故障、逐个断单元排查、车门多路控制单元电源搭铁正常）",
+      "pdfPageIndex": 126,
+      "printedPageLabel": "122",
+      "sectionId": "c03cases12",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p127:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c03cases12-127-b03",
+      "bookRef": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_",
+      "canonicalJson": "{\"asset_id\":\"c03cases12-127-b03\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p127:e1\",\"locator\":\"MD page:127 + PDF 文本层（reader 无图像输入）\",\"observation_summary\":\"支持B-CAN短路案例步骤9：测车门多路控制单元33号与35号端子（B-CAN通信线）导通，判定单元内部故障致两根通信线短路\",\"pdf_page_index\":127,\"printed_page_label\":\"123\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c03cases12\",\"source_book_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:127 + PDF 文本层（reader 无图像输入）",
+      "observationSummary": "支持B-CAN短路案例步骤9：测车门多路控制单元33号与35号端子（B-CAN通信线）导通，判定单元内部故障致两根通信线短路",
+      "pdfPageIndex": 127,
+      "printedPageLabel": "123",
+      "sectionId": "c03cases12",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p127:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c03cases12-127-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_",
+      "canonicalJson": "{\"asset_id\":\"c03cases12-127-1\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p127:e2\",\"locator\":\"MD page:127（文字层；reader 无图像输入）\",\"observation_summary\":\"支持图3-68图题（B-CAN系统）的登记，图体未目检\",\"pdf_page_index\":127,\"printed_page_label\":\"123\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c03cases12\",\"source_book_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:127（文字层；reader 无图像输入）",
+      "observationSummary": "支持图3-68图题（B-CAN系统）的登记，图体未目检",
+      "pdfPageIndex": 127,
+      "printedPageLabel": "123",
+      "sectionId": "c03cases12",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p127:e3",
+      "@type": "auto:Evidence",
+      "assetId": "c03cases12-127-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_",
+      "canonicalJson": "{\"asset_id\":\"c03cases12-127-2\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p127:e3\",\"locator\":\"MD page:127（文字层；reader 无图像输入）\",\"observation_summary\":\"支持图3-69图题（测量车门多路控制单元端子）的登记，图体未目检\",\"pdf_page_index\":127,\"printed_page_label\":\"123\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"c03cases12\",\"source_book_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:127（文字层；reader 无图像输入）",
+      "observationSummary": "支持图3-69图题（测量车门多路控制单元端子）的登记，图体未目检",
+      "pdfPageIndex": 127,
+      "printedPageLabel": "123",
+      "sectionId": "c03cases12",
       "sourceKind": "BOOK_FIGURE_DIRECT"
     },
     {
@@ -69799,6 +71938,96 @@
       "predicate": "root_cause",
       "status": null,
       "to": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1928"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0863",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0001\",\"from_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2005\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0863\",\"predicate\":\"has_part\",\"to_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2006\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0001",
+      "from": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2005",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2006"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0864",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0002\",\"from_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2005\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0864\",\"predicate\":\"has_part\",\"to_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2007\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0002",
+      "from": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2005",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2007"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0865",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0003\",\"from_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2005\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0865\",\"predicate\":\"has_part\",\"to_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2008\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0003",
+      "from": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2005",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2008"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0866",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0031\",\"from_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2001\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0866\",\"predicate\":\"root_cause\",\"to_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2009\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0031",
+      "from": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2001",
+      "predicate": "root_cause",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2009"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0867",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0039\",\"from_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2002\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0867\",\"predicate\":\"root_cause\",\"to_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2010\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0039",
+      "from": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2002",
+      "predicate": "root_cause",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2010"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0868",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0050\",\"from_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2003\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0868\",\"predicate\":\"root_cause\",\"to_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2011\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0050",
+      "from": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2003",
+      "predicate": "root_cause",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2011"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0869",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0056\",\"from_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2004\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0869\",\"predicate\":\"has_finding\",\"to_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2014\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0056",
+      "from": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2004",
+      "predicate": "has_finding",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2014"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0870",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0058\",\"from_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2004\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0870\",\"predicate\":\"has_finding\",\"to_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2013\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0058",
+      "from": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2004",
+      "predicate": "has_finding",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2013"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0871",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0065\",\"from_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2004\",\"id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:edg:0871\",\"predicate\":\"root_cause\",\"to_id\":\"book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2012\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:c03cases12:0065",
+      "from": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2004",
+      "predicate": "root_cause",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k2012"
     }
   ]
 }

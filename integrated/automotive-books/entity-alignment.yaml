@@ -1,5 +1,5 @@
 policy: equal normalized label+kind across books -> SAME_AS_CANDIDATE only; no auto same_as_verified; vehicle/transmission-variant merging forbidden without review
-candidates_total: 228
+candidates_total: 238
 candidates:
 - label_normalized: abs系统
   kind: System
@@ -57,6 +57,13 @@ candidates:
   candidate_entity_ids:
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0331
   - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0202
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
+- label_normalized: 万用表
+  kind: Tool
+  candidate_entity_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0813
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0920
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: 中间支承
@@ -304,6 +311,7 @@ candidates:
 - label_normalized: 制动主缸
   kind: Component
   candidate_entity_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1903
   - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0802
   - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1624
   - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0403
@@ -320,10 +328,25 @@ candidates:
   - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k312
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
+- label_normalized: 制动器b1
+  kind: Component
+  candidate_entity_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1007
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0724
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
+- label_normalized: 制动器b2
+  kind: Component
+  candidate_entity_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1008
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0725
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
 - label_normalized: 制动液
   kind: Material
   candidate_entity_ids:
   - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0722
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0808
   - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0806
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
@@ -354,8 +377,17 @@ candidates:
   kind: Component
   candidate_entity_ids:
   - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0416
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1905
   - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0803
   - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0412
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
+- label_normalized: 制动鼓
+  kind: Component
+  candidate_entity_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0817
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1921
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0928
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: 前驱动桥
@@ -453,6 +485,13 @@ candidates:
   - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k09
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
+- label_normalized: 单向离合器f1
+  kind: Component
+  candidate_entity_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1011
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0726
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
 - label_normalized: 单向阀
   kind: Component
   candidate_entity_ids:
@@ -494,6 +533,7 @@ candidates:
   kind: Component
   candidate_entity_ids:
   - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0519
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0825
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1527
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
@@ -561,6 +601,13 @@ candidates:
   candidate_entity_ids:
   - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0210
   - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0216
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
+- label_normalized: 变速器壳体
+  kind: Component
+  candidate_entity_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1021
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0586
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: 变速器输入轴
@@ -776,6 +823,7 @@ candidates:
   candidate_entity_ids:
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1310
   - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0713
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0918
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: 弹簧
@@ -875,6 +923,7 @@ candidates:
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1324
   - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0717
   - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0809
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0921
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: 曲轴
@@ -940,6 +989,7 @@ candidates:
   candidate_entity_ids:
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1309
   - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0721
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0910
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: 氧传感器
@@ -1178,10 +1228,18 @@ candidates:
   - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1718
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
+- label_normalized: 盘式制动器
+  kind: Component
+  candidate_entity_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1914
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0431
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
 - label_normalized: 真空助力器
   kind: Component
   candidate_entity_ids:
   - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0412
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1909
   - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0315
   - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0432
   status: PENDING_SOURCE_VERSION_REVIEW
@@ -1200,6 +1258,20 @@ candidates:
   candidate_entity_ids:
   - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0204
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0309
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
+- label_normalized: 离合器c1
+  kind: Component
+  candidate_entity_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1004
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0721
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
+- label_normalized: 离合器c2
+  kind: Component
+  candidate_entity_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1005
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0722
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: 离合器主缸
@@ -1327,6 +1399,7 @@ candidates:
   - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0527
   - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0521
   - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0723
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0828
   - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k239
   - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0912
   - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1752
@@ -1566,8 +1639,10 @@ candidates:
 - label_normalized: 轮胎
   kind: Component
   candidate_entity_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0830
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1302
   - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0714
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0908
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: 轮辋
@@ -1575,6 +1650,7 @@ candidates:
   candidate_entity_ids:
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1304
   - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0705
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0909
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: 轮速传感器
@@ -1769,6 +1845,7 @@ candidates:
   kind: Component
   candidate_entity_ids:
   - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0523
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0823
   - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0804
   - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1628
   status: PENDING_SOURCE_VERSION_REVIEW
@@ -1778,6 +1855,13 @@ candidates:
   candidate_entity_ids:
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1335
   - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0722
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
+- label_normalized: 鼓式制动器
+  kind: Component
+  candidate_entity_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1913
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0428
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 verified_same_as: []

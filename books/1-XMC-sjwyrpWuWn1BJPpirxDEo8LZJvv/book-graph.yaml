@@ -1,7 +1,7 @@
 book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
 schema_version: 1.0.0
 ontology_version: automotive-books-kg-ontology-1.0
-graph_revision: 9
+graph_revision: 10
 source:
   drive_file_id: 1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
   title: 汽车自动变速器精品学习教程
@@ -1244,6 +1244,194 @@ entities:
   label: 超速行星排
   kind: Component
   applicability: 丰田A341E自动变速器
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1001
+  label: 丰田A341E自动变速器
+  kind: System
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1002
+  label: 超速行星排
+  kind: Component
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1003
+  label: 离合器C0
+  kind: Component
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1004
+  label: 离合器C1
+  kind: Component
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1005
+  label: 离合器C2
+  kind: Component
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1006
+  label: 制动器B0
+  kind: Component
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1007
+  label: 制动器B1
+  kind: Component
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1008
+  label: 制动器B2
+  kind: Component
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1009
+  label: 制动器B3
+  kind: Component
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1010
+  label: 单向离合器F0
+  kind: Component
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1011
+  label: 单向离合器F1
+  kind: Component
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1012
+  label: 单向离合器F2
+  kind: Component
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1013
+  label: 共用太阳轮
+  kind: Component
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1014
+  label: 前内齿圈
+  kind: Component
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1015
+  label: 前行星架
+  kind: Component
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1016
+  label: 后内齿圈
+  kind: Component
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1017
+  label: 后行星架
+  kind: Component
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1018
+  label: 超速太阳轮
+  kind: Component
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1019
+  label: 超速行星架
+  kind: Component
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1020
+  label: 超速内齿圈
+  kind: Component
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1021
+  label: 变速器壳体
+  kind: Component
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1022
+  label: 发动机制动
+  kind: Concept
+  applicability: ''
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1023
+  label: P位
+  kind: Concept
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1024
+  label: R位
+  kind: Concept
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1025
+  label: N位
+  kind: Concept
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1026
+  label: D1档
+  kind: Concept
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1027
+  label: 21档
+  kind: Concept
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1028
+  label: D2档
+  kind: Concept
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1029
+  label: 22档
+  kind: Concept
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1030
+  label: D3档
+  kind: Concept
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1031
+  label: 23档
+  kind: Concept
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1032
+  label: D4档（超速档）
+  kind: Concept
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1033
+  label: L1档
+  kind: Concept
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1034
+  label: L2档
+  kind: Concept
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1035
+  label: D2档升D3档过程
+  kind: Concept
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1036
+  label: D3档与D4档互换过程
+  kind: Concept
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1037
+  label: 图5-27 A341E四速辛普森式自动变速器动力传递路线
+  kind: Document
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1038
+  label: 图5-28 A341E自动变速器P位动力传递路线
+  kind: Document
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1039
+  label: 图5-29 A341E自动变速器R位动力传递路线
+  kind: Document
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1040
+  label: 图5-30 A341E自动变速器N位动力传递路线
+  kind: Document
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1041
+  label: 图5-31 A341E自动变速器D1和21档动力传递路线
+  kind: Document
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1042
+  label: 图5-32 A341E自动变速器D2和22档动力传递路线
+  kind: Document
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1043
+  label: 图5-33 A341E自动变速器D3和23档动力传递路线
+  kind: Document
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1044
+  label: 图5-34 A341E自动变速器D4档动力传递路线
+  kind: Document
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1045
+  label: 图5-35 A341E自动变速器L1档动力传递路线
+  kind: Document
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1046
+  label: 图5-36 A341E自动变速器L2档动力传递路线
+  kind: Document
+  applicability: 丰田A341E
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1047
+  label: 表5-4 换档过程分析
+  kind: Document
+  applicability: 丰田A341E
 claims:
 - subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k01
   predicate: operating_characteristic
@@ -14912,6 +15100,983 @@ claims:
   - '适用对象: 丰田A341E自动变速器'
   counterexamples: ''
   unknowns: 图未目检
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0001
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1024
+  predicate: achieves_reverse_by
+  object_id: null
+  value: 输入轴与输出轴转向相反
+  statement: R 位动力传递分析的收尾（承接上一页残句）指出：该档位下输入轴与输出轴转向相反，据此实现倒档传动。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p116:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 变
+  - 速
+  - 杆
+  - 位
+  - 于
+  - R
+  - 位
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: 该句承接 pdf 115 页（m05d 范围）残句，『圈也逆时针转动而输出动力』中『圈』所指元件名在上一页，本范围无法确认
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0002
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1024
+  predicate: provides_engine_braking
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1022
+  value: null
+  statement: R 位没有使用单向离合器，因此在倒档行车时可以获得发动机制动效果。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p116:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 倒
+  - 档
+  - 行
+  - 车
+  - 时
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0003
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1025
+  predicate: has_working_elements
+  object_id: null
+  value: 离合器C0、单向离合器F0
+  statement: 变速杆在 N 位时只有离合器 C0 和单向离合器 F0 工作，离合器 C1 与 C2 均不参与，因而没有动力传递过程，行星齿轮机构处于空档状态。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p116:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 变
+  - 速
+  - 杆
+  - 位
+  - 于
+  - N
+  - 位
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0004
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1026
+  predicate: same_operation_as
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1027
+  value: null
+  statement: D1 档与 21 档的工作情况完全相同，书中将二者合并分析；D 与 2 代表变速杆位置，下脚标 1 代表 1 档传动。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p116:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0005
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1026
+  predicate: has_working_elements
+  object_id: null
+  value: 离合器C0、C2，单向离合器F0、F1
+  statement: D1 档和 21 档行车时，参与工作的执行元件为离合器 C0、C2 与单向离合器 F0、F1。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p116:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - '1'
+  - 档
+  - 或
+  - '2'
+  - '1'
+  - 档
+  - 行
+  - 车
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0006
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1037
+  predicate: depicts
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1001
+  value: null
+  statement: 图5-27 给出丰田 A341E 四速辛普森式自动变速器的动力传递路线（按图题登记，图面未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p116:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: 图面未目检（reader 无图像输入），仅登记图题
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0007
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1038
+  predicate: depicts
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1023
+  value: null
+  statement: 图5-28 给出丰田 A341E 自动变速器 P 位的动力传递路线（按图题登记，图面未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p116:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: 图面未目检（reader 无图像输入），仅登记图题
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0008
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1039
+  predicate: depicts
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1024
+  value: null
+  statement: 图5-29 给出丰田 A341E 自动变速器 R 位的动力传递路线（按图题登记，图面未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p116:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: 图面未目检（reader 无图像输入），仅登记图题
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0009
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1026
+  predicate: power_flow
+  object_id: null
+  value: C0、F0使超速行星排整体顺时针转；C2经C0、F0向前内齿圈传力
+  statement: D1/21 档时，C0 与 F0 工作使超速行星排整体顺时针转动；C2 工作把发动机动力经 C0、F0 传给前内齿圈并使其顺时针旋转。起步瞬间前行星架与后内齿圈因连接输出轴阻力大而转速为零，起步后转速也很低。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p117:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - '1'
+  - 档
+  - 或
+  - '2'
+  - '1'
+  - 档
+  - 行
+  - 车
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0010
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1011
+  predicate: locks
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1017
+  value: null
+  statement: D1/21 档中，前内齿圈顺时针转带动前行星轮使共用太阳轮逆时针转，太阳轮再带动后行星轮顺时针转并有沿后内齿圈内壁逆时针爬行的趋势；单向离合器 F1 的锁止使后行星架不能逆时针转动，且 F1 产生的力大于汽车输出轴阻力。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p117:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - '1'
+  - 档
+  - 或
+  - '2'
+  - '1'
+  - 档
+  - 行
+  - 车
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0011
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1026
+  predicate: power_flow_type
+  object_id: null
+  value: 双排传力
+  statement: D1/21 档时后行星轮的顺时针转动驱动后内齿圈把动力输出，同时前内齿圈带动前行星架顺时针转动也分担一部分动力输出，因此该档属于双排传力。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p117:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - '1'
+  - 档
+  - 或
+  - '2'
+  - '1'
+  - 档
+  - 行
+  - 车
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0012
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1028
+  predicate: has_working_elements
+  object_id: null
+  value: 离合器C0、C2，单向离合器F0、F2，制动器B1
+  statement: D2 档和 22 档行车时，参与工作的执行元件为离合器 C0、C2，单向离合器 F0、F2 以及制动器 B1。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p117:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - '2'
+  - 档
+  - 或
+  - '2'
+  - '2'
+  - 档
+  - 行
+  - 车
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0013
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1013
+  predicate: is_held_by
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1007
+  value: null
+  statement: D2/22 档时共用太阳轮有逆时针转动趋势，但制动器 B1 与单向离合器 F2 共同阻止其逆时针转动，使共用太阳轮被固定；前行星轮顺时针转动的同时在固定的共用太阳轮上向前滚动，使前行星架顺时针转动输出动力。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p117:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - '2'
+  - 档
+  - 或
+  - '2'
+  - '2'
+  - 档
+  - 行
+  - 车
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0014
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1028
+  predicate: power_flow_type
+  object_id: null
+  value: 单排传力
+  statement: D2/22 档时与输出轴相连的后内齿圈顺时针转动并带动后行星轮在固定的共用太阳轮上向前滚动，因 F1 不能阻止后行星架顺时针转动，后排行星架未被固定而顺时针空转、不参与传力，因此该档属于单排传力。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p117:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - '2'
+  - 档
+  - 或
+  - '2'
+  - '2'
+  - 档
+  - 行
+  - 车
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0015
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1040
+  predicate: depicts
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1025
+  value: null
+  statement: 图5-30 给出丰田 A341E 自动变速器 N 位的动力传递路线（按图题登记，图面未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p117:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: 图面未目检（reader 无图像输入），仅登记图题
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0016
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1041
+  predicate: depicts
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1026
+  value: null
+  statement: 图5-31 给出丰田 A341E 自动变速器 D1 档和 21 档的动力传递路线（按图题登记，图面未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p117:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: 图面未目检（reader 无图像输入），仅登记图题
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0017
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1030
+  predicate: has_working_elements
+  object_id: null
+  value: 离合器C0、C1、C2，单向离合器F0，制动器B1
+  statement: D3 档和 23 档行车时，参与工作的执行元件为离合器 C0、C1、C2，单向离合器 F0 以及制动器 B1。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p118:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - '3'
+  - 档
+  - 或
+  - '2'
+  - '3'
+  - 档
+  - 行
+  - 车
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0018
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1030
+  predicate: has_transmission_ratio
+  object_id: null
+  value: 1（直接档）
+  statement: D3/23 档时 C0 与 F0 使超速行星排整体顺时针转，C1 与 C2 把来自变矩器涡轮的转矩经 C0、F0 分别传给共用太阳轮和前内齿圈并使其同速旋转，前行星轮无自转，后行星架转速也与机构相同，整个行星齿轮机构形成整体、与输入轴转速相同，传动比等于 1，为直接档。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p118:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - '3'
+  - 档
+  - 或
+  - '2'
+  - '3'
+  - 档
+  - 行
+  - 车
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0019
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1032
+  predicate: has_working_elements
+  object_id: null
+  value: 离合器C1、C2，制动器B0、B1
+  statement: D4 档行车时，参与工作的执行元件为离合器 C1、C2 与制动器 B0、B1。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p118:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - '4'
+  - 档
+  - 行
+  - 车
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0020
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1042
+  predicate: depicts
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1028
+  value: null
+  statement: 图5-32 给出丰田 A341E 自动变速器 D2 档和 22 档的动力传递路线（按图题登记，图面未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p118:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: 图面未目检（reader 无图像输入），仅登记图题
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0021
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1043
+  predicate: depicts
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1030
+  value: null
+  statement: 图5-33 给出丰田 A341E 自动变速器 D3 档和 23 档的动力传递路线（按图题登记，图面未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p118:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: 图面未目检（reader 无图像输入），仅登记图题
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0022
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1044
+  predicate: depicts
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1032
+  value: null
+  statement: 图5-34 给出丰田 A341E 自动变速器 D4 档的动力传递路线（按图题登记，图面未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p118:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: 图面未目检（reader 无图像输入），仅登记图题
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0023
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1006
+  predicate: fixes
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1018
+  value: null
+  statement: D4 档时超速制动器 B0 进入工作、固定超速太阳轮，由超速行星架驱动超速内齿圈转动，超速行星排传动比小于 1；C1 与 C2 工作使前后行星排传动比为 1，故整个行星齿轮机构传动比小于 1，实现第 4 个前进档。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p119:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - '4'
+  - 档
+  - 行
+  - 车
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0024
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1032
+  predicate: also_known_as
+  object_id: null
+  value: 超速档，简称OD档（Over/Drive）
+  statement: D4 档一般被称为超速档，简称 OD 档（Over/Drive）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p119:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0025
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1033
+  predicate: has_working_elements
+  object_id: null
+  value: 离合器C0、C2，制动器B2，单向离合器F0
+  statement: L1 档行车时，参与工作的执行元件为离合器 C0、C2，制动器 B2 以及单向离合器 F0。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p119:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - L
+  - '1'
+  - 档
+  - 行
+  - 车
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0026
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1008
+  predicate: replaces
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1011
+  value: null
+  statement: L1 档的传动比与 D1 档、21 档相同，区别在于用制动器 B2 代替单向离合器 F1，使汽车产生发动机制动效果。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p119:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - L
+  - '1'
+  - 档
+  - 行
+  - 车
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0027
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1022
+  predicate: defined_as
+  object_id: null
+  value: 放松加速踏板后利用车辆惯性反拖怠速发动机曲轴以消耗动能减速
+  statement: 发动机制动指车辆行驶中驾驶人放松加速踏板后，因汽车质量较大、惯性使车辆仍按原速行驶，并经传动系反拖处于怠速运转的发动机曲轴，以此消耗汽车动能达到减速目的。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p119:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 车
+  - 辆
+  - 行
+  - 驶
+  - 中
+  - 驾
+  - 驶
+  - 人
+  - 放
+  - 松
+  - 加
+  - 速
+  - 踏
+  - 板
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0028
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1026
+  predicate: lacks_engine_braking_because
+  object_id: null
+  value: 单向离合器F1不能阻止后行星架顺时针转动，靠后行星架加速运转消耗整车动能效果十分有限
+  statement: D1 档和 21 档没有发动机制动：放松加速踏板时前内齿圈以怠速转速运转，前行星架因整车惯性转速大降并带动前行星轮、共用太阳轮转动，使后行星架加速顺时针转动；但单向离合器 F1 不能阻止后行星架顺时针转动，靠质量很小的后行星架加速运转来消耗整车动能效果十分有限。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p119:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - '1'
+  - 档
+  - 或
+  - '2'
+  - '1'
+  - 档
+  - 行
+  - 车
+  - 、
+  - 驾
+  - 驶
+  - 人
+  - 完
+  - 全
+  - 放
+  - 松
+  - 加
+  - 速
+  - 踏
+  - 板
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0029
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1033
+  predicate: engine_braking_mechanism
+  object_id: null
+  value: 制动器B2双向固定后行星架，放松踏板时前内齿圈以高于怠速转速运转并从输入轴传出动力
+  statement: L1 档时制动器 B2 与单向离合器 F1 并联、双向固定后行星架：前进时 B2 阻止后行星架逆时针转动的功能与 F1 相同，保证动力从输出轴传出；放松加速踏板时后行星架被 B2 固定，车辆惯性前冲使后内齿圈带动后行星轮顺时针转、太阳轮被驱动逆时针转，前排中前行星轮加速转动，驱动前内齿圈以高于发动机怠速的转速运转并从输入轴传出动力，产生发动机制动效果。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p119:e1
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p120:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - L
+  - '1'
+  - 档
+  - 行
+  - 车
+  - 、
+  - 驾
+  - 驶
+  - 人
+  - 放
+  - 松
+  - 加
+  - 速
+  - 踏
+  - 板
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0030
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1045
+  predicate: depicts
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1033
+  value: null
+  statement: 图5-35 给出丰田 A341E 自动变速器 L1 档的动力传递路线（按图题登记，图面未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p119:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: 图面未目检（reader 无图像输入），仅登记图题
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0031
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1034
+  predicate: has_working_elements
+  object_id: null
+  value: 离合器C0、C2，制动器B1、B3，单向离合器F0
+  statement: L2 档行车时，参与工作的执行元件为离合器 C0、C2，制动器 B1、B3 以及单向离合器 F0。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p120:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - L
+  - '2'
+  - 档
+  - 行
+  - 车
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0032
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1034
+  predicate: differs_from
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1028
+  value: 以制动器B3代替制动器B1和单向离合器F2
+  statement: L2 档的传动比与 D2 档、22 档相同，不同之处在于以制动器 B3 取代原先共同起作用的制动器 B1 与单向离合器 F2，从而让汽车获得发动机制动效果。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p120:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - L
+  - '2'
+  - 档
+  - 行
+  - 车
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0033
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1028
+  predicate: lacks_engine_braking_because
+  object_id: null
+  value: B1与F2无法阻止太阳轮顺时针转动
+  statement: D2 档和 22 档在完全放松加速踏板时，自动变速器内部发生的情况与 D1 档、21 档完全相同；制动器 B1 与单向离合器 F2 均无法阻止太阳轮沿顺时针方向转动，故可认为这两个档位没有发动机制动效果。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p120:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - '2'
+  - 档
+  - 或
+  - '2'
+  - '2'
+  - 档
+  - 行
+  - 车
+  - 、
+  - 驾
+  - 驶
+  - 人
+  - 完
+  - 全
+  - 放
+  - 松
+  - 加
+  - 速
+  - 踏
+  - 板
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0034
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1009
+  predicate: grounds
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1013
+  value: null
+  statement: L2 档时制动器 B3 把共用太阳轮与变速器壳体相连：行车时 B3 使共用太阳轮不能逆时针转动的作用与 B1 加 F2 相同；驾驶人完全放松加速踏板时，前行星架带动前行星轮在被 B3 固定的共用太阳轮上滚动，同时驱动后内齿圈以超过发动机怠速的转速运转，并把动力从输入轴送出，产生发动机制动效果。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p120:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - L
+  - '2'
+  - 档
+  - 行
+  - 车
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0035
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1022
+  predicate: usage_guidance
+  object_id: null
+  value: 正常行驶用无发动机制动的档经济性好；下坡弯道需控速时用有发动机制动的档好
+  statement: 档位有无发动机制动由车辆使用要求决定，不能一概而论其好坏：正常使用中放松加速踏板滑行时，无发动机制动的档车速下降较少、经济性较好；在下坡弯道行驶需要控制车速时，有发动机制动的档更好。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p120:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0036
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1022
+  predicate: general_rule
+  object_id: null
+  value: 用单向离合器的档（D1、21、D2、22）无发动机制动；用制动器代替单向离合器的档（L1、L2等）有发动机制动
+  statement: 由各档分析可得普遍结论：靠单向离合器实现固定的档位（如 D1、21、D2、22 档）没有发动机制动效果；用制动器代替单向离合器的档位（如 L1、L2 档等）具有发动机制动效果。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p120:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0037
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1007
+  predicate: also_used_for
+  object_id: null
+  value: 在D3、23、D4档配合工作以减小换档冲击和振动
+  statement: D3 档、23 档、D4 档本不需要制动器 B1 工作，但为了减小换档的冲击和振动，仍需要制动器 B1 参与工作——这是单向离合器之外保证换档平顺的安排。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p120:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - '3'
+  - 档
+  - 、
+  - '2'
+  - '3'
+  - 档
+  - 、
+  - D
+  - '4'
+  - 档
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0038
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1001
+  predicate: shift_constraint
+  object_id: null
+  value: 自动变速器换档不能经过空档
+  statement: 手动变速器换档需经过空档，但自动变速器换档不能经过空档：驾驶人只能用加速踏板控制车速、并不知道何时换档而不会放松踏板，若换档经过空档位置会引起发动机转速突然变化。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p120:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0039
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1046
+  predicate: depicts
+  object_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1034
+  value: null
+  statement: 图5-36 给出丰田 A341E 自动变速器 L2 档的动力传递路线（按图题登记，图面未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p120:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: 图面未目检（reader 无图像输入），仅登记图题
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0040
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1035
+  predicate: failure_mode
+  object_id: null
+  value: B1泄油快于C1加油：两者均不起作用，变速器进入D1档，引起严重换档冲击
+  statement: D2 档换 D3 档若同时操作制动器 B1 与离合器 C1 而同步精度不足：当 B1 泄油速度快于 C1 加油速度时，会有一段时间 B1 与 C1 均不起作用，此时仅 C0、F0、C2 工作且单向离合器无需液压力即可工作，变速器会进入 D1 档，引起严重的换档冲击。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p121:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - '2'
+  - 档
+  - 换
+  - D
+  - '3'
+  - 档
+  - 、
+  - B
+  - '1'
+  - 泄
+  - 油
+  - 速
+  - 度
+  - 快
+  - 于
+  - C
+  - '1'
+  - 加
+  - 油
+  - 速
+  - 度
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0041
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1035
+  predicate: failure_mode
+  object_id: null
+  value: B1泄油慢于C1加油：两者同时作用，行星齿轮机构如同被同时挂入两个档位而产生运动干涉，执行元件被迫打滑、过度磨损
+  statement: D2 档换 D3 档时若制动器 B1 泄油速度低于离合器 C1 加油速度，会有一段时间 B1 与 C1 同时起作用，行星齿轮机构如同手动变速器被同时挂入两个档位一般产生运动干涉，换档执行元件被迫打滑，导致元件过度磨损。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p121:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - '2'
+  - 档
+  - 换
+  - D
+  - '3'
+  - 档
+  - 、
+  - B
+  - '1'
+  - 泄
+  - 油
+  - 速
+  - 度
+  - 低
+  - 于
+  - C
+  - '1'
+  - 加
+  - 油
+  - 速
+  - 度
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0042
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1026
+  predicate: shift_sequence
+  object_id: null
+  value: D1↔D2换档经B1与F2、F1衔接，不出现空档环节
+  statement: D1 档时共用太阳轮逆时针转动；D1 升 D2 即向 B1 加油，加油完成前太阳轮仍可逆时针转、车辆保持 D1 档；B1 通过固定 F2 外圈单向固定太阳轮，加油一结束 F2 立即阻止太阳轮逆时针转，故升档无空档环节。D2 降 D1 时，B1 未丧失固定 F2 外圈功能前 F2 在逆时针方向阻止太阳轮转动；B1 失效后太阳轮即可逆时针转，而 F1 无需液压力促动便立即阻止后行星架逆时针转，以
+    D1 档传动比行驶，同样不出现空档阶段。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p121:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0043
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1047
+  predicate: has_value
+  object_id: null
+  value: D1档：共用太阳轮逆时针；工作执行元件C0、F0、C2、F1
+  statement: 表5-4 中 D1 档一行：共用太阳轮的旋转方向为逆时针，该档工作的执行元件为 C0、F0、C2、F1。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p121:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: 表中未指明适用车型（依上下文为丰田A341E）
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0044
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1047
+  predicate: has_value
+  object_id: null
+  value: D2档：共用太阳轮固定；工作执行元件C0、F0、C2、B1、F2
+  statement: 表5-4 中 D2 档一行：共用太阳轮处于固定状态，该档工作的执行元件为 C0、F0、C2、B1、F2。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p121:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: 表中未指明适用车型（依上下文为丰田A341E）
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0045
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1047
+  predicate: has_value
+  object_id: null
+  value: D3档：共用太阳轮顺时针；工作执行元件C0、F0、C1、C2、B1
+  statement: 表5-4 中 D3 档一行：共用太阳轮的旋转方向为顺时针，该档工作的执行元件为 C0、F0、C1、C2、B1。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p121:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: 表中未指明适用车型（依上下文为丰田A341E）
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0046
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1035
+  predicate: shift_sequence
+  object_id: null
+  value: 在原有执行元件组合C0、F0、C2、B1、F2之上再投入离合器C1
+  statement: D2 升 D3 是在原有执行元件组合（C0、F0、C2、B1、F2）之上再投入离合器 C1 的过程：C1 把动力传给共用太阳轮，其连接未完成时太阳轮固定、车辆以 D2 档行驶；C1 一旦接合，变矩器输出的转矩便马上带动共用太阳轮顺时针转，升入 D3 档；若 C1 因泄油丧失传递转矩功能，因 B1 一直工作，F2 立即阻止共用太阳轮逆时针转，即降回 D2 档。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p121:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0047
+  subject_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1036
+  predicate: shift_sequence
+  object_id: null
+  value: 需单向离合器F0协调；C0泄油与B0加油同时进行，泄油速度快于加油速度
+  statement: D3 与 D4 之间变换需要单向离合器 F0 在中间协调：离合器 C0 的泄油和制动器 B0 的加油必须同时进行；为防止同时挂入两个档引起运动干涉，液压元件泄油速度快于加油速度，故 D3 升 D4 中会出现 C0 与 B0 均不工作的阶段，此时超速太阳轮既不与超速行星架连接也不被固定，F0 阻止超速太阳轮转速超过超速行星架而将其连在一起（如同 C0 仍在工作）；B0 接合后超速太阳轮被固定，F0
+    不妨碍超速行星架转动，自动变速器进入 D4 档。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p121:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - D
+  - '3'
+  - 档
+  - 升
+  - 入
+  - D
+  - '4'
+  - 档
+  - '适用对象: 丰田A341E'
+  counterexamples: ''
+  unknowns: D4 档降入 D3 档的过程在 pdf 122 页（下一章范围），本范围未覆盖
 edges:
 - predicate: occurs_in
   claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:c03s2t4:0002
@@ -16278,6 +17443,96 @@ edges:
   to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0920
   predicate: prevents_rotation
   claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0075
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0274
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1024
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1022
+  predicate: provides_engine_braking
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0002
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0275
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1026
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1027
+  predicate: same_operation_as
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0004
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0276
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1037
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1001
+  predicate: depicts
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0006
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0277
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1038
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1023
+  predicate: depicts
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0007
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0278
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1039
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1024
+  predicate: depicts
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0008
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0279
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1011
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1017
+  predicate: locks
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0010
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0280
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1013
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1007
+  predicate: is_held_by
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0013
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0281
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1040
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1025
+  predicate: depicts
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0015
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0282
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1041
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1026
+  predicate: depicts
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0016
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0283
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1042
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1028
+  predicate: depicts
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0020
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0284
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1043
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1030
+  predicate: depicts
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0021
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0285
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1044
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1032
+  predicate: depicts
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0022
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0286
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1006
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1018
+  predicate: fixes
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0023
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0287
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1008
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1011
+  predicate: replaces
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0026
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0288
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1045
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1033
+  predicate: depicts
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0030
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0289
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1034
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1028
+  predicate: differs_from
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0032
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0290
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1009
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1013
+  predicate: grounds
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0034
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0291
+  from_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1046
+  to_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1034
+  predicate: depicts
+  claim_id: claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05e:0039
 evidence:
 - id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0060:e01
   source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
@@ -19399,6 +20654,176 @@ evidence:
   source_kind: BOOK_FIGURE_DIRECT
   observation_summary: 图5-27为A341E四速辛普森式自动变速器动力传递路线图，仅图题入文字层，图未目检
   reader_model: glm-flash-free
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p116:e1
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 116
+  printed_page_label: '108'
+  section_id: m05e
+  asset_id: m05e-116-b05
+  locator: MD page:116（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页正文支持：R 位以输入输出轴反向实现倒档、R 位因未用单向离合器在倒档有发动机制动、N 位仅 C0 与 F0 工作而无动力传递、D1/21 档工作元件为 C0、C2、F0、F1
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p116:e2
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 116
+  printed_page_label: '108'
+  section_id: m05e
+  asset_id: m05e-116-1
+  locator: MD page:116 图5-27（文字层；reader 无图像输入，仅图题）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图5-27 题注给出 A341E 四速辛普森式自动变速器的整体动力传递路线，图面未目检
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p116:e3
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 116
+  printed_page_label: '108'
+  section_id: m05e
+  asset_id: m05e-116-2
+  locator: MD page:116 图5-28（文字层；reader 无图像输入，仅图题）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图5-28 题注标明该图为丰田 A341E 自动变速器 P 位动力传递路线，图面未目检
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p116:e4
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 116
+  printed_page_label: '108'
+  section_id: m05e
+  asset_id: m05e-116-3
+  locator: MD page:116 图5-29（文字层；reader 无图像输入，仅图题）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图5-29 题注标明该图为丰田 A341E 自动变速器 R 位动力传递路线，图面未目检
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p117:e1
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 117
+  printed_page_label: '109'
+  section_id: m05e
+  asset_id: m05e-117-b04
+  locator: MD page:117（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页正文支持：D1/21 档超速排整体转动、C2 经 C0/F0 向前内齿圈传力、F1 锁止后行星架、双排传力；D2/22 档工作元件、B1 与 F2 固定共用太阳轮、后排行星架空转、单排传力
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p117:e2
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 117
+  printed_page_label: '109'
+  section_id: m05e
+  asset_id: m05e-117-1
+  locator: MD page:117 图5-30（文字层；reader 无图像输入，仅图题）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图5-30 题注标明该图为丰田 A341E 自动变速器 N 位动力传递路线，图面未目检
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p117:e3
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 117
+  printed_page_label: '109'
+  section_id: m05e
+  asset_id: m05e-117-2
+  locator: MD page:117 图5-31（文字层；reader 无图像输入，仅图题）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图5-31 题注标明该图为丰田 A341E 自动变速器 D1 和 21 档动力传递路线，图面未目检
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p118:e1
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 118
+  printed_page_label: '110'
+  section_id: m05e
+  asset_id: m05e-118-b03
+  locator: MD page:118（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页正文支持：D3/23 档工作元件 C0、C1、C2、F0、B1，C1 与 C2 分别向共用太阳轮和前内齿圈传力使机构成整体、传动比等于 1 为直接档；D4 档工作元件 C1、C2、B0、B1
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p118:e2
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 118
+  printed_page_label: '110'
+  section_id: m05e
+  asset_id: m05e-118-1
+  locator: MD page:118 图5-32（文字层；reader 无图像输入，仅图题）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图5-32 题注标明该图为丰田 A341E 自动变速器 D2 和 22 档动力传递路线，图面未目检
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p118:e3
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 118
+  printed_page_label: '110'
+  section_id: m05e
+  asset_id: m05e-118-2
+  locator: MD page:118 图5-33（文字层；reader 无图像输入，仅图题）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图5-33 题注标明该图为丰田 A341E 自动变速器 D3 和 23 档动力传递路线，图面未目检
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p118:e4
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 118
+  printed_page_label: '110'
+  section_id: m05e
+  asset_id: m05e-118-3
+  locator: MD page:118 图5-34（文字层；reader 无图像输入，仅图题）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图5-34 题注标明该图为丰田 A341E 自动变速器 D4 档动力传递路线，图面未目检
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p119:e1
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 119
+  printed_page_label: '111'
+  section_id: m05e
+  asset_id: m05e-119-b02
+  locator: MD page:119（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页正文支持：D4 档 B0 固定超速太阳轮使整体传动比小于 1、D4 又称超速档 OD 档；L1 档工作元件 C0、C2、B2、F0；L1 以 B2 取代 F1 获得发动机制动；发动机制动定义；D1/21 无发动机制动的原因；L1 发动机制动实现过程（上半）
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p119:e2
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 119
+  printed_page_label: '111'
+  section_id: m05e
+  asset_id: m05e-119-1
+  locator: MD page:119 图5-35（文字层；reader 无图像输入，仅图题）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图5-35 题注标明该图为丰田 A341E 自动变速器 L1 档动力传递路线，图面未目检
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p120:e1
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 120
+  printed_page_label: '112'
+  section_id: m05e
+  asset_id: m05e-120-b02
+  locator: MD page:120（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页正文支持：L1 发动机制动收尾；L2 档工作元件 C0、C2、B1、B3、F0；L2 以 B3 取代 B1 和 F2；D2/22 无发动机制动；B3 连接共用太阳轮与壳体的 L2 发动机制动机理；档位选用建议；单向离合器档无发动机制动的普遍结论；B1 在 D3/23/D4 减小换档冲击；换档不经空档
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p120:e2
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 120
+  printed_page_label: '112'
+  section_id: m05e
+  asset_id: m05e-120-1
+  locator: MD page:120 图5-36（文字层；reader 无图像输入，仅图题）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图5-36 题注标明该图为丰田 A341E 自动变速器 L2 档动力传递路线，图面未目检
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p121:e1
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 121
+  printed_page_label: '113'
+  section_id: m05e
+  asset_id: m05e-121-b02
+  locator: MD page:121（文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页正文支持：D2 升 D3 时 B1 泄油与 C1 加油不同步的两种失效后果；D1 与 D2 互换经 F2、F1 衔接无空档；D2 升 D3 增加 C1 的换档过程；D3 与 D4 互换由 F0 协调、C0 泄油与 B0 加油同时进行
+  reader_model: kimi-for-coding
+- id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p121:e2
+  source_book_id: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv
+  pdf_page_index: 121
+  printed_page_label: '113'
+  section_id: m05e
+  asset_id: m05e-121-1
+  locator: MD page:121 表5-4 + 源 PDF page index 121 词坐标重建（reader 无图像输入）
+  source_kind: BOOK_TABLE_DIRECT
+  observation_summary: 表5-4 换档过程分析：D1 档太阳轮逆时针、元件 C0/F0/C2/F1；D2 档太阳轮固定、元件 C0/F0/C2/B1/F2；D3 档太阳轮顺时针、元件 C0/F0/C1/C2/B1；MD 层打散，经 PDF 词坐标重建并逐格核对一致
+  reader_model: kimi-for-coding
 sections:
 - id: c03s2t4
   label: 模块三 课题二 液力变矩器、课题三 综合式液力变矩器（工作特性）+ 课题四 带锁止离合器的综合式液力变矩器首页（pdf 60-71）
@@ -19445,14 +20870,19 @@ sections:
   start_pdf_page: 110
   end_pdf_page: 115
   section_status: EXTRACTED
+- id: m05e
+  label: 模块五 课题三（续）A341E 各档动力传递与换档过程（R 位收尾、D1-D3、表5-4 词坐标重建；图5-27~5-36；D4 降 D3 续于 pdf 122）
+  start_pdf_page: 116
+  end_pdf_page: 121
+  section_status: EXTRACTED
 coverage_summary:
   pages_total: 404
-  pages_processed: 66
-  pages_blocked: 338
-  assets_total: 127
-  assets_processed: 102
-  sections_total: 9
-  sections_closed: 9
+  pages_processed: 72
+  pages_blocked: 332
+  assets_total: 144
+  assets_processed: 109
+  sections_total: 10
+  sections_closed: 10
 review_status: GENERATED_REVIEW_PENDING
 page_ledger_ref: page-ledger.yaml
 generation_receipt:
@@ -19462,7 +20892,7 @@ generation_receipt:
   - glm-flash-user
   - kimi-for-coding
   - main-session (GLM-5.4)
-  generated_utc: '2026-12-03T19:56:43+00:00'
+  generated_utc: '2026-12-03T20:10:31+00:00'
   source_pdf_sha256: ae8b6048e6b8b7a2adc001bc0fca19826e895c4f74f8a26d9cf616b1b6ed1f69
   chapters:
   - c03s2t4
@@ -19474,5 +20904,6 @@ generation_receipt:
   - m05b
   - m05c
   - m05d
+  - m05e
   observations: local-private (not committed); evidence observation_summary in graph
   rights_note: local processing only; no external API upload performed

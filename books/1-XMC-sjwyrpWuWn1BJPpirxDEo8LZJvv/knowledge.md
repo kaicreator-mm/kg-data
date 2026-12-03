@@ -1753,3 +1753,97 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e3.  
 - **has_figure**: 图5-27给出的是A341E四速辛普森式自动变速器的动力传递路线（本页文字层仅见图题，图本体未目检）。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e4.  
+- **achieves_reverse_by**: R 位动力传递分析的收尾（承接上一页残句）指出：该档位下输入轴与输出轴转向相反，据此实现倒档传动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p116:e1.  
+- **provides_engine_braking**: R 位没有使用单向离合器，因此在倒档行车时可以获得发动机制动效果。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p116:e1.  
+- **has_working_elements**: 变速杆在 N 位时只有离合器 C0 和单向离合器 F0 工作，离合器 C1 与 C2 均不参与，因而没有动力传递过程，行星齿轮机构处于空档状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p116:e1.  
+- **same_operation_as**: D1 档与 21 档的工作情况完全相同，书中将二者合并分析；D 与 2 代表变速杆位置，下脚标 1 代表 1 档传动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p116:e1.  
+- **has_working_elements**: D1 档和 21 档行车时，参与工作的执行元件为离合器 C0、C2 与单向离合器 F0、F1。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p116:e1.  
+- **depicts**: 图5-27 给出丰田 A341E 四速辛普森式自动变速器的动力传递路线（按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p116:e2.  
+- **depicts**: 图5-28 给出丰田 A341E 自动变速器 P 位的动力传递路线（按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p116:e3.  
+- **depicts**: 图5-29 给出丰田 A341E 自动变速器 R 位的动力传递路线（按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p116:e4.  
+- **power_flow**: D1/21 档时，C0 与 F0 工作使超速行星排整体顺时针转动；C2 工作把发动机动力经 C0、F0 传给前内齿圈并使其顺时针旋转。起步瞬间前行星架与后内齿圈因连接输出轴阻力大而转速为零，起步后转速也很低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p117:e1.  
+- **locks**: D1/21 档中，前内齿圈顺时针转带动前行星轮使共用太阳轮逆时针转，太阳轮再带动后行星轮顺时针转并有沿后内齿圈内壁逆时针爬行的趋势；单向离合器 F1 的锁止使后行星架不能逆时针转动，且 F1 产生的力大于汽车输出轴阻力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p117:e1.  
+- **power_flow_type**: D1/21 档时后行星轮的顺时针转动驱动后内齿圈把动力输出，同时前内齿圈带动前行星架顺时针转动也分担一部分动力输出，因此该档属于双排传力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p117:e1.  
+- **has_working_elements**: D2 档和 22 档行车时，参与工作的执行元件为离合器 C0、C2，单向离合器 F0、F2 以及制动器 B1。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p117:e1.  
+- **is_held_by**: D2/22 档时共用太阳轮有逆时针转动趋势，但制动器 B1 与单向离合器 F2 共同阻止其逆时针转动，使共用太阳轮被固定；前行星轮顺时针转动的同时在固定的共用太阳轮上向前滚动，使前行星架顺时针转动输出动力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p117:e1.  
+- **power_flow_type**: D2/22 档时与输出轴相连的后内齿圈顺时针转动并带动后行星轮在固定的共用太阳轮上向前滚动，因 F1 不能阻止后行星架顺时针转动，后排行星架未被固定而顺时针空转、不参与传力，因此该档属于单排传力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p117:e1.  
+- **depicts**: 图5-30 给出丰田 A341E 自动变速器 N 位的动力传递路线（按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p117:e2.  
+- **depicts**: 图5-31 给出丰田 A341E 自动变速器 D1 档和 21 档的动力传递路线（按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p117:e3.  
+- **has_working_elements**: D3 档和 23 档行车时，参与工作的执行元件为离合器 C0、C1、C2，单向离合器 F0 以及制动器 B1。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p118:e1.  
+- **has_transmission_ratio**: D3/23 档时 C0 与 F0 使超速行星排整体顺时针转，C1 与 C2 把来自变矩器涡轮的转矩经 C0、F0 分别传给共用太阳轮和前内齿圈并使其同速旋转，前行星轮无自转，后行星架转速也与机构相同，整个行星齿轮机构形成整体、与输入轴转速相同，传动比等于 1，为直接档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p118:e1.  
+- **has_working_elements**: D4 档行车时，参与工作的执行元件为离合器 C1、C2 与制动器 B0、B1。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p118:e1.  
+- **depicts**: 图5-32 给出丰田 A341E 自动变速器 D2 档和 22 档的动力传递路线（按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p118:e2.  
+- **depicts**: 图5-33 给出丰田 A341E 自动变速器 D3 档和 23 档的动力传递路线（按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p118:e3.  
+- **depicts**: 图5-34 给出丰田 A341E 自动变速器 D4 档的动力传递路线（按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p118:e4.  
+- **fixes**: D4 档时超速制动器 B0 进入工作、固定超速太阳轮，由超速行星架驱动超速内齿圈转动，超速行星排传动比小于 1；C1 与 C2 工作使前后行星排传动比为 1，故整个行星齿轮机构传动比小于 1，实现第 4 个前进档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p119:e1.  
+- **also_known_as**: D4 档一般被称为超速档，简称 OD 档（Over/Drive）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p119:e1.  
+- **has_working_elements**: L1 档行车时，参与工作的执行元件为离合器 C0、C2，制动器 B2 以及单向离合器 F0。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p119:e1.  
+- **replaces**: L1 档的传动比与 D1 档、21 档相同，区别在于用制动器 B2 代替单向离合器 F1，使汽车产生发动机制动效果。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p119:e1.  
+- **defined_as**: 发动机制动指车辆行驶中驾驶人放松加速踏板后，因汽车质量较大、惯性使车辆仍按原速行驶，并经传动系反拖处于怠速运转的发动机曲轴，以此消耗汽车动能达到减速目的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p119:e1.  
+- **lacks_engine_braking_because**: D1 档和 21 档没有发动机制动：放松加速踏板时前内齿圈以怠速转速运转，前行星架因整车惯性转速大降并带动前行星轮、共用太阳轮转动，使后行星架加速顺时针转动；但单向离合器 F1 不能阻止后行星架顺时针转动，靠质量很小的后行星架加速运转来消耗整车动能效果十分有限。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p119:e1.  
+- **engine_braking_mechanism**: L1 档时制动器 B2 与单向离合器 F1 并联、双向固定后行星架：前进时 B2 阻止后行星架逆时针转动的功能与 F1 相同，保证动力从输出轴传出；放松加速踏板时后行星架被 B2 固定，车辆惯性前冲使后内齿圈带动后行星轮顺时针转、太阳轮被驱动逆时针转，前排中前行星轮加速转动，驱动前内齿圈以高于发动机怠速的转速运转并从输入轴传出动力，产生发动机制动效果。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p119:e1, book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p120:e1.  
+- **depicts**: 图5-35 给出丰田 A341E 自动变速器 L1 档的动力传递路线（按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p119:e2.  
+- **has_working_elements**: L2 档行车时，参与工作的执行元件为离合器 C0、C2，制动器 B1、B3 以及单向离合器 F0。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p120:e1.  
+- **differs_from**: L2 档的传动比与 D2 档、22 档相同，不同之处在于以制动器 B3 取代原先共同起作用的制动器 B1 与单向离合器 F2，从而让汽车获得发动机制动效果。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p120:e1.  
+- **lacks_engine_braking_because**: D2 档和 22 档在完全放松加速踏板时，自动变速器内部发生的情况与 D1 档、21 档完全相同；制动器 B1 与单向离合器 F2 均无法阻止太阳轮沿顺时针方向转动，故可认为这两个档位没有发动机制动效果。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p120:e1.  
+- **grounds**: L2 档时制动器 B3 把共用太阳轮与变速器壳体相连：行车时 B3 使共用太阳轮不能逆时针转动的作用与 B1 加 F2 相同；驾驶人完全放松加速踏板时，前行星架带动前行星轮在被 B3 固定的共用太阳轮上滚动，同时驱动后内齿圈以超过发动机怠速的转速运转，并把动力从输入轴送出，产生发动机制动效果。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p120:e1.  
+- **usage_guidance**: 档位有无发动机制动由车辆使用要求决定，不能一概而论其好坏：正常使用中放松加速踏板滑行时，无发动机制动的档车速下降较少、经济性较好；在下坡弯道行驶需要控制车速时，有发动机制动的档更好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p120:e1.  
+- **general_rule**: 由各档分析可得普遍结论：靠单向离合器实现固定的档位（如 D1、21、D2、22 档）没有发动机制动效果；用制动器代替单向离合器的档位（如 L1、L2 档等）具有发动机制动效果。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p120:e1.  
+- **also_used_for**: D3 档、23 档、D4 档本不需要制动器 B1 工作，但为了减小换档的冲击和振动，仍需要制动器 B1 参与工作——这是单向离合器之外保证换档平顺的安排。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p120:e1.  
+- **shift_constraint**: 手动变速器换档需经过空档，但自动变速器换档不能经过空档：驾驶人只能用加速踏板控制车速、并不知道何时换档而不会放松踏板，若换档经过空档位置会引起发动机转速突然变化。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p120:e1.  
+- **depicts**: 图5-36 给出丰田 A341E 自动变速器 L2 档的动力传递路线（按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p120:e2.  
+- **failure_mode**: D2 档换 D3 档若同时操作制动器 B1 与离合器 C1 而同步精度不足：当 B1 泄油速度快于 C1 加油速度时，会有一段时间 B1 与 C1 均不起作用，此时仅 C0、F0、C2 工作且单向离合器无需液压力即可工作，变速器会进入 D1 档，引起严重的换档冲击。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p121:e1.  
+- **failure_mode**: D2 档换 D3 档时若制动器 B1 泄油速度低于离合器 C1 加油速度，会有一段时间 B1 与 C1 同时起作用，行星齿轮机构如同手动变速器被同时挂入两个档位一般产生运动干涉，换档执行元件被迫打滑，导致元件过度磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p121:e1.  
+- **shift_sequence**: D1 档时共用太阳轮逆时针转动；D1 升 D2 即向 B1 加油，加油完成前太阳轮仍可逆时针转、车辆保持 D1 档；B1 通过固定 F2 外圈单向固定太阳轮，加油一结束 F2 立即阻止太阳轮逆时针转，故升档无空档环节。D2 降 D1 时，B1 未丧失固定 F2 外圈功能前 F2 在逆时针方向阻止太阳轮转动；B1 失效后太阳轮即可逆时针转，而 F1 无需液压力促动便立即阻止后行星架逆时针转，以 D1 档传动比行驶，同样不出现空档阶段。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p121:e1.  
+- **has_value**: 表5-4 中 D1 档一行：共用太阳轮的旋转方向为逆时针，该档工作的执行元件为 C0、F0、C2、F1。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p121:e2.  
+- **has_value**: 表5-4 中 D2 档一行：共用太阳轮处于固定状态，该档工作的执行元件为 C0、F0、C2、B1、F2。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p121:e2.  
+- **has_value**: 表5-4 中 D3 档一行：共用太阳轮的旋转方向为顺时针，该档工作的执行元件为 C0、F0、C1、C2、B1。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p121:e2.  
+- **shift_sequence**: D2 升 D3 是在原有执行元件组合（C0、F0、C2、B1、F2）之上再投入离合器 C1 的过程：C1 把动力传给共用太阳轮，其连接未完成时太阳轮固定、车辆以 D2 档行驶；C1 一旦接合，变矩器输出的转矩便马上带动共用太阳轮顺时针转，升入 D3 档；若 C1 因泄油丧失传递转矩功能，因 B1 一直工作，F2 立即阻止共用太阳轮逆时针转，即降回 D2 档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p121:e1.  
+- **shift_sequence**: D3 与 D4 之间变换需要单向离合器 F0 在中间协调：离合器 C0 的泄油和制动器 B0 的加油必须同时进行；为防止同时挂入两个档引起运动干涉，液压元件泄油速度快于加油速度，故 D3 升 D4 中会出现 C0 与 B0 均不工作的阶段，此时超速太阳轮既不与超速行星架连接也不被固定，F0 阻止超速太阳轮转速超过超速行星架而将其连在一起（如同 C0 仍在工作）；B0 接合后超速太阳轮被固定，F0 不妨碍超速行星架转动，自动变速器进入 D4 档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p121:e1.  

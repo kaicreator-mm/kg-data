@@ -3379,3 +3379,114 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p245:e1.  
 - **shown_in_figure**: 图 11-3 图注：1 盘式制动器、2 双腔制动主缸、3 单轮缸鼓式制动器、4 制动力调节器；分图 a）前后分开式、b）交叉式（图面未目检）。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p245:e3.  
+- **has_application**: 前后独立布置的双回路液压制动传动装置，主要用于后轮制动依赖性较大的后置发动机、后轮驱动汽车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1.  
+- **has_application**: 交叉式双回路液压制动传动装置，主要用于前轮制动依赖性较大的前置发动机、前轮驱动汽车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1.  
+- **has_function**: 制动主缸的功能是把驾驶人踩踏板的力转换成液压力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1.  
+- **is_adopted_because**: 由于现代汽车的行车制动系采用双回路制动系，液压制动系因而都采用串联双腔式制动主缸。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1.  
+- **has_part**: 串联双腔式制动主缸的组成主要包括：储液罐、主缸壳体、前后两个活塞、前后活塞弹簧、推杆以及皮碗等（见图11-4）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1.  
+- **has_structure**: 主缸壳体内装有两个活塞（前、后）和回位弹簧；两个活塞各用皮碗密封，前活塞的正确位置由限位螺钉保证。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1.  
+- **has_fluid_connection**: 储液罐与主缸的前腔、后腔分别相通；前出油口与后出油口则分别连通轮缸。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1.  
+- **has_actuation**: 后活塞由推杆直接推动；前活塞则依靠后活塞产生的液压力和弹簧力来推动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1.  
+- **depicts**: 图11-4 为串联双腔式制动主缸结构示意图（仅按图题与图注登记，图面未目检）。图注编号对应：件1 前活塞弹簧，件2 前活塞，件3 与件10 皮碗，件4 储液罐，件5 后活塞弹簧，件6 后活塞，件7 壳体，件8 固定螺钉，件9 推杆，件11 后出油口，件12 限位螺钉，件13 前出油口。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e2.  
+- **has_working_stage**: 工作过程（1）不制动时：两个活塞前部的皮碗都遮盖不住各自的旁通孔，制动液得以由储油罐进入主缸（图11-5a）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1.  
+- **has_working_stage**: 工作过程（2）正常状态下制动时：操纵踏板经推杆使推杆活塞右移，其皮碗遮住旁通孔后后工作腔油压升高；油液一路经出油阀进入制动管路，一路推动中间活塞右移；在后腔液压与弹簧力作用下前腔油压也随之升高，油液推开出油阀进入管路，两条制动管路于是在相等压力下使汽车制动（图11-5b）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1.  
+- **depicts**: 图11-5 为串联双腔式制动主缸的工作过程示意图（仅按图题登记，图面未目检），含四个子图：a）不制动状态，b）正常制动状态，c）接后腔的制动管路漏油，d）接前腔的制动管路漏油。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e2.  
+- **has_release_process**: 解除制动时抬起制动踏板，活塞借弹簧力复位，高压油液由制动管路流回主缸。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1.  
+- **has_release_process**: 若活塞复位过快，工作腔容积骤增，而管路中的油液因阻力来不及充分回流，腔内油压快速下降形成真空；储油罐的油液便经平衡孔（补偿孔）与活塞上的轴向小孔，顶开垫片和皮碗进入工作腔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1.  
+- **has_release_process**: 活塞完全复位时旁通孔随之开放，从制动管路回流到工作腔的多余油液则经补偿孔回到储油罐。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1.  
+- **has_failure_mode**: 工作过程（3）与后腔相连的制动管路损坏漏油时：踩下踏板起初只有推杆活塞前移，推不动中间活塞，后腔无法建立工作油压；待推杆活塞直接顶触中间活塞后，中间活塞前移，前腔建立起必要的油压实现制动（图11-5c）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1.  
+- **has_failure_mode**: 工作过程（4）与前腔相连的制动管路损坏漏油时：踩下踏板只有后腔能建立液压，前腔没有压力；压差使前活塞迅速前移、直到其前端顶住主缸缸体，此后后工作腔的液压才升高到制动所需的数值（图11-5d）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1.  
+- **has_function**: 制动轮缸的功能是把制动主缸传来的液压力转换成使制动蹄向外张开的机械推力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1.  
+- **has_part**: 制动轮缸的结构主要包括缸体、活塞、皮碗、弹簧以及放气螺钉（见图11-6）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1.  
+- **has_structure**: 轮缸缸体一般用螺钉固装在制动底板上，处于两个制动蹄之间；缸内装铝合金活塞，密封皮碗的刃口朝内，由弹簧压靠在活塞上并随其同步运动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1.  
+- **has_structure**: 活塞外端压装有顶块，与制动蹄的上端抵紧；缸体另一端装有防护罩，用以阻挡尘土侵入；缸体上方设有放气螺塞，用来排出液压系统中的空气。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1.  
+- **has_type**: 常见的轮缸类型有双活塞式、单活塞式、阶梯式等（见图11-7），其中双活塞式应用最为广泛。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1.  
+- **depicts**: 图11-6 为双活塞制动轮缸的分解图（仅按图题与图注登记，图面未目检）。图注编号对应：件1 与件9 防尘罩，件2 与件8 活塞，件3 与件7 皮碗，件4 回位弹簧总成，件5 放气螺钉，件6 轮缸缸体。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p248:e2.  
+- **depicts**: 图11-7 为制动轮缸图（仅按图题登记，图面未目检），含三个子图：a）双活塞式制动轮缸，b）单活塞式制动轮缸，c）阶梯式制动轮缸。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p248:e3.  
+- **has_working_process**: 轮缸受液压作用后顶出活塞，使制动蹄扩张；松开制动踏板后液压力消失，制动蹄回位弹簧的力使活塞回到原位（见图11-8）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p248:e1.  
+- **depicts**: 图11-8 的图题为制动轮缸的工作，正文介绍轮缸工作情况时引用该图；无编号图注；图面未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p248:e4.  
+- **has_definition**: 真空助力器是借助真空能（负气压能）为制动踏板提供助力的装置，其控制由踏板机构直接操纵来实现。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p248:e1.  
+- **has_mounting**: 单膜片真空助力器与制动主缸一起用螺钉固定在车身前围上，并借推杆与制动踏板相连（见图11-9）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1.  
+- **has_structure**: 伺服气室由前、后两个壳体组成，两者之间夹装膜片和膜片座；气室前腔经单向阀与进气歧管或真空罐相通。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1.  
+- **has_structure**: 后腔的膜片座毂筒内装有控制阀：空气阀（件2）与推杆（件6）固接；橡胶阀门（件8）同膜片座上加工出来的阀座一起构成真空阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1.  
+- **depicts**: 图11-9 为单膜片真空助力器的结构图（仅按图题与图注登记，图面未目检）。图注编号对应：件1 推杆，件2 空气阀，件3 真空通道，件4 真空阀座，件5 回位弹簧，件6 制动踏板推杆，件7 空气滤芯，件8 橡胶阀门，件9 空气阀座，件10 通气道，件11 伺服气室后腔，件12 膜片座，件13 伺服气室前腔，件14 橡胶反作用盘，件15 膜片回位弹簧，件16 真空口和单向阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e2.  
+- **has_working_process**: 踩下制动踏板时，踏板推杆左移并带动空气阀柱塞左移，膜片右侧 B 腔的真空被空气压力取代；膜片左侧 A 腔仍保持真空，两侧压差推动膜片左移，从而对制动主缸及其活塞施加一个额外的推力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1.  
+- **has_working_mode**: 真空助力器有保持、助力、释放三种工作模式；通常情况下整个助力器内部处于真空状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1.  
+- **has_failure_mode**: 真空助力器失效或真空管路中没有真空度时，空气阀柱塞会经空气阀直接推动膜片座与制动主缸推杆，使制动主缸产生制动压力，但踏板上需要施加更大的力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1.  
+- **has_definition**: 制动器是制动系中用来产生阻止车辆运动或运动趋势的力的部件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1.  
+- **has_definition**: 一般汽车制动器的制动力矩来自固定元件与旋转元件工作表面之间的摩擦，这类制动器即摩擦式制动器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1.  
+- **has_type**: 摩擦制动器按摩擦工作表面的不同分类，鼓式制动器是其中一类。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1.  
+- **has_type**: 摩擦制动器按摩擦工作表面的不同分类，盘式制动器是其中一类。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1.  
+- **has_composition**: 鼓式制动器摩擦副中，旋转元件为制动鼓，其工作表面是内圆柱面；固定元件为制动蹄，制动蹄的张开由液压机构控制的制动轮缸来驱动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1.  
+- **has_type**: 轮缸式鼓式制动器按结构与工作特点的不同，分为领从蹄式、双领蹄式与双从蹄式、双向双领蹄式、自增力式制动器四类。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1.  
+- **has_definition**: 制动蹄绕支承点张开时，若其旋转方向与制动鼓的旋转方向相同，具有这种属性的制动蹄称为领蹄。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1.  
+- **has_definition**: 制动蹄绕支承点张开时，若其旋转方向与制动鼓的旋转方向相反，具有这种属性的制动蹄称为从蹄。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1.  
+- **has_definition**: 在制动鼓正向旋转与反向旋转时都各有一个领蹄、一个从蹄的制动器，称为领从蹄式制动器；汽车倒驶（制动鼓反向旋转）时，原来的领蹄变成从蹄，原来的从蹄变成领蹄（见图11-10）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1.  
+- **has_working_process**: 轿车的鼓式领从蹄式制动器（见图11-11）中，制动鼓装在轮毂上、随车轮一起旋转；每个制动器内一般只装一个轮缸，制动时轮缸受到来自制动主缸的液压后，两端活塞同时顶向左右制动蹄的蹄端，把带摩擦衬片的制动蹄压紧到制动鼓上，制动鼓因摩擦而减速，迫使车轮停止转动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1.  
+- **has_definition**: 汽车前进时两个制动蹄都是领蹄的制动器，称为双领蹄式制动器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1.  
+- **has_structure**: 双领蹄式鼓式制动器的总体构造与领从蹄式相差不大，区别在于采用两个单活塞式制动轮缸并上下反向布置；每个制动蹄一端卡装在轮缸活塞上，另一端为固定支承（受力简化见图11-12）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1.  
+- **has_performance**: 双领蹄式制动器前进制动时效能高；倒车制动时两蹄均转为从蹄，效能下降很多。采用它作前轮制动器的车型有解放 CA1020F、CA6440 型汽车和北京 BJ2020N 型汽车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1.  
+  Counterexamples: 倒；车；制；动；时；效；能；下；降；很；多
+- **has_structure**: 双向双领蹄式制动器（见图11-13）的结构特点是：制动蹄、制动轮缸、复位弹簧都成对地对称布置；两个制动蹄的两端采用浮式支承，支点在径向位置浮动，并由复位弹簧拉紧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1.  
+- **has_performance**: 双向双领蹄式制动器在汽车前进或倒车制动时，两个制动蹄都是领蹄，均有较强的增力作用，制动效果好且蹄片磨损均匀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1.  
+- **depicts**: 图11-10 为领从蹄式制动器受力分析图（仅按图题与图注登记，图面未目检）。图注编号对应：件1 领蹄，件2 与件3 支承点，件4 从蹄，件5 制动鼓，件6 制动轮缸。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e2.  
+- **depicts**: 图11-11 的图题为鼓式领从蹄式制动器，正文介绍轿车鼓式领从蹄式制动器时引用该图；无编号图注；图面未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p251:e2.  
+- **depicts**: 图11-12 的图题为双领蹄式制动蹄受力分析，正文说明双领蹄式制动器受力简化时引用该图；无编号图注；图面未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p251:e3.  
+- **depicts**: 图11-13 的图题为双向双领蹄式制动器结构，正文介绍双向双领蹄式制动器时引用该图；无编号图注；图面未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p251:e4.  
+- **has_type**: 自增力式制动器分为单向自增力与双向自增力两种，二者在结构上仅是轮缸中的活塞数目不同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p251:e1.  
+- **has_working_process**: 双向自增力式制动器（结构原理见图11-14）行车制动时，两个制动蹄在相同的轮缸促动力 Fs 作用下一起向外张开并压靠到旋转的制动鼓上，摩擦力使两蹄都沿顺时针方向移动；在后制动蹄（件3）尚未顶靠支承销（件5）之前，前制动蹄（件1）与制动鼓产生的切向合力绕下支点的力矩同促动力造成的力矩同向，因此前蹄为领蹄。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p251:e1.  

@@ -35,7 +35,7 @@
     {
       "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
       "@type": "auto:KnowledgeGraph",
-      "canonicalJson": "{\"book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"coverage_summary\":{\"assets_processed\":214,\"assets_total\":333,\"pages_blocked\":179,\"pages_processed\":121,\"pages_total\":300,\"sections_closed\":18,\"sections_total\":18},\"generation_receipt\":{\"chapters\":[\"c07\",\"c06s2\",\"c08\",\"c08b\",\"c08c\",\"c08d\",\"c08e\",\"c08f\",\"c08g\",\"c08h\",\"c09a\",\"c09b\",\"c09c\",\"c09d\",\"c09e\",\"c09f\",\"c10a\",\"c10b\"],\"extractors\":[\"glm-flash-free\",\"glm-flash-user\",\"kimi-executor\",\"kimi-for-coding\",\"main-session (GLM-5.4)\",\"main-session (kimi-executor observations; claims completed by main session after kimi 5h-quota interruption)\"],\"generated_utc\":\"2026-12-03T19:50:30+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"dcb4645196ba230f157282899851b8c4a5d1de8d11bcbee7e1b67cac5df7c862\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":15,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":146,\"id\":\"c07\",\"label\":\"第七章 发动机点火系与起动系\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":139},{\"end_pdf_page\":138,\"id\":\"c06s2\",\"label\":\"第六章第二节 发动机润滑系\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":128},{\"end_pdf_page\":155,\"id\":\"c08\",\"label\":\"第八章 汽车传动系：第一节 概述 + 第二节 手动传动装置（前段，至离合器）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":147},{\"end_pdf_page\":161,\"id\":\"c08b\",\"label\":\"第八章第二节（续）手动变速器：图 8-18 至图 8-28、传动比公式、五条动力传递路线（pdf 156-161）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":156},{\"end_pdf_page\":167,\"id\":\"c08c\",\"label\":\"第八章第二节（续）输入轴/输出轴分解图（图8-30、8-31）、表 8-1 桑塔纳 2000 轿车变速器动力传动路线、（四）三轴式变速器的变速传动机构（CA1092 六档变速器，图8-32）、（五）同步器：锁环式惯性同步器的构造（图8-33、8-34）与工作原理（图8-35）；锁销式开头（页末截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":162},{\"end_pdf_page\":173,\"id\":\"c08d\",\"label\":\"第八章第二节（续）锁销式惯性同步器（EQ1092 四、五档，图8-36）+（六）变速器操纵机构：直接操纵式（CA1092，图8-37）、远距离操纵式（桑塔纳 2000，图8-38、8-39）、换档锁装置（自锁 图8-40、互锁 图8-41/8-42、倒档锁 图8-43）+（七）分动器：齿轮传动机构（行星齿轮式两输出轴，图8-44）与操纵机构\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":168},{\"end_pdf_page\":179,\"id\":\"c08e\",\"label\":\"第八章（七）分动器操纵机构收尾（图8-45）+ 第三节 自动传动装置：AT/MT/DCT/CVT/ECVT、电控液力自动变速器五大组成、液力变矩器与锁止控制、齿轮变速机构与特征方程、换档执行机构（表8-2）、液压与电子控制系统开头\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":174},{\"end_pdf_page\":185,\"id\":\"c08f\",\"label\":\"第八章 电控液力自动变速器：电液控制系统组成与控制过程、控制原理、档位介绍（P/R/N/D/3/2/L 与闭锁档）、三、双离合器自动变速器（迈腾 02E K1/K2 与动力换档）、四、电控机械无级自动变速器（奥迪 A6 01J 传动路线与链式关键部件）+ 第四节 万向传动装置：一、组成、功用及其应用\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":180},{\"end_pdf_page\":191,\"id\":\"c08g\",\"label\":\"第八章 第四节 万向传动装置：二、万向节（刚性/挠性、十字轴式与不等速性、双十字轴等速传动两条件、等速万向节与球笼式 42°）+ 三、传动轴（功用、管式/实心、动平衡、CA1092、分段与中间支承）+ 第五节 驱动桥：一、功用组成分类 + 二、主减速器开头（EQ1090E i0=6.33）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":186},{\"end_pdf_page\":197,\"id\":\"c08h\",\"label\":\"第八章 二、主减速器收尾（图8-75/8-76、准双曲面齿轮、双级/贯通式）+ 三、差速器（功用种类、锥齿轮差速器结构与三工况原理、图8-82）+ 四、半轴（全浮式/半浮式，图8-83~8-85）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":192},{\"end_pdf_page\":203,\"id\":\"c09a\",\"label\":\"第九章 汽车行驶系：第一节 组成与功用 + 第二节 车架（边梁式/X形/梯形、中梁式、承载式车身）+ 第三节 车桥（功用种类、转向桥、转向驱动桥，图9-1~9-10，未完）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":198},{\"end_pdf_page\":209,\"id\":\"c09b\",\"label\":\"第九章 第三节 车桥（续）：整体式与断开式转向驱动桥（图9-9/9-10）、传动半轴总成（图9-11）+ 四、支持桥（奥迪 100，图9-12）+ 五、转向轮定位（主销后倾/内倾、车轮外倾、前轮前束，图9-13~9-18）+ 第四节 车轮与轮胎开头\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":204},{\"end_pdf_page\":215,\"id\":\"c09c\",\"label\":\"第九章 第四节 车轮与轮胎：车轮功用/组成/类型、轮辋规格代号、轮胎功用/分类/结构（斜交/子午线）、规格标记、胎面花纹 + 表9-1（图9-19~9-28）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":210},{\"end_pdf_page\":221,\"id\":\"c09d\",\"label\":\"第九章 第五节 悬架：一、悬架组成与功用、二、悬架主要部件（弹性元件：钢板弹簧/螺旋弹簧/扭杆弹簧/气体弹簧；减振器：双向作用筒式，图9-29~9-38，图9-39 起续于 pdf 222）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":216},{\"end_pdf_page\":227,\"id\":\"c09e\",\"label\":\"第九章 第五节 悬架（续）：三、非独立悬架（纵置板簧式 解放CA1091、螺旋弹簧 奥迪100、空气弹簧）+ 四、独立悬架（定义/优缺点、双纵臂扭杆、烛式/麦弗逊、多连杆式；图9-39~9-47；「五、电控悬架」续于 pdf 228）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":222},{\"end_pdf_page\":233,\"id\":\"c09f\",\"label\":\"第九章收尾（五、电控悬架：主动/半主动、三菱 GALANT A-ECS、LEXUS LS400；图9-48~9-51；思考题仅登记）+ 第十章 汽车转向系开头（功用、机械/动力转向系、转向中心 cotα=cotβ+B/L、Rmin=L/sinαmax、自由行程 10°～15°、转向操纵机构；图10-1~10-5）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":228},{\"end_pdf_page\":239,\"id\":\"c10a\",\"label\":\"第十章 二、转向器（齿轮齿条式、循环球-齿条齿扇式 效率 90%～95%）+ 三、转向传动机构（转向梯形三种布置 BJ2020N、与独立悬架配用、奥迪100）+ 第三节 动力转向系（常压式/常流式、整体式；图10-6~10-15）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":234},{\"end_pdf_page\":245,\"id\":\"c10b\",\"label\":\"第十章收尾（四、电子控制动力转向系：电动助力定义/优点/75A 原理、花冠 EMPS 三特点；思考题仅登记）+ 第十一章 汽车制动系开头（功用、行车/驻车、能源与回路分类、七条要求、组成四部分、图11-1 工作原理、第二节液压制动系与奥迪100 双回路交叉布置；图10-16/10-17、11-1~11-3）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":240}],\"source\":{\"drive_file_id\":\"17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"edition\":\"第2版\",\"isbn\":null,\"pdf_page_count\":300,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"dcb4645196ba230f157282899851b8c4a5d1de8d11bcbee7e1b67cac5df7c862\",\"title\":\"汽车构造（第2版）\"}}",
+      "canonicalJson": "{\"book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"coverage_summary\":{\"assets_processed\":214,\"assets_total\":343,\"pages_blocked\":173,\"pages_processed\":127,\"pages_total\":300,\"sections_closed\":19,\"sections_total\":19},\"generation_receipt\":{\"chapters\":[\"c07\",\"c06s2\",\"c08\",\"c08b\",\"c08c\",\"c08d\",\"c08e\",\"c08f\",\"c08g\",\"c08h\",\"c09a\",\"c09b\",\"c09c\",\"c09d\",\"c09e\",\"c09f\",\"c10a\",\"c10b\",\"c10c\"],\"extractors\":[\"glm-flash-free\",\"glm-flash-user\",\"kimi-executor\",\"kimi-for-coding\",\"main-session (GLM-5.4)\",\"main-session (kimi-executor observations; claims completed by main session after kimi 5h-quota interruption)\",\"zcode-subagent (kimi-for-coding)\"],\"generated_utc\":\"2026-12-03T20:10:28+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"dcb4645196ba230f157282899851b8c4a5d1de8d11bcbee7e1b67cac5df7c862\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":16,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":146,\"id\":\"c07\",\"label\":\"第七章 发动机点火系与起动系\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":139},{\"end_pdf_page\":138,\"id\":\"c06s2\",\"label\":\"第六章第二节 发动机润滑系\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":128},{\"end_pdf_page\":155,\"id\":\"c08\",\"label\":\"第八章 汽车传动系：第一节 概述 + 第二节 手动传动装置（前段，至离合器）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":147},{\"end_pdf_page\":161,\"id\":\"c08b\",\"label\":\"第八章第二节（续）手动变速器：图 8-18 至图 8-28、传动比公式、五条动力传递路线（pdf 156-161）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":156},{\"end_pdf_page\":167,\"id\":\"c08c\",\"label\":\"第八章第二节（续）输入轴/输出轴分解图（图8-30、8-31）、表 8-1 桑塔纳 2000 轿车变速器动力传动路线、（四）三轴式变速器的变速传动机构（CA1092 六档变速器，图8-32）、（五）同步器：锁环式惯性同步器的构造（图8-33、8-34）与工作原理（图8-35）；锁销式开头（页末截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":162},{\"end_pdf_page\":173,\"id\":\"c08d\",\"label\":\"第八章第二节（续）锁销式惯性同步器（EQ1092 四、五档，图8-36）+（六）变速器操纵机构：直接操纵式（CA1092，图8-37）、远距离操纵式（桑塔纳 2000，图8-38、8-39）、换档锁装置（自锁 图8-40、互锁 图8-41/8-42、倒档锁 图8-43）+（七）分动器：齿轮传动机构（行星齿轮式两输出轴，图8-44）与操纵机构\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":168},{\"end_pdf_page\":179,\"id\":\"c08e\",\"label\":\"第八章（七）分动器操纵机构收尾（图8-45）+ 第三节 自动传动装置：AT/MT/DCT/CVT/ECVT、电控液力自动变速器五大组成、液力变矩器与锁止控制、齿轮变速机构与特征方程、换档执行机构（表8-2）、液压与电子控制系统开头\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":174},{\"end_pdf_page\":185,\"id\":\"c08f\",\"label\":\"第八章 电控液力自动变速器：电液控制系统组成与控制过程、控制原理、档位介绍（P/R/N/D/3/2/L 与闭锁档）、三、双离合器自动变速器（迈腾 02E K1/K2 与动力换档）、四、电控机械无级自动变速器（奥迪 A6 01J 传动路线与链式关键部件）+ 第四节 万向传动装置：一、组成、功用及其应用\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":180},{\"end_pdf_page\":191,\"id\":\"c08g\",\"label\":\"第八章 第四节 万向传动装置：二、万向节（刚性/挠性、十字轴式与不等速性、双十字轴等速传动两条件、等速万向节与球笼式 42°）+ 三、传动轴（功用、管式/实心、动平衡、CA1092、分段与中间支承）+ 第五节 驱动桥：一、功用组成分类 + 二、主减速器开头（EQ1090E i0=6.33）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":186},{\"end_pdf_page\":197,\"id\":\"c08h\",\"label\":\"第八章 二、主减速器收尾（图8-75/8-76、准双曲面齿轮、双级/贯通式）+ 三、差速器（功用种类、锥齿轮差速器结构与三工况原理、图8-82）+ 四、半轴（全浮式/半浮式，图8-83~8-85）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":192},{\"end_pdf_page\":203,\"id\":\"c09a\",\"label\":\"第九章 汽车行驶系：第一节 组成与功用 + 第二节 车架（边梁式/X形/梯形、中梁式、承载式车身）+ 第三节 车桥（功用种类、转向桥、转向驱动桥，图9-1~9-10，未完）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":198},{\"end_pdf_page\":209,\"id\":\"c09b\",\"label\":\"第九章 第三节 车桥（续）：整体式与断开式转向驱动桥（图9-9/9-10）、传动半轴总成（图9-11）+ 四、支持桥（奥迪 100，图9-12）+ 五、转向轮定位（主销后倾/内倾、车轮外倾、前轮前束，图9-13~9-18）+ 第四节 车轮与轮胎开头\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":204},{\"end_pdf_page\":215,\"id\":\"c09c\",\"label\":\"第九章 第四节 车轮与轮胎：车轮功用/组成/类型、轮辋规格代号、轮胎功用/分类/结构（斜交/子午线）、规格标记、胎面花纹 + 表9-1（图9-19~9-28）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":210},{\"end_pdf_page\":221,\"id\":\"c09d\",\"label\":\"第九章 第五节 悬架：一、悬架组成与功用、二、悬架主要部件（弹性元件：钢板弹簧/螺旋弹簧/扭杆弹簧/气体弹簧；减振器：双向作用筒式，图9-29~9-38，图9-39 起续于 pdf 222）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":216},{\"end_pdf_page\":227,\"id\":\"c09e\",\"label\":\"第九章 第五节 悬架（续）：三、非独立悬架（纵置板簧式 解放CA1091、螺旋弹簧 奥迪100、空气弹簧）+ 四、独立悬架（定义/优缺点、双纵臂扭杆、烛式/麦弗逊、多连杆式；图9-39~9-47；「五、电控悬架」续于 pdf 228）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":222},{\"end_pdf_page\":233,\"id\":\"c09f\",\"label\":\"第九章收尾（五、电控悬架：主动/半主动、三菱 GALANT A-ECS、LEXUS LS400；图9-48~9-51；思考题仅登记）+ 第十章 汽车转向系开头（功用、机械/动力转向系、转向中心 cotα=cotβ+B/L、Rmin=L/sinαmax、自由行程 10°～15°、转向操纵机构；图10-1~10-5）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":228},{\"end_pdf_page\":239,\"id\":\"c10a\",\"label\":\"第十章 二、转向器（齿轮齿条式、循环球-齿条齿扇式 效率 90%～95%）+ 三、转向传动机构（转向梯形三种布置 BJ2020N、与独立悬架配用、奥迪100）+ 第三节 动力转向系（常压式/常流式、整体式；图10-6~10-15）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":234},{\"end_pdf_page\":245,\"id\":\"c10b\",\"label\":\"第十章收尾（四、电子控制动力转向系：电动助力定义/优点/75A 原理、花冠 EMPS 三特点；思考题仅登记）+ 第十一章 汽车制动系开头（功用、行车/驻车、能源与回路分类、七条要求、组成四部分、图11-1 工作原理、第二节液压制动系与奥迪100 双回路交叉布置；图10-16/10-17、11-1~11-3）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":240},{\"end_pdf_page\":251,\"id\":\"c10c\",\"label\":\"第十一章第二节（续）：双回路布置适用车型 + 二、制动主缸（串联双腔、工作过程四阶段与两种漏油失效）+ 三、制动轮缸（三类型）+ 四、真空助力器（单膜片 A-B 腔加力、三模式、失效）+ 五、车轮制动器（鼓式四分类：领从蹄/双领蹄/双向双领蹄/自增力式开头；图11-4~11-13）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":246}],\"source\":{\"drive_file_id\":\"17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"edition\":\"第2版\",\"isbn\":null,\"pdf_page_count\":300,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"dcb4645196ba230f157282899851b8c4a5d1de8d11bcbee7e1b67cac5df7c862\",\"title\":\"汽车构造（第2版）\"}}",
       "ontologyVersion": "automotive-books-kg-ontology-1.0",
       "reviewStatus": "GENERATED_REVIEW_PENDING",
       "schemaVersion": "1.0.0"
@@ -8085,6 +8085,326 @@
       "domain": "",
       "kind": "component",
       "label": "蓄电池"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1901",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1901\",\"kind\":\"System\",\"label\":\"前后独立方式双回路液压制动传动装置\"}",
+      "domain": "",
+      "kind": "System",
+      "label": "前后独立方式双回路液压制动传动装置"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1902",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1902\",\"kind\":\"System\",\"label\":\"交叉式双回路液压制动传动装置\"}",
+      "domain": "",
+      "kind": "System",
+      "label": "交叉式双回路液压制动传动装置"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1903",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1903\",\"kind\":\"Component\",\"label\":\"制动主缸\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "制动主缸"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1904",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1904\",\"kind\":\"Component\",\"label\":\"串联双腔式制动主缸\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "串联双腔式制动主缸"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1905",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1905\",\"kind\":\"Component\",\"label\":\"制动轮缸\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "制动轮缸"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1906",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1906\",\"kind\":\"Component\",\"label\":\"双活塞式制动轮缸\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "双活塞式制动轮缸"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1907",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1907\",\"kind\":\"Component\",\"label\":\"单活塞式制动轮缸\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "单活塞式制动轮缸"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1908",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1908\",\"kind\":\"Component\",\"label\":\"阶梯式制动轮缸\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "阶梯式制动轮缸"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1909",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1909\",\"kind\":\"Component\",\"label\":\"真空助力器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "真空助力器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1910",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1910\",\"kind\":\"Component\",\"label\":\"单膜片真空助力器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "单膜片真空助力器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1911",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1911\",\"kind\":\"Component\",\"label\":\"车轮制动器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "车轮制动器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1912",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1912\",\"kind\":\"Concept\",\"label\":\"摩擦式制动器\"}",
+      "domain": "",
+      "kind": "Concept",
+      "label": "摩擦式制动器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1913",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1913\",\"kind\":\"Component\",\"label\":\"鼓式制动器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "鼓式制动器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1914",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1914\",\"kind\":\"Component\",\"label\":\"盘式制动器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "盘式制动器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1915",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1915\",\"kind\":\"Component\",\"label\":\"领从蹄式制动器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "领从蹄式制动器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1916",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1916\",\"kind\":\"Concept\",\"label\":\"领蹄\"}",
+      "domain": "",
+      "kind": "Concept",
+      "label": "领蹄"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1917",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1917\",\"kind\":\"Concept\",\"label\":\"从蹄\"}",
+      "domain": "",
+      "kind": "Concept",
+      "label": "从蹄"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1918",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1918\",\"kind\":\"Component\",\"label\":\"双领蹄式制动器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "双领蹄式制动器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1919",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1919\",\"kind\":\"Component\",\"label\":\"双向双领蹄式制动器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "双向双领蹄式制动器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1920",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1920\",\"kind\":\"Component\",\"label\":\"自增力式制动器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "自增力式制动器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1921",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1921\",\"kind\":\"Component\",\"label\":\"制动鼓\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "制动鼓"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1922",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1922\",\"kind\":\"Component\",\"label\":\"制动蹄\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "制动蹄"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1923",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1923\",\"kind\":\"Document\",\"label\":\"图11-4 串联双腔式制动主缸结构示意图\"}",
+      "domain": "",
+      "kind": "Document",
+      "label": "图11-4 串联双腔式制动主缸结构示意图"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1924",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1924\",\"kind\":\"Document\",\"label\":\"图11-5 串联双腔式制动主缸工作过程示意图\"}",
+      "domain": "",
+      "kind": "Document",
+      "label": "图11-5 串联双腔式制动主缸工作过程示意图"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1925",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1925\",\"kind\":\"Document\",\"label\":\"图11-6 双活塞制动轮缸分解图\"}",
+      "domain": "",
+      "kind": "Document",
+      "label": "图11-6 双活塞制动轮缸分解图"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1926",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1926\",\"kind\":\"Document\",\"label\":\"图11-7 制动轮缸类型图\"}",
+      "domain": "",
+      "kind": "Document",
+      "label": "图11-7 制动轮缸类型图"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1927",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1927\",\"kind\":\"Document\",\"label\":\"图11-8 制动轮缸的工作\"}",
+      "domain": "",
+      "kind": "Document",
+      "label": "图11-8 制动轮缸的工作"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1928",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1928\",\"kind\":\"Document\",\"label\":\"图11-9 单膜片真空助力器结构图\"}",
+      "domain": "",
+      "kind": "Document",
+      "label": "图11-9 单膜片真空助力器结构图"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1929",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1929\",\"kind\":\"Document\",\"label\":\"图11-10 领从蹄式制动器受力分析图\"}",
+      "domain": "",
+      "kind": "Document",
+      "label": "图11-10 领从蹄式制动器受力分析图"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1930",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1930\",\"kind\":\"Document\",\"label\":\"图11-11 鼓式领从蹄式制动器图\"}",
+      "domain": "",
+      "kind": "Document",
+      "label": "图11-11 鼓式领从蹄式制动器图"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1931",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1931\",\"kind\":\"Document\",\"label\":\"图11-12 双领蹄式制动蹄受力分析图\"}",
+      "domain": "",
+      "kind": "Document",
+      "label": "图11-12 双领蹄式制动蹄受力分析图"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1932",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1932\",\"kind\":\"Document\",\"label\":\"图11-13 双向双领蹄式制动器结构图\"}",
+      "domain": "",
+      "kind": "Document",
+      "label": "图11-13 双向双领蹄式制动器结构图"
     },
     {
       "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k20",
@@ -48434,6 +48754,1383 @@
       "value": "图 11-3 图注：1 盘式制动器、2 双腔制动主缸、3 单轮缸鼓式制动器、4 制动力调节器；分图 a）前后分开式、b）交叉式（图面未目检）。"
     },
     {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0001",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0001\",\"object_id\":null,\"predicate\":\"has_application\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"前后独立布置的双回路液压制动传动装置，主要用于后轮制动依赖性较大的后置发动机、后轮驱动汽车。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1901\",\"unknowns\":\"\",\"value\":\"前后独立布置的双回路液压制动传动装置，主要用于后轮制动依赖性较大的后置发动机、后轮驱动汽车。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_application",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "前后独立布置的双回路液压制动传动装置，主要用于后轮制动依赖性较大的后置发动机、后轮驱动汽车。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1901",
+      "unknowns": "",
+      "value": "前后独立布置的双回路液压制动传动装置，主要用于后轮制动依赖性较大的后置发动机、后轮驱动汽车。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0002",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0002\",\"object_id\":null,\"predicate\":\"has_application\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"交叉式双回路液压制动传动装置，主要用于前轮制动依赖性较大的前置发动机、前轮驱动汽车。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1902\",\"unknowns\":\"\",\"value\":\"交叉式双回路液压制动传动装置，主要用于前轮制动依赖性较大的前置发动机、前轮驱动汽车。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_application",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "交叉式双回路液压制动传动装置，主要用于前轮制动依赖性较大的前置发动机、前轮驱动汽车。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1902",
+      "unknowns": "",
+      "value": "交叉式双回路液压制动传动装置，主要用于前轮制动依赖性较大的前置发动机、前轮驱动汽车。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0003",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0003\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"制动主缸的功能是把驾驶人踩踏板的力转换成液压力。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1903\",\"unknowns\":\"\",\"value\":\"制动主缸的功能是把驾驶人踩踏板的力转换成液压力。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "制动主缸的功能是把驾驶人踩踏板的力转换成液压力。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1903",
+      "unknowns": "",
+      "value": "制动主缸的功能是把驾驶人踩踏板的力转换成液压力。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0004",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0004\",\"object_id\":null,\"predicate\":\"is_adopted_because\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"由于现代汽车的行车制动系采用双回路制动系，液压制动系因而都采用串联双腔式制动主缸。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1904\",\"unknowns\":\"\",\"value\":\"由于现代汽车的行车制动系采用双回路制动系，液压制动系因而都采用串联双腔式制动主缸。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1"
+      ],
+      "measurement": null,
+      "predicate": "is_adopted_because",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "由于现代汽车的行车制动系采用双回路制动系，液压制动系因而都采用串联双腔式制动主缸。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1904",
+      "unknowns": "",
+      "value": "由于现代汽车的行车制动系采用双回路制动系，液压制动系因而都采用串联双腔式制动主缸。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0005",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0005\",\"object_id\":null,\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"串联双腔式制动主缸的组成主要包括：储液罐、主缸壳体、前后两个活塞、前后活塞弹簧、推杆以及皮碗等（见图11-4）。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1904\",\"unknowns\":\"\",\"value\":\"串联双腔式制动主缸的组成主要包括：储液罐、主缸壳体、前后两个活塞、前后活塞弹簧、推杆以及皮碗等（见图11-4）。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "串联双腔式制动主缸的组成主要包括：储液罐、主缸壳体、前后两个活塞、前后活塞弹簧、推杆以及皮碗等（见图11-4）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1904",
+      "unknowns": "",
+      "value": "串联双腔式制动主缸的组成主要包括：储液罐、主缸壳体、前后两个活塞、前后活塞弹簧、推杆以及皮碗等（见图11-4）。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0006",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0006\",\"object_id\":null,\"predicate\":\"has_structure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"主缸壳体内装有两个活塞（前、后）和回位弹簧；两个活塞各用皮碗密封，前活塞的正确位置由限位螺钉保证。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1904\",\"unknowns\":\"\",\"value\":\"主缸壳体内装有两个活塞（前、后）和回位弹簧；两个活塞各用皮碗密封，前活塞的正确位置由限位螺钉保证。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_structure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "主缸壳体内装有两个活塞（前、后）和回位弹簧；两个活塞各用皮碗密封，前活塞的正确位置由限位螺钉保证。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1904",
+      "unknowns": "",
+      "value": "主缸壳体内装有两个活塞（前、后）和回位弹簧；两个活塞各用皮碗密封，前活塞的正确位置由限位螺钉保证。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0007",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0007\",\"object_id\":null,\"predicate\":\"has_fluid_connection\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"储液罐与主缸的前腔、后腔分别相通；前出油口与后出油口则分别连通轮缸。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1904\",\"unknowns\":\"\",\"value\":\"储液罐与主缸的前腔、后腔分别相通；前出油口与后出油口则分别连通轮缸。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_fluid_connection",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "储液罐与主缸的前腔、后腔分别相通；前出油口与后出油口则分别连通轮缸。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1904",
+      "unknowns": "",
+      "value": "储液罐与主缸的前腔、后腔分别相通；前出油口与后出油口则分别连通轮缸。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0008",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0008\",\"object_id\":null,\"predicate\":\"has_actuation\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"后活塞由推杆直接推动；前活塞则依靠后活塞产生的液压力和弹簧力来推动。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1904\",\"unknowns\":\"\",\"value\":\"后活塞由推杆直接推动；前活塞则依靠后活塞产生的液压力和弹簧力来推动。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_actuation",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "后活塞由推杆直接推动；前活塞则依靠后活塞产生的液压力和弹簧力来推动。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1904",
+      "unknowns": "",
+      "value": "后活塞由推杆直接推动；前活塞则依靠后活塞产生的液压力和弹簧力来推动。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0009",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e2\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0009\",\"object_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1904\",\"predicate\":\"depicts\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图11-4 为串联双腔式制动主缸结构示意图（仅按图题与图注登记，图面未目检）。图注编号对应：件1 前活塞弹簧，件2 前活塞，件3 与件10 皮碗，件4 储液罐，件5 后活塞弹簧，件6 后活塞，件7 壳体，件8 固定螺钉，件9 推杆，件11 后出油口，件12 限位螺钉，件13 前出油口。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1923\",\"unknowns\":\"原书图注首件编号印为字母 l，按数字 1 登记；图面未目检\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1904",
+      "predicate": "depicts",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图11-4 为串联双腔式制动主缸结构示意图（仅按图题与图注登记，图面未目检）。图注编号对应：件1 前活塞弹簧，件2 前活塞，件3 与件10 皮碗，件4 储液罐，件5 后活塞弹簧，件6 后活塞，件7 壳体，件8 固定螺钉，件9 推杆，件11 后出油口，件12 限位螺钉，件13 前出油口。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1923",
+      "unknowns": "原书图注首件编号印为字母 l，按数字 1 登记；图面未目检"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0010",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"不\",\"制\",\"动\",\"时\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0010\",\"object_id\":null,\"predicate\":\"has_working_stage\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"工作过程（1）不制动时：两个活塞前部的皮碗都遮盖不住各自的旁通孔，制动液得以由储油罐进入主缸（图11-5a）。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1904\",\"unknowns\":\"\",\"value\":\"工作过程（1）不制动时：两个活塞前部的皮碗都遮盖不住各自的旁通孔，制动液得以由储油罐进入主缸（图11-5a）。\"}",
+      "conditions": [
+        "不",
+        "制",
+        "动",
+        "时",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_working_stage",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "工作过程（1）不制动时：两个活塞前部的皮碗都遮盖不住各自的旁通孔，制动液得以由储油罐进入主缸（图11-5a）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1904",
+      "unknowns": "",
+      "value": "工作过程（1）不制动时：两个活塞前部的皮碗都遮盖不住各自的旁通孔，制动液得以由储油罐进入主缸（图11-5a）。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0011",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"正\",\"常\",\"状\",\"态\",\"下\",\"制\",\"动\",\"时\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0011\",\"object_id\":null,\"predicate\":\"has_working_stage\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"工作过程（2）正常状态下制动时：操纵踏板经推杆使推杆活塞右移，其皮碗遮住旁通孔后后工作腔油压升高；油液一路经出油阀进入制动管路，一路推动中间活塞右移；在后腔液压与弹簧力作用下前腔油压也随之升高，油液推开出油阀进入管路，两条制动管路于是在相等压力下使汽车制动（图11-5b）。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1904\",\"unknowns\":\"\",\"value\":\"工作过程（2）正常状态下制动时：操纵踏板经推杆使推杆活塞右移，其皮碗遮住旁通孔后后工作腔油压升高；油液一路经出油阀进入制动管路，一路推动中间活塞右移；在后腔液压与弹簧力作用下前腔油压也随之升高，油液推开出油阀进入管路，两条制动管路于是在相等压力下使汽车制动（图11-5b）。\"}",
+      "conditions": [
+        "正",
+        "常",
+        "状",
+        "态",
+        "下",
+        "制",
+        "动",
+        "时",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_working_stage",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "工作过程（2）正常状态下制动时：操纵踏板经推杆使推杆活塞右移，其皮碗遮住旁通孔后后工作腔油压升高；油液一路经出油阀进入制动管路，一路推动中间活塞右移；在后腔液压与弹簧力作用下前腔油压也随之升高，油液推开出油阀进入管路，两条制动管路于是在相等压力下使汽车制动（图11-5b）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1904",
+      "unknowns": "",
+      "value": "工作过程（2）正常状态下制动时：操纵踏板经推杆使推杆活塞右移，其皮碗遮住旁通孔后后工作腔油压升高；油液一路经出油阀进入制动管路，一路推动中间活塞右移；在后腔液压与弹簧力作用下前腔油压也随之升高，油液推开出油阀进入管路，两条制动管路于是在相等压力下使汽车制动（图11-5b）。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0012",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e2\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0012\",\"object_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1904\",\"predicate\":\"depicts\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图11-5 为串联双腔式制动主缸的工作过程示意图（仅按图题登记，图面未目检），含四个子图：a）不制动状态，b）正常制动状态，c）接后腔的制动管路漏油，d）接前腔的制动管路漏油。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1924\",\"unknowns\":\"图面未目检\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1904",
+      "predicate": "depicts",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图11-5 为串联双腔式制动主缸的工作过程示意图（仅按图题登记，图面未目检），含四个子图：a）不制动状态，b）正常制动状态，c）接后腔的制动管路漏油，d）接前腔的制动管路漏油。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1924",
+      "unknowns": "图面未目检"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0013",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"解\",\"除\",\"制\",\"动\",\"时\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0013\",\"object_id\":null,\"predicate\":\"has_release_process\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"解除制动时抬起制动踏板，活塞借弹簧力复位，高压油液由制动管路流回主缸。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1904\",\"unknowns\":\"\",\"value\":\"解除制动时抬起制动踏板，活塞借弹簧力复位，高压油液由制动管路流回主缸。\"}",
+      "conditions": [
+        "解",
+        "除",
+        "制",
+        "动",
+        "时",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_release_process",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "解除制动时抬起制动踏板，活塞借弹簧力复位，高压油液由制动管路流回主缸。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1904",
+      "unknowns": "",
+      "value": "解除制动时抬起制动踏板，活塞借弹簧力复位，高压油液由制动管路流回主缸。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0014",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"解\",\"除\",\"制\",\"动\",\"且\",\"活\",\"塞\",\"复\",\"位\",\"过\",\"快\",\"时\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0014\",\"object_id\":null,\"predicate\":\"has_release_process\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"若活塞复位过快，工作腔容积骤增，而管路中的油液因阻力来不及充分回流，腔内油压快速下降形成真空；储油罐的油液便经平衡孔（补偿孔）与活塞上的轴向小孔，顶开垫片和皮碗进入工作腔。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1904\",\"unknowns\":\"\",\"value\":\"若活塞复位过快，工作腔容积骤增，而管路中的油液因阻力来不及充分回流，腔内油压快速下降形成真空；储油罐的油液便经平衡孔（补偿孔）与活塞上的轴向小孔，顶开垫片和皮碗进入工作腔。\"}",
+      "conditions": [
+        "解",
+        "除",
+        "制",
+        "动",
+        "且",
+        "活",
+        "塞",
+        "复",
+        "位",
+        "过",
+        "快",
+        "时",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_release_process",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "若活塞复位过快，工作腔容积骤增，而管路中的油液因阻力来不及充分回流，腔内油压快速下降形成真空；储油罐的油液便经平衡孔（补偿孔）与活塞上的轴向小孔，顶开垫片和皮碗进入工作腔。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1904",
+      "unknowns": "",
+      "value": "若活塞复位过快，工作腔容积骤增，而管路中的油液因阻力来不及充分回流，腔内油压快速下降形成真空；储油罐的油液便经平衡孔（补偿孔）与活塞上的轴向小孔，顶开垫片和皮碗进入工作腔。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0015",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"活\",\"塞\",\"完\",\"全\",\"复\",\"位\",\"时\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0015\",\"object_id\":null,\"predicate\":\"has_release_process\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"活塞完全复位时旁通孔随之开放，从制动管路回流到工作腔的多余油液则经补偿孔回到储油罐。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1904\",\"unknowns\":\"\",\"value\":\"活塞完全复位时旁通孔随之开放，从制动管路回流到工作腔的多余油液则经补偿孔回到储油罐。\"}",
+      "conditions": [
+        "活",
+        "塞",
+        "完",
+        "全",
+        "复",
+        "位",
+        "时",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_release_process",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "活塞完全复位时旁通孔随之开放，从制动管路回流到工作腔的多余油液则经补偿孔回到储油罐。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1904",
+      "unknowns": "",
+      "value": "活塞完全复位时旁通孔随之开放，从制动管路回流到工作腔的多余油液则经补偿孔回到储油罐。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0016",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"与\",\"后\",\"腔\",\"连\",\"接\",\"的\",\"制\",\"动\",\"管\",\"路\",\"损\",\"坏\",\"漏\",\"油\",\"时\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0016\",\"object_id\":null,\"predicate\":\"has_failure_mode\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"工作过程（3）与后腔相连的制动管路损坏漏油时：踩下踏板起初只有推杆活塞前移，推不动中间活塞，后腔无法建立工作油压；待推杆活塞直接顶触中间活塞后，中间活塞前移，前腔建立起必要的油压实现制动（图11-5c）。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1904\",\"unknowns\":\"\",\"value\":\"工作过程（3）与后腔相连的制动管路损坏漏油时：踩下踏板起初只有推杆活塞前移，推不动中间活塞，后腔无法建立工作油压；待推杆活塞直接顶触中间活塞后，中间活塞前移，前腔建立起必要的油压实现制动（图11-5c）。\"}",
+      "conditions": [
+        "与",
+        "后",
+        "腔",
+        "连",
+        "接",
+        "的",
+        "制",
+        "动",
+        "管",
+        "路",
+        "损",
+        "坏",
+        "漏",
+        "油",
+        "时",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_failure_mode",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "工作过程（3）与后腔相连的制动管路损坏漏油时：踩下踏板起初只有推杆活塞前移，推不动中间活塞，后腔无法建立工作油压；待推杆活塞直接顶触中间活塞后，中间活塞前移，前腔建立起必要的油压实现制动（图11-5c）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1904",
+      "unknowns": "",
+      "value": "工作过程（3）与后腔相连的制动管路损坏漏油时：踩下踏板起初只有推杆活塞前移，推不动中间活塞，后腔无法建立工作油压；待推杆活塞直接顶触中间活塞后，中间活塞前移，前腔建立起必要的油压实现制动（图11-5c）。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0017",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"与\",\"前\",\"腔\",\"连\",\"接\",\"的\",\"制\",\"动\",\"管\",\"路\",\"损\",\"坏\",\"漏\",\"油\",\"时\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0017\",\"object_id\":null,\"predicate\":\"has_failure_mode\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"工作过程（4）与前腔相连的制动管路损坏漏油时：踩下踏板只有后腔能建立液压，前腔没有压力；压差使前活塞迅速前移、直到其前端顶住主缸缸体，此后后工作腔的液压才升高到制动所需的数值（图11-5d）。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1904\",\"unknowns\":\"\",\"value\":\"工作过程（4）与前腔相连的制动管路损坏漏油时：踩下踏板只有后腔能建立液压，前腔没有压力；压差使前活塞迅速前移、直到其前端顶住主缸缸体，此后后工作腔的液压才升高到制动所需的数值（图11-5d）。\"}",
+      "conditions": [
+        "与",
+        "前",
+        "腔",
+        "连",
+        "接",
+        "的",
+        "制",
+        "动",
+        "管",
+        "路",
+        "损",
+        "坏",
+        "漏",
+        "油",
+        "时",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_failure_mode",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "工作过程（4）与前腔相连的制动管路损坏漏油时：踩下踏板只有后腔能建立液压，前腔没有压力；压差使前活塞迅速前移、直到其前端顶住主缸缸体，此后后工作腔的液压才升高到制动所需的数值（图11-5d）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1904",
+      "unknowns": "",
+      "value": "工作过程（4）与前腔相连的制动管路损坏漏油时：踩下踏板只有后腔能建立液压，前腔没有压力；压差使前活塞迅速前移、直到其前端顶住主缸缸体，此后后工作腔的液压才升高到制动所需的数值（图11-5d）。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0018",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0018\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"制动轮缸的功能是把制动主缸传来的液压力转换成使制动蹄向外张开的机械推力。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1905\",\"unknowns\":\"\",\"value\":\"制动轮缸的功能是把制动主缸传来的液压力转换成使制动蹄向外张开的机械推力。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "制动轮缸的功能是把制动主缸传来的液压力转换成使制动蹄向外张开的机械推力。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1905",
+      "unknowns": "",
+      "value": "制动轮缸的功能是把制动主缸传来的液压力转换成使制动蹄向外张开的机械推力。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0019",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0019\",\"object_id\":null,\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"制动轮缸的结构主要包括缸体、活塞、皮碗、弹簧以及放气螺钉（见图11-6）。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1905\",\"unknowns\":\"\",\"value\":\"制动轮缸的结构主要包括缸体、活塞、皮碗、弹簧以及放气螺钉（见图11-6）。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "制动轮缸的结构主要包括缸体、活塞、皮碗、弹簧以及放气螺钉（见图11-6）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1905",
+      "unknowns": "",
+      "value": "制动轮缸的结构主要包括缸体、活塞、皮碗、弹簧以及放气螺钉（见图11-6）。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0020",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0020\",\"object_id\":null,\"predicate\":\"has_structure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"轮缸缸体一般用螺钉固装在制动底板上，处于两个制动蹄之间；缸内装铝合金活塞，密封皮碗的刃口朝内，由弹簧压靠在活塞上并随其同步运动。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1905\",\"unknowns\":\"\",\"value\":\"轮缸缸体一般用螺钉固装在制动底板上，处于两个制动蹄之间；缸内装铝合金活塞，密封皮碗的刃口朝内，由弹簧压靠在活塞上并随其同步运动。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_structure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "轮缸缸体一般用螺钉固装在制动底板上，处于两个制动蹄之间；缸内装铝合金活塞，密封皮碗的刃口朝内，由弹簧压靠在活塞上并随其同步运动。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1905",
+      "unknowns": "",
+      "value": "轮缸缸体一般用螺钉固装在制动底板上，处于两个制动蹄之间；缸内装铝合金活塞，密封皮碗的刃口朝内，由弹簧压靠在活塞上并随其同步运动。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0021",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0021\",\"object_id\":null,\"predicate\":\"has_structure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"活塞外端压装有顶块，与制动蹄的上端抵紧；缸体另一端装有防护罩，用以阻挡尘土侵入；缸体上方设有放气螺塞，用来排出液压系统中的空气。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1905\",\"unknowns\":\"\",\"value\":\"活塞外端压装有顶块，与制动蹄的上端抵紧；缸体另一端装有防护罩，用以阻挡尘土侵入；缸体上方设有放气螺塞，用来排出液压系统中的空气。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_structure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "活塞外端压装有顶块，与制动蹄的上端抵紧；缸体另一端装有防护罩，用以阻挡尘土侵入；缸体上方设有放气螺塞，用来排出液压系统中的空气。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1905",
+      "unknowns": "",
+      "value": "活塞外端压装有顶块，与制动蹄的上端抵紧；缸体另一端装有防护罩，用以阻挡尘土侵入；缸体上方设有放气螺塞，用来排出液压系统中的空气。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0022",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0022\",\"object_id\":null,\"predicate\":\"has_type\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"常见的轮缸类型有双活塞式、单活塞式、阶梯式等（见图11-7），其中双活塞式应用最为广泛。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1905\",\"unknowns\":\"\",\"value\":\"常见的轮缸类型有双活塞式、单活塞式、阶梯式等（见图11-7），其中双活塞式应用最为广泛。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_type",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "常见的轮缸类型有双活塞式、单活塞式、阶梯式等（见图11-7），其中双活塞式应用最为广泛。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1905",
+      "unknowns": "",
+      "value": "常见的轮缸类型有双活塞式、单活塞式、阶梯式等（见图11-7），其中双活塞式应用最为广泛。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0023",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p248:e2\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0023\",\"object_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1906\",\"predicate\":\"depicts\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图11-6 为双活塞制动轮缸的分解图（仅按图题与图注登记，图面未目检）。图注编号对应：件1 与件9 防尘罩，件2 与件8 活塞，件3 与件7 皮碗，件4 回位弹簧总成，件5 放气螺钉，件6 轮缸缸体。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1925\",\"unknowns\":\"图面未目检\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p248:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1906",
+      "predicate": "depicts",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图11-6 为双活塞制动轮缸的分解图（仅按图题与图注登记，图面未目检）。图注编号对应：件1 与件9 防尘罩，件2 与件8 活塞，件3 与件7 皮碗，件4 回位弹簧总成，件5 放气螺钉，件6 轮缸缸体。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1925",
+      "unknowns": "图面未目检"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0024",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p248:e3\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0024\",\"object_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1905\",\"predicate\":\"depicts\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图11-7 为制动轮缸图（仅按图题登记，图面未目检），含三个子图：a）双活塞式制动轮缸，b）单活塞式制动轮缸，c）阶梯式制动轮缸。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1926\",\"unknowns\":\"图面未目检\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p248:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1905",
+      "predicate": "depicts",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图11-7 为制动轮缸图（仅按图题登记，图面未目检），含三个子图：a）双活塞式制动轮缸，b）单活塞式制动轮缸，c）阶梯式制动轮缸。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1926",
+      "unknowns": "图面未目检"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0025",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p248:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0025\",\"object_id\":null,\"predicate\":\"has_working_process\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"轮缸受液压作用后顶出活塞，使制动蹄扩张；松开制动踏板后液压力消失，制动蹄回位弹簧的力使活塞回到原位（见图11-8）。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1905\",\"unknowns\":\"\",\"value\":\"轮缸受液压作用后顶出活塞，使制动蹄扩张；松开制动踏板后液压力消失，制动蹄回位弹簧的力使活塞回到原位（见图11-8）。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p248:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_working_process",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "轮缸受液压作用后顶出活塞，使制动蹄扩张；松开制动踏板后液压力消失，制动蹄回位弹簧的力使活塞回到原位（见图11-8）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1905",
+      "unknowns": "",
+      "value": "轮缸受液压作用后顶出活塞，使制动蹄扩张；松开制动踏板后液压力消失，制动蹄回位弹簧的力使活塞回到原位（见图11-8）。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0026",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p248:e4\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0026\",\"object_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1905\",\"predicate\":\"depicts\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图11-8 的图题为制动轮缸的工作，正文介绍轮缸工作情况时引用该图；无编号图注；图面未目检。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1927\",\"unknowns\":\"图面未目检\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p248:e4"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1905",
+      "predicate": "depicts",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图11-8 的图题为制动轮缸的工作，正文介绍轮缸工作情况时引用该图；无编号图注；图面未目检。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1927",
+      "unknowns": "图面未目检"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0027",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p248:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0027\",\"object_id\":null,\"predicate\":\"has_definition\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"真空助力器是借助真空能（负气压能）为制动踏板提供助力的装置，其控制由踏板机构直接操纵来实现。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1909\",\"unknowns\":\"\",\"value\":\"真空助力器是借助真空能（负气压能）为制动踏板提供助力的装置，其控制由踏板机构直接操纵来实现。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p248:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_definition",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "真空助力器是借助真空能（负气压能）为制动踏板提供助力的装置，其控制由踏板机构直接操纵来实现。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1909",
+      "unknowns": "",
+      "value": "真空助力器是借助真空能（负气压能）为制动踏板提供助力的装置，其控制由踏板机构直接操纵来实现。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0028",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0028\",\"object_id\":null,\"predicate\":\"has_mounting\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"单膜片真空助力器与制动主缸一起用螺钉固定在车身前围上，并借推杆与制动踏板相连（见图11-9）。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1910\",\"unknowns\":\"\",\"value\":\"单膜片真空助力器与制动主缸一起用螺钉固定在车身前围上，并借推杆与制动踏板相连（见图11-9）。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_mounting",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "单膜片真空助力器与制动主缸一起用螺钉固定在车身前围上，并借推杆与制动踏板相连（见图11-9）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1910",
+      "unknowns": "",
+      "value": "单膜片真空助力器与制动主缸一起用螺钉固定在车身前围上，并借推杆与制动踏板相连（见图11-9）。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0029",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0029\",\"object_id\":null,\"predicate\":\"has_structure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"伺服气室由前、后两个壳体组成，两者之间夹装膜片和膜片座；气室前腔经单向阀与进气歧管或真空罐相通。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1910\",\"unknowns\":\"\",\"value\":\"伺服气室由前、后两个壳体组成，两者之间夹装膜片和膜片座；气室前腔经单向阀与进气歧管或真空罐相通。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_structure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "伺服气室由前、后两个壳体组成，两者之间夹装膜片和膜片座；气室前腔经单向阀与进气歧管或真空罐相通。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1910",
+      "unknowns": "",
+      "value": "伺服气室由前、后两个壳体组成，两者之间夹装膜片和膜片座；气室前腔经单向阀与进气歧管或真空罐相通。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0030",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0030\",\"object_id\":null,\"predicate\":\"has_structure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"后腔的膜片座毂筒内装有控制阀：空气阀（件2）与推杆（件6）固接；橡胶阀门（件8）同膜片座上加工出来的阀座一起构成真空阀。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1910\",\"unknowns\":\"\",\"value\":\"后腔的膜片座毂筒内装有控制阀：空气阀（件2）与推杆（件6）固接；橡胶阀门（件8）同膜片座上加工出来的阀座一起构成真空阀。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_structure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "后腔的膜片座毂筒内装有控制阀：空气阀（件2）与推杆（件6）固接；橡胶阀门（件8）同膜片座上加工出来的阀座一起构成真空阀。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1910",
+      "unknowns": "",
+      "value": "后腔的膜片座毂筒内装有控制阀：空气阀（件2）与推杆（件6）固接；橡胶阀门（件8）同膜片座上加工出来的阀座一起构成真空阀。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0031",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e2\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0031\",\"object_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1910\",\"predicate\":\"depicts\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图11-9 为单膜片真空助力器的结构图（仅按图题与图注登记，图面未目检）。图注编号对应：件1 推杆，件2 空气阀，件3 真空通道，件4 真空阀座，件5 回位弹簧，件6 制动踏板推杆，件7 空气滤芯，件8 橡胶阀门，件9 空气阀座，件10 通气道，件11 伺服气室后腔，件12 膜片座，件13 伺服气室前腔，件14 橡胶反作用盘，件15 膜片回位弹簧，件16 真空口和单向阀。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1928\",\"unknowns\":\"原书图注首件编号印为字母 l，按数字 1 登记；图面未目检\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1910",
+      "predicate": "depicts",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图11-9 为单膜片真空助力器的结构图（仅按图题与图注登记，图面未目检）。图注编号对应：件1 推杆，件2 空气阀，件3 真空通道，件4 真空阀座，件5 回位弹簧，件6 制动踏板推杆，件7 空气滤芯，件8 橡胶阀门，件9 空气阀座，件10 通气道，件11 伺服气室后腔，件12 膜片座，件13 伺服气室前腔，件14 橡胶反作用盘，件15 膜片回位弹簧，件16 真空口和单向阀。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1928",
+      "unknowns": "原书图注首件编号印为字母 l，按数字 1 登记；图面未目检"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0032",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"给\",\"制\",\"动\",\"踏\",\"板\",\"施\",\"加\",\"压\",\"力\",\"时\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0032\",\"object_id\":null,\"predicate\":\"has_working_process\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"踩下制动踏板时，踏板推杆左移并带动空气阀柱塞左移，膜片右侧 B 腔的真空被空气压力取代；膜片左侧 A 腔仍保持真空，两侧压差推动膜片左移，从而对制动主缸及其活塞施加一个额外的推力。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1910\",\"unknowns\":\"\",\"value\":\"踩下制动踏板时，踏板推杆左移并带动空气阀柱塞左移，膜片右侧 B 腔的真空被空气压力取代；膜片左侧 A 腔仍保持真空，两侧压差推动膜片左移，从而对制动主缸及其活塞施加一个额外的推力。\"}",
+      "conditions": [
+        "给",
+        "制",
+        "动",
+        "踏",
+        "板",
+        "施",
+        "加",
+        "压",
+        "力",
+        "时",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_working_process",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "踩下制动踏板时，踏板推杆左移并带动空气阀柱塞左移，膜片右侧 B 腔的真空被空气压力取代；膜片左侧 A 腔仍保持真空，两侧压差推动膜片左移，从而对制动主缸及其活塞施加一个额外的推力。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1910",
+      "unknowns": "",
+      "value": "踩下制动踏板时，踏板推杆左移并带动空气阀柱塞左移，膜片右侧 B 腔的真空被空气压力取代；膜片左侧 A 腔仍保持真空，两侧压差推动膜片左移，从而对制动主缸及其活塞施加一个额外的推力。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0033",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0033\",\"object_id\":null,\"predicate\":\"has_working_mode\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"真空助力器有保持、助力、释放三种工作模式；通常情况下整个助力器内部处于真空状态。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1909\",\"unknowns\":\"\",\"value\":\"真空助力器有保持、助力、释放三种工作模式；通常情况下整个助力器内部处于真空状态。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_working_mode",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "真空助力器有保持、助力、释放三种工作模式；通常情况下整个助力器内部处于真空状态。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1909",
+      "unknowns": "",
+      "value": "真空助力器有保持、助力、释放三种工作模式；通常情况下整个助力器内部处于真空状态。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0034",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"真\",\"空\",\"助\",\"力\",\"器\",\"失\",\"效\",\"或\",\"真\",\"空\",\"管\",\"路\",\"无\",\"真\",\"空\",\"度\",\"时\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0034\",\"object_id\":null,\"predicate\":\"has_failure_mode\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"真空助力器失效或真空管路中没有真空度时，空气阀柱塞会经空气阀直接推动膜片座与制动主缸推杆，使制动主缸产生制动压力，但踏板上需要施加更大的力。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1909\",\"unknowns\":\"\",\"value\":\"真空助力器失效或真空管路中没有真空度时，空气阀柱塞会经空气阀直接推动膜片座与制动主缸推杆，使制动主缸产生制动压力，但踏板上需要施加更大的力。\"}",
+      "conditions": [
+        "真",
+        "空",
+        "助",
+        "力",
+        "器",
+        "失",
+        "效",
+        "或",
+        "真",
+        "空",
+        "管",
+        "路",
+        "无",
+        "真",
+        "空",
+        "度",
+        "时",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_failure_mode",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "真空助力器失效或真空管路中没有真空度时，空气阀柱塞会经空气阀直接推动膜片座与制动主缸推杆，使制动主缸产生制动压力，但踏板上需要施加更大的力。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1909",
+      "unknowns": "",
+      "value": "真空助力器失效或真空管路中没有真空度时，空气阀柱塞会经空气阀直接推动膜片座与制动主缸推杆，使制动主缸产生制动压力，但踏板上需要施加更大的力。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0035",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0035\",\"object_id\":null,\"predicate\":\"has_definition\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"制动器是制动系中用来产生阻止车辆运动或运动趋势的力的部件。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1911\",\"unknowns\":\"\",\"value\":\"制动器是制动系中用来产生阻止车辆运动或运动趋势的力的部件。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_definition",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "制动器是制动系中用来产生阻止车辆运动或运动趋势的力的部件。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1911",
+      "unknowns": "",
+      "value": "制动器是制动系中用来产生阻止车辆运动或运动趋势的力的部件。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0036",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0036\",\"object_id\":null,\"predicate\":\"has_definition\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"一般汽车制动器的制动力矩来自固定元件与旋转元件工作表面之间的摩擦，这类制动器即摩擦式制动器。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1912\",\"unknowns\":\"\",\"value\":\"一般汽车制动器的制动力矩来自固定元件与旋转元件工作表面之间的摩擦，这类制动器即摩擦式制动器。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_definition",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "一般汽车制动器的制动力矩来自固定元件与旋转元件工作表面之间的摩擦，这类制动器即摩擦式制动器。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1912",
+      "unknowns": "",
+      "value": "一般汽车制动器的制动力矩来自固定元件与旋转元件工作表面之间的摩擦，这类制动器即摩擦式制动器。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0037",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0037\",\"object_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1913\",\"predicate\":\"has_type\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"摩擦制动器按摩擦工作表面的不同分类，鼓式制动器是其中一类。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1912\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1913",
+      "predicate": "has_type",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "摩擦制动器按摩擦工作表面的不同分类，鼓式制动器是其中一类。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1912",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0038",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0038\",\"object_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1914\",\"predicate\":\"has_type\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"摩擦制动器按摩擦工作表面的不同分类，盘式制动器是其中一类。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1912\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1914",
+      "predicate": "has_type",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "摩擦制动器按摩擦工作表面的不同分类，盘式制动器是其中一类。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1912",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0039",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0039\",\"object_id\":null,\"predicate\":\"has_composition\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"鼓式制动器摩擦副中，旋转元件为制动鼓，其工作表面是内圆柱面；固定元件为制动蹄，制动蹄的张开由液压机构控制的制动轮缸来驱动。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1913\",\"unknowns\":\"\",\"value\":\"鼓式制动器摩擦副中，旋转元件为制动鼓，其工作表面是内圆柱面；固定元件为制动蹄，制动蹄的张开由液压机构控制的制动轮缸来驱动。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_composition",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "鼓式制动器摩擦副中，旋转元件为制动鼓，其工作表面是内圆柱面；固定元件为制动蹄，制动蹄的张开由液压机构控制的制动轮缸来驱动。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1913",
+      "unknowns": "",
+      "value": "鼓式制动器摩擦副中，旋转元件为制动鼓，其工作表面是内圆柱面；固定元件为制动蹄，制动蹄的张开由液压机构控制的制动轮缸来驱动。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0040",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0040\",\"object_id\":null,\"predicate\":\"has_type\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"轮缸式鼓式制动器按结构与工作特点的不同，分为领从蹄式、双领蹄式与双从蹄式、双向双领蹄式、自增力式制动器四类。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1913\",\"unknowns\":\"\",\"value\":\"轮缸式鼓式制动器按结构与工作特点的不同，分为领从蹄式、双领蹄式与双从蹄式、双向双领蹄式、自增力式制动器四类。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_type",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "轮缸式鼓式制动器按结构与工作特点的不同，分为领从蹄式、双领蹄式与双从蹄式、双向双领蹄式、自增力式制动器四类。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1913",
+      "unknowns": "",
+      "value": "轮缸式鼓式制动器按结构与工作特点的不同，分为领从蹄式、双领蹄式与双从蹄式、双向双领蹄式、自增力式制动器四类。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0041",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0041\",\"object_id\":null,\"predicate\":\"has_definition\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"制动蹄绕支承点张开时，若其旋转方向与制动鼓的旋转方向相同，具有这种属性的制动蹄称为领蹄。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1916\",\"unknowns\":\"\",\"value\":\"制动蹄绕支承点张开时，若其旋转方向与制动鼓的旋转方向相同，具有这种属性的制动蹄称为领蹄。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_definition",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "制动蹄绕支承点张开时，若其旋转方向与制动鼓的旋转方向相同，具有这种属性的制动蹄称为领蹄。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1916",
+      "unknowns": "",
+      "value": "制动蹄绕支承点张开时，若其旋转方向与制动鼓的旋转方向相同，具有这种属性的制动蹄称为领蹄。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0042",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0042\",\"object_id\":null,\"predicate\":\"has_definition\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"制动蹄绕支承点张开时，若其旋转方向与制动鼓的旋转方向相反，具有这种属性的制动蹄称为从蹄。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1917\",\"unknowns\":\"\",\"value\":\"制动蹄绕支承点张开时，若其旋转方向与制动鼓的旋转方向相反，具有这种属性的制动蹄称为从蹄。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_definition",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "制动蹄绕支承点张开时，若其旋转方向与制动鼓的旋转方向相反，具有这种属性的制动蹄称为从蹄。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1917",
+      "unknowns": "",
+      "value": "制动蹄绕支承点张开时，若其旋转方向与制动鼓的旋转方向相反，具有这种属性的制动蹄称为从蹄。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0043",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0043\",\"object_id\":null,\"predicate\":\"has_definition\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"在制动鼓正向旋转与反向旋转时都各有一个领蹄、一个从蹄的制动器，称为领从蹄式制动器；汽车倒驶（制动鼓反向旋转）时，原来的领蹄变成从蹄，原来的从蹄变成领蹄（见图11-10）。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1915\",\"unknowns\":\"\",\"value\":\"在制动鼓正向旋转与反向旋转时都各有一个领蹄、一个从蹄的制动器，称为领从蹄式制动器；汽车倒驶（制动鼓反向旋转）时，原来的领蹄变成从蹄，原来的从蹄变成领蹄（见图11-10）。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_definition",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "在制动鼓正向旋转与反向旋转时都各有一个领蹄、一个从蹄的制动器，称为领从蹄式制动器；汽车倒驶（制动鼓反向旋转）时，原来的领蹄变成从蹄，原来的从蹄变成领蹄（见图11-10）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1915",
+      "unknowns": "",
+      "value": "在制动鼓正向旋转与反向旋转时都各有一个领蹄、一个从蹄的制动器，称为领从蹄式制动器；汽车倒驶（制动鼓反向旋转）时，原来的领蹄变成从蹄，原来的从蹄变成领蹄（见图11-10）。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0044",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"制\",\"动\",\"时\",\"适用对象: 轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0044\",\"object_id\":null,\"predicate\":\"has_working_process\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"轿车的鼓式领从蹄式制动器（见图11-11）中，制动鼓装在轮毂上、随车轮一起旋转；每个制动器内一般只装一个轮缸，制动时轮缸受到来自制动主缸的液压后，两端活塞同时顶向左右制动蹄的蹄端，把带摩擦衬片的制动蹄压紧到制动鼓上，制动鼓因摩擦而减速，迫使车轮停止转动。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1915\",\"unknowns\":\"\",\"value\":\"轿车的鼓式领从蹄式制动器（见图11-11）中，制动鼓装在轮毂上、随车轮一起旋转；每个制动器内一般只装一个轮缸，制动时轮缸受到来自制动主缸的液压后，两端活塞同时顶向左右制动蹄的蹄端，把带摩擦衬片的制动蹄压紧到制动鼓上，制动鼓因摩擦而减速，迫使车轮停止转动。\"}",
+      "conditions": [
+        "制",
+        "动",
+        "时",
+        "适用对象: 轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_working_process",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "轿车的鼓式领从蹄式制动器（见图11-11）中，制动鼓装在轮毂上、随车轮一起旋转；每个制动器内一般只装一个轮缸，制动时轮缸受到来自制动主缸的液压后，两端活塞同时顶向左右制动蹄的蹄端，把带摩擦衬片的制动蹄压紧到制动鼓上，制动鼓因摩擦而减速，迫使车轮停止转动。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1915",
+      "unknowns": "",
+      "value": "轿车的鼓式领从蹄式制动器（见图11-11）中，制动鼓装在轮毂上、随车轮一起旋转；每个制动器内一般只装一个轮缸，制动时轮缸受到来自制动主缸的液压后，两端活塞同时顶向左右制动蹄的蹄端，把带摩擦衬片的制动蹄压紧到制动鼓上，制动鼓因摩擦而减速，迫使车轮停止转动。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0045",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0045\",\"object_id\":null,\"predicate\":\"has_definition\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"汽车前进时两个制动蹄都是领蹄的制动器，称为双领蹄式制动器。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1918\",\"unknowns\":\"\",\"value\":\"汽车前进时两个制动蹄都是领蹄的制动器，称为双领蹄式制动器。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_definition",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "汽车前进时两个制动蹄都是领蹄的制动器，称为双领蹄式制动器。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1918",
+      "unknowns": "",
+      "value": "汽车前进时两个制动蹄都是领蹄的制动器，称为双领蹄式制动器。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0046",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0046\",\"object_id\":null,\"predicate\":\"has_structure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"双领蹄式鼓式制动器的总体构造与领从蹄式相差不大，区别在于采用两个单活塞式制动轮缸并上下反向布置；每个制动蹄一端卡装在轮缸活塞上，另一端为固定支承（受力简化见图11-12）。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1918\",\"unknowns\":\"\",\"value\":\"双领蹄式鼓式制动器的总体构造与领从蹄式相差不大，区别在于采用两个单活塞式制动轮缸并上下反向布置；每个制动蹄一端卡装在轮缸活塞上，另一端为固定支承（受力简化见图11-12）。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_structure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "双领蹄式鼓式制动器的总体构造与领从蹄式相差不大，区别在于采用两个单活塞式制动轮缸并上下反向布置；每个制动蹄一端卡装在轮缸活塞上，另一端为固定支承（受力简化见图11-12）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1918",
+      "unknowns": "",
+      "value": "双领蹄式鼓式制动器的总体构造与领从蹄式相差不大，区别在于采用两个单活塞式制动轮缸并上下反向布置；每个制动蹄一端卡装在轮缸活塞上，另一端为固定支承（受力简化见图11-12）。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0047",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 解放CA1020F、解放CA6440、北京BJ2020N（均为前轮制动器）\"],\"counterexamples\":\"倒车制动时效能下降很多\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0047\",\"object_id\":null,\"predicate\":\"has_performance\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"双领蹄式制动器前进制动时效能高；倒车制动时两蹄均转为从蹄，效能下降很多。采用它作前轮制动器的车型有解放 CA1020F、CA6440 型汽车和北京 BJ2020N 型汽车。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1918\",\"unknowns\":\"\",\"value\":\"双领蹄式制动器前进制动时效能高；倒车制动时两蹄均转为从蹄，效能下降很多。采用它作前轮制动器的车型有解放 CA1020F、CA6440 型汽车和北京 BJ2020N 型汽车。\"}",
+      "conditions": [
+        "适用对象: 解放CA1020F、解放CA6440、北京BJ2020N（均为前轮制动器）"
+      ],
+      "counterexamples": "倒车制动时效能下降很多",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_performance",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "双领蹄式制动器前进制动时效能高；倒车制动时两蹄均转为从蹄，效能下降很多。采用它作前轮制动器的车型有解放 CA1020F、CA6440 型汽车和北京 BJ2020N 型汽车。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1918",
+      "unknowns": "",
+      "value": "双领蹄式制动器前进制动时效能高；倒车制动时两蹄均转为从蹄，效能下降很多。采用它作前轮制动器的车型有解放 CA1020F、CA6440 型汽车和北京 BJ2020N 型汽车。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0048",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0048\",\"object_id\":null,\"predicate\":\"has_structure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"双向双领蹄式制动器（见图11-13）的结构特点是：制动蹄、制动轮缸、复位弹簧都成对地对称布置；两个制动蹄的两端采用浮式支承，支点在径向位置浮动，并由复位弹簧拉紧。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1919\",\"unknowns\":\"\",\"value\":\"双向双领蹄式制动器（见图11-13）的结构特点是：制动蹄、制动轮缸、复位弹簧都成对地对称布置；两个制动蹄的两端采用浮式支承，支点在径向位置浮动，并由复位弹簧拉紧。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_structure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "双向双领蹄式制动器（见图11-13）的结构特点是：制动蹄、制动轮缸、复位弹簧都成对地对称布置；两个制动蹄的两端采用浮式支承，支点在径向位置浮动，并由复位弹簧拉紧。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1919",
+      "unknowns": "",
+      "value": "双向双领蹄式制动器（见图11-13）的结构特点是：制动蹄、制动轮缸、复位弹簧都成对地对称布置；两个制动蹄的两端采用浮式支承，支点在径向位置浮动，并由复位弹簧拉紧。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0049",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"汽\",\"车\",\"前\",\"进\",\"或\",\"倒\",\"车\",\"中\",\"制\",\"动\",\"时\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0049\",\"object_id\":null,\"predicate\":\"has_performance\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"双向双领蹄式制动器在汽车前进或倒车制动时，两个制动蹄都是领蹄，均有较强的增力作用，制动效果好且蹄片磨损均匀。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1919\",\"unknowns\":\"\",\"value\":\"双向双领蹄式制动器在汽车前进或倒车制动时，两个制动蹄都是领蹄，均有较强的增力作用，制动效果好且蹄片磨损均匀。\"}",
+      "conditions": [
+        "汽",
+        "车",
+        "前",
+        "进",
+        "或",
+        "倒",
+        "车",
+        "中",
+        "制",
+        "动",
+        "时",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_performance",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "双向双领蹄式制动器在汽车前进或倒车制动时，两个制动蹄都是领蹄，均有较强的增力作用，制动效果好且蹄片磨损均匀。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1919",
+      "unknowns": "",
+      "value": "双向双领蹄式制动器在汽车前进或倒车制动时，两个制动蹄都是领蹄，均有较强的增力作用，制动效果好且蹄片磨损均匀。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0050",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e2\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0050\",\"object_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1915\",\"predicate\":\"depicts\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图11-10 为领从蹄式制动器受力分析图（仅按图题与图注登记，图面未目检）。图注编号对应：件1 领蹄，件2 与件3 支承点，件4 从蹄，件5 制动鼓，件6 制动轮缸。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1929\",\"unknowns\":\"图面未目检\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1915",
+      "predicate": "depicts",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图11-10 为领从蹄式制动器受力分析图（仅按图题与图注登记，图面未目检）。图注编号对应：件1 领蹄，件2 与件3 支承点，件4 从蹄，件5 制动鼓，件6 制动轮缸。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1929",
+      "unknowns": "图面未目检"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0051",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p251:e2\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0051\",\"object_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1915\",\"predicate\":\"depicts\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图11-11 的图题为鼓式领从蹄式制动器，正文介绍轿车鼓式领从蹄式制动器时引用该图；无编号图注；图面未目检。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1930\",\"unknowns\":\"图面未目检\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p251:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1915",
+      "predicate": "depicts",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图11-11 的图题为鼓式领从蹄式制动器，正文介绍轿车鼓式领从蹄式制动器时引用该图；无编号图注；图面未目检。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1930",
+      "unknowns": "图面未目检"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0052",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p251:e3\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0052\",\"object_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1918\",\"predicate\":\"depicts\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图11-12 的图题为双领蹄式制动蹄受力分析，正文说明双领蹄式制动器受力简化时引用该图；无编号图注；图面未目检。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1931\",\"unknowns\":\"图面未目检\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p251:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1918",
+      "predicate": "depicts",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图11-12 的图题为双领蹄式制动蹄受力分析，正文说明双领蹄式制动器受力简化时引用该图；无编号图注；图面未目检。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1931",
+      "unknowns": "图面未目检"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0053",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p251:e4\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0053\",\"object_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1919\",\"predicate\":\"depicts\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图11-13 的图题为双向双领蹄式制动器结构，正文介绍双向双领蹄式制动器时引用该图；无编号图注；图面未目检。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1932\",\"unknowns\":\"图面未目检\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p251:e4"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1919",
+      "predicate": "depicts",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图11-13 的图题为双向双领蹄式制动器结构，正文介绍双向双领蹄式制动器时引用该图；无编号图注；图面未目检。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1932",
+      "unknowns": "图面未目检"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0054",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p251:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0054\",\"object_id\":null,\"predicate\":\"has_type\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"自增力式制动器分为单向自增力与双向自增力两种，二者在结构上仅是轮缸中的活塞数目不同。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1920\",\"unknowns\":\"\",\"value\":\"自增力式制动器分为单向自增力与双向自增力两种，二者在结构上仅是轮缸中的活塞数目不同。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p251:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_type",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "自增力式制动器分为单向自增力与双向自增力两种，二者在结构上仅是轮缸中的活塞数目不同。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1920",
+      "unknowns": "",
+      "value": "自增力式制动器分为单向自增力与双向自增力两种，二者在结构上仅是轮缸中的活塞数目不同。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0055",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"行\",\"车\",\"制\",\"动\",\"时\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p251:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0055\",\"object_id\":null,\"predicate\":\"has_working_process\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"双向自增力式制动器（结构原理见图11-14）行车制动时，两个制动蹄在相同的轮缸促动力 Fs 作用下一起向外张开并压靠到旋转的制动鼓上，摩擦力使两蹄都沿顺时针方向移动；在后制动蹄（件3）尚未顶靠支承销（件5）之前，前制动蹄（件1）与制动鼓产生的切向合力绕下支点的力矩同促动力造成的力矩同向，因此前蹄为领蹄。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1920\",\"unknowns\":\"该段跨页续至 pdf 页252（printed 246），超出本章范围，后制动蹄顶靠支承销之后的传力过程未在本章抽取；图11-14 图面在下一页，未登记\",\"value\":\"双向自增力式制动器（结构原理见图11-14）行车制动时，两个制动蹄在相同的轮缸促动力 Fs 作用下一起向外张开并压靠到旋转的制动鼓上，摩擦力使两蹄都沿顺时针方向移动；在后制动蹄（件3）尚未顶靠支承销（件5）之前，前制动蹄（件1）与制动鼓产生的切向合力绕下支点的力矩同促动力造成的力矩同向，因此前蹄为领蹄。\"}",
+      "conditions": [
+        "行",
+        "车",
+        "制",
+        "动",
+        "时",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p251:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_working_process",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "双向自增力式制动器（结构原理见图11-14）行车制动时，两个制动蹄在相同的轮缸促动力 Fs 作用下一起向外张开并压靠到旋转的制动鼓上，摩擦力使两蹄都沿顺时针方向移动；在后制动蹄（件3）尚未顶靠支承销（件5）之前，前制动蹄（件1）与制动鼓产生的切向合力绕下支点的力矩同促动力造成的力矩同向，因此前蹄为领蹄。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1920",
+      "unknowns": "该段跨页续至 pdf 页252（printed 246），超出本章范围，后制动蹄顶靠支承销之后的传力过程未在本章抽取；图11-14 图面在下一页，未登记",
+      "value": "双向自增力式制动器（结构原理见图11-14）行车制动时，两个制动蹄在相同的轮缸促动力 Fs 作用下一起向外张开并压靠到旋转的制动鼓上，摩擦力使两蹄都沿顺时针方向移动；在后制动蹄（件3）尚未顶靠支承销（件5）之前，前制动蹄（件1）与制动鼓产生的切向合力绕下支点的力矩同促动力造成的力矩同向，因此前蹄为领蹄。"
+    },
+    {
       "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p128:e1",
       "@type": "auto:Evidence",
       "assetId": null,
@@ -55496,6 +57193,246 @@
       "pdfPageIndex": 245,
       "printedPageLabel": "239",
       "sectionId": "c10b",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e1\",\"locator\":\"MD page:246（文字层；reader 无图像输入）\",\"observation_summary\":\"本页正文：两种双回路布置的适用驱动形式；制动主缸作用、串联双腔式主缸结构/油路/推动关系、工作过程前两阶段\",\"pdf_page_index\":246,\"printed_page_label\":\"240\",\"reader_model\":\"zcode-subagent (kimi-for-coding)\",\"section_id\":\"c10c\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:246（文字层；reader 无图像输入）",
+      "observationSummary": "本页正文：两种双回路布置的适用驱动形式；制动主缸作用、串联双腔式主缸结构/油路/推动关系、工作过程前两阶段",
+      "pdfPageIndex": 246,
+      "printedPageLabel": "240",
+      "sectionId": "c10c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c10c-246-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10c-246-1\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p246:e2\",\"locator\":\"MD page:246（文字层；reader 无图像输入）图11-4（仅按图题/图注登记）\",\"observation_summary\":\"图11-4 串联双腔式制动主缸结构示意图及 13 项编号图注（图面未目检）\",\"pdf_page_index\":246,\"printed_page_label\":\"240\",\"reader_model\":\"zcode-subagent (kimi-for-coding)\",\"section_id\":\"c10c\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:246（文字层；reader 无图像输入）图11-4（仅按图题/图注登记）",
+      "observationSummary": "图11-4 串联双腔式制动主缸结构示意图及 13 项编号图注（图面未目检）",
+      "pdfPageIndex": 246,
+      "printedPageLabel": "240",
+      "sectionId": "c10c",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e1\",\"locator\":\"MD page:247（文字层；reader 无图像输入）\",\"observation_summary\":\"本页正文：主缸解除制动与补偿油流、前后腔管路漏油两种失效模式；制动轮缸作用、结构、类型\",\"pdf_page_index\":247,\"printed_page_label\":\"241\",\"reader_model\":\"zcode-subagent (kimi-for-coding)\",\"section_id\":\"c10c\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:247（文字层；reader 无图像输入）",
+      "observationSummary": "本页正文：主缸解除制动与补偿油流、前后腔管路漏油两种失效模式；制动轮缸作用、结构、类型",
+      "pdfPageIndex": 247,
+      "printedPageLabel": "241",
+      "sectionId": "c10c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c10c-247-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10c-247-1\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p247:e2\",\"locator\":\"MD page:247（文字层；reader 无图像输入）图11-5（仅按图题/图注登记）\",\"observation_summary\":\"图11-5 串联双腔式制动主缸工作过程示意图，含 a/b/c/d 四子图（图面未目检）\",\"pdf_page_index\":247,\"printed_page_label\":\"241\",\"reader_model\":\"zcode-subagent (kimi-for-coding)\",\"section_id\":\"c10c\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:247（文字层；reader 无图像输入）图11-5（仅按图题/图注登记）",
+      "observationSummary": "图11-5 串联双腔式制动主缸工作过程示意图，含 a/b/c/d 四子图（图面未目检）",
+      "pdfPageIndex": 247,
+      "printedPageLabel": "241",
+      "sectionId": "c10c",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p248:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p248:e1\",\"locator\":\"MD page:248（文字层；reader 无图像输入）\",\"observation_summary\":\"本页正文：轮缸工作情况（顶出与回位）；真空助力器定义与操纵方式\",\"pdf_page_index\":248,\"printed_page_label\":\"242\",\"reader_model\":\"zcode-subagent (kimi-for-coding)\",\"section_id\":\"c10c\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:248（文字层；reader 无图像输入）",
+      "observationSummary": "本页正文：轮缸工作情况（顶出与回位）；真空助力器定义与操纵方式",
+      "pdfPageIndex": 248,
+      "printedPageLabel": "242",
+      "sectionId": "c10c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p248:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c10c-248-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10c-248-1\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p248:e2\",\"locator\":\"MD page:248（文字层；reader 无图像输入）图11-6（仅按图题/图注登记）\",\"observation_summary\":\"图11-6 双活塞制动轮缸分解图及编号图注（图面未目检）\",\"pdf_page_index\":248,\"printed_page_label\":\"242\",\"reader_model\":\"zcode-subagent (kimi-for-coding)\",\"section_id\":\"c10c\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:248（文字层；reader 无图像输入）图11-6（仅按图题/图注登记）",
+      "observationSummary": "图11-6 双活塞制动轮缸分解图及编号图注（图面未目检）",
+      "pdfPageIndex": 248,
+      "printedPageLabel": "242",
+      "sectionId": "c10c",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p248:e3",
+      "@type": "auto:Evidence",
+      "assetId": "c10c-248-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10c-248-2\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p248:e3\",\"locator\":\"MD page:248（文字层；reader 无图像输入）图11-7（仅按图题/图注登记）\",\"observation_summary\":\"图11-7 制动轮缸三类型子图：双活塞式/单活塞式/阶梯式（图面未目检）\",\"pdf_page_index\":248,\"printed_page_label\":\"242\",\"reader_model\":\"zcode-subagent (kimi-for-coding)\",\"section_id\":\"c10c\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:248（文字层；reader 无图像输入）图11-7（仅按图题/图注登记）",
+      "observationSummary": "图11-7 制动轮缸三类型子图：双活塞式/单活塞式/阶梯式（图面未目检）",
+      "pdfPageIndex": 248,
+      "printedPageLabel": "242",
+      "sectionId": "c10c",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p248:e4",
+      "@type": "auto:Evidence",
+      "assetId": "c10c-248-3",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10c-248-3\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p248:e4\",\"locator\":\"MD page:248（文字层；reader 无图像输入）图11-8（仅按图题登记）\",\"observation_summary\":\"图11-8 制动轮缸的工作（仅图题，图面未目检）\",\"pdf_page_index\":248,\"printed_page_label\":\"242\",\"reader_model\":\"zcode-subagent (kimi-for-coding)\",\"section_id\":\"c10c\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:248（文字层；reader 无图像输入）图11-8（仅按图题登记）",
+      "observationSummary": "图11-8 制动轮缸的工作（仅图题，图面未目检）",
+      "pdfPageIndex": 248,
+      "printedPageLabel": "242",
+      "sectionId": "c10c",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e1\",\"locator\":\"MD page:249（文字层；reader 无图像输入）\",\"observation_summary\":\"本页正文：单膜片真空助力器安装/伺服气室/控制阀结构、加力过程、三种模式与失效表现；制动器定义与鼓/盘分类\",\"pdf_page_index\":249,\"printed_page_label\":\"243\",\"reader_model\":\"zcode-subagent (kimi-for-coding)\",\"section_id\":\"c10c\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:249（文字层；reader 无图像输入）",
+      "observationSummary": "本页正文：单膜片真空助力器安装/伺服气室/控制阀结构、加力过程、三种模式与失效表现；制动器定义与鼓/盘分类",
+      "pdfPageIndex": 249,
+      "printedPageLabel": "243",
+      "sectionId": "c10c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c10c-249-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10c-249-1\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p249:e2\",\"locator\":\"MD page:249（文字层；reader 无图像输入）图11-9（仅按图题/图注登记）\",\"observation_summary\":\"图11-9 单膜片真空助力器的结构及 16 项编号图注（图面未目检）\",\"pdf_page_index\":249,\"printed_page_label\":\"243\",\"reader_model\":\"zcode-subagent (kimi-for-coding)\",\"section_id\":\"c10c\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:249（文字层；reader 无图像输入）图11-9（仅按图题/图注登记）",
+      "observationSummary": "图11-9 单膜片真空助力器的结构及 16 项编号图注（图面未目检）",
+      "pdfPageIndex": 249,
+      "printedPageLabel": "243",
+      "sectionId": "c10c",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e1\",\"locator\":\"MD page:250（文字层；reader 无图像输入）\",\"observation_summary\":\"本页正文：鼓式制动器摩擦副与四分类；领蹄/从蹄/领从蹄式定义；轿车领从蹄式工作；双领蹄式与双向双领蹄式的结构、性能与车型应用\",\"pdf_page_index\":250,\"printed_page_label\":\"244\",\"reader_model\":\"zcode-subagent (kimi-for-coding)\",\"section_id\":\"c10c\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:250（文字层；reader 无图像输入）",
+      "observationSummary": "本页正文：鼓式制动器摩擦副与四分类；领蹄/从蹄/领从蹄式定义；轿车领从蹄式工作；双领蹄式与双向双领蹄式的结构、性能与车型应用",
+      "pdfPageIndex": 250,
+      "printedPageLabel": "244",
+      "sectionId": "c10c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c10c-250-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10c-250-1\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p250:e2\",\"locator\":\"MD page:250（文字层；reader 无图像输入）图11-10（仅按图题/图注登记）\",\"observation_summary\":\"图11-10 领从蹄式制动器受力分析及编号图注（图面未目检）\",\"pdf_page_index\":250,\"printed_page_label\":\"244\",\"reader_model\":\"zcode-subagent (kimi-for-coding)\",\"section_id\":\"c10c\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:250（文字层；reader 无图像输入）图11-10（仅按图题/图注登记）",
+      "observationSummary": "图11-10 领从蹄式制动器受力分析及编号图注（图面未目检）",
+      "pdfPageIndex": 250,
+      "printedPageLabel": "244",
+      "sectionId": "c10c",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p251:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p251:e1\",\"locator\":\"MD page:251（文字层；reader 无图像输入）\",\"observation_summary\":\"本页正文：自增力式制动器单向/双向分类及双向自增力式行车制动初始过程（段落跨页，本页部分为止）\",\"pdf_page_index\":251,\"printed_page_label\":\"245\",\"reader_model\":\"zcode-subagent (kimi-for-coding)\",\"section_id\":\"c10c\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:251（文字层；reader 无图像输入）",
+      "observationSummary": "本页正文：自增力式制动器单向/双向分类及双向自增力式行车制动初始过程（段落跨页，本页部分为止）",
+      "pdfPageIndex": 251,
+      "printedPageLabel": "245",
+      "sectionId": "c10c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p251:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c10c-251-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10c-251-1\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p251:e2\",\"locator\":\"MD page:251（文字层；reader 无图像输入）图11-11（仅按图题登记）\",\"observation_summary\":\"图11-11 鼓式领从蹄式制动器（仅图题，图面未目检）\",\"pdf_page_index\":251,\"printed_page_label\":\"245\",\"reader_model\":\"zcode-subagent (kimi-for-coding)\",\"section_id\":\"c10c\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:251（文字层；reader 无图像输入）图11-11（仅按图题登记）",
+      "observationSummary": "图11-11 鼓式领从蹄式制动器（仅图题，图面未目检）",
+      "pdfPageIndex": 251,
+      "printedPageLabel": "245",
+      "sectionId": "c10c",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p251:e3",
+      "@type": "auto:Evidence",
+      "assetId": "c10c-251-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10c-251-2\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p251:e3\",\"locator\":\"MD page:251（文字层；reader 无图像输入）图11-12（仅按图题登记）\",\"observation_summary\":\"图11-12 双领蹄式制动蹄受力分析（仅图题，图面未目检）\",\"pdf_page_index\":251,\"printed_page_label\":\"245\",\"reader_model\":\"zcode-subagent (kimi-for-coding)\",\"section_id\":\"c10c\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:251（文字层；reader 无图像输入）图11-12（仅按图题登记）",
+      "observationSummary": "图11-12 双领蹄式制动蹄受力分析（仅图题，图面未目检）",
+      "pdfPageIndex": 251,
+      "printedPageLabel": "245",
+      "sectionId": "c10c",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p251:e4",
+      "@type": "auto:Evidence",
+      "assetId": "c10c-251-3",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10c-251-3\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p251:e4\",\"locator\":\"MD page:251（文字层；reader 无图像输入）图11-13（仅按图题登记）\",\"observation_summary\":\"图11-13 双向双领蹄式制动器结构（仅图题，图面未目检）\",\"pdf_page_index\":251,\"printed_page_label\":\"245\",\"reader_model\":\"zcode-subagent (kimi-for-coding)\",\"section_id\":\"c10c\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:251（文字层；reader 无图像输入）图11-13（仅按图题登记）",
+      "observationSummary": "图11-13 双向双领蹄式制动器结构（仅图题，图面未目检）",
+      "pdfPageIndex": 251,
+      "printedPageLabel": "245",
+      "sectionId": "c10c",
       "sourceKind": "BOOK_FIGURE_DIRECT"
     },
     {
@@ -62837,6 +64774,126 @@
       "predicate": "has_application",
       "status": null,
       "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1809"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0747",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0009\",\"from_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1923\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0747\",\"predicate\":\"depicts\",\"to_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1904\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0009",
+      "from": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1923",
+      "predicate": "depicts",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1904"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0748",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0012\",\"from_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1924\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0748\",\"predicate\":\"depicts\",\"to_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1904\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0012",
+      "from": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1924",
+      "predicate": "depicts",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1904"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0749",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0023\",\"from_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1925\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0749\",\"predicate\":\"depicts\",\"to_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1906\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0023",
+      "from": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1925",
+      "predicate": "depicts",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1906"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0750",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0024\",\"from_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1926\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0750\",\"predicate\":\"depicts\",\"to_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1905\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0024",
+      "from": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1926",
+      "predicate": "depicts",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1905"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0751",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0026\",\"from_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1927\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0751\",\"predicate\":\"depicts\",\"to_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1905\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0026",
+      "from": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1927",
+      "predicate": "depicts",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1905"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0752",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0031\",\"from_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1928\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0752\",\"predicate\":\"depicts\",\"to_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1910\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0031",
+      "from": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1928",
+      "predicate": "depicts",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1910"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0753",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0037\",\"from_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1912\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0753\",\"predicate\":\"has_type\",\"to_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1913\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0037",
+      "from": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1912",
+      "predicate": "has_type",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1913"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0754",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0038\",\"from_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1912\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0754\",\"predicate\":\"has_type\",\"to_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1914\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0038",
+      "from": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1912",
+      "predicate": "has_type",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1914"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0755",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0050\",\"from_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1929\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0755\",\"predicate\":\"depicts\",\"to_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1915\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0050",
+      "from": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1929",
+      "predicate": "depicts",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1915"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0756",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0051\",\"from_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1930\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0756\",\"predicate\":\"depicts\",\"to_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1915\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0051",
+      "from": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1930",
+      "predicate": "depicts",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1915"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0757",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0052\",\"from_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1931\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0757\",\"predicate\":\"depicts\",\"to_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1918\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0052",
+      "from": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1931",
+      "predicate": "depicts",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1918"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0758",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0053\",\"from_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1932\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0758\",\"predicate\":\"depicts\",\"to_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1919\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10c:0053",
+      "from": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1932",
+      "predicate": "depicts",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1919"
     }
   ]
 }

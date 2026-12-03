@@ -2281,3 +2281,96 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p166:e3.  
 - **has_part**: 第七节的对象是 01T 阀体的 VSPV 阀：01T 变速器常见问题有打滑、锥轮与钢链磨损、传动比故障以及燃油经济性差等（本页截断，续于 pdf 167）。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p166:e4.  
+- **has_symptom**: 01T 变速器常出现的故障表现有打滑、锥轮与钢链磨损、传动比故障以及燃油经济性变差；书中指出这些症状是主、次锥轮和钢链控制失灵所造成的后果。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e1.  
+- **controls**: 在 01T 阀体中，VSPV 阀承担操控锥轮的作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e1.  
+- **results_in**: 01T 阀体中经常能见到 VSPV 阀孔严重磨损；磨损会使关键的锥轮控制油路发生泄漏，最终造成锥轮与钢链的磨损和打滑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e1.  
+- **commonly_worn_in**: 书中特别指出，VSPV 阀孔的普遍性磨损只在 01T 阀体上出现。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e2.  
+  Counterexamples: 老；款； ；0；1；J； ；阀；体；中；该；阀；孔；很；少；磨；损
+- **design_differs_between**: 两个版本中 VSPV 阀的结构不同：01J 上该阀由两个不同的阀芯组成，01T 上则改为单一的长整体阀芯；整体式阀芯加大了制造难度，反而使阀体寿命降低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e2.  
+- **depicts**: 图10-16 对比展示了 VSPV 阀在 01J 与 01T 两种阀体中的不同设计（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e5.  
+- **distinguished_from**: 01J 与 01T 阀体存在许多细微差别；就上阀板（油泵壳体）而言，不必拆出阀芯，仅从外观即可把两者区分开，区分部位见图10-17。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e3.  
+- **depicts**: 图10-17 给出了 01J 与 01T 上阀板在外观上的区别部位（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e6.  
+- **vacuum_test_requirement**: VSPV 阀较长，阀孔磨损一般出现在两端，因此检测时须按图10-18 所示位置对阀孔两端分别做真空测试；两端都必须达到 18inHg 的真空压，任一端不达标就需要修复该阀孔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e4.  
+- **depicts**: 图10-18 标出了 01T 阀体上 VSPV 阀的真空检测位置（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e7.  
+- **repaired_with**: 修复 VSPV 阀孔时，先用图10-19 所示的铰刀工具对磨损阀孔做铰孔，然后配装改良后的 VSPV 阀 33741B-11K，方能彻底修复这一失效点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p168:e1.  
+- **depicts**: 图10-19 展示了 01T 的 VSPV 阀修复所用的铰刀工具与改良阀等零件（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p168:e3.  
+- **repairability**: 奥迪 01J 与 01T 变速器的阀体过去无法修复、只能更换总成；随着阀体旧件成色越来越差，直接换总成的成本变高、可靠性变低；借助新的专业技术，专业维修厂可对旧阀体进行再制造，既降低维修成本又提高维修质量。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p168:e2.  
+- **also_known_as**: RE0F09A 是日产用于 3.5L 排量发动机的 CVT，变速器制造厂 JACTO 把它叫作 JF010E。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e1.  
+- **also_known_as**: RE0F10A 是日产用于 2.5L 排量以下发动机的 CVT，JACTO 把它叫作 JF011E。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e1.  
+- **used_in**: 3.5L 排量的日产 QUEST 与 TEANA 使用的是 JF010E 变速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e1.  
+- **used_in**: 轩逸、颐达、奇骏、逍客等排量较小的日产车型使用的是 JF011E 变速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e1.  
+- **failure_relevance**: 维修经验显示，这两款日产 CVT 达到一定里程进入正常维修期后，阀体与油泵的失效往往和常见的换档品质问题有关；CVT 的换档本应连续变化，传动带与滑轮的控制一旦失效就会产生颤抖、异响等问题，而传动带和滑轮的运行与作用其上的油压关系密切，这些液压控制正是由阀体和油泵完成的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e1.  
+- **has_symptom**: RE0F10A 变速器常出现打滑，有时挂前进档或倒档还会入档接合延迟；拆开阀体检查时有时看不到明显磨损，此时需要特别注意它的油泵（图11-1）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e2.  
+- **wear_mechanism**: 油泵上的流量控制阀和阀孔需要仔细检查，上述症状往往与这里的磨损有关；拆下流量控制阀常可见滑阀因频繁往复运动被阀孔磨损、表面带有明显划痕（图11-2），阀孔同时也会磨损，由正圆被偏磨成不规则形状，油泵油压便从磨损部位泄漏到油泵油压较低的一侧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e2.  
+- **wear_aggravated_by**: 变速器油中容易被污染而混入各种杂质，杂质颗粒随油流进入流量控制阀孔后会进一步加剧滑阀与阀孔的磨损，使油泵油压泄漏更严重，从而导致换档时工作油压不足，出现换档打滑以及入档接合延迟。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e2.  
+- **vacuum_test_requirement**: 除目测外还可用真空测试更精确地检查此处状态，测试位置见图11-3；检测时须先堵住图中标识的另一端开口，再用真空测试板从阀孔一端抽真空；若测得真空压保持不到 14inHg，就必须维修或更换油泵。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e3.  
+- **repair_options**: 常规维修方式是更换油泵总成，但许多旧拆车油泵在此位置往往已有磨损，即使更换全新油泵总成此处也未必耐用、仍是易损点；新的维修技术按阀孔磨损状态二选一：或直接换用改良的流量控制阀 33510N-02（见图11-1），或用专用铰刀 F-33510N-TL（见图11-4）铰孔修复后再配改良阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e4.  
+- **repair_decision**: 该油泵材质的硬度比阀芯高很多，因此选择直接替换的改良阀（33510N-01）还是铰孔修复取决于阀孔状态：经检查确认阀孔磨损不明显时，可直接换用改良阀；若阀孔内壁已经能看到明显的半月形磨损印记，则需要做铰孔修复。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e1.  
+- **improvement_over**: 改良阀在形状和材质上都较原配阀做了改进：滑阀运动过程中更稳定、不易摆动，因而不易产生偏磨；表面采用硬阳极电镀工艺（从图11-1 与图11-2 可见不同的表面镀膜颜色），表面硬度远大于普通钢制品，从而大幅增加滑阀的使用寿命。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e1.  
+- **repair_economics**: 日产 CVT 的旧油泵在维修市场上价格便宜，维修厂基本都直接拿旧油泵解决，但这样流量控制阀很快又会被磨损，旧泵使用寿命不长；用铰孔并配改良阀的方法维修虽然费时、成本也不低，但使用寿命更有保证，甚至比新油泵还耐用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e2.  
+- **used_with**: 修复此阀孔的铰孔过程见图11-5，操作中采用 VB-FIX 阀体夹具与 F-33510N-TL 铰刀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e3.  
+- **operating_requirements**: 铰孔前必须做到 4 点：1）待铰阀孔彻底清洗；2）铰孔时用金属切割液不断冲洗切割点；3）可用手工摇柄或高转矩、低转速气钻，转速必须维持在 200r/min 以下；4）铰孔后彻底清洗阀孔、检查表面光洁度并做去毛刺处理——阀孔边缘任何细小毛刺都会影响滑阀运动并损坏滑阀，可用百洁布固定在电钻上高速旋转去除阀孔边角毛刺，之后再次清洗阀体，确保其中不残留金属切屑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e3, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p171:e1.  
+- **depicts**: 图11-1 展示了 RE0F10A 油泵的流量控制阀（含改良阀）（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e4.  
+- **depicts**: 图11-2 展示了磨损后的原配油泵流量控制阀（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e5.  
+- **depicts**: 图11-3 标出了流量控制阀的真空测试位置（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e6.  
+- **depicts**: 图11-4 展示了增大型的流量控制阀（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e7.  
+- **depicts**: 图11-5 展示了用 VB-FIX 夹具与 F-33510N-TL 铰刀修复阀孔的铰孔过程（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p171:e4.  
+- **post_repair_verification**: 铰孔完成后按图11-1 所示安装改良的配套滑阀，要确保滑阀能在阀孔内自由滑行，然后装回原来的弹簧和端塞；为进一步检验铰孔修复效果，可再次按图11-3 的位置做真空测试，检查真空压能否维持在 14inHg 以上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p171:e2.  
+- **pump_failure**: 由于与 RE0F09A 匹配的发动机排量较大，其油泵容易出现输出压力不够的问题，使传动链条作用在滑轮上的压力不足，表现为链条打滑、挂前进档或倒档延迟等；故障点同样在流量控制阀，该控制阀与配合的孔都容易磨损，进而导致油泵压力泄漏，检测点见图11-6 左侧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p171:e3.  
+- **depicts**: 图11-6 展示了 RE0F09A 油泵的流量控制阀，左侧为检测点、右侧为修复所需的专用铰孔工具与改良阀（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p171:e5.  
+- **repair_threshold**: 对 RE0F09A 油泵流量控制阀做真空测试时，若测得真空压力低于 14inHg，就必须修复该阀或更换油泵总成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e1.  
+- **repairs**: 修复 RE0F09A 油泵需使用专用铰孔工具铰孔，并配改良型流量控制阀（113741-07K），见图11-6 右侧；修复后使用寿命更长、更耐用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e1.  
+- **supply_issue**: 研究发现，日产 CVT 阀体中的电磁阀供油油路容易因磨损而产生泄漏；电磁阀供油不足会直接影响电磁阀对油压的调节，从而引起与变速器加速性能变差有关的故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e2.  
+- **has_symptom**: 电磁阀供油不足引起的故障现象有 4 类：1）加速时颤抖或出现异响；2）传动比没有变化；3）链条打滑；4）链条与滑轮磨损的概率增大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e2.  
+- **failure_mechanism**: 控制电磁阀供油的主要控制元件是图11-7 所示的电磁阀调压阀；原配阀不带阀套，达到一定里程数后滑阀往往把阀孔磨损，各线性油压电磁阀的供油因此不正常；由于阀孔磨损位置和程度不同，产生的症状也不同——有的使电磁阀油压过低，有的则无法对过高的电磁阀油压进行调节。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e3.  
+- **replaces**: 针对此处磨损，图11-7 中给出的带阀套方案——索奈克斯零件号 113741-01K——可直接替换原配阀，无需对磨损的阀孔做任何修复；其特殊的滑阀加阀套结构大幅延长了使用寿命，是既简单又有效的修复方法。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e3.  
+- **vacuum_test_requirement**: 除目测检查阀孔磨损外，还可用湿气测试法或真空测试法；电磁阀调压阀孔的检测位置见图11-8，用真空测试法时，图中所标位置须维持 18inHg 以上的真空压力，达不到就必须修复此处。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e4.  
+- **depicts**: 图11-7 展示了控制电磁阀供油的电磁阀调压阀（含带阀套设计）（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e5.  
+- **depicts**: 图11-8 标出了电磁阀调压阀孔的检测位置（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e6.  
+- **coordinated_with**: CVT 传动比的变化依靠主滑轮与次滑轮两者协调来控制；主滑轮和次滑轮必须同时张开、同时收缩，才能向传动链条加载载荷并提供对传动比的控制。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e7.  

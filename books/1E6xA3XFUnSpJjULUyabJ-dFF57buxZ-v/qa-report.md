@@ -1,10 +1,10 @@
-# QA report — book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v (revision 18)
+# QA report — book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v (revision 19)
 
-- Scope: c03s123, c03s3, c04a, c04b, c04c, c04d, c05a, c05b, c05c, c05d, c06a, c06b, c07a, c07b, c07c, c08a, c09zf, c09zg, c09zh, c09zi, c10a; whole-book status BOOK_IN_PROGRESS (partial, not complete).
-- Pages: 135/303 processed (blocked/pending 168 honestly PENDING in ledger).
-- Assets: 131/294 INTERPRETED_SCOPED.
-- Claims: 1105 total = 1104 book-direct + 1 model-inference; all EXTRACTED_UNCHECKED (no self-promotion).
-- Evidence records: 371; every direct claim carries matching-kind evidence registered in page ledger.
+- Scope: c03s123, c03s3, c04a, c04b, c04c, c04d, c05a, c05b, c05c, c05d, c06a, c06b, c07a, c07b, c07c, c08a, c09zf, c09zg, c09zh, c09zi, c10a, c10b; whole-book status BOOK_IN_PROGRESS (partial, not complete).
+- Pages: 141/303 processed (blocked/pending 162 honestly PENDING in ledger).
+- Assets: 152/327 INTERPRETED_SCOPED.
+- Claims: 1151 total = 1150 book-direct + 1 model-inference; all EXTRACTED_UNCHECKED (no self-promotion).
+- Evidence records: 404; every direct claim carries matching-kind evidence registered in page ledger.
 - Open questions (unknowns carried, not fabricated): see chapter bundles / graph claims.
 - External API upload: NONE (local processing only). Rights: UNKNOWN, recorded not assumed.
 
@@ -1827,6 +1827,79 @@
 - edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0005 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0247 (cross-chapter id dedup)
 - edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0006 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0248 (cross-chapter id dedup)
 - edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0007 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0249 (cross-chapter id dedup)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k01 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2201 (cross-chapter id dedup, chapter serial 22)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k02 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2202 (cross-chapter id dedup, chapter serial 22)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k03 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2203 (cross-chapter id dedup, chapter serial 22)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k04 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2204 (cross-chapter id dedup, chapter serial 22)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k05 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2205 (cross-chapter id dedup, chapter serial 22)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k06 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2206 (cross-chapter id dedup, chapter serial 22)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k07 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2207 (cross-chapter id dedup, chapter serial 22)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k08 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2208 (cross-chapter id dedup, chapter serial 22)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k09 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2209 (cross-chapter id dedup, chapter serial 22)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k10 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2210 (cross-chapter id dedup, chapter serial 22)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k11 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2211 (cross-chapter id dedup, chapter serial 22)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k12 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2212 (cross-chapter id dedup, chapter serial 22)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k13 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2213 (cross-chapter id dedup, chapter serial 22)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k14 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2214 (cross-chapter id dedup, chapter serial 22)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k15 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2215 (cross-chapter id dedup, chapter serial 22)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k16 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2216 (cross-chapter id dedup, chapter serial 22)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k17 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2217 (cross-chapter id dedup, chapter serial 22)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k18 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2218 (cross-chapter id dedup, chapter serial 22)
+- entity book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k19 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2219 (cross-chapter id dedup, chapter serial 22)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0001: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0002: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0003: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0004: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0005: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0006: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0007: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0008: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0009: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0010: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0011: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0012: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0013: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0014: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0015: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0016: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0017: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0018: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0019: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0020: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0021: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0022: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0023: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0024: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0025: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0026: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0027: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0028: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0029: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0030: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0031: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0032: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0033: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0034: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0035: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0036: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0037: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0038: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0039: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0040: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0041: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0042: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0043: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0044: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0045: string applicability moved to conditions (not a vehicle tuple)
+- claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10b:0046: string applicability moved to conditions (not a vehicle tuple)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0001 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0250 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0002 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0251 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0003 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0252 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0004 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0253 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0005 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0254 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0006 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0255 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0007 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0256 (cross-chapter id dedup)
+- edge book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0008 -> book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0257 (cross-chapter id dedup)
 - evidence book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p72:e2: asset c04d-72-1 not in the observation -> registered as a page-level TEXT asset
 - evidence book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p83:e1: asset c05b-83-b05 is a reading-order block -> registered as a TEXT asset
 - evidence book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p83:e2: asset c05b-83-b07 is a reading-order block -> registered as a TEXT asset
@@ -1897,6 +1970,27 @@
 - evidence book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p157:e1: asset c09zi-157-b01 is a reading-order block -> registered as a TEXT asset
 - evidence book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p157:e3: asset c09zi-157-b03 is a reading-order block -> registered as a TEXT asset
 - evidence book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p157:e5: asset c09zi-157-b05 is a reading-order block -> registered as a TEXT asset
+- evidence book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e1: asset c10b-167-b02 is a reading-order block -> registered as a TEXT asset
+- evidence book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e2: asset c10b-167-b03 is a reading-order block -> registered as a TEXT asset
+- evidence book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e3: asset c10b-167-b05 is a reading-order block -> registered as a TEXT asset
+- evidence book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p167:e4: asset c10b-167-b06 is a reading-order block -> registered as a TEXT asset
+- evidence book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p168:e1: asset c10b-168-b02 is a reading-order block -> registered as a TEXT asset
+- evidence book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p168:e2: asset c10b-168-b03 is a reading-order block -> registered as a TEXT asset
+- evidence book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e1: asset c10b-169-b02 is a reading-order block -> registered as a TEXT asset
+- evidence book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e2: asset c10b-169-b04 is a reading-order block -> registered as a TEXT asset
+- evidence book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e3: asset c10b-169-b05 is a reading-order block -> registered as a TEXT asset
+- evidence book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p169:e4: asset c10b-169-b06 is a reading-order block -> registered as a TEXT asset
+- evidence book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e1: asset c10b-170-b02 is a reading-order block -> registered as a TEXT asset
+- evidence book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e2: asset c10b-170-b05 is a reading-order block -> registered as a TEXT asset
+- evidence book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p170:e3: asset c10b-170-b06 is a reading-order block -> registered as a TEXT asset
+- evidence book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p171:e1: asset c10b-171-b02 is a reading-order block -> registered as a TEXT asset
+- evidence book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p171:e2: asset c10b-171-b04 is a reading-order block -> registered as a TEXT asset
+- evidence book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p171:e3: asset c10b-171-b05 is a reading-order block -> registered as a TEXT asset
+- evidence book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e1: asset c10b-172-b02 is a reading-order block -> registered as a TEXT asset
+- evidence book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e2: asset c10b-172-b04 is a reading-order block -> registered as a TEXT asset
+- evidence book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e3: asset c10b-172-b05 is a reading-order block -> registered as a TEXT asset
+- evidence book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e4: asset c10b-172-b07 is a reading-order block -> registered as a TEXT asset
+- evidence book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e7: asset c10b-172-b10 is a reading-order block -> registered as a TEXT asset
 - claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04a:0037: narrowed mixed-kind citations to BOOK_BODY_DIRECT (dropped redundant ['book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p56:e3'])
 - claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04b:0002: narrowed mixed-kind citations to BOOK_BODY_DIRECT (dropped redundant ['book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p59:e3'])
 - claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c04b:0023: narrowed mixed-kind citations to BOOK_BODY_DIRECT (dropped redundant ['book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p61:e5'])
@@ -1923,4 +2017,6 @@
 - pdf 149-154（c09zh）由 kimi-executor 按文字层完成：阀体检测 1-6 小节与表9-3 十六行（位置列合并单元格按词坐标分组推断，未与图像核对）；图9-27~9-37 只按图题登记（图9-36/9-37 图注落在 pdf 155）；锁止阀改良阀与 A 离合器控制阀修包书中未给零件号；MD 页锚 printed 标注有误（17→141），按偏移取值
 - pdf 155-160（c09zi）由 kimi-executor 按文字层完成：检测 7-8 小节、图9-42/9-43 十二失效点（编号 7 同指 D1 与 E 两阀，以 D1 为对象实体、E 阀经互换边关联）与表9-4 十二行（跨页词坐标重建，建议图像复核）；图9-36~9-43 未目检；第九章至此完整，pdf 160 为第十章首页仅登记
 - pdf 161-166（c10a）由主会话按文字层完成（原派 kimi 任务在限额中断后未落盘，改主会话抽取）：奥迪CVT 六节全部修复零件号/工具号/真空门槛照录，01J 与 01T 的 VSTV 修包按油路缺口区分；图10-1~10-15 只按图题登记；第七节 VSPV 正文在 pdf 166 末刚开始，续于 pdf 167
-- RIGHTS GATE PASS: no published text field shares >= 25 identical characters with the book text (2636 fields checked against pdf text-layer dump).
+- pdf 167-172（c10b）由 kimi-executor 按文字层完成：VSPV 收尾（01T 独有、33741B-11K）、第十一章日产 RE0F10A/09A 油泵流量控制阀与电磁阀调压阀（33510N-02/01、113741-07K/01K、14/18inHg、铰孔 200r/min 上限）；正文排印 REOF09A/REOF10A（字母 O）与 RE0F（数字 0）并存按同一型号处理并注明；图10-16~10-19、图11-1~11-8 未目检；第三节滑轮协调控制开头跨页续于 pdf 173
+- 第十一章第三节续于 pdf 173 起、其余各章 PENDING
+- RIGHTS GATE PASS: no published text field shares >= 25 identical characters with the book text (2785 fields checked against pdf text-layer dump).

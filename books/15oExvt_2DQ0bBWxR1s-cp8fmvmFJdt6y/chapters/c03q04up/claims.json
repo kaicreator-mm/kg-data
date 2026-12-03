@@ -1,0 +1,903 @@
+{
+ "book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+ "chapter_id": "c03q04up",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1601",
+   "label": "第三篇问 4：如何避免活塞环装反",
+   "kind": "Question",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1602",
+   "label": "活塞环装反",
+   "kind": "Fault",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1603",
+   "label": "第三篇问 5：柴油机拉缸的原因及防止",
+   "kind": "Question",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1604",
+   "label": "拉缸现象",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1605",
+   "label": "拉缸出现的原因",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1606",
+   "label": "拉缸预防措施",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1607",
+   "label": "第三篇问 6：如何排除烧瓦",
+   "kind": "Question",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1608",
+   "label": "烧瓦",
+   "kind": "Fault",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1609",
+   "label": "第三篇问 7：如何检查判断气门漏气",
+   "kind": "Question",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1610",
+   "label": "气门漏气",
+   "kind": "Fault",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1611",
+   "label": "第三篇问 8：如何判断 1 缸压缩上止点",
+   "kind": "Question",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1612",
+   "label": "1 缸压缩行程上止点的确定",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1613",
+   "label": "第三篇问 9：如何检测气缸的压力",
+   "kind": "Question",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1614",
+   "label": "气缸压力表",
+   "kind": "Tool",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1615",
+   "label": "气缸压力的检测方法",
+   "kind": "Method",
+   "applicability": ""
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0001",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1601",
+   "predicate": "has_symptom",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1602",
+   "value": null,
+   "statement": "现象：活塞环的标记面显示安装时被装反——带「TOP」标记的侧面被朝向活塞环槽的下表面安装（图 3-7）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p104:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0002",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1602",
+   "predicate": "has_consequence",
+   "object_id": null,
+   "value": "后果：活塞环一旦装反就起不到应有作用——燃烧室里的空气向曲轴箱泄漏，使混合气空燃比失准，曲轴箱的压力与机油温度随之升高；而且装反的环不是向下刮油、反而向上泵油，机油与混合气一起在燃烧室内烧掉，既加重机油污染、缩短机油寿命，还会损坏其他发动机部件（主要是连杆、轴瓦和衬套）。",
+   "statement": "后果：活塞环一旦装反就起不到应有作用——燃烧室里的空气向曲轴箱泄漏，使混合气空燃比失准，曲轴箱的压力与机油温度随之升高；而且装反的环不是向下刮油、反而向上泵油，机油与混合气一起在燃烧室内烧掉，既加重机油污染、缩短机油寿命，还会损坏其他发动机部件（主要是连杆、轴瓦和衬套）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p104:e1",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p105:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0003",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1601",
+   "predicate": "has_fix",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1602",
+   "value": null,
+   "statement": "纠正：更换活塞环组件，安装新活塞环时使侧面上的标记朝向活塞顶部。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p105:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0004",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1601",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 3-7 为活塞环装反（图面未目检）。",
+   "statement": "图 3-7 为活塞环装反（图面未目检）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p104:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0005",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1603",
+   "predicate": "has_definition",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1604",
+   "value": null,
+   "statement": "拉缸指气缸与活塞或活塞环相对运动表面相互作用造成的严重表面损伤，多发生在新机或大修后的初期。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p105:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 柴油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0006",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1604",
+   "predicate": "has_symptom",
+   "object_id": null,
+   "value": "现象：气缸拉伤后润滑油窜入燃烧室，排气管排蓝黑烟，燃烧室大量积炭；可燃气体漏入曲轴箱稀释润滑油；严重时从润滑油加油口可见「喘气」现象并窜出油烟；活塞有敲击声，内燃机功率不足。",
+   "statement": "现象：气缸拉伤后润滑油窜入燃烧室，排气管排蓝黑烟，燃烧室大量积炭；可燃气体漏入曲轴箱稀释润滑油；严重时从润滑油加油口可见「喘气」现象并窜出油烟；活塞有敲击声，内燃机功率不足。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p105:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 柴油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0007",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1603",
+   "predicate": "root_cause",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1605",
+   "value": null,
+   "statement": "六个原因：1) 活塞或气缸套的配合间隙过小；2) 活塞和气缸套之间润滑不良甚至干摩擦；3) 活塞环折断、咬死在活塞上；4) 润滑油不清洁含大量杂质；5) 冷却不良以致机温过高；6) 大修后没经磨合试验而长时间高速大负荷运转。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p105:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 柴油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0008",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1603",
+   "predicate": "has_fix",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1606",
+   "value": null,
+   "statement": "预防：1) 活塞与气缸、活塞与活塞环保持合理配合间隙；2) 严格控制工作温度；3) 保证润滑油品质与油道清洁；4) 起动前检查润滑油面，油量必须达到规定要求；5) 合理使用、及时维修。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p105:e2",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p106:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 柴油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0009",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1603",
+   "predicate": "has_note",
+   "object_id": null,
+   "value": "合理使用要点：①让滤清器保持正常工作，这是降低气缸磨损的关键；②操作者的水平影响也不小——尽量少做冷起动、不让柴油机超负荷，坚持预热升温、平稳起步并及时换档，这些都能减少气缸磨损；③换活塞环是解决窜油既有效又简单的办法，但是否能彻底解决，还要看气缸磨损量与活塞状态——气缸圆度误差小时换环效果较好；若磨损量不大而活塞配合间隙已到极限，则应把活塞和活塞环一起换掉，否则收不到应有效果。",
+   "statement": "合理使用要点：①让滤清器保持正常工作，这是降低气缸磨损的关键；②操作者的水平影响也不小——尽量少做冷起动、不让柴油机超负荷，坚持预热升温、平稳起步并及时换档，这些都能减少气缸磨损；③换活塞环是解决窜油既有效又简单的办法，但是否能彻底解决，还要看气缸磨损量与活塞状态——气缸圆度误差小时换环效果较好；若磨损量不大而活塞配合间隙已到极限，则应把活塞和活塞环一起换掉，否则收不到应有效果。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p106:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 柴油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0010",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1607",
+   "predicate": "has_definition",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1608",
+   "value": null,
+   "statement": "烧瓦是指曲轴的主轴颈同主轴瓦之间、或连杆轴颈同连杆轴瓦之间，因缺乏润滑油润滑而咬死的现象。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p106:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0011",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1608",
+   "predicate": "has_symptom",
+   "object_id": null,
+   "value": "油温 >90℃；油压骤降；合金碎末",
+   "statement": "现象——同时出现以下三种情况表明已烧瓦：1) 润滑油温度急剧升到 90℃ 以上；2) 润滑油压力在原正常时突然大幅回落；3) 拆开机油滤清器或清洗油底壳时看到许多轴瓦合金碎末。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p106:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0012",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1608",
+   "predicate": "root_cause",
+   "object_id": null,
+   "value": "原因四项：1) 缺润滑油——油底壳油量不足、油路脏堵油流不畅；2) 润滑油压力过低——机油泵不能正常供油；3) 轴瓦和轴颈间隙过大或过小；4) 不正确起动。",
+   "statement": "原因四项：1) 缺润滑油——油底壳油量不足、油路脏堵油流不畅；2) 润滑油压力过低——机油泵不能正常供油；3) 轴瓦和轴颈间隙过大或过小；4) 不正确起动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p106:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0013",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1608",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "听诊定位：用螺钉旋具在气缸体中下部、中上部两侧逐道听诊比较，找出响声最大的主轴颈或连杆轴颈；或打开曲轴箱通气孔盖用耳侧听。",
+   "statement": "听诊定位：用螺钉旋具在气缸体中下部、中上部两侧逐道听诊比较，找出响声最大的主轴颈或连杆轴颈；或打开曲轴箱通气孔盖用耳侧听。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p106:e2",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p107:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0014",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1608",
+   "predicate": "has_fix",
+   "object_id": null,
+   "value": "确认主轴承有敲击声后：停机拆下油底壳和故障可能性大的轴承下盖检查轴瓦磨损——合金层烧损或剥落必须更换；同时检查轴颈表面，有磨痕、拉伤、变色等损坏时应拆下曲轴修磨或更换。",
+   "statement": "确认主轴承有敲击声后：停机拆下油底壳和故障可能性大的轴承下盖检查轴瓦磨损——合金层烧损或剥落必须更换；同时检查轴颈表面，有磨痕、拉伤、变色等损坏时应拆下曲轴修磨或更换。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p107:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0015",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1609",
+   "predicate": "has_symptom",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1610",
+   "value": null,
+   "statement": "现象与影响：气门与气门座密封不严漏气时，气缸压缩力不足、燃烧不良，排气有规律地冒黑烟或白烟，耗油量增大、功率下降；漏气严重时发动机甚至无法起动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p107:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0016",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1610",
+   "predicate": "root_cause",
+   "object_id": null,
+   "value": "原因五项：1) 气门座的磨损和变形；2) 气门和气门座大量积炭；3) 气门间隙过小；4) 排气门锥面烧蚀、头部蠕变、起槽、偏磨等；5) 气门弹簧共振折断，或弹力不足使气门飞脱、反跳及气门压座不紧。",
+   "statement": "原因五项：1) 气门座的磨损和变形；2) 气门和气门座大量积炭；3) 气门间隙过小；4) 排气门锥面烧蚀、头部蠕变、起槽、偏磨等；5) 气门弹簧共振折断，或弹力不足使气门飞脱、反跳及气门压座不紧。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p107:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0017",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1610",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "500～600kPa 压缩空气",
+   "statement": "检查方法 1：摇转曲轴使第 1 缸位于压缩行程上止点，把 500～600kPa 压缩空气从喷油器安装孔压入气缸，同时在进气管和排气管处查听，按漏气声响判断故障在进气门还是排气门；其他各缸用同样方法。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p107:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0018",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1610",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "检查方法 2：揭气门盖拆下气门直接察看气门与气门座接触情况——接触面有一条灰黑色不间断的光带表示密封良好；有断续积炭痕迹或烧蚀斑点则不密封。轻微磨损或烧蚀可用气门与气门座研磨的方法恢复密封性。",
+   "statement": "检查方法 2：揭气门盖拆下气门直接察看气门与气门座接触情况——接触面有一条灰黑色不间断的光带表示密封良好；有断续积炭痕迹或烧蚀斑点则不密封。轻微磨损或烧蚀可用气门与气门座研磨的方法恢复密封性。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p108:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0019",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1611",
+   "predicate": "has_answer",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1612",
+   "value": null,
+   "statement": "问 8：确定第 1 缸压缩行程上止点的思路是先找到压缩行程、再确定压缩上止点，书中给出四种找压缩行程的方法。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p108:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0020",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1612",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "方法 1)：用棉球把 1 缸火花塞（或喷油器）座孔堵住（也可用手扶住一把一字旋具），再摇转曲轴——棉球被缸内的压缩气体弹出（或一字旋具被活塞顶至上止点位置）时，就说明该缸进入了压缩行程。",
+   "statement": "方法 1)：用棉球把 1 缸火花塞（或喷油器）座孔堵住（也可用手扶住一把一字旋具），再摇转曲轴——棉球被缸内的压缩气体弹出（或一字旋具被活塞顶至上止点位置）时，就说明该缸进入了压缩行程。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p108:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0021",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1612",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "方法 2)：摇转曲轴看 1 缸气门动作，进气门关闭时该缸进入压缩行程；找到后慢慢摇转曲轴使 1 缸上止点记号对齐，此时 1 缸活塞所处位置即压缩行程上止点。",
+   "statement": "方法 2)：摇转曲轴看 1 缸气门动作，进气门关闭时该缸进入压缩行程；找到后慢慢摇转曲轴使 1 缸上止点记号对齐，此时 1 缸活塞所处位置即压缩行程上止点。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p108:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0022",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1612",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "方法 3)：按发动机上的第 1 缸上止点记号确定——很多发动机在曲轴后端或前端制有该记号，两记号对齐时 1 缸活塞处于压缩或排气上止点位置。",
+   "statement": "方法 3)：按发动机上的第 1 缸上止点记号确定——很多发动机在曲轴后端或前端制有该记号，两记号对齐时 1 缸活塞处于压缩或排气上止点位置。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p108:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0023",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1612",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "方法 4) 逆推法：转动曲轴，观察与 1 缸曲轴连杆轴颈同方位的最后缸（直列六缸机的第 6 缸或 4 缸机的第 4 缸）的排气门打开又逐渐关闭到进气门动作的瞬间，即 6、4 缸排气上止点，也就是 1 缸压缩上止点。",
+   "statement": "方法 4) 逆推法：转动曲轴，观察与 1 缸曲轴连杆轴颈同方位的最后缸（直列六缸机的第 6 缸或 4 缸机的第 4 缸）的排气门打开又逐渐关闭到进气门动作的瞬间，即 6、4 缸排气上止点，也就是 1 缸压缩上止点。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p108:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0024",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1613",
+   "predicate": "has_definition",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1613",
+   "value": null,
+   "statement": "问 9：气缸压力表是检测气缸压缩压力的专用压力表，由压力表头、导管、单向阀和接头等组成（图 3-8）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p109:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0025",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1614",
+   "predicate": "has_type",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1614",
+   "value": null,
+   "statement": "接头有两种：螺纹接头可拧在火花塞孔内，一般配软导管；锥形或阶梯橡胶接头可压紧在火花塞或喷油器孔内，一般配硬导管。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p109:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0026",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1614",
+   "predicate": "has_function",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1614",
+   "value": null,
+   "statement": "表上装有通大气的单向阀：测试后单向阀关闭，使指针位置保持不变以便读数；读数后按下单向阀使指针回零。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p109:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0027",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1613",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 3-8 为缸压检测（图面未目检）。",
+   "statement": "图 3-8 为缸压检测（图面未目检）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p109:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0028",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1613",
+   "predicate": "has_answer",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1615",
+   "value": "冷却液 80～90℃",
+   "statement": "检测方法 1)：测量时应先把发动机运转到正常工作温度（冷却液温度 80～90℃）再熄火测量。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p109:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0029",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1615",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "转动曲轴 3～5s",
+   "statement": "检测准备：汽油机应拆掉全部火花塞、将节气门全开；柴油机应拆掉全部喷油器；随后把气缸压力表的锥形橡皮头扶正并压紧在火花塞（喷油器）孔上，用起动机带动曲轴旋转 3～5s（转速要求接下页）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p109:e1",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p109:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "转速要求在 pdf 109 末截断，续于 pdf 110"
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0638",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1601",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1602",
+   "predicate": "has_symptom",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0001"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0639",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1601",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1602",
+   "predicate": "has_fix",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0003"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0640",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1603",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1604",
+   "predicate": "has_definition",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0005"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0641",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1603",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1605",
+   "predicate": "root_cause",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0007"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0642",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1603",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1606",
+   "predicate": "has_fix",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0008"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0643",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1607",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1608",
+   "predicate": "has_definition",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0010"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0644",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1609",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1610",
+   "predicate": "has_symptom",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0015"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0645",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1611",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1612",
+   "predicate": "has_answer",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0019"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0646",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1613",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1613",
+   "predicate": "has_definition",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0024"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0647",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1614",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1614",
+   "predicate": "has_type",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0025"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0648",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1614",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1614",
+   "predicate": "has_function",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0026"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0649",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1613",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1615",
+   "predicate": "has_answer",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q04up:0028"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p104:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 104,
+   "printed_page_label": "94",
+   "section_id": "c03q04up",
+   "asset_id": "",
+   "locator": "MD page:104 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：图3-5/3-6 图题收尾；问 4 活塞环装反的现象与后果起（跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p104:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 104,
+   "printed_page_label": "94",
+   "section_id": "c03q04up",
+   "asset_id": "",
+   "locator": "MD page:104 (text layer; page image not opened) 图3-7（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图3-7 活塞环装反",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p105:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 105,
+   "printed_page_label": "95",
+   "section_id": "c03q04up",
+   "asset_id": "",
+   "locator": "MD page:105 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：装反后果收尾与纠正（标记朝活塞顶部）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p105:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 105,
+   "printed_page_label": "95",
+   "section_id": "c03q04up",
+   "asset_id": "",
+   "locator": "MD page:105 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 5 拉缸定义/现象/六原因/预防 1)-4)（跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p106:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 106,
+   "printed_page_label": "96",
+   "section_id": "c03q04up",
+   "asset_id": "",
+   "locator": "MD page:106 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：预防 4)5) 与合理使用细则（滤清器、操作、换环条件）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p106:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 106,
+   "printed_page_label": "96",
+   "section_id": "c03q04up",
+   "asset_id": "",
+   "locator": "MD page:106 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 6 烧瓦定义、三种现象、四原因、排除方法开头（跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p107:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 107,
+   "printed_page_label": "97",
+   "section_id": "c03q04up",
+   "asset_id": "",
+   "locator": "MD page:107 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：烧瓦听诊定位与拆检更换、曲轴修磨",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p107:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 107,
+   "printed_page_label": "97",
+   "section_id": "c03q04up",
+   "asset_id": "",
+   "locator": "MD page:107 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 7 气门漏气现象/原因/检查方法 1（500～600kPa）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p108:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 108,
+   "printed_page_label": "98",
+   "section_id": "c03q04up",
+   "asset_id": "",
+   "locator": "MD page:108 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：检查方法 2（光带判密合、研磨恢复）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p108:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 108,
+   "printed_page_label": "98",
+   "section_id": "c03q04up",
+   "asset_id": "",
+   "locator": "MD page:108 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 8 四种找 1 缸压缩行程的方法（棉球/气门动作/记号/逆推法）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p109:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 109,
+   "printed_page_label": "99",
+   "section_id": "c03q04up",
+   "asset_id": "",
+   "locator": "MD page:109 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 9 气缸压力表组成、两种接头、单向阀原理、检测方法 1)（80～90℃）与准备（跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p109:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 109,
+   "printed_page_label": "99",
+   "section_id": "c03q04up",
+   "asset_id": "",
+   "locator": "MD page:109 (text layer; page image not opened) 图3-8（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图3-8 缸压检测",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p109:e3",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 109,
+   "printed_page_label": "99",
+   "section_id": "c03q04up",
+   "asset_id": "",
+   "locator": "MD page:109 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页末：起动机转动曲轴 3～5s 起句（转速要求截断）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  }
+ ],
+ "open_questions": [
+  "本章六页均只读 MD 文字层、未开页图：图3-7/3-8 只按图题登记，图中细节未抽取",
+  "问 9 起动机转动曲轴的转速要求在 pdf 109 末截断，续于 pdf 110",
+  "图3-5/3-6 图题在 pdf 104 页首出现（属上一章引用图），按图题照录登记"
+ ]
+}

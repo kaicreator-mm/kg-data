@@ -1,0 +1,817 @@
+{
+ "book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+ "chapter_id": "c03q12up",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1801",
+   "label": "第三篇问 12：东风货车涡轮增压器故障（续）",
+   "kind": "Question",
+   "applicability": "东风货车"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1802",
+   "label": "第三篇问 13：柴油发动机喷油器滴油故障",
+   "kind": "Question",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1803",
+   "label": "喷油器滴油",
+   "kind": "Fault",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1804",
+   "label": "第三篇问 14：康明斯柴油机供油系统气阻",
+   "kind": "Question",
+   "applicability": "康明斯柴油机"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1805",
+   "label": "气阻",
+   "kind": "Fault",
+   "applicability": "康明斯柴油机"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1806",
+   "label": "第三篇问 15：如何取出断头火花塞",
+   "kind": "Question",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1807",
+   "label": "第三篇问 16：如何清洗润滑系统油路",
+   "kind": "Question",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1808",
+   "label": "第三篇问 17：长安微型车氧传感器电路故障的诊断检测",
+   "kind": "Question",
+   "applicability": "长安微型车"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1809",
+   "label": "故障码 14/P1935（氧传感器带预热）",
+   "kind": "FaultCode",
+   "applicability": "长安微型车"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1810",
+   "label": "氧传感器检查",
+   "kind": "Method",
+   "applicability": "长安微型车"
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q12up:0001",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1801",
+   "predicate": "has_symptom",
+   "object_id": null,
+   "value": "（2）增压器发响：运转中产生杂音、金属撞击或摩擦声，或产生振动——这是增压器转子与蜗壳之间的间隙发生了变化，应拆卸转子检修、调整。",
+   "statement": "（2）增压器发响：运转中产生杂音、金属撞击或摩擦声，或产生振动——这是增压器转子与蜗壳之间的间隙发生了变化，应拆卸转子检修、调整。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p116:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风货车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q12up:0002",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1801",
+   "predicate": "has_symptom",
+   "object_id": null,
+   "value": "（3）增压器振动：运转中出现强烈振动，由转子组不平衡、轴承损坏造成，应更换轴承并对转子组做动平衡校验。",
+   "statement": "（3）增压器振动：运转中出现强烈振动，由转子组不平衡、轴承损坏造成，应更换轴承并对转子组做动平衡校验。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p116:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风货车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q12up:0003",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1801",
+   "predicate": "has_symptom",
+   "object_id": null,
+   "value": "（4）增压压力下降：主要原因是进气道被堵塞——进入中冷器的进气道连接软管松脱或破裂。",
+   "statement": "（4）增压压力下降：主要原因是进气道被堵塞——进入中冷器的进气道连接软管松脱或破裂。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p116:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风货车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q12up:0004",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1801",
+   "predicate": "has_symptom",
+   "object_id": null,
+   "value": "（5）增压器轴承损坏：增压器突然停止运行、发动机功率下降——轴承损坏、转子组烧死所致；应更换轴承，损坏严重时更换增压器总成；油封漏油也应及时检修更换。",
+   "statement": "（5）增压器轴承损坏：增压器突然停止运行、发动机功率下降——轴承损坏、转子组烧死所致；应更换轴承，损坏严重时更换增压器总成；油封漏油也应及时检修更换。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p116:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风货车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q12up:0005",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1802",
+   "predicate": "root_cause",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1803",
+   "value": null,
+   "statement": "故障原因：针阀体密封锥面长期遭受针阀频繁冲击，密封性受损。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p116:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q12up:0006",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1803",
+   "predicate": "has_symptom",
+   "object_id": null,
+   "value": "现象：机温低时排气管冒股股白烟，机温上升后变成黑烟，缸内或排气管发出不规则放炮声；停止向该缸供油后，排烟与放炮声消失。",
+   "statement": "现象：机温低时排气管冒股股白烟，机温上升后变成黑烟，缸内或排气管发出不规则放炮声；停止向该缸供油后，排烟与放炮声消失。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p116:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 柴油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q12up:0007",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1803",
+   "predicate": "has_fix",
+   "object_id": null,
+   "value": "氧化铬细研磨膏",
+   "statement": "排除：在针阀头部蘸少许氧化铬细研磨膏（注意不要沾到针阀孔内）研磨锥面，最后在柴油中洗净装复；上喷油器试验台试验仍不合格则更换针阀偶件。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p116:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 柴油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q12up:0008",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1802",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "伴随检查四项：①确认燃油质量，燃油质量差、有水时应更换；②用断缸法找出有故障的喷油器并排除；③检查气缸压力，排除活塞拉缸、活塞环损坏及气门严重烧蚀等气缸故障；④排除喷油泵和调速器故障——分解后按规定要求维修，并在试验台上对各项性能认真调试。",
+   "statement": "伴随检查四项：①确认燃油质量，燃油质量差、有水时应更换；②用断缸法找出有故障的喷油器并排除；③检查气缸压力，排除活塞拉缸、活塞环损坏及气门严重烧蚀等气缸故障；④排除喷油泵和调速器故障——分解后按规定要求维修，并在试验台上对各项性能认真调试。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p116:e2",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p117:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 柴油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q12up:0009",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1804",
+   "predicate": "has_definition",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1805",
+   "value": null,
+   "statement": "气阻指柴油供给油路中进入空气，造成柴油机起动困难、工作无力或中途熄火。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p117:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 康明斯柴油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q12up:0010",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1805",
+   "predicate": "root_cause",
+   "object_id": null,
+   "value": "五个原因：1) 装配或更换管路时管路中积存空气；2) 油箱存油不足时输油泵从油箱吸入空气；3) 管路接头密封不严、衬垫损坏或油管破裂使空气进入；4) 更换柴油滤清器时未把滤清器用柴油充满；5) 发动机长时间未工作后再起动。",
+   "statement": "五个原因：1) 装配或更换管路时管路中积存空气；2) 油箱存油不足时输油泵从油箱吸入空气；3) 管路接头密封不严、衬垫损坏或油管破裂使空气进入；4) 更换柴油滤清器时未把滤清器用柴油充满；5) 发动机长时间未工作后再起动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p117:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 康明斯柴油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q12up:0011",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1805",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "排除操作（排气前先加足油箱燃油并确保管路密封良好）：1) 旋松柴油滤清器上的放气螺塞（康明斯车即进油管接头上的放气螺钉），反复压动手动油泵，直至放气螺塞孔流出的柴油不带气泡（图 3-9），再趁柴油溢流之势旋紧放气螺塞；2) 旋松喷油泵上部的两个放气螺钉，用同样方法排净喷油泵内的空气后旋紧。",
+   "statement": "排除操作（排气前先加足油箱燃油并确保管路密封良好）：1) 旋松柴油滤清器上的放气螺塞（康明斯车即进油管接头上的放气螺钉），反复压动手动油泵，直至放气螺塞孔流出的柴油不带气泡（图 3-9），再趁柴油溢流之势旋紧放气螺塞；2) 旋松喷油泵上部的两个放气螺钉，用同样方法排净喷油泵内的空气后旋紧。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p117:e2",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p117:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 康明斯柴油机"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q12up:0012",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1804",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 3-9 为压动手油泵进行排气（图面未目检）。",
+   "statement": "图 3-9 为压动手油泵进行排气（图面未目检）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p118:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q12up:0013",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1806",
+   "predicate": "has_definition",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1806",
+   "value": null,
+   "statement": "火花塞折断在维修中偶有发生（图 3-10），中置火花塞最容易出现；主要原因有热机时冲洗发动机、使用劣质火花塞、装配使用不当和长时间使用疲劳损伤等。书中介绍两种无专用工具时的巧取方法。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p118:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q12up:0014",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1806",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "螺栓长约 10cm",
+   "statement": "方法 1) 电焊取出法：找一根长约 10cm、直径比残余火花塞略小的六角螺栓，用电焊把螺纹端与残余火花塞焊牢（图 3-11），再用扳手把残余火花塞旋出。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p119:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q12up:0015",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1806",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "铰刀直径 10mm",
+   "statement": "方法 2) 铰刀取出法：取一把直径 10mm 的旧铰刀，把刀口一端用砂轮磨成四角锥形（图 3-12），然后取出火花塞。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p119:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q12up:0016",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1806",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 3-10 断头火花塞；图 3-11 用扳手旋出残余火花塞；图 3-12 铰刀取出（图面均未目检）。",
+   "statement": "图 3-10 断头火花塞；图 3-11 用扳手旋出残余火花塞；图 3-12 铰刀取出（图面均未目检）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p119:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q12up:0017",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1807",
+   "predicate": "has_step",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1807",
+   "value": null,
+   "statement": "润滑系统的清洗一般在更换润滑油时进行：把系统各部件及油管拆下，放到煤油或柴油中清洗，擦净吹干后装复。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p119:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q12up:0018",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1807",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "混合油 60%～70% 容量、掺 15%～20% 柴油/煤油、700r/min 空转 5～8min",
+   "statement": "循环清洗法：停机后立即放出曲轴箱和滤清器内的润滑油，加注相当于润滑系统容量 60%～70% 的混合油（润滑油中渗入 15%～20% 的柴油或煤油），发动机以 700r/min 空转 5～8min，停机放出混合油，再清洗润滑油滤网、机油滤清器和冷却器等机件。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p119:e3",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p120:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q12up:0019",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1807",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "低速 2～3min；停机 0.5h 复检",
+   "statement": "清洗后按季节加注规定牌号润滑油，转动曲轴使润滑油充满油路，起动发动机低速运转 2～3min；停机 0.5h 后复检润滑油液面。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p120:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q12up:0020",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1808",
+   "predicate": "has_answer",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1809",
+   "value": null,
+   "statement": "（1）故障码为 14/P1935（氧传感器带预热）的检查方法。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p120:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安微型车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q12up:0021",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1809",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "2000r/min 保持 60s；输出约 0.55V",
+   "statement": "检查步骤：1) 关闭点火开关、安装故障诊断仪；2) 起动发动机至正常工作温度；3) 保持转速 2000r/min 下 60s；4) 用诊断仪数据再现功能，在 2000r/min 时观察氧传感器输出电压是否在 0.55V 左右；5) 检查是间歇性故障或 ECM 有故障。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p120:e2",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p120:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安微型车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q12up:0022",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1808",
+   "predicate": "has_part",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1810",
+   "value": null,
+   "statement": "（2）氧传感器检查。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p120:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安微型车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q12up:0023",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1810",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "c/b 端子；2000r/min 60s；踩踏板 5～6 次；≥0.55V",
+   "statement": "1) 起动发动机至正常工作温度；2) 关闭点火开关并断开氧传感器插接器，检查每个端子连接是否合适；3) 连接良好时，电压表正极接插接器 c 端子、负极接 b 端子（图 3-13）；4) 起动发动机在 2000r/min 下保持 60s；5) 发动机反复空转时（连续反复踩加速踏板 5～6 次使混合气加浓），检查电压表是否立刻显示 0.55V 甚至更高。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p120:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安微型车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q12up:0024",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1808",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "（3）电线线束的检查：1) 点火开关关掉后，把 ECM 插接器与氧传感器插接器都断开；2) 查 R 线和 BI 线有没有断路、短路；3) 诊断思路——遇到 ECM 插接器接触不良或混合气过稀/过浓的情况，要检查 MAP 传感器、ETC 传感器、燃油压力以及喷油器。",
+   "statement": "（3）电线线束的检查：1) 点火开关关掉后，把 ECM 插接器与氧传感器插接器都断开；2) 查 R 线和 BI 线有没有断路、短路；3) 诊断思路——遇到 ECM 插接器接触不良或混合气过稀/过浓的情况，要检查 MAP 传感器、ETC 传感器、燃油压力以及喷油器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p121:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安微型车"
+   ],
+   "counterexamples": "",
+   "unknowns": "原文「BI 线」疑为「Bl/BL 线」（BLK/BLU 缩写）排印，照录并在 unknowns 注明"
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q12up:0025",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1808",
+   "predicate": "has_fix",
+   "object_id": null,
+   "value": "（4）故障排除：若检查不是 ECU 故障，更换氧传感器。",
+   "statement": "（4）故障排除：若检查不是 ECU 故障，更换氧传感器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p121:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安微型车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q12up:0026",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1808",
+   "predicate": "has_note",
+   "object_id": null,
+   "value": "2000r/min 60s；0.55V 稳定",
+   "statement": "说明：检查修理完成后清除故障码——点火开关旋至 OFF、安装诊断仪、起动发动机并在 2000r/min 运转 60s，用诊断仪检测该转速下的氧传感器输出电压，确认稳定在 0.55V 上不变动，否则重新检查排除故障。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p121:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安微型车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q12up:0027",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1808",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 3-13 氧传感器电路图，图注：1 氧传感器（带预热）、2 氧传感器插接器、3 ECM 插接器 A、4 ECM 插接器 B、5 ECM、6 主继电器提供的电源（图面未目检）。",
+   "statement": "图 3-13 氧传感器电路图，图注：1 氧传感器（带预热）、2 氧传感器插接器、3 ECM 插接器 A、4 ECM 插接器 B、5 ECM、6 主继电器提供的电源（图面未目检）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p121:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0658",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1802",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1803",
+   "predicate": "root_cause",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q12up:0005"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0659",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1804",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1805",
+   "predicate": "has_definition",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q12up:0009"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0660",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1806",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1806",
+   "predicate": "has_definition",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q12up:0013"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0661",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1807",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1807",
+   "predicate": "has_step",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q12up:0017"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0662",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1808",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1809",
+   "predicate": "has_answer",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q12up:0020"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0663",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1808",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1810",
+   "predicate": "has_part",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q12up:0022"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p116:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 116,
+   "printed_page_label": "106",
+   "section_id": "c03q12up",
+   "asset_id": "",
+   "locator": "MD page:116 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 12 收尾——增压器发响/振动/增压压力下降/轴承损坏四项",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p116:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 116,
+   "printed_page_label": "106",
+   "section_id": "c03q12up",
+   "asset_id": "",
+   "locator": "MD page:116 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 13 喷油器滴油原因/现象/排除与伴随检查 ①② 起（跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p117:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 117,
+   "printed_page_label": "107",
+   "section_id": "c03q12up",
+   "asset_id": "",
+   "locator": "MD page:117 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：伴随检查 ②③④ 收尾",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p117:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 117,
+   "printed_page_label": "107",
+   "section_id": "c03q12up",
+   "asset_id": "",
+   "locator": "MD page:117 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 14 康明斯气阻定义与五原因",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p117:e3",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 117,
+   "printed_page_label": "107",
+   "section_id": "c03q12up",
+   "asset_id": "",
+   "locator": "MD page:117 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：排气次序 1)-2)（放气螺塞、手动油泵，跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p118:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 118,
+   "printed_page_label": "108",
+   "section_id": "c03q12up",
+   "asset_id": "",
+   "locator": "MD page:118 (text layer; page image not opened) 图3-9（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图3-9 压动手油泵进行排气",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p118:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 118,
+   "printed_page_label": "108",
+   "section_id": "c03q12up",
+   "asset_id": "",
+   "locator": "MD page:118 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 15 断头火花塞成因与两种方法引入（图3-10）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p119:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 119,
+   "printed_page_label": "109",
+   "section_id": "c03q12up",
+   "asset_id": "",
+   "locator": "MD page:119 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：电焊取出法（10cm 螺栓、图3-11）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p119:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 119,
+   "printed_page_label": "109",
+   "section_id": "c03q12up",
+   "asset_id": "",
+   "locator": "MD page:119 (text layer; page image not opened) 图3-11、3-12（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图3-11 用扳手可将残余火花塞旋出；图3-12 铰刀取出（10mm 铰刀）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p119:e3",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 119,
+   "printed_page_label": "109",
+   "section_id": "c03q12up",
+   "asset_id": "",
+   "locator": "MD page:119 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 16 清洗润滑系统 1)2) 与循环清洗法（60%～70%、15%～20%、700r/min 5～8min，跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p120:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 120,
+   "printed_page_label": "110",
+   "section_id": "c03q12up",
+   "asset_id": "",
+   "locator": "MD page:120 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：清洗后按季节加注、低速 2～3min、停机 0.5h 复检",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p120:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 120,
+   "printed_page_label": "110",
+   "section_id": "c03q12up",
+   "asset_id": "",
+   "locator": "MD page:120 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 17 长安氧传感器——故障码 14/P1935 检查 1)-5)",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p120:e3",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 120,
+   "printed_page_label": "110",
+   "section_id": "c03q12up",
+   "asset_id": "",
+   "locator": "MD page:120 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：检查步骤 4)-5) 收尾与（2）氧传感器检查 1)-5)（跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p121:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 121,
+   "printed_page_label": "111",
+   "section_id": "c03q12up",
+   "asset_id": "",
+   "locator": "MD page:121 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：（3）线束检查 R/BI 线、（4）更换氧传感器与清码说明",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p121:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 121,
+   "printed_page_label": "111",
+   "section_id": "c03q12up",
+   "asset_id": "",
+   "locator": "MD page:121 (text layer; page image not opened) 图3-13（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图3-13 氧传感器电路图（图注 1-6）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  }
+ ],
+ "open_questions": [
+  "本章六页均只读 MD 文字层、未开页图：图3-9~3-13 只按图题登记，图中细节未抽取",
+  "线束检查原文「BI 线」疑为排印变体（BL/BLU 缩写），照录并注明",
+  "问 12 的（2）-（5）小节与上一章 c03q09up 的喘振小节同属问 12，本页起未重复"
+ ]
+}
