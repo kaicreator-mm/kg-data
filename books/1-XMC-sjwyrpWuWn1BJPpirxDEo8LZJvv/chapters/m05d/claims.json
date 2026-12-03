@@ -1,0 +1,2447 @@
+{
+ "book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+ "chapter_id": "m05d",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0901",
+   "label": "带式制动器",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0902",
+   "label": "带式制动器自由间隙",
+   "kind": "Parameter",
+   "applicability": ""
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0903",
+   "label": "单向离合器",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0904",
+   "label": "滚柱式单向离合器",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0905",
+   "label": "楔块式单向离合器",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0906",
+   "label": "行星齿轮机构",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0907",
+   "label": "辛普森式行星齿轮机构",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0908",
+   "label": "复合式行星齿轮机构",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "label": "丰田A341E自动变速器",
+   "kind": "System",
+   "applicability": "丰田LS400"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0910",
+   "label": "C0直接离合器",
+   "kind": "Component",
+   "applicability": "丰田A341E自动变速器"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0911",
+   "label": "C1倒档及高档离合器",
+   "kind": "Component",
+   "applicability": "丰田A341E自动变速器"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0912",
+   "label": "C2前进离合器",
+   "kind": "Component",
+   "applicability": "丰田A341E自动变速器"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0913",
+   "label": "B0超速制动器",
+   "kind": "Component",
+   "applicability": "丰田A341E自动变速器"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0914",
+   "label": "B1 2档制动器",
+   "kind": "Component",
+   "applicability": "丰田A341E自动变速器"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0915",
+   "label": "B2低档及倒档制动器",
+   "kind": "Component",
+   "applicability": "丰田A341E自动变速器"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0916",
+   "label": "B3 2档强制制动器",
+   "kind": "Component",
+   "applicability": "丰田A341E自动变速器"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0917",
+   "label": "F0直接单向离合器",
+   "kind": "Component",
+   "applicability": "丰田A341E自动变速器"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0918",
+   "label": "F1低档单向离合器",
+   "kind": "Component",
+   "applicability": "丰田A341E自动变速器"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0919",
+   "label": "F2 2档单向离合器",
+   "kind": "Component",
+   "applicability": "丰田A341E自动变速器"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0920",
+   "label": "共用太阳轮",
+   "kind": "Component",
+   "applicability": "丰田A341E自动变速器"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0921",
+   "label": "后行星架",
+   "kind": "Component",
+   "applicability": "丰田A341E自动变速器"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0922",
+   "label": "大众01M自动变速器",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0923",
+   "label": "别克4T65E自动变速器",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0924",
+   "label": "奔驰722.3/722.4自动变速器",
+   "kind": "System",
+   "applicability": ""
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0001",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0902",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "2.0～3.0mm",
+   "statement": "带式制动器的自由间隙，其标准值规定为2.0～3.0mm。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p110:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0002",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0902",
+   "predicate": "measured_by",
+   "object_id": null,
+   "value": "压缩空气记号测量法",
+   "statement": "测量自由间隙时，先在壳体与推杆的交界处做一个记号，再向油缸内通入400～800kPa的压缩空气，推杆上的记号与壳体之间的距离就是自由间隙。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p110:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0003",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0902",
+   "predicate": "adjusted_by",
+   "object_id": null,
+   "value": "调整螺钉",
+   "statement": "调整自由间隙的第一种方法是通过调整螺钉来调整。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p110:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0004",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0902",
+   "predicate": "adjusted_by",
+   "object_id": null,
+   "value": "长度可调整的推杆",
+   "statement": "调整自由间隙的第二种方法是通过更换长度可调整的推杆。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p110:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0005",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0901",
+   "predicate": "has_characteristic",
+   "object_id": null,
+   "value": "结构简单、轴向尺寸小、维修方便、平顺性差",
+   "statement": "带式制动器具有结构简单、轴向尺寸小、维修方便的优点，在早期自动变速器上应用较多，其缺点是工作平顺性较差。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p110:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0006",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0901",
+   "predicate": "smoothness_improved_by",
+   "object_id": null,
+   "value": "缓冲阀或减振阀",
+   "statement": "为克服工作平顺性较差的缺陷，可以在控制油路中设置缓冲阀或减振阀，使油缸内压力在开始接合时缓慢上升，放缓制动力的增长速度，从而改善平顺性。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p110:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0007",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0901",
+   "predicate": "inspection_item",
+   "object_id": null,
+   "value": "外观检查",
+   "statement": "外观检查：查看制动带内表面的摩擦材料有无剥落、烧蚀等缺陷，磨损是否均匀，摩擦材料上印刷的数字是否磨掉；出现其中任何一种现象都应更换制动带。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p110:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0008",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0901",
+   "predicate": "inspection_item",
+   "object_id": null,
+   "value": "摩擦表面含油能力检查",
+   "statement": "含油能力检查：擦净制动带摩擦材料上的油液后用指头轻压摩擦面，有油浸出为正常；轻压后无油浸出说明含油能力下降，应更换制动带，否则容易烧蚀并造成制动鼓干摩擦。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p110:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0009",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0901",
+   "predicate": "inspection_item",
+   "object_id": null,
+   "value": "制动带拆检禁忌",
+   "statement": "拆检修理带式制动器时，不要随意展平或叠压制动带，以免摩擦表面出现裂纹或剥落；也不要随意弯曲或扭转制动带，以免其变形后安装时不能复位、配合间隙改变而导致制动器工作不良。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p110:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0010",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0901",
+   "predicate": "inspection_item",
+   "object_id": null,
+   "value": "制动鼓检查",
+   "statement": "与制动带配合工作的制动鼓，其摩擦面同样要检查：铸铁制动鼓摩擦面出现刻痕时，处理办法是拿180号石英砂布顺着旋转方向打磨；钢板冲压制成的制动鼓一旦磨损变形就必须换新。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p110:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0011",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0901",
+   "predicate": "inspection_item",
+   "object_id": null,
+   "value": "推杆检查",
+   "statement": "推杆检查：若推杆出现磨损或弯曲变形，应予更换。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p110:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0012",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0902",
+   "predicate": "affects",
+   "object_id": null,
+   "value": "过小致换档冲击与分离不彻底，过大致打滑",
+   "statement": "自由间隙过小会造成换档冲击以及制动带与制动鼓之间分离不彻底；自由间隙过大则会造成制动带打滑，所以检修制动器重新安装时必须调整自由间隙。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p110:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0013",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0902",
+   "predicate": "adjusted_by",
+   "object_id": null,
+   "value": "经验调整法：退回2～3圈锁死；倒档退回5圈锁死",
+   "statement": "经验调整法是：松开调整螺钉，先让制动带完全抱死，再把调整螺钉退回2～3圈后锁死；倒档制动带因倒档油压较高、与制动鼓的间隙应稍大，其调整螺钉拧紧后要退回5圈锁死。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p110:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "倒",
+    "档",
+    "制",
+    "动",
+    "带",
+    "适",
+    "用",
+    "退",
+    "回",
+    "5",
+    "圈",
+    "的",
+    "做",
+    "法",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0014",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0901",
+   "predicate": "inspection_item",
+   "object_id": null,
+   "value": "组装后气压试验",
+   "statement": "组装完成后的验证方法：向油缸内通入400～800kPa的压缩空气，此时制动带应当抱紧制动鼓。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p110:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0015",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0901",
+   "predicate": "has_figure",
+   "object_id": null,
+   "value": "图5-22 带式制动器工作原理图",
+   "statement": "图5-22为带式制动器工作原理图（本页文字层仅见图题，图本体未目检）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p110:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "图未目检"
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0016",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0903",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "机械单向锁止，不需液压控制",
+   "statement": "单向离合器是一种机械单向锁止装置，工作不需要液压控制；它能把行星齿轮机构中某一基本元件同自动变速器壳体相连而使其只朝一个方向固定，或把某个行星排三个基本元件中的两个连在一起而锁止该行星排，使三个基本元件以相同转速一起旋转，产生直接传动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p111:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0017",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0903",
+   "predicate": "has_type",
+   "object_id": null,
+   "value": "滚柱式；楔块式",
+   "statement": "目前自动变速器内安装的单向离合器有滚柱式和楔块式两种类型。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p111:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0018",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0904",
+   "predicate": "has_structure",
+   "object_id": null,
+   "value": "外环、内环、滚柱、滚柱回位弹簧",
+   "statement": "滚柱式单向离合器主要由外环、内环、滚柱、滚柱回位弹簧等组成；其内环一般同行星排某个基本元件做成一体，外环则连接该机构另一个基本元件或变速器外壳；外环内表面开有数量与滚柱相同的楔形槽，槽内装有滚柱和回位弹簧，弹簧力把各滚柱推向槽较窄的一端。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p111:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0019",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0904",
+   "predicate": "operates_as",
+   "object_id": null,
+   "value": "顺时针锁止、逆时针自由",
+   "statement": "滚柱式单向离合器：外环相对内环朝顺时针方向开始转动的瞬间，滚柱在摩擦力和弹簧力作用下被卡死在楔形槽较窄的一端，内外环连成整体不能相对转动，离合器处于锁止状态；外环相对内环朝逆时针方向转动时，滚柱在摩擦力作用下克服弹簧力滚向楔形槽较宽的一端而打滑，离合器处于自由状态。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p111:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "锁",
+    "止",
+    "方",
+    "向",
+    "对",
+    "应",
+    "书",
+    "中",
+    "图",
+    "示",
+    "的",
+    "外",
+    "环",
+    "顺",
+    "时",
+    "针",
+    "转",
+    "动",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0020",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0904",
+   "predicate": "assembly_note",
+   "object_id": null,
+   "value": "锁止方向取决于楔形槽方向，不得装反",
+   "statement": "滚柱式单向离合器的锁止方向由外环上楔形槽的方向决定，装配时不得装反，否则会改变锁止方向，使行星齿轮机构不能正常工作，装配前必须先判断好方向；有些单向离合器把楔形槽开在内环上，其工作原理与外环开槽的相同。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p111:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0021",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0904",
+   "predicate": "applied_to",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0922",
+   "value": null,
+   "statement": "滚柱式单向离合器应用在大众01M自动变速器的1档。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p111:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "1",
+    "档",
+    "适用对象: 大众01M"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0022",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0904",
+   "predicate": "applied_to",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0923",
+   "value": null,
+   "statement": "滚柱式单向离合器应用在别克4T65E自动变速器的1、2档。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p111:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "1",
+    "、",
+    "2",
+    "档",
+    "适用对象: 别克4T65E"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0023",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0904",
+   "predicate": "applied_to",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0924",
+   "value": null,
+   "statement": "滚柱式单向离合器应用在奔驰722.3或者722.4自动变速器的1、2档。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p111:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "1",
+    "、",
+    "2",
+    "档",
+    "适用对象: 奔驰722.3/722.4"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0024",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0905",
+   "predicate": "has_structure",
+   "object_id": null,
+   "value": "内环、外环、楔块、保持架",
+   "statement": "楔块式单向离合器的结构与滚柱式基本相似，由内环、外环、楔块、保持架等组成；不同之处在于其内环或外环上都没有楔形槽，楔块形状类似S形。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p111:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0025",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0905",
+   "predicate": "operates_as",
+   "object_id": null,
+   "value": "顺时针自锁锁止、逆时针脱离自锁自由",
+   "statement": "楔块式单向离合器：外环相对内环朝顺时针方向转动时，楔块在摩擦力作用下立起，因自锁作用被卡死在内、外环之间，使两者无法相对滑动，离合器处于锁止状态；外环相对内环朝逆时针方向旋转时，楔块在摩擦力作用下倾斜而脱离自锁状态，内、外环可以相对滑动，离合器处于自由状态。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p111:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "锁",
+    "止",
+    "方",
+    "向",
+    "对",
+    "应",
+    "书",
+    "中",
+    "图",
+    "示",
+    "的",
+    "外",
+    "环",
+    "顺",
+    "时",
+    "针",
+    "转",
+    "动",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0026",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0905",
+   "predicate": "assembly_note",
+   "object_id": null,
+   "value": "锁止方向取决于楔块安装方向，不得装反",
+   "statement": "楔块式产品的锁止方向由楔块的安装方向决定，维修装配时不可装反；一旦装反，锁止方向随之改变，行星齿轮机构便不能正常工作。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p112:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0027",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0905",
+   "predicate": "used_in",
+   "object_id": null,
+   "value": "日本车系、美国车系",
+   "statement": "日本车系和美国车系的自动变速器多采用楔块式单向离合器这种结构。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p112:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0028",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0903",
+   "predicate": "life_depends_on",
+   "object_id": null,
+   "value": "润滑效果",
+   "statement": "单向离合器的使用寿命主要取决于润滑效果；由于它大部分时间满负荷工作，自动变速器油液一旦供应不足就可能导致其早期磨损。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p112:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0029",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0904",
+   "predicate": "maintenance_note",
+   "object_id": null,
+   "value": "滚柱式易半干润滑损坏，拆检要点",
+   "statement": "滚柱式单向离合器旋转时容易把自动变速器油抛出，常处于半干润滑状态，容易发生损坏；检修时应拆开检查每个独立零件，注意滚柱表面光滑、无局部磨平痕迹，配合座圈光滑、无剥落痕迹，旋转方向上不应有丝毫卡滞；行驶中放松加速踏板时，若单向离合器在运动方向上发生卡滞，会导致与之配套的行星齿轮机构也停止运动，产生严重异响。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p112:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0030",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0904",
+   "predicate": "maintenance_note",
+   "object_id": null,
+   "value": "塑料骨架型不可分解维护，故障整体更换",
+   "statement": "部分变速器（如奥迪）内的滚柱式单向离合器骨架是塑料的，这种塑料骨架的单向离合器不能维护，检修时只需检查它在运动方向上有无卡滞、在非运动方向上能否锁止；若随意分解，重新组装后往往出现打滑现象；出现故障应整体更换。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p112:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 塑料骨架滚柱式单向离合器（书中举例奥迪）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0031",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0905",
+   "predicate": "maintenance_note",
+   "object_id": null,
+   "value": "油孔需用化油器清洗剂冲洗畅通",
+   "statement": "楔块式单向离合器的使用寿命比滚柱式长，其上开有自动变速器油的油孔；变速器长期在恶劣环境下使用、工作温度过高或油液使用过久时，氧化油液产生的积炭一旦堵塞油孔，单向离合器就会因半干摩擦而早期磨损；维修时要反复用化油器清洗剂冲洗油孔，使其恢复完全畅通。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p112:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0032",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0903",
+   "predicate": "misassembly_symptom",
+   "object_id": null,
+   "value": "欧美装不进；日韩略费劲可装到位、有咔咔声、滚柱弯斜",
+   "statement": "欧美自动变速器的单向离合器装错方向后通常装不进去；日韩自动变速器的单向离合器装错方向时比正确方向略感费劲，新手往往感觉不出来但能装配到位，装好旋转时能听到轻微的咔咔声，拆下检查可见部分滚柱已经发生弯斜。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p112:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0033",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0903",
+   "predicate": "assembly_method",
+   "object_id": null,
+   "value": "双手边朝非锁止方向旋转边往里压",
+   "statement": "装配时推荐用双手操作：一边朝非锁止方向转动，一边向里推压。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p112:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0034",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0903",
+   "predicate": "inspection_item",
+   "object_id": null,
+   "value": "分解检查项目与单方向转动验证",
+   "statement": "单向离合器检修：分解后检查滚柱或楔块有无严重磨损、内外环是否烧蚀发蓝、润滑油道是否堵塞、弹簧有无变形及弹力是否下降、保持架是否松垮，有上述现象之一即更换单向离合器总成；组合后用专用工具转动所连接的元件，应只能单方向转动，否则说明离合器失效，应更换总成，并注意楔形槽方向或楔块方向不能装反。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p112:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0035",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0906",
+   "predicate": "composed_of",
+   "object_id": null,
+   "value": "两排或三排以上简单行星排；4～9前进档及1或2倒档",
+   "statement": "实际自动变速器里的行星齿轮机构由两排或三排以上的简单行星排构成，使变速器获得合适的传动比，档位数一般为4～9个前进档加1个或2个倒档。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p112:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0036",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0908",
+   "predicate": "has_type",
+   "object_id": null,
+   "value": "辛普森式；改进辛普森式；拉维萘尔赫式；威尔逊式",
+   "statement": "使用比较普遍的复合式行星齿轮机构有四种：辛普森式、改进辛普森式、拉维萘尔赫式和威尔逊式行星齿轮机构。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p113:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0037",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0907",
+   "predicate": "named_after",
+   "object_id": null,
+   "value": "H. W. Simpson",
+   "statement": "辛普森式行星齿轮机构因设计发明者工程师H. W. Simpson而得名，自20世纪40年代以来被世界各国汽车自动变速器广泛采用。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p113:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0038",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0907",
+   "predicate": "has_structure",
+   "object_id": null,
+   "value": "双排组合、共用太阳轮、4个独立元件",
+   "statement": "该机构把两个单级单排行星齿轮机构组合连接在一起，结构特点为：两排共用一个太阳轮；前行星架和后内齿圈（或者前内齿圈和后行星架）相连，作为整个机构的动力输出端；前太阳轮与后内齿圈一般充当动力输入端；全机构共4个独立元件，即共用太阳轮、前内齿圈、后行星架，以及前行星架与后内齿圈组件；或者是共用太阳轮、后内齿圈、前行星架，以及前内齿圈与后行星架组件。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p113:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0039",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0907",
+   "predicate": "has_limitation",
+   "object_id": null,
+   "value": "三前一倒、最高档直接档、换档区间小、油耗差",
+   "statement": "一个典型的辛普森式行星齿轮机构可提供三个前进档和一个倒档，最高档3档是传动比为1的直接档；但该形式变速器档的变换区间小、燃油经济性较差，无法满足现代汽车的要求，因此现在已不被采用。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p113:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0040",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0907",
+   "predicate": "developed_as",
+   "object_id": null,
+   "value": "增加超速行星排；改进双排组合与执行元件",
+   "statement": "现代四速辛普森行星齿轮变速器由三速发展而来，有两种类型：一种在原有双排行星机构之上再加一个单级单排机构，即超速行星排，构成含三个单级单排机构的三排四速自动变速器；另一种对双排行星机构做改进，改变前后行星排各基本元件的组合方式并增加换档执行元件，使之成为带超速档的四速行星齿轮变速器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p113:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0041",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "has_variant",
+   "object_id": null,
+   "value": "A342E",
+   "statement": "国内常见的丰田电控自动变速器型号有A341E和A342E，均应用于丰田LS400轿车；A341E与A342E只是超速档的传动比不同，其他各部件均相同。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p113:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 丰田LS400"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0042",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "notation",
+   "object_id": null,
+   "value": "C=离合器、B=制动器、F=单向离合器；小脚标无实际含义",
+   "statement": "A341E变速器图中，字母C表示离合器（Clutch）、B表示制动器（Brake）、F表示单向离合器（Free wheel）；字母的小脚标没有实际意思，例如C0和C1中的0和1只表示它们是不同位置的离合器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p113:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0043",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "composed_of",
+   "object_id": null,
+   "value": "10个执行元件：离合器3、制动器4、单向离合器3",
+   "statement": "A341E变速器中共有10个换档执行元件，其中3个离合器、4个制动器和3个单向离合器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p113:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0044",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0910",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "使超速行星排太阳轮与行星架同步旋转",
+   "statement": "离合器C0（直接离合器）用于使超速行星排的太阳轮和行星架同步旋转。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p113:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0045",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "decodes_to",
+   "object_id": null,
+   "value": "A=自动变速器",
+   "statement": "A341E型号中，A表示自动变速器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0046",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "decodes_to",
+   "object_id": null,
+   "value": "3=前置后驱",
+   "statement": "A341E型号中，3表示前置后驱。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0047",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "decodes_to",
+   "object_id": null,
+   "value": "4=具有4个前进档",
+   "statement": "A341E型号中，4表示具有4个前进档。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0048",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "decodes_to",
+   "object_id": null,
+   "value": "1=变速器的版本",
+   "statement": "A341E型号中，1表示变速器的版本。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0049",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "decodes_to",
+   "object_id": null,
+   "value": "E=电控液力式自动变速器",
+   "statement": "A341E型号中，E表示电控液力式自动变速器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0050",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "图5-25编号1—变矩器",
+   "statement": "图5-25图注中编号1为变矩器。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": "图未目检"
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0051",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "图5-25编号2—锁止离合器",
+   "statement": "图5-25图注中编号2为锁止离合器。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": "图未目检"
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0052",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "图5-25编号3—锁止电磁阀",
+   "statement": "图5-25图注中编号3为锁止电磁阀。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": "图未目检"
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0053",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "图5-25编号4—油压电磁阀",
+   "statement": "图5-25图注中编号4为油压电磁阀。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": "图未目检"
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0054",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "图5-25编号5—换档电磁阀B",
+   "statement": "图5-25图注中编号5为换档电磁阀B。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": "图未目检"
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0055",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "图5-25编号6—换档电磁阀A",
+   "statement": "图5-25图注中编号6为换档电磁阀A。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": "图未目检"
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0056",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "图5-26编号1—输入轴",
+   "statement": "图5-26图注中编号1为输入轴。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": "图未目检"
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0057",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "图5-26编号2—中间轴",
+   "statement": "图5-26图注中编号2为中间轴。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": "图未目检"
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0058",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "图5-26编号3—超速太阳轮",
+   "statement": "图5-26图注中编号3为超速太阳轮。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": "图未目检"
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0059",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "图5-26编号4—超速行星架",
+   "statement": "图5-26图注中编号4为超速行星架。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": "图未目检"
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0060",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "图5-26编号5—超速内齿圈",
+   "statement": "图5-26图注中编号5为超速内齿圈。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": "图未目检"
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0061",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "图5-26编号6—前行星架",
+   "statement": "图5-26图注中编号6为前行星架。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": "图未目检"
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0062",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "图5-26编号7—前内齿圈",
+   "statement": "图5-26图注中编号7为前内齿圈。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": "图未目检"
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0063",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "图5-26编号8—共用太阳轮",
+   "statement": "图5-26图注中编号8为共用太阳轮。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": "图未目检"
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0064",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "图5-26编号9—后行星架",
+   "statement": "图5-26图注中编号9为后行星架。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": "图未目检"
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0065",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "图5-26编号10—后内齿圈",
+   "statement": "图5-26图注中编号10为后内齿圈。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": "图未目检"
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0066",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "图5-26编号11—输出轴",
+   "statement": "图5-26图注中编号11为输出轴。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": "图未目检"
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0067",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0911",
+   "predicate": "drives",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0920",
+   "value": null,
+   "statement": "离合器C1（倒档、高档离合器）用于驱动共用太阳轮。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0068",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0912",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "所有前进档均参加工作，故称前进离合器",
+   "statement": "离合器C2在所有前进档位置（D、2、L）均参加工作，因此被称为前进离合器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "前",
+    "进",
+    "档",
+    "（",
+    "D",
+    "、",
+    "2",
+    "、",
+    "L",
+    "）",
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0069",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0913",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "制动超速行星排太阳轮",
+   "statement": "制动器B0（超速制动器）用于制动超速行星排的太阳轮。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0070",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0914",
+   "predicate": "prevents_rotation",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0920",
+   "value": null,
+   "statement": "制动器B1（D2、22档制动器）用于和单向离合器F2一起阻止共用太阳轮逆时针转动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "D",
+    "2",
+    "、",
+    "2",
+    "2",
+    "档",
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0071",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0915",
+   "predicate": "brakes",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0921",
+   "value": null,
+   "statement": "制动器B2（倒档、低档制动器）用于制动后行星架。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0072",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0916",
+   "predicate": "brakes",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0920",
+   "value": null,
+   "statement": "制动器B3（L2档制动器）用于制动共用太阳轮。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "L",
+    "2",
+    "档",
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0073",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0917",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "使超速太阳轮与超速行星架同步",
+   "statement": "单向离合器F0（直接单向离合器）用于使超速太阳轮与超速行星架同步。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0074",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0918",
+   "predicate": "prevents_rotation",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0921",
+   "value": null,
+   "statement": "单向离合器F1（D1、21档单向离合器）用于阻止后行星架逆时针旋转。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "D",
+    "1",
+    "、",
+    "2",
+    "1",
+    "档",
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0075",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0919",
+   "predicate": "prevents_rotation",
+   "object_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0920",
+   "value": null,
+   "statement": "单向离合器F2（D2、22档单向离合器）用于和制动器B1共同阻止共用太阳轮逆时针转动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "D",
+    "2",
+    "、",
+    "2",
+    "2",
+    "档",
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0076",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "P驻车档：C0、F0接合传力",
+   "statement": "表5-3中变速杆P位驻车档时，接合传力的执行元件为C0和F0。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "变",
+    "速",
+    "杆",
+    "P",
+    "位",
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0077",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "R倒档：C0、C1、B2、F0接合传力",
+   "statement": "表5-3中变速杆R位倒档时，接合传力的执行元件为C0、C1、B2和F0。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "变",
+    "速",
+    "杆",
+    "R",
+    "位",
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0078",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "N空档：C0、F0接合传力",
+   "statement": "表5-3中变速杆N位空档时，接合传力的执行元件为C0和F0。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "变",
+    "速",
+    "杆",
+    "N",
+    "位",
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0079",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "D位1档：C0、C2、F0、F1接合传力",
+   "statement": "表5-3中变速杆D位1档时，接合传力的执行元件为C0、C2、F0和F1。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "变",
+    "速",
+    "杆",
+    "D",
+    "位",
+    "1",
+    "档",
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0080",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "D位2档：C0、C2、B1、F0、F2接合传力",
+   "statement": "表5-3中变速杆D位2档时，接合传力的执行元件为C0、C2、B1、F0和F2。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "变",
+    "速",
+    "杆",
+    "D",
+    "位",
+    "2",
+    "档",
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0081",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "D位3档：C0、C1、C2、F0接合传力，B1接合不传力",
+   "statement": "表5-3中变速杆D位3档时，C0、C1、C2和F0接合传力，B1接合但并不传力。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "变",
+    "速",
+    "杆",
+    "D",
+    "位",
+    "3",
+    "档",
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0082",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "D位4档：C1、C2、B0接合传力，B1接合不传力",
+   "statement": "表5-3中变速杆D位4档时，C1、C2和B0接合传力，B1接合但并不传力。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "变",
+    "速",
+    "杆",
+    "D",
+    "位",
+    "4",
+    "档",
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0083",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "2位1档：C0、C2、F0、F1接合传力",
+   "statement": "表5-3中变速杆2位1档时，接合传力的执行元件为C0、C2、F0和F1。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "变",
+    "速",
+    "杆",
+    "2",
+    "位",
+    "1",
+    "档",
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0084",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "2位2档：C0、C2、B1、F0、F2接合传力",
+   "statement": "表5-3中变速杆2位2档时，接合传力的执行元件为C0、C2、B1、F0和F2。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "变",
+    "速",
+    "杆",
+    "2",
+    "位",
+    "2",
+    "档",
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0085",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "2位3档：C0、C1、C2、F0接合传力，B1接合不传力",
+   "statement": "表5-3中变速杆2位3档时，C0、C1、C2和F0接合传力，B1接合但并不传力。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "变",
+    "速",
+    "杆",
+    "2",
+    "位",
+    "3",
+    "档",
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0086",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "L位1档：C0、C2、B2、F0接合传力",
+   "statement": "表5-3中变速杆L位1档时，接合传力的执行元件为C0、C2、B2和F0。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "变",
+    "速",
+    "杆",
+    "L",
+    "位",
+    "1",
+    "档",
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0087",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "has_value",
+   "object_id": null,
+   "value": "L位2档：C0、C2、B3、F0接合传力，B1接合不传力",
+   "statement": "表5-3中变速杆L位2档时，C0、C2、B3和F0接合传力，B1接合但并不传力。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "变",
+    "速",
+    "杆",
+    "L",
+    "位",
+    "2",
+    "档",
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0088",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "notation",
+   "object_id": null,
+   "value": "●=接合传力；○=接合并不传力",
+   "statement": "表5-3表注规定：符号●表示接合传力，符号○表示接合但并不传力。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0089",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "operates_in_gear",
+   "object_id": null,
+   "value": "P位：C0、F0工作，无动力传递，停车锁止机构锁输出轴",
+   "statement": "P位时仅离合器C0与单向离合器F0参与工作，C1、C2均不参加，故不存在动力传递过程，行星齿轮机构处在空档状态；输出轴由停车锁止机构实施机械锁止。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "变",
+    "速",
+    "杆",
+    "P",
+    "位",
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0090",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "power_flow",
+   "object_id": null,
+   "value": "R位：C0、C1、B2、F0工作，动力经C0/F0传共用太阳轮，后行星架固定",
+   "statement": "R位时参与工作的执行元件为离合器C0、C1，制动器B2以及单向离合器F0：C0与F0让超速行星排整体朝顺时针方向转动；C1把发动机动力经C0、F0传给共用太阳轮并令其顺时针旋转；制动器B2把后行星架固定住，共用太阳轮于是驱动后行星齿轮绕自身轴线朝逆时针方向转动，进而驱动后内齿圈（该段分析在本页未结束，续至下一页）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "变",
+    "速",
+    "杆",
+    "R",
+    "位",
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": "R位动力传递分析在本页未完，后续内容超出本章节范围"
+  },
+  {
+   "id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0091",
+   "subject_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0909",
+   "predicate": "has_figure",
+   "object_id": null,
+   "value": "图5-27 A341E动力传递路线",
+   "statement": "图5-27给出的是A341E四速辛普森式自动变速器的动力传递路线（本页文字层仅见图题，图本体未目检）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 丰田A341E自动变速器"
+   ],
+   "counterexamples": "",
+   "unknowns": "图未目检"
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0265",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0904",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0922",
+   "predicate": "applied_to",
+   "claim_id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0021"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0266",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0904",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0923",
+   "predicate": "applied_to",
+   "claim_id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0022"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0267",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0904",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0924",
+   "predicate": "applied_to",
+   "claim_id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0023"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0268",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0911",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0920",
+   "predicate": "drives",
+   "claim_id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0067"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0269",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0914",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0920",
+   "predicate": "prevents_rotation",
+   "claim_id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0070"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0270",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0915",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0921",
+   "predicate": "brakes",
+   "claim_id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0071"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0271",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0916",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0920",
+   "predicate": "brakes",
+   "claim_id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0072"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0272",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0918",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0921",
+   "predicate": "prevents_rotation",
+   "claim_id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0074"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0273",
+   "from_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0919",
+   "to_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0920",
+   "predicate": "prevents_rotation",
+   "claim_id": "claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05d:0075"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p110:e1",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 110,
+   "printed_page_label": "102",
+   "section_id": "m05d",
+   "asset_id": "m05d-110-b02",
+   "locator": "MD page:110（文字层）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "带式制动器自由间隙的标准值、压缩空气测量方法与两种间隙调整途径",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p110:e2",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 110,
+   "printed_page_label": "102",
+   "section_id": "m05d",
+   "asset_id": "m05d-110-b03",
+   "locator": "MD page:110（文字层）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "带式制动器的结构特点、平顺性缺陷及缓冲阀减振阀改善手段",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p110:e3",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 110,
+   "printed_page_label": "102",
+   "section_id": "m05d",
+   "asset_id": "m05d-110-b04",
+   "locator": "MD page:110（文字层）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "带式制动器检修的外观、含油能力、制动带、制动鼓、推杆、自由间隙与气压试验各项要点",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p110:e4",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 110,
+   "printed_page_label": "102",
+   "section_id": "m05d",
+   "asset_id": "m05d-110-1",
+   "locator": "MD page:110 图5-22（文字层；reader 无图像输入）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图5-22为带式制动器工作原理图，本页仅见图题，图本体未目检",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p111:e1",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 111,
+   "printed_page_label": "103",
+   "section_id": "m05d",
+   "asset_id": "m05d-111-b02",
+   "locator": "MD page:111（文字层）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "单向离合器作为机械单向锁止装置的作用与两种锁止用途",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p111:e2",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 111,
+   "printed_page_label": "103",
+   "section_id": "m05d",
+   "asset_id": "m05d-111-b03",
+   "locator": "MD page:111（文字层）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "自动变速器内单向离合器分滚柱式与楔块式两类",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p111:e3",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 111,
+   "printed_page_label": "103",
+   "section_id": "m05d",
+   "asset_id": "m05d-111-b04",
+   "locator": "MD page:111（文字层）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "滚柱式单向离合器的组成、楔形槽锁止与自由原理、装配方向要求及应用车型档位",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p111:e4",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 111,
+   "printed_page_label": "103",
+   "section_id": "m05d",
+   "asset_id": "m05d-111-b05",
+   "locator": "MD page:111（文字层）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "楔块式单向离合器的组成、S形楔块自锁与脱离自锁的工作原理",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p111:e5",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 111,
+   "printed_page_label": "103",
+   "section_id": "m05d",
+   "asset_id": "m05d-111-1",
+   "locator": "MD page:111 图5-23（文字层；reader 无图像输入）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图5-23为滚柱式单向离合器结构图，仅图题入文字层，图未目检",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p111:e6",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 111,
+   "printed_page_label": "103",
+   "section_id": "m05d",
+   "asset_id": "m05d-111-2",
+   "locator": "MD page:111 图5-24（文字层；reader 无图像输入）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图5-24为楔块式单向离合器结构图，仅图题入文字层，图未目检",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p112:e1",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 112,
+   "printed_page_label": "104",
+   "section_id": "m05d",
+   "asset_id": "m05d-112-b01",
+   "locator": "MD page:112（文字层）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "楔块式锁止方向由楔块安装方向决定不得装反，日美车系多用该结构",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p112:e2",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 112,
+   "printed_page_label": "104",
+   "section_id": "m05d",
+   "asset_id": "m05d-112-b02",
+   "locator": "MD page:112（文字层）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "单向离合器润滑与寿命关系、滚柱式拆检要点、塑料骨架型处置、楔块式油孔冲洗及装反方向的表现",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p112:e3",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 112,
+   "printed_page_label": "104",
+   "section_id": "m05d",
+   "asset_id": "m05d-112-b03",
+   "locator": "MD page:112（文字层）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "单向离合器分解检查项目与组合后单方向转动验证方法",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p112:e4",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 112,
+   "printed_page_label": "104",
+   "section_id": "m05d",
+   "asset_id": "m05d-112-b04",
+   "locator": "MD page:112（文字层）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "课题三开篇：自动变速器行星齿轮机构由多排简单行星排组成及档位数范围",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p113:e1",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 113,
+   "printed_page_label": "105",
+   "section_id": "m05d",
+   "asset_id": "m05d-113-b01",
+   "locator": "MD page:113（文字层）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "四种使用普遍的复合式行星齿轮机构名称清单",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p113:e2",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 113,
+   "printed_page_label": "105",
+   "section_id": "m05d",
+   "asset_id": "m05d-113-b02",
+   "locator": "MD page:113（文字层）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "辛普森式行星齿轮机构的命名由来、双排组合结构特点与四个独立元件",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p113:e3",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 113,
+   "printed_page_label": "105",
+   "section_id": "m05d",
+   "asset_id": "m05d-113-b03",
+   "locator": "MD page:113（文字层）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "典型辛普森机构的档位局限及现代四速辛普森的两条发展路线",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p113:e4",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 113,
+   "printed_page_label": "105",
+   "section_id": "m05d",
+   "asset_id": "m05d-113-b05",
+   "locator": "MD page:113（文字层）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "A341E与A342E的差异、执行元件代号字母含义、十个执行元件构成及C0功用",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e1",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 114,
+   "printed_page_label": "106",
+   "section_id": "m05d",
+   "asset_id": "m05d-114-1",
+   "locator": "MD page:114 图5-25（文字层；reader 无图像输入）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图5-25图题与图注给出的变矩器至换档电磁阀编号对照及执行元件代号名称对照，图未目检",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e2",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 114,
+   "printed_page_label": "106",
+   "section_id": "m05d",
+   "asset_id": "m05d-114-b02",
+   "locator": "MD page:114（文字层）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "A341E型号各字符含义：A、3、4、1、E五段释义",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e3",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 114,
+   "printed_page_label": "106",
+   "section_id": "m05d",
+   "asset_id": "m05d-114-2",
+   "locator": "MD page:114 图5-26（文字层；reader 无图像输入）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图5-26图题与图注给出的输入轴至输出轴编号对照及执行元件代号名称对照，图未目检",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e4",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 114,
+   "printed_page_label": "106",
+   "section_id": "m05d",
+   "asset_id": "m05d-114-b04",
+   "locator": "MD page:114（文字层）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "离合器C1驱动共用太阳轮、C2在所有前进档参加工作故称前进离合器",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e1",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 115,
+   "printed_page_label": "107",
+   "section_id": "m05d",
+   "asset_id": "m05d-115-b01",
+   "locator": "MD page:115（文字层）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "制动器B0至B3与单向离合器F0至F2各自的作用对象与档位注记",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e2",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 115,
+   "printed_page_label": "107",
+   "section_id": "m05d",
+   "asset_id": "m05d-115-1",
+   "locator": "MD page:115 表5-3（文字层单元格打散，经源PDF词坐标重建；reader 无图像输入）",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "observation_summary": "表5-3给出各变速杆位置与档位下十个换档执行元件的接合传力或接合不传力状态",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e3",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 115,
+   "printed_page_label": "107",
+   "section_id": "m05d",
+   "asset_id": "m05d-115-b03",
+   "locator": "MD page:115（文字层）",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "P位仅C0与F0工作、行星机构空档、停车锁止机构锁输出轴；R位C0、C1、B2、F0参与的动力流向分析（本页未完）",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e4",
+   "source_book_id": "book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+   "pdf_page_index": 115,
+   "printed_page_label": "107",
+   "section_id": "m05d",
+   "asset_id": "m05d-115-2",
+   "locator": "MD page:115 图5-27（文字层；reader 无图像输入）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图5-27为A341E四速辛普森式自动变速器动力传递路线图，仅图题入文字层，图未目检",
+   "reader_model": "glm-flash-free"
+  }
+ ],
+ "open_questions": [
+  "图5-22、图5-23、图5-24、图5-25、图5-26、图5-27均只按图题/图注登记为BOOK_FIGURE_DIRECT，reader无图像输入，所有图本体未目检，图形细节（结构、箭头、路线）未抽取。",
+  "表5-3在MD文字层中单元格全部打散，已改用源PDF（pymupdf词坐标）按列x坐标重建；重建结果与正文R位描述（C0、C1、B2、F0）交叉一致，但建议后续有图像条件时复核●/○归属。",
+  "R位动力传递分析在pdf 115页末未结束（句子止于后内齿圈），后续内容属于下一章节范围（pdf 116起），本章未抽取。",
+  "各页印刷页码与偏移一致（printed = pdf − 8），页面上均实际印有页码。",
+  "本范围无「回顾与总结」「思考与练习」内容；页内装饰符号「▶▶▶」「◀◀◀」已忽略未抽取。"
+ ]
+}

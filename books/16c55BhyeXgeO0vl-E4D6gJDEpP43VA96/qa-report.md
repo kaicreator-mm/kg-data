@@ -1,10 +1,10 @@
-# QA report — book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96 (revision 6)
+# QA report — book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96 (revision 7)
 
-- Scope: c02s1s2a, c02b, c03a, c03b, c03c, c04a; whole-book status BOOK_IN_PROGRESS (partial, not complete).
-- Pages: 37/290 processed (blocked/pending 253 honestly PENDING in ledger).
-- Assets: 51/71 INTERPRETED_SCOPED.
-- Claims: 383 total = 383 book-direct + 0 model-inference; all EXTRACTED_UNCHECKED (no self-promotion).
-- Evidence records: 115; every direct claim carries matching-kind evidence registered in page ledger.
+- Scope: c02s1s2a, c02b, c03a, c03b, c03c, c04a, c04b; whole-book status BOOK_IN_PROGRESS (partial, not complete).
+- Pages: 43/290 processed (blocked/pending 247 honestly PENDING in ledger).
+- Assets: 53/77 INTERPRETED_SCOPED.
+- Claims: 421 total = 421 book-direct + 0 model-inference; all EXTRACTED_UNCHECKED (no self-promotion).
+- Evidence records: 152; every direct claim carries matching-kind evidence registered in page ledger.
 - Open questions (unknowns carried, not fabricated): see chapter bundles / graph claims.
 - External API upload: NONE (local processing only). Rights: UNKNOWN, recorded not assumed.
 
@@ -640,6 +640,88 @@
 - edge book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0004 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0172 (cross-chapter id dedup)
 - edge book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0005 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0173 (cross-chapter id dedup)
 - edge book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0006 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0174 (cross-chapter id dedup)
+- entity book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k01 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0701 (cross-chapter id dedup, chapter serial 7)
+- entity book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k02 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0702 (cross-chapter id dedup, chapter serial 7)
+- entity book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k03 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0703 (cross-chapter id dedup, chapter serial 7)
+- entity book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k04 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0704 (cross-chapter id dedup, chapter serial 7)
+- entity book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k05 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0705 (cross-chapter id dedup, chapter serial 7)
+- entity book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k06 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0706 (cross-chapter id dedup, chapter serial 7)
+- entity book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k07 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0707 (cross-chapter id dedup, chapter serial 7)
+- entity book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k08 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0708 (cross-chapter id dedup, chapter serial 7)
+- entity book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k09 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0709 (cross-chapter id dedup, chapter serial 7)
+- entity book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k10 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0710 (cross-chapter id dedup, chapter serial 7)
+- entity book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k11 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0711 (cross-chapter id dedup, chapter serial 7)
+- entity book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k12 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0712 (cross-chapter id dedup, chapter serial 7)
+- entity book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k13 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0713 (cross-chapter id dedup, chapter serial 7)
+- entity book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k14 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0714 (cross-chapter id dedup, chapter serial 7)
+- entity book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k15 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0715 (cross-chapter id dedup, chapter serial 7)
+- entity book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k16 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0716 (cross-chapter id dedup, chapter serial 7)
+- entity book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k17 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0717 (cross-chapter id dedup, chapter serial 7)
+- entity book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k18 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0718 (cross-chapter id dedup, chapter serial 7)
+- entity book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k19 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0719 (cross-chapter id dedup, chapter serial 7)
+- entity book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k20 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0720 (cross-chapter id dedup, chapter serial 7)
+- entity book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k21 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0721 (cross-chapter id dedup, chapter serial 7)
+- entity book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k22 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0722 (cross-chapter id dedup, chapter serial 7)
+- entity book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k23 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0723 (cross-chapter id dedup, chapter serial 7)
+- entity book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k24 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0724 (cross-chapter id dedup, chapter serial 7)
+- entity book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k25 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0725 (cross-chapter id dedup, chapter serial 7)
+- entity book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k26 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0726 (cross-chapter id dedup, chapter serial 7)
+- entity book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k27 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0727 (cross-chapter id dedup, chapter serial 7)
+- entity book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k28 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0728 (cross-chapter id dedup, chapter serial 7)
+- claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0001: string applicability moved to conditions (not a vehicle tuple)
+- claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0002: string applicability moved to conditions (not a vehicle tuple)
+- claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0003: string applicability moved to conditions (not a vehicle tuple)
+- claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0004: string applicability moved to conditions (not a vehicle tuple)
+- claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0005: string applicability moved to conditions (not a vehicle tuple)
+- claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0006: string applicability moved to conditions (not a vehicle tuple)
+- claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0007: string applicability moved to conditions (not a vehicle tuple)
+- claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0008: string applicability moved to conditions (not a vehicle tuple)
+- claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0009: string applicability moved to conditions (not a vehicle tuple)
+- claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0010: string applicability moved to conditions (not a vehicle tuple)
+- claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0011: string applicability moved to conditions (not a vehicle tuple)
+- claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0012: string applicability moved to conditions (not a vehicle tuple)
+- claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0013: string applicability moved to conditions (not a vehicle tuple)
+- claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0014: string applicability moved to conditions (not a vehicle tuple)
+- claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0015: string applicability moved to conditions (not a vehicle tuple)
+- claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0016: string applicability moved to conditions (not a vehicle tuple)
+- claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0017: string applicability moved to conditions (not a vehicle tuple)
+- claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0018: string applicability moved to conditions (not a vehicle tuple)
+- claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0019: string applicability moved to conditions (not a vehicle tuple)
+- claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0020: string applicability moved to conditions (not a vehicle tuple)
+- claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0021: string applicability moved to conditions (not a vehicle tuple)
+- claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0022: string applicability moved to conditions (not a vehicle tuple)
+- claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0023: string applicability moved to conditions (not a vehicle tuple)
+- claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0024: string applicability moved to conditions (not a vehicle tuple)
+- claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0025: string applicability moved to conditions (not a vehicle tuple)
+- claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0026: string applicability moved to conditions (not a vehicle tuple)
+- claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0027: string applicability moved to conditions (not a vehicle tuple)
+- claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0028: string applicability moved to conditions (not a vehicle tuple)
+- claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0029: string applicability moved to conditions (not a vehicle tuple)
+- claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0030: string applicability moved to conditions (not a vehicle tuple)
+- claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0031: string applicability moved to conditions (not a vehicle tuple)
+- claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0032: string applicability moved to conditions (not a vehicle tuple)
+- claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0033: string applicability moved to conditions (not a vehicle tuple)
+- claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0034: string applicability moved to conditions (not a vehicle tuple)
+- claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0035: string applicability moved to conditions (not a vehicle tuple)
+- claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0036: string applicability moved to conditions (not a vehicle tuple)
+- claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0037: string applicability moved to conditions (not a vehicle tuple)
+- claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0038: string applicability moved to conditions (not a vehicle tuple)
+- edge book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0001 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0175 (cross-chapter id dedup)
+- edge book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0002 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0176 (cross-chapter id dedup)
+- edge book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0003 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0177 (cross-chapter id dedup)
+- edge book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0004 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0178 (cross-chapter id dedup)
+- edge book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0005 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0179 (cross-chapter id dedup)
+- edge book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0006 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0180 (cross-chapter id dedup)
+- edge book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0007 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0181 (cross-chapter id dedup)
+- edge book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0008 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0182 (cross-chapter id dedup)
+- edge book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0009 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0183 (cross-chapter id dedup)
+- edge book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0010 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0184 (cross-chapter id dedup)
+- edge book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0011 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0185 (cross-chapter id dedup)
+- edge book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0012 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0186 (cross-chapter id dedup)
+- edge book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0013 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0187 (cross-chapter id dedup)
+- edge book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0014 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0188 (cross-chapter id dedup)
+- edge book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0015 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0189 (cross-chapter id dedup)
+- edge book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0016 -> book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0190 (cross-chapter id dedup)
 - evidence book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p62:e1: asset c03c-62-b01 is a reading-order block -> registered as a TEXT asset
 - evidence book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p62:e2: asset c03c-62-b03 is a reading-order block -> registered as a TEXT asset
 - evidence book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p62:e4: asset c03c-62-b04 is a reading-order block -> registered as a TEXT asset
@@ -680,6 +762,8 @@
 - evidence book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p73:e2: asset c04a-73-b02 is a reading-order block -> registered as a TEXT asset
 - evidence book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p73:e3: asset c04a-73-b03 is a reading-order block -> registered as a TEXT asset
 - evidence book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p73:e4: asset c04a-73-b04 is a reading-order block -> registered as a TEXT asset
+- evidence book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p78:e1: asset c04b-78-1 not in the observation -> registered as a page-level TEXT asset
+- evidence book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p79:e1: asset c04b-79-1 not in the observation -> registered as a page-level TEXT asset
 
 ## Residual risks / unfinished
 - Remaining pages are PENDING (not silently skipped); completion requires full-page accounting per SKILL section 5.
@@ -692,5 +776,6 @@
 - pdf 56-61（c03b）由 kimi-executor 按 OCR 文字层完成（扫描件无 PDF 文字层，未目检任何图）：压力调节器传动链与前后轮调节回路、气压制动压力调节器、ECU 功用/组成/输入电路；pdf 58 的 MD 页脚 OCR 作「44」，与 pdf−10=48 冲突，按偏移取 48 待复核；图2-20/2-21 OCR 标注碎片化，图2-21 内部连线无法确认（unknowns 已注）；ECU「（二）数字中央处理器」正文续于 pdf 62
 - pdf 62-67（c03c）同法完成：数字中央处理器、输出/电源电路、第四节继电器、故障警告灯、电路连接原则(1)-(3)前半；p62「监测电路」残句归属不明（可能承接输入电路）；泵继电器 87/30 端子电阻 OCR 作「02」按 0Ω 判读未目检；pdf 64 页脚 OCR 作「86」按偏移取 54；图2-22~2-25 未目检；正文三处引用图5-19 超出本章未抽；连接原则(3)后半与(4)续于 pdf 68
 - pdf 68-73（c04a）同法完成：原则(3)收尾与(4)屏蔽线、第五节波许ABS2S 三态调压与滑移率控制、二位二通阀小节开头；图2-26~2-30 未目检（图2-27/2-28/2-29 OCR 标注重复/残缺，「单向阀？」数量序号无法确认）；OCR 噪声「第五节阝」衍字、「进人→进入」、「输人→输入」、图2-30 首条「口油箱压力」首字疑为噪声，均已重建注明；组合式电磁阀 ABS 与图2-31 续于 pdf 74
+- pdf 74-79（c04b）由 kimi-executor 恢复后完成：蓄压器供压路线、ABS 闭环工作过程（每秒 4～12 次）与警告灯、第三章使用/维护注意事项开头；图2-31~2-34 未目检（图2-31/2-34 图注「与图2-30相同」而图2-30 图注在 pdf 73 无法确认）；OCR 噪声（进人→进入、-根→一根、儿章→几章）已重建；维护注意(2) 与制动液选用细则续于 pdf 80
 - 其余章节 PENDING
-- RIGHTS GATE PASS: no published text field shares >= 25 identical characters with the book text (805 fields checked against markdown (OCR, approximate)).
+- RIGHTS GATE PASS: no published text field shares >= 25 identical characters with the book text (938 fields checked against markdown (OCR, approximate)).

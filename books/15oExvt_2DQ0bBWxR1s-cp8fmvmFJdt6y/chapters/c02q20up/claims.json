@@ -1,0 +1,951 @@
+{
+ "book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+ "chapter_id": "c02q20up",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1301",
+   "label": "第二篇问 20：减速器主从动齿轮啮合印痕调整（续）",
+   "kind": "Question",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1302",
+   "label": "第二篇问 21：如何检查驱动桥主动轴的轴向间隙",
+   "kind": "Question",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1303",
+   "label": "驱动桥主动轴轴向间隙的检查",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1304",
+   "label": "第二篇问 22：如何检查驱动桥半轴轴向间隙并测量传动轴",
+   "kind": "Question",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1305",
+   "label": "半轴轴向间隙的检测",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1306",
+   "label": "传动轴测量",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1307",
+   "label": "第二篇问 23：如何检查与调整车轮定位",
+   "kind": "Question",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1308",
+   "label": "四轮定位测量前的检查准备",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1309",
+   "label": "车轮定位的检查与调整（四轮定位仪）",
+   "kind": "Method",
+   "applicability": "以桑塔纳2000GSI 为例"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1310",
+   "label": "第二篇问 24：如何检查与调整前轮前束",
+   "kind": "Question",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1311",
+   "label": "前轮前束的检查",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1312",
+   "label": "长安、哈飞微型车前束的调整",
+   "kind": "Method",
+   "applicability": "长安、哈飞微型车"
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0001",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1301",
+   "predicate": "has_step",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1301",
+   "value": null,
+   "statement": "印痕调整收尾：通过增减差速器轴承调整垫片（左右移动从动锥齿轮）并稍微增减主动轴调整垫片（前后移动主动锥齿轮），让齿轮印痕落在齿面中间部位，同时保持啮合间隙符合要求（承 pdf 85 的图 2-58）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p86:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "该步主句承自 pdf 85 末「按照图2-58 所示，通过左右移动差速器轴承两边调整」"
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0002",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1302",
+   "predicate": "has_answer",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1303",
+   "value": null,
+   "statement": "问 21 的检查方法（图 2-59）：拆下传动轴与主动轴的连接，装好百分表和表架，让百分表指针垂直指向凸缘锁紧螺母。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p86:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0003",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1303",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "轴向推拉凸缘，百分表的读数就是主动轴的轴向间隙。",
+   "statement": "轴向推拉凸缘，百分表的读数就是主动轴的轴向间隙。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p86:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0004",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1303",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "≤0.05mm",
+   "statement": "主动轴轴向间隙一般要求不大于 0.05mm，超过时应重新调整主动轴的轴承预紧度。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p86:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0005",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1303",
+   "predicate": "has_note",
+   "object_id": null,
+   "value": "注意：拆卸前应在传动轴与主动轴的连接处做好标记（图 2-59 图题）。",
+   "statement": "注意：拆卸前应在传动轴与主动轴的连接处做好标记（图 2-59 图题）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p86:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0006",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1304",
+   "predicate": "has_answer",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1305",
+   "value": null,
+   "statement": "问 22 第一部分是半轴间隙检测：某些微型汽车和轿车在维护检修时要检查半轴的轴向间隙。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p86:e3",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p87:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0007",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1305",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "按图 2-60 安装磁性表座百分表，让指针垂直指向半轴凸缘，然后轴向推拉半轴凸缘，百分表读数即为半轴轴向间隙。",
+   "statement": "按图 2-60 安装磁性表座百分表，让指针垂直指向半轴凸缘，然后轴向推拉半轴凸缘，百分表读数即为半轴轴向间隙。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p86:e3",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p87:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0008",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1305",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "≤0.8mm",
+   "statement": "半轴轴向间隙一般要求不大于 0.8mm，超过时应检修半轴组件。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p87:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0009",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1304",
+   "predicate": "has_answer",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1306",
+   "value": null,
+   "statement": "问 22 第二部分是传动轴测量，书中给出转动传动轴测量法。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p87:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0010",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1306",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第 1 步：用手把传动轴向下转到极限位置（保持后轮不动），在减速器主动轴凸缘和减速器壳上做「-」标记（图 2-61）。",
+   "statement": "第 1 步：用手把传动轴向下转到极限位置（保持后轮不动），在减速器主动轴凸缘和减速器壳上做「-」标记（图 2-61）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p87:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0011",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1306",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "三菱微型汽车 5mm",
+   "statement": "第 2 步：随后把传动轴向上转到极限位置，两标记间的距离即反映驱动桥总间隙的大小；对三菱微型汽车此距离要求为 5mm，达不到就应检修驱动桥（图 2-62）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p88:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 三菱微型汽车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0012",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1307",
+   "predicate": "has_answer",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1308",
+   "value": null,
+   "statement": "问 23 第 1 部分是测量四轮定位参数前的检查准备，共 5 项。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p88:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0013",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1308",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "①确认车轮处于直线行驶位置，且为空载状态或特殊车型要求的加载状态。",
+   "statement": "①确认车轮处于直线行驶位置，且为空载状态或特殊车型要求的加载状态。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p88:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0014",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1308",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "②检查轮辋及轮胎有无偏摆、胎面磨损情况和胎压是否正常。",
+   "statement": "②检查轮辋及轮胎有无偏摆、胎面磨损情况和胎压是否正常。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p88:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0015",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1308",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "③车轮悬空，检查悬架转向系有无松动、间隙或变形，以及车轮轴承是否松动。",
+   "statement": "③车轮悬空，检查悬架转向系有无松动、间隙或变形，以及车轮轴承是否松动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p88:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0016",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1308",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "④检查前悬架弹簧有无过大间隙和损坏。",
+   "statement": "④检查前悬架弹簧有无过大间隙和损坏。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p88:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0017",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1308",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "⑤摇动车轮，检查减振器功能是否正常、有无漏油损坏。",
+   "statement": "⑤摇动车轮，检查减振器功能是否正常、有无漏油损坏。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p88:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0018",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1307",
+   "predicate": "has_answer",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1309",
+   "value": null,
+   "statement": "问 23 第 2 部分用蓝牙无障碍无线通信四轮定位仪系统（图 2-63）检查调整，书中以桑塔纳2000GSI 型轿车为例给出 13 步。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p88:e3",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p89:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 示例车型：桑塔纳2000GSI"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0019",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1309",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "步骤 1)-2)：进入仪器界面选定车型（如桑塔纳2000 按「确定」）；进入四轮定位参数界面按「测定」键，进入车况检查界面再按「进入」键。",
+   "statement": "步骤 1)-2)：进入仪器界面选定车型（如桑塔纳2000 按「确定」）；进入四轮定位参数界面按「测定」键，进入车况检查界面再按「进入」键。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p89:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0020",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1309",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "顺 90°→逆 180°→顺 90°，四轮各一次",
+   "statement": "步骤 3)-5) 偏心补偿（图 2-64）：将车轮和夹具顺时针转 90°、逆时针转 180°、再顺时针转 90°，按「进下」键进入下一步；4 个车轮分别重复一次上述步骤完成偏心补偿。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p89:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0021",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1309",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "步骤 6)-7) 系统自动测量：拉紧驻车制动器、固定脚制动器、把车轮慢慢放下、上下晃动车辆后按「M」键确定；完毕按「进下」键进入下一步。",
+   "statement": "步骤 6)-7) 系统自动测量：拉紧驻车制动器、固定脚制动器、把车轮慢慢放下、上下晃动车辆后按「M」键确定；完毕按「进下」键进入下一步。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p89:e3",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p90:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0022",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1309",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "步骤 8)-9)：显示「四个轮调水平界面」，4 个框全绿表示 4 个车轮已调成水平状态；按「进下」键显示摆正前轮界面，窗口全绿表示已调整好。",
+   "statement": "步骤 8)-9)：显示「四个轮调水平界面」，4 个框全绿表示 4 个车轮已调成水平状态；按「进下」键显示摆正前轮界面，窗口全绿表示已调整好。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p90:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0023",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1309",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "左转 10°、右转 10°",
+   "statement": "步骤 10)：按「进下」键，将左前轮在原平衡点位置向左转 10°，再向右转 10°（图 2-65）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p90:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0024",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1309",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "步骤 11)-13)：按「进下」键进入四轮定位测量结果界面，把测出的参数与标准数据比较确定偏差，再按偏差调整四轮定位，直到符合标准为止。",
+   "statement": "步骤 11)-13)：按「进下」键进入四轮定位测量结果界面，把测出的参数与标准数据比较确定偏差，再按偏差调整四轮定位，直到符合标准为止。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p90:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0025",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1310",
+   "predicate": "has_answer",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1311",
+   "value": null,
+   "statement": "问 24 第 1 部分是前束检查：可用前束机械轮距测试器测试（图 2-66）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p90:e3",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p91:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0026",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1311",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "把前束测量仪指针高度对准前轮中心高度，在左右两轮上做标记，量两点的距离（图 2-67 中尺寸 B）；然后慢慢向前推动汽车，直到车轮转过 180° 为止，再量两点距离，此时为 A。",
+   "statement": "把前束测量仪指针高度对准前轮中心高度，在左右两轮上做标记，量两点的距离（图 2-67 中尺寸 B）；然后慢慢向前推动汽车，直到车轮转过 180° 为止，再量两点距离，此时为 A。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p90:e3",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p91:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0027",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1311",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "0～12mm",
+   "statement": "A-B 的差值就是前束值，前束值在 0～12mm 范围内，各车型数值可能不一样。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p91:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0028",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1311",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "测量位置除图中所示外，平常还可以量两轮胎中心平面处的前后差值（用米尺），或者改选两车轮钢圈内侧面处的前后差值。",
+   "statement": "测量位置除图中所示外，平常还可以量两轮胎中心平面处的前后差值（用米尺），或者改选两车轮钢圈内侧面处的前后差值。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p91:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0029",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1310",
+   "predicate": "has_answer",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1312",
+   "value": null,
+   "statement": "问 24 第 2 部分以长安、哈飞微型车为例：通过改变转向横拉杆长度调整前束（图 2-68）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p91:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安、哈飞微型车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0030",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1312",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "①先拧松右转向和左转向横拉杆端部的紧固螺母。",
+   "statement": "①先拧松右转向和左转向横拉杆端部的紧固螺母。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p91:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安、哈飞微型车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0031",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1312",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "②按前束设定技术要求，用相同的力矩左右转动横拉杆；调整中左右横拉杆长度应相等（图 2-68 中的 A）。",
+   "statement": "②按前束设定技术要求，用相同的力矩左右转动横拉杆；调整中左右横拉杆长度应相等（图 2-68 中的 A）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p91:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安、哈飞微型车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0032",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1312",
+   "predicate": "has_note",
+   "object_id": null,
+   "value": "锁紧螺母 45N·m",
+   "statement": "说明：转动转向横拉杆之前，要在转向横拉杆与齿条防尘罩之间施加润滑脂以免防尘罩扭曲；调整后按规定的力矩拧紧锁紧螺母，拧紧力矩为 45N·m。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p91:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安、哈飞微型车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0614",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1301",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1301",
+   "predicate": "has_step",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0001"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0615",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1302",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1303",
+   "predicate": "has_answer",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0002"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0616",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1304",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1305",
+   "predicate": "has_answer",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0006"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0617",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1304",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1306",
+   "predicate": "has_answer",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0009"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0618",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1307",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1308",
+   "predicate": "has_answer",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0012"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0619",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1307",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1309",
+   "predicate": "has_answer",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0018"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0620",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1310",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1311",
+   "predicate": "has_answer",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0025"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0621",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1310",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1312",
+   "predicate": "has_answer",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0029"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p86:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 86,
+   "printed_page_label": "76",
+   "section_id": "c02q20up",
+   "asset_id": "",
+   "locator": "MD page:86 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 20 印痕调整收尾（垫片增减、印痕居中）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p86:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 86,
+   "printed_page_label": "76",
+   "section_id": "c02q20up",
+   "asset_id": "",
+   "locator": "MD page:86 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 21 主动轴轴向间隙（图2-59、0.05mm、做标记提示）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p86:e3",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 86,
+   "printed_page_label": "76",
+   "section_id": "c02q20up",
+   "asset_id": "",
+   "locator": "MD page:86 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 22 开头——半轴间隙检测（图2-60）至页末跨页",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p87:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 87,
+   "printed_page_label": "77",
+   "section_id": "c02q20up",
+   "asset_id": "",
+   "locator": "MD page:87 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：半轴间隙收尾（0.8mm）与图2-60 图题",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p87:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 87,
+   "printed_page_label": "77",
+   "section_id": "c02q20up",
+   "asset_id": "",
+   "locator": "MD page:87 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：传动轴测量第 1 步（做「-」标记、图2-61）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p88:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 88,
+   "printed_page_label": "78",
+   "section_id": "c02q20up",
+   "asset_id": "",
+   "locator": "MD page:88 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：传动轴测量第 2 步（两标记距离、三菱微型汽车 5mm、图2-62）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p88:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 88,
+   "printed_page_label": "78",
+   "section_id": "c02q20up",
+   "asset_id": "",
+   "locator": "MD page:88 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 23 检查准备 ①-⑤",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p88:e3",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 88,
+   "printed_page_label": "78",
+   "section_id": "c02q20up",
+   "asset_id": "",
+   "locator": "MD page:88 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 23 四轮定位仪开头（蓝牙系统、桑塔纳2000GSI、步骤 1)-2) 起至页末跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p89:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 89,
+   "printed_page_label": "79",
+   "section_id": "c02q20up",
+   "asset_id": "",
+   "locator": "MD page:89 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：步骤 2) 收尾、3)-5) 偏心补偿（90°/180°/90°、四轮重复）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p89:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 89,
+   "printed_page_label": "79",
+   "section_id": "c02q20up",
+   "asset_id": "",
+   "locator": "MD page:89 (text layer; page image not opened) 图2-63、2-64（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图2-63 四轮定位仪系统；图2-64 偏心补偿",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p89:e3",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 89,
+   "printed_page_label": "79",
+   "section_id": "c02q20up",
+   "asset_id": "",
+   "locator": "MD page:89 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：步骤 6) 系统自动测量 ①-⑤ 起始（至页末跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p90:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 90,
+   "printed_page_label": "80",
+   "section_id": "c02q20up",
+   "asset_id": "",
+   "locator": "MD page:90 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：步骤 6)-13) 收尾（M 键、四轮水平全绿、摆正前轮、10° 左右转、结果对比与调整）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p90:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 90,
+   "printed_page_label": "80",
+   "section_id": "c02q20up",
+   "asset_id": "",
+   "locator": "MD page:90 (text layer; page image not opened) 图2-65（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图2-65 左、右转10°",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p90:e3",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 90,
+   "printed_page_label": "80",
+   "section_id": "c02q20up",
+   "asset_id": "",
+   "locator": "MD page:90 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 24 开头——前束测试器、指针对中心、B/A 两距离（跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p91:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 91,
+   "printed_page_label": "81",
+   "section_id": "c02q20up",
+   "asset_id": "",
+   "locator": "MD page:91 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：前束值 0～12mm、其他测量位置、图2-66/2-67 图题",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p91:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 91,
+   "printed_page_label": "81",
+   "section_id": "c02q20up",
+   "asset_id": "",
+   "locator": "MD page:91 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：长安哈飞前束调整 ①②③、润滑脂提示、锁紧螺母 45N·m；图2-68 图题",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  }
+ ],
+ "open_questions": [
+  "本章六页均只读 MD 文字层、未开页图：图2-59~2-68 只按图题登记，图中细节未抽取",
+  "问 24 前束检查的 B 距离测量句起于 pdf 90 末、A 距离与差值在 pdf 91，已按合并句登记"
+ ]
+}

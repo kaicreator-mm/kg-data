@@ -3684,6 +3684,166 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p115:e2.  
 - **captioned_as**: 书中图3-57的图题为“检查SRS控制单元15号与27号端子之间导通情况”，左前碰撞传感器故障案例第4步测28P插头两端子时引用；reader无图像输入，图形内容未目检。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p115:e3.  
+- **has_step**: 第7步：点火开关置于ON（Ⅱ）后观察SRS指示灯，灯点亮约6s即熄灭且之后不再点亮，据此确认故障已经排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p116:e1.  
+- **has_note**: 本案例维修小结：维修安全气囊时须严格按维修注意事项操作，防止安全气囊意外爆炸；检修电路时应借助电路图进行分析。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p116:e1.  
+- **has_symptom**: 2006年款广州本田雅阁2.4L轿车已行驶12万km；车主说该车右前翼子板曾发生碰撞但当时安全气囊没有故障，做钣金维修后又行驶了约一个月，SRS故障指示灯点亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p116:e1.  
+- **has_step**: 第1步：结合车主反映的右前翼子板维修经历，重点检查右前碰撞传感器及其相关连接线路，未发现异常现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p116:e1.  
+- **has_finding**: 第2步：用HDS读取故障码，读出的故障码之一是DTC 42-29，含义为右前碰撞传感器内部故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p116:e1.  
+- **has_finding**: 第2步读出的另一个故障码是DTC 51-20，含义为SRS控制单元故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p116:e1.  
+- **has_step**: 第3步：先把右前碰撞传感器换新，故障依旧存在，说明原来的传感器并没有问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p116:e1.  
+- **root_cause**: 故障点为SRS控制单元本身故障（换传感器无效后锁定，更换控制单元并匹配后故障消除）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p116:e1.  
+- **has_fix**: 第4步：更换SRS控制单元，清除故障码并完成相关程序匹配后起动发动机，SRS指示灯点亮、6s后熄灭，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p116:e1.  
+- **has_note**: 本案例维修小结：检修SRS时采用换件对比的方法检查，有时可以明显提高维修效率。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p116:e1.  
+- **has_symptom**: 2008年款广州本田雅阁3.5L轿车行驶8.2万km；车主把安全带搭扣扣好后SRS故障指示灯一直点亮，把搭扣解开之后指示灯也不再熄灭。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p116:e1.  
+- **has_step**: 第1步：按故障表现判断，故障大致范围是左侧座椅安全带搭扣开关或者其相关线路存在断路、短路或接触不良。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p116:e1.  
+- **has_step**: 第2步：用HDS读取故障码，没有读出任何故障码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p116:e1.  
+- **has_step**: 第3步：针对卡扣线路重点检查，先关闭点火开关并断开左侧座椅安全带搭扣开关3P插头（图3-58），再用万用表测试：扣上左侧安全带时1号与3号端子间电阻为1Ω，属正常；解开安全带时1号与3号端子间为断路，说明该搭扣开关本身没有故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p116:e1.  
+- **has_step**: 第4步：按图3-59检测3号端子与车身搭铁之间的线路，发现有断路异常；对照电路图得知G601是安全带搭扣开关线路的搭铁点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p116:e1, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p117:e1.  
+- **root_cause**: 故障点：拆开地板线束后发现地板下方的G601搭铁点松动——此前维修人员随手找了一个螺栓装在该搭铁点上，车辆在受冲击的过程中使螺栓松脱。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p117:e1.  
+- **has_fix**: 换用良好的螺栓把G601搭铁点重新紧固后，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p117:e1.  
+- **has_symptom**: 2007年款广州本田雅阁2.4L轿车的SRS故障指示灯点亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p117:e1.  
+- **has_finding**: 第1步：用HDS读取SRS故障码，显示DTC 44-1x，含义为右碰撞传感器无信号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p117:e1.  
+- **has_step**: 第2步：把点火开关关闭，断开蓄电池负极导线并等待3min。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p117:e1.  
+- **has_step**: 第3步：按图3-60检查右前碰撞传感器，拔开其插头时看到内部端子已经断开，据此判定该传感器已损坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p117:e1.  
+- **root_cause**: 故障点为右前碰撞传感器损坏，其插头内部端子断开导致无信号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p117:e1.  
+- **has_fix**: 第4步：更换右前碰撞传感器并清除故障码，点火开关转到ON（Ⅱ）位置后指示灯点亮、6s后熄灭，SRS指示灯显示正常，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p117:e1.  
+- **has_symptom**: 2005年款广州本田雅阁2.4L轿车的遥控器功能出现异常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p117:e1.  
+- **has_step**: 第1步功能检查：用遥控器开锁或闭锁时转向灯不闪烁，但遥控开锁、闭锁车门的功能都正常；正常情况下无论用遥控器还是驾驶人侧锁芯开关操作闭锁、开锁，转向灯都会以不同次数闪烁来响应，以此表明安全报警系统起作用——开锁时闪1次、闭锁时闪3次；转向灯不闪即说明安全报警系统未能进入警戒状态，仪表板上的红色安全报警灯也不闪；用钥匙从驾驶人侧锁芯闭锁车门时转向灯正常闪3次、报警灯也正常闪亮，但用钥匙开锁时转向灯没有响应。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p117:e1.  
+- **has_step**: 第2步：把锁芯开关插头拔掉使其不起作用，此后遥控器依然不能让安全系统正常工作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p117:e1.  
+- **has_step**: 第3步：测试钥匙及遥控器开关电动车窗的功能——用遥控器连按两次开锁键并保持时，四门车窗都能正常下降；而闭锁时车窗不能上升。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p117:e1.  
+- **has_step**: 第4步：用钥匙闭锁时能进入防盗警戒状态、但不能让车窗上升，据此确定锁芯开关没有问题；其他位置的开关应当也没有问题——假如其中任何一个开关有故障，用钥匙闭锁车门同样进不了警戒状态；这样一来，与遥控器及左前锁芯有关的装置只剩下车门多路控制装置（该装置与电动车窗开关做成一体）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p117:e1, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p118:e1.  
+- **root_cause**: 第5步：换用同一年款的车门多路装置做替换试验，锁芯闭锁、开锁功能恢复正常，遥控器自动开关窗的功能同样恢复正常，由此判定车门多路控制单元本身存在故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p118:e1.  
+- **has_fix**: 第6步：更换新的部件，并对遥控器与新的接收单元重新匹配之后，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p118:e1.  
+- **has_symptom**: 2008年款广州本田雅阁2.0L轿车停放一晚后，第二天早上钥匙遥控失效、无法进入车辆；改用机械钥匙打开车门时车辆报警，并且不能起动发动机。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p118:e1.  
+- **may_indicate**: 书中为该案例列出的故障原因共3项：遥控接收器故障、发动机电脑故障、多路控制系统故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p118:e1.  
+- **has_step**: 第1步：用本田专用诊断仪读取故障码，系统显示正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p118:e1.  
+- **has_step**: 第2步：对照电路图（图3-61）梳理防盗通信链——发动机防盗控制单元经S-NET与驾驶人侧MICU多路控制器内集成的防起动进入控制单元通信，再经S-NET与发动机控制单元建立通信，成功之后发动机才可以正常起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p118:e1.  
+- **has_step**: 第3步：拆下发动机多路控制器，在拆卸过程中发现其内部插头触点严重腐蚀，并且出现锈蚀现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p118:e1.  
+- **has_step**: 第4步：把多路控制器中锈蚀的部位清洁干净并重新连接，之后偶尔能起动车辆，但很快就会熄火，再次陷入无法起动的状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p118:e1.  
+- **root_cause**: 故障点在多路控制器：其内部插头触点严重腐蚀、锈蚀，使防盗S-NET通信异常，导致遥控失效且发动机无法起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p118:e1.  
+- **has_fix**: 第5步：更换多路控制器并使用HDS进行匹配，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p118:e1.  
+- **has_note**: 本案例维修小结：2008年款雅阁的防盗控制单元与多路控制系统联系密切，更换MICU时必须先做匹配，系统才能正常工作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p118:e1.  
+- **has_symptom**: 2008年款广州本田雅阁3.5L轿车行驶9.2万km；起动发动机时能正常起动，但很快就熄火，之后便无法起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p118:e1.  
+- **has_finding**: 第1步：先用HDS读取故障诊断码，显示DTC U1280，含义为通信总线故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p118:e1.  
+- **has_step**: 第2步：点火开关转到LOCK（0）位置，随后逐一断开各单元插接器做隔离排查——包括智能ECU的B（32针）插接器、车门多路控制单元37针插头、音响单元B（20针）插接器、发动机防盗锁止无钥匙控制单元7针插头、乘客侧MICU所在仪表板下熔断器/继电器盒的A（38针）插接器、气温控制单元B（12针）插接器、前照灯调平控制单元16针插头以及仪表控制单元32针插头；每单独断开其中一个单元，依然显示DTC U1280。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p118:e1, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p119:e1.  
+- **has_step**: 第3-4步：点火开关保持在LOCK（0）位置，断开驾驶人侧仪表板下熔断器/继电器盒的插接器P（20针）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p119:e1.  
+- **has_step**: 第5步：按图3-62检查插接器P（20针）5号与6号端子之间导通，说明B-CAN线束的两根导线之间发生了短路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p119:e1.  
+- **root_cause**: 故障点：拆下驾驶人侧仪表板下熔断器/继电器盒的插接器P插头，找出5号端子的蓝色导线与6号端子的粉红色导线，顺着这两根导线一路检查，发现两者绝缘层都有磨损痕迹，导致B-CAN两根导线相互短路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p119:e1.  
+- **has_fix**: 第6-7步：把磨损的两根导线分开、用胶布包扎好，再用HDS把故障码清除后发动机起动正常，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p119:e1.  
+- **has_symptom**: 2005年款广州本田雅阁2.4L轿车，车主反映用灯光开关关不掉远光灯，最后只好把前照灯熔丝拔掉。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p119:e1.  
+- **has_step**: 第1步：把熔丝重新插上后前照灯并不点亮；把灯光开关开到远光位置后，再操作灯光开关又无法关闭。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p119:e1.  
+- **has_step**: 第2步：查阅前照灯控制线路图后得知，这个前照灯控制开关与多路控制系统相关联；换用运行良好的MICU替换后前照灯控制正常，说明多路控制发生了故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p119:e1.  
+- **root_cause**: 故障点为车内多路控制部分（MICU）故障，致使远光灯无法通过灯光开关关闭。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p119:e1.  
+- **has_fix**: 第3步：更换多路控制器后，故障现象彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p119:e1.  
+- **has_symptom**: 2011年款广州本田雅阁2.0L轿车行驶6.7万km后，怠速或行驶约10min便会出现仪表闪烁；故障出现时，左侧车窗升降开关灯、空调与CD控制面板的指示灯以及驾驶人侧迎宾踏板灯也跟着一起闪烁。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p119:e1.  
+- **has_step**: 第1步：询问车主后了解到该车近期加装过导航和迎宾踏板，据此初步判断故障与加装有关。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p119:e1.  
+- **has_step**: 第2步：由于迎宾踏板灯也在闪烁，先断开迎宾踏板线路，故障没有消除；再检查迎宾踏板线束走向，发现其连接的是驾驶人侧车门线束；断开该线束插头后故障消失，据此判定故障在驾驶人侧车门线束与驾驶人侧MICU之间的线路上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p119:e1.  
+- **root_cause**: 故障点：检修发现驾驶人侧MICU的B-CAN端子P6插孔变形，造成接触不良；推测是加装迎宾踏板时重新装配插接器发生错位，把P6的插孔压变形所致。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p119:e1.  
+- **has_fix**: 第4步：把MICU的B-CAN端子插孔修复之后，故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p120:e1.  
+- **has_symptom**: 2008年款广州本田雅阁2.0L轿车行驶27500km；约一个月前曾因用钥匙开左前门时中控功能不起作用而换过门锁块（电动锁与机械锁做成一体），换锁后工作正常，但此后一个月内两次出现左前门锁无法打开——两次都是车主把车门落锁后调低驾驶人座椅靠背小睡，醒来再按遥控器开锁键或左前门内侧的中控锁开关，都无法让左前门提钮上升到开锁位置，其余三门能正常开锁，只能从右前门下车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p120:e1.  
+- **has_step**: 第1步：拆开左前门内饰板后，先按下门提钮、拉动一下门内手抠，再用手向上拔提钮，结果提钮拉不起来。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p120:e1.  
+- **has_step**: 第2步：在车外用钥匙多次旋转左前门锁并拉动门外把手，门提钮才上升到开锁位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p120:e1.  
+- **has_step**: 第3步：拆下锁块仔细检查，没有发现发卡之处，装复后故障依旧；经过反复多次试验终于查明原因——锁块与门外拉手之间的挂钩角度不对，挂钩与锁块之间摩擦力随之增大，门内手抠的拉索无法回位，于是门锁打不开。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p120:e1.  
+- **root_cause**: 故障点为锁块与门外拉手之间的挂钩角度不对，摩擦力过大使门内手抠的拉索无法回位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p120:e1.  
+- **has_fix**: 第4步：拆下挂钩调整角度，装复后工作正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p120:e1.  
+- **has_note**: 本案例维修小结：更换配件时应注意细节，每次作业完毕要自检自查；排除偶发性故障时要多试验、多阅读汽车维修资料、多思考。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p120:e1.  
+- **has_symptom**: 2008年款广州本田雅阁2.0L轿车，左前门主控开关装置无法操控左后门玻璃的升降，但左后门自己的玻璃升降开关可以独立控制。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p120:e1.  
+- **has_step**: 第1步：先把左后门玻璃升降器机械部位的故障排除掉。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p120:e1.  
+- **has_step**: 第2-3步：经过仔细检测，把故障锁定在车门多路控制装置内部集成电路板的相关器件上；随后拆下车门多路控制装置，并打开其内部的集成电路板。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p120:e1.  
+- **root_cause**: 故障点：对电路板上与左后门玻璃升降器驱动电动机继电器相关的晶体管进行检测，发现其中一只贴片功率晶体管已经烧坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p120:e1.  
+- **has_fix**: 第5步：换用良好的多路控制装置后故障消失，操作主控开关上的左后门玻璃升降开关试车，玻璃升降自如，故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p120:e1.  
+- **has_symptom**: 2007年款广州本田雅阁2.4L轿车，用手动方式能够控制驾驶人侧电动车窗升降，但不具备自动升降模式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p120:e1.  
+- **has_step**: 第1步：先确认故障现象——手动能控制驾驶人侧电动车窗升降，说明该电动车窗电动机本身正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p120:e1.  
+- **has_finding**: 第2步：用HDS读取车身电气故障码，显示DTC B1126，含义为驾驶人侧电动车窗电动机B脉冲错误。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p120:e1.  
+- **has_step**: 第3步：在HDS上打开测试模式菜单，读取数据列表P/W PLSA（B1126），该项信息显示为EXIT，据此判断电动车窗主控开关存在故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p121:e1.  
+- **root_cause**: 故障点为电动车窗主控开关（数据列表P/W PLSA（B1126）显示EXIT所指向）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p121:e1.  
+- **has_fix**: 第4步：更换电动车窗主控开关之后，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p121:e1.  
+- **captioned_as**: 书中图3-58的图题为“检测安全带搭扣开关”，左侧座椅安全带搭扣开关线路故障案例第3步断开3P插头测试时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p116:e2.  
+- **captioned_as**: 书中图3-59的图题为“检测安全带搭扣开关线路”，同一案例第4步检测3号端子与车身搭铁线路时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p117:e2.  
+- **captioned_as**: 书中图3-60的图题为“右前碰撞传感器”，SRS故障指示灯点亮案例第3步检查该传感器时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p117:e3.  
+- **captioned_as**: 书中图3-61的图题为“发动机防盗控制单元”，钥匙遥控失效不能起动案例第2步讲解S-NET防盗通信链时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p118:e2.  
+- **captioned_as**: 书中图3-62的图题为“检查驾驶人侧仪表板下熔断器/继电器盒5号和6号端子”，通信总线故障案例第5步测插接器P（20针）两端子时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p119:e2.  
+- **captioned_as**: 书中图3-63的图题为“本田智能钥匙系统指示灯不亮诊断流程”，第十节（一）故障排除方法第1条引用该流程图；reader无图像输入，流程图内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p121:e2.  
 - **lists_dtc**: 表 1-2 中故障码 P0301 对应的检测项目是「检测到1号气缸缺火」，MIL 状态为点亮。  
   Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
 - **lists_dtc**: 表 1-2 中故障码 P0302 对应的检测项目是「检测到2号气缸缺火」，MIL 状态为点亮。  

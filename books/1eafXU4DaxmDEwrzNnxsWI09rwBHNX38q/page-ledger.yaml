@@ -1897,41 +1897,128 @@ pages:
   note: 'kimi-executor: markdown OCR layer only, no image input; OCR noise noted in
     unknowns'
 - pdf_index: 145
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - p19b
+  assets:
+  - asset_id: p19b-145-1
+    asset_kind: FIGURE
+    asset_status: PARTIAL
+    bbox: 整页
+    note: 图19-12 图形本体未目检（reader 无图像输入）
+  - asset_id: p19b-145-2
+    asset_kind: TABLE
+    asset_status: PARTIAL
+    bbox: 整页
+    note: 表19-1 速度标志部分符号-速度对应行（OCR 栏间错位，首行 A1 对应速度值字形存疑）
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p145:e1
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p145:e2
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p145:e3
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p145:e4
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p145:e5
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p145:e6
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p145:e7
+  note: 'kimi-executor: markdown OCR layer only, no image input; 表19-1/19-2 OCR 行列归属不可信已限定'
 - pdf_index: 146
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - p19b
+  assets:
+  - asset_id: p19b-146-1
+    asset_kind: TABLE
+    asset_status: PARTIAL
+    bbox: 整页
+    note: 表19-2 各行数字与轮胎结构/速度级别/轮辋直径列的对应关系（OCR 串行）
+  - asset_id: p19b-146-2
+    asset_kind: FIGURE
+    asset_status: PARTIAL
+    bbox: 整页
+    note: 图19-13 图形本体未目检（reader 无图像输入）
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p146:e1
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p146:e2
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p146:e3
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p146:e4
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p146:e5
+  note: 'kimi-executor: markdown OCR layer only, no image input; 表19-1/19-2 OCR 行列归属不可信已限定'
 - pdf_index: 147
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - p19b
+  assets:
+  - asset_id: p19b-147-1
+    asset_kind: FIGURE
+    asset_status: PARTIAL
+    bbox: 整页
+    note: 图19-14 图形本体未目检（reader 无图像输入）
+  - asset_id: p19b-147-2
+    asset_kind: FIGURE
+    asset_status: PARTIAL
+    bbox: 整页
+    note: 图19-15 图形本体未目检（reader 无图像输入）
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p147:e1
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p147:e2
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p147:e3
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p147:e4
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p147:e5
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p147:e6
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p147:e7
+  note: 'kimi-executor: markdown OCR layer only, no image input; 表19-1/19-2 OCR 行列归属不可信已限定'
 - pdf_index: 148
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - p19b
+  assets:
+  - asset_id: p19b-148-1
+    asset_kind: FIGURE
+    asset_status: PARTIAL
+    bbox: 整页
+    note: 图19-16 图形本体未目检（reader 无图像输入）
+  - asset_id: p19b-148-2
+    asset_kind: FIGURE
+    asset_status: PARTIAL
+    bbox: 整页
+    note: 图19-17 图形本体未目检（reader 无图像输入）
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p148:e1
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p148:e2
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p148:e3
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p148:e4
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p148:e5
+  note: 'kimi-executor: markdown OCR layer only, no image input; 表19-1/19-2 OCR 行列归属不可信已限定'
 - pdf_index: 149
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - p19b
+  assets:
+  - asset_id: p19b-149-1
+    asset_kind: FIGURE
+    asset_status: PARTIAL
+    bbox: 整页
+    note: 图19-18 图形本体未目检（reader 无图像输入）
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p149:e1
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p149:e2
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p149:e3
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p149:e4
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p149:e5
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p149:e6
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p149:e7
+  note: 'kimi-executor: markdown OCR layer only, no image input; 表19-1/19-2 OCR 行列归属不可信已限定'
 - pdf_index: 150
-  page_status: PENDING
-  section_ids: []
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - p19b
   assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  evidence_ids:
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p150:e1
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p150:e2
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p150:e3
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p150:e4
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p150:e5
+  note: 'kimi-executor: markdown OCR layer only, no image input; 表19-1/19-2 OCR 行列归属不可信已限定'
 - pdf_index: 151
   page_status: PENDING
   section_ids: []

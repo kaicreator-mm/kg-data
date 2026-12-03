@@ -1,7 +1,7 @@
 book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
 schema_version: 1.0.0
 ontology_version: automotive-books-kg-ontology-1.0
-graph_revision: 6
+graph_revision: 7
 source:
   drive_file_id: 16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
   title: 汽车防抱死制动系统（ABS）结构与使用维护（田沛然、陈丙辰编著）
@@ -958,6 +958,118 @@ entities:
 - id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0626
   label: 制动踏板
   kind: Component
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0701
+  label: 制动踏板
+  kind: Component
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0702
+  label: 剪刀形传动杆
+  kind: Component
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0703
+  label: 控制阀
+  kind: Component
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0704
+  label: 蓄压器
+  kind: Component
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0705
+  label: 制动总泵
+  kind: Component
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0706
+  label: 助力室（总泵活塞后方）
+  kind: Component
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0707
+  label: 输入电磁阀
+  kind: Component
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0708
+  label: 输出电磁阀
+  kind: Component
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0709
+  label: 压力分配阀
+  kind: Component
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0710
+  label: 主电磁阀
+  kind: Component
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0711
+  label: 制动分泵
+  kind: Component
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0712
+  label: 储液箱
+  kind: Component
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0713
+  label: 电子控制器（ECU）
+  kind: ECU
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0714
+  label: 车轮速度传感器
+  kind: Sensor
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0715
+  label: 制动警告灯（红色）
+  kind: Component
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0716
+  label: ABS警告灯（黄色）
+  kind: Component
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0717
+  label: 图2-31 常规制动状态
+  kind: Document
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0718
+  label: 图2-32 制动踏板踩下不动
+  kind: Document
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0719
+  label: 图2-33 制动踏板放松时
+  kind: Document
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0720
+  label: 图2-34 ABS系统工作示意图
+  kind: Document
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0721
+  label: 轮胎
+  kind: Material
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0722
+  label: 制动液
+  kind: Material
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0723
+  label: 蓄电池
+  kind: Component
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0724
+  label: 左前轮
+  kind: Component
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0725
+  label: 右前轮
+  kind: Component
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0726
+  label: 后轮
+  kind: Component
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0727
+  label: 常规制动
+  kind: Concept
+  applicability: ''
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0728
+  label: 防抱死制动系统（ABS）
+  kind: System
   applicability: ''
 claims:
 - id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c02s1s2a:0001
@@ -7353,6 +7465,944 @@ claims:
   - '适用对象: '
   counterexamples: ''
   unknowns: 正文引用的图2-31在page:74，超出本范围；该小节后续内容延续至下一章范围
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0001
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0717
+  predicate: labels
+  object_id: null
+  value: 油箱压力、动态压力、静态压力、分配阀、左前轮、右前轮、后轮
+  statement: 图2-31（常规制动状态）的 OCR 文字层可见上述标注词，图注说明与图2-30相同
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p74:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图形本体未目检（扫描件，reader 无图像输入），液压通路连接关系未知
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0002
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0704
+  predicate: supplies_fluid_to
+  object_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0706
+  value: null
+  statement: 常规制动时，蓄压器内的高压制动液经控制阀的进液孔进入制动总泵的助力室（活塞后方）
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p74:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 常
+  - 规
+  - 制
+  - 动
+  - （
+  - A
+  - B
+  - S
+  - 未
+  - 作
+  - 用
+  - ）
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0003
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0711
+  predicate: is_pressurized_by
+  object_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0704
+  value: null
+  statement: 常规制动时两后轮的制动压力来自蓄压器：高压制动液经后轮控制通道中的输入电磁阀和压力分配阀进入两后轮制动分泵
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p74:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 常
+  - 规
+  - 制
+  - 动
+  - （
+  - A
+  - B
+  - S
+  - 未
+  - 作
+  - 用
+  - ）
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0004
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0711
+  predicate: is_pressurized_by
+  object_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0705
+  value: null
+  statement: 常规制动时蓄压器高压液推动总泵的主活塞（亦称助力活塞）左移，总泵活塞随之左移建立制动压力，经两条制动管路及两通道中两个常开的输入电磁阀对左右两前轮施行制动
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p74:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 常
+  - 规
+  - 制
+  - 动
+  - （
+  - A
+  - B
+  - S
+  - 未
+  - 作
+  - 用
+  - ）
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0005
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0710
+  predicate: blocks
+  object_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0704
+  value: null
+  statement: 常规制动时主电磁阀处于关闭状态，用以防止蓄压器中的制动液进入左右两前轮制动分泵
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p74:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 常
+  - 规
+  - 制
+  - 动
+  - （
+  - A
+  - B
+  - S
+  - 未
+  - 作
+  - 用
+  - ）
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0006
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0727
+  predicate: has_pressure_source
+  object_id: null
+  value: 后轮：蓄压器的液压；前轮：总泵活塞在蓄压器液压推动下左移所形成的液压
+  statement: 常规制动的压力来源结论：后轮直接利用蓄压器液压施行制动，前轮则利用总泵活塞被蓄压器液压推动而形成的液压施行制动
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p74:e6
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 常
+  - 规
+  - 制
+  - 动
+  - （
+  - A
+  - B
+  - S
+  - 未
+  - 作
+  - 用
+  - ）
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0007
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0708
+  predicate: has_state
+  object_id: null
+  value: 关闭（三个控制通道中的输出电磁阀均关闭）
+  statement: 常规制动时，三个控制通道中的输出电磁阀均处在关闭状态
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p75:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 常
+  - 规
+  - 制
+  - 动
+  - （
+  - A
+  - B
+  - S
+  - 未
+  - 作
+  - 用
+  - ）
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0008
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0703
+  predicate: controls
+  object_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0706
+  value: null
+  statement: 制动踏板踩住不动时，控制阀在弹簧和液压作用下稍向右移，使进液孔关闭（回液孔仍保持关闭），助力室液压在一定范围内保持稳定，各车轮制动压力随之保持稳定
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p75:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 常
+  - 规
+  - 制
+  - 动
+  - 中
+  - 制
+  - 动
+  - 踏
+  - 板
+  - 踩
+  - 住
+  - 不
+  - 动
+  - 时
+  - （
+  - 对
+  - 应
+  - 图
+  - '2'
+  - '-'
+  - '3'
+  - '2'
+  - ）
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0009
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0718
+  predicate: labels
+  object_id: null
+  value: 进液孔关闭、回液孔仍关闭
+  statement: 图2-32（制动踏板踩下不动）的 OCR 文字层可见上述标注词
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p75:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图形本体未目检（扫描件，reader 无图像输入）
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0010
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0703
+  predicate: returns_fluid_to
+  object_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0712
+  value: null
+  statement: 放松制动踏板时，控制阀在剪刀形传动杆作用下移向右边，进液孔关闭、回液孔开启，总泵主活塞后方（助力室）的制动液经回液孔流回储液箱；同时总泵中控制两前轮的活塞在弹簧作用下右移，三个控制通道的制动压力均降低，四个车轮的制动全部解除
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p75:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 放
+  - 松
+  - 制
+  - 动
+  - 踏
+  - 板
+  - 时
+  - （
+  - 对
+  - 应
+  - 图
+  - '2'
+  - '-'
+  - '3'
+  - '3'
+  - ）
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0011
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0713
+  predicate: monitors
+  object_id: null
+  value: 整个ABS系统（含ECU自身）
+  statement: 电子控制器对整套系统（包括它自己）进行不间断的监测，目的在于避免制动车轮被抱死
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p75:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 始
+  - 终
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0012
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0719
+  predicate: labels
+  object_id: null
+  value: 回液孔开启、进液孔关闭
+  statement: 图2-33（制动踏板放松时）的 OCR 文字层可见上述标注词
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p76:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图形本体未目检（扫描件，reader 无图像输入）
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0013
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0707
+  predicate: is_controlled_by
+  object_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0713
+  value: null
+  statement: ABS工作时，ECU依据各车轮速度传感器传来的信号迅速判定车轮是否抱死；一旦发现某轮开始抱死，马上关闭该轮控制通道里常开的输入电磁阀，让该轮制动压力维持不变
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p76:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - A
+  - B
+  - S
+  - 工
+  - 作
+  - 时
+  - 、
+  - 车
+  - 轮
+  - 开
+  - 始
+  - 抱
+  - 死
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0014
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0708
+  predicate: is_controlled_by
+  object_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0713
+  value: null
+  statement: 若车轮继续抱死，ECU使该通道常闭的输出电磁阀开启，制动分泵中的制动液流回储液箱，制动压力随之降低，车轮抱死状态被解除
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p76:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - A
+  - B
+  - S
+  - 工
+  - 作
+  - 时
+  - 、
+  - 车
+  - 轮
+  - 继
+  - 续
+  - 抱
+  - 死
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0015
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0707
+  predicate: is_controlled_by
+  object_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0713
+  value: null
+  statement: 以左前轮趋于抱死为例：ECU给这一控制通道的输入电磁阀线圈通电，令输入阀关闭，左前轮的制动压力因此保持不变
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p76:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - A
+  - B
+  - S
+  - 工
+  - 作
+  - 时
+  - 、
+  - 左
+  - 前
+  - 轮
+  - 趋
+  - 于
+  - 抱
+  - 死
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0016
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0710
+  predicate: supplies_pressure_to
+  object_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0711
+  value: null
+  statement: 同一示例中，主电磁阀在ECU控制下通电产生电磁吸力，将柱塞吸向右侧，使助力液压球阀开启、回液阀关闭；蓄压器的液压经制动总泵、主电磁阀和右前轮输入电磁阀进入右前轮制动分泵，右前轮制动压力随之增大；此时前后制动分泵的制动压力均由蓄压器液压供给
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p76:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - A
+  - B
+  - S
+  - 工
+  - 作
+  - 时
+  - 、
+  - 左
+  - 前
+  - 轮
+  - 趋
+  - 于
+  - 抱
+  - 死
+  - （
+  - 对
+  - 应
+  - 图
+  - '2'
+  - '-'
+  - '3'
+  - '4'
+  - ）
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0017
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0708
+  predicate: is_controlled_by
+  object_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0713
+  value: null
+  statement: 若左前轮抱死趋向仍未消除，ECU控制该通道的输出电磁阀打开，左前轮分泵内的制动液经输出阀流回储液箱，该轮制动压力随之降低，从而避免抱死
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p76:e6
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - A
+  - B
+  - S
+  - 工
+  - 作
+  - 时
+  - 、
+  - 左
+  - 前
+  - 轮
+  - 仍
+  - 有
+  - 抱
+  - 死
+  - 趋
+  - 向
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0018
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0720
+  predicate: labels
+  object_id: null
+  value: 油箱压力、动态压力、左前轮、右前轮、后轮
+  statement: 图2-34（ABS系统工作示意图）的 OCR 文字层可见上述标注词，图注说明与图2-30相同
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p77:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 图形本体未目检（扫描件，reader 无图像输入）
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0019
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0713
+  predicate: controls
+  object_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0707
+  value: null
+  statement: 左前轮输出阀泄压后制动力下降、车速回升；ECU根据轮速信号确认左前轮不再抱死后，立刻指令输出电磁阀关闭、输入电磁阀打开，蓄压器的液压重新进入左前轮分泵，制动压力再次升高，车轮恢复制动
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p77:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - A
+  - B
+  - S
+  - 工
+  - 作
+  - 时
+  - 、
+  - 泄
+  - 压
+  - 后
+  - 车
+  - 轮
+  - 已
+  - 无
+  - 抱
+  - 死
+  - 现
+  - 象
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0020
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0728
+  predicate: operates_at
+  object_id: null
+  value: 每秒4～12次
+  statement: 上述减压—保压—增压的循环反复两三次，工作频率为每秒4～12次，让车轮制动一直保持最佳工作状态，取得最好的制动效果
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p77:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - A
+  - B
+  - S
+  - 工
+  - 作
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0021
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0713
+  predicate: controls
+  object_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0710
+  value: null
+  statement: 车轮减速后，若ECU检测到车轮抱死状态已完全消失，立即发出指令使主电磁阀关闭，制动系统随之转换到常规制动状态下工作
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p77:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 车
+  - 轮
+  - 减
+  - 速
+  - 后
+  - 、
+  - 抱
+  - 死
+  - 状
+  - 态
+  - 完
+  - 全
+  - 消
+  - 失
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0022
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0704
+  predicate: activates
+  object_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0715
+  value: null
+  statement: 若蓄压器的压力下降到安全极限以下，红色制动警告灯即发亮
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p77:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 蓄
+  - 压
+  - 器
+  - 压
+  - 力
+  - 降
+  - 至
+  - 安
+  - 全
+  - 极
+  - 限
+  - 以
+  - 下
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0023
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0704
+  predicate: activates
+  object_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0716
+  value: null
+  statement: 若蓄压器的压力下降到安全极限以下，黄色ABS警告灯即发亮
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p77:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 蓄
+  - 压
+  - 器
+  - 压
+  - 力
+  - 降
+  - 至
+  - 安
+  - 全
+  - 极
+  - 限
+  - 以
+  - 下
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0024
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0704
+  predicate: has_effect
+  object_id: null
+  value: 压力降低导致助力作用下降，驾驶员施行制动时须用较大的踏板力才能对前后轮进行有效制动
+  statement: 蓄压器压力降低会导致助力作用下降，此时驾驶员必须用较大的踏板力才能对前后轮进行有效的制动
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p77:e6
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 蓄
+  - 压
+  - 器
+  - 压
+  - 力
+  - 降
+  - 至
+  - 安
+  - 全
+  - 极
+  - 限
+  - 以
+  - 下
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0025
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0728
+  predicate: has_property
+  object_id: null
+  value: 不同车型或同一车型不同生产年代的ABS组成及故障检查方法不同，但最基本的检查程序相同
+  statement: 第三章引言指出：因车型或生产年代不同，各车ABS的组成与故障检查方法也不同，但最基本的检查程序相同；该章介绍普遍采用的几种检测方法，具体车型的检查维护在以后章节介绍
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p78:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0026
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0716
+  predicate: indicates
+  object_id: null
+  value: 系统已转换为常规制动状态
+  statement: 当ABS警告灯一直点亮且正在踩制动时，说明系统已退回到常规制动状态；驾驶员要控制制动强度，避免车轮过早抱死造成制动停车距离变长或发生侧滑
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p78:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - A
+  - B
+  - S
+  - 警
+  - 告
+  - 灯
+  - 持
+  - 续
+  - 点
+  - 亮
+  - 且
+  - 正
+  - 在
+  - 施
+  - 行
+  - 制
+  - 动
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0027
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0713
+  predicate: has_caution
+  object_id: null
+  value: 防止碰撞ECU，否则ECU在外力振动下将会损坏
+  statement: 使用注意：应防止碰撞电子控制器（ECU），否则它在外力振动下会损坏
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p78:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0028
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0713
+  predicate: has_caution
+  object_id: null
+  value: 拆装系统导线插头或电器元件前应先断开点火开关
+  statement: 使用注意：拆装本系统的导线插头或电器元件之前，要先把点火开关断开，避免带电作业损坏ECU等电子元件
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p78:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 拆
+  - 装
+  - 系
+  - 统
+  - 导
+  - 线
+  - 插
+  - 头
+  - 或
+  - 电
+  - 器
+  - 元
+  - 件
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0029
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0728
+  predicate: has_normal_symptom
+  object_id: null
+  value: 制动踏板脉动性抖动（ABS踏板反应）并伴有系统压力调节器发出的响声
+  statement: 踩制动时驾驶员会感觉到踏板出现脉动性抖动（即ABS的踏板反应），同时系统压力调节器会发出响声；这些都属于ABS的正常工作现象
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p78:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 施
+  - 行
+  - 制
+  - 动
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0030
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0723
+  predicate: has_caution
+  object_id: null
+  value: 用外电源给蓄电池充电前，先断开其正（负）极柱上的电缆线再充电
+  statement: 使用注意：在车上用外电源给蓄电池充电时，要先断开蓄电池正（负）极柱上的电缆线再充电，以免损坏电子控制器
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p78:e6
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 在
+  - 车
+  - 上
+  - 用
+  - 外
+  - 电
+  - 源
+  - 给
+  - 蓄
+  - 电
+  - 池
+  - 充
+  - 电
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0031
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0713
+  predicate: has_caution
+  object_id: null
+  value: ECU对高温环境和静电都很敏感：烤漆作业时应将ECU从车上拆下；电焊前应拔下ECU插接器并戴好防静电器（或用一根导线一端拴在车体、一端缠在作业人员手腕上）
+  statement: 使用注意：ECU对高温与静电敏感，为防止损坏，对汽车烤漆时应把ECU从车上拆下；对车体电焊之前应拔下ECU的插接器，并戴好防静电器（也可用一根导线一端拴在车体、一端缠在作业人员手腕上）
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p79:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 对
+  - 汽
+  - 车
+  - 进
+  - 行
+  - 烤
+  - 漆
+  - 作
+  - 业
+  - 或
+  - 车
+  - 体
+  - 电
+  - 焊
+  - 作
+  - 业
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0032
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0713
+  predicate: has_caution
+  object_id: null
+  value: ECU与线束插接器要保持清洁干燥，避免油污、水液、尘埃污染插接器
+  statement: 使用注意：ECU和线束插接器应保持清洁干燥，不能让油污、水液或尘埃弄脏插接器，否则插头座会锈蚀、接触不良，导致系统无法正常工作
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p79:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0033
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0723
+  predicate: supplies_power_to
+  object_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0728
+  value: null
+  statement: 蓄电池应经常保持充足电状态；若蓄电池亏电（电压过低），将使ABS系统不能工作
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p79:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0034
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0714
+  predicate: has_caution
+  object_id: null
+  value: 经常保持传感器头与齿圈清洁，防止异物特别是铁磁性物质沾附其表面
+  statement: 使用注意：应经常保持车轮速度传感器头、齿圈清洁，防止异物（特别是铁磁性物质）沾附其表面，否则会影响轮速传感器信号的精度，使系统工作不正常甚至不能工作
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p79:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0035
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0721
+  predicate: has_requirement
+  object_id: null
+  value: 选厂家为该车型推荐的轮胎，外径、附着性能、转动惯量与原车一致，不得混用不同规格的轮胎
+  statement: 使用注意：轮胎应选生产厂家为该车型推荐的型号，使其外径、附着性能、转动惯量都与原车轮胎一致，以免影响ABS的控制效果；不同规格的轮胎不得混用
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p79:e5
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0036
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0722
+  predicate: has_requirement
+  object_id: null
+  value: 正确选用制动液（详见本章第三节）
+  statement: 使用注意：应正确选用制动液，具体详见本章第三节
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p79:e6
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 制动液的具体选用要求在本章第三节（pdf 80 之后），超出本章范围
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0037
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0713
+  predicate: has_caution
+  object_id: null
+  value: ECU故障率很低且不允许拆修；警告灯亮说明系统有故障时，第一步是检查各导线插接器有没有插牢、接触是否良好，不要盲目乱拆
+  statement: 维护注意：ABS工作可靠性较好，ECU故障率很低且不允许对其拆修；警告灯发亮说明系统有故障时，第一步是检查系统各导线插接器有没有插牢、接触是否良好，不要盲目乱拆
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p79:e7
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - A
+  - B
+  - S
+  - 警
+  - 告
+  - 灯
+  - 发
+  - 亮
+  - 提
+  - 示
+  - 系
+  - 统
+  - 有
+  - 故
+  - 障
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0038
+  subject_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0728
+  predicate: has_caution
+  object_id: null
+  value: 维护时应对全车制动装置全面考虑，不能只考虑ECU与车轮速度传感器
+  statement: 维护注意：对ABS做维护时要把全车制动装置当作整体来考虑，不能只盯着ECU和轮速传感器
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p79:e8
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - 对
+  - A
+  - B
+  - S
+  - 进
+  - 行
+  - 维
+  - 护
+  - 时
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 该条目在本页末尾截断，后续内容延续至 pdf 80（超出本章范围）
 edges:
 - id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0001
   from_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k10
@@ -8224,6 +9274,86 @@ edges:
   to_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0602
   predicate: monitors
   claim_id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04a:0036
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0175
+  from_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0704
+  to_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0706
+  predicate: supplies_fluid_to
+  claim_id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0002
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0176
+  from_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0711
+  to_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0704
+  predicate: is_pressurized_by
+  claim_id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0003
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0177
+  from_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0711
+  to_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0705
+  predicate: is_pressurized_by
+  claim_id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0004
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0178
+  from_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0710
+  to_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0704
+  predicate: blocks
+  claim_id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0005
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0179
+  from_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0703
+  to_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0706
+  predicate: controls
+  claim_id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0008
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0180
+  from_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0703
+  to_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0712
+  predicate: returns_fluid_to
+  claim_id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0010
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0181
+  from_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0707
+  to_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0713
+  predicate: is_controlled_by
+  claim_id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0013
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0182
+  from_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0708
+  to_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0713
+  predicate: is_controlled_by
+  claim_id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0014
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0183
+  from_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0707
+  to_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0713
+  predicate: is_controlled_by
+  claim_id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0015
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0184
+  from_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0710
+  to_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0711
+  predicate: supplies_pressure_to
+  claim_id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0016
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0185
+  from_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0708
+  to_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0713
+  predicate: is_controlled_by
+  claim_id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0017
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0186
+  from_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0713
+  to_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0707
+  predicate: controls
+  claim_id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0019
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0187
+  from_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0713
+  to_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0710
+  predicate: controls
+  claim_id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0021
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0188
+  from_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0704
+  to_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0715
+  predicate: activates
+  claim_id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0022
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0189
+  from_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0704
+  to_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0716
+  predicate: activates
+  claim_id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0023
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0190
+  from_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0723
+  to_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0728
+  predicate: supplies_power_to
+  claim_id: claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04b:0033
 evidence:
 - id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p38:e1
   source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
@@ -9375,6 +10505,376 @@ evidence:
   source_kind: BOOK_BODY_DIRECT
   observation_summary: 常规制动时制动踏板左移，经剪刀形传动杆使控制阀左移，进液孔开启、回液孔关闭（图2-31在page:74超范围）
   reader_model: glm-flash-free
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p74:e1
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 74
+  printed_page_label: '64'
+  section_id: c04b
+  asset_id: c04b-74-1
+  locator: MD page:74（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图2-31 常规制动状态的图题与 OCR 可见标注词（油箱压力、动态压力、静态压力、分配阀、左前轮、右前轮、后轮），图形本体未目检
+  reader_model: kimi-for-coding
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p74:e2
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 74
+  printed_page_label: '64'
+  section_id: c04b
+  asset_id: c04b-74-1
+  locator: MD page:74（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 常规制动时蓄压器高压制动液经控制阀进液孔进入总泵助力室（活塞后方）
+  reader_model: kimi-for-coding
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p74:e3
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 74
+  printed_page_label: '64'
+  section_id: c04b
+  asset_id: c04b-74-1
+  locator: MD page:74（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 常规制动时后轮分泵由蓄压器高压液经后轮通道输入电磁阀与压力分配阀供压制动
+  reader_model: kimi-for-coding
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p74:e4
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 74
+  printed_page_label: '64'
+  section_id: c04b
+  asset_id: c04b-74-1
+  locator: MD page:74（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 蓄压器高压液推动总泵主（助力）活塞左移，总泵活塞随之左移建压，经两条管路与两个常开输入电磁阀对左右前轮制动
+  reader_model: kimi-for-coding
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p74:e5
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 74
+  printed_page_label: '64'
+  section_id: c04b
+  asset_id: c04b-74-1
+  locator: MD page:74（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 常规制动时主电磁阀关闭，阻止蓄压器制动液进入左右前轮分泵
+  reader_model: kimi-for-coding
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p74:e6
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 74
+  printed_page_label: '64'
+  section_id: c04b
+  asset_id: c04b-74-1
+  locator: MD page:74（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 结论：常规制动时后轮靠蓄压器液压、前轮靠总泵活塞受蓄压器推动形成的液压施行制动
+  reader_model: kimi-for-coding
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p75:e1
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 75
+  printed_page_label: '65'
+  section_id: c04b
+  asset_id: c04b-75-1
+  locator: MD page:75（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 常规制动时三个控制通道中的输出电磁阀均处于关闭状态
+  reader_model: kimi-for-coding
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p75:e2
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 75
+  printed_page_label: '65'
+  section_id: c04b
+  asset_id: c04b-75-1
+  locator: MD page:75（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 踏板踩住不动时控制阀在弹簧与液压作用下稍右移、进液孔关闭而回液孔保持关闭，助力室液压与各轮制动压力保持稳定（对应图2-32）
+  reader_model: kimi-for-coding
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p75:e3
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 75
+  printed_page_label: '65'
+  section_id: c04b
+  asset_id: c04b-75-1
+  locator: MD page:75（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图2-32 制动踏板踩下不动的图题与 OCR 可见标注（进液孔关闭、回液孔仍关闭），图形本体未目检
+  reader_model: kimi-for-coding
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p75:e4
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 75
+  printed_page_label: '65'
+  section_id: c04b
+  asset_id: c04b-75-1
+  locator: MD page:75（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 放松踏板时剪刀杆使控制阀右移，进液孔关回液孔开，助力室油液经回液孔流回储液箱；总泵控制前轮的活塞在弹簧作用下右移，三通道压力下降、四轮制动解除（对应图2-33）
+  reader_model: kimi-for-coding
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p75:e5
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 75
+  printed_page_label: '65'
+  section_id: c04b
+  asset_id: c04b-75-1
+  locator: MD page:75（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: ECU 对整个系统（含自身）持续监测，以控制制动车轮不发生抱死
+  reader_model: kimi-for-coding
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p76:e1
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 76
+  printed_page_label: '66'
+  section_id: c04b
+  asset_id: c04b-76-1
+  locator: MD page:76（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图2-33 制动踏板放松时的图题与 OCR 可见标注（回液孔开启、进液孔关闭），图形本体未目检
+  reader_model: kimi-for-coding
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p76:e2
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 76
+  printed_page_label: '66'
+  section_id: c04b
+  asset_id: c04b-76-1
+  locator: MD page:76（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: ABS 工作时 ECU 据轮速信号判断抱死，及时关闭开始抱死车轮通道的常开输入电磁阀使制动压力保持不变
+  reader_model: kimi-for-coding
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p76:e3
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 76
+  printed_page_label: '66'
+  section_id: c04b
+  asset_id: c04b-76-1
+  locator: MD page:76（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 若车轮继续抱死，ECU 开启常闭输出电磁阀，使分泵制动液流回储液箱、压力降低，解除抱死
+  reader_model: kimi-for-coding
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p76:e4
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 76
+  printed_page_label: '66'
+  section_id: c04b
+  asset_id: c04b-76-1
+  locator: MD page:76（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 左前轮趋于抱死示例：ECU 给左前通道输入电磁阀线圈供电使其关闭以保压
+  reader_model: kimi-for-coding
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p76:e5
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 76
+  printed_page_label: '66'
+  section_id: c04b
+  asset_id: c04b-76-1
+  locator: MD page:76（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 同一示例中主电磁阀通电吸柱塞右移，助力液压球阀开、回液阀关，蓄压器液压经总泵、主电磁阀与右前轮输入电磁阀进入右前轮分泵，前后分泵压力均由蓄压器供给（对应图2-34）
+  reader_model: kimi-for-coding
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p76:e6
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 76
+  printed_page_label: '66'
+  section_id: c04b
+  asset_id: c04b-76-1
+  locator: MD page:76（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 左前轮仍有抱死趋向时其输出电磁阀在 ECU 控制下开启，分泵油液经输出阀回储液箱、压力下降以避免抱死
+  reader_model: kimi-for-coding
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p77:e1
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 77
+  printed_page_label: '67'
+  section_id: c04b
+  asset_id: c04b-77-1
+  locator: MD page:77（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图2-34 ABS系统工作示意图的图题与 OCR 可见标注词（油箱压力、动态压力、左前轮、右前轮、后轮），图形本体未目检
+  reader_model: kimi-for-coding
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p77:e2
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 77
+  printed_page_label: '67'
+  section_id: c04b
+  asset_id: c04b-77-1
+  locator: MD page:77（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 泄压后车速回升，ECU 判定左前轮无抱死即令输出电磁阀关闭、输入电磁阀开启，蓄压器液压再入左前分泵使压力回升
+  reader_model: kimi-for-coding
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p77:e3
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 77
+  printed_page_label: '67'
+  section_id: c04b
+  asset_id: c04b-77-1
+  locator: MD page:77（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 上述过程反复两三次、工作频率每秒4～12次，使车轮制动保持最佳状态以获得最好制动效果
+  reader_model: kimi-for-coding
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p77:e4
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 77
+  printed_page_label: '67'
+  section_id: c04b
+  asset_id: c04b-77-1
+  locator: MD page:77（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 车轮减速后若抱死状态完全消失，ECU 令主电磁阀关闭，系统转回常规制动状态
+  reader_model: kimi-for-coding
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p77:e5
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 77
+  printed_page_label: '67'
+  section_id: c04b
+  asset_id: c04b-77-1
+  locator: MD page:77（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 蓄压器压力降至安全极限以下时红色制动警告灯与黄色ABS警告灯点亮
+  reader_model: kimi-for-coding
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p77:e6
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 77
+  printed_page_label: '67'
+  section_id: c04b
+  asset_id: c04b-77-1
+  locator: MD page:77（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 蓄压器压力降低导致助力作用下降，驾驶员须用更大踏板力才能对前后轮有效制动
+  reader_model: kimi-for-coding
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p78:e1
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 78
+  printed_page_label: '68'
+  section_id: c04b
+  asset_id: c04b-78-1
+  locator: MD page:78（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 第三章引言：不同车型或生产年代的 ABS 组成与故障检查方法不同，但最基本检查程序相同，本章介绍普遍采用的几种检测方法
+  reader_model: kimi-for-coding
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p78:e2
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 78
+  printed_page_label: '68'
+  section_id: c04b
+  asset_id: c04b-78-1
+  locator: MD page:78（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 使用注意(1)：ABS警告灯持续点亮而施行制动时系统已转常规制动，驾驶员应控制制动强度以防车轮过早抱死、制动距离延长或侧滑
+  reader_model: kimi-for-coding
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p78:e3
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 78
+  printed_page_label: '68'
+  section_id: c04b
+  asset_id: c04b-78-1
+  locator: MD page:78（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 使用注意(2)：防止碰撞 ECU，否则其在外力振动下会损坏
+  reader_model: kimi-for-coding
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p78:e4
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 78
+  printed_page_label: '68'
+  section_id: c04b
+  asset_id: c04b-78-1
+  locator: MD page:78（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 使用注意(3)：拆装系统导线插头或电器元件前应先断开点火开关，防止带电操作损坏 ECU 等电子元件
+  reader_model: kimi-for-coding
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p78:e5
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 78
+  printed_page_label: '68'
+  section_id: c04b
+  asset_id: c04b-78-1
+  locator: MD page:78（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 使用注意(4)：制动时踏板脉动性抖动（ABS踏板反应）并伴压力调节器响声，属系统正常工作现象
+  reader_model: kimi-for-coding
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p78:e6
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 78
+  printed_page_label: '68'
+  section_id: c04b
+  asset_id: c04b-78-1
+  locator: MD page:78（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 使用注意(5)：用外电源给蓄电池充电时先断开蓄电池正（负）极柱上的电缆线再充电，以免损坏电子控制器
+  reader_model: kimi-for-coding
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p79:e1
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 79
+  printed_page_label: '69'
+  section_id: c04b
+  asset_id: c04b-79-1
+  locator: MD page:79（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 使用注意(6)：ECU 对高温与静电敏感，烤漆作业时应拆下 ECU，电焊前应拔下其插接器并戴防静电器（或用导线一端拴车体、一端缠手腕）
+  reader_model: kimi-for-coding
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p79:e2
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 79
+  printed_page_label: '69'
+  section_id: c04b
+  asset_id: c04b-79-1
+  locator: MD page:79（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 使用注意(7)：保持 ECU 及线束插接器清洁干燥，防止油污、水液、尘埃致插头座锈蚀接触不良而使系统不能正常工作
+  reader_model: kimi-for-coding
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p79:e3
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 79
+  printed_page_label: '69'
+  section_id: c04b
+  asset_id: c04b-79-1
+  locator: MD page:79（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 使用注意(8)：蓄电池应保持充足电，亏电（电压过低）会使 ABS 系统不能工作
+  reader_model: kimi-for-coding
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p79:e4
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 79
+  printed_page_label: '69'
+  section_id: c04b
+  asset_id: c04b-79-1
+  locator: MD page:79（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 使用注意(9)：保持轮速传感器头与齿圈清洁、防铁磁性异物沾附，否则影响信号精度使系统工作不正常甚至不能工作
+  reader_model: kimi-for-coding
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p79:e5
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 79
+  printed_page_label: '69'
+  section_id: c04b
+  asset_id: c04b-79-1
+  locator: MD page:79（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 使用注意(10)：应选厂家推荐轮胎以保证外径、附着性能、转动惯量与原车一致，不得混用不同规格轮胎
+  reader_model: kimi-for-coding
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p79:e6
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 79
+  printed_page_label: '69'
+  section_id: c04b
+  asset_id: c04b-79-1
+  locator: MD page:79（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 使用注意(11)：应正确选用制动液，详见本章第三节
+  reader_model: kimi-for-coding
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p79:e7
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 79
+  printed_page_label: '69'
+  section_id: c04b
+  asset_id: c04b-79-1
+  locator: MD page:79（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 维护注意(1)：ABS 可靠性较好、ECU 故障率低且不允许拆卸维修；警告灯亮时先查各导线插接器是否插牢、接触良好，不可盲目乱拆
+  reader_model: kimi-for-coding
+- id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p79:e8
+  source_book_id: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96
+  pdf_page_index: 79
+  printed_page_label: '69'
+  section_id: c04b
+  asset_id: c04b-79-1
+  locator: MD page:79（OCR 文字层；reader 无图像输入）
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 维护注意(2)开头：维护 ABS 时须对全车制动装置全面考虑，不能只考虑 ECU 与轮速传感器（本页截断，续至 pdf 80）
+  reader_model: kimi-for-coding
 sections:
 - id: c02s1s2a
   label: 第二章 第一节 车轮速度传感器 + 第二节 制动压力调节器功用与类型
@@ -9406,21 +10906,27 @@ sections:
   start_pdf_page: 68
   end_pdf_page: 73
   section_status: EXTRACTED
+- id: c04b
+  label: 第五节收尾：常规制动蓄压器供压路线（后轮直接供压/前轮推总泵活塞）、踏板保持与放松的控制阀动作（图2-32/2-33）+ ABS 工作过程（关常开输入阀保压、开常闭输出阀泄压、左前轮抱死闭环、每秒 4～12 次、蓄压器低压警告灯）+ 第三章开头：使用注意 (1)-(11) 与维护注意 (1)-(2) 开头（图2-31/2-34）
+  start_pdf_page: 74
+  end_pdf_page: 79
+  section_status: EXTRACTED
 coverage_summary:
   pages_total: 290
-  pages_processed: 37
-  pages_blocked: 253
-  assets_total: 71
-  assets_processed: 51
-  sections_total: 6
-  sections_closed: 6
+  pages_processed: 43
+  pages_blocked: 247
+  assets_total: 77
+  assets_processed: 53
+  sections_total: 7
+  sections_closed: 7
 review_status: GENERATED_REVIEW_PENDING
 page_ledger_ref: page-ledger.yaml
 generation_receipt:
   writer: zcode-main-session:book-integrator
   extractors:
   - glm-flash-free
-  generated_utc: '2026-11-30T12:30:17+00:00'
+  - kimi-for-coding
+  generated_utc: '2026-12-03T20:01:31+00:00'
   source_pdf_sha256: ed17c5309131660bdaa2d8423004fcd003259bd7fb417c6e050a9e675da9cc24
   chapters:
   - c02s1s2a
@@ -9429,5 +10935,6 @@ generation_receipt:
   - c03b
   - c03c
   - c04a
+  - c04b
   observations: local-private (not committed); evidence observation_summary in graph
   rights_note: local processing only; no external API upload performed

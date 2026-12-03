@@ -1,7 +1,7 @@
 book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
 schema_version: 1.0.0
 ontology_version: automotive-books-kg-ontology-1.0
-graph_revision: 12
+graph_revision: 15
 source:
   drive_file_id: 15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
   title: 汽车简单维修百问百答（第2版）
@@ -2487,6 +2487,118 @@ entities:
 - id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1209
   label: 减速器主从动锥齿轮啮合印痕的调整
   kind: Method
+  applicability: ''
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1301
+  label: 第二篇问 20：减速器主从动齿轮啮合印痕调整（续）
+  kind: Question
+  applicability: ''
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1302
+  label: 第二篇问 21：如何检查驱动桥主动轴的轴向间隙
+  kind: Question
+  applicability: ''
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1303
+  label: 驱动桥主动轴轴向间隙的检查
+  kind: Method
+  applicability: ''
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1304
+  label: 第二篇问 22：如何检查驱动桥半轴轴向间隙并测量传动轴
+  kind: Question
+  applicability: ''
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1305
+  label: 半轴轴向间隙的检测
+  kind: Method
+  applicability: ''
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1306
+  label: 传动轴测量
+  kind: Method
+  applicability: ''
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1307
+  label: 第二篇问 23：如何检查与调整车轮定位
+  kind: Question
+  applicability: ''
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1308
+  label: 四轮定位测量前的检查准备
+  kind: Method
+  applicability: ''
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1309
+  label: 车轮定位的检查与调整（四轮定位仪）
+  kind: Method
+  applicability: 以桑塔纳2000GSI 为例
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1310
+  label: 第二篇问 24：如何检查与调整前轮前束
+  kind: Question
+  applicability: ''
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1311
+  label: 前轮前束的检查
+  kind: Method
+  applicability: ''
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1312
+  label: 长安、哈飞微型车前束的调整
+  kind: Method
+  applicability: 长安、哈飞微型车
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1401
+  label: 第二篇问 25：如何对空调系统抽真空及加注制冷剂
+  kind: Question
+  applicability: ''
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1402
+  label: 空调系统抽真空操作
+  kind: Method
+  applicability: ''
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1403
+  label: 空调系统常用检漏方法
+  kind: Method
+  applicability: ''
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1404
+  label: 真空法加入冷却机油
+  kind: Method
+  applicability: ''
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1405
+  label: 高压端充注法（液态制冷剂）
+  kind: Method
+  applicability: ''
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1406
+  label: 低压端充注法（气态制冷剂）
+  kind: Method
+  applicability: ''
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1501
+  label: 第三篇问 1：曲柄连杆机构常见故障诊断及排除
+  kind: Question
+  applicability: ''
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1502
+  label: 活塞敲缸响
+  kind: Fault
+  applicability: ''
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1503
+  label: 活塞销响
+  kind: Fault
+  applicability: ''
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1504
+  label: 连杆瓦响（小瓦响）
+  kind: Fault
+  applicability: ''
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1505
+  label: 主轴瓦响（大瓦响）
+  kind: Fault
+  applicability: ''
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1506
+  label: 第三篇问 2：配气机构常见故障诊断及排除
+  kind: Question
+  applicability: ''
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1507
+  label: 气门烧蚀
+  kind: Fault
+  applicability: ''
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1508
+  label: 气门脚响
+  kind: Fault
+  applicability: ''
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1509
+  label: 气门弹簧折断
+  kind: Fault
+  applicability: ''
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1510
+  label: 第三篇问 3：轴瓦分隔区域附近磨损及纠正
+  kind: Question
   applicability: ''
 claims:
 - id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c01q0509:0001
@@ -18117,6 +18229,1520 @@ claims:
   - '适用对象: '
   counterexamples: ''
   unknowns: 印痕调整的具体对应关系在 pdf 85 末截断，续于 pdf 86
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0001
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1301
+  predicate: has_step
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1301
+  value: null
+  statement: 印痕调整收尾：通过增减差速器轴承调整垫片（左右移动从动锥齿轮）并稍微增减主动轴调整垫片（前后移动主动锥齿轮），让齿轮印痕落在齿面中间部位，同时保持啮合间隙符合要求（承 pdf 85 的图 2-58）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p86:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 该步主句承自 pdf 85 末「按照图2-58 所示，通过左右移动差速器轴承两边调整」
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0002
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1302
+  predicate: has_answer
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1303
+  value: null
+  statement: 问 21 的检查方法（图 2-59）：拆下传动轴与主动轴的连接，装好百分表和表架，让百分表指针垂直指向凸缘锁紧螺母。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p86:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0003
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1303
+  predicate: has_step
+  object_id: null
+  value: 轴向推拉凸缘，百分表的读数就是主动轴的轴向间隙。
+  statement: 轴向推拉凸缘，百分表的读数就是主动轴的轴向间隙。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p86:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0004
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1303
+  predicate: has_limit
+  object_id: null
+  value: ≤0.05mm
+  statement: 主动轴轴向间隙一般要求不大于 0.05mm，超过时应重新调整主动轴的轴承预紧度。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p86:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0005
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1303
+  predicate: has_note
+  object_id: null
+  value: 注意：拆卸前应在传动轴与主动轴的连接处做好标记（图 2-59 图题）。
+  statement: 注意：拆卸前应在传动轴与主动轴的连接处做好标记（图 2-59 图题）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p86:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0006
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1304
+  predicate: has_answer
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1305
+  value: null
+  statement: 问 22 第一部分是半轴间隙检测：某些微型汽车和轿车在维护检修时要检查半轴的轴向间隙。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p86:e3
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p87:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0007
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1305
+  predicate: has_step
+  object_id: null
+  value: 按图 2-60 安装磁性表座百分表，让指针垂直指向半轴凸缘，然后轴向推拉半轴凸缘，百分表读数即为半轴轴向间隙。
+  statement: 按图 2-60 安装磁性表座百分表，让指针垂直指向半轴凸缘，然后轴向推拉半轴凸缘，百分表读数即为半轴轴向间隙。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p86:e3
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p87:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0008
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1305
+  predicate: has_limit
+  object_id: null
+  value: ≤0.8mm
+  statement: 半轴轴向间隙一般要求不大于 0.8mm，超过时应检修半轴组件。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p87:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0009
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1304
+  predicate: has_answer
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1306
+  value: null
+  statement: 问 22 第二部分是传动轴测量，书中给出转动传动轴测量法。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p87:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0010
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1306
+  predicate: has_step
+  object_id: null
+  value: 第 1 步：用手把传动轴向下转到极限位置（保持后轮不动），在减速器主动轴凸缘和减速器壳上做「-」标记（图 2-61）。
+  statement: 第 1 步：用手把传动轴向下转到极限位置（保持后轮不动），在减速器主动轴凸缘和减速器壳上做「-」标记（图 2-61）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p87:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0011
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1306
+  predicate: has_limit
+  object_id: null
+  value: 三菱微型汽车 5mm
+  statement: 第 2 步：随后把传动轴向上转到极限位置，两标记间的距离即反映驱动桥总间隙的大小；对三菱微型汽车此距离要求为 5mm，达不到就应检修驱动桥（图 2-62）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p88:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 三菱微型汽车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0012
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1307
+  predicate: has_answer
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1308
+  value: null
+  statement: 问 23 第 1 部分是测量四轮定位参数前的检查准备，共 5 项。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p88:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0013
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1308
+  predicate: has_step
+  object_id: null
+  value: ①确认车轮处于直线行驶位置，且为空载状态或特殊车型要求的加载状态。
+  statement: ①确认车轮处于直线行驶位置，且为空载状态或特殊车型要求的加载状态。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p88:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0014
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1308
+  predicate: has_step
+  object_id: null
+  value: ②检查轮辋及轮胎有无偏摆、胎面磨损情况和胎压是否正常。
+  statement: ②检查轮辋及轮胎有无偏摆、胎面磨损情况和胎压是否正常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p88:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0015
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1308
+  predicate: has_step
+  object_id: null
+  value: ③车轮悬空，检查悬架转向系有无松动、间隙或变形，以及车轮轴承是否松动。
+  statement: ③车轮悬空，检查悬架转向系有无松动、间隙或变形，以及车轮轴承是否松动。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p88:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0016
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1308
+  predicate: has_step
+  object_id: null
+  value: ④检查前悬架弹簧有无过大间隙和损坏。
+  statement: ④检查前悬架弹簧有无过大间隙和损坏。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p88:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0017
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1308
+  predicate: has_step
+  object_id: null
+  value: ⑤摇动车轮，检查减振器功能是否正常、有无漏油损坏。
+  statement: ⑤摇动车轮，检查减振器功能是否正常、有无漏油损坏。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p88:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0018
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1307
+  predicate: has_answer
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1309
+  value: null
+  statement: 问 23 第 2 部分用蓝牙无障碍无线通信四轮定位仪系统（图 2-63）检查调整，书中以桑塔纳2000GSI 型轿车为例给出 13 步。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p88:e3
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p89:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 示例车型：桑塔纳2000GSI'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0019
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1309
+  predicate: has_step
+  object_id: null
+  value: 步骤 1)-2)：进入仪器界面选定车型（如桑塔纳2000 按「确定」）；进入四轮定位参数界面按「测定」键，进入车况检查界面再按「进入」键。
+  statement: 步骤 1)-2)：进入仪器界面选定车型（如桑塔纳2000 按「确定」）；进入四轮定位参数界面按「测定」键，进入车况检查界面再按「进入」键。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p89:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0020
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1309
+  predicate: has_step
+  object_id: null
+  value: 顺 90°→逆 180°→顺 90°，四轮各一次
+  statement: 步骤 3)-5) 偏心补偿（图 2-64）：将车轮和夹具顺时针转 90°、逆时针转 180°、再顺时针转 90°，按「进下」键进入下一步；4 个车轮分别重复一次上述步骤完成偏心补偿。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p89:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0021
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1309
+  predicate: has_step
+  object_id: null
+  value: 步骤 6)-7) 系统自动测量：拉紧驻车制动器、固定脚制动器、把车轮慢慢放下、上下晃动车辆后按「M」键确定；完毕按「进下」键进入下一步。
+  statement: 步骤 6)-7) 系统自动测量：拉紧驻车制动器、固定脚制动器、把车轮慢慢放下、上下晃动车辆后按「M」键确定；完毕按「进下」键进入下一步。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p89:e3
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p90:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0022
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1309
+  predicate: has_step
+  object_id: null
+  value: 步骤 8)-9)：显示「四个轮调水平界面」，4 个框全绿表示 4 个车轮已调成水平状态；按「进下」键显示摆正前轮界面，窗口全绿表示已调整好。
+  statement: 步骤 8)-9)：显示「四个轮调水平界面」，4 个框全绿表示 4 个车轮已调成水平状态；按「进下」键显示摆正前轮界面，窗口全绿表示已调整好。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p90:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0023
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1309
+  predicate: has_step
+  object_id: null
+  value: 左转 10°、右转 10°
+  statement: 步骤 10)：按「进下」键，将左前轮在原平衡点位置向左转 10°，再向右转 10°（图 2-65）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p90:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0024
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1309
+  predicate: has_step
+  object_id: null
+  value: 步骤 11)-13)：按「进下」键进入四轮定位测量结果界面，把测出的参数与标准数据比较确定偏差，再按偏差调整四轮定位，直到符合标准为止。
+  statement: 步骤 11)-13)：按「进下」键进入四轮定位测量结果界面，把测出的参数与标准数据比较确定偏差，再按偏差调整四轮定位，直到符合标准为止。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p90:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0025
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1310
+  predicate: has_answer
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1311
+  value: null
+  statement: 问 24 第 1 部分是前束检查：可用前束机械轮距测试器测试（图 2-66）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p90:e3
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p91:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0026
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1311
+  predicate: has_step
+  object_id: null
+  value: 把前束测量仪指针高度对准前轮中心高度，在左右两轮上做标记，量两点的距离（图 2-67 中尺寸 B）；然后慢慢向前推动汽车，直到车轮转过 180° 为止，再量两点距离，此时为 A。
+  statement: 把前束测量仪指针高度对准前轮中心高度，在左右两轮上做标记，量两点的距离（图 2-67 中尺寸 B）；然后慢慢向前推动汽车，直到车轮转过 180° 为止，再量两点距离，此时为 A。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p90:e3
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p91:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0027
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1311
+  predicate: has_limit
+  object_id: null
+  value: 0～12mm
+  statement: A-B 的差值就是前束值，前束值在 0～12mm 范围内，各车型数值可能不一样。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p91:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0028
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1311
+  predicate: has_step
+  object_id: null
+  value: 测量位置除图中所示外，平常还可以量两轮胎中心平面处的前后差值（用米尺），或者改选两车轮钢圈内侧面处的前后差值。
+  statement: 测量位置除图中所示外，平常还可以量两轮胎中心平面处的前后差值（用米尺），或者改选两车轮钢圈内侧面处的前后差值。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p91:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0029
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1310
+  predicate: has_answer
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1312
+  value: null
+  statement: 问 24 第 2 部分以长安、哈飞微型车为例：通过改变转向横拉杆长度调整前束（图 2-68）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p91:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安、哈飞微型车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0030
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1312
+  predicate: has_step
+  object_id: null
+  value: ①先拧松右转向和左转向横拉杆端部的紧固螺母。
+  statement: ①先拧松右转向和左转向横拉杆端部的紧固螺母。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p91:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安、哈飞微型车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0031
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1312
+  predicate: has_step
+  object_id: null
+  value: ②按前束设定技术要求，用相同的力矩左右转动横拉杆；调整中左右横拉杆长度应相等（图 2-68 中的 A）。
+  statement: ②按前束设定技术要求，用相同的力矩左右转动横拉杆；调整中左右横拉杆长度应相等（图 2-68 中的 A）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p91:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安、哈飞微型车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0032
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1312
+  predicate: has_note
+  object_id: null
+  value: 锁紧螺母 45N·m
+  statement: 说明：转动转向横拉杆之前，要在转向横拉杆与齿条防尘罩之间施加润滑脂以免防尘罩扭曲；调整后按规定的力矩拧紧锁紧螺母，拧紧力矩为 45N·m。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p91:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安、哈飞微型车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q25up:0001
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1401
+  predicate: has_answer
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1402
+  value: null
+  statement: 问 25 第（1）部分是抽真空：目的在于排出制冷系统内的空气和水分，是空调维修中极为重要的程序；维修或更换元件后空气（含一定水蒸气）会进入系统。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p92:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q25up:0002
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1402
+  predicate: has_principle
+  object_id: null
+  value: 抽真空并不能把水分直接抽出系统，而是抽真空后水的沸点降低，水汽化成蒸汽被抽出；因此抽真空时间越长，系统内残余水分越少（图 2-69）。
+  statement: 抽真空并不能把水分直接抽出系统，而是抽真空后水的沸点降低，水汽化成蒸汽被抽出；因此抽真空时间越长，系统内残余水分越少（图 2-69）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p92:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q25up:0003
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1402
+  predicate: has_limit
+  object_id: null
+  value: '>18L/min'
+  statement: 真空泵流量必须大于 18L/min。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p92:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q25up:0004
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1402
+  predicate: has_step
+  object_id: null
+  value: 步骤 1)：先把歧管压力表高压软管接到空调系统高压维修阀，再把低压软管接到低压维修阀，中间管接到抽真空机上。
+  statement: 步骤 1)：先把歧管压力表高压软管接到空调系统高压维修阀，再把低压软管接到低压维修阀，中间管接到抽真空机上。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p93:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q25up:0005
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1402
+  predicate: has_step
+  object_id: null
+  value: -100～-80kPa
+  statement: 步骤 2)：打开歧管压力表高压手动维修阀与低压手动维修阀，起动真空泵，观察低压表上的真空表部分，直到把压力抽至 -100～-80kPa。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p93:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q25up:0006
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1402
+  predicate: has_step
+  object_id: null
+  value: 连续抽 15～30min
+  statement: 步骤 3)：关闭手动高低压阀和真空泵电源开关，观察真空表压力是否回升——回升表示系统泄漏，应检漏修补；指针不动则再开真空泵连续抽 15～30min，使指针稳定。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p93:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q25up:0007
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1402
+  predicate: has_step
+  object_id: null
+  value: 步骤 4)：抽真空完毕先关歧管压力表高低压手动维修阀，再关抽真空机。注意：系统检修完后只有抽完真空才能加注制冷剂；抽真空过程中若压力表一直不动或指针一直降不到真空度，说明系统泄漏，应检修。
+  statement: 步骤 4)：抽真空完毕先关歧管压力表高低压手动维修阀，再关抽真空机。注意：系统检修完后只有抽完真空才能加注制冷剂；抽真空过程中若压力表一直不动或指针一直降不到真空度，说明系统泄漏，应检修。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p93:e1
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p93:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q25up:0008
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1402
+  predicate: shown_in_figure
+  object_id: null
+  value: 图 2-69 为空调系统抽真空（a 抽真空、b 真空泵）。
+  statement: 图 2-69 为空调系统抽真空（a 抽真空、b 真空泵）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p93:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q25up:0009
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1402
+  predicate: has_part
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1403
+  value: null
+  statement: 空调系统常用检漏方法有三种：外观检漏、压力检漏和真空检漏。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p94:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q25up:0010
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1403
+  predicate: has_step
+  object_id: null
+  value: ①目视或用手直接触摸检查制冷系统各接头有无油泄漏；较小泄漏用检漏仪或肥皂液检查（图 2-70）。②压力检漏包括充氮气压力检漏和充制冷剂检漏。
+  statement: ①目视或用手直接触摸检查制冷系统各接头有无油泄漏；较小泄漏用检漏仪或肥皂液检查（图 2-70）。②压力检漏包括充氮气压力检漏和充制冷剂检漏。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p94:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q25up:0011
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1401
+  predicate: has_answer
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1404
+  value: null
+  statement: 问 25 第（2）部分是真空法加入冷冻润滑油。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p94:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q25up:0012
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1404
+  predicate: has_step
+  object_id: null
+  value: 1) 先按抽真空的方法对制冷系统抽真空；2) 选一个有刻度的量筒，盛入比需要补充量更多的冷冻润滑油。
+  statement: 1) 先按抽真空的方法对制冷系统抽真空；2) 选一个有刻度的量筒，盛入比需要补充量更多的冷冻润滑油。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p94:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q25up:0013
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1404
+  predicate: has_step
+  object_id: null
+  value: 加入量约 20～25mL
+  statement: 3)-4)：把歧管压力表上端的高压软管接到真空泵吸气口（图 2-71）；将维修软管（黄色管）插入盛油的量筒（加入量约 20～25mL），起动真空泵、打开手动低压阀，润滑油经低压软管从压缩机低压侧进入；油量达到规定值时停泵并关闭手动低压阀。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p94:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q25up:0014
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1404
+  predicate: has_note
+  object_id: null
+  value: 5) 真空法加注冷冻机油后再抽真空、加注制冷剂。注意：新压缩机内已有机油，不需再加；冷冻机油正常颜色为淡黄色，若呈黑色、棕色等深颜色即为变质。
+  statement: 5) 真空法加注冷冻机油后再抽真空、加注制冷剂。注意：新压缩机内已有机油，不需再加；冷冻机油正常颜色为淡黄色，若呈黑色、棕色等深颜色即为变质。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p95:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q25up:0015
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1404
+  predicate: has_reference
+  object_id: null
+  value: 冷凝器 40～50 / 蒸发器 40～50 / 储液干燥瓶 10～20 / 制冷剂管路 10～20 / 压缩机 80
+  statement: 表 2-2 更换制冷系统元件时冷冻机油的补充量（mL）：冷凝器 40～50；蒸发器 40～50；储液干燥瓶 10～20；制冷剂管路 10～20；压缩机 80。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p95:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: 表2-2 在 MD 文字层中为紧凑双列，零件-数值按行序对应；建议图像复核
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q25up:0016
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1401
+  predicate: has_answer
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1405
+  value: null
+  statement: 问 25 第（3）部分是制冷剂充注，因制冷剂分液态与气态，充注方法有两种。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p95:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q25up:0017
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1405
+  predicate: has_definition
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1405
+  value: null
+  statement: 高压端充注法（液态制冷剂充注）特点：安全、快捷，适用于第一次充注（经检漏抽真空后的系统充注）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p95:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q25up:0018
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1405
+  predicate: has_step
+  object_id: null
+  value: 操作步骤：①系统抽真空后关闭歧管压力表高低压手动阀；②中间软管上端接制冷剂罐注入阀接头（图 2-71），打开罐开启阀后拧松中间软管上端螺母，让气体溢出几秒赶走空气再拧紧；③打开高压侧手动阀至全开，把制冷剂罐倒立以便从高压侧充注液态制冷剂；④注入规定量后关闭罐注入阀和手动高压阀，卸下仪表。
+  statement: 操作步骤：①系统抽真空后关闭歧管压力表高低压手动阀；②中间软管上端接制冷剂罐注入阀接头（图 2-71），打开罐开启阀后拧松中间软管上端螺母，让气体溢出几秒赶走空气再拧紧；③打开高压侧手动阀至全开，把制冷剂罐倒立以便从高压侧充注液态制冷剂；④注入规定量后关闭罐注入阀和手动高压阀，卸下仪表。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p95:e1
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p96:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q25up:0019
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1405
+  predicate: has_rule
+  object_id: null
+  value: 特别要当心：走高压侧充注制冷剂时发动机必须处于不起动状态（压缩机停转），并且绝不能拧开歧管压力表的手动低压阀，以免出现液压冲击；另外充注期间不得起动压缩机、制冷剂罐要保持倒立，严禁在充注时打开低压开关。
+  statement: 特别要当心：走高压侧充注制冷剂时发动机必须处于不起动状态（压缩机停转），并且绝不能拧开歧管压力表的手动低压阀，以免出现液压冲击；另外充注期间不得起动压缩机、制冷剂罐要保持倒立，严禁在充注时打开低压开关。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p96:e1
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p96:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q25up:0020
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1401
+  predicate: has_answer
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1406
+  value: null
+  statement: 问 25 第（4）部分是低压端充注法（气态制冷剂充注）：经歧管压力表手动低压阀向低压侧充注，速度慢，通常在补充制冷剂时使用。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p96:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q25up:0021
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1406
+  predicate: has_step
+  object_id: null
+  value: ①按图 2-72 把歧管压力表同压缩机、制冷剂罐连接妥当。②开启制冷剂罐，拧松中间注入软管在压力表上端的螺母，听到制冷剂蒸气流动的声音后重新拧紧——这样做是为了把注入软管里的空气排出去。
+  statement: ①按图 2-72 把歧管压力表同压缩机、制冷剂罐连接妥当。②开启制冷剂罐，拧松中间注入软管在压力表上端的螺母，听到制冷剂蒸气流动的声音后重新拧紧——这样做是为了把注入软管里的空气排出去。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p96:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q25up:0022
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1406
+  predicate: has_step
+  object_id: null
+  value: 0.4MPa
+  statement: ③打开手动低压阀让制冷剂进入系统，当系统压力达到 0.4MPa 时关闭手动低压阀。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p96:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q25up:0023
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1406
+  predicate: has_step
+  object_id: null
+  value: ④起动发动机、接通空调开关，风机开关和温控开关都调至最大；⑤再打开歧管压力计手动阀继续充注，直至充注量达到规定值。
+  statement: ④起动发动机、接通空调开关，风机开关和温控开关都调至最大；⑤再打开歧管压力计手动阀继续充注，直至充注量达到规定值。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p96:e2
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p97:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q25up:0024
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1406
+  predicate: has_limit
+  object_id: null
+  value: 2000r/min；30～35℃ 时低压 0.147～0.192MPa、高压 1.37～1.67MPa
+  statement: ⑥按标准量充注完成后，通过视液玻璃窗检查，确认系统里没有气泡、也没有加多的制冷剂；然后把发动机转速调到 2000r/min、冷风机风量开到最高档。环境气温若在 30～35℃ 这个区间，系统的低压侧压力应落在 0.147～0.192MPa 范围内，高压侧压力则应处于 1.37～1.67MPa 之间。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p96:e2
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p97:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q25up:0025
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1406
+  predicate: has_step
+  object_id: null
+  value: ⑦充注完毕：关闭歧管压力表手动低压阀和制冷剂罐注入阀，让发动机停转，从压缩机上卸下歧管压力计——卸下时动作要迅速，以免过多制冷剂排出。
+  statement: ⑦充注完毕：关闭歧管压力表手动低压阀和制冷剂罐注入阀，让发动机停转，从压缩机上卸下歧管压力计——卸下时动作要迅速，以免过多制冷剂排出。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p97:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q25up:0026
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1406
+  predicate: has_rule
+  object_id: null
+  value: 注意事项：①制冷剂罐要直立，防止制冷剂从负压端进入系统损伤压缩机；②充到规定量后先关低压侧手动阀再关注入阀；③不要充注过多，否则会引起轴承和传动带故障（图 2-72）。
+  statement: 注意事项：①制冷剂罐要直立，防止制冷剂从负压端进入系统损伤压缩机；②充到规定量后先关低压侧手动阀再关注入阀；③不要充注过多，否则会引起轴承和传动带故障（图 2-72）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p97:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q25up:0027
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1406
+  predicate: shown_in_figure
+  object_id: null
+  value: 图 2-72 为低压端注入制冷剂（图面未目检）。
+  statement: 图 2-72 为低压端注入制冷剂（图面未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p97:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0001
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1501
+  predicate: has_answer
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1501
+  value: null
+  statement: 第三篇第 1 问讲曲柄连杆机构：常见故障共四种，分别是活塞敲缸响、活塞销响、连杆瓦响与主轴瓦响。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p98:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0002
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1501
+  predicate: has_part
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1502
+  value: null
+  statement: （1）活塞敲缸响。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p98:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0003
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1502
+  predicate: has_symptom
+  object_id: null
+  value: 现象：一种清晰、有节奏的「嗒嗒」声；怠速或怠速稍高时明显，发动机温度升高后减弱或消失；断油试验时响声明显减弱或消失。
+  statement: 现象：一种清晰、有节奏的「嗒嗒」声；怠速或怠速稍高时明显，发动机温度升高后减弱或消失；断油试验时响声明显减弱或消失。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p98:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0004
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1502
+  predicate: root_cause
+  object_id: null
+  value: 原因包括：活塞与气缸的配合间隙太大；活塞与气缸壁拉伤严重；连杆出现弯曲或扭曲变形（图 3-1）；喷油器工作不良或已损坏。
+  statement: 原因包括：活塞与气缸的配合间隙太大；活塞与气缸壁拉伤严重；连杆出现弯曲或扭曲变形（图 3-1）；喷油器工作不良或已损坏。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p98:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0005
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1502
+  predicate: has_step
+  object_id: null
+  value: 判断：逐缸断油试验——断开某缸高压油路后响声减弱或消失、恢复供油后响声重新出现，即为该缸活塞敲缸响。
+  statement: 判断：逐缸断油试验——断开某缸高压油路后响声减弱或消失、恢复供油后响声重新出现，即为该缸活塞敲缸响。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p98:e1
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p99:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0006
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1502
+  predicate: has_fix
+  object_id: null
+  value: 分三档处理
+  statement: 修理：①低温时敲缸、温度正常后响声消失——可继续使用，不予修理；②正常工作温度下敲缸——可待机修理；③正常温度下严重敲缸且转速升高响声加重——立即停机检修。气缸严重磨损、拉伤或活塞与气缸配合间隙超限，应更换气缸套、活塞及活塞环；连杆弯扭变形应修理或更换。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p99:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0007
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1502
+  predicate: shown_in_figure
+  object_id: null
+  value: 图 3-1 为连杆弯曲变形（图面未目检）。
+  statement: 图 3-1 为连杆弯曲变形（图面未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p98:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0008
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1501
+  predicate: has_part
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1503
+  value: null
+  statement: （2）活塞销响。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p99:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0009
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1503
+  predicate: has_symptom
+  object_id: null
+  value: 现象随部位不同：活塞销与连杆衬套之间的响声是有节奏的「哒哒」声，不随工作温度变化；活塞销与活塞座孔之间的响声是清晰有节奏的「啪啪」声，随温度升高而增强；两种响声一般在怠速稍高时明显，断油试验时响声增强。
+  statement: 现象随部位不同：活塞销与连杆衬套之间的响声是有节奏的「哒哒」声，不随工作温度变化；活塞销与活塞座孔之间的响声是清晰有节奏的「啪啪」声，随温度升高而增强；两种响声一般在怠速稍高时明显，断油试验时响声增强。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p99:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0010
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1503
+  predicate: root_cause
+  object_id: null
+  value: 原因包括：活塞销同连杆衬套的配合间隙过大；活塞销同活塞座孔的配合间隙过大；上述两处润滑不良；活塞销烧蚀严重（图 3-2）。
+  statement: 原因包括：活塞销同连杆衬套的配合间隙过大；活塞销同活塞座孔的配合间隙过大；上述两处润滑不良；活塞销烧蚀严重（图 3-2）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p99:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0011
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1503
+  predicate: has_step
+  object_id: null
+  value: 判断：逐缸断油试验——断开某缸高压油路时响声不但不减弱反而增强，即可判定为该缸活塞销响。
+  statement: 判断：逐缸断油试验——断开某缸高压油路时响声不但不减弱反而增强，即可判定为该缸活塞销响。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p99:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0012
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1503
+  predicate: has_fix
+  object_id: null
+  value: 修理：只在怠速稍高时出现轻微销响，可待机排除；低、中、高速均有明显销响（尤其是销与座孔之间的响声）应立即停机检修；查出产生异响的零件应更换排除。
+  statement: 修理：只在怠速稍高时出现轻微销响，可待机排除；低、中、高速均有明显销响（尤其是销与座孔之间的响声）应立即停机检修；查出产生异响的零件应更换排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p99:e2
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p100:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0013
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1501
+  predicate: has_part
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1504
+  value: null
+  statement: （3）连杆瓦响（小瓦响）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p100:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0014
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1504
+  predicate: has_symptom
+  object_id: null
+  value: 现象：中速运转时发出坚实、有节奏的「哒哒」声；初次起动及中速范围内抖动节气门时响声明显突出；负荷增大响声增强；断油试验时响声明显减弱或消失。
+  statement: 现象：中速运转时发出坚实、有节奏的「哒哒」声；初次起动及中速范围内抖动节气门时响声明显突出；负荷增大响声增强；断油试验时响声明显减弱或消失。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p100:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0015
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1504
+  predicate: root_cause
+  object_id: null
+  value: 引起原因：连杆瓦与轴颈配合间隙过大；连杆瓦合金烧蚀或脱落（图 3-3）；连杆瓦与座孔配合松旷、在座孔内走外圆；连杆螺栓拧紧力矩小、松动或损坏；润滑不良。
+  statement: 引起原因：连杆瓦与轴颈配合间隙过大；连杆瓦合金烧蚀或脱落（图 3-3）；连杆瓦与座孔配合松旷、在座孔内走外圆；连杆螺栓拧紧力矩小、松动或损坏；润滑不良。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p100:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0016
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1504
+  predicate: has_step
+  object_id: null
+  value: 判断：逐缸断油试验；中速时响声不明显难以判断时，可边抖动节气门边断油——断油后响声明显减弱或消失即为该缸连杆瓦响。
+  statement: 判断：逐缸断油试验；中速时响声不明显难以判断时，可边抖动节气门边断油——断油后响声明显减弱或消失即为该缸连杆瓦响。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p100:e2
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p101:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0017
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1504
+  predicate: has_fix
+  object_id: null
+  value: 修理：一旦发现立即停机检修；连杆瓦合金烧蚀、脱落或严重磨损、瓦座孔严重磨损失圆时，应更换连杆瓦或连杆。
+  statement: 修理：一旦发现立即停机检修；连杆瓦合金烧蚀、脱落或严重磨损、瓦座孔严重磨损失圆时，应更换连杆瓦或连杆。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p101:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0018
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1504
+  predicate: shown_in_figure
+  object_id: null
+  value: 图 3-3 为连杆瓦合金烧蚀（图面未目检）。
+  statement: 图 3-3 为连杆瓦合金烧蚀（图面未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p100:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0019
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1501
+  predicate: has_part
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1505
+  value: null
+  statement: （4）主轴瓦响（大瓦响）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p101:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0020
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1505
+  predicate: has_symptom
+  object_id: null
+  value: 现象：中、高速运转时发出沉重有节奏的金属敲击声，伴发动机抖动、机油压力下降；中高速范围内抖动节气门时响声明显突出；负荷增大响声增强；断油试验时响声明显减弱或消失。
+  statement: 现象：中、高速运转时发出沉重有节奏的金属敲击声，伴发动机抖动、机油压力下降；中高速范围内抖动节气门时响声明显突出；负荷增大响声增强；断油试验时响声明显减弱或消失。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p101:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0021
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1505
+  predicate: root_cause
+  object_id: null
+  value: 原因有五：一是主轴瓦同轴颈配合的间隙过大；二是瓦的合金层烧蚀或剥落；三是主轴瓦与座孔之间配合松旷，瓦在座孔里转圈走外圆（图 3-4）；四是曲轴发生弯曲变形；五是润滑不良。
+  statement: 原因有五：一是主轴瓦同轴颈配合的间隙过大；二是瓦的合金层烧蚀或剥落；三是主轴瓦与座孔之间配合松旷，瓦在座孔里转圈走外圆（图 3-4）；四是曲轴发生弯曲变形；五是润滑不良。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p101:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0022
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1505
+  predicate: has_step
+  object_id: null
+  value: 切断相邻两缸油路
+  statement: 判断：断油试验结合发动机是否抖动、机油压力是否下降——在中高速反复抖动节气门的同时切断相邻两缸高压油路，若响声减弱且抖动节气门过程中伴发动机抖动、机油压力下降，即可判定这两缸之间的主轴瓦响。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p101:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0023
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1505
+  predicate: has_fix
+  object_id: null
+  value: 修理：立即停机检修；主轴瓦合金烧蚀、脱落或严重磨损应更换；曲轴弯曲变形应校正修理或更换。
+  statement: 修理：立即停机检修；主轴瓦合金烧蚀、脱落或严重磨损应更换；曲轴弯曲变形应校正修理或更换。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p101:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0024
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1505
+  predicate: shown_in_figure
+  object_id: null
+  value: 图 3-4 为瓦在座孔内走外圆（图面未目检）。
+  statement: 图 3-4 为瓦在座孔内走外圆（图面未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p102:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0025
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1506
+  predicate: has_answer
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1506
+  value: null
+  statement: 第三篇第 2 问：配气机构零件常在高温高压、润滑不良及冲击载荷下工作，磨损、烧蚀、变形会产生故障，使发动机动力性、经济性下降，严重时影响车辆正常运行。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p102:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0026
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1506
+  predicate: has_part
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1507
+  value: null
+  statement: （1）气门烧蚀。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p102:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0027
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1507
+  predicate: has_symptom
+  object_id: null
+  value: 现象：某缸气门烧蚀后该缸压力明显降低、功率下降；可听到进气歧管发出「喔喔」声，消声器外可听到「突突」声。
+  statement: 现象：某缸气门烧蚀后该缸压力明显降低、功率下降；可听到进气歧管发出「喔喔」声，消声器外可听到「突突」声。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p102:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0028
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1507
+  predicate: root_cause
+  object_id: null
+  value: 原因：气门接触面积炭引起散热不良；气门脚间隙过小或没有间隙导致关闭不严，在高温高压下烧蚀；气门材料质量差。
+  statement: 原因：气门接触面积炭引起散热不良；气门脚间隙过小或没有间隙导致关闭不严，在高温高压下烧蚀；气门材料质量差。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p102:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0029
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1507
+  predicate: has_fix
+  object_id: null
+  value: 排除：清洗积炭、研磨气门、调整气门间隙，严重时更换气门。
+  statement: 排除：清洗积炭、研磨气门、调整气门间隙，严重时更换气门。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p102:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0030
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1506
+  predicate: has_part
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1508
+  value: null
+  statement: （2）气门脚响。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p102:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0031
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1508
+  predicate: has_symptom
+  object_id: null
+  value: 现象：发动机上部发出「哒哒」金属敲击声，怠速时清晰均匀，转速升高响声随之增大；多个气门脚响时声音嘈杂。
+  statement: 现象：发动机上部发出「哒哒」金属敲击声，怠速时清晰均匀，转速升高响声随之增大；多个气门脚响时声音嘈杂。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p102:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0032
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1508
+  predicate: root_cause
+  object_id: null
+  value: 原因：气门脚间隙调整不当或磨损过大；气门脚间隙调整螺母松动；凸轮磨损异常导致运转中挺柱跳动异响。
+  statement: 原因：气门脚间隙调整不当或磨损过大；气门脚间隙调整螺母松动；凸轮磨损异常导致运转中挺柱跳动异响。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p103:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0033
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1508
+  predicate: has_fix
+  object_id: null
+  value: 排除：检查气门间隙并调到标准值；检查凸轮轴磨损，超出使用极限应更换。
+  statement: 排除：检查气门间隙并调到标准值；检查凸轮轴磨损，超出使用极限应更换。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p103:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0034
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1506
+  predicate: has_part
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1509
+  value: null
+  statement: （3）气门弹簧折断。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p103:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0035
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1509
+  predicate: has_symptom
+  object_id: null
+  value: 现象：发动机工作无力，怠速时发出「喀哒、喀哒」敲击声；缸盖处发出「当当」敲击声。
+  statement: 现象：发动机工作无力，怠速时发出「喀哒、喀哒」敲击声；缸盖处发出「当当」敲击声。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p103:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0036
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1509
+  predicate: root_cause
+  object_id: null
+  value: 原因：弹簧制造质量差；未按规定工艺安装；工作频率较大加上交变载荷作用，共振折断。
+  statement: 原因：弹簧制造质量差；未按规定工艺安装；工作频率较大加上交变载荷作用，共振折断。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p103:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0037
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1509
+  predicate: has_fix
+  object_id: null
+  value: 排除：更换气门弹簧。
+  statement: 排除：更换气门弹簧。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p103:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0038
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1510
+  predicate: has_answer
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1510
+  value: null
+  statement: 第三篇第 3 问的现象：两片轴瓦的分隔区域附近过度磨损（图 3-5）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p103:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0039
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1510
+  predicate: root_cause
+  object_id: null
+  value: 原因：轴瓦装入连杆内腔时两片瓦的分隔区域表面有凸出；拧紧连杆螺栓时凸出部分压在曲轴表面，产生很大径向接触压力——图 3-6 因轴瓦高度过高，径向接触压力使两片轴瓦分隔区域变形；分隔表面重新加工过或连杆螺栓紧固力矩过大是最常见原因。
+  statement: 原因：轴瓦装入连杆内腔时两片瓦的分隔区域表面有凸出；拧紧连杆螺栓时凸出部分压在曲轴表面，产生很大径向接触压力——图 3-6 因轴瓦高度过高，径向接触压力使两片轴瓦分隔区域变形；分隔表面重新加工过或连杆螺栓紧固力矩过大是最常见原因。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p103:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0040
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1510
+  predicate: has_fix
+  object_id: null
+  value: 纠正措施：轴瓦分隔区、缸体或连杆内腔若被研磨过，要重新加工连杆内腔来恢复内腔圆度；核对扭力扳手的拧紧力矩之后，还须用内径量规确认椭圆公差在允许极限内；螺栓和螺母必须按推荐的紧固力矩拧紧。
+  statement: 纠正措施：轴瓦分隔区、缸体或连杆内腔若被研磨过，要重新加工连杆内腔来恢复内腔圆度；核对扭力扳手的拧紧力矩之后，还须用内径量规确认椭圆公差在允许极限内；螺栓和螺母必须按推荐的紧固力矩拧紧。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p103:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0041
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1510
+  predicate: shown_in_figure
+  object_id: null
+  value: 图 3-5 两片轴瓦分隔区域附近的磨损；图 3-6 轴瓦分隔区域变形的成因（图面均未目检）。
+  statement: 图 3-5 两片轴瓦分隔区域附近的磨损；图 3-6 轴瓦分隔区域变形的成因（图面均未目检）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p103:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
 edges:
 - id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0001
   from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k01
@@ -21178,6 +22804,126 @@ edges:
   to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1209
   predicate: has_answer
   claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0020
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0614
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1301
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1301
+  predicate: has_step
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0001
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0615
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1302
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1303
+  predicate: has_answer
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0002
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0616
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1304
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1305
+  predicate: has_answer
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0006
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0617
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1304
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1306
+  predicate: has_answer
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0009
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0618
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1307
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1308
+  predicate: has_answer
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0012
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0619
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1307
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1309
+  predicate: has_answer
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0018
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0620
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1310
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1311
+  predicate: has_answer
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0025
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0621
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1310
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1312
+  predicate: has_answer
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q20up:0029
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0622
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1401
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1402
+  predicate: has_answer
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q25up:0001
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0623
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1402
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1403
+  predicate: has_part
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q25up:0009
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0624
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1401
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1404
+  predicate: has_answer
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q25up:0011
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0625
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1401
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1405
+  predicate: has_answer
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q25up:0016
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0626
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1405
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1405
+  predicate: has_definition
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q25up:0017
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0627
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1401
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1406
+  predicate: has_answer
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q25up:0020
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0628
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1501
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1501
+  predicate: has_answer
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0001
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0629
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1501
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1502
+  predicate: has_part
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0002
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0630
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1501
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1503
+  predicate: has_part
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0008
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0631
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1501
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1504
+  predicate: has_part
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0013
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0632
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1501
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1505
+  predicate: has_part
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0019
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0633
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1506
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1506
+  predicate: has_answer
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0025
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0634
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1506
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1507
+  predicate: has_part
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0026
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0635
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1506
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1508
+  predicate: has_part
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0030
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0636
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1506
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1509
+  predicate: has_part
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0034
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0637
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1510
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1510
+  predicate: has_answer
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q01up:0038
 evidence:
 - id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p16:e1
   source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
@@ -22869,6 +24615,426 @@ evidence:
   source_kind: BOOK_BODY_DIRECT
   observation_summary: 本页：按图2-58 左右移动调整（截断）与图2-58 分图注 a)-f)
   reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p86:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 86
+  printed_page_label: '76'
+  section_id: c02q20up
+  asset_id: ''
+  locator: MD page:86 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：问 20 印痕调整收尾（垫片增减、印痕居中）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p86:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 86
+  printed_page_label: '76'
+  section_id: c02q20up
+  asset_id: ''
+  locator: MD page:86 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：问 21 主动轴轴向间隙（图2-59、0.05mm、做标记提示）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p86:e3
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 86
+  printed_page_label: '76'
+  section_id: c02q20up
+  asset_id: ''
+  locator: MD page:86 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：问 22 开头——半轴间隙检测（图2-60）至页末跨页
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p87:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 87
+  printed_page_label: '77'
+  section_id: c02q20up
+  asset_id: ''
+  locator: MD page:87 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：半轴间隙收尾（0.8mm）与图2-60 图题
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p87:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 87
+  printed_page_label: '77'
+  section_id: c02q20up
+  asset_id: ''
+  locator: MD page:87 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：传动轴测量第 1 步（做「-」标记、图2-61）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p88:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 88
+  printed_page_label: '78'
+  section_id: c02q20up
+  asset_id: ''
+  locator: MD page:88 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：传动轴测量第 2 步（两标记距离、三菱微型汽车 5mm、图2-62）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p88:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 88
+  printed_page_label: '78'
+  section_id: c02q20up
+  asset_id: ''
+  locator: MD page:88 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：问 23 检查准备 ①-⑤
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p88:e3
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 88
+  printed_page_label: '78'
+  section_id: c02q20up
+  asset_id: ''
+  locator: MD page:88 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：问 23 四轮定位仪开头（蓝牙系统、桑塔纳2000GSI、步骤 1)-2) 起至页末跨页）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p89:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 89
+  printed_page_label: '79'
+  section_id: c02q20up
+  asset_id: ''
+  locator: MD page:89 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：步骤 2) 收尾、3)-5) 偏心补偿（90°/180°/90°、四轮重复）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p89:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 89
+  printed_page_label: '79'
+  section_id: c02q20up
+  asset_id: ''
+  locator: MD page:89 (text layer; page image not opened) 图2-63、2-64（仅按图题登记）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图2-63 四轮定位仪系统；图2-64 偏心补偿
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p89:e3
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 89
+  printed_page_label: '79'
+  section_id: c02q20up
+  asset_id: ''
+  locator: MD page:89 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：步骤 6) 系统自动测量 ①-⑤ 起始（至页末跨页）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p90:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 90
+  printed_page_label: '80'
+  section_id: c02q20up
+  asset_id: ''
+  locator: MD page:90 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：步骤 6)-13) 收尾（M 键、四轮水平全绿、摆正前轮、10° 左右转、结果对比与调整）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p90:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 90
+  printed_page_label: '80'
+  section_id: c02q20up
+  asset_id: ''
+  locator: MD page:90 (text layer; page image not opened) 图2-65（仅按图题登记）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图2-65 左、右转10°
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p90:e3
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 90
+  printed_page_label: '80'
+  section_id: c02q20up
+  asset_id: ''
+  locator: MD page:90 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：问 24 开头——前束测试器、指针对中心、B/A 两距离（跨页）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p91:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 91
+  printed_page_label: '81'
+  section_id: c02q20up
+  asset_id: ''
+  locator: MD page:91 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：前束值 0～12mm、其他测量位置、图2-66/2-67 图题
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p91:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 91
+  printed_page_label: '81'
+  section_id: c02q20up
+  asset_id: ''
+  locator: MD page:91 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：长安哈飞前束调整 ①②③、润滑脂提示、锁紧螺母 45N·m；图2-68 图题
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p92:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 92
+  printed_page_label: '82'
+  section_id: c02q25up
+  asset_id: ''
+  locator: MD page:92 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：图2-68 图题收尾；问 25 开头——抽真空目的与原理、18L/min 流量要求
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p93:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 93
+  printed_page_label: '83'
+  section_id: c02q25up
+  asset_id: ''
+  locator: MD page:93 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：抽真空步骤 1)-3)（接表、抽至 -100～-80kPa、回升即泄漏、连续抽 15～30min）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p93:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 93
+  printed_page_label: '83'
+  section_id: c02q25up
+  asset_id: ''
+  locator: MD page:93 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：步骤 4) 与注意事项两条
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p93:e3
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 93
+  printed_page_label: '83'
+  section_id: c02q25up
+  asset_id: ''
+  locator: MD page:93 (text layer; page image not opened) 图2-69（仅按图题登记）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图2-69 空调系统抽真空（a 抽真空 b 真空泵）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p94:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 94
+  printed_page_label: '84'
+  section_id: c02q25up
+  asset_id: ''
+  locator: MD page:94 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：三种检漏方法（外观/肥皂液、充氮/充制冷剂压力检漏；图2-70）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p94:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 94
+  printed_page_label: '84'
+  section_id: c02q25up
+  asset_id: ''
+  locator: MD page:94 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：真空法加机油 1)-4)（量筒、高压软接真空泵、黄色管 20～25mL）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p94:e3
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 94
+  printed_page_label: '84'
+  section_id: c02q25up
+  asset_id: ''
+  locator: MD page:94 (text layer; page image not opened) 图2-70（仅按图题登记）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图2-70 外观检漏
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p95:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 95
+  printed_page_label: '85'
+  section_id: c02q25up
+  asset_id: ''
+  locator: MD page:95 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：5) 再抽真空加注、新压缩机不加机油、机油颜色判变质；两种充注法定义与高压端步骤 ①②（跨页）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p95:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 95
+  printed_page_label: '85'
+  section_id: c02q25up
+  asset_id: ''
+  locator: MD page:95 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：表2-2 冷冻机油补充量（40～50/40～50/10～20/10～20/80 mL）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p96:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 96
+  printed_page_label: '86'
+  section_id: c02q25up
+  asset_id: ''
+  locator: MD page:96 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：高压端步骤 ③④ 与液压冲击警告、注意事项；低压端 1)-5)（0.4MPa、2000r/min 起）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p96:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 96
+  printed_page_label: '86'
+  section_id: c02q25up
+  asset_id: ''
+  locator: MD page:96 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：低压端注意事项起 ①罐直立；⑥ 检视窗与 30～35℃ 压力值（跨页）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p97:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 97
+  printed_page_label: '87'
+  section_id: c02q25up
+  asset_id: ''
+  locator: MD page:97 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：高压侧 1.37～1.67MPa 收尾、⑦ 卸表要迅速、注意事项 ②③
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p97:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 97
+  printed_page_label: '87'
+  section_id: c02q25up
+  asset_id: ''
+  locator: MD page:97 (text layer; page image not opened) 图2-72（仅按图题登记）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图2-72 低压端注入制冷剂
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p98:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 98
+  printed_page_label: '88'
+  section_id: c03q01up
+  asset_id: ''
+  locator: MD page:98 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：第三篇开头、问 1 四种异响总起、活塞敲缸响的现象/原因/判断开头
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p98:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 98
+  printed_page_label: '88'
+  section_id: c03q01up
+  asset_id: ''
+  locator: MD page:98 (text layer; page image not opened) 图3-1（仅按图题登记）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图3-1 连杆弯曲变形
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p99:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 99
+  printed_page_label: '89'
+  section_id: c03q01up
+  asset_id: ''
+  locator: MD page:99 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：敲缸响判断收尾与修理三档处理
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p99:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 99
+  printed_page_label: '89'
+  section_id: c03q01up
+  asset_id: ''
+  locator: MD page:99 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：活塞销响的现象/原因/判断/修理开头（跨页）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p100:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 100
+  printed_page_label: '90'
+  section_id: c03q01up
+  asset_id: ''
+  locator: MD page:100 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：活塞销响修理收尾（怠速稍高待机、全转速立即停机）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p100:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 100
+  printed_page_label: '90'
+  section_id: c03q01up
+  asset_id: ''
+  locator: MD page:100 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：连杆瓦响的现象/原因/判断开头
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p100:e3
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 100
+  printed_page_label: '90'
+  section_id: c03q01up
+  asset_id: ''
+  locator: MD page:100 (text layer; page image not opened) 图3-2、3-3（仅按图题登记）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图3-2 活塞销烧蚀；图3-3 连杆瓦合金烧蚀
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p101:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 101
+  printed_page_label: '91'
+  section_id: c03q01up
+  asset_id: ''
+  locator: MD page:101 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：连杆瓦响判断与修理收尾
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p101:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 101
+  printed_page_label: '91'
+  section_id: c03q01up
+  asset_id: ''
+  locator: MD page:101 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：主轴瓦响的现象/原因/判断（相邻两缸断油）/修理
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p102:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 102
+  printed_page_label: '92'
+  section_id: c03q01up
+  asset_id: ''
+  locator: MD page:102 (text layer; page image not opened) 图3-4（仅按图题登记）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图3-4 瓦在座孔内走外圆
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p102:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 102
+  printed_page_label: '92'
+  section_id: c03q01up
+  asset_id: ''
+  locator: MD page:102 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：问 2 配气机构总起、气门烧蚀、气门脚响现象
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p103:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 103
+  printed_page_label: '93'
+  section_id: c03q01up
+  asset_id: ''
+  locator: MD page:103 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：气门脚响原因与排除、气门弹簧折断三小节
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p103:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 103
+  printed_page_label: '93'
+  section_id: c03q01up
+  asset_id: ''
+  locator: MD page:103 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：问 3 轴瓦分隔区磨损的现象/原因/纠正；图3-5/3-6 图题
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
 sections:
 - id: c01q0509
   label: 第一篇 基础知识篇 Q5-Q9（起动/点火/燃油电控/润滑/冷却）
@@ -22931,14 +25097,29 @@ sections:
   start_pdf_page: 80
   end_pdf_page: 85
   section_status: EXTRACTED
+- id: c02q20up
+  label: 第二篇 Q20 印痕调整收尾 + Q21 主动轴轴向间隙（0.05mm）+ Q22 半轴间隙（0.8mm）与传动轴测量（三菱 5mm）+ Q23 车轮定位（检查准备五项、桑塔纳2000GSI 四轮定位仪 13 步、偏心补偿 90°/180°/90°）+ Q24 前轮前束（0～12mm、长安哈飞横拉杆调整 45N·m；图 2-59~2-68）
+  start_pdf_page: 86
+  end_pdf_page: 91
+  section_status: EXTRACTED
+- id: c02q25up
+  label: 第二篇 Q25 空调抽真空与制冷剂充注（真空泵 >18L/min、-100～-80kPa、15～30min、三种检漏、真空法加机油 20～25mL、表2-2 补充量、高压端液态充注发动机不起动/罐倒立、低压端气态充注 0.4MPa 起充、30～35℃ 时低压 0.147～0.192MPa 高压 1.37～1.67MPa；图 2-68~2-72）
+  start_pdf_page: 92
+  end_pdf_page: 97
+  section_status: EXTRACTED
+- id: c03q01up
+  label: 第三篇 维修方法篇开头：Q1 曲柄连杆机构四种异响（敲缸/活塞销/连杆瓦/主轴瓦：现象、原因、逐缸断油判断、修理分档）+ Q2 配气机构（气门烧蚀、气门脚响、气门弹簧折断）+ Q3 轴瓦分隔区磨损及纠正（图 3-1~3-6）
+  start_pdf_page: 98
+  end_pdf_page: 103
+  section_status: EXTRACTED
 coverage_summary:
   pages_total: 206
-  pages_processed: 71
-  pages_blocked: 135
+  pages_processed: 89
+  pages_blocked: 117
   assets_total: 65
   assets_processed: 59
-  sections_total: 12
-  sections_closed: 12
+  sections_total: 15
+  sections_closed: 15
 review_status: GENERATED_REVIEW_PENDING
 page_ledger_ref: page-ledger.yaml
 generation_receipt:
@@ -22949,7 +25130,7 @@ generation_receipt:
   - main-session (GLM-5.4)
   - main-session (k3.1-pro-highspeed)
   - main-session (k3.1-pro-highspeed, text layer only)
-  generated_utc: '2026-12-03T19:48:23+00:00'
+  generated_utc: '2026-12-03T20:00:54+00:00'
   source_pdf_sha256: 986e74c6fe6e58806013f27efe2fa3b39b5d7245c0df67970513210bc6d67d60
   chapters:
   - c01q0509
@@ -22964,5 +25145,8 @@ generation_receipt:
   - c02q11up
   - c02q15up
   - c02q19up
+  - c02q20up
+  - c02q25up
+  - c03q01up
   observations: local-private (not committed); evidence observation_summary in graph
   rights_note: local processing only; no external API upload performed

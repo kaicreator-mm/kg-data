@@ -773,3 +773,79 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p73:e3.  
 - **has_state_in_normal_braking**: 常规制动（ABS没作用）时，制动踏板左移，经剪刀形传动杆带动控制阀一同向左移动，控制阀的进液孔随之开启、回液孔随之关闭。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p73:e4.  
+- **labels**: 图2-31（常规制动状态）的 OCR 文字层可见上述标注词，图注说明与图2-30相同  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p74:e1.  
+- **supplies_fluid_to**: 常规制动时，蓄压器内的高压制动液经控制阀的进液孔进入制动总泵的助力室（活塞后方）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p74:e2.  
+- **is_pressurized_by**: 常规制动时两后轮的制动压力来自蓄压器：高压制动液经后轮控制通道中的输入电磁阀和压力分配阀进入两后轮制动分泵  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p74:e3.  
+- **is_pressurized_by**: 常规制动时蓄压器高压液推动总泵的主活塞（亦称助力活塞）左移，总泵活塞随之左移建立制动压力，经两条制动管路及两通道中两个常开的输入电磁阀对左右两前轮施行制动  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p74:e4.  
+- **blocks**: 常规制动时主电磁阀处于关闭状态，用以防止蓄压器中的制动液进入左右两前轮制动分泵  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p74:e5.  
+- **has_pressure_source**: 常规制动的压力来源结论：后轮直接利用蓄压器液压施行制动，前轮则利用总泵活塞被蓄压器液压推动而形成的液压施行制动  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p74:e6.  
+- **has_state**: 常规制动时，三个控制通道中的输出电磁阀均处在关闭状态  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p75:e1.  
+- **controls**: 制动踏板踩住不动时，控制阀在弹簧和液压作用下稍向右移，使进液孔关闭（回液孔仍保持关闭），助力室液压在一定范围内保持稳定，各车轮制动压力随之保持稳定  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p75:e2.  
+- **labels**: 图2-32（制动踏板踩下不动）的 OCR 文字层可见上述标注词  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p75:e3.  
+- **returns_fluid_to**: 放松制动踏板时，控制阀在剪刀形传动杆作用下移向右边，进液孔关闭、回液孔开启，总泵主活塞后方（助力室）的制动液经回液孔流回储液箱；同时总泵中控制两前轮的活塞在弹簧作用下右移，三个控制通道的制动压力均降低，四个车轮的制动全部解除  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p75:e4.  
+- **monitors**: 电子控制器对整套系统（包括它自己）进行不间断的监测，目的在于避免制动车轮被抱死  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p75:e5.  
+- **labels**: 图2-33（制动踏板放松时）的 OCR 文字层可见上述标注词  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p76:e1.  
+- **is_controlled_by**: ABS工作时，ECU依据各车轮速度传感器传来的信号迅速判定车轮是否抱死；一旦发现某轮开始抱死，马上关闭该轮控制通道里常开的输入电磁阀，让该轮制动压力维持不变  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p76:e2.  
+- **is_controlled_by**: 若车轮继续抱死，ECU使该通道常闭的输出电磁阀开启，制动分泵中的制动液流回储液箱，制动压力随之降低，车轮抱死状态被解除  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p76:e3.  
+- **is_controlled_by**: 以左前轮趋于抱死为例：ECU给这一控制通道的输入电磁阀线圈通电，令输入阀关闭，左前轮的制动压力因此保持不变  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p76:e4.  
+- **supplies_pressure_to**: 同一示例中，主电磁阀在ECU控制下通电产生电磁吸力，将柱塞吸向右侧，使助力液压球阀开启、回液阀关闭；蓄压器的液压经制动总泵、主电磁阀和右前轮输入电磁阀进入右前轮制动分泵，右前轮制动压力随之增大；此时前后制动分泵的制动压力均由蓄压器液压供给  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p76:e5.  
+- **is_controlled_by**: 若左前轮抱死趋向仍未消除，ECU控制该通道的输出电磁阀打开，左前轮分泵内的制动液经输出阀流回储液箱，该轮制动压力随之降低，从而避免抱死  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p76:e6.  
+- **labels**: 图2-34（ABS系统工作示意图）的 OCR 文字层可见上述标注词，图注说明与图2-30相同  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p77:e1.  
+- **controls**: 左前轮输出阀泄压后制动力下降、车速回升；ECU根据轮速信号确认左前轮不再抱死后，立刻指令输出电磁阀关闭、输入电磁阀打开，蓄压器的液压重新进入左前轮分泵，制动压力再次升高，车轮恢复制动  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p77:e2.  
+- **operates_at**: 上述减压—保压—增压的循环反复两三次，工作频率为每秒4～12次，让车轮制动一直保持最佳工作状态，取得最好的制动效果  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p77:e3.  
+- **controls**: 车轮减速后，若ECU检测到车轮抱死状态已完全消失，立即发出指令使主电磁阀关闭，制动系统随之转换到常规制动状态下工作  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p77:e4.  
+- **activates**: 若蓄压器的压力下降到安全极限以下，红色制动警告灯即发亮  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p77:e5.  
+- **activates**: 若蓄压器的压力下降到安全极限以下，黄色ABS警告灯即发亮  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p77:e5.  
+- **has_effect**: 蓄压器压力降低会导致助力作用下降，此时驾驶员必须用较大的踏板力才能对前后轮进行有效的制动  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p77:e6.  
+- **has_property**: 第三章引言指出：因车型或生产年代不同，各车ABS的组成与故障检查方法也不同，但最基本的检查程序相同；该章介绍普遍采用的几种检测方法，具体车型的检查维护在以后章节介绍  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p78:e1.  
+- **indicates**: 当ABS警告灯一直点亮且正在踩制动时，说明系统已退回到常规制动状态；驾驶员要控制制动强度，避免车轮过早抱死造成制动停车距离变长或发生侧滑  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p78:e2.  
+- **has_caution**: 使用注意：应防止碰撞电子控制器（ECU），否则它在外力振动下会损坏  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p78:e3.  
+- **has_caution**: 使用注意：拆装本系统的导线插头或电器元件之前，要先把点火开关断开，避免带电作业损坏ECU等电子元件  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p78:e4.  
+- **has_normal_symptom**: 踩制动时驾驶员会感觉到踏板出现脉动性抖动（即ABS的踏板反应），同时系统压力调节器会发出响声；这些都属于ABS的正常工作现象  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p78:e5.  
+- **has_caution**: 使用注意：在车上用外电源给蓄电池充电时，要先断开蓄电池正（负）极柱上的电缆线再充电，以免损坏电子控制器  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p78:e6.  
+- **has_caution**: 使用注意：ECU对高温与静电敏感，为防止损坏，对汽车烤漆时应把ECU从车上拆下；对车体电焊之前应拔下ECU的插接器，并戴好防静电器（也可用一根导线一端拴在车体、一端缠在作业人员手腕上）  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p79:e1.  
+- **has_caution**: 使用注意：ECU和线束插接器应保持清洁干燥，不能让油污、水液或尘埃弄脏插接器，否则插头座会锈蚀、接触不良，导致系统无法正常工作  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p79:e2.  
+- **supplies_power_to**: 蓄电池应经常保持充足电状态；若蓄电池亏电（电压过低），将使ABS系统不能工作  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p79:e3.  
+- **has_caution**: 使用注意：应经常保持车轮速度传感器头、齿圈清洁，防止异物（特别是铁磁性物质）沾附其表面，否则会影响轮速传感器信号的精度，使系统工作不正常甚至不能工作  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p79:e4.  
+- **has_requirement**: 使用注意：轮胎应选生产厂家为该车型推荐的型号，使其外径、附着性能、转动惯量都与原车轮胎一致，以免影响ABS的控制效果；不同规格的轮胎不得混用  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p79:e5.  
+- **has_requirement**: 使用注意：应正确选用制动液，具体详见本章第三节  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p79:e6.  
+- **has_caution**: 维护注意：ABS工作可靠性较好，ECU故障率很低且不允许对其拆修；警告灯发亮说明系统有故障时，第一步是检查系统各导线插接器有没有插牢、接触是否良好，不要盲目乱拆  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p79:e7.  
+- **has_caution**: 维护注意：对ABS做维护时要把全车制动装置当作整体来考虑，不能只盯着ECU和轮速传感器  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p79:e8.  

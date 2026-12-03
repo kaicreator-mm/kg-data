@@ -1571,3 +1571,185 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p109:e4.  
 - **release_principle**: 带式制动器的释放过程：油缸内的液压油与油底壳相通后，回位弹簧把制动器活塞推回原位，制动带随之松开制动鼓，制动鼓可以自由转动，基本元件被释放。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p109:e4.  
+- **has_value**: 带式制动器的自由间隙，其标准值规定为2.0～3.0mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p110:e1.  
+- **measured_by**: 测量自由间隙时，先在壳体与推杆的交界处做一个记号，再向油缸内通入400～800kPa的压缩空气，推杆上的记号与壳体之间的距离就是自由间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p110:e1.  
+- **adjusted_by**: 调整自由间隙的第一种方法是通过调整螺钉来调整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p110:e1.  
+- **adjusted_by**: 调整自由间隙的第二种方法是通过更换长度可调整的推杆。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p110:e1.  
+- **has_characteristic**: 带式制动器具有结构简单、轴向尺寸小、维修方便的优点，在早期自动变速器上应用较多，其缺点是工作平顺性较差。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p110:e2.  
+- **smoothness_improved_by**: 为克服工作平顺性较差的缺陷，可以在控制油路中设置缓冲阀或减振阀，使油缸内压力在开始接合时缓慢上升，放缓制动力的增长速度，从而改善平顺性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p110:e2.  
+- **inspection_item**: 外观检查：查看制动带内表面的摩擦材料有无剥落、烧蚀等缺陷，磨损是否均匀，摩擦材料上印刷的数字是否磨掉；出现其中任何一种现象都应更换制动带。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p110:e3.  
+- **inspection_item**: 含油能力检查：擦净制动带摩擦材料上的油液后用指头轻压摩擦面，有油浸出为正常；轻压后无油浸出说明含油能力下降，应更换制动带，否则容易烧蚀并造成制动鼓干摩擦。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p110:e3.  
+- **inspection_item**: 拆检修理带式制动器时，不要随意展平或叠压制动带，以免摩擦表面出现裂纹或剥落；也不要随意弯曲或扭转制动带，以免其变形后安装时不能复位、配合间隙改变而导致制动器工作不良。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p110:e3.  
+- **inspection_item**: 与制动带配合工作的制动鼓，其摩擦面同样要检查：铸铁制动鼓摩擦面出现刻痕时，处理办法是拿180号石英砂布顺着旋转方向打磨；钢板冲压制成的制动鼓一旦磨损变形就必须换新。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p110:e3.  
+- **inspection_item**: 推杆检查：若推杆出现磨损或弯曲变形，应予更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p110:e3.  
+- **affects**: 自由间隙过小会造成换档冲击以及制动带与制动鼓之间分离不彻底；自由间隙过大则会造成制动带打滑，所以检修制动器重新安装时必须调整自由间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p110:e3.  
+- **adjusted_by**: 经验调整法是：松开调整螺钉，先让制动带完全抱死，再把调整螺钉退回2～3圈后锁死；倒档制动带因倒档油压较高、与制动鼓的间隙应稍大，其调整螺钉拧紧后要退回5圈锁死。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p110:e3.  
+- **inspection_item**: 组装完成后的验证方法：向油缸内通入400～800kPa的压缩空气，此时制动带应当抱紧制动鼓。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p110:e3.  
+- **has_figure**: 图5-22为带式制动器工作原理图（本页文字层仅见图题，图本体未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p110:e4.  
+- **has_function**: 单向离合器是一种机械单向锁止装置，工作不需要液压控制；它能把行星齿轮机构中某一基本元件同自动变速器壳体相连而使其只朝一个方向固定，或把某个行星排三个基本元件中的两个连在一起而锁止该行星排，使三个基本元件以相同转速一起旋转，产生直接传动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p111:e1.  
+- **has_type**: 目前自动变速器内安装的单向离合器有滚柱式和楔块式两种类型。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p111:e2.  
+- **has_structure**: 滚柱式单向离合器主要由外环、内环、滚柱、滚柱回位弹簧等组成；其内环一般同行星排某个基本元件做成一体，外环则连接该机构另一个基本元件或变速器外壳；外环内表面开有数量与滚柱相同的楔形槽，槽内装有滚柱和回位弹簧，弹簧力把各滚柱推向槽较窄的一端。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p111:e3.  
+- **operates_as**: 滚柱式单向离合器：外环相对内环朝顺时针方向开始转动的瞬间，滚柱在摩擦力和弹簧力作用下被卡死在楔形槽较窄的一端，内外环连成整体不能相对转动，离合器处于锁止状态；外环相对内环朝逆时针方向转动时，滚柱在摩擦力作用下克服弹簧力滚向楔形槽较宽的一端而打滑，离合器处于自由状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p111:e3.  
+- **assembly_note**: 滚柱式单向离合器的锁止方向由外环上楔形槽的方向决定，装配时不得装反，否则会改变锁止方向，使行星齿轮机构不能正常工作，装配前必须先判断好方向；有些单向离合器把楔形槽开在内环上，其工作原理与外环开槽的相同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p111:e3.  
+- **applied_to**: 滚柱式单向离合器应用在大众01M自动变速器的1档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p111:e3.  
+- **applied_to**: 滚柱式单向离合器应用在别克4T65E自动变速器的1、2档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p111:e3.  
+- **applied_to**: 滚柱式单向离合器应用在奔驰722.3或者722.4自动变速器的1、2档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p111:e3.  
+- **has_structure**: 楔块式单向离合器的结构与滚柱式基本相似，由内环、外环、楔块、保持架等组成；不同之处在于其内环或外环上都没有楔形槽，楔块形状类似S形。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p111:e4.  
+- **operates_as**: 楔块式单向离合器：外环相对内环朝顺时针方向转动时，楔块在摩擦力作用下立起，因自锁作用被卡死在内、外环之间，使两者无法相对滑动，离合器处于锁止状态；外环相对内环朝逆时针方向旋转时，楔块在摩擦力作用下倾斜而脱离自锁状态，内、外环可以相对滑动，离合器处于自由状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p111:e4.  
+- **assembly_note**: 楔块式产品的锁止方向由楔块的安装方向决定，维修装配时不可装反；一旦装反，锁止方向随之改变，行星齿轮机构便不能正常工作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p112:e1.  
+- **used_in**: 日本车系和美国车系的自动变速器多采用楔块式单向离合器这种结构。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p112:e1.  
+- **life_depends_on**: 单向离合器的使用寿命主要取决于润滑效果；由于它大部分时间满负荷工作，自动变速器油液一旦供应不足就可能导致其早期磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p112:e2.  
+- **maintenance_note**: 滚柱式单向离合器旋转时容易把自动变速器油抛出，常处于半干润滑状态，容易发生损坏；检修时应拆开检查每个独立零件，注意滚柱表面光滑、无局部磨平痕迹，配合座圈光滑、无剥落痕迹，旋转方向上不应有丝毫卡滞；行驶中放松加速踏板时，若单向离合器在运动方向上发生卡滞，会导致与之配套的行星齿轮机构也停止运动，产生严重异响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p112:e2.  
+- **maintenance_note**: 部分变速器（如奥迪）内的滚柱式单向离合器骨架是塑料的，这种塑料骨架的单向离合器不能维护，检修时只需检查它在运动方向上有无卡滞、在非运动方向上能否锁止；若随意分解，重新组装后往往出现打滑现象；出现故障应整体更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p112:e2.  
+- **maintenance_note**: 楔块式单向离合器的使用寿命比滚柱式长，其上开有自动变速器油的油孔；变速器长期在恶劣环境下使用、工作温度过高或油液使用过久时，氧化油液产生的积炭一旦堵塞油孔，单向离合器就会因半干摩擦而早期磨损；维修时要反复用化油器清洗剂冲洗油孔，使其恢复完全畅通。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p112:e2.  
+- **misassembly_symptom**: 欧美自动变速器的单向离合器装错方向后通常装不进去；日韩自动变速器的单向离合器装错方向时比正确方向略感费劲，新手往往感觉不出来但能装配到位，装好旋转时能听到轻微的咔咔声，拆下检查可见部分滚柱已经发生弯斜。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p112:e2.  
+- **assembly_method**: 装配时推荐用双手操作：一边朝非锁止方向转动，一边向里推压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p112:e2.  
+- **inspection_item**: 单向离合器检修：分解后检查滚柱或楔块有无严重磨损、内外环是否烧蚀发蓝、润滑油道是否堵塞、弹簧有无变形及弹力是否下降、保持架是否松垮，有上述现象之一即更换单向离合器总成；组合后用专用工具转动所连接的元件，应只能单方向转动，否则说明离合器失效，应更换总成，并注意楔形槽方向或楔块方向不能装反。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p112:e3.  
+- **composed_of**: 实际自动变速器里的行星齿轮机构由两排或三排以上的简单行星排构成，使变速器获得合适的传动比，档位数一般为4～9个前进档加1个或2个倒档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p112:e4.  
+- **has_type**: 使用比较普遍的复合式行星齿轮机构有四种：辛普森式、改进辛普森式、拉维萘尔赫式和威尔逊式行星齿轮机构。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p113:e1.  
+- **named_after**: 辛普森式行星齿轮机构因设计发明者工程师H. W. Simpson而得名，自20世纪40年代以来被世界各国汽车自动变速器广泛采用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p113:e2.  
+- **has_structure**: 该机构把两个单级单排行星齿轮机构组合连接在一起，结构特点为：两排共用一个太阳轮；前行星架和后内齿圈（或者前内齿圈和后行星架）相连，作为整个机构的动力输出端；前太阳轮与后内齿圈一般充当动力输入端；全机构共4个独立元件，即共用太阳轮、前内齿圈、后行星架，以及前行星架与后内齿圈组件；或者是共用太阳轮、后内齿圈、前行星架，以及前内齿圈与后行星架组件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p113:e2.  
+- **has_limitation**: 一个典型的辛普森式行星齿轮机构可提供三个前进档和一个倒档，最高档3档是传动比为1的直接档；但该形式变速器档的变换区间小、燃油经济性较差，无法满足现代汽车的要求，因此现在已不被采用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p113:e3.  
+- **developed_as**: 现代四速辛普森行星齿轮变速器由三速发展而来，有两种类型：一种在原有双排行星机构之上再加一个单级单排机构，即超速行星排，构成含三个单级单排机构的三排四速自动变速器；另一种对双排行星机构做改进，改变前后行星排各基本元件的组合方式并增加换档执行元件，使之成为带超速档的四速行星齿轮变速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p113:e3.  
+- **has_variant**: 国内常见的丰田电控自动变速器型号有A341E和A342E，均应用于丰田LS400轿车；A341E与A342E只是超速档的传动比不同，其他各部件均相同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p113:e4.  
+- **notation**: A341E变速器图中，字母C表示离合器（Clutch）、B表示制动器（Brake）、F表示单向离合器（Free wheel）；字母的小脚标没有实际意思，例如C0和C1中的0和1只表示它们是不同位置的离合器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p113:e4.  
+- **composed_of**: A341E变速器中共有10个换档执行元件，其中3个离合器、4个制动器和3个单向离合器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p113:e4.  
+- **has_function**: 离合器C0（直接离合器）用于使超速行星排的太阳轮和行星架同步旋转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p113:e4.  
+- **decodes_to**: A341E型号中，A表示自动变速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e2.  
+- **decodes_to**: A341E型号中，3表示前置后驱。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e2.  
+- **decodes_to**: A341E型号中，4表示具有4个前进档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e2.  
+- **decodes_to**: A341E型号中，1表示变速器的版本。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e2.  
+- **decodes_to**: A341E型号中，E表示电控液力式自动变速器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e2.  
+- **has_part**: 图5-25图注中编号1为变矩器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e1.  
+- **has_part**: 图5-25图注中编号2为锁止离合器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e1.  
+- **has_part**: 图5-25图注中编号3为锁止电磁阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e1.  
+- **has_part**: 图5-25图注中编号4为油压电磁阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e1.  
+- **has_part**: 图5-25图注中编号5为换档电磁阀B。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e1.  
+- **has_part**: 图5-25图注中编号6为换档电磁阀A。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e1.  
+- **has_part**: 图5-26图注中编号1为输入轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e3.  
+- **has_part**: 图5-26图注中编号2为中间轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e3.  
+- **has_part**: 图5-26图注中编号3为超速太阳轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e3.  
+- **has_part**: 图5-26图注中编号4为超速行星架。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e3.  
+- **has_part**: 图5-26图注中编号5为超速内齿圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e3.  
+- **has_part**: 图5-26图注中编号6为前行星架。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e3.  
+- **has_part**: 图5-26图注中编号7为前内齿圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e3.  
+- **has_part**: 图5-26图注中编号8为共用太阳轮。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e3.  
+- **has_part**: 图5-26图注中编号9为后行星架。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e3.  
+- **has_part**: 图5-26图注中编号10为后内齿圈。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e3.  
+- **has_part**: 图5-26图注中编号11为输出轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e3.  
+- **drives**: 离合器C1（倒档、高档离合器）用于驱动共用太阳轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e4.  
+- **has_function**: 离合器C2在所有前进档位置（D、2、L）均参加工作，因此被称为前进离合器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p114:e4.  
+- **has_function**: 制动器B0（超速制动器）用于制动超速行星排的太阳轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e1.  
+- **prevents_rotation**: 制动器B1（D2、22档制动器）用于和单向离合器F2一起阻止共用太阳轮逆时针转动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e1.  
+- **brakes**: 制动器B2（倒档、低档制动器）用于制动后行星架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e1.  
+- **brakes**: 制动器B3（L2档制动器）用于制动共用太阳轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e1.  
+- **has_function**: 单向离合器F0（直接单向离合器）用于使超速太阳轮与超速行星架同步。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e1.  
+- **prevents_rotation**: 单向离合器F1（D1、21档单向离合器）用于阻止后行星架逆时针旋转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e1.  
+- **prevents_rotation**: 单向离合器F2（D2、22档单向离合器）用于和制动器B1共同阻止共用太阳轮逆时针转动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e1.  
+- **has_value**: 表5-3中变速杆P位驻车档时，接合传力的执行元件为C0和F0。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e2.  
+- **has_value**: 表5-3中变速杆R位倒档时，接合传力的执行元件为C0、C1、B2和F0。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e2.  
+- **has_value**: 表5-3中变速杆N位空档时，接合传力的执行元件为C0和F0。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e2.  
+- **has_value**: 表5-3中变速杆D位1档时，接合传力的执行元件为C0、C2、F0和F1。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e2.  
+- **has_value**: 表5-3中变速杆D位2档时，接合传力的执行元件为C0、C2、B1、F0和F2。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e2.  
+- **has_value**: 表5-3中变速杆D位3档时，C0、C1、C2和F0接合传力，B1接合但并不传力。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e2.  
+- **has_value**: 表5-3中变速杆D位4档时，C1、C2和B0接合传力，B1接合但并不传力。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e2.  
+- **has_value**: 表5-3中变速杆2位1档时，接合传力的执行元件为C0、C2、F0和F1。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e2.  
+- **has_value**: 表5-3中变速杆2位2档时，接合传力的执行元件为C0、C2、B1、F0和F2。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e2.  
+- **has_value**: 表5-3中变速杆2位3档时，C0、C1、C2和F0接合传力，B1接合但并不传力。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e2.  
+- **has_value**: 表5-3中变速杆L位1档时，接合传力的执行元件为C0、C2、B2和F0。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e2.  
+- **has_value**: 表5-3中变速杆L位2档时，C0、C2、B3和F0接合传力，B1接合但并不传力。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e2.  
+- **notation**: 表5-3表注规定：符号●表示接合传力，符号○表示接合但并不传力。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e2.  
+- **operates_in_gear**: P位时仅离合器C0与单向离合器F0参与工作，C1、C2均不参加，故不存在动力传递过程，行星齿轮机构处在空档状态；输出轴由停车锁止机构实施机械锁止。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e3.  
+- **power_flow**: R位时参与工作的执行元件为离合器C0、C1，制动器B2以及单向离合器F0：C0与F0让超速行星排整体朝顺时针方向转动；C1把发动机动力经C0、F0传给共用太阳轮并令其顺时针旋转；制动器B2把后行星架固定住，共用太阳轮于是驱动后行星齿轮绕自身轴线朝逆时针方向转动，进而驱动后内齿圈（该段分析在本页未结束，续至下一页）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e3.  
+- **has_figure**: 图5-27给出的是A341E四速辛普森式自动变速器的动力传递路线（本页文字层仅见图题，图本体未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p115:e4.  

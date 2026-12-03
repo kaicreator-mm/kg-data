@@ -1932,3 +1932,203 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p84:e1.  
 - **has_step**: 印痕调整：按照图 2-58，通过左右移动差速器轴承两边调整（本页截断，后续在 pdf 86）；图 2-58 分图注为 a）正常啮合、b）、c）调整不当、d）壳体零件缺陷、e）、f）齿轮或壳体缺陷。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p85:e1.  
+- **has_step**: 印痕调整收尾：通过增减差速器轴承调整垫片（左右移动从动锥齿轮）并稍微增减主动轴调整垫片（前后移动主动锥齿轮），让齿轮印痕落在齿面中间部位，同时保持啮合间隙符合要求（承 pdf 85 的图 2-58）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p86:e1.  
+- **has_answer**: 问 21 的检查方法（图 2-59）：拆下传动轴与主动轴的连接，装好百分表和表架，让百分表指针垂直指向凸缘锁紧螺母。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p86:e2.  
+- **has_step**: 轴向推拉凸缘，百分表的读数就是主动轴的轴向间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p86:e2.  
+- **has_limit**: 主动轴轴向间隙一般要求不大于 0.05mm，超过时应重新调整主动轴的轴承预紧度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p86:e2.  
+- **has_note**: 注意：拆卸前应在传动轴与主动轴的连接处做好标记（图 2-59 图题）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p86:e2.  
+- **has_answer**: 问 22 第一部分是半轴间隙检测：某些微型汽车和轿车在维护检修时要检查半轴的轴向间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p86:e3, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p87:e1.  
+- **has_step**: 按图 2-60 安装磁性表座百分表，让指针垂直指向半轴凸缘，然后轴向推拉半轴凸缘，百分表读数即为半轴轴向间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p86:e3, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p87:e1.  
+- **has_limit**: 半轴轴向间隙一般要求不大于 0.8mm，超过时应检修半轴组件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p87:e1.  
+- **has_answer**: 问 22 第二部分是传动轴测量，书中给出转动传动轴测量法。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p87:e2.  
+- **has_step**: 第 1 步：用手把传动轴向下转到极限位置（保持后轮不动），在减速器主动轴凸缘和减速器壳上做「-」标记（图 2-61）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p87:e2.  
+- **has_limit**: 第 2 步：随后把传动轴向上转到极限位置，两标记间的距离即反映驱动桥总间隙的大小；对三菱微型汽车此距离要求为 5mm，达不到就应检修驱动桥（图 2-62）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p88:e1.  
+- **has_answer**: 问 23 第 1 部分是测量四轮定位参数前的检查准备，共 5 项。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p88:e2.  
+- **has_step**: ①确认车轮处于直线行驶位置，且为空载状态或特殊车型要求的加载状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p88:e2.  
+- **has_step**: ②检查轮辋及轮胎有无偏摆、胎面磨损情况和胎压是否正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p88:e2.  
+- **has_step**: ③车轮悬空，检查悬架转向系有无松动、间隙或变形，以及车轮轴承是否松动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p88:e2.  
+- **has_step**: ④检查前悬架弹簧有无过大间隙和损坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p88:e2.  
+- **has_step**: ⑤摇动车轮，检查减振器功能是否正常、有无漏油损坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p88:e2.  
+- **has_answer**: 问 23 第 2 部分用蓝牙无障碍无线通信四轮定位仪系统（图 2-63）检查调整，书中以桑塔纳2000GSI 型轿车为例给出 13 步。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p88:e3, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p89:e1.  
+- **has_step**: 步骤 1)-2)：进入仪器界面选定车型（如桑塔纳2000 按「确定」）；进入四轮定位参数界面按「测定」键，进入车况检查界面再按「进入」键。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p89:e1.  
+- **has_step**: 步骤 3)-5) 偏心补偿（图 2-64）：将车轮和夹具顺时针转 90°、逆时针转 180°、再顺时针转 90°，按「进下」键进入下一步；4 个车轮分别重复一次上述步骤完成偏心补偿。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p89:e1.  
+- **has_step**: 步骤 6)-7) 系统自动测量：拉紧驻车制动器、固定脚制动器、把车轮慢慢放下、上下晃动车辆后按「M」键确定；完毕按「进下」键进入下一步。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p89:e3, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p90:e1.  
+- **has_step**: 步骤 8)-9)：显示「四个轮调水平界面」，4 个框全绿表示 4 个车轮已调成水平状态；按「进下」键显示摆正前轮界面，窗口全绿表示已调整好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p90:e1.  
+- **has_step**: 步骤 10)：按「进下」键，将左前轮在原平衡点位置向左转 10°，再向右转 10°（图 2-65）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p90:e1.  
+- **has_step**: 步骤 11)-13)：按「进下」键进入四轮定位测量结果界面，把测出的参数与标准数据比较确定偏差，再按偏差调整四轮定位，直到符合标准为止。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p90:e1.  
+- **has_answer**: 问 24 第 1 部分是前束检查：可用前束机械轮距测试器测试（图 2-66）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p90:e3, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p91:e1.  
+- **has_step**: 把前束测量仪指针高度对准前轮中心高度，在左右两轮上做标记，量两点的距离（图 2-67 中尺寸 B）；然后慢慢向前推动汽车，直到车轮转过 180° 为止，再量两点距离，此时为 A。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p90:e3, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p91:e1.  
+- **has_limit**: A-B 的差值就是前束值，前束值在 0～12mm 范围内，各车型数值可能不一样。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p91:e1.  
+- **has_step**: 测量位置除图中所示外，平常还可以量两轮胎中心平面处的前后差值（用米尺），或者改选两车轮钢圈内侧面处的前后差值。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p91:e1.  
+- **has_answer**: 问 24 第 2 部分以长安、哈飞微型车为例：通过改变转向横拉杆长度调整前束（图 2-68）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p91:e2.  
+- **has_step**: ①先拧松右转向和左转向横拉杆端部的紧固螺母。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p91:e2.  
+- **has_step**: ②按前束设定技术要求，用相同的力矩左右转动横拉杆；调整中左右横拉杆长度应相等（图 2-68 中的 A）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p91:e2.  
+- **has_note**: 说明：转动转向横拉杆之前，要在转向横拉杆与齿条防尘罩之间施加润滑脂以免防尘罩扭曲；调整后按规定的力矩拧紧锁紧螺母，拧紧力矩为 45N·m。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p91:e2.  
+- **has_answer**: 问 25 第（1）部分是抽真空：目的在于排出制冷系统内的空气和水分，是空调维修中极为重要的程序；维修或更换元件后空气（含一定水蒸气）会进入系统。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p92:e1.  
+- **has_principle**: 抽真空并不能把水分直接抽出系统，而是抽真空后水的沸点降低，水汽化成蒸汽被抽出；因此抽真空时间越长，系统内残余水分越少（图 2-69）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p92:e1.  
+- **has_limit**: 真空泵流量必须大于 18L/min。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p92:e1.  
+- **has_step**: 步骤 1)：先把歧管压力表高压软管接到空调系统高压维修阀，再把低压软管接到低压维修阀，中间管接到抽真空机上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p93:e1.  
+- **has_step**: 步骤 2)：打开歧管压力表高压手动维修阀与低压手动维修阀，起动真空泵，观察低压表上的真空表部分，直到把压力抽至 -100～-80kPa。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p93:e1.  
+- **has_step**: 步骤 3)：关闭手动高低压阀和真空泵电源开关，观察真空表压力是否回升——回升表示系统泄漏，应检漏修补；指针不动则再开真空泵连续抽 15～30min，使指针稳定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p93:e1.  
+- **has_step**: 步骤 4)：抽真空完毕先关歧管压力表高低压手动维修阀，再关抽真空机。注意：系统检修完后只有抽完真空才能加注制冷剂；抽真空过程中若压力表一直不动或指针一直降不到真空度，说明系统泄漏，应检修。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p93:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p93:e2.  
+- **shown_in_figure**: 图 2-69 为空调系统抽真空（a 抽真空、b 真空泵）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p93:e3.  
+- **has_part**: 空调系统常用检漏方法有三种：外观检漏、压力检漏和真空检漏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p94:e1.  
+- **has_step**: ①目视或用手直接触摸检查制冷系统各接头有无油泄漏；较小泄漏用检漏仪或肥皂液检查（图 2-70）。②压力检漏包括充氮气压力检漏和充制冷剂检漏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p94:e1.  
+- **has_answer**: 问 25 第（2）部分是真空法加入冷冻润滑油。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p94:e2.  
+- **has_step**: 1) 先按抽真空的方法对制冷系统抽真空；2) 选一个有刻度的量筒，盛入比需要补充量更多的冷冻润滑油。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p94:e2.  
+- **has_step**: 3)-4)：把歧管压力表上端的高压软管接到真空泵吸气口（图 2-71）；将维修软管（黄色管）插入盛油的量筒（加入量约 20～25mL），起动真空泵、打开手动低压阀，润滑油经低压软管从压缩机低压侧进入；油量达到规定值时停泵并关闭手动低压阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p94:e2.  
+- **has_note**: 5) 真空法加注冷冻机油后再抽真空、加注制冷剂。注意：新压缩机内已有机油，不需再加；冷冻机油正常颜色为淡黄色，若呈黑色、棕色等深颜色即为变质。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p95:e1.  
+- **has_reference**: 表 2-2 更换制冷系统元件时冷冻机油的补充量（mL）：冷凝器 40～50；蒸发器 40～50；储液干燥瓶 10～20；制冷剂管路 10～20；压缩机 80。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p95:e2.  
+- **has_answer**: 问 25 第（3）部分是制冷剂充注，因制冷剂分液态与气态，充注方法有两种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p95:e1.  
+- **has_definition**: 高压端充注法（液态制冷剂充注）特点：安全、快捷，适用于第一次充注（经检漏抽真空后的系统充注）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p95:e1.  
+- **has_step**: 操作步骤：①系统抽真空后关闭歧管压力表高低压手动阀；②中间软管上端接制冷剂罐注入阀接头（图 2-71），打开罐开启阀后拧松中间软管上端螺母，让气体溢出几秒赶走空气再拧紧；③打开高压侧手动阀至全开，把制冷剂罐倒立以便从高压侧充注液态制冷剂；④注入规定量后关闭罐注入阀和手动高压阀，卸下仪表。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p95:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p96:e1.  
+- **has_rule**: 特别要当心：走高压侧充注制冷剂时发动机必须处于不起动状态（压缩机停转），并且绝不能拧开歧管压力表的手动低压阀，以免出现液压冲击；另外充注期间不得起动压缩机、制冷剂罐要保持倒立，严禁在充注时打开低压开关。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p96:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p96:e2.  
+- **has_answer**: 问 25 第（4）部分是低压端充注法（气态制冷剂充注）：经歧管压力表手动低压阀向低压侧充注，速度慢，通常在补充制冷剂时使用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p96:e2.  
+- **has_step**: ①按图 2-72 把歧管压力表同压缩机、制冷剂罐连接妥当。②开启制冷剂罐，拧松中间注入软管在压力表上端的螺母，听到制冷剂蒸气流动的声音后重新拧紧——这样做是为了把注入软管里的空气排出去。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p96:e2.  
+- **has_step**: ③打开手动低压阀让制冷剂进入系统，当系统压力达到 0.4MPa 时关闭手动低压阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p96:e2.  
+- **has_step**: ④起动发动机、接通空调开关，风机开关和温控开关都调至最大；⑤再打开歧管压力计手动阀继续充注，直至充注量达到规定值。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p96:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p97:e1.  
+- **has_limit**: ⑥按标准量充注完成后，通过视液玻璃窗检查，确认系统里没有气泡、也没有加多的制冷剂；然后把发动机转速调到 2000r/min、冷风机风量开到最高档。环境气温若在 30～35℃ 这个区间，系统的低压侧压力应落在 0.147～0.192MPa 范围内，高压侧压力则应处于 1.37～1.67MPa 之间。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p96:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p97:e1.  
+- **has_step**: ⑦充注完毕：关闭歧管压力表手动低压阀和制冷剂罐注入阀，让发动机停转，从压缩机上卸下歧管压力计——卸下时动作要迅速，以免过多制冷剂排出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p97:e1.  
+- **has_rule**: 注意事项：①制冷剂罐要直立，防止制冷剂从负压端进入系统损伤压缩机；②充到规定量后先关低压侧手动阀再关注入阀；③不要充注过多，否则会引起轴承和传动带故障（图 2-72）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p97:e1.  
+- **shown_in_figure**: 图 2-72 为低压端注入制冷剂（图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p97:e2.  
+- **has_answer**: 第三篇第 1 问讲曲柄连杆机构：常见故障共四种，分别是活塞敲缸响、活塞销响、连杆瓦响与主轴瓦响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p98:e1.  
+- **has_part**: （1）活塞敲缸响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p98:e1.  
+- **has_symptom**: 现象：一种清晰、有节奏的「嗒嗒」声；怠速或怠速稍高时明显，发动机温度升高后减弱或消失；断油试验时响声明显减弱或消失。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p98:e1.  
+- **root_cause**: 原因包括：活塞与气缸的配合间隙太大；活塞与气缸壁拉伤严重；连杆出现弯曲或扭曲变形（图 3-1）；喷油器工作不良或已损坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p98:e1.  
+- **has_step**: 判断：逐缸断油试验——断开某缸高压油路后响声减弱或消失、恢复供油后响声重新出现，即为该缸活塞敲缸响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p98:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p99:e1.  
+- **has_fix**: 修理：①低温时敲缸、温度正常后响声消失——可继续使用，不予修理；②正常工作温度下敲缸——可待机修理；③正常温度下严重敲缸且转速升高响声加重——立即停机检修。气缸严重磨损、拉伤或活塞与气缸配合间隙超限，应更换气缸套、活塞及活塞环；连杆弯扭变形应修理或更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p99:e1.  
+- **shown_in_figure**: 图 3-1 为连杆弯曲变形（图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p98:e2.  
+- **has_part**: （2）活塞销响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p99:e2.  
+- **has_symptom**: 现象随部位不同：活塞销与连杆衬套之间的响声是有节奏的「哒哒」声，不随工作温度变化；活塞销与活塞座孔之间的响声是清晰有节奏的「啪啪」声，随温度升高而增强；两种响声一般在怠速稍高时明显，断油试验时响声增强。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p99:e2.  
+- **root_cause**: 原因包括：活塞销同连杆衬套的配合间隙过大；活塞销同活塞座孔的配合间隙过大；上述两处润滑不良；活塞销烧蚀严重（图 3-2）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p99:e2.  
+- **has_step**: 判断：逐缸断油试验——断开某缸高压油路时响声不但不减弱反而增强，即可判定为该缸活塞销响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p99:e2.  
+- **has_fix**: 修理：只在怠速稍高时出现轻微销响，可待机排除；低、中、高速均有明显销响（尤其是销与座孔之间的响声）应立即停机检修；查出产生异响的零件应更换排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p99:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p100:e1.  
+- **has_part**: （3）连杆瓦响（小瓦响）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p100:e2.  
+- **has_symptom**: 现象：中速运转时发出坚实、有节奏的「哒哒」声；初次起动及中速范围内抖动节气门时响声明显突出；负荷增大响声增强；断油试验时响声明显减弱或消失。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p100:e2.  
+- **root_cause**: 引起原因：连杆瓦与轴颈配合间隙过大；连杆瓦合金烧蚀或脱落（图 3-3）；连杆瓦与座孔配合松旷、在座孔内走外圆；连杆螺栓拧紧力矩小、松动或损坏；润滑不良。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p100:e2.  
+- **has_step**: 判断：逐缸断油试验；中速时响声不明显难以判断时，可边抖动节气门边断油——断油后响声明显减弱或消失即为该缸连杆瓦响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p100:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p101:e1.  
+- **has_fix**: 修理：一旦发现立即停机检修；连杆瓦合金烧蚀、脱落或严重磨损、瓦座孔严重磨损失圆时，应更换连杆瓦或连杆。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p101:e1.  
+- **shown_in_figure**: 图 3-3 为连杆瓦合金烧蚀（图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p100:e3.  
+- **has_part**: （4）主轴瓦响（大瓦响）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p101:e2.  
+- **has_symptom**: 现象：中、高速运转时发出沉重有节奏的金属敲击声，伴发动机抖动、机油压力下降；中高速范围内抖动节气门时响声明显突出；负荷增大响声增强；断油试验时响声明显减弱或消失。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p101:e2.  
+- **root_cause**: 原因有五：一是主轴瓦同轴颈配合的间隙过大；二是瓦的合金层烧蚀或剥落；三是主轴瓦与座孔之间配合松旷，瓦在座孔里转圈走外圆（图 3-4）；四是曲轴发生弯曲变形；五是润滑不良。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p101:e2.  
+- **has_step**: 判断：断油试验结合发动机是否抖动、机油压力是否下降——在中高速反复抖动节气门的同时切断相邻两缸高压油路，若响声减弱且抖动节气门过程中伴发动机抖动、机油压力下降，即可判定这两缸之间的主轴瓦响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p101:e2.  
+- **has_fix**: 修理：立即停机检修；主轴瓦合金烧蚀、脱落或严重磨损应更换；曲轴弯曲变形应校正修理或更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p101:e2.  
+- **shown_in_figure**: 图 3-4 为瓦在座孔内走外圆（图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p102:e1.  
+- **has_answer**: 第三篇第 2 问：配气机构零件常在高温高压、润滑不良及冲击载荷下工作，磨损、烧蚀、变形会产生故障，使发动机动力性、经济性下降，严重时影响车辆正常运行。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p102:e2.  
+- **has_part**: （1）气门烧蚀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p102:e2.  
+- **has_symptom**: 现象：某缸气门烧蚀后该缸压力明显降低、功率下降；可听到进气歧管发出「喔喔」声，消声器外可听到「突突」声。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p102:e2.  
+- **root_cause**: 原因：气门接触面积炭引起散热不良；气门脚间隙过小或没有间隙导致关闭不严，在高温高压下烧蚀；气门材料质量差。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p102:e2.  
+- **has_fix**: 排除：清洗积炭、研磨气门、调整气门间隙，严重时更换气门。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p102:e2.  
+- **has_part**: （2）气门脚响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p102:e2.  
+- **has_symptom**: 现象：发动机上部发出「哒哒」金属敲击声，怠速时清晰均匀，转速升高响声随之增大；多个气门脚响时声音嘈杂。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p102:e2.  
+- **root_cause**: 原因：气门脚间隙调整不当或磨损过大；气门脚间隙调整螺母松动；凸轮磨损异常导致运转中挺柱跳动异响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p103:e1.  
+- **has_fix**: 排除：检查气门间隙并调到标准值；检查凸轮轴磨损，超出使用极限应更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p103:e1.  
+- **has_part**: （3）气门弹簧折断。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p103:e1.  
+- **has_symptom**: 现象：发动机工作无力，怠速时发出「喀哒、喀哒」敲击声；缸盖处发出「当当」敲击声。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p103:e1.  
+- **root_cause**: 原因：弹簧制造质量差；未按规定工艺安装；工作频率较大加上交变载荷作用，共振折断。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p103:e1.  
+- **has_fix**: 排除：更换气门弹簧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p103:e1.  
+- **has_answer**: 第三篇第 3 问的现象：两片轴瓦的分隔区域附近过度磨损（图 3-5）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p103:e2.  
+- **root_cause**: 原因：轴瓦装入连杆内腔时两片瓦的分隔区域表面有凸出；拧紧连杆螺栓时凸出部分压在曲轴表面，产生很大径向接触压力——图 3-6 因轴瓦高度过高，径向接触压力使两片轴瓦分隔区域变形；分隔表面重新加工过或连杆螺栓紧固力矩过大是最常见原因。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p103:e2.  
+- **has_fix**: 纠正措施：轴瓦分隔区、缸体或连杆内腔若被研磨过，要重新加工连杆内腔来恢复内腔圆度；核对扭力扳手的拧紧力矩之后，还须用内径量规确认椭圆公差在允许极限内；螺栓和螺母必须按推荐的紧固力矩拧紧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p103:e2.  
+- **shown_in_figure**: 图 3-5 两片轴瓦分隔区域附近的磨损；图 3-6 轴瓦分隔区域变形的成因（图面均未目检）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p103:e2.  

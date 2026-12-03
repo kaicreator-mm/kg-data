@@ -2385,3 +2385,119 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p144:e8.  
 - **depicts**: 图19-11（轮胎的变形）对比子午线轮胎与普通斜交轮胎在垂直载荷（a）和横向力（b）两种工况下的变形，图中标注横向力。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p144:e9.  
+- **denoted_by**: 轮胎规格可以用四个名义尺寸代号来表达，即外胎直径 D、轮辋直径 d、断面宽 B 与断面高 H（标注方式见图19-12）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p145:e1.  
+- **illustrated_by**: 正文在讲解轮胎规格的 D、d、B、H 名义尺寸代号时引用图19-12「轮胎的尺寸标注」作示意。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p145:e7.  
+- **decodes_to**: 我国斜交轮胎规格采用国际标准，以 Bd 形式表示：B 是轮胎名义断面宽度的代号，d 是轮辋名义直径的代号；载重汽车与轿车的斜交轮胎，其 B 和 d 都以 in（英寸）为单位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p145:e2.  
+- **decodes_to**: 斜交轮胎规格示例 9.00-20 的含义是：轮胎名义断面宽度 9.00in，轮辋名义直径 20in。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p145:e2.  
+- **decodes_to**: 国产子午线轮胎的规格写作 BRd，其中字母 R 用来标识子午线轮胎。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p145:e3.  
+- **has_unit**: 国产轿车子午线轮胎的断面宽 B 已全部改用公制 mm；载货汽车轮胎的断面宽 B 同时存在英制 in 与公制 mm 两种；而轮辋直径 d 的单位仍保持 in（英寸）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p145:e3.  
+- **has_value**: 轮胎按扁平率（高宽比 H/B）划分系列：断面宽 B 相同时断面高 H 随扁平率不同而变化。国产轿车子午线轮胎现有 80、75、70、65、60 五个系列，各数字依次表示断面高 H 为断面宽 B 的 80%、75%、70%、65%、60%；数字越小轮胎越矮，也就是越扁平。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p145:e3.  
+- **decodes_to**: 子午线轮胎规格示例 175/70HR13 解读为：断面宽度 175mm、扁平率 70%、速度等级 H 级、轮辋直径 13in 的子午线轮胎。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p145:e3.  
+- **specified_by**: 按国标 GB2977-89 的规定，载货汽车普通断面子午线无内胎轮胎的规格用 BRd 表示；部分子午线轮胎会在规格中附加 TL 标志。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p145:e4.  
+- **decodes_to**: 无内胎轮胎规格示例 195/70SR14TL 解读为：断面宽度 195mm、扁平率 70%、速度等级 S 级的子午线轮胎，轮辋直径 14 英寸，末尾 TL 表示无内胎轮胎。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p145:e4.  
+- **has_value**: 目前国产轿车全部使用子午线结构的无内胎轮胎。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p145:e4.  
+- **has_value**: 轮胎须标明速度等级，国际标准化组织（ISO）制定的速度标志给每种速度分配一个代号；同一套速度等级对轿车与货车含义不同：轿车轮胎（P 到 S 级）指不允许超过的最高速度，货车轮胎（F 到 N 级）指随负荷降低可以超过的参考速度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p145:e5.  
+- **specified_by**: 我国参照采用 ISO 的速度标志；按 GB2978-89《轿车轮胎系列》，轿车轮胎采用速度标志表中 L 至 H 的 10 级符号及各自对应的最高行驶速度，且不同轮辋直径的轮胎其最高行驶速度还须满足表19-2 的规定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p145:e5.  
+- **has_value**: 表19-1 为速度标志表，给出各速度标志代号与对应速度（km/h）的对照；OCR 文字层中可明确归属的符号-速度对为 A2=10、A3=15、A4=20、A5=25、A6=30、A7=35、A8=40，其余速度值 50 至 270 之间的多档数值在表中可见但对应符号字母在 OCR 中缺失。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p145:e6.  
+- **has_value**: 表19-2 给出不同轮辋直径轮胎的最高行驶速度：表按轮胎结构（斜交轮胎及若干速度级别的子午线轮胎）分行，按轮辋直径 10in、12in、≥13in 分列；OCR 中可见的数字包括 120、135、145、150、160、165、180、195、210（km/h），但行列归属在 OCR 中错位。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p146:e1.  
+- **detects**: 轮胎压力监控系统（TPMS）是一种对胎内空气压力和温度进行实时自动监测的安全装置：当出现气压过低或过高、漏气、温度过高、电池电压过低或传感器故障时，系统都会立刻报警，提醒驾驶员及时检查处理轮胎，保障行车安全。轮胎使用状况直接影响汽车安全性，轻则爆胎，重则车辆失控造成重大事故，因此安装 TPMS 十分必要。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p146:e2.  
+- **mandated_by**: 许多国家已制定法规，分阶段要求新出厂的汽车强制安装 TPMS。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p146:e2.  
+- **has_type**: TPMS 的基本形式之一是直接式 TPMS（Pressure Sensor Based TPMS，缩写为 PSB TPMS）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p146:e3.  
+- **has_type**: TPMS 的另一种基本形式是间接式 TPMS（借用车轮转速信号判断胎压，正文以序号②引出）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p146:e3.  
+- **has_value**: 直接式 TPMS 的工作原理：利用安装在每个轮胎内部的压力传感器直接测量轮胎气压，再由无线电发射器把压力信息从轮胎内部发送到射频接收器系统，最后由仪表显示各轮胎气压数据，或直接用报警指示灯提示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p146:e3.  
+- **has_value**: 间接式 TPMS 的工作原理：借助汽车自身 ABS 系统的轮速传感器，比较各轮胎之间的转速差别来监测胎压；轮胎气压降低会使轮胎直径变小，同等车速下该轮转速就与其他正常轮胎不同，这种差异即可触发系统警报。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p146:e3.  
+- **outperforms**: 由于直接式 TPMS 在功能和性能上都优于间接式 TPMS，目前一般汽车所配置的 TPMS 大都采用直接式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p146:e3.  
+- **consists_of**: 汽车上典型的直接式 TPMS 包含传感器、控制单元、无线电发射器、射频接收器，以及锂电池等部分。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p146:e4.  
+- **connected_to**: 在图19-13 所示的轿车轮胎压力监控系统中，轮胎压力监控系统控制单元连接在 CAN 总线上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p146:e4.  
+- **connected_to**: 同一系统中每个车轮配有一个轮胎压力传感器，每个车轮罩内各安装一个轮胎压力监控发射器；发射器、接收器与天线三者经 LIN 总线接到控制单元上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p146:e4.  
+- **has_part**: 图19-13「轿车轮胎压力监控系统示意」的图注标出四个部分：1 为 TPMS 天线，2 为 TPMS 控制单元，3 为 TPMS 传感器，4 为轮胎压力传感器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p146:e5.  
+- **has_value**: TPMS 工作过程（传感端）：传感器负责检测轮胎的压力与温度，轮胎压力传感器上还装有离心力传感器，可识别车轮是否在转动；传感器与发射器模块连接成一体，固定在气门芯、轮胎轮毂上或直接放置在轮胎胎面里（图19-14），把测得的压力与温度信号转换成电信号后经无线发射装置发出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p147:e1.  
+- **has_value**: TPMS 工作过程（接收显示端）：传感器发出的无线电信号由接收器接收，信号中带有传感器 ID，控制单元据此识别信息来自哪个传感器及其安装位置；经控制单元处理后送到驾驶台上的显示器，在行驶中实时监视，显示方式可采用 LED、LCD 或语音提示等（图19-15）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p147:e1.  
+- **illustrated_by**: 图19-14「轮胎压力传感器的位置」示出轮胎压力传感器（与发射器模块一体）在车轮上的安装位置。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p147:e2.  
+- **illustrated_by**: 图19-15「轮胎压力监控系统的显示」示出 TPMS 在驾驶台上的显示界面样式。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p147:e3.  
+- **has_level**: 车轮和轮胎的维护应结合车辆维护强制执行；轮胎维护分为日常维护、一级维护和二级维护三个等级（任务2「车轮、轮胎的维护与检修」之 2.1 节）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p147:e4.  
+- **has_value**: 轮胎日常维护（2.1.1）由出车前、行车中、收车后三个阶段的检视组成，核心是查看轮胎气压以及有无不正常的磨损和损伤，并及时消除造成异常磨损与损伤的因素。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p147:e4.  
+- **includes_step**: 出车前检视内容：① 用气压表核对轮胎气压是否符合规定，查看气门嘴有无漏气、气门帽是否齐全、气门嘴有无碰擦制动鼓；② 检查轮胎螺母紧固情况，以及翼子板、挡泥板、货厢等有无碰擦轮胎；③ 清点随车工具（撬胎棒、千斤顶、轮胎螺母套筒扳手、气压表、手锤、挖石子钩等）是否齐全。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p147:e5.  
+- **includes_step**: 行驶中检视内容：① 结合途中停车、装卸等机会进行；② 查看轮胎螺母是否松动，以及翼子板、挡泥板、货厢与轮胎之间有无碰擦；③ 及时发现并挖出轮胎夹石及花纹里的石子、杂物；④ 检查轮胎气压并用手摸试轮胎温度；⑤ 查看胎面与胎侧有无异常磨损和损伤、轮辋有无损伤。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p147:e6.  
+- **includes_step**: 收车后检视内容：① 停车场地应保持干燥清洁、无油污，严寒地区要扫除场上冰雪，防止轮胎与地面冻结；② 停车后检查轮胎有无漏气，查出原因并排除；③ 检查花纹并挖出夹石与花纹中的石子、杂物；④ 查看轮胎螺母有无松动、备胎架装置是否牢固、车辆机件有无碰擦轮胎；⑤ 若途中换用过备胎，收车后应及时把损坏轮胎送修。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p147:e7, book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p148:e1.  
+- **includes_step**: 轮胎一级维护（2.1.2）作业内容：① 紧固轮胎螺母，查气门嘴是否漏气、气门帽是否齐全，损坏或缺少立即修理补齐；② 挖出夹石与花纹内石子杂物，较深伤洞用生胶填塞——外胎刺伤后不及时修补，水汽进入胎体会锈蚀钢丝帘线，易造成轮胎早期损坏；③ 检查轮胎磨损，发现不正常磨损或起鼓、变形应查明原因并排除；④ 需要检查外胎内部时拆卸解体，有损伤及时修补；⑤ 检查轮胎搭配以及轮辋、挡圈、锁圈是否正常；⑥ 检查轮胎（含备胎）气压并按标准补足；⑦ 检查轮胎有无与其他机件刮碰、备胎架是否完好紧固，不符合要求予以排除。全部完成后填写维护记录。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p148:e2.  
+- **includes_step**: 轮胎二级维护（2.1.3）在一级维护全部作业之外增加：① 拆卸轮胎，按轮胎标准测出胎面花纹磨耗、周长和断面宽的变化量，以此作为换位与搭配的依据；② 解体检查：a. 胎冠、胎肩、胎侧及胎内有无内伤、脱层、起鼓、变形；b. 内胎、垫带有无咬伤、折皱，气门嘴、气门芯是否完好；c. 轮辋、挡圈、锁圈有无变形、锈蚀，视情况涂漆；d. 轮辋螺栓孔有无过度磨损或裂纹；③ 排除解体检查发现的故障后装合充气；④ 高速车辆应做轮胎动平衡；⑤ 按规定进行轮胎换位；⑥ 发现不正常磨损或损坏应查明原因并排除。完成后填写维护记录。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p148:e3.  
+- **has_part**: 图19-16「轮胎换位（一）」示出斜交轮胎与子午线轮胎的四轮换位和五轮换位路线，图中区分交叉换位与循环换位两种方式并标注备胎位置（据 OCR 图注文字登记）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p148:e4.  
+- **has_part**: 图19-17「轮胎换位（二）」分两个分图：(a) 为交叉换位，(b) 为单边换位（据 OCR 图注文字登记）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p148:e5.  
+- **has_value**: 轮胎换位在二级维护中非常重要：按时且正确地换位能让各轮胎磨损均匀，可使使用寿命延长约 20%；换位应结合车辆的二级维护定期进行。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p149:e1.  
+- **uses_method**: 常用的轮胎换位方法之一是交叉换位法（见图19-16）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p149:e1.  
+- **uses_method**: 常用的轮胎换位方法之二是循环换位法（见图19-16）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p149:e1.  
+- **swapped_by**: 六轮二桥汽车若装用普通斜交轮胎，通常采用交叉换位法，换位时同时把轮胎翻面；四轮二桥汽车使用斜交轮胎时同样可以采用交叉换位法（图19-17a）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p149:e1.  
+- **swapped_by**: 子午线轮胎适宜采用单边换位法（图19-17b）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p149:e1.  
+- **has_value**: 检查胎面花纹深度的必要性（2.2.1）：轮胎磨损过甚、花纹过浅是重要的不安全因素；资料表明轮胎全部问题中约 90% 发生在其寿命的最后 10% 时间内；过度磨损的轮胎除容易爆破外还会使汽车操纵稳定性变坏；雨中高速行驶时轮胎无法把水全部排出，会在胎面与路面之间的水膜上滑动导致失控，花纹越浅水滑倾向越严重，因此日常维护和各级维护都应检查花纹深度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p149:e2.  
+- **has_limit**: 花纹深度的停用标准：按相关规定，轿车轮胎胎冠花纹磨损至磨耗标志（图19-18）即应处理，载重汽车轮胎胎冠花纹磨到只剩 2~3mm 时应停止使用并进行翻新；测量花纹深度应使用深度尺。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p149:e3.  
+- **has_value**: 用花纹深度估算轮胎成色与磨损速度：若新胎花纹深度 17mm、磨损残留极限 3mm，则允许磨损约 14mm；已磨掉 7mm 说明成色为 1/2。若该车轮胎行驶里程定额（新胎到翻新）为 70000km，则每千公里花纹磨损应约 0.2mm；若实际每千公里磨损达 0.4mm，说明只能实现定额的一半，这种现象称为「吃胎」。经常测量花纹深度可及时发现吃胎，以便查明原因予以消除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p149:e4.  
+- **illustrated_by**: 图19-18「轮胎磨损标志」的图注标出两处：1 为侧向磨损标志，2 为横断面上的磨损标志。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p149:e5.  
+- **has_cause**: 检查轮胎花纹异常磨损（2.2.2）能发现故障的早期征兆与原因，便于及时排除影响轮胎寿命的不良因素。轮胎异常磨损除磨损过快外还有多种特征；其成因除气压过高或过低外，主要是底盘技术状况变坏，包括前轮定位失准、轮毂轴承松旷、横拉杆球节与主销衬套间隙过大、车轮不平衡、轮辋变形或不配套、车桥或车架变形、钢板弹簧技术状况不良等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p149:e6.  
+- **has_symptom**: 前轮轮胎偏磨的故障现象包括：轮胎胎肩磨损、胎冠磨损、轮胎一侧磨损以及羽片状磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p149:e7.  
+- **has_cause**: 前轮偏磨的故障原因（书中 a~d 条）：a. 前轮定位及操纵特性失调；b. 轮胎以极限横向偏离角滚动最终会导致偏磨，并伴纹槽磨凿特征、胎面出现细缝，路面行驶时间一长轮胎最终出现「磨光」效应；c. 在多弯道路段高速行驶时轮胎外胎肩磨损尤其严重；d. 外胎肩磨光及外胎花纹严重磨损可归因于调整转弯，即驾驶方式是这类磨损的直接原因。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p149:e7.  
+- **has_cause**: 前轮偏磨的故障原因（书中 e~f 条）：e. 为使操纵特性最佳，须把行驶系统车轮定位的外倾角调整到规定值，轮胎在偏离规定值的状态下运转必然导致单侧严重磨损；f. 尤其在车轮定位外倾角失准时，轮胎偏磨更严重，同时会加剧轮胎的对角线磨蚀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p150:e1.  
+- **remedied_by**: 前轮偏磨的排除方法：要使车轮定位角调整正确，停车时避免车轮碰撞马路缘；适当选择前束可让前束引起的侧向力与车轮外倾引起的侧向力相互抵消，从而避免轮胎横向滑磨造成的异常磨损。子午线轮胎胎侧软、胎冠硬，主要变形区在胎侧，其外倾角产生的侧向力比斜交轮胎小，因此为平衡该侧向力所需的前束值可相应减小——装子午线轮胎的汽车前束值应比斜交轮胎的小；载货汽车前束一般为 0~3mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p150:e1.  
+- **has_value**: 轮胎胎冠磨损：故障现象是常出现在长距离高速行驶的驱动车轮上；原因是高速时离心力使胎面中央的轮胎直径伸长量大于胎肩，胎面中央与地面磨损加剧，扁平率大的轮胎上更明显；不能用降低气压来缓减，充气压力也不得低于规定值，否则影响行车安全；排除方法是让驱动车轮与非驱动车轮的轮胎适时换位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p150:e2.  
+- **has_value**: 轮胎吃角磨损（又称对角线磨损）：故障现象是磨损通常与轮胎周向成 45° 角，多数情况只有一处，也可能沿圆周出现多处；故障原因是约 90% 发生在前驱动车辆的非驱动轮上，且外倾角越大磨损越重；排除方法为适当降低轮胎气压可减小此类磨损，两后轮的车轮定位角应保持一致，已发生此种磨损时应把轮胎换位到驱动轮上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p150:e3.  
+- **has_value**: 轮胎锯齿形磨损：故障现象是花纹块形成阶梯形磨损。故障原因是轮胎着地时花纹块不均匀变形，非驱动车轮比驱动车轮更严重，新轮胎也较多发生（花纹块高度越大弹性变形越大）；沿行驶方向看花纹块前端比后端高。会导致严重锯齿形磨损的因素包括：整车车轮定位值偏高、维护时轮胎充气压力不符合规定、粗糙的开式花纹、使用磨损率低且力传递小的轮胎（如前轮驱动车辆的后轮更易形成）、驾驶方式不当（如极端转弯）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p150:e4.  
+- **remedied_by**: 锯齿形磨损的排除方法：非单一运转方向的轮胎一旦形成锯齿形磨损，必须改变轮胎旋转方向；磨损及滚动噪声严重的车辆必须两轮交叉换位，可迅速减缓磨损；前轮驱动车辆前轮磨损相对更重，换位后效果更明显；换位后轮胎滚动噪声可能略增，行驶 500~1000km 后即可恢复到正常水平。单一旋转方向的轮胎（子午线轮胎）后轮锯齿形磨损严重时（前轮驱动车辆居多），必须把前、后轮换位；若某一车桥轮胎外缘锯齿形磨损严重，则须将两车轮轮胎沿轮辋转动一个角度，改变其相对车桥的位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p150:e4.  
+- **has_cause**: 轮胎磨损还与底盘技术状况相关：轮毂轴承松旷、轮辋变形会使汽车行驶中轮胎摆动，磨损加剧；钢板弹簧过软会缩小轮胎与汽车凸出部分的距离，满载行驶于不平道路时轮胎会与挡泥板、车厢或其他凸出部分摩擦，造成机械损伤；制动器调整不当、各轮制动力不均匀或制动拖滞同样会造成胎面异常磨损，缩短轮胎寿命。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p150:e5.  
