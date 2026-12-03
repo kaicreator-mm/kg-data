@@ -3490,3 +3490,91 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p251:e1.  
 - **has_working_process**: 双向自增力式制动器（结构原理见图11-14）行车制动时，两个制动蹄在相同的轮缸促动力 Fs 作用下一起向外张开并压靠到旋转的制动鼓上，摩擦力使两蹄都沿顺时针方向移动；在后制动蹄（件3）尚未顶靠支承销（件5）之前，前制动蹄（件1）与制动鼓产生的切向合力绕下支点的力矩同促动力造成的力矩同向，因此前蹄为领蹄。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p251:e1.  
+- **has_behavior**: 双向自增力式制动器在倒车制动时两制动蹄的工作情况与前进制动时正好相反，此时自动增力效果由前制动蹄获得（后制动蹄顶靠支承销后也成为领蹄且对制动鼓的压力比前制动蹄更大，是前进制动时的情形）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e1.  
+- **named_because**: 由于在行车制动和倒车制动两种工况下该制动器都能产生自动增力作用，因此被称为双向自增力式制动器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e1.  
+- **has_figure**: 图11-14为双向自增力式制动器示意图，图注标注的件号为：1—前制动蹄，2—可调顶杆，3—后制动蹄，4—制动轮缸，5—支承销（仅按图注登记，图未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e3.  
+- **has_definition**: 盘式制动器摩擦副中的旋转元件是一个以端面进行工作的金属圆盘，该圆盘称为制动盘；其固定元件有多种结构形式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e2.  
+- **has_subtype**: 根据固定元件的结构形式不同，盘式制动器大体可分为两类，其中一类为钳盘式制动器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e2.  
+- **has_subtype**: 根据固定元件的结构形式不同，盘式制动器大体可分为两类，其中另一类为全盘式制动器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e2.  
+- **has_structure**: 钳盘式制动器的固定元件是制动块，它由工作面积不大的摩擦块和金属背板组成，每个制动器装2～4块；制动块连同其促动装置安装在一个钳型支架内，该支架横跨制动盘的两侧，合起来总称为制动钳。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e2.  
+- **has_subtype**: 钳盘式制动器根据制动钳的结构形式不同分为两种，其中一种为定钳盘式制动器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e2.  
+- **has_subtype**: 钳盘式制动器根据制动钳的结构形式不同分为两种，其中另一种为浮钳盘式制动器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e2.  
+- **has_structure**: 在定钳盘式制动器上，制动盘与车轮连接并随之一起转动；制动钳支架跨在制动盘两侧，其中布置轮缸活塞，活塞端部粘有摩擦片；整个制动钳通过螺栓固定在桥壳或转向节上，既不能转动，也无法沿轴向移动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e2.  
+- **has_figure**: 图11-15为定钳盘式制动器结构简图，图注标注的件号为：1—制动钳支架，2—摩擦片，3—轮缸活塞，4—制动盘，5—密封圈（仅按图注登记，图未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e4.  
+- **has_behavior**: 定钳盘式制动器制动时，高压制动液被压入两侧制动轮缸推动轮缸活塞，使两个制动摩擦片同时压向制动盘而产生制动作用；此时活塞上矩形橡胶密封圈的刃边在活塞摩擦力作用下产生弹性变形，其极限变形量应等于制动器间隙为设定值时完全制动所需的活塞行程。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e1.  
+- **has_behavior**: 定钳盘式制动器解除制动时，活塞在密封圈的弹力作用下回位，直到密封圈变形完全消失为止，此时摩擦片与制动盘之间的间隙就是设定间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e1.  
+- **has_behavior**: 若定钳盘式制动器存在过量间隙，制动过程中密封圈的变形一旦到达极限，液压仍会推动轮缸活塞克服密封圈的摩擦力继续前移，直至完全制动；解除制动后，密封圈把活塞拉回的距离正好对应制动器间隙恢复到设定值，间隙自动调整即由此实现。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e1.  
+- **has_structure**: 浮钳盘式制动器的制动钳是浮动的，能够相对于制动盘做轴向移动；只在制动盘的内侧设置油缸用以驱动内侧制动块，而外侧制动块附着在钳体上，制动时随制动钳一起做轴向移动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e2.  
+- **has_behavior**: 浮钳盘式制动器制动时，内侧活塞及摩擦片在液压作用力F1作用下向制动盘方向移动并压向制动盘；与此同时，液压的反作用力F2推动制动钳体向相反方向移动，使外侧摩擦片也压靠到制动盘上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e2.  
+- **has_function**: 浮钳盘式制动器导向销上的橡胶衬套能够稍微变形以消除制动器间隙，并且可以使导向销免受泥污；解除制动时，橡胶衬套释放出来的弹性能有助于外侧制动块离开制动盘；活塞密封圈则使活塞回位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e2.  
+- **has_behavior**: 浮钳盘式制动器若产生了过量的间隙，活塞会相对于密封圈滑移，借此实现制动器间隙的自动调整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e2.  
+- **has_advantage**: 同定钳盘式相比，浮钳盘式采用单侧油缸、结构更简单，制动器在轴向与径向上的尺寸都更小，因而有机会布置得离车轮轮毂更近；正因为优点较多，近年来它在轿车及轻型载货汽车上得到了广泛应用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e2.  
+- **has_figure**: 图11-16为浮钳盘式制动器结构示意图，图注标注的件号为：1—制动钳体，2—导向销，3—制动钳支架，4—制动盘（仅按图注登记，图未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e4.  
+- **has_structure**: 重型和超重型载货汽车需要更大的制动力，因而采用全盘式制动器；这种制动器摩擦副中的固定元件与旋转元件都做成圆盘形，分别叫固定盘和旋转盘，其结构原理同摩擦离合器相似。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e3.  
+- **has_advantage**: 盘式制动器与鼓式制动器相比的优点：鼓式制动器单面传热、内外两面温差大导致制动鼓变形，长时间制动后制动鼓因高温膨胀而减弱制动效能，而盘式制动器两面传热、圆盘旋转易冷却、不易变形、制动效果好；长时间使用后制动盘因高温膨胀反而使制动作用增强；且结构简单、维修方便、容易实现间隙自动调整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e3.  
+- **has_disadvantage**: 盘式制动器的不足在于：摩擦片直接压在圆盘上，不存在自动摩擦增力作用，所以系统里要另外装设动力辅助装置；若要兼用驻车制动，所需加装的驻车制动传动装置比鼓式制动器的复杂，因此把它用于后轮时会受到限制。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e3.  
+- **has_figure**: 图11-17为一汽宝来轿车前轮制动器的结构图，图注标注的件号为：1—制动盘，2—制动摩擦片，3—制动钳，4—带环形连接和中空螺栓的制动管，5、8—车轮轴承，6—ABS车轮转速传感器，7—防溅板，9—卡簧，10—带齿圈的轮毂（仅按图注登记，图未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p254:e2.  
+- **has_characteristic**: 在各种动力制动传动装置中，气压式出现得最早；它以空气压缩机产生的压缩空气作为制动能源，制动力大、制动灵活，因而被广泛用于中型和重型载货汽车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p254:e1.  
+- **has_structure**: 解放CA1091型汽车采用双回路气压制动系统。发动机带动空气压缩机，压缩空气先经过单向阀进入湿储气筒；湿储气筒上装有安全阀、取气阀与油水放出阀；压缩空气在筒内得到冷却并完成油水分离，随后经两个单向阀分别送入储气筒的前腔与后腔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p254:e1.  
+- **has_structure**: 该系统中，储气筒的前腔与串联双腔式制动阀的上腔相连，用来控制后轮制动；储气筒的后腔与制动阀的下腔相连，用来控制前轮制动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p254:e1.  
+- **has_function**: 储气筒前、后两腔的气压还通过三通管分别引到双指针空气压力表的两个传感器上；该压力表的上指针显示储气筒前腔的气压，下指针显示后腔的气压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p254:e1.  
+- **has_function**: 前制动管路同时还接通挂车制动控制阀，该阀将由湿储气筒通向挂车的通路切断；由于挂车采用放气制动，所以当湿储气筒通往挂车的通路被切断时，挂车也同时制动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p254:e1.  
+- **has_figure**: 图11-18为解放CA1091型汽车气压制动系统示意图，图注标注的件号为：1—空气压缩机，2—卸荷阀，3—单向阀，4—取气阀，5—湿储气筒，6—油水放出阀，7—安全阀，8—单向阀，9—挂车制动控制阀，10—分离开关，11—连接头，12—气压过低报警开关，13—后轮制动气室，14、17—制动灯开关，15—储气筒，16—串联双腔式制动阀，18—前轮制动气室，19—双指针空气压力表，20—气压调节阀（仅按图注登记，图未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p255:e2.  
+- **has_limit**: 储气筒中的气压在正常情况下应不超过0.8MPa；一旦超过该值，气压调节阀便起作用，使空气压缩机卸荷空转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p255:e1.  
+- **has_limit**: 万一调节阀或空气压缩机的卸荷装置失效，湿储气筒上装的安全阀仍能起作用，把储气筒内的气压限制在0.85MPa以内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p255:e1.  
+- **has_limit**: 储气筒气压一旦低于0.45MPa，气压过低报警开关的触点就会闭合而接通电路：报警灯点亮，蜂鸣器同时发出音响，驾驶人此时应立即停车、排除故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p255:e1.  
+- **has_behavior**: 驾驶人踩下制动踏板时，经踏板机构拉动串联双腔式制动阀的拉臂，储气筒前腔与后腔的压缩空气便穿过制动阀，分别送入后制动气室和前制动气室，促动制动器产生制动；与此同时，前制动管路里的压缩空气也进入挂车制动控制阀，使挂车一起制动；当放松踏板时，制动阀让制动气室与大气相通，制动随之解除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p255:e1.  
+- **has_function**: 空气压缩机的作用是产生制动所用的压缩空气并输送到储气筒中；其结构有单缸式和双缸式两种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p255:e1.  
+- **is_driven_by**: 空气压缩机一般安装在气缸体或气缸盖的一侧，其驱动方式有两种：一种由发动机经风扇带轮和V带来驱动；另一种由发动机曲轴上的正时齿轮经齿轮机构来驱动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p255:e1, book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p256:e1.  
+- **has_function**: 调压阀的功用是把供气管路内压缩空气的压力调节并维持在规定范围之内，同时让空气压缩机能够卸荷空转，以降低发动机的功率损失。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p256:e1.  
+- **has_figure**: 图11-19为空气压缩机卸荷装置与调压阀工作原理示意图，图注标注的件号为：1—曲柄连杆式空气压缩机，2—储气筒，3—调压阀，4—空气压缩机进气滤清器（仅按图注登记，图未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p256:e2.  
+- **has_function**: 在汽车气压制动系中，制动阀是主要的控制装置：它控制从储气筒进入制动气室或挂车制动阀的压缩空气量，并具有渐近变化的随动作用，从而保证作用于制动器上的力同施加在制动踏板上的力成正比。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p256:e1.  
+- **has_type**: 制动阀的结构形式很多，但工作原理类似；按汽车制动系回路的不同可分为单腔式、双腔式与三腔式三类，双腔式内部再分串联式和并联式，三腔式则多采用并联式。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p256:e1.  
+- **has_structure**: 解放CA1092型汽车采用串联双腔活塞式制动阀，它由上盖、上阀体、中阀体、下阀体等通过螺钉连接成一体，各连接件之间都装有密封垫；下阀体上设有进出气孔A2与B2，分别通往前桥储气筒、前桥制动气室；中阀体上的进出气孔A1与B1则通往后桥储气筒、后桥制动气室。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p256:e1.  
+- **has_structure**: 该制动阀的上、下活塞与壳体之间均装有密封圈；下活塞由一大一小两个活塞套装而成，其中的下腔小活塞总成能相对于下腔大活塞向下单独运动；下腔阀门滑套在下阀体的中心孔内（该孔装有密封圈），上腔阀门则滑套在下腔小活塞上端的中空芯管上，其外圆还装有密封隔套。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p256:e1.  
+- **has_behavior**: 串联双腔活塞式制动阀开始制动时：驾驶人踩下制动踏板，拉臂绕销轴19做顺时针转动（参见图11-20），经滚轮3和推杆4压缩平衡弹簧5，同时推动上腔活塞8下移；上腔活塞先消除其下端与上腔阀门11之间的排气间隙，随后把上腔阀门推开；于是，储气筒前腔来的压缩空气经进气口A1，穿过上阀门与中阀体10上阀座之间形成的进气间隙进入G腔，再经出气口B1送入后制动气室。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p256:e1.  
+- **has_figure**: 图11-20为解放CA1092型汽车制动阀，分a）结构与b）外形两部分；图注标注的件号为：1—下腔小活塞回位弹簧，2—下腔大活塞，3—滚轮，4—推杆，5—平衡弹簧，6—上盖，7—上阀体，8—上腔活塞，9—上腔活塞回位弹簧，10—中阀体，11—上腔阀门，12—下腔小活塞总成，13—下阀体，14—下腔阀门，15—防尘片，16—调整螺钉，17—锁紧螺母，18—拉臂，19—销轴；气口标注为：A1、A2—进气口，B1、B2—出气口，C—排气口，D—上腔排气孔，E、F—通气孔（仅按图注登记，图未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p257:e1.  

@@ -1,11 +1,19 @@
 policy: equal normalized label+kind across books -> SAME_AS_CANDIDATE only; no auto same_as_verified; vehicle/transmission-variant merging forbidden without review
-candidates_total: 238
+candidates_total: 265
 candidates:
 - label_normalized: abs系统
   kind: System
   candidate_entity_ids:
   - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0512
   - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0306
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
+- label_normalized: egr阀
+  kind: Component
+  candidate_entity_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2007
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k194
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1105
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: o形密封圈
@@ -135,6 +143,37 @@ candidates:
   - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1609
   - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k1925
   - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2011
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2308
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
+- label_normalized: 主销
+  kind: Component
+  candidate_entity_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1118
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1214
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1536
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1018
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
+- label_normalized: 主销内倾角
+  kind: Parameter
+  candidate_entity_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1265
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1024
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
+- label_normalized: 主销后倾角
+  kind: Parameter
+  candidate_entity_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1262
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1023
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
+- label_normalized: 从动桥
+  kind: Concept
+  candidate_entity_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1245
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1013
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: 从动盘
@@ -180,6 +219,13 @@ candidates:
   - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k172
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
+- label_normalized: 传动链
+  kind: Component
+  candidate_entity_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0818
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2304
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
 - label_normalized: 传统点火系统
   kind: system
   candidate_entity_ids:
@@ -206,6 +252,7 @@ candidates:
   candidate_entity_ids:
   - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0427
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1528
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2013
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: 储液罐
@@ -342,6 +389,13 @@ candidates:
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0725
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
+- label_normalized: 制动气室
+  kind: Component
+  candidate_entity_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0426
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2024
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
 - label_normalized: 制动液
   kind: Material
   candidate_entity_ids:
@@ -354,6 +408,7 @@ candidates:
   kind: Component
   candidate_entity_ids:
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1220
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2007
   - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0813
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
@@ -382,12 +437,33 @@ candidates:
   - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0412
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
+- label_normalized: 制动钳
+  kind: Component
+  candidate_entity_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2008
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0816
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
 - label_normalized: 制动鼓
   kind: Component
   candidate_entity_ids:
   - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0817
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1921
   - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0928
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
+- label_normalized: 前制动蹄
+  kind: Component
+  candidate_entity_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2029
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0209
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
+- label_normalized: 前轴
+  kind: Component
+  candidate_entity_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1116
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1016
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: 前驱动桥
@@ -581,6 +657,13 @@ candidates:
   - book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k16
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
+- label_normalized: 变矩器
+  kind: Component
+  candidate_entity_ids:
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k0214
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2322
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
 - label_normalized: 变速器
   kind: Component
   candidate_entity_ids:
@@ -620,6 +703,7 @@ candidates:
 - label_normalized: 变速杆
   kind: Component
   candidate_entity_ids:
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1110
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0620
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0637
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0671
@@ -631,6 +715,13 @@ candidates:
   candidate_entity_ids:
   - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k04104
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1513
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
+- label_normalized: 后制动蹄
+  kind: Component
+  candidate_entity_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2030
+  - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0208
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: 后驱动桥
@@ -847,6 +938,13 @@ candidates:
   - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k0428
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
+- label_normalized: 悬架
+  kind: System
+  candidate_entity_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1401
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1003
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
 - label_normalized: 手控阀
   kind: Component
   candidate_entity_ids:
@@ -910,11 +1008,49 @@ candidates:
   - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0456
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
+- label_normalized: 支持桥
+  kind: Component
+  candidate_entity_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1244
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1011
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
 - label_normalized: 散热器
   kind: component
   candidate_entity_ids:
   - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k61
   - book:1P_0J0vEH3HmWTTIsDSTVOu-p028CBMa1:ent:k03
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
+- label_normalized: 整体式转向桥
+  kind: Component
+  candidate_entity_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1114
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1269
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1014
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
+- label_normalized: 整体式转向驱动桥
+  kind: Component
+  candidate_entity_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1120
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1201
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1033
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
+- label_normalized: 断开式转向桥
+  kind: Component
+  candidate_entity_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1115
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1260
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1015
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
+- label_normalized: 断开式转向驱动桥
+  kind: Component
+  candidate_entity_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1121
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1034
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: 无内胎轮胎
@@ -933,6 +1069,13 @@ candidates:
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0356
   - book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k12
   - book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k31
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
+- label_normalized: 曲轴位置（ckp）传感器
+  kind: Component
+  candidate_entity_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2009
+  - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k142
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: 有内胎轮胎
@@ -1108,6 +1251,7 @@ candidates:
   kind: Component
   candidate_entity_ids:
   - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0601
+  - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1116
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0710
   - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1529
   status: PENDING_SOURCE_VERSION_REVIEW
@@ -1131,6 +1275,13 @@ candidates:
   candidate_entity_ids:
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1316
   - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0710
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
+- label_normalized: 湿储气筒
+  kind: Component
+  candidate_entity_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k125
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2012
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: 火花塞
@@ -1189,6 +1340,7 @@ candidates:
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1406
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1505
   - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0422
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1007
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: 球头销
@@ -1232,6 +1384,7 @@ candidates:
   kind: Component
   candidate_entity_ids:
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1914
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2002
   - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0431
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
@@ -1302,6 +1455,13 @@ candidates:
   - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0218
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0360
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0405
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
+- label_normalized: 空气压缩机
+  kind: Component
+  candidate_entity_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k123
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2020
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: 空气弹簧
@@ -1520,6 +1680,22 @@ candidates:
   - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0724
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
+- label_normalized: 车架
+  kind: Component
+  candidate_entity_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1102
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1424
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1002
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
+- label_normalized: 车桥
+  kind: Component
+  candidate_entity_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1103
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1425
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1001
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
 - label_normalized: 车轮
   kind: Component
   candidate_entity_ids:
@@ -1529,6 +1705,7 @@ candidates:
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1301
   - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0409
   - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0702
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1004
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: 车轮与轮胎
@@ -1577,6 +1754,13 @@ candidates:
   - book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k21
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
+- label_normalized: 转向桥
+  kind: Component
+  candidate_entity_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1113
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1009
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
 - label_normalized: 转向盘
   kind: Component
   candidate_entity_ids:
@@ -1600,6 +1784,7 @@ candidates:
   - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0444
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1117
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1535
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1017
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: 转向节臂
@@ -1615,6 +1800,13 @@ candidates:
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1627
   - book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0308
   - book:1ZiUmJc4H0A4-NTido4rikoOmWnZV1Czd:ent:k0413
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
+- label_normalized: 转向驱动桥
+  kind: Component
+  candidate_entity_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1119
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1012
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: 转向齿条
@@ -1634,6 +1826,7 @@ candidates:
   - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0413
   - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0612
   - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0703
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1019
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: 轮胎
@@ -1775,6 +1968,7 @@ candidates:
   - book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k0302
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0711
   - book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ent:k1606
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2329
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: 阀体
@@ -1814,6 +2008,7 @@ candidates:
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1405
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1501
   - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0421
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1008
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: 飞轮
@@ -1824,6 +2019,13 @@ candidates:
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k0363
   - book:197fgux-sQ8YPhRkInFu0ojbah88W_plL:ent:k41
   - book:1yarCr2eoTyjTUYIXzN3z2zZpGCxMnlTY:ent:k33
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
+- label_normalized: 驱动桥
+  kind: Component
+  candidate_entity_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k0343
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1010
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
 - label_normalized: 驱动桥
@@ -1857,10 +2059,18 @@ candidates:
   - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0722
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity
+- label_normalized: 麦弗逊式独立悬架
+  kind: System
+  candidate_entity_ids:
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1509
+  - book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1036
+  status: PENDING_SOURCE_VERSION_REVIEW
+  message: Equal label/kind does not prove identity
 - label_normalized: 鼓式制动器
   kind: Component
   candidate_entity_ids:
   - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1913
+  - book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2009
   - book:1T9dVTEIY-sCSPdYrKDLE42k5phfSxbfN:ent:k0428
   status: PENDING_SOURCE_VERSION_REVIEW
   message: Equal label/kind does not prove identity

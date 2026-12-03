@@ -1847,3 +1847,161 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p121:e1.  
 - **shift_sequence**: D3 与 D4 之间变换需要单向离合器 F0 在中间协调：离合器 C0 的泄油和制动器 B0 的加油必须同时进行；为防止同时挂入两个档引起运动干涉，液压元件泄油速度快于加油速度，故 D3 升 D4 中会出现 C0 与 B0 均不工作的阶段，此时超速太阳轮既不与超速行星架连接也不被固定，F0 阻止超速太阳轮转速超过超速行星架而将其连在一起（如同 C0 仍在工作）；B0 接合后超速太阳轮被固定，F0 不妨碍超速行星架转动，自动变速器进入 D4 档。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p121:e1.  
+- **has_shift_role**: 从D4档降到D3档的过程中，制动器B0退出接合之后，由单向离合器F0立即把超速行星架同超速太阳轮连上而进入D3档；等离合器C0接合之后，改由C0承担主要的连接作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e1.  
+- **is_defined_as**: 改进辛普森式行星齿轮机构是在辛普森式基础上改动连接关系而来：把原机构的太阳轮拆开，使两个行星排的太阳轮各自独立运动，并把前架后圈或前圈后架连为整体充当整个机构的输出端。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e2.  
+- **has_value**: 由两个单级单排行星齿轮机构加上相应的换档执行元件，改进辛普森式机构最多能够做出四个前进档加一个倒档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e2.  
+- **is_used_by**: 书中指出，日本马自达、日产以及美国通用、福特这些汽车公司所采用的变速器，多数使用改进辛普森式行星齿轮机构。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e2.  
+- **has_predecessor**: FN4A-EL属于新开发的电控四速自动变速器，其前身为FB4A-EL；同前身相比，它的零件数量明显削减，体积变小，质量变轻。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e3.  
+- **has_application**: 一汽生产的马自达6和海南马自达轿车都装备FN4A-EL；两个车型的该变速器基本结构相同，差别只在最终速比与控制系统，所以书中放在一起讲解。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e3.  
+- **has_component**: FN4A-EL齿轮变速机构的总体构成是两个行星排加6个换档执行元件，其中离合器3个、制动器2个（一个为片式、一个为带式）、单向离合器1个。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e4.  
+- **has_structure**: FN4A-EL采用改进辛普森式机构：前、后行星排的太阳轮各自独立运动；前排行星架同后排内齿圈连成一体，充当动力输出端；前排太阳轮、后排太阳轮、后排行星架与前排内齿圈这四个元件，都能够借助离合器接合而成为整个变速器的输入端。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e4.  
+- **is_output_of**: 前排行星架与后排内齿圈连成一体的组件（前架后圈），是FN4A-EL变速器的动力输出端。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e4.  
+- **has_value**: 表5-5中列出的变速器型号为FN4A-EL。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e5.  
+- **has_value**: 表5-5给出FN4A-EL的1档齿轮传动比为2.186。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e5.  
+- **has_value**: 表5-5给出FN4A-EL的2档齿轮传动比为1.497。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e5.  
+- **has_value**: 表5-5给出FN4A-EL的3档齿轮传动比为1.000。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e5.  
+- **has_value**: 表5-5给出FN4A-EL的4档齿轮传动比为0.725。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e5.  
+- **has_value**: 表5-5给出FN4A-EL的倒档齿轮传动比为2.648。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e5.  
+- **has_value**: 表5-5（续）按发动机型号列出末端齿轮传动比：ZL为3.904，ZM为4.147，FP为3.904。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1.  
+- **has_value**: 表5-5（续）规定FN4A-EL所用自动变速器油液的型号为ATFM-Ⅲ或与之类似的型号，例如DEXRONⅡ。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1.  
+- **has_value**: 表5-5（续）给出FN4A-EL自动变速器油液的容量为7.2L。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1.  
+- **has_value**: 表5-5（续）列出液力变矩器失速转矩比的两个数值：2.250和2.300。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1.  
+- **has_value**: 表5-5（续）给出前进档离合器（C3）的主动盘与从动盘数量分别为4和4。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1.  
+- **has_value**: 表5-5（续）给出3-4档离合器（C2）的主动盘与从动盘数量分别为3和3。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1.  
+- **has_value**: 表5-5（续）给出倒档离合器（C1）的主动盘与从动盘数量分别为2和2。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1.  
+- **has_value**: 表5-5（续）给出低档和倒档制动器（B2）的主动片与从动片数量分别为5和5。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1.  
+- **has_value**: 表5-5（续）给出制动带伺服器的伺服器直径（即活塞外径）为64.6mm。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1.  
+- **has_value**: 表5-5（续）给出前行星排前太阳轮的齿数为49。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1.  
+- **has_value**: 表5-5（续）给出前行星排前行星齿轮的齿数为20。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1.  
+- **has_value**: 表5-5（续）给出前行星排前内齿圈的齿数为89。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1.  
+- **has_value**: 表5-5（续）给出后行星排后太阳轮的齿数为37。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1.  
+- **has_value**: 表5-5（续）给出后行星排后行星齿轮的齿数为30。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1.  
+- **has_value**: 表5-5（续）给出后行星排后内齿圈的齿数为98。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1.  
+- **has_value**: 表5-5（续）给出初级传动齿轮的齿数为86。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1.  
+- **has_value**: 表5-5（续）给出次级传动齿轮的齿数为82。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1.  
+- **has_value**: 表5-5（续）按发动机型号列出输出齿轮齿数：ZL为21，ZM为20，FP为21。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1.  
+- **has_value**: 表5-5（续）按发动机型号列出环形齿轮齿数：ZL为86，ZM为87，FP为86。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1.  
+- **connects**: 离合器C1又称直接档、倒档离合器：它把输入轴同后排太阳轮相连，让后排太阳轮充当主动元件；由于仅在直接档和倒档参与工作，故得此名。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e2.  
+- **connects**: 离合器C2又称3-4档离合器：它把输入轴同前圈后架组件相连，让前圈后架充当主动元件；由于仅在3档和4档参与工作，故得此名。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e2.  
+- **connects**: 离合器C3又称前进档离合器：它把输入轴同前太阳轮相连，让前太阳轮充当主动元件；在D、S、L全部前进档位置都参与工作，故得此名。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e2.  
+- **brakes**: 制动器B1又称2-4档制动器，属于带式制动器，投入工作时把后排太阳轮制动；由于仅在2档与4档工作，故得此名。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e2.  
+- **fixes**: 制动器B2又称低档、倒档制动器：它把前圈后架组件同变速器壳体连接起来加以固定；仅在变速杆处于S位或L位时使用，工作于1档和倒档，故得此名。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e2.  
+- **one_way_fixes**: 单向离合器F又称1档单向离合器：它能阻止前圈后架组件朝逆时针方向运动，主要于1档投入工作，故得此名。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e2.  
+- **depicted_in**: 图5-37给出FN4A-EL自动变速器的总体构造，图注标注14个部件：1为2-4档制动器、2为倒档离合器、3为3-4档离合器、4为后行星排、5为前行星排、6为前进档离合器、7为自动变速器油泵、8为液力变矩器、9为差速器、10为输出齿轮、11为次级变速齿轮、12为初级变速齿轮、13为单向离合器、14为低档和倒档制动器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p124:e1.  
+- **has_function**: Hold开关是保持模式开关：驾驶人把它按下之后，变速杆在D位时锁定3档、在S位时锁定2档、在L位时锁定1档，以此满足驾驶人的驾驶乐趣。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p124:e2.  
+- **has_structure**: 书中在传动原理总述里再次说明：FN4A-EL采用改进型辛普森式行星齿轮机构，前、后两个太阳轮各自独立；后排行星架同前排内齿圈结为一体，后排内齿圈同前排行星架结为一体并充当动力输出端；箱内共有3个离合器、2个制动器和1个单向离合器；动力传递路线见图5-40，各档位下换档执行元件的工作状态见表5-6。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p124:e3.  
+- **depicted_in**: 图5-38说明马自达6变速杆各位置的含义：P为驻车档，R为倒档，N为空档，D为前进档（可在1至4档之间自动往返换档），S位可在1至3档之间自动换档并带有发动机制动作用，L位可在1至2档之间自动换档并带有发动机制动作用。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p125:e1.  
+- **depicted_in**: 图5-39示出马自达6变速杆的动作。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p125:e2.  
+- **depicted_in**: 图5-40示出FN4A-EL自动变速器的动力传递路线。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p125:e3.  
+- **has_value**: 表5-6的表注说明：记号×代表该换档执行元件工作；换档电磁阀A、B、C属于脉冲式换档电磁阀，电磁阀D、E属于开关式换档电磁阀。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1.  
+- **has_value**: 表5-6的表注定义四个状态字：「开」指把线性压力送给执行元件，「关」指泄去执行元件的线性压力，「通」指把固定压力送给执行元件，「断」指泄去执行元件的固定压力。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1.  
+- **has_value**: 表5-6中手柄P位一行：所处档位与传动比栏均为「—」，电磁阀A、B、C为「—」，D为通、E为断，没有任何执行元件的工作标记。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1.  
+- **has_value**: 表5-6中R位倒档一行：传动比2.648，电磁阀A关、B开、C关、D断、E断；工作的执行元件为倒档离合器和低倒档制动器。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1.  
+- **has_value**: 表5-6中N位一行：所处档位与传动比栏均为「—」，电磁阀A、B、C为「—」，D为通、E为断，没有执行元件工作标记。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1.  
+- **has_value**: 表5-6中D位1档一行：传动比2.816，电磁阀A开、B关、C关、D断、E断；工作的执行元件为前进档离合器和单向离合器。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1.  
+- **has_value**: 表5-6中D位2档一行：传动比1.497，电磁阀A开、B开、C关、D断、E断；前进档离合器工作，且2-4档制动带处于施加制动状态。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1.  
+- **has_value**: 表5-6中D位3档一行：传动比1.000，电磁阀A开、B开、C开、D断、E断；前进档离合器与3-4档离合器工作，2-4档制动带处于释放制动状态。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1.  
+- **has_value**: 表5-6中D位4档一行：传动比0.725，电磁阀A关、B开、C开、D通、E断；3-4档离合器工作，2-4档制动带处于施加制动状态。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1.  
+- **has_value**: 表5-6中D位4档且TCC接通一行：传动比0.725，电磁阀A关、B开、C开、D通、E通；3-4档离合器工作，2-4档制动带处于施加制动状态。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1.  
+- **has_value**: 表5-6中S位1档一行：传动比2.816，电磁阀A开、B关、C关、D断、E断；前进档离合器与单向离合器工作，2-4档制动带处于释放制动状态。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1.  
+- **has_value**: 表5-6中S位2档一行：传动比1.497，电磁阀A开、B开、C关、D断、E断；前进档离合器工作，2-4档制动带处于施加制动状态。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1.  
+- **has_value**: 表5-6中S位3档一行：传动比1.000，电磁阀A开、B开、C开、D断、E断；前进档离合器与3-4档离合器工作，2-4档制动带处于释放制动状态。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1.  
+- **has_value**: 表5-6中L位1档一行：传动比2.816，电磁阀A开、B关、C关、D断、E断；工作的执行元件为前进档离合器和低倒档制动器。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1.  
+- **has_value**: 表5-6中L位2档一行：传动比1.497，电磁阀A开、B开、C开、D断、E断；前进档离合器工作，2-4档制动带处于施加制动状态。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1.  
+- **has_value**: P位或N位下没有任何换档执行元件投入工作，行星齿轮机构处在空转状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e2.  
+- **drives**: 倒档时倒档离合器C1投入工作，带动后排太阳轮朝顺时针方向转动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e3.  
+- **fixes**: 倒档时低档和倒档制动器B2投入工作，把后排行星架与前排内齿圈组件（前圈后架）固定住。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e3.  
+- **outputs_power**: 倒档时由后排内齿圈与前排行星架组件（前架后圈）朝反方向减速输出动力，传递路线见图5-41。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e3.  
+- **depicted_in**: 图5-41示出FN4A-EL自动变速器R位的动力传递路线。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e4.  
+- **drives**: D1、S1（Non-Hold）与L1（Non-Hold）档时，前进档离合器C3投入工作，带动前排太阳轮朝顺时针方向转动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e1.  
+- **one_way_fixes**: D1、S1（Non-Hold）与L1（Non-Hold）档时，单向离合器F锁止，把前排内齿圈与后排行星架组件（前圈后架）单向固定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e1.  
+- **outputs_power**: D1、S1（Non-Hold）与L1（Non-Hold）档时，由后排内齿圈与前排行星架组件（前架后圈）朝同方向减速输出，传递路线见图5-42。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e1.  
+- **depicted_in**: 图5-42示出FN4A-EL在D1档、S1档与L1档（均为Non-Hold情形）下的动力传递路线。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e2.  
+- **drives**: L1（Hold）档时，前进档离合器C3投入工作，带动前排太阳轮朝顺时针方向转动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e3.  
+- **fixes**: L1（Hold）档时，低档和倒档制动器B2投入工作，把前排内齿圈与后排行星架组件（前圈后架）双向固定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e3.  
+- **has_value**: L1（Hold）档时后排内齿圈与前排行星架组件同向减速输出；由于动力传递不经过单向离合器，所以该档具备发动机制动效果，传递路线见图5-43。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e3.  
+- **depicted_in**: 图5-43示出FN4A-EL自动变速器L1（Hold）档的动力传递路线。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e4.  
+- **drives**: 2档时，前进档离合器C3投入工作，带动前排太阳轮朝顺时针方向转动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e5.  
+- **fixes**: 2档时，2-4档带式制动器B1投入工作，把后排太阳轮固定住。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e5.  
+- **has_value**: 2档时后排内齿圈与前排行星架组件同向减速输出；由于动力传递不经过单向离合器，所以2档具备发动机制动效果，传递路线见图5-44。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e5.  
+- **depicted_in**: 图5-44示出FN4A-EL自动变速器2档的动力传递路线。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e6.  
+- **drives**: 3档时，前进档离合器C3投入工作，带动前排太阳轮朝顺时针方向转动；书中同时提到3-4档离合器C2，但其接合后的完整描述超出本章页范围。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e7.  

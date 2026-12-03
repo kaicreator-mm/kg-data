@@ -191,10 +191,48 @@ pilot_scope:
   printed_pages:
   - '112'
   - '117'
+- chapter_id: c03q21up
+  label: 第三篇 Q21 长安之星真空开关阀（37～44Ω、通电反向导通）+ Q22 长安之星 VSS（故障码 16/P0500、a-b 10～14V、c-搭铁
+    >4V、路试 4000r/min 滑行 7～10s 至 2000r/min ≥3 次）+ Q23 长安之星 EGR 阀（MISC. TEST、20～24Ω、∞）+
+    Q24 哈飞 CKP 就车检查（360～460Ω、≥1MΩ）+ Q25 哈飞 TP 传感器开头（相差 1.5kΩ；图 3-18~3-25）
+  pdf_pages_range:
+  - 128
+  - 133
+  printed_pages:
+  - '118'
+  - '123'
+- chapter_id: c04q01up
+  label: 第三篇收尾（表3-1 TP 传感器电阻值：怠速 0.17～11.4/A—B 2.5～2.6/全开 1.72～15.50kΩ，A—C 行 MD 缺值待复核）+
+    第四篇 维修案例篇：Q1 长安铃木奥拓不能挂倒档（凸轮导向弹簧挂钩错位）+ Q2 捷达差速器异响（球形衬套磨损、齿隙 0.4/0.6mm）+ Q3 捷达变速杆抖动（5
+    档齿轮与同步器间隙过大；图 3-25、4-1~4-5）
+  pdf_pages_range:
+  - 134
+  - 139
+  printed_pages:
+  - '124'
+  - '129'
+- chapter_id: c04q04up
+  label: 第四篇 Q4 长安铃木 ABS 灯亮（前轮轴承装反、信号齿环）+ Q5 东风 EQ2102 排气制动（七原因、试灯六步）+ Q6 一汽佳宝不着车（阳光泰克
+    ECU 73 脚、德尔福 MT20U 引脚类比、表4-1 二十七组引脚、表4-2 数据流、判定 ECU 损坏）+ Q7 长安重型转向灯开头（图 4-6~4-9）
+  pdf_pages_range:
+  - 140
+  - 145
+  printed_pages:
+  - '130'
+  - '135'
+- chapter_id: c04q07up
+  label: 第四篇 Q7 收尾（左前集中搭铁不良窜电、两回路分析）+ Q8 捷达转向异响四情形（自锁螺钉 ≤30°、齿条/塑料套不可修复、内球头松旷球碗 6
+    万km、动力转向熄火调整 30°）+ Q9 2008 款捷达喇叭（J53 线圈断路 465Ω 对 77Ω、零件号 141 951 253B；图 4-10~4-16）
+  pdf_pages_range:
+  - 146
+  - 151
+  printed_pages:
+  - '136'
+  - '141'
 page_offset_printed_minus_pdfindex: 10
 historical_artifacts: '#60 lane-4 M01-M03 TOC-only candidates exist (MODEL_GENERATED_UNVERIFIED);
   not reused as body evidence; separate historical path preserved'
-graph_revision: 19
+graph_revision: 23
 review_status: GENERATED_REVIEW_PENDING
 markdown_layer: md-books/15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y.md (206p text layer, permanent)
 rights_gate:
@@ -203,6 +241,6 @@ rights_gate:
   flagged: 0
   max_run: 24
   corpus_source: pdf text-layer dump
-  applied_rewrites: 85
+  applied_rewrites: 98
   skipped_rewrites: 0
   note: null

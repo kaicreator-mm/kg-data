@@ -2338,3 +2338,141 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p127:e1.  
 - **shown_in_figure**: 图 3-17 感载比例阀的检查与调整，图注：1 LSPV 杆、2 螺母、3 弹簧、4 调整螺栓、L 弹簧长度（图面未目检）。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p127:e2.  
+- **has_step**: 1) 点火开关置于关闭位置，从真空开关阀上断开插接件；2) 按图 3-18 检查真空开关阀两插孔间的电阻，应在 37～44Ω——达到规定值继续后续检查，否则更换真空开关阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p128:e1.  
+- **has_step**: 3)-4) 断开进气歧管和燃油压力调节器上的真空软管后，按图 3-19a 向软管 1 吹气——空气应从软管 2 出来，而不是从过滤器出来。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p128:e1.  
+- **has_step**: 5) 按图 3-19b 把 12V 蓄电池接到真空开关阀插孔上，再向软管 1 吹气——此时空气应从过滤器出来，而不是从软管 2 出来；检查结果不是上述情况则更换真空开关阀；6) 接回真空软管并把插接器插牢。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p128:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p129:e1.  
+- **shown_in_figure**: 图 3-18 检查真空开关阀两插孔间电阻；图 3-19 检查燃油压力调节器真空开关阀的导通性（a 不通电 b 通电时）（图面均未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p128:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p129:e2.  
+- **has_answer**: 问 22：长安之星故障码 16/P0500 为车速传感器电路故障——即使燃油已切断 4s 多也无车速传感器信号；VSS 电路见图 3-20（图注：1 VSS 信号转子、2 VSS、3 VSS 插接器、4 来自主继电器的电源、5 车速表/车速报警蜂鸣器/P-S 控制模块、6 ECM 插接器 A、7 ECM）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p129:e3.  
+- **has_step**: （1）观察车速表是否显示车速：1) 检查 Y 线断路或 ECM 端子 A16 接触不良；2) Y 线通路且 A16 接触良好时，则存在间歇性故障或 ECM 有故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p130:e1.  
+- **has_part**: （2）车速传感器 VSS 检测。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p130:e1.  
+- **has_step**: 1)-4)：断开点火开关拆下 VSS 插接器；接通点火开关（发动机不运转）；测插接器端子 a 与 b 之间的电压，应在 10～14V；测端子 c 与搭铁之间的电压，应高于 4V；5) 拆下 VSS 目测信号转子是否损坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p130:e1.  
+- **has_step**: 后续排查条目：①VSS 插接器端子接触不良；②接触良好则更换 ECM 并重新检查；③车速表有故障；④车速报警器有故障；⑤关闭点火开关后断开组合仪表插接器、车速报警器电子插接件（选装）、P/S 控制模块插接件（选装）——P/S 电控单元有故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p130:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p130:e2.  
+- **has_note**: 清码与验证：完成检查修理后清除故障码，起动发动机至正常工作温度后路试——手动变速器用 3 档、自动变速器用 2 档，把转速提到 4000r/min 后松开加速踏板，带档滑行 7～10s 直到转速降到 2000r/min；重复 3 次或更多次，停车复查故障码确认排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p130:e2.  
+- **shown_in_figure**: 图 3-20 为 VSS 电路图（图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p129:e4.  
+- **has_step**: （1）诊断仪检测 EGR 系统：1) 点火开关关闭，把诊断仪接到诊断座；2) 起动发动机至正常工作温度；3) 转速保持 1500～3000r/min，用 MISC. TEST 模式打开 EGR 阀——随开度增大怠速应下降，否则进入 EGR 系统检查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p131:e1.  
+- **has_part**: （2）EGR 阀就车检查：1) 断开蓄电池负极线；2) 断开 EGR 阀插接件；3) 按图 3-21 检查插头 A-B、C-B、F-E、D-E 之间的电阻，均应为 20～24Ω；4) 检查插头 B、D 与阀体之间的电阻，应为无穷大——有故障则更换 EGR 阀总成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p131:e2.  
+- **has_step**: （3）EGR 阀的检查：1) 从气体通道拆下石墨棒（勿用边缘尖锐的工具，小心不要损坏或弯曲阀、阀座及阀杆）；2) 按图 3-22 检查阀、阀座和阀杆有无断裂、裂纹、弯曲或其他损坏；3) 检查 EGR 通道是否堵塞或漏气——有故障则修理或更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p131:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p131:e3.  
+- **shown_in_figure**: 图 3-21 EGR 插头；图 3-22 EGR 阀（图面均未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p132:e1.  
+- **has_step**: （1）就车检查：1) 断开蓄电池负极线；2) 从 CKP 传感器上断开插接件；3) 按图 3-23 测量每个端子间的电阻，应为 360～460Ω；4) 测每个端子与接地间的电阻，应为 1MΩ 或更大；5) 电阻不在规定值内则更换 CKP 传感器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p132:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p133:e1.  
+- **has_step**: （2）信号转子的检查：1) 拆下正时带罩；2) 按图 3-24 检查 CKP 传感器信号转子是否损坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p133:e1.  
+- **shown_in_figure**: 图 3-23 就车检查 CKP 传感器电阻值；图 3-24 检查 CKP 传感器信号转子（图面均未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p132:e3, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p133:e2.  
+- **has_definition**: 节气门位置（TP）传感器安装在节气门体上（图 3-25）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p133:e1.  
+- **has_step**: 1) 用万用表按表 3-1 列出的条件检查电阻——注意节气门在怠速位置与全开时电阻应相差 1.5kΩ；2) 若检查结果不符，就更换 TP 传感器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p133:e1.  
+- **has_reference**: 表 3-1 TP 传感器电阻值（MD 文字层行序有打散，按可辨识配对登记）：节气门在怠速位置 0.17～11.4kΩ；A—B 端子间 2.5～2.6kΩ；节气门全开状态 1.72～15.50kΩ。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p134:e1.  
+- **shown_in_figure**: 图 3-25 检查节气门位置传感器电阻（图面未目检）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p134:e1.  
+- **has_symptom**: 故障现象：一辆长安奥拓手动变速器新车仅行驶 10km，无法挂入倒档，但其他档位能正常挂档、摘档，挂入后行驶正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p135:e1.  
+- **has_step**: 诊断：先复核故障确属存在；检查换档操纵杆总成及相关部件，未见异常；拆变速器解体，逐件查看倒档齿轮总成、倒档换档杆分总成、5 档和倒档的换档选档轴总成及相啮合齿轮，也都没有问题；重新组装后用手直接操作换档选档轴——1～5 档顺畅、倒档却推不动；再拆选档轴总成查 5 档/倒档换档轴与拨叉位置，仍正常；继续试验发现用一字旋具推动拨叉即可顺利挂入倒档，于是把故障点锁定在换档选档轴总成——其凸轮导向弹簧挂钩挂到 5 档/倒档凸轮上的位置不对（图 4-1），倒档因此挂不进去。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p135:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p135:e2.  
+- **has_fix**: 排除：把凸轮导向弹簧挂钩挂到正确位置后装回变速器试车，各档挂摘顺畅，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p135:e2.  
+- **has_note**: 故障分析：正常时选档杆向 5 档及倒档方向移动（换档选档轴上移），5 档/倒档凸轮受倒档互锁导向螺栓限制；选档轴继续上移、凸轮导向弹簧被压缩，直至选换档拨块正对 5 档/倒档拨叉缺口，此时选档轴可顺时针（从上看）或逆时针转动，即能进 5 档或倒档。故障车的选档轴只能顺时针不能逆时针（图 4-2）：挂钩位置不正确时，选档轴上移过程中倒档互锁导向螺栓前端始终正对 5 档/倒档凸轮侧面——只能顺时针旋转，表现为只能进 5 档进不了倒档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p136:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p136:e2.  
+- **shown_in_figure**: 图 4-1 为故障车的换档选档轴总成；图 4-2 显示故障车的换档选档轴只可顺时针、不可逆时针转动（图面均未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p136:e3.  
+- **has_symptom**: 故障现象：低速大角度转向时底盘发出「咕咕」异响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p137:e3.  
+- **has_step**: 诊断过程：1) 复核车辆以 20km/h 转弯时前部确有异响；2) 举升后对任一侧驱动轮制动，异响仍存在——排除车轮轴承与制动系统；3) 换上新驱动半轴，异响依旧——排除半轴；既然只在转弯时响，判断为差速器响；4) 分解变速器，测差速器行星齿轮的齿隙和啮合印痕，见啮合印痕落在齿根部位——判定差速器啮合不正常而产生异响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p137:e3, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p137:e4.  
+- **root_cause**: 原因：差速器球形衬套的不正常磨损，使行星轮啮合部位达到齿轮根部（正常应在齿轮中部啮合）；差速器行星齿轮只在转弯时才转动，所以异响只在转弯出现——低速转弯时整车噪声小、异响明显（故障部位见图 4-3）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p137:e4, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p138:e1.  
+- **has_fix**: 处理：按最新信息通报可先更换手动变速器油，行驶 500km 后再看是否减轻；仍存在则只能更换球形衬套，再检查啮合印痕和齿隙。实测参考数据：新装差速器行星轮齿隙约 0.4mm，异响差速器约 0.6mm（书中注明仅供参考），故障差速器啮合印痕位于齿轮根部（图 4-4）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p138:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p138:e2.  
+- **has_note**: 案例点评：判断差速器异响时要求能做大角度（转向盘转角大于 180°）转弯并伴随不同加减速——异响能随车速改变的，一般是差速器故障的概率高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p139:e1.  
+- **has_symptom**: 故障现象：手动变速器速腾在车速约 80～90km/h 时 5 档变速杆抖动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p139:e2.  
+- **has_step**: 诊断过程按图 4-5 的诊断流程进行——据此检测到故障由变速器内部抖动造成；检查内部结构发现 5 档齿轮和同步器间隙过大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p139:e2.  
+- **has_note**: 案例点评：分析某一故障时，有无成型的诊断分析思路很关键——有了思路就确定了方向，能更快更准地解决故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p139:e2.  
+- **has_symptom**: 故障现象：更换前轮轴承后 ABS 指示灯点亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p140:e1.  
+- **root_cause**: 原因：前轮轴承的正反面安装错误。转速传感器的信号齿环装在前轮轴承上，装反后诊断仪读出「左或右前轮转速传感器电路或传感器齿环故障」的故障码；路试读数据流，左或右前轮转速传感器数值没有变化。此类故障多在更换前轮轴承后出现。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p140:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p141:e1.  
+- **has_fix**: 对策：按正确方向安装前轮轴承即可排除故障；安装前应先确认安装方向（图 4-6：a 此面朝向传感器、b 此面背离传感器）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p141:e1.  
+- **shown_in_figure**: 图 4-6 前轮轴承（a 此面朝向传感器 b 此面背离传感器）（图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p141:e2.  
+- **has_symptom**: 故障现象：把排气制动开关接通后，在不踩离合器踏板和加速踏板的前提下，排气制动系统并不工作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p141:e1.  
+- **root_cause**: 七个可能原因：①组合开关线束插头接触不良；②排气制动开关内部线接头脱焊；③离合器开关损坏；④发动机高压油泵上的油门开关损坏或接触不良；⑤排气制动电磁阀损坏或气压不够；⑥驾驶室前围线束插头接触不良；⑦熔丝熔断。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p141:e1.  
+- **has_step**: 排除六步：①查组合开关线束插头有无接触不良或线头脱落；②用试灯测排气制动开关线束插头——无电说明该插头脱焊；③用试灯测排气制动电磁阀接头——无电说明离合器开关损坏或驾驶室前围线束接触不良；④电磁阀有电再用试灯查油门开关（图 4-7）——无电说明排气制动电磁阀损坏；⑤油门开关有电则检查其压缩行程是否太大，必要时调整；⑥打开排气制动开关，听到电磁阀开合声而排气制动仍不工作，说明气压不够或气管路有故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p141:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p142:e1.  
+- **shown_in_figure**: 图 4-7 东风 EQ2102 越野车排气制动系统的电路（图面未目检）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p142:e1.  
+- **has_symptom**: 故障现象：一辆 2010 年生产的一汽佳宝 6161A3（行驶 3.5 万km），起动机运转有力、能听到正常的缸内压缩气体节奏声，但发动机着不了车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p142:e2.  
+- **has_finding**: 初步检测情况：高压火没有、喷油脉宽没有、解码器通信不上、发动机故障灯不亮；但测传感器有 5V 电压，可见发动机供电没问题。该车 ECU 的安装位置在驾驶座下面的发动机舱里，电控系统为北京阳光泰克系统（ECU 具体型号登记在本问的 ECU 实体标签上），其插头外形与德尔福 MT20U 相同，属于 73 脚发动机 ECU 插头（图 4-8）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p142:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p143:e1.  
+- **has_step**: ECU 供电与引脚测量：试灯测得 1 脚接通钥匙有电、17 与 18 脚为常电、73 脚为总搭铁线——供电引脚与德尔福 MT2U 型一样；万用表再找出：曲轴位置传感器为 12 脚和 28 脚，ECU 11 脚与诊断座 7 脚相通（该诊断座缺少一根与 ECU 连接的导线，德尔福系统有 2 根通信线），ECU 32 与 52 脚为点火线圈控制端——引脚功能与德尔福 MT20U 系统极为相似。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p143:e2.  
+- **has_reference**: 表 4-1 德尔福发动机 ECU 引脚功能表（MD 双列交错，按配对归位）：1 接通钥匙 12V；3 车速传感器；6 氧传感器信号负极；8 空调开关；9 空调压力开关；11 诊断座 7 号脚；12 曲轴位置传感器正极；17/18 常电；20 传感器 5V；21 传感器搭铁；24 节气门位置传感器；27 空气温度信号；28 曲轴位置传感器负极；30 诊断座 1 号脚；31 故障指示灯；32、52 点火线圈 1、4；2、3；33、34、53、54 怠速电动机；42 进气压力传感器；43 冷却液温度传感器；46 空调泵继电器；47 油泵继电器；50、67 风扇继电器；58 主继电器；61 前氧传感器加热；62 前氧传感器信号；63 活性炭罐；73 负极。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p144:e1.  
+- **has_step**: 波形验证：接通点火开关拧到起动档起动发动机的同时，用示波器测曲轴位置传感器，得到图 4-9 所示波形——工作正常。至此确认 ECU 供电、搭铁及与诊断座的接线都正常，系统线路正常；ECU 收到曲轴位置传感器信号后应输出点火及喷油信号，但因不能与解码器通信、又不输出点火喷油信号，判定发动机 ECU 损坏。换新 ECU 后顺利着车，解码器显示系统正常，试车行驶正常，数据流见表 4-2。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p144:e2.  
+- **has_reference**: 表 4-2 换新 ECU 后测得的数据流：冷却液温度 1.41V、78℃；进气温度 2.4V、52.5℃；节气门位置 0.39V；进气压力传感器信号电压 1.33～1.31V；进气量 4.8～5.0kg/h；第 1 列喷油时间 2.8～3.2ms；车速 0；发动机转速 870～829r/min；前氧传感器 0.07～0.7V；后氧传感器 0.45～0.47V。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p145:e1.  
+- **shown_in_figure**: 图 4-8 发动机 ECU 外形及端子；图 4-9 曲轴位置传感器输出电压波形图（图面均未目检）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p143:e2.  
+- **has_symptom**: 故障现象：一辆 2010 年 9 月由长安重型汽车有限公司生产的远威 SXQ3310G（已行驶 3000km），接通转向灯开关时左边转向灯不闪、左边小灯闪；接通小灯开关时左小灯点亮、左转向灯不亮（后续诊断在 pdf 146 起）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p145:e2.  
+- **has_step**: 检修：查转向灯开关及车灯总开关，接线均正确、接触良好；更换闪光继电器故障依旧；小灯与转向灯灯泡都正常。检查左前小灯及转向灯灯泡时发现集中搭铁线松动且锈蚀——打磨紧固后故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p146:e1.  
+- **root_cause**: 原因分析：故障由左前灯光的集中搭铁不良引起电流窜接。转向灯开关接通时的窜电路径（图 4-10）为：转向灯开关→左前转向灯→左前那个搭铁不良的连接点→左前小灯→左后小灯→左后小灯的良好搭铁连接点。这条回路里三个灯泡都有电流流过，但左前转向灯功率大、电阻小，两个小灯功率小、电阻大，电压大部分落在小功率的小灯泡上——于是左边小灯闪烁，左前转向灯虽也过流，分到的电压却不足以让它闪烁。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p146:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p146:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p147:e1.  
+- **has_note**: 小灯开关接通时（图 4-11）：电流路径是小灯开关→左前小灯→左前搭铁不良的连接点→左前转向灯→左后转向灯→左后转向灯的良好搭铁连接点——左前小灯、左前转向灯、左后转向灯都有电流通过；同样因为左前小灯功率较小，它依旧点亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p147:e1.  
+- **shown_in_figure**: 图 4-10 接通转向灯开关时的电路；图 4-11 接通小灯开关时的电路（图面均未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p146:e3, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p147:e2.  
+- **has_part**: 情形 1）转向沉重，要用力打转向盘才能转动（以捷达轿车转向系统为例）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p147:e3.  
+- **has_step**: ①确认此车没有出过事故，前轮定位失准可能性不大；②试车感觉转向器间隙太小，按图 4-12 微调转向器上的自锁式调整螺钉后故障排除。该螺钉在转向器与转向柱连接处的后部，每次拧动角度不要超过 30°，随后路试——方向要能自动回正、没有明显间隙即可。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p147:e3.  
+- **has_part**: 情形 2）不平整路面行驶时前部有轻微「咯啦」声。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p148:e2.  
+- **has_step**: ①此故障多发生于行驶十几万公里的车辆；调整转向器间隙后试车异响不大；②按图 4-13 把转向盘向左打到底、沿箭头方向扳动转向拉杆，发现有一定旷量并发出「咯嗒咯嗒」异响——两个原因：转向器齿条严重磨损、间隙太大；或转向机壳体内右端的塑料套磨损太旷。两种情况按技术要求都不可修复；③更换转向器后试车故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p148:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p149:e1.  
+- **has_part**: 情形 3）转向盘自由间隙太大且行驶有异响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p149:e2.  
+- **has_step**: ①原地打方向时转向器内无异响，颠簸路面行驶时有明显「咯啦咯啦」异响且转向盘轻微打手；②举升车辆用手左右扳动车轮，发现两方向拉杆的内球头松旷；③更换两转向拉杆后异响排除。注意：球碗使用寿命约 6 万km。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p149:e2.  
+- **has_part**: 情形 4）说明：动力转向调整时发动机要熄火。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p149:e3.  
+- **has_step**: ①用举升机举起车辆；②车轮摆正；③若有过度间隙，转动转向盘（从中间位置约 30°）时会有噪声（图 4-14）；④用工具小心调节护盖上螺栓，直至车内听不到噪声；⑤路试保证转向盘自动回位不发卡；⑥紧固锁止螺母并做好标记（图 4-15）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p149:e3, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p150:e1.  
+- **shown_in_figure**: 图 4-12 机械转向器间隙的调整；图 4-13 横拉杆及内球头；图 4-14 转向机有过度间隙情况；图 4-15 紧固锁止螺母并做好标记（图面均未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p148:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p148:e3.  
+- **has_symptom**: 现象：一辆 2008 款一汽大众捷达 CIF（装 BJG 发动机，行驶 5000km）喇叭不响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p150:e2.  
+- **has_step**: 检修：按压转向盘喇叭按钮，未听到喇叭继电器明显吸合声，万用表测喇叭插头电压为 0——故障在喇叭控制线路。继电器 30、85、86、87 为零件引脚编号，括号内 2、4、6、8 是电路图端子编号。测 J53（标号 53）的 30 号脚电压为 12V，说明来自熔丝 F13 的供电正常；按压按钮时测 87 号脚电压为 0——问题可能是 J53 控制线路故障或触点常开。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p150:e2.  
+- **root_cause**: 测得 J53 控制端子线圈电阻 465Ω（正常约 77Ω），把故障锁定在 J53 内部控制线圈。拆解验证：控制线圈确实断路，85 与 86 号脚之间的实测阻值即保护电阻值——保护电阻与线圈并联，作用是线圈突然断电时释放自感电势；线圈断路后总电阻升到保护电阻值，控制端工作电流小于继电器吸合所需的最小额定电流，执行端无法有效吸合，喇叭继电器不工作，最终导致喇叭不响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p150:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p151:e2.  
+- **has_fix**: 更换零件号为 141 951 253B 的喇叭继电器，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p151:e2.  
+- **shown_in_figure**: 图 4-16 电路图及继电器结构（图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p151:e1.  

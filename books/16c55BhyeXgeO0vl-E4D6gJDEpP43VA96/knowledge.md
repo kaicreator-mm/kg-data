@@ -935,3 +935,221 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p85:e4.  
 - **has_reference**: 书中举例：奔驰车系的ABS系统故障代码列在表3-1，达科(VI)ABS系统的故障代码及其含义列在表3-2  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p85:e4.  
+- **has_row**: 表3-1首行无故障代码，对应含义为系统工作正常。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p86:e1.  
+- **has_row**: 表3-1左栏有一行含义为左前轮速度传感器电路不良，其故障代码在 OCR 文字层中缺失。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p86:e1.  
+- **has_row**: 表3-1左栏有一行含义为右前轮速度传感器电路不良，其故障代码在 OCR 文字层中缺失。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p86:e1.  
+- **has_row**: 表3-1左栏有一行含义为左后轮速度传感器电路不良，其故障代码在 OCR 文字层中缺失。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p86:e1.  
+- **has_row**: 表3-1左栏有一行含义为右后轮速度传感器电路不良，其故障代码在 OCR 文字层中缺失。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p86:e1.  
+- **has_row**: 表3-1左栏有一行含义为左前轮电磁阀不良，其故障代码在 OCR 文字层中缺失。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p86:e1.  
+- **has_row**: 表3-1左栏有一行含义为右前轮电磁阀不良，其故障代码在 OCR 文字层中缺失。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p86:e1.  
+- **has_row**: 表3-1左栏有一行含义为左后轮电磁阀不良，其故障代码在 OCR 文字层中缺失。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p86:e1.  
+- **has_row**: 表3-1左栏有一行含义为右后轮电磁阀不良，其故障代码在 OCR 文字层中缺失。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p86:e1.  
+- **indicates**: 表3-1：奔驰车系ABS故障代码10指示电动液压泵或其继电器电路不良。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p86:e1.  
+- **indicates**: 表3-1：奔驰车系ABS故障代码11指示电磁阀继电器不良。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p86:e1.  
+- **indicates**: 表3-1：奔驰车系ABS故障代码12指示制动总泵压力开关不良。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p86:e1.  
+- **indicates**: 表3-1：奔驰车系ABS故障代码13指示制动灯开关不良。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p86:e1.  
+- **indicates**: 表3-1：奔驰车系ABS故障代码14指示侧向加速传感器电路不良。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p86:e1.  
+- **indicates**: 表3-1：奔驰车系ABS故障代码15指示ABS电子控制器(ECU)不良。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p86:e1.  
+- **indicates**: 表3-1：奔驰车系ABS故障代码16指示车速传感器信号不稳定。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p86:e1.  
+- **indicates**: 表3-1：奔驰车系ABS故障代码17指示电磁阀电源电压过低。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p86:e1.  
+- **indicates**: 表3-1：奔驰车系ABS故障代码25指示左前轮速度传感器信号不良。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p86:e1.  
+- **indicates**: 表3-1：奔驰车系ABS故障代码26指示右前轮速度传感器信号不良。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p86:e1.  
+- **indicates**: 表3-1：奔驰车系ABS故障代码27指示左后轮速度传感器信号不良。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p86:e1.  
+- **indicates**: 表3-1：奔驰车系ABS故障代码28指示右后轮速度传感器信号不良。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p86:e1.  
+- **indicates**: 表3-1：奔驰车系ABS故障代码29指示侧向加速传感器信号不良。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p86:e1.  
+- **indicates**: 表3-1：奔驰车系ABS故障代码30指示节气门CAN电路连接不良。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p86:e1.  
+- **indicates**: 表3-1：奔驰车系ABS故障代码31指示CAN电路工作不良。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p86:e1.  
+- **indicates**: 表3-1：奔驰车系ABS故障代码32指示与发动机电子控制器（ECU）的CAN电路连接不良。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p86:e1.  
+- **indicates**: 表3-1：奔驰车系ABS故障代码33指示CAN电路断路或短路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p86:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A011指示ABS警告灯断路或短路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p86:e2.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A013指示ABS故障警告灯电路接触到其他12V正电。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p86:e2.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A014指示ABS继电器断路或保险丝熔断器断路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p86:e2.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A015指示ABS继电器接点碰到其他12V电源。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p86:e2.  
+- **has_row**: 表3-2中有一行含义为ABS继电器线圈断路，其故障代码在 OCR 文字层中缺失。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p86:e2.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A017指示ABS继电器线圈短路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p86:e2.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A018指示ABS继电器损坏或其线圈两侧均是12V正电。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p86:e2.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A021指示左前轮速度传感器没有信号。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p86:e2.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A022指示右前轮速度传感器没有信号。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p86:e2.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A023指示左后轮速度传感器没有信号。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p86:e2.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A024指示右后轮速度传感器没有信号。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A025指示左前轮制动信号不良。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A026指示右前轮制动信号不良。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A027指示左后轮制动信号不良。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A028指示右后轮制动信号不良。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A031指示其中两速度传感器断路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A036指示电源电压过低。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A037指示电源电压过高。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A038指示左前轮液压电动机吸住磁铁不良。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A041指示右前轮液压电动机吸住磁铁不良。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A042指示后轮液压电动机弹簧不良。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A044指示左前轮液压电动机释放不良或粘滞。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A046指示左前轮液压电磁阀短路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A047指示右前轮液压电磁阀断路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A048指示右前轮液压电动机空转（螺母不良）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A051指示后轮液压电动机空转（螺母不良）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A052指示左前轮制动管路堵塞。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A053指示右前轮制动管路堵塞。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A054指示后轮制动管路堵塞。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A055指示电动机电路接触不良。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A056指示左前轮液压电动机断路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A057指示左前轮液压电动机短路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A058指示左前轮液压电动机碰触到其他12V电源。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A061指示右前轮液压电动机断路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A062指示右前轮液压电动机短路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A063指示右前轮液压电动机碰到其他12V电源。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A064指示后轮液压电动机断路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A065指示后轮液压电动机短路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A066指示后轮液压电动机碰到其他12V电源。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A067指示左前轮液压电动机电磁线圈短路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A068指示左前轮液压电动机电磁线圈断路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A071指示右前轮液压电动机电磁线圈短路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A072指示右前轮液压电动机电磁线圈断路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A076指示左前轮液压电磁阀断路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A077指示后轮液压电动机释放不良或粘滞。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A078指示左前轮液压电动机空转（螺母不良）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A081指示右前轮液压电磁阀短路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A082指示ABS电子控制器存储器不良。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A086指示红色制动指示灯电路不良。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A087指示红色制动指示灯断路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A088指示红色制动灯断路或碰及其他12V正电。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **has_row**: 表3-2中有一行含义为制动开关断路，其故障代码在 OCR 文字层中缺失。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A092指示制动开关接点不良。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A093指示制动开关不良。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A094指示制动开关短路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A095指示制动开关电路断路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **indicates**: 表3-2：达科（Delco）车系ABS故障代码A096指示制动灯断路或短路。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1.  
+- **has_method**: 故障代码读取方法之一（指示灯读取）：把电路按规定连接好，再依据仪表盘上 ABS 故障警告灯的闪烁规律读出故障代码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p88:e1.  
+- **has_method**: 故障代码读取方法之二（专用扫描仪读取）：把专用扫描仪接到 ABS 系统的故障读取接口上，按规定的程序起动并操作，扫描仪的显示器或指示灯便会给出故障代码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p88:e1.  
+- **has_method**: 故障代码读取方法之三（车上显示器读取）：部分车型装有中心计算机系统并附带显示器，检修人员按一定的操作程序操作后，便可显示各系统的故障代码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p88:e1.  
+- **has_value**: 仪表快速检测法：在自诊断已基本划定故障范围之后，再用万用表等测试仪表在 ABS 系统电路的相应连接点上测量，并对照维修手册给出的与故障对应的测试部位和数据，迅速找出故障产生的部位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p88:e1.  
+- **has_example**: 书中举例：对奔驰车用波许 ABS 系统，按图3-6 的插接器端子排列对照表3-3 的功能说明与检测标准，用数字万用表电阻 R×10 档测量 7 号与 9 号两端子之间的电阻，其值应在 0.6～1.6 kΩ 之间；若超出该范围，说明装在差速器上的后轮速度传感器或其电路存在故障，需进一步检查。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p88:e1, book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p89:e2.  
+- **depicts**: 图3-6 给出奔驰车用波许 ABS 电子控制器（ECU）插接器的端子排列；端子编号小字在 OCR 文字层中严重失真，图形未目检，仅按图题登记。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p88:e2.  
+- **has_test_table**: 表3-3 列出波许 ABS 电子控制器（ECU）插接器各端子的检测项目、测量方法与电阻、电压标准值。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p89:e1.  
+- **has_limit**: 表3-3：左前轮速度传感器接插接器 4 号、6 号端子。测电阻时点火开关置 OFF，用数字万用表 R×10 档测 4 号与 6 号端子间电阻，标准 1100～2300 Ω；测电压时把车辆举升、用手转动左前轮，用交流电压档测 4 号、6 号端子间电压，标准 0.1～3 V。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p89:e1.  
+- **has_limit**: 表3-3：右前轮速度传感器接插接器 21 号、23 号端子。测电阻时点火开关置 OFF，用数字万用表 R×10 档测 21 号与 23 号端子间电阻，标准 1100～2300 Ω；测电压时把车辆举升、用手转动右前轮，用交流电压档测 21 号、23 号端子间电压，标准 0.1～3 V。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p89:e1.  
+- **has_limit**: 表3-3：后轮速度传感器接插接器 7 号、9 号端子。测电阻时点火开关置 OFF，用数字万用表 R×10 档测 7 号与 9 号端子间电阻，标准 600～1600 Ω；测电压时把车辆举升、起动发动机并挂前进档使后轮转动，测 7 号与 9 号端子间交流电压，标准 0.1～3 V。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p89:e1.  
+- **has_limit**: 表3-3：左前轮电磁阀接插接器 2 号端子（对 32 号）。测电阻时点火开关置 OFF，用数字万用表 R×1 档测 2 号与 32 号端子间电阻，标准 0.7～1.7 Ω；测电压时点火开关置 ON、将 27 号端子搭铁，测 2 号端子与搭铁间电压，标准 12 V。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p89:e1.  
+- **has_limit**: 表3-3：右前轮电磁阀接插接器 35 号端子（对 32 号）。测电阻时点火开关置 OFF，测 35 号与 32 号端子间电阻，标准 0.7～1.7 Ω；测电压时点火开关置 ON、将 27 号端子搭铁，测 35 号端子与搭铁间电压，标准 12 V。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p89:e1.  
+- **has_limit**: 表3-3：后轮电磁阀接插接器 18 号端子（对 32 号）。测电阻时点火开关置 OFF，测 18 号与 32 号端子间电阻，标准 0.7～1.7 Ω；测电压时点火开关置 ON、将 27 号端子搭铁，测 18 号端子与搭铁间电压，标准 12 V。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p89:e1.  
+- **has_limit**: 续表3-3：电磁阀监测电路接插接器 32 号端子。测电阻时点火开关置 OFF，测 32 号端子与搭铁间电阻（标准值在 OCR 中缺失）；测电压时点火开关置 ON，测 32 号端子与搭铁间电压，并将 27 号端子跨接搭铁，标准 12 V。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p90:e1.  
+- **has_limit**: 续表3-3：电磁阀线圈控制端（端子号 OCR 作 127 号，按测量方法应为 1 号与 27 号）。测电阻时点火开关置 OFF，测 27 号与 1 号端子间电阻，标准 50～100 Ω；测电压时点火开关置 ON，测 27 号与 20 号端子间电压，标准 12 V。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p90:e1.  
+- **has_limit**: 续表3-3：电磁阀继电器搭铁回路接点。测电阻时点火开关置 OFF，测 27 号与 20 号端子间电阻；该行的端子号与标准值在 OCR 文字层中缺失。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p90:e1.  
+- **has_limit**: 续表3-3：蓄电池输出接点。点火开关置 OFF，将 27 号端子搭铁，测 32 号端子与搭铁间电压，标准 12 V；该行端子号在 OCR 中缺失。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p90:e1.  
+- **has_limit**: 续表3-3：继电器线圈控制端（液压泵电动机继电器）接插接器 28 号端子。测电阻时点火开关置 OFF，测 28 号与 1 号端子间电阻，标准 35～60 Ω；测电压时点火开关置 ON，测 28 号端子与搭铁间电压，标准 12 V。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p90:e1.  
+- **has_limit**: 续表3-3：蓄电池输出接点（供电泵电动机用）接插接器 14 号端子。点火开关置 ON，测 14 号端子与搭铁间电压；28 号端子搭铁时电压标准 11～12 V；并注意电压表跨接时间不得超过 2 s。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p90:e1.  
+- **has_value**: 警告灯诊断法：装有 ABS 的汽车在仪表盘上设有红色制动警告灯和黄色 ABS 故障警告灯，驾驶员依据这两种灯的闪烁情况可以大致判断 ABS 系统工作是否正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p90:e2.  
+- **notes**: 奔驰车系的仪表盘上还装有制动蹄摩擦衬片磨损警告灯和防滑系统（ASR）警告灯，位置见图3-7。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p91:e1.  
+- **normal_behavior**: 红色制动警告灯在点火开关置于 ON 档时点亮，待发动机起动且该车制动器完全放松后熄灭，表示系统工作正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p91:e1.  
+- **normal_behavior**: 黄色 ABS 警告灯在点火开关置于 ON 档时点亮，发动机起动后熄灭，表示系统正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p91:e1.  
+- **has_value**: 当 ABS 系统工作不正常时，红色与黄色两只警告灯会点亮，可对照表3-4 所列的警告灯闪烁规律判断故障所在。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p91:e1.  
+- **depicts**: 图3-7 给出奔驰车系仪表盘及警告灯的布置；图形未目检（OCR 文字层仅剩「ABS」字样），仅按图题登记。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p91:e2.  
+- **may_indicate**: 表3-4首行：奔驰车系 ABS 警告灯灯亮、故障现象为 ABS 不起作用时，表中列出的原因有车轮速度传感器不良、电磁阀不良、电磁阀继电器不良、电动液压泵电动机继电器不良、ABS 系统电子控制器（ECU）不良共 5 项。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p91:e3.  

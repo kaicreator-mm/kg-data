@@ -35,7 +35,7 @@
     {
       "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
       "@type": "auto:KnowledgeGraph",
-      "canonicalJson": "{\"book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"coverage_summary\":{\"assets_processed\":113,\"assets_total\":172,\"pages_blocked\":309,\"pages_processed\":57,\"pages_total\":366,\"sections_closed\":9,\"sections_total\":9},\"generation_receipt\":{\"chapters\":[\"p18\",\"p17\",\"p17b\",\"p18a\",\"p18b\",\"p18c\",\"p19\",\"p19b\",\"p19c\"],\"extractors\":[\"glm-flash-free\",\"glm-flash-user\",\"kimi-executor\",\"kimi-for-coding\"],\"generated_utc\":\"2026-12-03T20:10:32+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"09e2046b0fb8c918778e1a6bda78c43b0820cc4d8bef69e3b871ddb9d43afc41\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":9,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":138,\"id\":\"p18\",\"label\":\"项目十八 驱动桥与维修：任务5 后半（全轮驱动）+ 任务6 驱动桥维修（pdf 132-138）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":132},{\"end_pdf_page\":107,\"id\":\"p17\",\"label\":\"项目十七 万向传动装置与维修：章首续句、任务1-2、任务3 前半（pdf 100-107）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":100},{\"end_pdf_page\":113,\"id\":\"p17b\",\"label\":\"项目十七后半：传动轴与中间支承结构（图17-19~17-22）+ 任务4 万向传动装置维修（维护、拆装、检修含表17-1~17-3、故障诊断）——项目十七在本章完整结束\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":108},{\"end_pdf_page\":119,\"id\":\"p18a\",\"label\":\"项目十八 驱动桥与维修：任务1 组成/功用/结构分类/齿轮类型 + 任务2 主减速器 2.1-2.3（单级、双级，图18-1~18-10，表18-1，传动比公式，啮合印迹与间隙调整；2.3 正文在 pdf 119 截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":114},{\"end_pdf_page\":125,\"id\":\"p18b\",\"label\":\"项目十八（续）主减速器调整垫片 7/6/13 与中间轴轴承预紧度 + 2.4 轮边减速器（i02=1+z2/z1，总传动比 18.64）+ 2.5 双速主减速器 + 任务3 差速器（功用、分类、对称式锥齿轮差速器、运动特性方程 n1+n2=2n0、转矩分配、锁紧系数 K、强制锁止式/摩擦片式自锁/托森式；图18-11~18-19）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":120},{\"end_pdf_page\":131,\"id\":\"p18c\",\"label\":\"项目十八（续）托森差速器结构收尾（蜗轮轴7/蜗轮8、转矩分配 25%～75%、锁紧系数 0.7～0.8）+ 任务4 半轴与桥壳（全浮式 EQ1090E、半浮式、整体式/分段式桥壳、CA1091/桑塔纳/BJ1040）+ 任务5 四轮驱动（可转换四驱、BJ2020 分动器、高低挡变换、球销式互锁、锁定毂；图18-20~18-31）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":126},{\"end_pdf_page\":144,\"id\":\"p19\",\"label\":\"项目十九 车轮、轮胎与维修：车轮功用/组成（辐板式、双式后轮防松螺纹、辐条式）、轮辋三分类与平衡块/平衡试验、GB/T2933—1995 轮辋规格（5.5J×13、6.5—20）、轮胎功用与气压（0.5～0.7/0.15～0.5MPa）、有内胎/无内胎轮胎、斜交胎与子午线胎结构及五优点、禁混装（图19-1~19-11；规格标注续于 pdf 145）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":139},{\"end_pdf_page\":150,\"id\":\"p19b\",\"label\":\"项目十九（续）1.2.3 轮胎规格收尾（D/d/B/H、斜交胎 Bd 9.00-20、子午线 175/70HR13、扁平率五系列、GB2977-89 195/70SR14TL、速度等级与 GB2978-89、表19-1/19-2）+ 1.2.4 TPMS（直接/间接式、CAN/LIN、工作过程）+ 任务2 轮胎维护（日常/一级/二级维护、四种换位）+ 2.2 轮胎检修（花纹深度、四种异常磨损；图19-12~19-18）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":145},{\"end_pdf_page\":156,\"id\":\"p19c\",\"label\":\"项目十九（续）2.2.3 轮胎修补（冷补/热补/胶条法）+ 2.3 车轮总成拆装（扒胎机、充气安全、换位、对角线 2～3 次、双胎气门嘴互成 180°）+ 2.3.3 静/动不平衡与平衡机（离车/就车、<5g、60km/h）+ 2.3.4 轮毂轴承预紧度（CA1092 196～245N·m、桑塔纳/奥迪；图19-19~19-28；课后活动仅登记）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":151}],\"source\":{\"drive_file_id\":\"1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"edition\":null,\"isbn\":null,\"pdf_page_count\":366,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"09e2046b0fb8c918778e1a6bda78c43b0820cc4d8bef69e3b871ddb9d43afc41\",\"title\":\"汽车构造与维修（下）底盘与车身（李彦主编，职教项目式教材）\"}}",
+      "canonicalJson": "{\"book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"coverage_summary\":{\"assets_processed\":113,\"assets_total\":180,\"pages_blocked\":303,\"pages_processed\":63,\"pages_total\":366,\"sections_closed\":10,\"sections_total\":10},\"generation_receipt\":{\"chapters\":[\"p18\",\"p17\",\"p17b\",\"p18a\",\"p18b\",\"p18c\",\"p19\",\"p19b\",\"p19c\",\"p20\"],\"extractors\":[\"glm-flash-free\",\"glm-flash-user\",\"kimi-executor\",\"kimi-for-coding\"],\"generated_utc\":\"2026-12-03T20:28:16+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"09e2046b0fb8c918778e1a6bda78c43b0820cc4d8bef69e3b871ddb9d43afc41\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":10,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":138,\"id\":\"p18\",\"label\":\"项目十八 驱动桥与维修：任务5 后半（全轮驱动）+ 任务6 驱动桥维修（pdf 132-138）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":132},{\"end_pdf_page\":107,\"id\":\"p17\",\"label\":\"项目十七 万向传动装置与维修：章首续句、任务1-2、任务3 前半（pdf 100-107）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":100},{\"end_pdf_page\":113,\"id\":\"p17b\",\"label\":\"项目十七后半：传动轴与中间支承结构（图17-19~17-22）+ 任务4 万向传动装置维修（维护、拆装、检修含表17-1~17-3、故障诊断）——项目十七在本章完整结束\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":108},{\"end_pdf_page\":119,\"id\":\"p18a\",\"label\":\"项目十八 驱动桥与维修：任务1 组成/功用/结构分类/齿轮类型 + 任务2 主减速器 2.1-2.3（单级、双级，图18-1~18-10，表18-1，传动比公式，啮合印迹与间隙调整；2.3 正文在 pdf 119 截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":114},{\"end_pdf_page\":125,\"id\":\"p18b\",\"label\":\"项目十八（续）主减速器调整垫片 7/6/13 与中间轴轴承预紧度 + 2.4 轮边减速器（i02=1+z2/z1，总传动比 18.64）+ 2.5 双速主减速器 + 任务3 差速器（功用、分类、对称式锥齿轮差速器、运动特性方程 n1+n2=2n0、转矩分配、锁紧系数 K、强制锁止式/摩擦片式自锁/托森式；图18-11~18-19）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":120},{\"end_pdf_page\":131,\"id\":\"p18c\",\"label\":\"项目十八（续）托森差速器结构收尾（蜗轮轴7/蜗轮8、转矩分配 25%～75%、锁紧系数 0.7～0.8）+ 任务4 半轴与桥壳（全浮式 EQ1090E、半浮式、整体式/分段式桥壳、CA1091/桑塔纳/BJ1040）+ 任务5 四轮驱动（可转换四驱、BJ2020 分动器、高低挡变换、球销式互锁、锁定毂；图18-20~18-31）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":126},{\"end_pdf_page\":144,\"id\":\"p19\",\"label\":\"项目十九 车轮、轮胎与维修：车轮功用/组成（辐板式、双式后轮防松螺纹、辐条式）、轮辋三分类与平衡块/平衡试验、GB/T2933—1995 轮辋规格（5.5J×13、6.5—20）、轮胎功用与气压（0.5～0.7/0.15～0.5MPa）、有内胎/无内胎轮胎、斜交胎与子午线胎结构及五优点、禁混装（图19-1~19-11；规格标注续于 pdf 145）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":139},{\"end_pdf_page\":150,\"id\":\"p19b\",\"label\":\"项目十九（续）1.2.3 轮胎规格收尾（D/d/B/H、斜交胎 Bd 9.00-20、子午线 175/70HR13、扁平率五系列、GB2977-89 195/70SR14TL、速度等级与 GB2978-89、表19-1/19-2）+ 1.2.4 TPMS（直接/间接式、CAN/LIN、工作过程）+ 任务2 轮胎维护（日常/一级/二级维护、四种换位）+ 2.2 轮胎检修（花纹深度、四种异常磨损；图19-12~19-18）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":145},{\"end_pdf_page\":156,\"id\":\"p19c\",\"label\":\"项目十九（续）2.2.3 轮胎修补（冷补/热补/胶条法）+ 2.3 车轮总成拆装（扒胎机、充气安全、换位、对角线 2～3 次、双胎气门嘴互成 180°）+ 2.3.3 静/动不平衡与平衡机（离车/就车、<5g、60km/h）+ 2.3.4 轮毂轴承预紧度（CA1092 196～245N·m、桑塔纳/奥迪；图19-19~19-28；课后活动仅登记）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":151},{\"end_pdf_page\":162,\"id\":\"p20\",\"label\":\"项目二十 车桥、车架与维修：任务1 车桥功用与分类、支持桥（奥迪100）、转向桥（整体式四部分、断开式红旗7560、无车轴断开式）、转向驱动桥（整体式/断开式桑塔纳动力流）+ 任务2 车轮定位（目的/五项要求、主销后倾 M=Fl 且 <3°、内倾 5°~8°、前轮外倾；图20-1~20-8）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":157}],\"source\":{\"drive_file_id\":\"1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"edition\":null,\"isbn\":null,\"pdf_page_count\":366,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"09e2046b0fb8c918778e1a6bda78c43b0820cc4d8bef69e3b871ddb9d43afc41\",\"title\":\"汽车构造与维修（下）底盘与车身（李彦主编，职教项目式教材）\"}}",
       "ontologyVersion": "automotive-books-kg-ontology-1.0",
       "reviewStatus": "GENERATED_REVIEW_PENDING",
       "schemaVersion": "1.0.0"
@@ -4541,6 +4541,96 @@
       "label": "万向节的传力点"
     },
     {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1001",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1001\",\"kind\":\"Component\",\"label\":\"车桥\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "车桥"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1002",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1002\",\"kind\":\"Component\",\"label\":\"车架\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "车架"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1003",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1003\",\"kind\":\"System\",\"label\":\"悬架\"}",
+      "domain": "",
+      "kind": "System",
+      "label": "悬架"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1004",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1004\",\"kind\":\"Component\",\"label\":\"车轮\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "车轮"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1005",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1005\",\"kind\":\"Component\",\"label\":\"整体式车桥\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "整体式车桥"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1006",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1006\",\"kind\":\"Component\",\"label\":\"断开式车桥\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "断开式车桥"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1007",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1007\",\"kind\":\"System\",\"label\":\"独立悬架\"}",
+      "domain": "",
+      "kind": "System",
+      "label": "独立悬架"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1008",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1008\",\"kind\":\"System\",\"label\":\"非独立悬架\"}",
+      "domain": "",
+      "kind": "System",
+      "label": "非独立悬架"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1009",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1009\",\"kind\":\"Component\",\"label\":\"转向桥\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "转向桥"
+    },
+    {
       "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k101",
       "@type": "auto:Entity",
       "aliases": [],
@@ -4549,6 +4639,106 @@
       "domain": "",
       "kind": "mechanism_type",
       "label": "球叉式万向节"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1010",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1010\",\"kind\":\"Component\",\"label\":\"驱动桥\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "驱动桥"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1011",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1011\",\"kind\":\"Component\",\"label\":\"支持桥\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "支持桥"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1012",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1012\",\"kind\":\"Component\",\"label\":\"转向驱动桥\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "转向驱动桥"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1013",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1013\",\"kind\":\"Concept\",\"label\":\"从动桥\"}",
+      "domain": "",
+      "kind": "Concept",
+      "label": "从动桥"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1014",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1014\",\"kind\":\"Component\",\"label\":\"整体式转向桥\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "整体式转向桥"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1015",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1015\",\"kind\":\"Component\",\"label\":\"断开式转向桥\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "断开式转向桥"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1016",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1016\",\"kind\":\"Component\",\"label\":\"前轴\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "前轴"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1017",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1017\",\"kind\":\"Component\",\"label\":\"转向节\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "转向节"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1018",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1018\",\"kind\":\"Component\",\"label\":\"主销\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "主销"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1019",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1019\",\"kind\":\"Component\",\"label\":\"轮毂\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "轮毂"
     },
     {
       "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k102",
@@ -4561,6 +4751,106 @@
       "label": "无定位销和锁止销的压力装配式球叉式万向节"
     },
     {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1020",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1020\",\"kind\":\"Concept\",\"label\":\"车轮定位\"}",
+      "domain": "",
+      "kind": "Concept",
+      "label": "车轮定位"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1021",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1021\",\"kind\":\"Concept\",\"label\":\"前轮定位\"}",
+      "domain": "",
+      "kind": "Concept",
+      "label": "前轮定位"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1022",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1022\",\"kind\":\"Concept\",\"label\":\"后轮定位\"}",
+      "domain": "",
+      "kind": "Concept",
+      "label": "后轮定位"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1023",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1023\",\"kind\":\"Parameter\",\"label\":\"主销后倾角\"}",
+      "domain": "",
+      "kind": "Parameter",
+      "label": "主销后倾角"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1024",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1024\",\"kind\":\"Parameter\",\"label\":\"主销内倾角\"}",
+      "domain": "",
+      "kind": "Parameter",
+      "label": "主销内倾角"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1025",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1025\",\"kind\":\"Parameter\",\"label\":\"前轮外倾角\"}",
+      "domain": "",
+      "kind": "Parameter",
+      "label": "前轮外倾角"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1026",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1026\",\"kind\":\"Parameter\",\"label\":\"前轮前束\"}",
+      "domain": "",
+      "kind": "Parameter",
+      "label": "前轮前束"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1027",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1027\",\"kind\":\"Parameter\",\"label\":\"后轮外倾角\"}",
+      "domain": "",
+      "kind": "Parameter",
+      "label": "后轮外倾角"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1028",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1028\",\"kind\":\"Parameter\",\"label\":\"后轮前束\"}",
+      "domain": "",
+      "kind": "Parameter",
+      "label": "后轮前束"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1029",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1029\",\"kind\":\"Formula\",\"label\":\"主销后倾稳定力矩公式\"}",
+      "domain": "",
+      "kind": "Formula",
+      "label": "主销后倾稳定力矩公式"
+    },
+    {
       "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k103",
       "@type": "auto:Entity",
       "aliases": [],
@@ -4569,6 +4859,76 @@
       "domain": "",
       "kind": "component",
       "label": "主动叉（球叉式万向节）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1030",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "奥迪100型轿车",
+      "canonicalJson": "{\"applicability\":\"奥迪100型轿车\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1030\",\"kind\":\"Component\",\"label\":\"奥迪100型轿车后支持桥\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "奥迪100型轿车后支持桥"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1031",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "红旗7560型轿车",
+      "canonicalJson": "{\"applicability\":\"红旗7560型轿车\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1031\",\"kind\":\"Component\",\"label\":\"红旗7560型轿车断开式转向桥\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "红旗7560型轿车断开式转向桥"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1032",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "微型客车",
+      "canonicalJson": "{\"applicability\":\"微型客车\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1032\",\"kind\":\"Component\",\"label\":\"无车轴断开式转向桥\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "无车轴断开式转向桥"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1033",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1033\",\"kind\":\"Component\",\"label\":\"整体式转向驱动桥\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "整体式转向驱动桥"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1034",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1034\",\"kind\":\"Component\",\"label\":\"断开式转向驱动桥\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "断开式转向驱动桥"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1035",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "上海桑塔纳轿车",
+      "canonicalJson": "{\"applicability\":\"上海桑塔纳轿车\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1035\",\"kind\":\"Component\",\"label\":\"上海桑塔纳轿车前转向驱动桥\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "上海桑塔纳轿车前转向驱动桥"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1036",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1036\",\"kind\":\"System\",\"label\":\"麦弗逊式独立悬架\"}",
+      "domain": "",
+      "kind": "System",
+      "label": "麦弗逊式独立悬架"
     },
     {
       "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k104",
@@ -37888,6 +38248,1605 @@
       "value": "图19-28"
     },
     {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0001",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0001\",\"object_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1002\",\"predicate\":\"connected_to\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"车桥（也称车轴）借助悬架与车架或承载式车身相连。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1001\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1002",
+      "predicate": "connected_to",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "车桥（也称车轴）借助悬架与车架或承载式车身相连。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1001",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0002",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0002\",\"object_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1001\",\"predicate\":\"mounted_on\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"车桥的两端安装汽车车轮。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1004\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1001",
+      "predicate": "mounted_on",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "车桥的两端安装汽车车轮。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1004",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0003",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0003\",\"object_id\":null,\"predicate\":\"function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"车桥承担车架与车轮之间力和力矩的双向传递：车架所受垂直载荷经车桥传到车轮；车轮上的滚动阻力、驱动力、制动力、侧向力以及相应弯矩、转矩则经车桥传给悬架和车架。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1001\",\"unknowns\":\"\",\"value\":\"传递车架与车轮之间各方向作用力及其弯矩和转矩\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1"
+      ],
+      "measurement": null,
+      "predicate": "function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "车桥承担车架与车轮之间力和力矩的双向传递：车架所受垂直载荷经车桥传到车轮；车轮上的滚动阻力、驱动力、制动力、侧向力以及相应弯矩、转矩则经车桥传给悬架和车架。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1001",
+      "unknowns": "",
+      "value": "传递车架与车轮之间各方向作用力及其弯矩和转矩"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0004",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0004\",\"object_id\":null,\"predicate\":\"classified_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"按悬架的结构形式划分，车桥有整体式和断开式两种。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1001\",\"unknowns\":\"\",\"value\":\"整体式、断开式\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1"
+      ],
+      "measurement": null,
+      "predicate": "classified_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "按悬架的结构形式划分，车桥有整体式和断开式两种。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1001",
+      "unknowns": "",
+      "value": "整体式、断开式"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0005",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0005\",\"object_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1007\",\"predicate\":\"pairs_with\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"断开式车桥采用活动关节式结构，与独立悬架配合使用。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1006\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1007",
+      "predicate": "pairs_with",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "断开式车桥采用活动关节式结构，与独立悬架配合使用。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1006",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0006",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0006\",\"object_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1008\",\"predicate\":\"pairs_with\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"整体式车桥的中部是一根整体的刚性实心或空心梁（轴），大多与非独立悬架配合使用。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1005\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1008",
+      "predicate": "pairs_with",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "整体式车桥的中部是一根整体的刚性实心或空心梁（轴），大多与非独立悬架配合使用。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1005",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0007",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 大部分现代轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0007\",\"object_id\":null,\"predicate\":\"commonly_referred_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"大部分现代轿车的左右车轮之间实际上并没有车桥，而是各自通过悬架与车架连接，但习惯上仍称其为断开式车桥。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1006\",\"unknowns\":\"\",\"value\":\"断开式车桥\"}",
+      "conditions": [
+        "适用对象: 大部分现代轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1"
+      ],
+      "measurement": null,
+      "predicate": "commonly_referred_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "大部分现代轿车的左右车轮之间实际上并没有车桥，而是各自通过悬架与车架连接，但习惯上仍称其为断开式车桥。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1006",
+      "unknowns": "",
+      "value": "断开式车桥"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0008",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0008\",\"object_id\":null,\"predicate\":\"classified_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"按车轮在车桥上的运动方式及其作用划分，车桥有四种类型：转向桥、驱动桥、转向驱动桥和支持桥。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1001\",\"unknowns\":\"\",\"value\":\"转向桥、驱动桥、转向驱动桥、支持桥\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1"
+      ],
+      "measurement": null,
+      "predicate": "classified_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "按车轮在车桥上的运动方式及其作用划分，车桥有四种类型：转向桥、驱动桥、转向驱动桥和支持桥。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1001",
+      "unknowns": "",
+      "value": "转向桥、驱动桥、转向驱动桥、支持桥"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0009",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0009\",\"object_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1013\",\"predicate\":\"is_a\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"转向桥属于从动桥。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1009\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1013",
+      "predicate": "is_a",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "转向桥属于从动桥。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1009",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0010",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0010\",\"object_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1013\",\"predicate\":\"is_a\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"支持桥属于从动桥。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1011\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1013",
+      "predicate": "is_a",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "支持桥属于从动桥。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1011",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0011",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0011\",\"object_id\":null,\"predicate\":\"typical_layout\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"通常汽车的前桥多为转向桥，而驱动桥多见于后桥或中、后两桥。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1001\",\"unknowns\":\"\",\"value\":\"前桥多为转向桥；后桥或中、后两桥多为驱动桥\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1"
+      ],
+      "measurement": null,
+      "predicate": "typical_layout",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "通常汽车的前桥多为转向桥，而驱动桥多见于后桥或中、后两桥。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1001",
+      "unknowns": "",
+      "value": "前桥多为转向桥；后桥或中、后两桥多为驱动桥"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0012",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 越野汽车和一些轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0012\",\"object_id\":null,\"predicate\":\"defined_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"越野汽车和一些轿车的前桥同时承担转向和驱动功能，称为转向驱动桥。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1012\",\"unknowns\":\"\",\"value\":\"前桥既是转向桥又是驱动桥的车桥\"}",
+      "conditions": [
+        "适用对象: 越野汽车和一些轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1"
+      ],
+      "measurement": null,
+      "predicate": "defined_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "越野汽车和一些轿车的前桥同时承担转向和驱动功能，称为转向驱动桥。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1012",
+      "unknowns": "",
+      "value": "前桥既是转向桥又是驱动桥的车桥"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0013",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 单桥驱动三轴汽车（6×2）、挂车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0013\",\"object_id\":null,\"predicate\":\"applied_in\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"某些单桥驱动的三轴汽车（6×2汽车）其中桥或后桥为支持桥；挂车上的车桥都是支持桥。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1011\",\"unknowns\":\"\",\"value\":\"单桥驱动三轴汽车的中桥或后桥；挂车车桥\"}",
+      "conditions": [
+        "适用对象: 单桥驱动三轴汽车（6×2）、挂车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1"
+      ],
+      "measurement": null,
+      "predicate": "applied_in",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "某些单桥驱动的三轴汽车（6×2汽车）其中桥或后桥为支持桥；挂车上的车桥都是支持桥。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1011",
+      "unknowns": "",
+      "value": "单桥驱动三轴汽车的中桥或后桥；挂车车桥"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0014",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0014\",\"object_id\":null,\"predicate\":\"similar_to\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"支持桥除不能转向之外，其余功能和结构与转向桥相同；驱动桥内容已在汽车传动系统部分介绍。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1011\",\"unknowns\":\"\",\"value\":\"转向桥\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1"
+      ],
+      "measurement": null,
+      "predicate": "similar_to",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "支持桥除不能转向之外，其余功能和结构与转向桥相同；驱动桥内容已在汽车传动系统部分介绍。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1011",
+      "unknowns": "",
+      "value": "转向桥"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0015",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 奥迪100型轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e2\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0015\",\"object_id\":null,\"predicate\":\"composed_of\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"奥迪100型轿车的后支持桥（图20-1）主要由后车轴、纵臂、横向推力杆、支承臂、装在后轴头下端的减振器以及套装在减振器上的螺旋弹簧等部件组成。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1030\",\"unknowns\":\"\",\"value\":\"后车轴、纵臂、横向推力杆、支承臂、减振器、螺旋弹簧\"}",
+      "conditions": [
+        "适用对象: 奥迪100型轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e2"
+      ],
+      "measurement": null,
+      "predicate": "composed_of",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "奥迪100型轿车的后支持桥（图20-1）主要由后车轴、纵臂、横向推力杆、支承臂、装在后轴头下端的减振器以及套装在减振器上的螺旋弹簧等部件组成。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1030",
+      "unknowns": "",
+      "value": "后车轴、纵臂、横向推力杆、支承臂、减振器、螺旋弹簧"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0016",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 奥迪100型轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e2\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0016\",\"object_id\":null,\"predicate\":\"labels_parts\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图20-1（奥迪100型轿车后支持桥）图注标注的件号与部件对应为：1支承臂、2横向推力杆、3减振器、4纵臂、5螺旋弹簧、6车轴。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1030\",\"unknowns\":\"图未目检，件号对应关系取自OCR图注文字\",\"value\":\"1支承臂、2横向推力杆、3减振器、4纵臂、5螺旋弹簧、6车轴\"}",
+      "conditions": [
+        "适用对象: 奥迪100型轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e2"
+      ],
+      "measurement": null,
+      "predicate": "labels_parts",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图20-1（奥迪100型轿车后支持桥）图注标注的件号与部件对应为：1支承臂、2横向推力杆、3减振器、4纵臂、5螺旋弹簧、6车轴。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1030",
+      "unknowns": "图未目检，件号对应关系取自OCR图注文字",
+      "value": "1支承臂、2横向推力杆、3减振器、4纵臂、5螺旋弹簧、6车轴"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0017",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 奥迪100型轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e2\",\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0017\",\"object_id\":null,\"predicate\":\"has_feature\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"该后支持桥的后轴两端连接轮毂轴，轮毂轴上安装制动器总成；为使后从动轮行驶稳定并减少轮胎磨损，后轮设有固定不变的车轮前束和外倾角。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1030\",\"unknowns\":\"\",\"value\":\"后轴两端连轮毂轴并装制动器总成；后轮设固定不变的前束和外倾角\"}",
+      "conditions": [
+        "适用对象: 奥迪100型轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e2",
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_feature",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "该后支持桥的后轴两端连接轮毂轴，轮毂轴上安装制动器总成；为使后从动轮行驶稳定并减少轮胎磨损，后轮设有固定不变的车轮前束和外倾角。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1030",
+      "unknowns": "",
+      "value": "后轴两端连轮毂轴并装制动器总成；后轮设固定不变的前束和外倾角"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0018",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e3\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0018\",\"object_id\":null,\"predicate\":\"function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"转向桥的作用是借转向节连接两只转向车轮，使车轮可相对车轴偏转一定角度，并与转向系统配合实现汽车转向；此外还承受汽车的部分负荷以及制动、车轮侧滑等产生的作用力和力矩。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1009\",\"unknowns\":\"\",\"value\":\"连接转向车轮实现转向并承受负荷与力和力矩\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e3"
+      ],
+      "measurement": null,
+      "predicate": "function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "转向桥的作用是借转向节连接两只转向车轮，使车轮可相对车轴偏转一定角度，并与转向系统配合实现汽车转向；此外还承受汽车的部分负荷以及制动、车轮侧滑等产生的作用力和力矩。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1009",
+      "unknowns": "",
+      "value": "连接转向车轮实现转向并承受负荷与力和力矩"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0019",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e3\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0019\",\"object_id\":null,\"predicate\":\"located_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"转向桥通常布置在汽车前部，因而也常称为前桥；转向桥分为整体式和断开式两种。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1009\",\"unknowns\":\"\",\"value\":\"汽车前部，又称前桥；分整体式和断开式\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e3"
+      ],
+      "measurement": null,
+      "predicate": "located_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "转向桥通常布置在汽车前部，因而也常称为前桥；转向桥分为整体式和断开式两种。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1009",
+      "unknowns": "",
+      "value": "汽车前部，又称前桥；分整体式和断开式"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0020",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e3\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0020\",\"object_id\":null,\"predicate\":\"composed_of\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"各种类型汽车的整体式转向桥结构大体相同，其组成包括四部分：前轴（梁）、转向节、主销与轮毂（图20-2为东风EQ1090E型汽车转向桥）。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1014\",\"unknowns\":\"\",\"value\":\"前轴（梁）、转向节、主销、轮毂\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e3"
+      ],
+      "measurement": null,
+      "predicate": "composed_of",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "各种类型汽车的整体式转向桥结构大体相同，其组成包括四部分：前轴（梁）、转向节、主销与轮毂（图20-2为东风EQ1090E型汽车转向桥）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1014",
+      "unknowns": "",
+      "value": "前轴（梁）、转向节、主销、轮毂"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0021",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e3\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0021\",\"object_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1016\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"整体式转向桥的组成部分之一是前轴（梁）。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1014\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1016",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "整体式转向桥的组成部分之一是前轴（梁）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1014",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0022",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e3\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0022\",\"object_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1017\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"整体式转向桥的组成部分之一是转向节。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1014\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1017",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "整体式转向桥的组成部分之一是转向节。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1014",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0023",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e3\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0023\",\"object_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1018\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"整体式转向桥的组成部分之一是主销。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1014\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1018",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "整体式转向桥的组成部分之一是主销。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1014",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0024",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e3\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0024\",\"object_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1019\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"整体式转向桥的组成部分之一是轮毂。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1014\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1019",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "整体式转向桥的组成部分之一是轮毂。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1014",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0025",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 东风EQ1090E型汽车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e4\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0025\",\"object_id\":null,\"predicate\":\"labels_parts\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图20-2（东风EQ1090E型汽车转向桥）图注标注的件号与部件对应为：1制动鼓、2轮毂、3和4轮毂轴承、5转向节、6油封、7衬套、8调整垫片、9转向节臂、10主销、11滚子推力轴承、12前轴。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1014\",\"unknowns\":\"图未目检，件号对应关系取自OCR图注文字\",\"value\":\"1制动鼓、2轮毂、3与4轮毂轴承、5转向节、6油封、7衬套、8调整垫片、9转向节臂、10主销、11滚子推力轴承、12前轴\"}",
+      "conditions": [
+        "适用对象: 东风EQ1090E型汽车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e4"
+      ],
+      "measurement": null,
+      "predicate": "labels_parts",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图20-2（东风EQ1090E型汽车转向桥）图注标注的件号与部件对应为：1制动鼓、2轮毂、3和4轮毂轴承、5转向节、6油封、7衬套、8调整垫片、9转向节臂、10主销、11滚子推力轴承、12前轴。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1014",
+      "unknowns": "图未目检，件号对应关系取自OCR图注文字",
+      "value": "1制动鼓、2轮毂、3与4轮毂轴承、5转向节、6油封、7衬套、8调整垫片、9转向节臂、10主销、11滚子推力轴承、12前轴"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0026",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e3\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0026\",\"object_id\":null,\"predicate\":\"has_structure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"前轴是转向桥的主体零件，由中碳钢经模锻和热处理制成，断面形状采用工字形或管形；为提高抗扭强度，接近两端处各有加粗的拳形部分，其中有通孔供主销插入。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1016\",\"unknowns\":\"\",\"value\":\"中碳钢模锻热处理；工字形或管形断面；两端拳形部有通孔装主销\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_structure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "前轴是转向桥的主体零件，由中碳钢经模锻和热处理制成，断面形状采用工字形或管形；为提高抗扭强度，接近两端处各有加粗的拳形部分，其中有通孔供主销插入。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1016",
+      "unknowns": "",
+      "value": "中碳钢模锻热处理；工字形或管形断面；两端拳形部有通孔装主销"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0027",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e3\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0027\",\"object_id\":null,\"predicate\":\"design_purpose\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"前轴中部向下弯曲成凹形，目的是使发动机位置得以降低从而降低汽车重心、扩展驾驶员视野，并减小传动轴与变速器输出轴之间的夹角。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1016\",\"unknowns\":\"\",\"value\":\"中部下弯成凹形：降低发动机位置与汽车重心、扩展驾驶员视野、减小传动轴与变速器输出轴夹角\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e3"
+      ],
+      "measurement": null,
+      "predicate": "design_purpose",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "前轴中部向下弯曲成凹形，目的是使发动机位置得以降低从而降低汽车重心、扩展驾驶员视野，并减小传动轴与变速器输出轴之间的夹角。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1016",
+      "unknowns": "",
+      "value": "中部下弯成凹形：降低发动机位置与汽车重心、扩展驾驶员视野、减小传动轴与变速器输出轴夹角"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0028",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e3\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0028\",\"object_id\":null,\"predicate\":\"has_structure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"转向节是车轮转向的铰链，为叉形件；上下两叉开有安装主销的两个同轴孔，转向节轴颈用来安装车轮；销孔两耳通过主销与前轴两端的拳形部分相连，使前轮可绕主销偏转一定角度实现转向。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1017\",\"unknowns\":\"\",\"value\":\"叉形件，上下两叉有装主销的同轴孔，轴颈装车轮\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_structure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "转向节是车轮转向的铰链，为叉形件；上下两叉开有安装主销的两个同轴孔，转向节轴颈用来安装车轮；销孔两耳通过主销与前轴两端的拳形部分相连，使前轮可绕主销偏转一定角度实现转向。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1017",
+      "unknowns": "",
+      "value": "叉形件，上下两叉有装主销的同轴孔，轴颈装车轮"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0029",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0029\",\"object_id\":null,\"predicate\":\"has_feature\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"为减小磨损，转向节销孔内压入青铜衬套，衬套通过装在转向节上的油嘴注入润滑脂润滑；转向节下耳与前轴拳形部分之间装有推力轴承以使转向灵活；上耳与拳形部分之间还装有调整垫片，用于调整间隙。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1017\",\"unknowns\":\"\",\"value\":\"销孔压青铜衬套并注脂润滑；下耳侧装推力轴承；上耳侧装调整垫片\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_feature",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "为减小磨损，转向节销孔内压入青铜衬套，衬套通过装在转向节上的油嘴注入润滑脂润滑；转向节下耳与前轴拳形部分之间装有推力轴承以使转向灵活；上耳与拳形部分之间还装有调整垫片，用于调整间隙。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1017",
+      "unknowns": "",
+      "value": "销孔压青铜衬套并注脂润滑；下耳侧装推力轴承；上耳侧装调整垫片"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0030",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e2\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0030\",\"object_id\":null,\"predicate\":\"function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"主销的作用是铰接前轴与转向节，使转向节绕主销摆动从而实现车轮转向；主销中部切有凹槽，安装时由主销固定螺栓与凹槽配合将主销固定在前轴的拳形孔中；主销与转向节上的销孔为动配合，以便实现转向。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1018\",\"unknowns\":\"\",\"value\":\"铰接前轴与转向节，使转向节绕其摆动实现转向\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e2"
+      ],
+      "measurement": null,
+      "predicate": "function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "主销的作用是铰接前轴与转向节，使转向节绕主销摆动从而实现车轮转向；主销中部切有凹槽，安装时由主销固定螺栓与凹槽配合将主销固定在前轴的拳形孔中；主销与转向节上的销孔为动配合，以便实现转向。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1018",
+      "unknowns": "",
+      "value": "铰接前轴与转向节，使转向节绕其摆动实现转向"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0031",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e3\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0031\",\"object_id\":null,\"predicate\":\"mounted_on\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"车轮轮毂通过两个圆锥滚子轴承支承在转向节外端的轴颈上，轴承松紧度由装在轴承外端的调整螺母调整；轮毂外端用冲压金属罩盖住，内端装有油封；制动底板与防尘罩一起固定在转向节上。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1019\",\"unknowns\":\"\",\"value\":\"经两个圆锥滚子轴承支承在转向节外端轴颈上\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e3"
+      ],
+      "measurement": null,
+      "predicate": "mounted_on",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "车轮轮毂通过两个圆锥滚子轴承支承在转向节外端的轴颈上，轴承松紧度由装在轴承外端的调整螺母调整；轮毂外端用冲压金属罩盖住，内端装有油封；制动底板与防尘罩一起固定在转向节上。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1019",
+      "unknowns": "",
+      "value": "经两个圆锥滚子轴承支承在转向节外端轴颈上"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0032",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 轿车和微型客车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e4\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0032\",\"object_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1007\",\"predicate\":\"pairs_with\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"断开式转向桥在轿车和微型客车上得到广泛采用，与独立悬架相配置，性能优良。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1015\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 轿车和微型客车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e4"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1007",
+      "predicate": "pairs_with",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "断开式转向桥在轿车和微型客车上得到广泛采用，与独立悬架相配置，性能优良。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1015",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0033",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 红旗7560型轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e4\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0033\",\"object_id\":null,\"predicate\":\"has_structure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"红旗7560型轿车断开式转向桥（图20-3）中，上摆臂和下摆臂的内端分别通过上摆臂轴和下摆臂轴与车架横梁铰接，两者的外端分别通过上球头销和下球头销与转向节相连；双向作用筒式减振器的上、下两端分别经橡胶衬垫与车架和下摆臂的支承盘相连；螺旋弹簧的上、下两端分别经橡胶垫圈支承于车架横梁上的支承座和下摆臂上的支承盘内。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1031\",\"unknowns\":\"\",\"value\":\"摆臂内端经摆臂轴铰接车架横梁、外端经球头销连转向节；减振器与螺旋弹簧连接关系\"}",
+      "conditions": [
+        "适用对象: 红旗7560型轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_structure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "红旗7560型轿车断开式转向桥（图20-3）中，上摆臂和下摆臂的内端分别通过上摆臂轴和下摆臂轴与车架横梁铰接，两者的外端分别通过上球头销和下球头销与转向节相连；双向作用筒式减振器的上、下两端分别经橡胶衬垫与车架和下摆臂的支承盘相连；螺旋弹簧的上、下两端分别经橡胶垫圈支承于车架横梁上的支承座和下摆臂上的支承盘内。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1031",
+      "unknowns": "",
+      "value": "摆臂内端经摆臂轴铰接车架横梁、外端经球头销连转向节；减振器与螺旋弹簧连接关系"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0034",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 红旗7560型轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e4\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0034\",\"object_id\":null,\"predicate\":\"has_feature\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"该转向桥的下摆臂和下球头销是可拆的，下球头销因磨损出现间隙时可通过适当减少垫片消除；上摆臂与上球头销为铆接不可拆结构，其中装有弹簧，当球头销与销座磨损时可自动消除两者之间的间隙。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1031\",\"unknowns\":\"\",\"value\":\"下球头销可拆、减垫片消隙；上球头销铆接、弹簧自动消隙\"}",
+      "conditions": [
+        "适用对象: 红旗7560型轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_feature",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "该转向桥的下摆臂和下球头销是可拆的，下球头销因磨损出现间隙时可通过适当减少垫片消除；上摆臂与上球头销为铆接不可拆结构，其中装有弹簧，当球头销与销座磨损时可自动消除两者之间的间隙。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1031",
+      "unknowns": "",
+      "value": "下球头销可拆、减垫片消隙；上球头销铆接、弹簧自动消隙"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0035",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 红旗7560型轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e4\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0035\",\"object_id\":null,\"predicate\":\"kingpin_design\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"该轿车以球头结构取代主销，属无主销式结构：上、下球头销连心线即相当于主销轴线，转向时车轮绕这条轴线偏转。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1031\",\"unknowns\":\"\",\"value\":\"球头结构代替主销，属无主销式\"}",
+      "conditions": [
+        "适用对象: 红旗7560型轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e4"
+      ],
+      "measurement": null,
+      "predicate": "kingpin_design",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "该轿车以球头结构取代主销，属无主销式结构：上、下球头销连心线即相当于主销轴线，转向时车轮绕这条轴线偏转。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1031",
+      "unknowns": "",
+      "value": "球头结构代替主销，属无主销式"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0036",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 红旗7560型轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e5\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0036\",\"object_id\":null,\"predicate\":\"labels_parts\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图20-3（红旗7560型轿车断开式转向桥）图注标注的件号与部件对应为：1下摆臂轴、2垫片、3下球头销、4下摆臂、5螺旋弹簧、6筒式减振器、7橡胶垫圈、8下缓冲块、9转向节、10上缓冲块、11上摆臂、12调整垫片、13弹簧、14上球头销、15上摆臂轴、16车架横梁。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1031\",\"unknowns\":\"图未目检，件号对应关系取自OCR图注文字\",\"value\":\"1下摆臂轴、2垫片、3下球头销、4下摆臂、5螺旋弹簧、6筒式减振器、7橡胶垫圈、8下缓冲块、9转向节、10上缓冲块、11上摆臂、12调整垫片、13弹簧、14上球头销、15上摆臂轴、16车架横梁\"}",
+      "conditions": [
+        "适用对象: 红旗7560型轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e5"
+      ],
+      "measurement": null,
+      "predicate": "labels_parts",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图20-3（红旗7560型轿车断开式转向桥）图注标注的件号与部件对应为：1下摆臂轴、2垫片、3下球头销、4下摆臂、5螺旋弹簧、6筒式减振器、7橡胶垫圈、8下缓冲块、9转向节、10上缓冲块、11上摆臂、12调整垫片、13弹簧、14上球头销、15上摆臂轴、16车架横梁。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1031",
+      "unknowns": "图未目检，件号对应关系取自OCR图注文字",
+      "value": "1下摆臂轴、2垫片、3下球头销、4下摆臂、5螺旋弹簧、6筒式减振器、7橡胶垫圈、8下缓冲块、9转向节、10上缓冲块、11上摆臂、12调整垫片、13弹簧、14上球头销、15上摆臂轴、16车架横梁"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0037",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e6\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0037\",\"object_id\":null,\"predicate\":\"load_path\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"断开式转向桥悬架的最大变形由上、下分置的两个缓冲块限制；路面对车轮的垂直力依次经转向节、下球头销、下摆臂和螺旋弹簧传到车架；纵向力、侧向力及其力矩均由转向节和导向机构（上、下摆臂及上、下球头销）传递；为可靠传递这些力与力矩，悬架须有足够的纵向和侧向刚度，故上、下两摆臂均做成叉形刚性架，内端为宽端、外端为窄端。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1015\",\"unknowns\":\"\",\"value\":\"垂直力经转向节、下球头销、下摆臂、螺旋弹簧传至车架；纵侧向力及力矩由转向节与导向机构传递\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e6"
+      ],
+      "measurement": null,
+      "predicate": "load_path",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "断开式转向桥悬架的最大变形由上、下分置的两个缓冲块限制；路面对车轮的垂直力依次经转向节、下球头销、下摆臂和螺旋弹簧传到车架；纵向力、侧向力及其力矩均由转向节和导向机构（上、下摆臂及上、下球头销）传递；为可靠传递这些力与力矩，悬架须有足够的纵向和侧向刚度，故上、下两摆臂均做成叉形刚性架，内端为宽端、外端为窄端。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1015",
+      "unknowns": "",
+      "value": "垂直力经转向节、下球头销、下摆臂、螺旋弹簧传至车架；纵侧向力及力矩由转向节与导向机构传递"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0038",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 微型客车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e7\",\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p160:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0038\",\"object_id\":null,\"predicate\":\"defined_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"无车轴断开式转向桥（图20-4）没有车轴，仅由一些杆系组成，具备承载和转向功能，适用于微型客车。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1032\",\"unknowns\":\"\",\"value\":\"仅由杆系组成、具备承载和转向功能的断开式转向桥\"}",
+      "conditions": [
+        "适用对象: 微型客车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e7",
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p160:e1"
+      ],
+      "measurement": null,
+      "predicate": "defined_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "无车轴断开式转向桥（图20-4）没有车轴，仅由一些杆系组成，具备承载和转向功能，适用于微型客车。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1032",
+      "unknowns": "",
+      "value": "仅由杆系组成、具备承载和转向功能的断开式转向桥"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0039",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 微型客车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p160:e2\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0039\",\"object_id\":null,\"predicate\":\"labels_parts\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图20-4（无车轴断开式转向桥）图注标注的件号与部件对应为：1车轮、2减振器、3上支点总成、4缓冲弹簧、5转向节、6大球头销总成、7横向稳定杆总成、8左梯形臂、9小球头销总成、10左横拉杆、11主转向臂、12右横拉杆、13右梯形臂、14悬臂总成、15中臂、16纵拉杆、17纵拉杆球头、18转向限位螺钉座、19转向限位杆、20转向限位螺钉。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1032\",\"unknowns\":\"图未目检，件号对应关系取自OCR图注文字\",\"value\":\"1车轮、2减振器、3上支点总成、4缓冲弹簧、5转向节、6大球头销总成、7横向稳定杆总成、8左梯形臂、9小球头销总成、10左横拉杆、11主转向臂、12右横拉杆、13右梯形臂、14悬臂总成、15中臂、16纵拉杆、17纵拉杆球头、18转向限位螺钉座、19转向限位杆、20转向限位螺钉\"}",
+      "conditions": [
+        "适用对象: 微型客车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p160:e2"
+      ],
+      "measurement": null,
+      "predicate": "labels_parts",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图20-4（无车轴断开式转向桥）图注标注的件号与部件对应为：1车轮、2减振器、3上支点总成、4缓冲弹簧、5转向节、6大球头销总成、7横向稳定杆总成、8左梯形臂、9小球头销总成、10左横拉杆、11主转向臂、12右横拉杆、13右梯形臂、14悬臂总成、15中臂、16纵拉杆、17纵拉杆球头、18转向限位螺钉座、19转向限位杆、20转向限位螺钉。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1032",
+      "unknowns": "图未目检，件号对应关系取自OCR图注文字",
+      "value": "1车轮、2减振器、3上支点总成、4缓冲弹簧、5转向节、6大球头销总成、7横向稳定杆总成、8左梯形臂、9小球头销总成、10左横拉杆、11主转向臂、12右横拉杆、13右梯形臂、14悬臂总成、15中臂、16纵拉杆、17纵拉杆球头、18转向限位螺钉座、19转向限位杆、20转向限位螺钉"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0040",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 前轮驱动和四驱汽车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p160:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0040\",\"object_id\":null,\"predicate\":\"defined_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"能实现车轮转向和驱动的车桥称为转向驱动桥；前轮驱动和四轮驱动汽车的前桥为转向驱动桥。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1012\",\"unknowns\":\"\",\"value\":\"能实现车轮转向和驱动的车桥\"}",
+      "conditions": [
+        "适用对象: 前轮驱动和四驱汽车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p160:e1"
+      ],
+      "measurement": null,
+      "predicate": "defined_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "能实现车轮转向和驱动的车桥称为转向驱动桥；前轮驱动和四轮驱动汽车的前桥为转向驱动桥。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1012",
+      "unknowns": "",
+      "value": "能实现车轮转向和驱动的车桥"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0041",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p160:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0041\",\"object_id\":null,\"predicate\":\"composed_of\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"整体式转向驱动桥在结构上与一般驱动桥一样，具有主减速器、差速器、转向节壳体、主销和轮毂等部件（图20-5）。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1033\",\"unknowns\":\"\",\"value\":\"主减速器、差速器、转向节壳体、主销、轮毂\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p160:e1"
+      ],
+      "measurement": null,
+      "predicate": "composed_of",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "整体式转向驱动桥在结构上与一般驱动桥一样，具有主减速器、差速器、转向节壳体、主销和轮毂等部件（图20-5）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1033",
+      "unknowns": "",
+      "value": "主减速器、差速器、转向节壳体、主销、轮毂"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0042",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p160:e3\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0042\",\"object_id\":null,\"predicate\":\"labels_parts\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图20-5（整体式转向驱动桥示意）图注标注的件号与部件对应为：1主减速器、2主减速器壳、3差速器、4内半轴、5半轴套管、6万向节、7转向节轴颈、8外半轴、9轮毂、10轮毂轴承、11转向节壳体、12主销、13主销轴承、14球形支座。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1033\",\"unknowns\":\"图未目检，件号对应关系取自OCR图注文字\",\"value\":\"1主减速器、2主减速器壳、3差速器、4内半轴、5半轴套管、6万向节、7转向节轴颈、8外半轴、9轮毂、10轮毂轴承、11转向节壳体、12主销、13主销轴承、14球形支座\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p160:e3"
+      ],
+      "measurement": null,
+      "predicate": "labels_parts",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图20-5（整体式转向驱动桥示意）图注标注的件号与部件对应为：1主减速器、2主减速器壳、3差速器、4内半轴、5半轴套管、6万向节、7转向节轴颈、8外半轴、9轮毂、10轮毂轴承、11转向节壳体、12主销、13主销轴承、14球形支座。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1033",
+      "unknowns": "图未目检，件号对应关系取自OCR图注文字",
+      "value": "1主减速器、2主减速器壳、3差速器、4内半轴、5半轴套管、6万向节、7转向节轴颈、8外半轴、9轮毂、10轮毂轴承、11转向节壳体、12主销、13主销轴承、14球形支座"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0043",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0043\",\"object_id\":null,\"predicate\":\"has_feature\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"整体式转向驱动桥与单独驱动桥的不同之处在于：为满足转向需要，半轴被分为与差速器相连的内半轴和与轮毂相连的外半轴两段，两段之间用等角速万向节连接；主销也因此分成上、下两段，分别固定在万向节的球形支座上；转向节轴颈制成空心，以便外半轴从中穿过；转向节的连接叉为球状转向节壳体，既满足转向需要，又适应转向节的传力。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1033\",\"unknowns\":\"\",\"value\":\"半轴分内外两段以等角速万向节连接；主销分上下两段固定于球形支座；转向节轴颈空心；连接叉为球状转向节壳体\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_feature",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "整体式转向驱动桥与单独驱动桥的不同之处在于：为满足转向需要，半轴被分为与差速器相连的内半轴和与轮毂相连的外半轴两段，两段之间用等角速万向节连接；主销也因此分成上、下两段，分别固定在万向节的球形支座上；转向节轴颈制成空心，以便外半轴从中穿过；转向节的连接叉为球状转向节壳体，既满足转向需要，又适应转向节的传力。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1033",
+      "unknowns": "",
+      "value": "半轴分内外两段以等角速万向节连接；主销分上下两段固定于球形支座；转向节轴颈空心；连接叉为球状转向节壳体"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0044",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 发动机前置前驱动的现代轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e2\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0044\",\"object_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1036\",\"predicate\":\"pairs_with\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"许多现代轿车采用发动机前置前驱动布置，其前桥既是转向桥又是驱动桥，为断开式转向驱动桥；该类型转向驱动桥多与麦弗逊式独立悬架配合使用。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1034\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 发动机前置前驱动的现代轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1036",
+      "predicate": "pairs_with",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "许多现代轿车采用发动机前置前驱动布置，其前桥既是转向桥又是驱动桥，为断开式转向驱动桥；该类型转向驱动桥多与麦弗逊式独立悬架配合使用。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1034",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0045",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 上海桑塔纳轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e2\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0045\",\"object_id\":null,\"predicate\":\"power_flow\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"上海桑塔纳轿车前转向驱动桥总成（图20-6）中，动力自主减速器与差速器输出，经左、右半轴及左、右内等角速万向节，再由球笼式左、右外半轴凸缘传至左、右两轮毂，驱动车轮旋转。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1035\",\"unknowns\":\"\",\"value\":\"动力经主减速器、差速器、左右半轴与内等角速万向节、球笼式外半轴凸缘传至左右轮毂\"}",
+      "conditions": [
+        "适用对象: 上海桑塔纳轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e2"
+      ],
+      "measurement": null,
+      "predicate": "power_flow",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "上海桑塔纳轿车前转向驱动桥总成（图20-6）中，动力自主减速器与差速器输出，经左、右半轴及左、右内等角速万向节，再由球笼式左、右外半轴凸缘传至左、右两轮毂，驱动车轮旋转。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1035",
+      "unknowns": "",
+      "value": "动力经主减速器、差速器、左右半轴与内等角速万向节、球笼式外半轴凸缘传至左右轮毂"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0046",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 上海桑塔纳轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e3\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0046\",\"object_id\":null,\"predicate\":\"labels_parts\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图20-6（断开式转向驱动桥）图注标注的件号与部件对应为：1转向柱、2外等角速万向节、3左（半轴）传动轴、4悬架摆臂、5悬架臂后端的橡胶金属轴、6横向稳定杆、7发动机悬置、8内等角速万向节、9右（半轴）传动轴、10制动钳、11外半轴凸缘、12减振器支柱、13橡胶金属支架、14齿轮齿条式转向器、15转向减振器、16横拉杆。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1035\",\"unknowns\":\"图未目检，件号对应关系取自OCR图注文字\",\"value\":\"1转向柱、2外等角速万向节、3左（半轴）传动轴、4悬架摆臂、5悬架臂后端的橡胶金属轴、6横向稳定杆、7发动机悬置、8内等角速万向节、9右（半轴）传动轴、10制动钳、11外半轴凸缘、12减振器支柱、13橡胶金属支架、14齿轮齿条式转向器、15转向减振器、16横拉杆\"}",
+      "conditions": [
+        "适用对象: 上海桑塔纳轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e3"
+      ],
+      "measurement": null,
+      "predicate": "labels_parts",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图20-6（断开式转向驱动桥）图注标注的件号与部件对应为：1转向柱、2外等角速万向节、3左（半轴）传动轴、4悬架摆臂、5悬架臂后端的橡胶金属轴、6横向稳定杆、7发动机悬置、8内等角速万向节、9右（半轴）传动轴、10制动钳、11外半轴凸缘、12减振器支柱、13橡胶金属支架、14齿轮齿条式转向器、15转向减振器、16横拉杆。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1035",
+      "unknowns": "图未目检，件号对应关系取自OCR图注文字",
+      "value": "1转向柱、2外等角速万向节、3左（半轴）传动轴、4悬架摆臂、5悬架臂后端的橡胶金属轴、6横向稳定杆、7发动机悬置、8内等角速万向节、9右（半轴）传动轴、10制动钳、11外半轴凸缘、12减振器支柱、13橡胶金属支架、14齿轮齿条式转向器、15转向减振器、16横拉杆"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0047",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e4\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0047\",\"object_id\":null,\"predicate\":\"purpose\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"车轮定位的目的是使汽车保持稳定地直线行驶并使转向轻便，同时减少汽车行驶中对轮胎和转向机件的磨损。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1020\",\"unknowns\":\"\",\"value\":\"保持直线行驶稳定、转向轻便，减少轮胎和转向机件磨损\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e4"
+      ],
+      "measurement": null,
+      "predicate": "purpose",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "车轮定位的目的是使汽车保持稳定地直线行驶并使转向轻便，同时减少汽车行驶中对轮胎和转向机件的磨损。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1020",
+      "unknowns": "",
+      "value": "保持直线行驶稳定、转向轻便，减少轮胎和转向机件磨损"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0048",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e4\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0048\",\"object_id\":null,\"predicate\":\"defined_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"为使汽车稳定直线行驶、转向轻便并减少磨损，转向车轮、转向节和前轴三者在安装上须保持一定的相对位置，这种相对位置反映在主销与前轮的相对安装关系上，称为转向轮定位或前轮定位。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1020\",\"unknowns\":\"\",\"value\":\"转向车轮、转向节和前轴三者的安装相对位置（反映在主销与前轮的相对安装关系）\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e4"
+      ],
+      "measurement": null,
+      "predicate": "defined_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "为使汽车稳定直线行驶、转向轻便并减少磨损，转向车轮、转向节和前轴三者在安装上须保持一定的相对位置，这种相对位置反映在主销与前轮的相对安装关系上，称为转向轮定位或前轮定位。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1020",
+      "unknowns": "",
+      "value": "转向车轮、转向节和前轴三者的安装相对位置（反映在主销与前轮的相对安装关系）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0049",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e4\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0049\",\"object_id\":null,\"predicate\":\"requirements\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"正确的前轮定位应达到以下效果：直线行驶稳定不摆动；转向时转向盘所需作用力较小；转向结束后转向盘能自动回正；轮胎与地面间不发生滑移以降低油耗；轮胎使用寿命得以延长。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1021\",\"unknowns\":\"\",\"value\":\"直线行驶稳定不摆动；转向盘作用力不大；转向后自动回正；轮胎与地面不打滑以减少油耗；延长轮胎寿命\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e4"
+      ],
+      "measurement": null,
+      "predicate": "requirements",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "正确的前轮定位应达到以下效果：直线行驶稳定不摆动；转向时转向盘所需作用力较小；转向结束后转向盘能自动回正；轮胎与地面间不发生滑移以降低油耗；轮胎使用寿命得以延长。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1021",
+      "unknowns": "",
+      "value": "直线行驶稳定不摆动；转向盘作用力不大；转向后自动回正；轮胎与地面不打滑以减少油耗；延长轮胎寿命"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0050",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e5\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0050\",\"object_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1023\",\"predicate\":\"has_parameter\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"前轮定位参数之一为主销后倾角（前轮定位参数共四项：主销后倾角、主销内倾角、前轮外倾角及前轮前束）。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1021\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e5"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1023",
+      "predicate": "has_parameter",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "前轮定位参数之一为主销后倾角（前轮定位参数共四项：主销后倾角、主销内倾角、前轮外倾角及前轮前束）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1021",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0051",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e5\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0051\",\"object_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1024\",\"predicate\":\"has_parameter\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"前轮定位参数之一为主销内倾角。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1021\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e5"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1024",
+      "predicate": "has_parameter",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "前轮定位参数之一为主销内倾角。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1021",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0052",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e5\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0052\",\"object_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1025\",\"predicate\":\"has_parameter\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"前轮定位参数之一为前轮外倾角。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1021\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e5"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1025",
+      "predicate": "has_parameter",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "前轮定位参数之一为前轮外倾角。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1021",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0053",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e5\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0053\",\"object_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1026\",\"predicate\":\"has_parameter\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"前轮定位参数之一为前轮前束。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1021\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e5"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1026",
+      "predicate": "has_parameter",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "前轮定位参数之一为前轮前束。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1021",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0054",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 现代汽车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e5\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0054\",\"object_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1027\",\"predicate\":\"has_parameter\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"传统车轮定位主要指前轮定位，现代汽车同时对后轮进行定位（即四轮定位）；后轮定位参数之一为后轮外倾角。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1022\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 现代汽车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e5"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1027",
+      "predicate": "has_parameter",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "传统车轮定位主要指前轮定位，现代汽车同时对后轮进行定位（即四轮定位）；后轮定位参数之一为后轮外倾角。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1022",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0055",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 现代汽车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e5\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0055\",\"object_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1028\",\"predicate\":\"has_parameter\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"后轮定位参数之一为后轮前束。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1022\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 现代汽车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e5"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1028",
+      "predicate": "has_parameter",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "后轮定位参数之一为后轮前束。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1022",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0056",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e5\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0056\",\"object_id\":null,\"predicate\":\"defined_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"主销装于前轴上，沿汽车纵向（侧面）看其上端略向后倾，此称主销后倾；主销后倾角即纵向垂直平面内主销轴线与垂线的夹角（图20-7）。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1023\",\"unknowns\":\"\",\"value\":\"纵向垂直平面内主销轴线与垂线之间的夹角\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e5"
+      ],
+      "measurement": null,
+      "predicate": "defined_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "主销装于前轴上，沿汽车纵向（侧面）看其上端略向后倾，此称主销后倾；主销后倾角即纵向垂直平面内主销轴线与垂线的夹角（图20-7）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1023",
+      "unknowns": "",
+      "value": "纵向垂直平面内主销轴线与垂线之间的夹角"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0057",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0057\",\"object_id\":null,\"predicate\":\"mechanism\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"主销后倾后，主销轴线与路面的交点a落在车轮与路面接触点b之前，两交点间存在垂直距离l。汽车转弯（图20-7所示为向右转弯）时，离心力使路面产生作用于车轮的侧向反作用力F，F在b点处作用于轮胎，从而形成绕主销的稳定力矩，其方向恰与车轮偏转方向相反，令车轮产生回到中间位置的趋势；直线行驶中车轮偶因阻力而偏转时同样存在该作用。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1023\",\"unknowns\":\"OCR将交点符号a、b识别为α、6，按上下文重建\",\"value\":\"轴线与路面交点位于接地点之前形成回正力臂，侧向反作用力产生绕主销稳定力矩使车轮回正\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e1"
+      ],
+      "measurement": null,
+      "predicate": "mechanism",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "主销后倾后，主销轴线与路面的交点a落在车轮与路面接触点b之前，两交点间存在垂直距离l。汽车转弯（图20-7所示为向右转弯）时，离心力使路面产生作用于车轮的侧向反作用力F，F在b点处作用于轮胎，从而形成绕主销的稳定力矩，其方向恰与车轮偏转方向相反，令车轮产生回到中间位置的趋势；直线行驶中车轮偶因阻力而偏转时同样存在该作用。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1023",
+      "unknowns": "OCR将交点符号a、b识别为α、6，按上下文重建",
+      "value": "轴线与路面交点位于接地点之前形成回正力臂，侧向反作用力产生绕主销稳定力矩使车轮回正"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0058",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e2\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0058\",\"object_id\":null,\"predicate\":\"defined_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FORMULA_DIRECT\",\"statement\":\"主销后倾形成的绕主销稳定力矩为M=Fl，其中F为路面对车轮的侧向反作用力，l为主销轴线与路面的交点a到车轮与路面接触点b之间的垂直距离；该力矩方向与车轮偏转方向相反。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1029\",\"unknowns\":\"\",\"value\":\"M=Fl\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e2"
+      ],
+      "measurement": null,
+      "predicate": "defined_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FORMULA_DIRECT",
+      "statement": "主销后倾形成的绕主销稳定力矩为M=Fl，其中F为路面对车轮的侧向反作用力，l为主销轴线与路面的交点a到车轮与路面接触点b之间的垂直距离；该力矩方向与车轮偏转方向相反。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1029",
+      "unknowns": "",
+      "value": "M=Fl"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0059",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"后倾角过大会造成转向盘沉重\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0059\",\"object_id\":null,\"predicate\":\"effect\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"主销后倾所起的作用在于维持汽车直线行驶的稳定性，并促使转弯后的前轮自动回正；后倾角越大、车速越高，前轮稳定性越强，但后倾角过大将使转向盘沉重，一般控制在3°以内。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1023\",\"unknowns\":\"\",\"value\":\"保持直线行驶稳定并使转弯后前轮自动回正；后倾角愈大车速愈高稳定性愈强，过大会使转向盘沉重，一般小于3°\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "后倾角过大会造成转向盘沉重",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e1"
+      ],
+      "measurement": null,
+      "predicate": "effect",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "主销后倾所起的作用在于维持汽车直线行驶的稳定性，并促使转弯后的前轮自动回正；后倾角越大、车速越高，前轮稳定性越强，但后倾角过大将使转向盘沉重，一般控制在3°以内。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1023",
+      "unknowns": "",
+      "value": "保持直线行驶稳定并使转弯后前轮自动回正；后倾角愈大车速愈高稳定性愈强，过大会使转向盘沉重，一般小于3°"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0060",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"轮\",\"胎\",\"气\",\"压\",\"低\",\"、\",\"弹\",\"性\",\"较\",\"大\",\"适用对象: 现代高速轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0060\",\"object_id\":null,\"predicate\":\"condition_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"现代高速轿车轮胎气压低、弹性较大，行驶时轮胎与地面的接触面中心向后移，使稳定力矩增大，因此其主销后倾角可小到接近零，甚至取负值，也就是主销前倾。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1023\",\"unknowns\":\"\",\"value\":\"现代高速轿车后倾角可减小到接近零甚至为负值（主销前倾）\"}",
+      "conditions": [
+        "轮",
+        "胎",
+        "气",
+        "压",
+        "低",
+        "、",
+        "弹",
+        "性",
+        "较",
+        "大",
+        "适用对象: 现代高速轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e1"
+      ],
+      "measurement": null,
+      "predicate": "condition_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "现代高速轿车轮胎气压低、弹性较大，行驶时轮胎与地面的接触面中心向后移，使稳定力矩增大，因此其主销后倾角可小到接近零，甚至取负值，也就是主销前倾。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1023",
+      "unknowns": "",
+      "value": "现代高速轿车后倾角可减小到接近零甚至为负值（主销前倾）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0061",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e4\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0061\",\"object_id\":null,\"predicate\":\"formed_by\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"主销后倾角通常在前轴、钢板弹簧与车架三者装配时形成——装配使前轴断面向后倾斜。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1023\",\"unknowns\":\"\",\"value\":\"前轴、钢板弹簧和车架装配时使前轴断面向后倾斜\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e4"
+      ],
+      "measurement": null,
+      "predicate": "formed_by",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "主销后倾角通常在前轴、钢板弹簧与车架三者装配时形成——装配使前轴断面向后倾斜。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1023",
+      "unknowns": "",
+      "value": "前轴、钢板弹簧和车架装配时使前轴断面向后倾斜"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0062",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e5\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0062\",\"object_id\":null,\"predicate\":\"defined_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"主销装于前轴上，沿横向看其上端略向内倾，此称主销内倾；主销内倾角β即横向垂直平面内主销轴线与垂线的夹角（图20-8）。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1024\",\"unknowns\":\"\",\"value\":\"横向垂直平面内主销轴线与垂线之间的夹角β\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e5"
+      ],
+      "measurement": null,
+      "predicate": "defined_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "主销装于前轴上，沿横向看其上端略向内倾，此称主销内倾；主销内倾角β即横向垂直平面内主销轴线与垂线的夹角（图20-8）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1024",
+      "unknowns": "",
+      "value": "横向垂直平面内主销轴线与垂线之间的夹角β"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0063",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e5\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0063\",\"object_id\":null,\"predicate\":\"mechanism\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"主销内倾后，主销轴线延长线与地面的交点到车轮中心平面与地面交线的距离c减小，转向时路面作用在转向轮上的阻力矩因力臂c减小而减小，从而减小转向盘操纵力、使转向轻便，并减少从转向轮传到转向盘上的冲击力；车轮转向或偏转时有向下陷入地平面的倾向，实际只能使转向轮连同汽车前部向上抬起一个相应高度，在汽车本身重力作用下迫使车轮自动回到原来的中间位置。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1024\",\"unknowns\":\"OCR将距离符号c识别为℃，按上下文重建\",\"value\":\"力臂c减小使转向阻力矩减小；转向时前部抬起、重力迫使车轮回正\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e5"
+      ],
+      "measurement": null,
+      "predicate": "mechanism",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "主销内倾后，主销轴线延长线与地面的交点到车轮中心平面与地面交线的距离c减小，转向时路面作用在转向轮上的阻力矩因力臂c减小而减小，从而减小转向盘操纵力、使转向轻便，并减少从转向轮传到转向盘上的冲击力；车轮转向或偏转时有向下陷入地平面的倾向，实际只能使转向轮连同汽车前部向上抬起一个相应高度，在汽车本身重力作用下迫使车轮自动回到原来的中间位置。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1024",
+      "unknowns": "OCR将距离符号c识别为℃，按上下文重建",
+      "value": "力臂c减小使转向阻力矩减小；转向时前部抬起、重力迫使车轮回正"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0064",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"内倾角过大使转向沉重并加速轮胎磨损\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e5\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0064\",\"object_id\":null,\"predicate\":\"effect\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"主销内倾的作用是使前轮自动回正、转向轻便；主销内倾角愈大或前轮转角愈大，汽车前部抬得愈高，前轮自动回正作用更明显，但不宜过大，否则会增大轮胎与路面的摩擦阻力，使转向变得很沉重并加速轮胎磨损。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1024\",\"unknowns\":\"\",\"value\":\"使前轮自动回正、转向轻便；内倾角或前轮转角愈大回正愈明显，但过大则转向沉重并加速轮胎磨损\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "内倾角过大使转向沉重并加速轮胎磨损",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e5"
+      ],
+      "measurement": null,
+      "predicate": "effect",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "主销内倾的作用是使前轮自动回正、转向轻便；主销内倾角愈大或前轮转角愈大，汽车前部抬得愈高，前轮自动回正作用更明显，但不宜过大，否则会增大轮胎与路面的摩擦阻力，使转向变得很沉重并加速轮胎磨损。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1024",
+      "unknowns": "",
+      "value": "使前轮自动回正、转向轻便；内倾角或前轮转角愈大回正愈明显，但过大则转向沉重并加速轮胎磨损"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0065",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e5\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0065\",\"object_id\":null,\"predicate\":\"has_limit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"主销内倾角控制在5°～8°之间为宜；该角度由前轴制造时使主销孔轴线的上端向内倾斜而获得。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1024\",\"unknowns\":\"\",\"value\":\"5°~8°\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e5"
+      ],
+      "measurement": null,
+      "predicate": "has_limit",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "主销内倾角控制在5°～8°之间为宜；该角度由前轴制造时使主销孔轴线的上端向内倾斜而获得。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1024",
+      "unknowns": "",
+      "value": "5°~8°"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0066",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e6\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0066\",\"object_id\":null,\"predicate\":\"compared_with\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"主销后倾与主销内倾均能促使转向自动回正并维持直线行驶位置，但二者有别：后倾的回正作用随车速变化，内倾的回正作用几乎不受车速影响；故高速时后倾回正占主导，低速时主要依靠内倾回正；直线行驶中前轮偶受冲击而偏转，同样主要依靠内倾来回正。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1023\",\"unknowns\":\"\",\"value\":\"主销内倾角\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e6"
+      ],
+      "measurement": null,
+      "predicate": "compared_with",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "主销后倾与主销内倾均能促使转向自动回正并维持直线行驶位置，但二者有别：后倾的回正作用随车速变化，内倾的回正作用几乎不受车速影响；故高速时后倾回正占主导，低速时主要依靠内倾回正；直线行驶中前轮偶受冲击而偏转，同样主要依靠内倾来回正。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1023",
+      "unknowns": "",
+      "value": "主销内倾角"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0067",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e8\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0067\",\"object_id\":null,\"predicate\":\"defined_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"若前轮旋转平面的上端略向外倾，称为前轮外倾；前轮外倾角α即前轮旋转平面与纵向垂直平面所成的夹角（图20-8a）。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1025\",\"unknowns\":\"\",\"value\":\"前轮旋转平面与纵向垂直平面之间的夹角α\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e8"
+      ],
+      "measurement": null,
+      "predicate": "defined_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "若前轮旋转平面的上端略向外倾，称为前轮外倾；前轮外倾角α即前轮旋转平面与纵向垂直平面所成的夹角（图20-8a）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1025",
+      "unknowns": "",
+      "value": "前轮旋转平面与纵向垂直平面之间的夹角α"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0068",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e8\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0068\",\"object_id\":null,\"predicate\":\"effect\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"前轮外倾的作用在于提高前轮工作的安全性并使操纵轻便：考虑到主销与衬套间、轮毂与轴承处等均有间隙，若空车时车轮垂直于地面，则满载后车桥会因承载而变形……（原句跨入下一页pdf 163，超出本章范围，后续未抽取）。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1025\",\"unknowns\":\"解释句跨入pdf 163（超出本章范围），原因说明不完整\",\"value\":\"提高前轮工作的安全性和操纵轻便性\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e8"
+      ],
+      "measurement": null,
+      "predicate": "effect",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "前轮外倾的作用在于提高前轮工作的安全性并使操纵轻便：考虑到主销与衬套间、轮毂与轴承处等均有间隙，若空车时车轮垂直于地面，则满载后车桥会因承载而变形……（原句跨入下一页pdf 163，超出本章范围，后续未抽取）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1025",
+      "unknowns": "解释句跨入pdf 163（超出本章范围），原因说明不完整",
+      "value": "提高前轮工作的安全性和操纵轻便性"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0069",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 红旗7560型轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e4\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0069\",\"object_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1017\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"断开式转向桥（红旗7560型轿车实例）通过上、下球头销与转向节相连，转向节是其组成部分之一。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1015\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 红旗7560型轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e4"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1017",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "断开式转向桥（红旗7560型轿车实例）通过上、下球头销与转向节相连，转向节是其组成部分之一。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1015",
+      "unknowns": ""
+    },
+    {
       "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e1",
       "@type": "auto:Evidence",
       "assetId": null,
@@ -41876,6 +43835,441 @@
       "printedPageLabel": "147",
       "sectionId": "p19c",
       "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1\",\"locator\":\"MD page:157（OCR 文字层；reader 无图像输入）\",\"observation_summary\":\"任务1之1.1节：车桥经悬架连车架、两端装车轮并传递各向力与弯矩转矩；按悬架形式分整体式/断开式，按车轮运动与作用分转向桥、驱动桥、转向驱动桥、支持桥；各类型应用场合\",\"pdf_page_index\":157,\"printed_page_label\":\"148\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:157（OCR 文字层；reader 无图像输入）",
+      "observationSummary": "任务1之1.1节：车桥经悬架连车架、两端装车轮并传递各向力与弯矩转矩；按悬架形式分整体式/断开式，按车轮运动与作用分转向桥、驱动桥、转向驱动桥、支持桥；各类型应用场合",
+      "pdfPageIndex": 157,
+      "printedPageLabel": "148",
+      "sectionId": "p20",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e2",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e2\",\"locator\":\"MD page:157（OCR 文字层；reader 无图像输入）\",\"observation_summary\":\"1.2节支持桥开头：支持桥属从动桥的应用场合；奥迪100后支持桥由后车轴、纵臂、横向推力杆、支承臂、减振器、螺旋弹簧等组成，后轴两端连轮毂轴并装制动器总成\",\"pdf_page_index\":157,\"printed_page_label\":\"148\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:157（OCR 文字层；reader 无图像输入）",
+      "observationSummary": "1.2节支持桥开头：支持桥属从动桥的应用场合；奥迪100后支持桥由后车轴、纵臂、横向推力杆、支承臂、减振器、螺旋弹簧等组成，后轴两端连轮毂轴并装制动器总成",
+      "pdfPageIndex": 157,
+      "printedPageLabel": "148",
+      "sectionId": "p20",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e1\",\"locator\":\"MD page:158（OCR 文字层；reader 无图像输入）\",\"observation_summary\":\"接上页：为使后从动轮行驶稳定并减少轮胎磨损，后轮设有固定不变的车轮前束和外倾角\",\"pdf_page_index\":158,\"printed_page_label\":\"149\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:158（OCR 文字层；reader 无图像输入）",
+      "observationSummary": "接上页：为使后从动轮行驶稳定并减少轮胎磨损，后轮设有固定不变的车轮前束和外倾角",
+      "pdfPageIndex": 158,
+      "printedPageLabel": "149",
+      "sectionId": "p20",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e2",
+      "@type": "auto:Evidence",
+      "assetId": "p20-158-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"p20-158-1\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e2\",\"locator\":\"MD page:158 图20-1（OCR 文字层；reader 无图像输入）\",\"observation_summary\":\"图20-1奥迪100型轿车后支持桥图注：件号1支承臂、2横向推力杆、3减振器、4纵臂、5螺旋弹簧、6车轴；图未目检\",\"pdf_page_index\":158,\"printed_page_label\":\"149\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:158 图20-1（OCR 文字层；reader 无图像输入）",
+      "observationSummary": "图20-1奥迪100型轿车后支持桥图注：件号1支承臂、2横向推力杆、3减振器、4纵臂、5螺旋弹簧、6车轴；图未目检",
+      "pdfPageIndex": 158,
+      "printedPageLabel": "149",
+      "sectionId": "p20",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e3",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e3\",\"locator\":\"MD page:158（OCR 文字层；reader 无图像输入）\",\"observation_summary\":\"1.3节转向桥作用与分类；1.3.1整体式转向桥由前轴、转向节、主销、轮毂四部分组成；前轴的材料工艺、拳形部与凹形结构及其目的；转向节叉形结构与主销连接关系\",\"pdf_page_index\":158,\"printed_page_label\":\"149\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:158（OCR 文字层；reader 无图像输入）",
+      "observationSummary": "1.3节转向桥作用与分类；1.3.1整体式转向桥由前轴、转向节、主销、轮毂四部分组成；前轴的材料工艺、拳形部与凹形结构及其目的；转向节叉形结构与主销连接关系",
+      "pdfPageIndex": 158,
+      "printedPageLabel": "149",
+      "sectionId": "p20",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e4",
+      "@type": "auto:Evidence",
+      "assetId": "p20-158-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"p20-158-2\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e4\",\"locator\":\"MD page:158 图20-2（OCR 文字层；reader 无图像输入）\",\"observation_summary\":\"图20-2东风EQ1090E型汽车转向桥图注：件号1制动鼓、2轮毂、3与4轮毂轴承、5转向节、6油封、7衬套、8调整垫片、9转向节臂、10主销、11滚子推力轴承、12前轴；图未目检\",\"pdf_page_index\":158,\"printed_page_label\":\"149\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:158 图20-2（OCR 文字层；reader 无图像输入）",
+      "observationSummary": "图20-2东风EQ1090E型汽车转向桥图注：件号1制动鼓、2轮毂、3与4轮毂轴承、5转向节、6油封、7衬套、8调整垫片、9转向节臂、10主销、11滚子推力轴承、12前轴；图未目检",
+      "pdfPageIndex": 158,
+      "printedPageLabel": "149",
+      "sectionId": "p20",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e1\",\"locator\":\"MD page:159（OCR 文字层；reader 无图像输入）\",\"observation_summary\":\"接上页转向节：销孔内青铜衬套经油嘴注脂润滑；下耳与拳形部间装推力轴承使转向灵活；上耳与拳形部间装调整垫片调间隙\",\"pdf_page_index\":159,\"printed_page_label\":\"150\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:159（OCR 文字层；reader 无图像输入）",
+      "observationSummary": "接上页转向节：销孔内青铜衬套经油嘴注脂润滑；下耳与拳形部间装推力轴承使转向灵活；上耳与拳形部间装调整垫片调间隙",
+      "pdfPageIndex": 159,
+      "printedPageLabel": "150",
+      "sectionId": "p20",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e2",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e2\",\"locator\":\"MD page:159（OCR 文字层；reader 无图像输入）\",\"observation_summary\":\"主销作用为铰接前轴与转向节使其摆动转向；中部凹槽与固定螺栓配合固定于前轴拳形孔；与转向节销孔为动配合\",\"pdf_page_index\":159,\"printed_page_label\":\"150\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:159（OCR 文字层；reader 无图像输入）",
+      "observationSummary": "主销作用为铰接前轴与转向节使其摆动转向；中部凹槽与固定螺栓配合固定于前轴拳形孔；与转向节销孔为动配合",
+      "pdfPageIndex": 159,
+      "printedPageLabel": "150",
+      "sectionId": "p20",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e3",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e3\",\"locator\":\"MD page:159（OCR 文字层；reader 无图像输入）\",\"observation_summary\":\"轮毂经两个圆锥滚子轴承支承在转向节外端轴颈上，调整螺母调轴承松紧；外端金属罩、内端油封；制动底板与防尘罩固定在转向节上\",\"pdf_page_index\":159,\"printed_page_label\":\"150\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:159（OCR 文字层；reader 无图像输入）",
+      "observationSummary": "轮毂经两个圆锥滚子轴承支承在转向节外端轴颈上，调整螺母调轴承松紧；外端金属罩、内端油封；制动底板与防尘罩固定在转向节上",
+      "pdfPageIndex": 159,
+      "printedPageLabel": "150",
+      "sectionId": "p20",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e4",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e4\",\"locator\":\"MD page:159（OCR 文字层；reader 无图像输入）\",\"observation_summary\":\"1.3.2断开式转向桥应用与红旗7560实例结构：摆臂经摆臂轴铰接车架横梁、经球头销连转向节；减振器与螺旋弹簧连接；球头销间隙消除方式；球头结构代替主销\",\"pdf_page_index\":159,\"printed_page_label\":\"150\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:159（OCR 文字层；reader 无图像输入）",
+      "observationSummary": "1.3.2断开式转向桥应用与红旗7560实例结构：摆臂经摆臂轴铰接车架横梁、经球头销连转向节；减振器与螺旋弹簧连接；球头销间隙消除方式；球头结构代替主销",
+      "pdfPageIndex": 159,
+      "printedPageLabel": "150",
+      "sectionId": "p20",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e5",
+      "@type": "auto:Evidence",
+      "assetId": "p20-159-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"p20-159-1\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e5\",\"locator\":\"MD page:159 图20-3（OCR 文字层；reader 无图像输入）\",\"observation_summary\":\"图20-3红旗7560型轿车断开式转向桥图注件号1-16：下摆臂轴、垫片、下球头销、下摆臂、螺旋弹簧、筒式减振器、橡胶垫圈、下缓冲块、转向节、上缓冲块、上摆臂、调整垫片、弹簧、上球头销、上摆臂轴、车架横梁；图未目检\",\"pdf_page_index\":159,\"printed_page_label\":\"150\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:159 图20-3（OCR 文字层；reader 无图像输入）",
+      "observationSummary": "图20-3红旗7560型轿车断开式转向桥图注件号1-16：下摆臂轴、垫片、下球头销、下摆臂、螺旋弹簧、筒式减振器、橡胶垫圈、下缓冲块、转向节、上缓冲块、上摆臂、调整垫片、弹簧、上球头销、上摆臂轴、车架横梁；图未目检",
+      "pdfPageIndex": 159,
+      "printedPageLabel": "150",
+      "sectionId": "p20",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e6",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e6\",\"locator\":\"MD page:159（OCR 文字层；reader 无图像输入）\",\"observation_summary\":\"悬架最大变形由上下缓冲块限制；垂直力经转向节、下球头销、下摆臂、螺旋弹簧传至车架；纵向与侧向力及力矩由转向节和导向机构传递；摆臂为叉形刚性架、内宽外窄\",\"pdf_page_index\":159,\"printed_page_label\":\"150\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:159（OCR 文字层；reader 无图像输入）",
+      "observationSummary": "悬架最大变形由上下缓冲块限制；垂直力经转向节、下球头销、下摆臂、螺旋弹簧传至车架；纵向与侧向力及力矩由转向节和导向机构传递；摆臂为叉形刚性架、内宽外窄",
+      "pdfPageIndex": 159,
+      "printedPageLabel": "150",
+      "sectionId": "p20",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e7",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e7\",\"locator\":\"MD page:159（OCR 文字层；reader 无图像输入）\",\"observation_summary\":\"图20-4无车轴断开式转向桥开头：仅由杆系组成，具备承载和转向功能（句尾跨页）\",\"pdf_page_index\":159,\"printed_page_label\":\"150\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:159（OCR 文字层；reader 无图像输入）",
+      "observationSummary": "图20-4无车轴断开式转向桥开头：仅由杆系组成，具备承载和转向功能（句尾跨页）",
+      "pdfPageIndex": 159,
+      "printedPageLabel": "150",
+      "sectionId": "p20",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p160:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p160:e1\",\"locator\":\"MD page:160（OCR 文字层；reader 无图像输入）\",\"observation_summary\":\"无车轴断开式转向桥适用于微型客车；1.4节转向驱动桥定义；1.4.1整体式转向驱动桥与一般驱动桥一样具有主减速器、差速器、转向节壳体、主销、轮毂等\",\"pdf_page_index\":160,\"printed_page_label\":\"151\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:160（OCR 文字层；reader 无图像输入）",
+      "observationSummary": "无车轴断开式转向桥适用于微型客车；1.4节转向驱动桥定义；1.4.1整体式转向驱动桥与一般驱动桥一样具有主减速器、差速器、转向节壳体、主销、轮毂等",
+      "pdfPageIndex": 160,
+      "printedPageLabel": "151",
+      "sectionId": "p20",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p160:e2",
+      "@type": "auto:Evidence",
+      "assetId": "p20-160-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"p20-160-1\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p160:e2\",\"locator\":\"MD page:160 图20-4（OCR 文字层；reader 无图像输入）\",\"observation_summary\":\"图20-4无车轴断开式转向桥图注件号1-20：车轮、减振器、上支点总成、缓冲弹簧、转向节、大球头销总成、横向稳定杆总成、左梯形臂、小球头销总成、左横拉杆、主转向臂、右横拉杆、右梯形臂、悬臂总成、中臂、纵拉杆、纵拉杆球头、转向限位螺钉座、转向限位杆、转向限位螺钉；图未目检\",\"pdf_page_index\":160,\"printed_page_label\":\"151\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:160 图20-4（OCR 文字层；reader 无图像输入）",
+      "observationSummary": "图20-4无车轴断开式转向桥图注件号1-20：车轮、减振器、上支点总成、缓冲弹簧、转向节、大球头销总成、横向稳定杆总成、左梯形臂、小球头销总成、左横拉杆、主转向臂、右横拉杆、右梯形臂、悬臂总成、中臂、纵拉杆、纵拉杆球头、转向限位螺钉座、转向限位杆、转向限位螺钉；图未目检",
+      "pdfPageIndex": 160,
+      "printedPageLabel": "151",
+      "sectionId": "p20",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p160:e3",
+      "@type": "auto:Evidence",
+      "assetId": "p20-160-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"p20-160-2\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p160:e3\",\"locator\":\"MD page:160 图20-5（OCR 文字层；reader 无图像输入）\",\"observation_summary\":\"图20-5整体式转向驱动桥示意图注件号1-14：主减速器、主减速器壳、差速器、内半轴、半轴套管、万向节、转向节轴颈、外半轴、轮毂、轮毂轴承、转向节壳体、主销、主销轴承、球形支座；图未目检\",\"pdf_page_index\":160,\"printed_page_label\":\"151\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:160 图20-5（OCR 文字层；reader 无图像输入）",
+      "observationSummary": "图20-5整体式转向驱动桥示意图注件号1-14：主减速器、主减速器壳、差速器、内半轴、半轴套管、万向节、转向节轴颈、外半轴、轮毂、轮毂轴承、转向节壳体、主销、主销轴承、球形支座；图未目检",
+      "pdfPageIndex": 160,
+      "printedPageLabel": "151",
+      "sectionId": "p20",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e1\",\"locator\":\"MD page:161（OCR 文字层；reader 无图像输入）\",\"observation_summary\":\"整体式转向驱动桥特点：半轴分内半轴与外半轴两段并以等角速万向节连接；主销分上下两段固定于万向节球形支座；转向节轴颈空心供外半轴穿过；连接叉为球状转向节壳体\",\"pdf_page_index\":161,\"printed_page_label\":\"152\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:161（OCR 文字层；reader 无图像输入）",
+      "observationSummary": "整体式转向驱动桥特点：半轴分内半轴与外半轴两段并以等角速万向节连接；主销分上下两段固定于万向节球形支座；转向节轴颈空心供外半轴穿过；连接叉为球状转向节壳体",
+      "pdfPageIndex": 161,
+      "printedPageLabel": "152",
+      "sectionId": "p20",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e2",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e2\",\"locator\":\"MD page:161（OCR 文字层；reader 无图像输入）\",\"observation_summary\":\"1.4.2断开式转向驱动桥：前置前驱轿车前桥既转向又驱动，多与麦弗逊式独立悬架配合；上海桑塔纳实例动力经主减速器、差速器、半轴、等角速万向节传至轮毂\",\"pdf_page_index\":161,\"printed_page_label\":\"152\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:161（OCR 文字层；reader 无图像输入）",
+      "observationSummary": "1.4.2断开式转向驱动桥：前置前驱轿车前桥既转向又驱动，多与麦弗逊式独立悬架配合；上海桑塔纳实例动力经主减速器、差速器、半轴、等角速万向节传至轮毂",
+      "pdfPageIndex": 161,
+      "printedPageLabel": "152",
+      "sectionId": "p20",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e3",
+      "@type": "auto:Evidence",
+      "assetId": "p20-161-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"p20-161-1\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e3\",\"locator\":\"MD page:161 图20-6（OCR 文字层；reader 无图像输入）\",\"observation_summary\":\"图20-6断开式转向驱动桥图注件号1-16：转向柱、外等角速万向节、左（半轴）传动轴、悬架摆臂、悬架臂后端的橡胶金属轴、横向稳定杆、发动机悬置、内等角速万向节、右（半轴）传动轴、制动钳、外半轴凸缘、减振器支柱、橡胶金属支架、齿轮齿条式转向器、转向减振器、横拉杆；图未目检\",\"pdf_page_index\":161,\"printed_page_label\":\"152\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:161 图20-6（OCR 文字层；reader 无图像输入）",
+      "observationSummary": "图20-6断开式转向驱动桥图注件号1-16：转向柱、外等角速万向节、左（半轴）传动轴、悬架摆臂、悬架臂后端的橡胶金属轴、横向稳定杆、发动机悬置、内等角速万向节、右（半轴）传动轴、制动钳、外半轴凸缘、减振器支柱、橡胶金属支架、齿轮齿条式转向器、转向减振器、横拉杆；图未目检",
+      "pdfPageIndex": 161,
+      "printedPageLabel": "152",
+      "sectionId": "p20",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e4",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e4\",\"locator\":\"MD page:161（OCR 文字层；reader 无图像输入）\",\"observation_summary\":\"任务2车轮定位：目的为保持直线行驶稳定、转向轻便、减少轮胎与转向机件磨损；转向轮/前轮定位定义；正确前轮定位的五项要求\",\"pdf_page_index\":161,\"printed_page_label\":\"152\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:161（OCR 文字层；reader 无图像输入）",
+      "observationSummary": "任务2车轮定位：目的为保持直线行驶稳定、转向轻便、减少轮胎与转向机件磨损；转向轮/前轮定位定义；正确前轮定位的五项要求",
+      "pdfPageIndex": 161,
+      "printedPageLabel": "152",
+      "sectionId": "p20",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e5",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e5\",\"locator\":\"MD page:161（OCR 文字层；reader 无图像输入）\",\"observation_summary\":\"传统车轮定位主要指前轮定位，现代汽车对后轮定位即四轮定位；前轮定位参数四项与后轮定位参数两项；2.1.1主销后倾角定义\",\"pdf_page_index\":161,\"printed_page_label\":\"152\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:161（OCR 文字层；reader 无图像输入）",
+      "observationSummary": "传统车轮定位主要指前轮定位，现代汽车对后轮定位即四轮定位；前轮定位参数四项与后轮定位参数两项；2.1.1主销后倾角定义",
+      "pdfPageIndex": 161,
+      "printedPageLabel": "152",
+      "sectionId": "p20",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e1\",\"locator\":\"MD page:162（OCR 文字层；reader 无图像输入）\",\"observation_summary\":\"主销后倾机理：轴线与路面交点在接地点之前形成回正力臂；转弯时侧向反作用力产生绕主销稳定力矩使车轮回正；后倾作用与后倾角大小影响（一般小于3度）；高速轿车后倾角可近零或为负\",\"pdf_page_index\":162,\"printed_page_label\":\"153\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:162（OCR 文字层；reader 无图像输入）",
+      "observationSummary": "主销后倾机理：轴线与路面交点在接地点之前形成回正力臂；转弯时侧向反作用力产生绕主销稳定力矩使车轮回正；后倾作用与后倾角大小影响（一般小于3度）；高速轿车后倾角可近零或为负",
+      "pdfPageIndex": 162,
+      "printedPageLabel": "153",
+      "sectionId": "p20",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e2",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e2\",\"locator\":\"MD page:162（OCR 文字层；reader 无图像输入）\",\"observation_summary\":\"稳定力矩公式 M=Fl：F为路面对车轮的侧向反作用力，l为两交点间垂直距离\",\"pdf_page_index\":162,\"printed_page_label\":\"153\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_FORMULA_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:162（OCR 文字层；reader 无图像输入）",
+      "observationSummary": "稳定力矩公式 M=Fl：F为路面对车轮的侧向反作用力，l为两交点间垂直距离",
+      "pdfPageIndex": 162,
+      "printedPageLabel": "153",
+      "sectionId": "p20",
+      "sourceKind": "BOOK_FORMULA_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e3",
+      "@type": "auto:Evidence",
+      "assetId": "p20-162-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"p20-162-1\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e3\",\"locator\":\"MD page:162 图20-7（OCR 文字层；reader 无图像输入）\",\"observation_summary\":\"图20-7主销后倾示意，无件号图注；图未目检\",\"pdf_page_index\":162,\"printed_page_label\":\"153\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:162 图20-7（OCR 文字层；reader 无图像输入）",
+      "observationSummary": "图20-7主销后倾示意，无件号图注；图未目检",
+      "pdfPageIndex": 162,
+      "printedPageLabel": "153",
+      "sectionId": "p20",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e4",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e4\",\"locator\":\"MD page:162（OCR 文字层；reader 无图像输入）\",\"observation_summary\":\"主销后倾角由前轴、钢板弹簧、车架装配时使前轴断面向后倾斜而形成\",\"pdf_page_index\":162,\"printed_page_label\":\"153\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:162（OCR 文字层；reader 无图像输入）",
+      "observationSummary": "主销后倾角由前轴、钢板弹簧、车架装配时使前轴断面向后倾斜而形成",
+      "pdfPageIndex": 162,
+      "printedPageLabel": "153",
+      "sectionId": "p20",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e5",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e5\",\"locator\":\"MD page:162（OCR 文字层；reader 无图像输入）\",\"observation_summary\":\"2.1.2主销内倾角定义与机理：力臂减小使转向轻便并减少冲击；车轮转向时前部抬起、重力迫使回正；内倾角大小影响与适宜范围5至8度；由前轴制造时主销孔上端内倾获得\",\"pdf_page_index\":162,\"printed_page_label\":\"153\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:162（OCR 文字层；reader 无图像输入）",
+      "observationSummary": "2.1.2主销内倾角定义与机理：力臂减小使转向轻便并减少冲击；车轮转向时前部抬起、重力迫使回正；内倾角大小影响与适宜范围5至8度；由前轴制造时主销孔上端内倾获得",
+      "pdfPageIndex": 162,
+      "printedPageLabel": "153",
+      "sectionId": "p20",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e6",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e6\",\"locator\":\"MD page:162（OCR 文字层；reader 无图像输入）\",\"observation_summary\":\"主销后倾与内倾回正作用比较：后倾与车速有关、内倾几乎与车速无关；高速后倾主导、低速靠内倾；直行受冲击偏转主要靠内倾回正\",\"pdf_page_index\":162,\"printed_page_label\":\"153\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:162（OCR 文字层；reader 无图像输入）",
+      "observationSummary": "主销后倾与内倾回正作用比较：后倾与车速有关、内倾几乎与车速无关；高速后倾主导、低速靠内倾；直行受冲击偏转主要靠内倾回正",
+      "pdfPageIndex": 162,
+      "printedPageLabel": "153",
+      "sectionId": "p20",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e7",
+      "@type": "auto:Evidence",
+      "assetId": "p20-162-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"p20-162-2\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e7\",\"locator\":\"MD page:162 图20-8（OCR 文字层；reader 无图像输入）\",\"observation_summary\":\"图20-8主销内倾示意，无件号图注；图未目检\",\"pdf_page_index\":162,\"printed_page_label\":\"153\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:162 图20-8（OCR 文字层；reader 无图像输入）",
+      "observationSummary": "图20-8主销内倾示意，无件号图注；图未目检",
+      "pdfPageIndex": 162,
+      "printedPageLabel": "153",
+      "sectionId": "p20",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e8",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e8\",\"locator\":\"MD page:162（OCR 文字层；reader 无图像输入）\",\"observation_summary\":\"2.1.3前轮外倾角定义（旋转平面与纵向垂直平面夹角）与作用；解释句因存在配合间隙、空车垂直、满载变形等原因说明，句尾跨入下一页超出本章范围\",\"pdf_page_index\":162,\"printed_page_label\":\"153\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:162（OCR 文字层；reader 无图像输入）",
+      "observationSummary": "2.1.3前轮外倾角定义（旋转平面与纵向垂直平面夹角）与作用；解释句因存在配合间隙、空车垂直、满载变形等原因说明，句尾跨入下一页超出本章范围",
+      "pdfPageIndex": 162,
+      "printedPageLabel": "153",
+      "sectionId": "p20",
+      "sourceKind": "BOOK_BODY_DIRECT"
     },
     {
       "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0001",
@@ -46376,6 +48770,196 @@
       "predicate": "requires_tool",
       "status": null,
       "to": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k0906"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0451",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0001\",\"from_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1001\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0451\",\"predicate\":\"connected_to\",\"to_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1002\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0001",
+      "from": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1001",
+      "predicate": "connected_to",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1002"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0452",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0002\",\"from_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1004\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0452\",\"predicate\":\"mounted_on\",\"to_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1001\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0002",
+      "from": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1004",
+      "predicate": "mounted_on",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1001"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0453",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0005\",\"from_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1006\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0453\",\"predicate\":\"pairs_with\",\"to_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1007\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0005",
+      "from": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1006",
+      "predicate": "pairs_with",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1007"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0454",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0006\",\"from_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1005\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0454\",\"predicate\":\"pairs_with\",\"to_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1008\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0006",
+      "from": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1005",
+      "predicate": "pairs_with",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1008"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0455",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0009\",\"from_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1009\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0455\",\"predicate\":\"is_a\",\"to_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1013\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0009",
+      "from": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1009",
+      "predicate": "is_a",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1013"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0456",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0010\",\"from_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1011\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0456\",\"predicate\":\"is_a\",\"to_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1013\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0010",
+      "from": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1011",
+      "predicate": "is_a",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1013"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0457",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0021\",\"from_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1014\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0457\",\"predicate\":\"has_part\",\"to_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1016\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0021",
+      "from": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1014",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1016"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0458",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0022\",\"from_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1014\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0458\",\"predicate\":\"has_part\",\"to_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1017\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0022",
+      "from": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1014",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1017"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0459",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0023\",\"from_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1014\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0459\",\"predicate\":\"has_part\",\"to_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1018\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0023",
+      "from": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1014",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1018"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0460",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0024\",\"from_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1014\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0460\",\"predicate\":\"has_part\",\"to_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1019\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0024",
+      "from": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1014",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1019"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0461",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0032\",\"from_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1015\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0461\",\"predicate\":\"pairs_with\",\"to_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1007\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0032",
+      "from": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1015",
+      "predicate": "pairs_with",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1007"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0462",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0050\",\"from_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1021\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0462\",\"predicate\":\"has_parameter\",\"to_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1023\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0050",
+      "from": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1021",
+      "predicate": "has_parameter",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1023"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0463",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0051\",\"from_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1021\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0463\",\"predicate\":\"has_parameter\",\"to_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1024\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0051",
+      "from": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1021",
+      "predicate": "has_parameter",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1024"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0464",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0052\",\"from_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1021\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0464\",\"predicate\":\"has_parameter\",\"to_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1025\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0052",
+      "from": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1021",
+      "predicate": "has_parameter",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1025"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0465",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0053\",\"from_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1021\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0465\",\"predicate\":\"has_parameter\",\"to_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1026\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0053",
+      "from": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1021",
+      "predicate": "has_parameter",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1026"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0466",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0054\",\"from_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1022\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0466\",\"predicate\":\"has_parameter\",\"to_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1027\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0054",
+      "from": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1022",
+      "predicate": "has_parameter",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1027"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0467",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0055\",\"from_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1022\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0467\",\"predicate\":\"has_parameter\",\"to_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1028\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0055",
+      "from": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1022",
+      "predicate": "has_parameter",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1028"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0468",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0044\",\"from_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1034\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0468\",\"predicate\":\"pairs_with\",\"to_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1036\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0044",
+      "from": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1034",
+      "predicate": "pairs_with",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1036"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0469",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0069\",\"from_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1015\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0469\",\"predicate\":\"has_part\",\"to_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1017\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20:0069",
+      "from": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1015",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1017"
     }
   ]
 }

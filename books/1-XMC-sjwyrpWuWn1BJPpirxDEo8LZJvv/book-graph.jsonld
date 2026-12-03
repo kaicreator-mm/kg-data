@@ -35,7 +35,7 @@
     {
       "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
       "@type": "auto:KnowledgeGraph",
-      "canonicalJson": "{\"book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"coverage_summary\":{\"assets_processed\":109,\"assets_total\":144,\"pages_blocked\":332,\"pages_processed\":72,\"pages_total\":404,\"sections_closed\":10,\"sections_total\":10},\"generation_receipt\":{\"chapters\":[\"c03s2t4\",\"c03s1\",\"c03s4\",\"c03s5e\",\"m04\",\"m05\",\"m05b\",\"m05c\",\"m05d\",\"m05e\"],\"extractors\":[\"glm-flash-free\",\"glm-flash-user\",\"kimi-for-coding\",\"main-session (GLM-5.4)\"],\"generated_utc\":\"2026-12-03T20:10:31+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"ae8b6048e6b8b7a2adc001bc0fca19826e895c4f74f8a26d9cf616b1b6ed1f69\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":10,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":71,\"id\":\"c03s2t4\",\"label\":\"模块三 课题二 液力变矩器、课题三 综合式液力变矩器（工作特性）+ 课题四 带锁止离合器的综合式液力变矩器首页（pdf 60-71）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":60},{\"end_pdf_page\":59,\"id\":\"c03s1\",\"label\":\"模块三 液力变矩器：模块导言（功能、发展历史）+ 课题一 液力耦合器（结构、工作原理、工作过程、液体流动、工作特性）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":54},{\"end_pdf_page\":79,\"id\":\"c03s4\",\"label\":\"模块三 课题四 带锁止离合器的综合式液力变矩器（结构、操作、锁止条件，pdf 72 至 75 上半）+ 课题五 液力变矩器的检修（基本检查、常见故障诊断，pdf 75-79，未完）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":72},{\"end_pdf_page\":83,\"id\":\"c03s5e\",\"label\":\"模块三 课题五（续）常见故障诊断与分析：不能进入锁止工况的原因分析与液控油路说明、锁止力矩不足（pdf 80-81 上半）；回顾与总结（pdf 81-82）与思考与练习（pdf 82-83）仅登记\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":80},{\"end_pdf_page\":91,\"id\":\"m04\",\"label\":\"模块四 自动变速器油泵：油泵的形式（内啮合齿轮泵、转子泵、定量叶片泵、变量叶片泵；图4-1~4-13）、使用注意事项、油泵的检修（图4-15~4-19，表4-1）——模块四正文完整\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":84},{\"end_pdf_page\":97,\"id\":\"m05\",\"label\":\"模块五 齿轮变速机构：模块引言 + 课题一 行星齿轮机构（结构、类型、运动规律、实际应用；表5-1/5-2 经源 PDF 词坐标重建；图5-1~5-6）——pdf 92 为模块四思考与练习，仅登记\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":92},{\"end_pdf_page\":103,\"id\":\"m05b\",\"label\":\"模块五（续）课题一收尾（运动规律应用、行星齿轮机构检修）+ 课题二 换档执行元件：离合器（结构、间隙 0.20~0.70/0.20~0.60/0.80mm、检修 2h/15min/0.03mm；图5-7~5-16；页末故障条目续于 pdf 104）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":98},{\"end_pdf_page\":109,\"id\":\"m05c\",\"label\":\"模块五 课题二（续）离合器故障 2)-7) 与烧片判断/清洗/密封圈 + 二、离心平衡式离合器（图5-17）+ 三、制动器：片式（图5-18/5-19）与带式（结构、制动带分类与摩擦材料、工作原理；图5-20~5-22 引用；自由间隙续于 pdf 110）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":104},{\"end_pdf_page\":115,\"id\":\"m05d\",\"label\":\"模块五 课题二收尾（带式自由间隙 2.0～3.0mm、400～800kPa、检修 7 项）+ 四、单向离合器（滚柱式/楔块式；01M/4T65E/722.3-722.4 应用）+ 课题三 行星齿轮变速器开头（四种复合机构、辛普森、A341E 十执行元件 C0-C3/B0-B3/F0-F2、表5-3 十二行词坐标重建；R 位动力传递续于 pdf 116）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":110},{\"end_pdf_page\":121,\"id\":\"m05e\",\"label\":\"模块五 课题三（续）A341E 各档动力传递与换档过程（R 位收尾、D1-D3、表5-4 词坐标重建；图5-27~5-36；D4 降 D3 续于 pdf 122）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":116}],\"source\":{\"drive_file_id\":\"1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"edition\":null,\"isbn\":null,\"pdf_page_count\":404,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"ae8b6048e6b8b7a2adc001bc0fca19826e895c4f74f8a26d9cf616b1b6ed1f69\",\"title\":\"汽车自动变速器精品学习教程\"}}",
+      "canonicalJson": "{\"book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"coverage_summary\":{\"assets_processed\":125,\"assets_total\":164,\"pages_blocked\":326,\"pages_processed\":78,\"pages_total\":404,\"sections_closed\":11,\"sections_total\":11},\"generation_receipt\":{\"chapters\":[\"c03s2t4\",\"c03s1\",\"c03s4\",\"c03s5e\",\"m04\",\"m05\",\"m05b\",\"m05c\",\"m05d\",\"m05e\",\"m05f\"],\"extractors\":[\"glm-flash-free\",\"glm-flash-user\",\"kimi-for-coding\",\"main-session (GLM-5.4)\"],\"generated_utc\":\"2026-12-03T20:28:14+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"ae8b6048e6b8b7a2adc001bc0fca19826e895c4f74f8a26d9cf616b1b6ed1f69\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":11,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":71,\"id\":\"c03s2t4\",\"label\":\"模块三 课题二 液力变矩器、课题三 综合式液力变矩器（工作特性）+ 课题四 带锁止离合器的综合式液力变矩器首页（pdf 60-71）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":60},{\"end_pdf_page\":59,\"id\":\"c03s1\",\"label\":\"模块三 液力变矩器：模块导言（功能、发展历史）+ 课题一 液力耦合器（结构、工作原理、工作过程、液体流动、工作特性）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":54},{\"end_pdf_page\":79,\"id\":\"c03s4\",\"label\":\"模块三 课题四 带锁止离合器的综合式液力变矩器（结构、操作、锁止条件，pdf 72 至 75 上半）+ 课题五 液力变矩器的检修（基本检查、常见故障诊断，pdf 75-79，未完）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":72},{\"end_pdf_page\":83,\"id\":\"c03s5e\",\"label\":\"模块三 课题五（续）常见故障诊断与分析：不能进入锁止工况的原因分析与液控油路说明、锁止力矩不足（pdf 80-81 上半）；回顾与总结（pdf 81-82）与思考与练习（pdf 82-83）仅登记\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":80},{\"end_pdf_page\":91,\"id\":\"m04\",\"label\":\"模块四 自动变速器油泵：油泵的形式（内啮合齿轮泵、转子泵、定量叶片泵、变量叶片泵；图4-1~4-13）、使用注意事项、油泵的检修（图4-15~4-19，表4-1）——模块四正文完整\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":84},{\"end_pdf_page\":97,\"id\":\"m05\",\"label\":\"模块五 齿轮变速机构：模块引言 + 课题一 行星齿轮机构（结构、类型、运动规律、实际应用；表5-1/5-2 经源 PDF 词坐标重建；图5-1~5-6）——pdf 92 为模块四思考与练习，仅登记\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":92},{\"end_pdf_page\":103,\"id\":\"m05b\",\"label\":\"模块五（续）课题一收尾（运动规律应用、行星齿轮机构检修）+ 课题二 换档执行元件：离合器（结构、间隙 0.20~0.70/0.20~0.60/0.80mm、检修 2h/15min/0.03mm；图5-7~5-16；页末故障条目续于 pdf 104）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":98},{\"end_pdf_page\":109,\"id\":\"m05c\",\"label\":\"模块五 课题二（续）离合器故障 2)-7) 与烧片判断/清洗/密封圈 + 二、离心平衡式离合器（图5-17）+ 三、制动器：片式（图5-18/5-19）与带式（结构、制动带分类与摩擦材料、工作原理；图5-20~5-22 引用；自由间隙续于 pdf 110）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":104},{\"end_pdf_page\":115,\"id\":\"m05d\",\"label\":\"模块五 课题二收尾（带式自由间隙 2.0～3.0mm、400～800kPa、检修 7 项）+ 四、单向离合器（滚柱式/楔块式；01M/4T65E/722.3-722.4 应用）+ 课题三 行星齿轮变速器开头（四种复合机构、辛普森、A341E 十执行元件 C0-C3/B0-B3/F0-F2、表5-3 十二行词坐标重建；R 位动力传递续于 pdf 116）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":110},{\"end_pdf_page\":121,\"id\":\"m05e\",\"label\":\"模块五 课题三（续）A341E 各档动力传递与换档过程（R 位收尾、D1-D3、表5-4 词坐标重建；图5-27~5-36；D4 降 D3 续于 pdf 122）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":116},{\"end_pdf_page\":127,\"id\":\"m05f\",\"label\":\"模块五 课题三（续）改进辛普森式与马自达 FN4A-EL（C1-C3/B1-B2/F、Hold 开关、P/N/R/1/L1Hold/2/3 档传动路线、表5-5 失速转矩比与表5-6 十三行词坐标重建；图5-37~5-44；3 档路线跨页续于 pdf 128）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":122}],\"source\":{\"drive_file_id\":\"1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"edition\":null,\"isbn\":null,\"pdf_page_count\":404,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"ae8b6048e6b8b7a2adc001bc0fca19826e895c4f74f8a26d9cf616b1b6ed1f69\",\"title\":\"汽车自动变速器精品学习教程\"}}",
       "ontologyVersion": "automotive-books-kg-ontology-1.0",
       "reviewStatus": "GENERATED_REVIEW_PENDING",
       "schemaVersion": "1.0.0"
@@ -3085,6 +3085,266 @@
       "domain": "",
       "kind": "component",
       "label": "楔块式单向离合器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1101",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1101\",\"kind\":\"Concept\",\"label\":\"改进辛普森式行星齿轮机构\"}",
+      "domain": "",
+      "kind": "Concept",
+      "label": "改进辛普森式行星齿轮机构"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "一汽马自达6、海南马自达轿车",
+      "canonicalJson": "{\"applicability\":\"一汽马自达6、海南马自达轿车\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\",\"kind\":\"Component\",\"label\":\"马自达FN4A-EL四速自动变速器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "马自达FN4A-EL四速自动变速器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1103",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "FN4A-EL",
+      "canonicalJson": "{\"applicability\":\"FN4A-EL\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1103\",\"kind\":\"Component\",\"label\":\"离合器C1（直接档、倒档离合器）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "离合器C1（直接档、倒档离合器）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1104",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "FN4A-EL",
+      "canonicalJson": "{\"applicability\":\"FN4A-EL\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1104\",\"kind\":\"Component\",\"label\":\"离合器C2（3-4档离合器）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "离合器C2（3-4档离合器）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1105",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "FN4A-EL",
+      "canonicalJson": "{\"applicability\":\"FN4A-EL\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1105\",\"kind\":\"Component\",\"label\":\"离合器C3（前进档离合器）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "离合器C3（前进档离合器）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1106",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "FN4A-EL",
+      "canonicalJson": "{\"applicability\":\"FN4A-EL\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1106\",\"kind\":\"Component\",\"label\":\"制动器B1（2-4档制动器，带式）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "制动器B1（2-4档制动器，带式）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1107",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "FN4A-EL",
+      "canonicalJson": "{\"applicability\":\"FN4A-EL\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1107\",\"kind\":\"Component\",\"label\":\"制动器B2（低档、倒档制动器）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "制动器B2（低档、倒档制动器）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1108",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "FN4A-EL",
+      "canonicalJson": "{\"applicability\":\"FN4A-EL\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1108\",\"kind\":\"Component\",\"label\":\"单向离合器F（1档单向离合器）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "单向离合器F（1档单向离合器）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1109",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "马自达6",
+      "canonicalJson": "{\"applicability\":\"马自达6\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1109\",\"kind\":\"Component\",\"label\":\"Hold开关（保持模式开关）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "Hold开关（保持模式开关）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1110",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "马自达6",
+      "canonicalJson": "{\"applicability\":\"马自达6\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1110\",\"kind\":\"Component\",\"label\":\"变速杆\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "变速杆"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1111",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "FN4A-EL",
+      "canonicalJson": "{\"applicability\":\"FN4A-EL\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1111\",\"kind\":\"Component\",\"label\":\"后排太阳轮\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "后排太阳轮"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1112",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "FN4A-EL",
+      "canonicalJson": "{\"applicability\":\"FN4A-EL\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1112\",\"kind\":\"Component\",\"label\":\"前架后圈组件（前排行星架与后排内齿圈一体，动力输出端）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "前架后圈组件（前排行星架与后排内齿圈一体，动力输出端）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1113",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "FN4A-EL",
+      "canonicalJson": "{\"applicability\":\"FN4A-EL\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1113\",\"kind\":\"Component\",\"label\":\"前太阳轮\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "前太阳轮"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1114",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "FN4A-EL",
+      "canonicalJson": "{\"applicability\":\"FN4A-EL\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1114\",\"kind\":\"Component\",\"label\":\"前圈后架组件（前排内齿圈与后排行星架一体）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "前圈后架组件（前排内齿圈与后排行星架一体）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1115",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "FN4A-EL",
+      "canonicalJson": "{\"applicability\":\"FN4A-EL\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1115\",\"kind\":\"Material\",\"label\":\"自动变速器油液（ATF）\"}",
+      "domain": "",
+      "kind": "Material",
+      "label": "自动变速器油液（ATF）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1116",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "FN4A-EL",
+      "canonicalJson": "{\"applicability\":\"FN4A-EL\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1116\",\"kind\":\"Component\",\"label\":\"液力变矩器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "液力变矩器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1117",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "FN4A-EL",
+      "canonicalJson": "{\"applicability\":\"FN4A-EL\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1117\",\"kind\":\"Component\",\"label\":\"制动带伺服器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "制动带伺服器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1118",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1118\",\"kind\":\"Component\",\"label\":\"单向离合器F0（超速行星排）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "单向离合器F0（超速行星排）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1119",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "FN4A-EL",
+      "canonicalJson": "{\"applicability\":\"FN4A-EL\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1119\",\"kind\":\"Component\",\"label\":\"前行星齿轮\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "前行星齿轮"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1120",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "FN4A-EL",
+      "canonicalJson": "{\"applicability\":\"FN4A-EL\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1120\",\"kind\":\"Component\",\"label\":\"前内齿圈\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "前内齿圈"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1121",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "FN4A-EL",
+      "canonicalJson": "{\"applicability\":\"FN4A-EL\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1121\",\"kind\":\"Component\",\"label\":\"后行星齿轮\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "后行星齿轮"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1122",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "FN4A-EL",
+      "canonicalJson": "{\"applicability\":\"FN4A-EL\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1122\",\"kind\":\"Component\",\"label\":\"后内齿圈\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "后内齿圈"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1123",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "FN4A-EL",
+      "canonicalJson": "{\"applicability\":\"FN4A-EL\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1123\",\"kind\":\"Component\",\"label\":\"初级传动齿轮\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "初级传动齿轮"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1124",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "FN4A-EL",
+      "canonicalJson": "{\"applicability\":\"FN4A-EL\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1124\",\"kind\":\"Component\",\"label\":\"次级传动齿轮\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "次级传动齿轮"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1125",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "FN4A-EL",
+      "canonicalJson": "{\"applicability\":\"FN4A-EL\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1125\",\"kind\":\"Component\",\"label\":\"输出齿轮\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "输出齿轮"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1126",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "FN4A-EL",
+      "canonicalJson": "{\"applicability\":\"FN4A-EL\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1126\",\"kind\":\"Component\",\"label\":\"环形齿轮\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "环形齿轮"
     },
     {
       "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k12",
@@ -25810,6 +26070,2146 @@
       "value": "需单向离合器F0协调；C0泄油与B0加油同时进行，泄油速度快于加油速度"
     },
     {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0001",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"D\",\"4\",\"档\",\"降\",\"入\",\"D\",\"3\",\"档\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0001\",\"object_id\":null,\"predicate\":\"has_shift_role\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"从D4档降到D3档的过程中，制动器B0退出接合之后，由单向离合器F0立即把超速行星架同超速太阳轮连上而进入D3档；等离合器C0接合之后，改由C0承担主要的连接作用。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1118\",\"unknowns\":\"此段为上一节辛普森式（含超速排）换档分析的收尾，B0/C0/F0所属变速器型号在本章范围内未点名\",\"value\":\"D4降D3时先行连接超速行星架与超速太阳轮\"}",
+      "conditions": [
+        "D",
+        "4",
+        "档",
+        "降",
+        "入",
+        "D",
+        "3",
+        "档",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_shift_role",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "从D4档降到D3档的过程中，制动器B0退出接合之后，由单向离合器F0立即把超速行星架同超速太阳轮连上而进入D3档；等离合器C0接合之后，改由C0承担主要的连接作用。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1118",
+      "unknowns": "此段为上一节辛普森式（含超速排）换档分析的收尾，B0/C0/F0所属变速器型号在本章范围内未点名",
+      "value": "D4降D3时先行连接超速行星架与超速太阳轮"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0002",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e2\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0002\",\"object_id\":null,\"predicate\":\"is_defined_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"改进辛普森式行星齿轮机构是在辛普森式基础上改动连接关系而来：把原机构的太阳轮拆开，使两个行星排的太阳轮各自独立运动，并把前架后圈或前圈后架连为整体充当整个机构的输出端。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1101\",\"unknowns\":\"\",\"value\":\"太阳轮拆开、两排太阳轮各自独立、前架后圈或前圈后架一体输出的改进型辛普森机构\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e2"
+      ],
+      "measurement": null,
+      "predicate": "is_defined_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "改进辛普森式行星齿轮机构是在辛普森式基础上改动连接关系而来：把原机构的太阳轮拆开，使两个行星排的太阳轮各自独立运动，并把前架后圈或前圈后架连为整体充当整个机构的输出端。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1101",
+      "unknowns": "",
+      "value": "太阳轮拆开、两排太阳轮各自独立、前架后圈或前圈后架一体输出的改进型辛普森机构"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0003",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e2\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0003\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"由两个单级单排行星齿轮机构加上相应的换档执行元件，改进辛普森式机构最多能够做出四个前进档加一个倒档。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1101\",\"unknowns\":\"\",\"value\":\"最多4个前进档和1个倒档\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "由两个单级单排行星齿轮机构加上相应的换档执行元件，改进辛普森式机构最多能够做出四个前进档加一个倒档。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1101",
+      "unknowns": "",
+      "value": "最多4个前进档和1个倒档"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0004",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e2\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0004\",\"object_id\":null,\"predicate\":\"is_used_by\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"书中指出，日本马自达、日产以及美国通用、福特这些汽车公司所采用的变速器，多数使用改进辛普森式行星齿轮机构。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1101\",\"unknowns\":\"\",\"value\":\"马自达、日产、通用、福特\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e2"
+      ],
+      "measurement": null,
+      "predicate": "is_used_by",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "书中指出，日本马自达、日产以及美国通用、福特这些汽车公司所采用的变速器，多数使用改进辛普森式行星齿轮机构。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1101",
+      "unknowns": "",
+      "value": "马自达、日产、通用、福特"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0005",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 一汽马自达6、海南马自达轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e3\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0005\",\"object_id\":null,\"predicate\":\"has_predecessor\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"FN4A-EL属于新开发的电控四速自动变速器，其前身为FB4A-EL；同前身相比，它的零件数量明显削减，体积变小，质量变轻。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\",\"unknowns\":\"\",\"value\":\"FB4A-EL\"}",
+      "conditions": [
+        "适用对象: 一汽马自达6、海南马自达轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_predecessor",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "FN4A-EL属于新开发的电控四速自动变速器，其前身为FB4A-EL；同前身相比，它的零件数量明显削减，体积变小，质量变轻。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102",
+      "unknowns": "",
+      "value": "FB4A-EL"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0006",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 一汽马自达6、海南马自达轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e3\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0006\",\"object_id\":null,\"predicate\":\"has_application\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"一汽生产的马自达6和海南马自达轿车都装备FN4A-EL；两个车型的该变速器基本结构相同，差别只在最终速比与控制系统，所以书中放在一起讲解。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\",\"unknowns\":\"\",\"value\":\"一汽马自达6与海南马自达轿车；两车结构相同，仅最终速比及控制系统不同\"}",
+      "conditions": [
+        "适用对象: 一汽马自达6、海南马自达轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_application",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "一汽生产的马自达6和海南马自达轿车都装备FN4A-EL；两个车型的该变速器基本结构相同，差别只在最终速比与控制系统，所以书中放在一起讲解。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102",
+      "unknowns": "",
+      "value": "一汽马自达6与海南马自达轿车；两车结构相同，仅最终速比及控制系统不同"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0007",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e4\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0007\",\"object_id\":null,\"predicate\":\"has_component\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"FN4A-EL齿轮变速机构的总体构成是两个行星排加6个换档执行元件，其中离合器3个、制动器2个（一个为片式、一个为带式）、单向离合器1个。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\",\"unknowns\":\"\",\"value\":\"两个行星排+6个换档执行元件（3离合器、2制动器其中1片式1带式、1单向离合器）\"}",
+      "conditions": [
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_component",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "FN4A-EL齿轮变速机构的总体构成是两个行星排加6个换档执行元件，其中离合器3个、制动器2个（一个为片式、一个为带式）、单向离合器1个。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102",
+      "unknowns": "",
+      "value": "两个行星排+6个换档执行元件（3离合器、2制动器其中1片式1带式、1单向离合器）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0008",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e4\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0008\",\"object_id\":null,\"predicate\":\"has_structure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"FN4A-EL采用改进辛普森式机构：前、后行星排的太阳轮各自独立运动；前排行星架同后排内齿圈连成一体，充当动力输出端；前排太阳轮、后排太阳轮、后排行星架与前排内齿圈这四个元件，都能够借助离合器接合而成为整个变速器的输入端。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\",\"unknowns\":\"\",\"value\":\"两太阳轮各自独立；前排行星架与后排内齿圈一体为输出端；前/后太阳轮、后排行星架、前排内齿圈均可经离合器接合作为输入端\"}",
+      "conditions": [
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_structure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "FN4A-EL采用改进辛普森式机构：前、后行星排的太阳轮各自独立运动；前排行星架同后排内齿圈连成一体，充当动力输出端；前排太阳轮、后排太阳轮、后排行星架与前排内齿圈这四个元件，都能够借助离合器接合而成为整个变速器的输入端。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102",
+      "unknowns": "",
+      "value": "两太阳轮各自独立；前排行星架与后排内齿圈一体为输出端；前/后太阳轮、后排行星架、前排内齿圈均可经离合器接合作为输入端"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0009",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e4\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0009\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\",\"predicate\":\"is_output_of\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"前排行星架与后排内齿圈连成一体的组件（前架后圈），是FN4A-EL变速器的动力输出端。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1112\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e4"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102",
+      "predicate": "is_output_of",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "前排行星架与后排内齿圈连成一体的组件（前架后圈），是FN4A-EL变速器的动力输出端。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1112",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0010",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e5\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0010\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-5中列出的变速器型号为FN4A-EL。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\",\"unknowns\":\"\",\"value\":\"变速器型号FN4A-EL\"}",
+      "conditions": [
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e5"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-5中列出的变速器型号为FN4A-EL。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102",
+      "unknowns": "",
+      "value": "变速器型号FN4A-EL"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0011",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e5\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0011\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-5给出FN4A-EL的1档齿轮传动比为2.186。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\",\"unknowns\":\"\",\"value\":\"1档齿轮传动比2.186\"}",
+      "conditions": [
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e5"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-5给出FN4A-EL的1档齿轮传动比为2.186。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102",
+      "unknowns": "",
+      "value": "1档齿轮传动比2.186"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0012",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e5\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0012\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-5给出FN4A-EL的2档齿轮传动比为1.497。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\",\"unknowns\":\"\",\"value\":\"2档齿轮传动比1.497\"}",
+      "conditions": [
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e5"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-5给出FN4A-EL的2档齿轮传动比为1.497。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102",
+      "unknowns": "",
+      "value": "2档齿轮传动比1.497"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0013",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e5\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0013\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-5给出FN4A-EL的3档齿轮传动比为1.000。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\",\"unknowns\":\"\",\"value\":\"3档齿轮传动比1.000\"}",
+      "conditions": [
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e5"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-5给出FN4A-EL的3档齿轮传动比为1.000。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102",
+      "unknowns": "",
+      "value": "3档齿轮传动比1.000"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0014",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e5\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0014\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-5给出FN4A-EL的4档齿轮传动比为0.725。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\",\"unknowns\":\"\",\"value\":\"4档齿轮传动比0.725\"}",
+      "conditions": [
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e5"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-5给出FN4A-EL的4档齿轮传动比为0.725。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102",
+      "unknowns": "",
+      "value": "4档齿轮传动比0.725"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0015",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e5\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0015\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-5给出FN4A-EL的倒档齿轮传动比为2.648。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\",\"unknowns\":\"\",\"value\":\"倒档齿轮传动比2.648\"}",
+      "conditions": [
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e5"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-5给出FN4A-EL的倒档齿轮传动比为2.648。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102",
+      "unknowns": "",
+      "value": "倒档齿轮传动比2.648"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0016",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: FN4A-EL（发动机ZL/ZM/FP）\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0016\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-5（续）按发动机型号列出末端齿轮传动比：ZL为3.904，ZM为4.147，FP为3.904。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\",\"unknowns\":\"\",\"value\":\"末端齿轮传动比：ZL 3.904、ZM 4.147、FP 3.904\"}",
+      "conditions": [
+        "适用对象: FN4A-EL（发动机ZL/ZM/FP）"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-5（续）按发动机型号列出末端齿轮传动比：ZL为3.904，ZM为4.147，FP为3.904。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102",
+      "unknowns": "",
+      "value": "末端齿轮传动比：ZL 3.904、ZM 4.147、FP 3.904"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0017",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0017\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-5（续）规定FN4A-EL所用自动变速器油液的型号为ATFM-Ⅲ或与之类似的型号，例如DEXRONⅡ。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1115\",\"unknowns\":\"\",\"value\":\"型号ATFM-Ⅲ或类似型号（如DEXRONⅡ）\"}",
+      "conditions": [
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-5（续）规定FN4A-EL所用自动变速器油液的型号为ATFM-Ⅲ或与之类似的型号，例如DEXRONⅡ。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1115",
+      "unknowns": "",
+      "value": "型号ATFM-Ⅲ或类似型号（如DEXRONⅡ）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0018",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0018\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-5（续）给出FN4A-EL自动变速器油液的容量为7.2L。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1115\",\"unknowns\":\"\",\"value\":\"容量7.2L\"}",
+      "conditions": [
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-5（续）给出FN4A-EL自动变速器油液的容量为7.2L。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1115",
+      "unknowns": "",
+      "value": "容量7.2L"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0019",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0019\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-5（续）列出液力变矩器失速转矩比的两个数值：2.250和2.300。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1116\",\"unknowns\":\"两个数值与发动机型号列（ZL/ZM/FP）的对应归属不能完全确定：按PDF词坐标2.250落在ZL列附近、2.300落在FP列附近，ZM列疑似与相邻列合并\",\"value\":\"液力变矩器失速转矩比2.250与2.300\"}",
+      "conditions": [
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-5（续）列出液力变矩器失速转矩比的两个数值：2.250和2.300。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1116",
+      "unknowns": "两个数值与发动机型号列（ZL/ZM/FP）的对应归属不能完全确定：按PDF词坐标2.250落在ZL列附近、2.300落在FP列附近，ZM列疑似与相邻列合并",
+      "value": "液力变矩器失速转矩比2.250与2.300"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0020",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0020\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-5（续）给出前进档离合器（C3）的主动盘与从动盘数量分别为4和4。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1105\",\"unknowns\":\"\",\"value\":\"主动/从动盘数4/4\"}",
+      "conditions": [
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-5（续）给出前进档离合器（C3）的主动盘与从动盘数量分别为4和4。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1105",
+      "unknowns": "",
+      "value": "主动/从动盘数4/4"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0021",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0021\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-5（续）给出3-4档离合器（C2）的主动盘与从动盘数量分别为3和3。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1104\",\"unknowns\":\"\",\"value\":\"主动/从动盘数3/3\"}",
+      "conditions": [
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-5（续）给出3-4档离合器（C2）的主动盘与从动盘数量分别为3和3。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1104",
+      "unknowns": "",
+      "value": "主动/从动盘数3/3"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0022",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0022\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-5（续）给出倒档离合器（C1）的主动盘与从动盘数量分别为2和2。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1103\",\"unknowns\":\"\",\"value\":\"主动/从动盘数2/2\"}",
+      "conditions": [
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-5（续）给出倒档离合器（C1）的主动盘与从动盘数量分别为2和2。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1103",
+      "unknowns": "",
+      "value": "主动/从动盘数2/2"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0023",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0023\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-5（续）给出低档和倒档制动器（B2）的主动片与从动片数量分别为5和5。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1107\",\"unknowns\":\"\",\"value\":\"主动/从动盘数5/5\"}",
+      "conditions": [
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-5（续）给出低档和倒档制动器（B2）的主动片与从动片数量分别为5和5。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1107",
+      "unknowns": "",
+      "value": "主动/从动盘数5/5"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0024",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0024\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-5（续）给出制动带伺服器的伺服器直径（即活塞外径）为64.6mm。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1117\",\"unknowns\":\"\",\"value\":\"伺服器直径（活塞外径）64.6mm\"}",
+      "conditions": [
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-5（续）给出制动带伺服器的伺服器直径（即活塞外径）为64.6mm。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1117",
+      "unknowns": "",
+      "value": "伺服器直径（活塞外径）64.6mm"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0025",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0025\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-5（续）给出前行星排前太阳轮的齿数为49。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1113\",\"unknowns\":\"\",\"value\":\"齿数49\"}",
+      "conditions": [
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-5（续）给出前行星排前太阳轮的齿数为49。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1113",
+      "unknowns": "",
+      "value": "齿数49"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0026",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0026\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-5（续）给出前行星排前行星齿轮的齿数为20。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1119\",\"unknowns\":\"\",\"value\":\"齿数20\"}",
+      "conditions": [
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-5（续）给出前行星排前行星齿轮的齿数为20。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1119",
+      "unknowns": "",
+      "value": "齿数20"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0027",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0027\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-5（续）给出前行星排前内齿圈的齿数为89。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1120\",\"unknowns\":\"\",\"value\":\"齿数89\"}",
+      "conditions": [
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-5（续）给出前行星排前内齿圈的齿数为89。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1120",
+      "unknowns": "",
+      "value": "齿数89"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0028",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0028\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-5（续）给出后行星排后太阳轮的齿数为37。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1111\",\"unknowns\":\"\",\"value\":\"齿数37\"}",
+      "conditions": [
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-5（续）给出后行星排后太阳轮的齿数为37。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1111",
+      "unknowns": "",
+      "value": "齿数37"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0029",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0029\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-5（续）给出后行星排后行星齿轮的齿数为30。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1121\",\"unknowns\":\"\",\"value\":\"齿数30\"}",
+      "conditions": [
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-5（续）给出后行星排后行星齿轮的齿数为30。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1121",
+      "unknowns": "",
+      "value": "齿数30"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0030",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0030\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-5（续）给出后行星排后内齿圈的齿数为98。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1122\",\"unknowns\":\"\",\"value\":\"齿数98\"}",
+      "conditions": [
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-5（续）给出后行星排后内齿圈的齿数为98。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1122",
+      "unknowns": "",
+      "value": "齿数98"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0031",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0031\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-5（续）给出初级传动齿轮的齿数为86。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1123\",\"unknowns\":\"\",\"value\":\"齿数86\"}",
+      "conditions": [
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-5（续）给出初级传动齿轮的齿数为86。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1123",
+      "unknowns": "",
+      "value": "齿数86"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0032",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0032\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-5（续）给出次级传动齿轮的齿数为82。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1124\",\"unknowns\":\"\",\"value\":\"齿数82\"}",
+      "conditions": [
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-5（续）给出次级传动齿轮的齿数为82。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1124",
+      "unknowns": "",
+      "value": "齿数82"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0033",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: FN4A-EL（发动机ZL/ZM/FP）\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0033\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-5（续）按发动机型号列出输出齿轮齿数：ZL为21，ZM为20，FP为21。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1125\",\"unknowns\":\"\",\"value\":\"输出齿轮齿数：ZL 21、ZM 20、FP 21\"}",
+      "conditions": [
+        "适用对象: FN4A-EL（发动机ZL/ZM/FP）"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-5（续）按发动机型号列出输出齿轮齿数：ZL为21，ZM为20，FP为21。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1125",
+      "unknowns": "",
+      "value": "输出齿轮齿数：ZL 21、ZM 20、FP 21"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0034",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: FN4A-EL（发动机ZL/ZM/FP）\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0034\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-5（续）按发动机型号列出环形齿轮齿数：ZL为86，ZM为87，FP为86。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1126\",\"unknowns\":\"\",\"value\":\"环形齿轮齿数：ZL 86、ZM 87、FP 86\"}",
+      "conditions": [
+        "适用对象: FN4A-EL（发动机ZL/ZM/FP）"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-5（续）按发动机型号列出环形齿轮齿数：ZL为86，ZM为87，FP为86。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1126",
+      "unknowns": "",
+      "value": "环形齿轮齿数：ZL 86、ZM 87、FP 86"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0035",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"直\",\"接\",\"档\",\"、\",\"倒\",\"档\",\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e2\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0035\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1111\",\"predicate\":\"connects\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"离合器C1又称直接档、倒档离合器：它把输入轴同后排太阳轮相连，让后排太阳轮充当主动元件；由于仅在直接档和倒档参与工作，故得此名。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1103\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "直",
+        "接",
+        "档",
+        "、",
+        "倒",
+        "档",
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1111",
+      "predicate": "connects",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "离合器C1又称直接档、倒档离合器：它把输入轴同后排太阳轮相连，让后排太阳轮充当主动元件；由于仅在直接档和倒档参与工作，故得此名。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1103",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0036",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"3\",\"档\",\"、\",\"4\",\"档\",\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e2\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0036\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1114\",\"predicate\":\"connects\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"离合器C2又称3-4档离合器：它把输入轴同前圈后架组件相连，让前圈后架充当主动元件；由于仅在3档和4档参与工作，故得此名。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1104\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "3",
+        "档",
+        "、",
+        "4",
+        "档",
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1114",
+      "predicate": "connects",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "离合器C2又称3-4档离合器：它把输入轴同前圈后架组件相连，让前圈后架充当主动元件；由于仅在3档和4档参与工作，故得此名。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1104",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0037",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"所\",\"有\",\"前\",\"进\",\"档\",\"位\",\"置\",\"（\",\"D\",\"、\",\"S\",\"、\",\"L\",\"）\",\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e2\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0037\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1113\",\"predicate\":\"connects\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"离合器C3又称前进档离合器：它把输入轴同前太阳轮相连，让前太阳轮充当主动元件；在D、S、L全部前进档位置都参与工作，故得此名。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1105\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "所",
+        "有",
+        "前",
+        "进",
+        "档",
+        "位",
+        "置",
+        "（",
+        "D",
+        "、",
+        "S",
+        "、",
+        "L",
+        "）",
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1113",
+      "predicate": "connects",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "离合器C3又称前进档离合器：它把输入轴同前太阳轮相连，让前太阳轮充当主动元件；在D、S、L全部前进档位置都参与工作，故得此名。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1105",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0038",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"2\",\"档\",\"、\",\"4\",\"档\",\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e2\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0038\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1111\",\"predicate\":\"brakes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"制动器B1又称2-4档制动器，属于带式制动器，投入工作时把后排太阳轮制动；由于仅在2档与4档工作，故得此名。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1106\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "2",
+        "档",
+        "、",
+        "4",
+        "档",
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1111",
+      "predicate": "brakes",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "制动器B1又称2-4档制动器，属于带式制动器，投入工作时把后排太阳轮制动；由于仅在2档与4档工作，故得此名。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1106",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0039",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"变\",\"速\",\"杆\",\"S\",\"、\",\"L\",\"位\",\"；\",\"1\",\"档\",\"和\",\"倒\",\"档\",\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e2\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0039\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1114\",\"predicate\":\"fixes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"制动器B2又称低档、倒档制动器：它把前圈后架组件同变速器壳体连接起来加以固定；仅在变速杆处于S位或L位时使用，工作于1档和倒档，故得此名。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1107\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "变",
+        "速",
+        "杆",
+        "S",
+        "、",
+        "L",
+        "位",
+        "；",
+        "1",
+        "档",
+        "和",
+        "倒",
+        "档",
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1114",
+      "predicate": "fixes",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "制动器B2又称低档、倒档制动器：它把前圈后架组件同变速器壳体连接起来加以固定；仅在变速杆处于S位或L位时使用，工作于1档和倒档，故得此名。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1107",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0040",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"主\",\"要\",\"工\",\"作\",\"在\",\"1\",\"档\",\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e2\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0040\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1114\",\"predicate\":\"one_way_fixes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"单向离合器F又称1档单向离合器：它能阻止前圈后架组件朝逆时针方向运动，主要于1档投入工作，故得此名。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1108\",\"unknowns\":\"原文此处为「阻止前圈后架逆时针制动」，MD与PDF文字层均作「制动」，按上下文疑为「转动」之误，未敢擅改\",\"value\":null}",
+      "conditions": [
+        "主",
+        "要",
+        "工",
+        "作",
+        "在",
+        "1",
+        "档",
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1114",
+      "predicate": "one_way_fixes",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "单向离合器F又称1档单向离合器：它能阻止前圈后架组件朝逆时针方向运动，主要于1档投入工作，故得此名。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1108",
+      "unknowns": "原文此处为「阻止前圈后架逆时针制动」，MD与PDF文字层均作「制动」，按上下文疑为「转动」之误，未敢擅改"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0041",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p124:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0041\",\"object_id\":null,\"predicate\":\"depicted_in\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图5-37给出FN4A-EL自动变速器的总体构造，图注标注14个部件：1为2-4档制动器、2为倒档离合器、3为3-4档离合器、4为后行星排、5为前行星排、6为前进档离合器、7为自动变速器油泵、8为液力变矩器、9为差速器、10为输出齿轮、11为次级变速齿轮、12为初级变速齿轮、13为单向离合器、14为低档和倒档制动器。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\",\"unknowns\":\"图形本体未目检（reader无图像输入），仅按图题与图注文字登记\",\"value\":\"图5-37\"}",
+      "conditions": [
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p124:e1"
+      ],
+      "measurement": null,
+      "predicate": "depicted_in",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图5-37给出FN4A-EL自动变速器的总体构造，图注标注14个部件：1为2-4档制动器、2为倒档离合器、3为3-4档离合器、4为后行星排、5为前行星排、6为前进档离合器、7为自动变速器油泵、8为液力变矩器、9为差速器、10为输出齿轮、11为次级变速齿轮、12为初级变速齿轮、13为单向离合器、14为低档和倒档制动器。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102",
+      "unknowns": "图形本体未目检（reader无图像输入），仅按图题与图注文字登记",
+      "value": "图5-37"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0042",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"H\",\"o\",\"l\",\"d\",\"开\",\"关\",\"按\",\"下\",\"适用对象: 马自达6\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p124:e2\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0042\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"Hold开关是保持模式开关：驾驶人把它按下之后，变速杆在D位时锁定3档、在S位时锁定2档、在L位时锁定1档，以此满足驾驶人的驾驶乐趣。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1109\",\"unknowns\":\"\",\"value\":\"D位锁3档、S位锁2档、L位锁1档\"}",
+      "conditions": [
+        "H",
+        "o",
+        "l",
+        "d",
+        "开",
+        "关",
+        "按",
+        "下",
+        "适用对象: 马自达6"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p124:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "Hold开关是保持模式开关：驾驶人把它按下之后，变速杆在D位时锁定3档、在S位时锁定2档、在L位时锁定1档，以此满足驾驶人的驾驶乐趣。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1109",
+      "unknowns": "",
+      "value": "D位锁3档、S位锁2档、L位锁1档"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0043",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p124:e3\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0043\",\"object_id\":null,\"predicate\":\"has_structure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"书中在传动原理总述里再次说明：FN4A-EL采用改进型辛普森式行星齿轮机构，前、后两个太阳轮各自独立；后排行星架同前排内齿圈结为一体，后排内齿圈同前排行星架结为一体并充当动力输出端；箱内共有3个离合器、2个制动器和1个单向离合器；动力传递路线见图5-40，各档位下换档执行元件的工作状态见表5-6。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\",\"unknowns\":\"\",\"value\":\"改进辛普森机构；后排行星架与前排内齿圈一体、后排内齿圈与前排行星架一体（输出端）；3离合器2制动器1单向离合器\"}",
+      "conditions": [
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p124:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_structure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "书中在传动原理总述里再次说明：FN4A-EL采用改进型辛普森式行星齿轮机构，前、后两个太阳轮各自独立；后排行星架同前排内齿圈结为一体，后排内齿圈同前排行星架结为一体并充当动力输出端；箱内共有3个离合器、2个制动器和1个单向离合器；动力传递路线见图5-40，各档位下换档执行元件的工作状态见表5-6。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102",
+      "unknowns": "",
+      "value": "改进辛普森机构；后排行星架与前排内齿圈一体、后排内齿圈与前排行星架一体（输出端）；3离合器2制动器1单向离合器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0044",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 马自达6\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p125:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0044\",\"object_id\":null,\"predicate\":\"depicted_in\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图5-38说明马自达6变速杆各位置的含义：P为驻车档，R为倒档，N为空档，D为前进档（可在1至4档之间自动往返换档），S位可在1至3档之间自动换档并带有发动机制动作用，L位可在1至2档之间自动换档并带有发动机制动作用。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1110\",\"unknowns\":\"图形本体未目检（reader无图像输入），仅按图题与图注文字登记\",\"value\":\"图5-38\"}",
+      "conditions": [
+        "适用对象: 马自达6"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p125:e1"
+      ],
+      "measurement": null,
+      "predicate": "depicted_in",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图5-38说明马自达6变速杆各位置的含义：P为驻车档，R为倒档，N为空档，D为前进档（可在1至4档之间自动往返换档），S位可在1至3档之间自动换档并带有发动机制动作用，L位可在1至2档之间自动换档并带有发动机制动作用。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1110",
+      "unknowns": "图形本体未目检（reader无图像输入），仅按图题与图注文字登记",
+      "value": "图5-38"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0045",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 马自达6\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p125:e2\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0045\",\"object_id\":null,\"predicate\":\"depicted_in\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图5-39示出马自达6变速杆的动作。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1110\",\"unknowns\":\"图形本体未目检（reader无图像输入），仅登记图题\",\"value\":\"图5-39\"}",
+      "conditions": [
+        "适用对象: 马自达6"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p125:e2"
+      ],
+      "measurement": null,
+      "predicate": "depicted_in",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图5-39示出马自达6变速杆的动作。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1110",
+      "unknowns": "图形本体未目检（reader无图像输入），仅登记图题",
+      "value": "图5-39"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0046",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p125:e3\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0046\",\"object_id\":null,\"predicate\":\"depicted_in\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图5-40示出FN4A-EL自动变速器的动力传递路线。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\",\"unknowns\":\"图形本体未目检（reader无图像输入），仅登记图题\",\"value\":\"图5-40\"}",
+      "conditions": [
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p125:e3"
+      ],
+      "measurement": null,
+      "predicate": "depicted_in",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图5-40示出FN4A-EL自动变速器的动力传递路线。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102",
+      "unknowns": "图形本体未目检（reader无图像输入），仅登记图题",
+      "value": "图5-40"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0047",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0047\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-6的表注说明：记号×代表该换档执行元件工作；换档电磁阀A、B、C属于脉冲式换档电磁阀，电磁阀D、E属于开关式换档电磁阀。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\",\"unknowns\":\"\",\"value\":\"表5-6注：×表示换档执行元件工作；电磁阀A、B、C为脉冲式，D、E为开关式\"}",
+      "conditions": [
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-6的表注说明：记号×代表该换档执行元件工作；换档电磁阀A、B、C属于脉冲式换档电磁阀，电磁阀D、E属于开关式换档电磁阀。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102",
+      "unknowns": "",
+      "value": "表5-6注：×表示换档执行元件工作；电磁阀A、B、C为脉冲式，D、E为开关式"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0048",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0048\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-6的表注定义四个状态字：「开」指把线性压力送给执行元件，「关」指泄去执行元件的线性压力，「通」指把固定压力送给执行元件，「断」指泄去执行元件的固定压力。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\",\"unknowns\":\"\",\"value\":\"表5-6注：开/关/通/断四状态含义\"}",
+      "conditions": [
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-6的表注定义四个状态字：「开」指把线性压力送给执行元件，「关」指泄去执行元件的线性压力，「通」指把固定压力送给执行元件，「断」指泄去执行元件的固定压力。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102",
+      "unknowns": "",
+      "value": "表5-6注：开/关/通/断四状态含义"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0049",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"手\",\"柄\",\"P\",\"位\",\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0049\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-6中手柄P位一行：所处档位与传动比栏均为「—」，电磁阀A、B、C为「—」，D为通、E为断，没有任何执行元件的工作标记。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\",\"unknowns\":\"\",\"value\":\"P位：传动比—；电磁阀A—/B—/C—/D通/E断；无执行元件工作\"}",
+      "conditions": [
+        "手",
+        "柄",
+        "P",
+        "位",
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-6中手柄P位一行：所处档位与传动比栏均为「—」，电磁阀A、B、C为「—」，D为通、E为断，没有任何执行元件的工作标记。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102",
+      "unknowns": "",
+      "value": "P位：传动比—；电磁阀A—/B—/C—/D通/E断；无执行元件工作"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0050",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"手\",\"柄\",\"R\",\"位\",\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0050\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-6中R位倒档一行：传动比2.648，电磁阀A关、B开、C关、D断、E断；工作的执行元件为倒档离合器和低倒档制动器。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\",\"unknowns\":\"\",\"value\":\"R位倒档：传动比2.648；A关/B开/C关/D断/E断；倒档离合器与低倒档制动器工作\"}",
+      "conditions": [
+        "手",
+        "柄",
+        "R",
+        "位",
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-6中R位倒档一行：传动比2.648，电磁阀A关、B开、C关、D断、E断；工作的执行元件为倒档离合器和低倒档制动器。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102",
+      "unknowns": "",
+      "value": "R位倒档：传动比2.648；A关/B开/C关/D断/E断；倒档离合器与低倒档制动器工作"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0051",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"手\",\"柄\",\"N\",\"位\",\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0051\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-6中N位一行：所处档位与传动比栏均为「—」，电磁阀A、B、C为「—」，D为通、E为断，没有执行元件工作标记。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\",\"unknowns\":\"\",\"value\":\"N位：传动比—；电磁阀A—/B—/C—/D通/E断；无执行元件工作\"}",
+      "conditions": [
+        "手",
+        "柄",
+        "N",
+        "位",
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-6中N位一行：所处档位与传动比栏均为「—」，电磁阀A、B、C为「—」，D为通、E为断，没有执行元件工作标记。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102",
+      "unknowns": "",
+      "value": "N位：传动比—；电磁阀A—/B—/C—/D通/E断；无执行元件工作"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0052",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"手\",\"柄\",\"D\",\"位\",\"1\",\"档\",\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0052\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-6中D位1档一行：传动比2.816，电磁阀A开、B关、C关、D断、E断；工作的执行元件为前进档离合器和单向离合器。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\",\"unknowns\":\"\",\"value\":\"D位1档：传动比2.816；A开/B关/C关/D断/E断；前进档离合器与单向离合器工作\"}",
+      "conditions": [
+        "手",
+        "柄",
+        "D",
+        "位",
+        "1",
+        "档",
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-6中D位1档一行：传动比2.816，电磁阀A开、B关、C关、D断、E断；工作的执行元件为前进档离合器和单向离合器。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102",
+      "unknowns": "",
+      "value": "D位1档：传动比2.816；A开/B关/C关/D断/E断；前进档离合器与单向离合器工作"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0053",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"手\",\"柄\",\"D\",\"位\",\"2\",\"档\",\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0053\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-6中D位2档一行：传动比1.497，电磁阀A开、B开、C关、D断、E断；前进档离合器工作，且2-4档制动带处于施加制动状态。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\",\"unknowns\":\"\",\"value\":\"D位2档：传动比1.497；A开/B开/C关/D断/E断；前进档离合器工作，2-4档制动带施加制动\"}",
+      "conditions": [
+        "手",
+        "柄",
+        "D",
+        "位",
+        "2",
+        "档",
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-6中D位2档一行：传动比1.497，电磁阀A开、B开、C关、D断、E断；前进档离合器工作，且2-4档制动带处于施加制动状态。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102",
+      "unknowns": "",
+      "value": "D位2档：传动比1.497；A开/B开/C关/D断/E断；前进档离合器工作，2-4档制动带施加制动"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0054",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"手\",\"柄\",\"D\",\"位\",\"3\",\"档\",\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0054\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-6中D位3档一行：传动比1.000，电磁阀A开、B开、C开、D断、E断；前进档离合器与3-4档离合器工作，2-4档制动带处于释放制动状态。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\",\"unknowns\":\"\",\"value\":\"D位3档：传动比1.000；A开/B开/C开/D断/E断；前进档离合器与3-4档离合器工作，制动带释放\"}",
+      "conditions": [
+        "手",
+        "柄",
+        "D",
+        "位",
+        "3",
+        "档",
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-6中D位3档一行：传动比1.000，电磁阀A开、B开、C开、D断、E断；前进档离合器与3-4档离合器工作，2-4档制动带处于释放制动状态。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102",
+      "unknowns": "",
+      "value": "D位3档：传动比1.000；A开/B开/C开/D断/E断；前进档离合器与3-4档离合器工作，制动带释放"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0055",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"手\",\"柄\",\"D\",\"位\",\"4\",\"档\",\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0055\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-6中D位4档一行：传动比0.725，电磁阀A关、B开、C开、D通、E断；3-4档离合器工作，2-4档制动带处于施加制动状态。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\",\"unknowns\":\"\",\"value\":\"D位4档：传动比0.725；A关/B开/C开/D通/E断；3-4档离合器工作，制动带施加\"}",
+      "conditions": [
+        "手",
+        "柄",
+        "D",
+        "位",
+        "4",
+        "档",
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-6中D位4档一行：传动比0.725，电磁阀A关、B开、C开、D通、E断；3-4档离合器工作，2-4档制动带处于施加制动状态。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102",
+      "unknowns": "",
+      "value": "D位4档：传动比0.725；A关/B开/C开/D通/E断；3-4档离合器工作，制动带施加"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0056",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"手\",\"柄\",\"D\",\"位\",\"4\",\"档\",\"且\",\"T\",\"C\",\"C\",\"接\",\"通\",\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0056\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-6中D位4档且TCC接通一行：传动比0.725，电磁阀A关、B开、C开、D通、E通；3-4档离合器工作，2-4档制动带处于施加制动状态。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\",\"unknowns\":\"\",\"value\":\"D位4档TCC接通：传动比0.725；A关/B开/C开/D通/E通；3-4档离合器工作，制动带施加\"}",
+      "conditions": [
+        "手",
+        "柄",
+        "D",
+        "位",
+        "4",
+        "档",
+        "且",
+        "T",
+        "C",
+        "C",
+        "接",
+        "通",
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-6中D位4档且TCC接通一行：传动比0.725，电磁阀A关、B开、C开、D通、E通；3-4档离合器工作，2-4档制动带处于施加制动状态。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102",
+      "unknowns": "",
+      "value": "D位4档TCC接通：传动比0.725；A关/B开/C开/D通/E通；3-4档离合器工作，制动带施加"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0057",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"手\",\"柄\",\"S\",\"位\",\"1\",\"档\",\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0057\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-6中S位1档一行：传动比2.816，电磁阀A开、B关、C关、D断、E断；前进档离合器与单向离合器工作，2-4档制动带处于释放制动状态。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\",\"unknowns\":\"\",\"value\":\"S位1档：传动比2.816；A开/B关/C关/D断/E断；前进档离合器与单向离合器工作，制动带释放\"}",
+      "conditions": [
+        "手",
+        "柄",
+        "S",
+        "位",
+        "1",
+        "档",
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-6中S位1档一行：传动比2.816，电磁阀A开、B关、C关、D断、E断；前进档离合器与单向离合器工作，2-4档制动带处于释放制动状态。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102",
+      "unknowns": "",
+      "value": "S位1档：传动比2.816；A开/B关/C关/D断/E断；前进档离合器与单向离合器工作，制动带释放"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0058",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"手\",\"柄\",\"S\",\"位\",\"2\",\"档\",\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0058\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-6中S位2档一行：传动比1.497，电磁阀A开、B开、C关、D断、E断；前进档离合器工作，2-4档制动带处于施加制动状态。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\",\"unknowns\":\"\",\"value\":\"S位2档：传动比1.497；A开/B开/C关/D断/E断；前进档离合器工作，制动带施加\"}",
+      "conditions": [
+        "手",
+        "柄",
+        "S",
+        "位",
+        "2",
+        "档",
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-6中S位2档一行：传动比1.497，电磁阀A开、B开、C关、D断、E断；前进档离合器工作，2-4档制动带处于施加制动状态。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102",
+      "unknowns": "",
+      "value": "S位2档：传动比1.497；A开/B开/C关/D断/E断；前进档离合器工作，制动带施加"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0059",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"手\",\"柄\",\"S\",\"位\",\"3\",\"档\",\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0059\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-6中S位3档一行：传动比1.000，电磁阀A开、B开、C开、D断、E断；前进档离合器与3-4档离合器工作，2-4档制动带处于释放制动状态。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\",\"unknowns\":\"\",\"value\":\"S位3档：传动比1.000；A开/B开/C开/D断/E断；前进档离合器与3-4档离合器工作，制动带释放\"}",
+      "conditions": [
+        "手",
+        "柄",
+        "S",
+        "位",
+        "3",
+        "档",
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-6中S位3档一行：传动比1.000，电磁阀A开、B开、C开、D断、E断；前进档离合器与3-4档离合器工作，2-4档制动带处于释放制动状态。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102",
+      "unknowns": "",
+      "value": "S位3档：传动比1.000；A开/B开/C开/D断/E断；前进档离合器与3-4档离合器工作，制动带释放"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0060",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"手\",\"柄\",\"L\",\"位\",\"1\",\"档\",\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0060\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-6中L位1档一行：传动比2.816，电磁阀A开、B关、C关、D断、E断；工作的执行元件为前进档离合器和低倒档制动器。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\",\"unknowns\":\"\",\"value\":\"L位1档：传动比2.816；A开/B关/C关/D断/E断；前进档离合器与低倒档制动器工作\"}",
+      "conditions": [
+        "手",
+        "柄",
+        "L",
+        "位",
+        "1",
+        "档",
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-6中L位1档一行：传动比2.816，电磁阀A开、B关、C关、D断、E断；工作的执行元件为前进档离合器和低倒档制动器。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102",
+      "unknowns": "",
+      "value": "L位1档：传动比2.816；A开/B关/C关/D断/E断；前进档离合器与低倒档制动器工作"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0061",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"手\",\"柄\",\"L\",\"位\",\"2\",\"档\",\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0061\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表5-6中L位2档一行：传动比1.497，电磁阀A开、B开、C开、D断、E断；前进档离合器工作，2-4档制动带处于施加制动状态。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\",\"unknowns\":\"\",\"value\":\"L位2档：传动比1.497；A开/B开/C开/D断/E断；前进档离合器工作，制动带施加\"}",
+      "conditions": [
+        "手",
+        "柄",
+        "L",
+        "位",
+        "2",
+        "档",
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表5-6中L位2档一行：传动比1.497，电磁阀A开、B开、C开、D断、E断；前进档离合器工作，2-4档制动带处于施加制动状态。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102",
+      "unknowns": "",
+      "value": "L位2档：传动比1.497；A开/B开/C开/D断/E断；前进档离合器工作，制动带施加"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0062",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"P\",\"位\",\"或\",\"N\",\"位\",\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e2\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0062\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"P位或N位下没有任何换档执行元件投入工作，行星齿轮机构处在空转状态。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\",\"unknowns\":\"\",\"value\":\"P/N位：无换档执行元件工作，行星齿轮机构空转\"}",
+      "conditions": [
+        "P",
+        "位",
+        "或",
+        "N",
+        "位",
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "P位或N位下没有任何换档执行元件投入工作，行星齿轮机构处在空转状态。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102",
+      "unknowns": "",
+      "value": "P/N位：无换档执行元件工作，行星齿轮机构空转"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0063",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"R\",\"位\",\"（\",\"倒\",\"档\",\"）\",\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e3\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0063\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1111\",\"predicate\":\"drives\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"倒档时倒档离合器C1投入工作，带动后排太阳轮朝顺时针方向转动。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1103\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "R",
+        "位",
+        "（",
+        "倒",
+        "档",
+        "）",
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1111",
+      "predicate": "drives",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "倒档时倒档离合器C1投入工作，带动后排太阳轮朝顺时针方向转动。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1103",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0064",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"R\",\"位\",\"（\",\"倒\",\"档\",\"）\",\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e3\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0064\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1114\",\"predicate\":\"fixes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"倒档时低档和倒档制动器B2投入工作，把后排行星架与前排内齿圈组件（前圈后架）固定住。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1107\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "R",
+        "位",
+        "（",
+        "倒",
+        "档",
+        "）",
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1114",
+      "predicate": "fixes",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "倒档时低档和倒档制动器B2投入工作，把后排行星架与前排内齿圈组件（前圈后架）固定住。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1107",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0065",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"R\",\"位\",\"（\",\"倒\",\"档\",\"）\",\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e3\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0065\",\"object_id\":null,\"predicate\":\"outputs_power\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"倒档时由后排内齿圈与前排行星架组件（前架后圈）朝反方向减速输出动力，传递路线见图5-41。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1112\",\"unknowns\":\"\",\"value\":\"反向减速输出\"}",
+      "conditions": [
+        "R",
+        "位",
+        "（",
+        "倒",
+        "档",
+        "）",
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e3"
+      ],
+      "measurement": null,
+      "predicate": "outputs_power",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "倒档时由后排内齿圈与前排行星架组件（前架后圈）朝反方向减速输出动力，传递路线见图5-41。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1112",
+      "unknowns": "",
+      "value": "反向减速输出"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0066",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"R\",\"位\",\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e4\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0066\",\"object_id\":null,\"predicate\":\"depicted_in\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图5-41示出FN4A-EL自动变速器R位的动力传递路线。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\",\"unknowns\":\"图形本体未目检（reader无图像输入），仅登记图题\",\"value\":\"图5-41\"}",
+      "conditions": [
+        "R",
+        "位",
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e4"
+      ],
+      "measurement": null,
+      "predicate": "depicted_in",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图5-41示出FN4A-EL自动变速器R位的动力传递路线。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102",
+      "unknowns": "图形本体未目检（reader无图像输入），仅登记图题",
+      "value": "图5-41"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0067",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"D\",\"1\",\"、\",\"S\",\"1\",\"（\",\"N\",\"o\",\"n\",\"-\",\"H\",\"o\",\"l\",\"d\",\"）\",\"、\",\"L\",\"1\",\"（\",\"N\",\"o\",\"n\",\"-\",\"H\",\"o\",\"l\",\"d\",\"）\",\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0067\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1113\",\"predicate\":\"drives\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"D1、S1（Non-Hold）与L1（Non-Hold）档时，前进档离合器C3投入工作，带动前排太阳轮朝顺时针方向转动。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1105\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "D",
+        "1",
+        "、",
+        "S",
+        "1",
+        "（",
+        "N",
+        "o",
+        "n",
+        "-",
+        "H",
+        "o",
+        "l",
+        "d",
+        "）",
+        "、",
+        "L",
+        "1",
+        "（",
+        "N",
+        "o",
+        "n",
+        "-",
+        "H",
+        "o",
+        "l",
+        "d",
+        "）",
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1113",
+      "predicate": "drives",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "D1、S1（Non-Hold）与L1（Non-Hold）档时，前进档离合器C3投入工作，带动前排太阳轮朝顺时针方向转动。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1105",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0068",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"D\",\"1\",\"、\",\"S\",\"1\",\"（\",\"N\",\"o\",\"n\",\"-\",\"H\",\"o\",\"l\",\"d\",\"）\",\"、\",\"L\",\"1\",\"（\",\"N\",\"o\",\"n\",\"-\",\"H\",\"o\",\"l\",\"d\",\"）\",\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0068\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1114\",\"predicate\":\"one_way_fixes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"D1、S1（Non-Hold）与L1（Non-Hold）档时，单向离合器F锁止，把前排内齿圈与后排行星架组件（前圈后架）单向固定。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1108\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "D",
+        "1",
+        "、",
+        "S",
+        "1",
+        "（",
+        "N",
+        "o",
+        "n",
+        "-",
+        "H",
+        "o",
+        "l",
+        "d",
+        "）",
+        "、",
+        "L",
+        "1",
+        "（",
+        "N",
+        "o",
+        "n",
+        "-",
+        "H",
+        "o",
+        "l",
+        "d",
+        "）",
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1114",
+      "predicate": "one_way_fixes",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "D1、S1（Non-Hold）与L1（Non-Hold）档时，单向离合器F锁止，把前排内齿圈与后排行星架组件（前圈后架）单向固定。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1108",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0069",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"D\",\"1\",\"、\",\"S\",\"1\",\"（\",\"N\",\"o\",\"n\",\"-\",\"H\",\"o\",\"l\",\"d\",\"）\",\"、\",\"L\",\"1\",\"（\",\"N\",\"o\",\"n\",\"-\",\"H\",\"o\",\"l\",\"d\",\"）\",\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e1\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0069\",\"object_id\":null,\"predicate\":\"outputs_power\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"D1、S1（Non-Hold）与L1（Non-Hold）档时，由后排内齿圈与前排行星架组件（前架后圈）朝同方向减速输出，传递路线见图5-42。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1112\",\"unknowns\":\"\",\"value\":\"同向减速输出\"}",
+      "conditions": [
+        "D",
+        "1",
+        "、",
+        "S",
+        "1",
+        "（",
+        "N",
+        "o",
+        "n",
+        "-",
+        "H",
+        "o",
+        "l",
+        "d",
+        "）",
+        "、",
+        "L",
+        "1",
+        "（",
+        "N",
+        "o",
+        "n",
+        "-",
+        "H",
+        "o",
+        "l",
+        "d",
+        "）",
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e1"
+      ],
+      "measurement": null,
+      "predicate": "outputs_power",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "D1、S1（Non-Hold）与L1（Non-Hold）档时，由后排内齿圈与前排行星架组件（前架后圈）朝同方向减速输出，传递路线见图5-42。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1112",
+      "unknowns": "",
+      "value": "同向减速输出"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0070",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"D\",\"1\",\"、\",\"S\",\"1\",\"（\",\"N\",\"o\",\"n\",\"-\",\"H\",\"o\",\"l\",\"d\",\"）\",\"、\",\"L\",\"1\",\"（\",\"N\",\"o\",\"n\",\"-\",\"H\",\"o\",\"l\",\"d\",\"）\",\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e2\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0070\",\"object_id\":null,\"predicate\":\"depicted_in\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图5-42示出FN4A-EL在D1档、S1档与L1档（均为Non-Hold情形）下的动力传递路线。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\",\"unknowns\":\"图形本体未目检（reader无图像输入），仅登记图题\",\"value\":\"图5-42\"}",
+      "conditions": [
+        "D",
+        "1",
+        "、",
+        "S",
+        "1",
+        "（",
+        "N",
+        "o",
+        "n",
+        "-",
+        "H",
+        "o",
+        "l",
+        "d",
+        "）",
+        "、",
+        "L",
+        "1",
+        "（",
+        "N",
+        "o",
+        "n",
+        "-",
+        "H",
+        "o",
+        "l",
+        "d",
+        "）",
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e2"
+      ],
+      "measurement": null,
+      "predicate": "depicted_in",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图5-42示出FN4A-EL在D1档、S1档与L1档（均为Non-Hold情形）下的动力传递路线。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102",
+      "unknowns": "图形本体未目检（reader无图像输入），仅登记图题",
+      "value": "图5-42"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0071",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"L\",\"1\",\"（\",\"H\",\"o\",\"l\",\"d\",\"）\",\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e3\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0071\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1113\",\"predicate\":\"drives\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"L1（Hold）档时，前进档离合器C3投入工作，带动前排太阳轮朝顺时针方向转动。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1105\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "L",
+        "1",
+        "（",
+        "H",
+        "o",
+        "l",
+        "d",
+        "）",
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1113",
+      "predicate": "drives",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "L1（Hold）档时，前进档离合器C3投入工作，带动前排太阳轮朝顺时针方向转动。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1105",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0072",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"L\",\"1\",\"（\",\"H\",\"o\",\"l\",\"d\",\"）\",\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e3\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0072\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1114\",\"predicate\":\"fixes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"L1（Hold）档时，低档和倒档制动器B2投入工作，把前排内齿圈与后排行星架组件（前圈后架）双向固定。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1107\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "L",
+        "1",
+        "（",
+        "H",
+        "o",
+        "l",
+        "d",
+        "）",
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1114",
+      "predicate": "fixes",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "L1（Hold）档时，低档和倒档制动器B2投入工作，把前排内齿圈与后排行星架组件（前圈后架）双向固定。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1107",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0073",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"L\",\"1\",\"（\",\"H\",\"o\",\"l\",\"d\",\"）\",\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e3\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0073\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"L1（Hold）档时后排内齿圈与前排行星架组件同向减速输出；由于动力传递不经过单向离合器，所以该档具备发动机制动效果，传递路线见图5-43。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\",\"unknowns\":\"\",\"value\":\"L1（Hold）：同向减速输出，有发动机制动效果\"}",
+      "conditions": [
+        "L",
+        "1",
+        "（",
+        "H",
+        "o",
+        "l",
+        "d",
+        "）",
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "L1（Hold）档时后排内齿圈与前排行星架组件同向减速输出；由于动力传递不经过单向离合器，所以该档具备发动机制动效果，传递路线见图5-43。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102",
+      "unknowns": "",
+      "value": "L1（Hold）：同向减速输出，有发动机制动效果"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0074",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"L\",\"1\",\"（\",\"H\",\"o\",\"l\",\"d\",\"）\",\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e4\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0074\",\"object_id\":null,\"predicate\":\"depicted_in\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图5-43示出FN4A-EL自动变速器L1（Hold）档的动力传递路线。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\",\"unknowns\":\"图形本体未目检（reader无图像输入），仅登记图题\",\"value\":\"图5-43\"}",
+      "conditions": [
+        "L",
+        "1",
+        "（",
+        "H",
+        "o",
+        "l",
+        "d",
+        "）",
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e4"
+      ],
+      "measurement": null,
+      "predicate": "depicted_in",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图5-43示出FN4A-EL自动变速器L1（Hold）档的动力传递路线。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102",
+      "unknowns": "图形本体未目检（reader无图像输入），仅登记图题",
+      "value": "图5-43"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0075",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"2\",\"档\",\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e5\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0075\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1113\",\"predicate\":\"drives\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"2档时，前进档离合器C3投入工作，带动前排太阳轮朝顺时针方向转动。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1105\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "2",
+        "档",
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e5"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1113",
+      "predicate": "drives",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "2档时，前进档离合器C3投入工作，带动前排太阳轮朝顺时针方向转动。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1105",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0076",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"2\",\"档\",\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e5\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0076\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1111\",\"predicate\":\"fixes\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"2档时，2-4档带式制动器B1投入工作，把后排太阳轮固定住。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1106\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "2",
+        "档",
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e5"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1111",
+      "predicate": "fixes",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "2档时，2-4档带式制动器B1投入工作，把后排太阳轮固定住。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1106",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0077",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"2\",\"档\",\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e5\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0077\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"2档时后排内齿圈与前排行星架组件同向减速输出；由于动力传递不经过单向离合器，所以2档具备发动机制动效果，传递路线见图5-44。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\",\"unknowns\":\"\",\"value\":\"2档：同向减速输出，有发动机制动效果\"}",
+      "conditions": [
+        "2",
+        "档",
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e5"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "2档时后排内齿圈与前排行星架组件同向减速输出；由于动力传递不经过单向离合器，所以2档具备发动机制动效果，传递路线见图5-44。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102",
+      "unknowns": "",
+      "value": "2档：同向减速输出，有发动机制动效果"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0078",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"2\",\"档\",\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e6\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0078\",\"object_id\":null,\"predicate\":\"depicted_in\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图5-44示出FN4A-EL自动变速器2档的动力传递路线。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\",\"unknowns\":\"图形本体未目检（reader无图像输入），仅登记图题\",\"value\":\"图5-44\"}",
+      "conditions": [
+        "2",
+        "档",
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e6"
+      ],
+      "measurement": null,
+      "predicate": "depicted_in",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图5-44示出FN4A-EL自动变速器2档的动力传递路线。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102",
+      "unknowns": "图形本体未目检（reader无图像输入），仅登记图题",
+      "value": "图5-44"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0079",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"3\",\"档\",\"适用对象: FN4A-EL\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e7\"],\"id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0079\",\"object_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1113\",\"predicate\":\"drives\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"3档时，前进档离合器C3投入工作，带动前排太阳轮朝顺时针方向转动；书中同时提到3-4档离合器C2，但其接合后的完整描述超出本章页范围。\",\"subject_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1105\",\"unknowns\":\"3档动力传递路线的完整描述跨页至pdf 128（下一章范围），此处仅抽取本页范围内的部分\",\"value\":null}",
+      "conditions": [
+        "3",
+        "档",
+        "适用对象: FN4A-EL"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e7"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1113",
+      "predicate": "drives",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "3档时，前进档离合器C3投入工作，带动前排太阳轮朝顺时针方向转动；书中同时提到3-4档离合器C2，但其接合后的完整描述超出本章页范围。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1105",
+      "unknowns": "3档动力传递路线的完整描述跨页至pdf 128（下一章范围），此处仅抽取本页范围内的部分"
+    },
+    {
       "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p0060:e01",
       "@type": "auto:Evidence",
       "assetId": null,
@@ -28313,6 +30713,366 @@
       "printedPageLabel": "113",
       "sectionId": "m05e",
       "sourceKind": "BOOK_TABLE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e1",
+      "@type": "auto:Evidence",
+      "assetId": "m05f-122-b01",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05f-122-b01\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e1\",\"locator\":\"MD page:122（文字层；reader 无图像输入）\",\"observation_summary\":\"支持D4降D3时单向离合器F0先行连接、离合器C0随后接管连接作用的换档过程描述\",\"pdf_page_index\":122,\"printed_page_label\":\"114\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"m05f\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:122（文字层；reader 无图像输入）",
+      "observationSummary": "支持D4降D3时单向离合器F0先行连接、离合器C0随后接管连接作用的换档过程描述",
+      "pdfPageIndex": 122,
+      "printedPageLabel": "114",
+      "sectionId": "m05f",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e2",
+      "@type": "auto:Evidence",
+      "assetId": "m05f-122-b02",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05f-122-b02\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e2\",\"locator\":\"MD page:122（文字层；reader 无图像输入）\",\"observation_summary\":\"支持改进辛普森式行星齿轮机构的定义、可实现档位数与主要采用厂商的段落\",\"pdf_page_index\":122,\"printed_page_label\":\"114\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"m05f\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:122（文字层；reader 无图像输入）",
+      "observationSummary": "支持改进辛普森式行星齿轮机构的定义、可实现档位数与主要采用厂商的段落",
+      "pdfPageIndex": 122,
+      "printedPageLabel": "114",
+      "sectionId": "m05f",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e3",
+      "@type": "auto:Evidence",
+      "assetId": "m05f-122-b04",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05f-122-b04\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e3\",\"locator\":\"MD page:122（文字层；reader 无图像输入）\",\"observation_summary\":\"支持FN4A-EL的前身FB4A-EL、电控四速定位及两车型结构相同仅速比与控制系统不同的介绍\",\"pdf_page_index\":122,\"printed_page_label\":\"114\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"m05f\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:122（文字层；reader 无图像输入）",
+      "observationSummary": "支持FN4A-EL的前身FB4A-EL、电控四速定位及两车型结构相同仅速比与控制系统不同的介绍",
+      "pdfPageIndex": 122,
+      "printedPageLabel": "114",
+      "sectionId": "m05f",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e4",
+      "@type": "auto:Evidence",
+      "assetId": "m05f-122-b05",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05f-122-b05\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e4\",\"locator\":\"MD page:122（文字层；reader 无图像输入）\",\"observation_summary\":\"支持FN4A-EL由两行星排与6个换档执行元件组成、输出端为前架后圈一体件的结构描述\",\"pdf_page_index\":122,\"printed_page_label\":\"114\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"m05f\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:122（文字层；reader 无图像输入）",
+      "observationSummary": "支持FN4A-EL由两行星排与6个换档执行元件组成、输出端为前架后圈一体件的结构描述",
+      "pdfPageIndex": 122,
+      "printedPageLabel": "114",
+      "sectionId": "m05f",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e5",
+      "@type": "auto:Evidence",
+      "assetId": "m05f-122-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05f-122-1\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p122:e5\",\"locator\":\"MD page:122 表5-5（文字层；reader 无图像输入），表格经PDF词坐标重建\",\"observation_summary\":\"支持表5-5中变速器型号与1/2/3/4档及倒档齿轮传动比各行数值\",\"pdf_page_index\":122,\"printed_page_label\":\"114\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"m05f\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_TABLE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:122 表5-5（文字层；reader 无图像输入），表格经PDF词坐标重建",
+      "observationSummary": "支持表5-5中变速器型号与1/2/3/4档及倒档齿轮传动比各行数值",
+      "pdfPageIndex": 122,
+      "printedPageLabel": "114",
+      "sectionId": "m05f",
+      "sourceKind": "BOOK_TABLE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1",
+      "@type": "auto:Evidence",
+      "assetId": "m05f-123-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05f-123-1\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e1\",\"locator\":\"MD page:123 表5-5（续）（文字层；reader 无图像输入），表格经PDF词坐标重建\",\"observation_summary\":\"支持表5-5续表中末端传动比、油液型号容量、失速转矩比、各离合器制动器盘数、伺服器直径与全部齿数行\",\"pdf_page_index\":123,\"printed_page_label\":\"115\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"m05f\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_TABLE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:123 表5-5（续）（文字层；reader 无图像输入），表格经PDF词坐标重建",
+      "observationSummary": "支持表5-5续表中末端传动比、油液型号容量、失速转矩比、各离合器制动器盘数、伺服器直径与全部齿数行",
+      "pdfPageIndex": 123,
+      "printedPageLabel": "115",
+      "sectionId": "m05f",
+      "sourceKind": "BOOK_TABLE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e2",
+      "@type": "auto:Evidence",
+      "assetId": "m05f-123-b02",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05f-123-b02\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p123:e2\",\"locator\":\"MD page:123（文字层；reader 无图像输入）\",\"observation_summary\":\"支持离合器C1/C2/C3、制动器B1/B2、单向离合器F的名称、连接对象与参加工作档位的功用描述\",\"pdf_page_index\":123,\"printed_page_label\":\"115\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"m05f\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:123（文字层；reader 无图像输入）",
+      "observationSummary": "支持离合器C1/C2/C3、制动器B1/B2、单向离合器F的名称、连接对象与参加工作档位的功用描述",
+      "pdfPageIndex": 123,
+      "printedPageLabel": "115",
+      "sectionId": "m05f",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p124:e1",
+      "@type": "auto:Evidence",
+      "assetId": "m05f-124-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05f-124-1\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p124:e1\",\"locator\":\"MD page:124 图5-37（文字层；reader 无图像输入）\",\"observation_summary\":\"支持图5-37总体构造图及其图注所列14个标注部件的名称对应；图形本体未目检\",\"pdf_page_index\":124,\"printed_page_label\":\"116\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"m05f\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:124 图5-37（文字层；reader 无图像输入）",
+      "observationSummary": "支持图5-37总体构造图及其图注所列14个标注部件的名称对应；图形本体未目检",
+      "pdfPageIndex": 124,
+      "printedPageLabel": "116",
+      "sectionId": "m05f",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p124:e2",
+      "@type": "auto:Evidence",
+      "assetId": "m05f-124-b03",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05f-124-b03\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p124:e2\",\"locator\":\"MD page:124（文字层；reader 无图像输入）\",\"observation_summary\":\"支持Hold保持模式开关按下后D位锁3档、S位锁2档、L位锁1档的功能说明\",\"pdf_page_index\":124,\"printed_page_label\":\"116\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"m05f\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:124（文字层；reader 无图像输入）",
+      "observationSummary": "支持Hold保持模式开关按下后D位锁3档、S位锁2档、L位锁1档的功能说明",
+      "pdfPageIndex": 124,
+      "printedPageLabel": "116",
+      "sectionId": "m05f",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p124:e3",
+      "@type": "auto:Evidence",
+      "assetId": "m05f-124-b05",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05f-124-b05\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p124:e3\",\"locator\":\"MD page:124（文字层；reader 无图像输入）\",\"observation_summary\":\"支持传动原理总述：改进辛普森机构连接关系、3离合器2制动器1单向离合器及图5-40/表5-6的指引\",\"pdf_page_index\":124,\"printed_page_label\":\"116\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"m05f\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:124（文字层；reader 无图像输入）",
+      "observationSummary": "支持传动原理总述：改进辛普森机构连接关系、3离合器2制动器1单向离合器及图5-40/表5-6的指引",
+      "pdfPageIndex": 124,
+      "printedPageLabel": "116",
+      "sectionId": "m05f",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p125:e1",
+      "@type": "auto:Evidence",
+      "assetId": "m05f-125-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05f-125-1\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p125:e1\",\"locator\":\"MD page:125 图5-38（文字层；reader 无图像输入）\",\"observation_summary\":\"支持图5-38变速杆功能图及其图注中P/R/N/D/S/L各位置含义；图形本体未目检\",\"pdf_page_index\":125,\"printed_page_label\":\"117\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"m05f\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:125 图5-38（文字层；reader 无图像输入）",
+      "observationSummary": "支持图5-38变速杆功能图及其图注中P/R/N/D/S/L各位置含义；图形本体未目检",
+      "pdfPageIndex": 125,
+      "printedPageLabel": "117",
+      "sectionId": "m05f",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p125:e2",
+      "@type": "auto:Evidence",
+      "assetId": "m05f-125-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05f-125-1\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p125:e2\",\"locator\":\"MD page:125 图5-39（文字层；reader 无图像输入）\",\"observation_summary\":\"支持图5-39变速杆动作图的存在与图题；图形本体未目检\",\"pdf_page_index\":125,\"printed_page_label\":\"117\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"m05f\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:125 图5-39（文字层；reader 无图像输入）",
+      "observationSummary": "支持图5-39变速杆动作图的存在与图题；图形本体未目检",
+      "pdfPageIndex": 125,
+      "printedPageLabel": "117",
+      "sectionId": "m05f",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p125:e3",
+      "@type": "auto:Evidence",
+      "assetId": "m05f-125-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05f-125-1\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p125:e3\",\"locator\":\"MD page:125 图5-40（文字层；reader 无图像输入）\",\"observation_summary\":\"支持图5-40动力传递路线图的存在与图题；图形本体未目检\",\"pdf_page_index\":125,\"printed_page_label\":\"117\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"m05f\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:125 图5-40（文字层；reader 无图像输入）",
+      "observationSummary": "支持图5-40动力传递路线图的存在与图题；图形本体未目检",
+      "pdfPageIndex": 125,
+      "printedPageLabel": "117",
+      "sectionId": "m05f",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1",
+      "@type": "auto:Evidence",
+      "assetId": "m05f-126-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05f-126-1\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e1\",\"locator\":\"MD page:126 表5-6（文字层；reader 无图像输入），表格经PDF词坐标重建\",\"observation_summary\":\"支持表5-6各行（P/R/N、D1-D4及TCC、S1-S3、L1-L2）的传动比、电磁阀A-E状态、执行元件工作标记及三条表注\",\"pdf_page_index\":126,\"printed_page_label\":\"118\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"m05f\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_TABLE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:126 表5-6（文字层；reader 无图像输入），表格经PDF词坐标重建",
+      "observationSummary": "支持表5-6各行（P/R/N、D1-D4及TCC、S1-S3、L1-L2）的传动比、电磁阀A-E状态、执行元件工作标记及三条表注",
+      "pdfPageIndex": 126,
+      "printedPageLabel": "118",
+      "sectionId": "m05f",
+      "sourceKind": "BOOK_TABLE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e2",
+      "@type": "auto:Evidence",
+      "assetId": "m05f-126-b02",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05f-126-b02\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e2\",\"locator\":\"MD page:126（文字层；reader 无图像输入）\",\"observation_summary\":\"支持P/N位无执行元件工作、行星齿轮机构空转的说明\",\"pdf_page_index\":126,\"printed_page_label\":\"118\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"m05f\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:126（文字层；reader 无图像输入）",
+      "observationSummary": "支持P/N位无执行元件工作、行星齿轮机构空转的说明",
+      "pdfPageIndex": 126,
+      "printedPageLabel": "118",
+      "sectionId": "m05f",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e3",
+      "@type": "auto:Evidence",
+      "assetId": "m05f-126-b03",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05f-126-b03\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e3\",\"locator\":\"MD page:126（文字层；reader 无图像输入）\",\"observation_summary\":\"支持R位C1驱动后排太阳轮、B2固定前圈后架、前架后圈反向减速输出的传递路线描述\",\"pdf_page_index\":126,\"printed_page_label\":\"118\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"m05f\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:126（文字层；reader 无图像输入）",
+      "observationSummary": "支持R位C1驱动后排太阳轮、B2固定前圈后架、前架后圈反向减速输出的传递路线描述",
+      "pdfPageIndex": 126,
+      "printedPageLabel": "118",
+      "sectionId": "m05f",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e4",
+      "@type": "auto:Evidence",
+      "assetId": "m05f-126-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05f-126-2\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p126:e4\",\"locator\":\"MD page:126 图5-41（文字层；reader 无图像输入）\",\"observation_summary\":\"支持图5-41 R位动力传递路线图的存在与图题；图形本体未目检\",\"pdf_page_index\":126,\"printed_page_label\":\"118\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"m05f\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:126 图5-41（文字层；reader 无图像输入）",
+      "observationSummary": "支持图5-41 R位动力传递路线图的存在与图题；图形本体未目检",
+      "pdfPageIndex": 126,
+      "printedPageLabel": "118",
+      "sectionId": "m05f",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e1",
+      "@type": "auto:Evidence",
+      "assetId": "m05f-127-b01",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05f-127-b01\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e1\",\"locator\":\"MD page:127（文字层；reader 无图像输入）\",\"observation_summary\":\"支持D1/S1/L1（Non-Hold）档C3驱动前排太阳轮、单向离合器F单向固定前圈后架、同向减速输出的描述\",\"pdf_page_index\":127,\"printed_page_label\":\"119\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"m05f\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:127（文字层；reader 无图像输入）",
+      "observationSummary": "支持D1/S1/L1（Non-Hold）档C3驱动前排太阳轮、单向离合器F单向固定前圈后架、同向减速输出的描述",
+      "pdfPageIndex": 127,
+      "printedPageLabel": "119",
+      "sectionId": "m05f",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e2",
+      "@type": "auto:Evidence",
+      "assetId": "m05f-127-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05f-127-1\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e2\",\"locator\":\"MD page:127 图5-42（文字层；reader 无图像输入）\",\"observation_summary\":\"支持图5-42（D1/S1/L1 Non-Hold动力传递路线）的存在与图题；图形本体未目检\",\"pdf_page_index\":127,\"printed_page_label\":\"119\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"m05f\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:127 图5-42（文字层；reader 无图像输入）",
+      "observationSummary": "支持图5-42（D1/S1/L1 Non-Hold动力传递路线）的存在与图题；图形本体未目检",
+      "pdfPageIndex": 127,
+      "printedPageLabel": "119",
+      "sectionId": "m05f",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e3",
+      "@type": "auto:Evidence",
+      "assetId": "m05f-127-b03",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05f-127-b03\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e3\",\"locator\":\"MD page:127（文字层；reader 无图像输入）\",\"observation_summary\":\"支持L1（Hold）档C3驱动、B2双向固定前圈后架、同向减速输出且有发动机制动的描述\",\"pdf_page_index\":127,\"printed_page_label\":\"119\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"m05f\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:127（文字层；reader 无图像输入）",
+      "observationSummary": "支持L1（Hold）档C3驱动、B2双向固定前圈后架、同向减速输出且有发动机制动的描述",
+      "pdfPageIndex": 127,
+      "printedPageLabel": "119",
+      "sectionId": "m05f",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e4",
+      "@type": "auto:Evidence",
+      "assetId": "m05f-127-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05f-127-1\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e4\",\"locator\":\"MD page:127 图5-43（文字层；reader 无图像输入）\",\"observation_summary\":\"支持图5-43 L1（Hold）档动力传递路线图的存在与图题；图形本体未目检\",\"pdf_page_index\":127,\"printed_page_label\":\"119\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"m05f\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:127 图5-43（文字层；reader 无图像输入）",
+      "observationSummary": "支持图5-43 L1（Hold）档动力传递路线图的存在与图题；图形本体未目检",
+      "pdfPageIndex": 127,
+      "printedPageLabel": "119",
+      "sectionId": "m05f",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e5",
+      "@type": "auto:Evidence",
+      "assetId": "m05f-127-b05",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05f-127-b05\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e5\",\"locator\":\"MD page:127（文字层；reader 无图像输入）\",\"observation_summary\":\"支持2档C3驱动前排太阳轮、B1固定后排太阳轮、同向减速输出且有发动机制动的描述\",\"pdf_page_index\":127,\"printed_page_label\":\"119\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"m05f\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:127（文字层；reader 无图像输入）",
+      "observationSummary": "支持2档C3驱动前排太阳轮、B1固定后排太阳轮、同向减速输出且有发动机制动的描述",
+      "pdfPageIndex": 127,
+      "printedPageLabel": "119",
+      "sectionId": "m05f",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e6",
+      "@type": "auto:Evidence",
+      "assetId": "m05f-127-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05f-127-1\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e6\",\"locator\":\"MD page:127 图5-44（文字层；reader 无图像输入）\",\"observation_summary\":\"支持图5-44 2档动力传递路线图的存在与图题；图形本体未目检\",\"pdf_page_index\":127,\"printed_page_label\":\"119\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"m05f\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:127 图5-44（文字层；reader 无图像输入）",
+      "observationSummary": "支持图5-44 2档动力传递路线图的存在与图题；图形本体未目检",
+      "pdfPageIndex": 127,
+      "printedPageLabel": "119",
+      "sectionId": "m05f",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e7",
+      "@type": "auto:Evidence",
+      "assetId": "m05f-127-b07",
+      "bookRef": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv",
+      "canonicalJson": "{\"asset_id\":\"m05f-127-b07\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p127:e7\",\"locator\":\"MD page:127（文字层；reader 无图像输入）\",\"observation_summary\":\"支持3档时C3工作驱动前排太阳轮顺时针转动的开头部分；3档后续描述跨页超出本章范围\",\"pdf_page_index\":127,\"printed_page_label\":\"119\",\"reader_model\":\"kimi-for-coding\",\"section_id\":\"m05f\",\"source_book_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:127（文字层；reader 无图像输入）",
+      "observationSummary": "支持3档时C3工作驱动前排太阳轮顺时针转动的开头部分；3档后续描述跨页超出本章范围",
+      "pdfPageIndex": 127,
+      "printedPageLabel": "119",
+      "sectionId": "m05f",
+      "sourceKind": "BOOK_BODY_DIRECT"
     },
     {
       "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p54:e1",
@@ -33631,6 +36391,166 @@
       "predicate": "depicts",
       "status": null,
       "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1034"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0292",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0009\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1112\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0292\",\"predicate\":\"is_output_of\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0009",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1112",
+      "predicate": "is_output_of",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1102"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0293",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0035\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1103\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0293\",\"predicate\":\"connects\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1111\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0035",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1103",
+      "predicate": "connects",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1111"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0294",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0036\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1104\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0294\",\"predicate\":\"connects\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1114\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0036",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1104",
+      "predicate": "connects",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1114"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0295",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0037\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1105\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0295\",\"predicate\":\"connects\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1113\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0037",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1105",
+      "predicate": "connects",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1113"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0296",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0038\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1106\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0296\",\"predicate\":\"brakes\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1111\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0038",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1106",
+      "predicate": "brakes",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1111"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0297",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0039\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1107\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0297\",\"predicate\":\"fixes\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1114\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0039",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1107",
+      "predicate": "fixes",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1114"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0298",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0040\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1108\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0298\",\"predicate\":\"one_way_fixes\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1114\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0040",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1108",
+      "predicate": "one_way_fixes",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1114"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0299",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0063\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1103\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0299\",\"predicate\":\"drives\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1111\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0063",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1103",
+      "predicate": "drives",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1111"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0300",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0064\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1107\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0300\",\"predicate\":\"fixes\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1114\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0064",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1107",
+      "predicate": "fixes",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1114"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0301",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0067\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1105\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0301\",\"predicate\":\"drives\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1113\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0067",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1105",
+      "predicate": "drives",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1113"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0302",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0068\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1108\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0302\",\"predicate\":\"one_way_fixes\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1114\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0068",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1108",
+      "predicate": "one_way_fixes",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1114"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0303",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0071\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1105\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0303\",\"predicate\":\"drives\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1113\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0071",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1105",
+      "predicate": "drives",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1113"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0304",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0072\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1107\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0304\",\"predicate\":\"fixes\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1114\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0072",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1107",
+      "predicate": "fixes",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1114"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0305",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0075\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1105\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0305\",\"predicate\":\"drives\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1113\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0075",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1105",
+      "predicate": "drives",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1113"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0306",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0076\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1106\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0306\",\"predicate\":\"fixes\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1111\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0076",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1106",
+      "predicate": "fixes",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1111"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0307",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0079\",\"from_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1105\",\"id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:edg:0307\",\"predicate\":\"drives\",\"to_id\":\"book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1113\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:m05f:0079",
+      "from": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1105",
+      "predicate": "drives",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ent:k1113"
     }
   ]
 }

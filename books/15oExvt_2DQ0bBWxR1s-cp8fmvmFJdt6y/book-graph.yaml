@@ -1,7 +1,7 @@
 book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
 schema_version: 1.0.0
 ontology_version: automotive-books-kg-ontology-1.0
-graph_revision: 19
+graph_revision: 23
 source:
   drive_file_id: 15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
   title: 汽车简单维修百问百答（第2版）
@@ -2792,6 +2792,118 @@ entities:
   label: 感载比例阀 LSPV
   kind: Component
   applicability: 哈飞微型车
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2001
+  label: 第三篇问 21：长安之星燃油压力调节器真空开关阀的检查
+  kind: Question
+  applicability: 长安之星
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2002
+  label: 燃油压力调节器真空开关阀
+  kind: Component
+  applicability: 长安之星
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2003
+  label: 第三篇问 22：长安之星车速传感器故障的诊断排除
+  kind: Question
+  applicability: 长安之星
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2004
+  label: 故障码 16/P0500（VSS 电路）
+  kind: FaultCode
+  applicability: 长安之星
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2005
+  label: 车速传感器 VSS 检测
+  kind: Method
+  applicability: 长安之星
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2006
+  label: 第三篇问 23：长安之星 EGR 阀的检修
+  kind: Question
+  applicability: 长安之星
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2007
+  label: EGR 阀
+  kind: Component
+  applicability: 长安之星
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2008
+  label: 第三篇问 24：哈飞微型车曲轴位置传感器的就车检查
+  kind: Question
+  applicability: 哈飞微型车
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2009
+  label: 曲轴位置（CKP）传感器
+  kind: Component
+  applicability: 哈飞微型车
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2010
+  label: 第三篇问 25：哈飞微型车节气门位置传感器的检修
+  kind: Question
+  applicability: 哈飞微型车
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2011
+  label: 节气门位置（TP）传感器
+  kind: Component
+  applicability: 哈飞微型车
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2101
+  label: 哈飞微型车 TP 传感器电阻值（表3-1）
+  kind: Component
+  applicability: 哈飞微型车
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2102
+  label: 第四篇 维修案例篇问 1：长安铃木奥拓不能挂倒档
+  kind: Question
+  applicability: 长安铃木奥拓
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2103
+  label: 第四篇问 2：捷达差速器异响的故障原因
+  kind: Question
+  applicability: 捷达
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2104
+  label: 第四篇问 3：捷达变速杆抖动的故障原因
+  kind: Question
+  applicability: 捷达（速腾）
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2201
+  label: 第四篇问 4：长安铃木 ABS 指示灯点亮故障
+  kind: Question
+  applicability: 长安铃木
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2202
+  label: 第四篇问 5：东风 EQ2102 越野车排气制动系统故障
+  kind: Question
+  applicability: 东风 EQ2102
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2203
+  label: 第四篇问 6：一汽佳宝不着车故障
+  kind: Question
+  applicability: 一汽佳宝 6161A3
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2204
+  label: 一汽佳宝发动机 ECU（北京阳光泰克系统，型号 FAW-JL36010FT6LDJ035 JQ41R209VA20282，73 脚）
+  kind: Component
+  applicability: 一汽佳宝 6161A3
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2205
+  label: 第四篇问 7：长安重型汽车转向灯不闪小灯闪故障
+  kind: Question
+  applicability: 长安重型汽车 远威 SXQ3310G
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2301
+  label: 第四篇问 7：长安重型汽车转向灯不闪小灯闪（续）
+  kind: Question
+  applicability: 长安重型 远威 SXQ3310G
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2302
+  label: 第四篇问 8：捷达转向系统异响故障的诊断与排除
+  kind: Question
+  applicability: 捷达
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2303
+  label: 转向沉重（自锁式调整螺钉）
+  kind: Fault
+  applicability: 捷达
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2304
+  label: 不平路面「咯啦」声
+  kind: Fault
+  applicability: 捷达
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2305
+  label: 转向盘自由间隙大且行驶异响
+  kind: Fault
+  applicability: 捷达
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2306
+  label: 动力转向过度间隙的调整
+  kind: Method
+  applicability: 捷达
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2307
+  label: 第四篇问 9：2008 款捷达喇叭不响故障
+  kind: Question
+  applicability: 2008 款捷达 CIF
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2308
+  label: 喇叭继电器 J53
+  kind: Component
+  applicability: 2008 款捷达 CIF
 claims:
 - id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c01q0509:0001
   subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k01
@@ -21497,6 +21609,1067 @@ claims:
   - '适用对象: 哈飞微型车'
   counterexamples: ''
   unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q21up:0001
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2001
+  predicate: has_step
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2002
+  value: 37～44Ω
+  statement: 1) 点火开关置于关闭位置，从真空开关阀上断开插接件；2) 按图 3-18 检查真空开关阀两插孔间的电阻，应在 37～44Ω——达到规定值继续后续检查，否则更换真空开关阀。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p128:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安之星'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q21up:0002
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2002
+  predicate: has_step
+  object_id: null
+  value: 3)-4) 断开进气歧管和燃油压力调节器上的真空软管后，按图 3-19a 向软管 1 吹气——空气应从软管 2 出来，而不是从过滤器出来。
+  statement: 3)-4) 断开进气歧管和燃油压力调节器上的真空软管后，按图 3-19a 向软管 1 吹气——空气应从软管 2 出来，而不是从过滤器出来。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p128:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安之星'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q21up:0003
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2002
+  predicate: has_step
+  object_id: null
+  value: 通电 12V 反向导通
+  statement: 5) 按图 3-19b 把 12V 蓄电池接到真空开关阀插孔上，再向软管 1 吹气——此时空气应从过滤器出来，而不是从软管 2 出来；检查结果不是上述情况则更换真空开关阀；6) 接回真空软管并把插接器插牢。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p128:e1
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p129:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安之星'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q21up:0004
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2001
+  predicate: shown_in_figure
+  object_id: null
+  value: 图 3-18 检查真空开关阀两插孔间电阻；图 3-19 检查燃油压力调节器真空开关阀的导通性（a 不通电 b 通电时）（图面均未目检）。
+  statement: 图 3-18 检查真空开关阀两插孔间电阻；图 3-19 检查燃油压力调节器真空开关阀的导通性（a 不通电 b 通电时）（图面均未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p128:e2
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p129:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安之星'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q21up:0005
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2003
+  predicate: has_answer
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2004
+  value: null
+  statement: 问 22：长安之星故障码 16/P0500 为车速传感器电路故障——即使燃油已切断 4s 多也无车速传感器信号；VSS 电路见图 3-20（图注：1 VSS 信号转子、2 VSS、3 VSS 插接器、4 来自主继电器的电源、5 车速表/车速报警蜂鸣器/P-S 控制模块、6 ECM 插接器 A、7 ECM）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p129:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安之星'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q21up:0006
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2004
+  predicate: has_step
+  object_id: null
+  value: （1）观察车速表是否显示车速：1) 检查 Y 线断路或 ECM 端子 A16 接触不良；2) Y 线通路且 A16 接触良好时，则存在间歇性故障或 ECM 有故障。
+  statement: （1）观察车速表是否显示车速：1) 检查 Y 线断路或 ECM 端子 A16 接触不良；2) Y 线通路且 A16 接触良好时，则存在间歇性故障或 ECM 有故障。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p130:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安之星'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q21up:0007
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2003
+  predicate: has_part
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2005
+  value: null
+  statement: （2）车速传感器 VSS 检测。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p130:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安之星'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q21up:0008
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2005
+  predicate: has_step
+  object_id: null
+  value: a-b 10～14V；c-搭铁 >4V
+  statement: 1)-4)：断开点火开关拆下 VSS 插接器；接通点火开关（发动机不运转）；测插接器端子 a 与 b 之间的电压，应在 10～14V；测端子 c 与搭铁之间的电压，应高于 4V；5) 拆下 VSS 目测信号转子是否损坏。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p130:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安之星'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q21up:0009
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2005
+  predicate: has_step
+  object_id: null
+  value: 后续排查条目：①VSS 插接器端子接触不良；②接触良好则更换 ECM 并重新检查；③车速表有故障；④车速报警器有故障；⑤关闭点火开关后断开组合仪表插接器、车速报警器电子插接件（选装）、P/S 控制模块插接件（选装）——P/S 电控单元有故障。
+  statement: 后续排查条目：①VSS 插接器端子接触不良；②接触良好则更换 ECM 并重新检查；③车速表有故障；④车速报警器有故障；⑤关闭点火开关后断开组合仪表插接器、车速报警器电子插接件（选装）、P/S 控制模块插接件（选装）——P/S 电控单元有故障。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p130:e1
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p130:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安之星'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q21up:0010
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2003
+  predicate: has_note
+  object_id: null
+  value: 4000r/min 滑行 7～10s 至 2000r/min，重复 ≥3 次
+  statement: 清码与验证：完成检查修理后清除故障码，起动发动机至正常工作温度后路试——手动变速器用 3 档、自动变速器用 2 档，把转速提到 4000r/min 后松开加速踏板，带档滑行 7～10s 直到转速降到 2000r/min；重复 3 次或更多次，停车复查故障码确认排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p130:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安之星'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q21up:0011
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2003
+  predicate: shown_in_figure
+  object_id: null
+  value: 图 3-20 为 VSS 电路图（图面未目检）。
+  statement: 图 3-20 为 VSS 电路图（图面未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p129:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安之星'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q21up:0012
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2006
+  predicate: has_step
+  object_id: null
+  value: 1500～3000r/min
+  statement: （1）诊断仪检测 EGR 系统：1) 点火开关关闭，把诊断仪接到诊断座；2) 起动发动机至正常工作温度；3) 转速保持 1500～3000r/min，用 MISC. TEST 模式打开 EGR 阀——随开度增大怠速应下降，否则进入 EGR 系统检查。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p131:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安之星'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q21up:0013
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2006
+  predicate: has_part
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2007
+  value: A-B/C-B/F-E/D-E 均 20～24Ω；B/D-阀体 ∞
+  statement: （2）EGR 阀就车检查：1) 断开蓄电池负极线；2) 断开 EGR 阀插接件；3) 按图 3-21 检查插头 A-B、C-B、F-E、D-E 之间的电阻，均应为 20～24Ω；4) 检查插头 B、D 与阀体之间的电阻，应为无穷大——有故障则更换 EGR 阀总成。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p131:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安之星'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q21up:0014
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2007
+  predicate: has_step
+  object_id: null
+  value: （3）EGR 阀的检查：1) 从气体通道拆下石墨棒（勿用边缘尖锐的工具，小心不要损坏或弯曲阀、阀座及阀杆）；2) 按图 3-22 检查阀、阀座和阀杆有无断裂、裂纹、弯曲或其他损坏；3) 检查 EGR 通道是否堵塞或漏气——有故障则修理或更换。
+  statement: （3）EGR 阀的检查：1) 从气体通道拆下石墨棒（勿用边缘尖锐的工具，小心不要损坏或弯曲阀、阀座及阀杆）；2) 按图 3-22 检查阀、阀座和阀杆有无断裂、裂纹、弯曲或其他损坏；3) 检查 EGR 通道是否堵塞或漏气——有故障则修理或更换。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p131:e2
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p131:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安之星'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q21up:0015
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2006
+  predicate: shown_in_figure
+  object_id: null
+  value: 图 3-21 EGR 插头；图 3-22 EGR 阀（图面均未目检）。
+  statement: 图 3-21 EGR 插头；图 3-22 EGR 阀（图面均未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p132:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安之星'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q21up:0016
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2008
+  predicate: has_step
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2009
+  value: 端子间 360～460Ω；端子-地 ≥1MΩ
+  statement: （1）就车检查：1) 断开蓄电池负极线；2) 从 CKP 传感器上断开插接件；3) 按图 3-23 测量每个端子间的电阻，应为 360～460Ω；4) 测每个端子与接地间的电阻，应为 1MΩ 或更大；5) 电阻不在规定值内则更换 CKP 传感器。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p132:e2
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p133:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 哈飞微型车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q21up:0017
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2009
+  predicate: has_step
+  object_id: null
+  value: （2）信号转子的检查：1) 拆下正时带罩；2) 按图 3-24 检查 CKP 传感器信号转子是否损坏。
+  statement: （2）信号转子的检查：1) 拆下正时带罩；2) 按图 3-24 检查 CKP 传感器信号转子是否损坏。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p133:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 哈飞微型车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q21up:0018
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2008
+  predicate: shown_in_figure
+  object_id: null
+  value: 图 3-23 就车检查 CKP 传感器电阻值；图 3-24 检查 CKP 传感器信号转子（图面均未目检）。
+  statement: 图 3-23 就车检查 CKP 传感器电阻值；图 3-24 检查 CKP 传感器信号转子（图面均未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p132:e3
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p133:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 哈飞微型车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q21up:0019
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2010
+  predicate: has_definition
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2011
+  value: null
+  statement: 节气门位置（TP）传感器安装在节气门体上（图 3-25）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p133:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 哈飞微型车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q21up:0020
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2011
+  predicate: has_step
+  object_id: null
+  value: 怠速与全开相差 1.5kΩ
+  statement: 1) 用万用表按表 3-1 列出的条件检查电阻——注意节气门在怠速位置与全开时电阻应相差 1.5kΩ；2) 若检查结果不符，就更换 TP 传感器。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p133:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 哈飞微型车'
+  counterexamples: ''
+  unknowns: 表3-1 所列的具体条件与数值在后续页，本页未抽取
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q01up:0001
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2101
+  predicate: has_reference
+  object_id: null
+  value: 怠速 0.17～11.4；A—B 2.5～2.6；全开 1.72～15.50（kΩ）
+  statement: 表 3-1 TP 传感器电阻值（MD 文字层行序有打散，按可辨识配对登记）：节气门在怠速位置 0.17～11.4kΩ；A—B 端子间 2.5～2.6kΩ；节气门全开状态 1.72～15.50kΩ。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p134:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 哈飞微型车'
+  counterexamples: ''
+  unknowns: MD 层表格单元格打散且出现孤行「A—C」无对应数值，A—C 行的电阻值未登记（不臆造），待图像复核
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q01up:0002
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2101
+  predicate: shown_in_figure
+  object_id: null
+  value: 图 3-25 检查节气门位置传感器电阻（图面未目检）。
+  statement: 图 3-25 检查节气门位置传感器电阻（图面未目检）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p134:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 哈飞微型车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q01up:0003
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2102
+  predicate: has_symptom
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2102
+  value: 新车 10km
+  statement: 故障现象：一辆长安奥拓手动变速器新车仅行驶 10km，无法挂入倒档，但其他档位能正常挂档、摘档，挂入后行驶正常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p135:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安铃木奥拓'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q01up:0004
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2102
+  predicate: has_step
+  object_id: null
+  value: 诊断：先复核故障确属存在；检查换档操纵杆总成及相关部件，未见异常；拆变速器解体，逐件查看倒档齿轮总成、倒档换档杆分总成、5 档和倒档的换档选档轴总成及相啮合齿轮，也都没有问题；重新组装后用手直接操作换档选档轴——1～5 档顺畅、倒档却推不动；再拆选档轴总成查 5 档/倒档换档轴与拨叉位置，仍正常；继续试验发现用一字旋具推动拨叉即可顺利挂入倒档，于是把故障点锁定在换档选档轴总成——其凸轮导向弹簧挂钩挂到
+    5 档/倒档凸轮上的位置不对（图 4-1），倒档因此挂不进去。
+  statement: 诊断：先复核故障确属存在；检查换档操纵杆总成及相关部件，未见异常；拆变速器解体，逐件查看倒档齿轮总成、倒档换档杆分总成、5 档和倒档的换档选档轴总成及相啮合齿轮，也都没有问题；重新组装后用手直接操作换档选档轴——1～5 档顺畅、倒档却推不动；再拆选档轴总成查 5 档/倒档换档轴与拨叉位置，仍正常；继续试验发现用一字旋具推动拨叉即可顺利挂入倒档，于是把故障点锁定在换档选档轴总成——其凸轮导向弹簧挂钩挂到
+    5 档/倒档凸轮上的位置不对（图 4-1），倒档因此挂不进去。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p135:e1
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p135:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安铃木奥拓'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q01up:0005
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2102
+  predicate: has_fix
+  object_id: null
+  value: 排除：把凸轮导向弹簧挂钩挂到正确位置后装回变速器试车，各档挂摘顺畅，故障排除。
+  statement: 排除：把凸轮导向弹簧挂钩挂到正确位置后装回变速器试车，各档挂摘顺畅，故障排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p135:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安铃木奥拓'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q01up:0006
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2102
+  predicate: has_note
+  object_id: null
+  value: 故障分析：正常时选档杆向 5 档及倒档方向移动（换档选档轴上移），5 档/倒档凸轮受倒档互锁导向螺栓限制；选档轴继续上移、凸轮导向弹簧被压缩，直至选换档拨块正对 5 档/倒档拨叉缺口，此时选档轴可顺时针（从上看）或逆时针转动，即能进 5 档或倒档。故障车的选档轴只能顺时针不能逆时针（图 4-2）：挂钩位置不正确时，选档轴上移过程中倒档互锁导向螺栓前端始终正对 5 档/倒档凸轮侧面——只能顺时针旋转，表现为只能进
+    5 档进不了倒档。
+  statement: 故障分析：正常时选档杆向 5 档及倒档方向移动（换档选档轴上移），5 档/倒档凸轮受倒档互锁导向螺栓限制；选档轴继续上移、凸轮导向弹簧被压缩，直至选换档拨块正对 5 档/倒档拨叉缺口，此时选档轴可顺时针（从上看）或逆时针转动，即能进 5 档或倒档。故障车的选档轴只能顺时针不能逆时针（图 4-2）：挂钩位置不正确时，选档轴上移过程中倒档互锁导向螺栓前端始终正对 5 档/倒档凸轮侧面——只能顺时针旋转，表现为只能进
+    5 档进不了倒档。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p136:e1
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p136:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安铃木奥拓'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q01up:0007
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2102
+  predicate: shown_in_figure
+  object_id: null
+  value: 图 4-1 为故障车的换档选档轴总成；图 4-2 显示故障车的换档选档轴只可顺时针、不可逆时针转动（图面均未目检）。
+  statement: 图 4-1 为故障车的换档选档轴总成；图 4-2 显示故障车的换档选档轴只可顺时针、不可逆时针转动（图面均未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p136:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安铃木奥拓'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q01up:0008
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2103
+  predicate: has_symptom
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2103
+  value: null
+  statement: 故障现象：低速大角度转向时底盘发出「咕咕」异响。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p137:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 捷达'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q01up:0009
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2103
+  predicate: has_step
+  object_id: null
+  value: 20km/h 转弯
+  statement: 诊断过程：1) 复核车辆以 20km/h 转弯时前部确有异响；2) 举升后对任一侧驱动轮制动，异响仍存在——排除车轮轴承与制动系统；3) 换上新驱动半轴，异响依旧——排除半轴；既然只在转弯时响，判断为差速器响；4) 分解变速器，测差速器行星齿轮的齿隙和啮合印痕，见啮合印痕落在齿根部位——判定差速器啮合不正常而产生异响。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p137:e3
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p137:e4
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 捷达'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q01up:0010
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2103
+  predicate: root_cause
+  object_id: null
+  value: 原因：差速器球形衬套的不正常磨损，使行星轮啮合部位达到齿轮根部（正常应在齿轮中部啮合）；差速器行星齿轮只在转弯时才转动，所以异响只在转弯出现——低速转弯时整车噪声小、异响明显（故障部位见图 4-3）。
+  statement: 原因：差速器球形衬套的不正常磨损，使行星轮啮合部位达到齿轮根部（正常应在齿轮中部啮合）；差速器行星齿轮只在转弯时才转动，所以异响只在转弯出现——低速转弯时整车噪声小、异响明显（故障部位见图 4-3）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p137:e4
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p138:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 捷达'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q01up:0011
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2103
+  predicate: has_fix
+  object_id: null
+  value: 齿隙 0.4mm（新）对 0.6mm（故障）；行驶 500km 观察
+  statement: 处理：按最新信息通报可先更换手动变速器油，行驶 500km 后再看是否减轻；仍存在则只能更换球形衬套，再检查啮合印痕和齿隙。实测参考数据：新装差速器行星轮齿隙约 0.4mm，异响差速器约 0.6mm（书中注明仅供参考），故障差速器啮合印痕位于齿轮根部（图 4-4）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p138:e1
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p138:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 捷达'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q01up:0012
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2103
+  predicate: has_note
+  object_id: null
+  value: 转向盘转角 >180°
+  statement: 案例点评：判断差速器异响时要求能做大角度（转向盘转角大于 180°）转弯并伴随不同加减速——异响能随车速改变的，一般是差速器故障的概率高。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p139:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 捷达'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q01up:0013
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2104
+  predicate: has_symptom
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2104
+  value: 80～90km/h，5 档
+  statement: 故障现象：手动变速器速腾在车速约 80～90km/h 时 5 档变速杆抖动。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p139:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 捷达（速腾）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q01up:0014
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2104
+  predicate: has_step
+  object_id: null
+  value: 诊断过程按图 4-5 的诊断流程进行——据此检测到故障由变速器内部抖动造成；检查内部结构发现 5 档齿轮和同步器间隙过大。
+  statement: 诊断过程按图 4-5 的诊断流程进行——据此检测到故障由变速器内部抖动造成；检查内部结构发现 5 档齿轮和同步器间隙过大。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p139:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 捷达（速腾）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q01up:0015
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2104
+  predicate: has_note
+  object_id: null
+  value: 案例点评：分析某一故障时，有无成型的诊断分析思路很关键——有了思路就确定了方向，能更快更准地解决故障。
+  statement: 案例点评：分析某一故障时，有无成型的诊断分析思路很关键——有了思路就确定了方向，能更快更准地解决故障。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p139:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 捷达（速腾）'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0001
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2201
+  predicate: has_symptom
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2201
+  value: null
+  statement: 故障现象：更换前轮轴承后 ABS 指示灯点亮。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p140:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安铃木'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0002
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2201
+  predicate: root_cause
+  object_id: null
+  value: 原因：前轮轴承的正反面安装错误。转速传感器的信号齿环装在前轮轴承上，装反后诊断仪读出「左或右前轮转速传感器电路或传感器齿环故障」的故障码；路试读数据流，左或右前轮转速传感器数值没有变化。此类故障多在更换前轮轴承后出现。
+  statement: 原因：前轮轴承的正反面安装错误。转速传感器的信号齿环装在前轮轴承上，装反后诊断仪读出「左或右前轮转速传感器电路或传感器齿环故障」的故障码；路试读数据流，左或右前轮转速传感器数值没有变化。此类故障多在更换前轮轴承后出现。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p140:e1
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p141:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安铃木'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0003
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2201
+  predicate: has_fix
+  object_id: null
+  value: 对策：按正确方向安装前轮轴承即可排除故障；安装前应先确认安装方向（图 4-6：a 此面朝向传感器、b 此面背离传感器）。
+  statement: 对策：按正确方向安装前轮轴承即可排除故障；安装前应先确认安装方向（图 4-6：a 此面朝向传感器、b 此面背离传感器）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p141:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安铃木'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0004
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2201
+  predicate: shown_in_figure
+  object_id: null
+  value: 图 4-6 前轮轴承（a 此面朝向传感器 b 此面背离传感器）（图面未目检）。
+  statement: 图 4-6 前轮轴承（a 此面朝向传感器 b 此面背离传感器）（图面未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p141:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安铃木'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0005
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2202
+  predicate: has_symptom
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2202
+  value: null
+  statement: 故障现象：把排气制动开关接通后，在不踩离合器踏板和加速踏板的前提下，排气制动系统并不工作。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p141:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 东风 EQ2102'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0006
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2202
+  predicate: root_cause
+  object_id: null
+  value: 七个可能原因：①组合开关线束插头接触不良；②排气制动开关内部线接头脱焊；③离合器开关损坏；④发动机高压油泵上的油门开关损坏或接触不良；⑤排气制动电磁阀损坏或气压不够；⑥驾驶室前围线束插头接触不良；⑦熔丝熔断。
+  statement: 七个可能原因：①组合开关线束插头接触不良；②排气制动开关内部线接头脱焊；③离合器开关损坏；④发动机高压油泵上的油门开关损坏或接触不良；⑤排气制动电磁阀损坏或气压不够；⑥驾驶室前围线束插头接触不良；⑦熔丝熔断。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p141:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 东风 EQ2102'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0007
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2202
+  predicate: has_step
+  object_id: null
+  value: 排除六步：①查组合开关线束插头有无接触不良或线头脱落；②用试灯测排气制动开关线束插头——无电说明该插头脱焊；③用试灯测排气制动电磁阀接头——无电说明离合器开关损坏或驾驶室前围线束接触不良；④电磁阀有电再用试灯查油门开关（图 4-7）——无电说明排气制动电磁阀损坏；⑤油门开关有电则检查其压缩行程是否太大，必要时调整；⑥打开排气制动开关，听到电磁阀开合声而排气制动仍不工作，说明气压不够或气管路有故障。
+  statement: 排除六步：①查组合开关线束插头有无接触不良或线头脱落；②用试灯测排气制动开关线束插头——无电说明该插头脱焊；③用试灯测排气制动电磁阀接头——无电说明离合器开关损坏或驾驶室前围线束接触不良；④电磁阀有电再用试灯查油门开关（图 4-7）——无电说明排气制动电磁阀损坏；⑤油门开关有电则检查其压缩行程是否太大，必要时调整；⑥打开排气制动开关，听到电磁阀开合声而排气制动仍不工作，说明气压不够或气管路有故障。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p141:e1
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p142:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 东风 EQ2102'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0008
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2202
+  predicate: shown_in_figure
+  object_id: null
+  value: 图 4-7 东风 EQ2102 越野车排气制动系统的电路（图面未目检）。
+  statement: 图 4-7 东风 EQ2102 越野车排气制动系统的电路（图面未目检）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p142:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 东风 EQ2102'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0009
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2203
+  predicate: has_symptom
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2203
+  value: 2010 年；3.5 万km
+  statement: 故障现象：一辆 2010 年生产的一汽佳宝 6161A3（行驶 3.5 万km），起动机运转有力、能听到正常的缸内压缩气体节奏声，但发动机着不了车。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p142:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 一汽佳宝 6161A3'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0010
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2203
+  predicate: has_finding
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2204
+  value: null
+  statement: 初步检测情况：高压火没有、喷油脉宽没有、解码器通信不上、发动机故障灯不亮；但测传感器有 5V 电压，可见发动机供电没问题。该车 ECU 的安装位置在驾驶座下面的发动机舱里，电控系统为北京阳光泰克系统（ECU 具体型号登记在本问的 ECU 实体标签上），其插头外形与德尔福 MT20U 相同，属于 73 脚发动机 ECU 插头（图 4-8）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p142:e2
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p143:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 一汽佳宝 6161A3'
+  counterexamples: ''
+  unknowns: ECU 型号串长逾 25 字，按版权红线改登在实体标签，claim 正文不复抄
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0011
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2203
+  predicate: has_step
+  object_id: null
+  value: 1 有电；17/18 常电；73 搭铁；12/28 曲轴位置；11↔诊断座7；32/52 点火
+  statement: ECU 供电与引脚测量：试灯测得 1 脚接通钥匙有电、17 与 18 脚为常电、73 脚为总搭铁线——供电引脚与德尔福 MT2U 型一样；万用表再找出：曲轴位置传感器为 12 脚和 28 脚，ECU 11 脚与诊断座 7 脚相通（该诊断座缺少一根与 ECU 连接的导线，德尔福系统有 2 根通信线），ECU 32 与 52 脚为点火线圈控制端——引脚功能与德尔福 MT20U 系统极为相似。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p143:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 一汽佳宝 6161A3'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0012
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2203
+  predicate: has_reference
+  object_id: null
+  value: 27 组引脚-功能对照（详见 statement）
+  statement: 表 4-1 德尔福发动机 ECU 引脚功能表（MD 双列交错，按配对归位）：1 接通钥匙 12V；3 车速传感器；6 氧传感器信号负极；8 空调开关；9 空调压力开关；11 诊断座 7 号脚；12 曲轴位置传感器正极；17/18 常电；20 传感器 5V；21 传感器搭铁；24 节气门位置传感器；27 空气温度信号；28 曲轴位置传感器负极；30 诊断座 1 号脚；31 故障指示灯；32、52
+    点火线圈 1、4；2、3；33、34、53、54 怠速电动机；42 进气压力传感器；43 冷却液温度传感器；46 空调泵继电器；47 油泵继电器；50、67 风扇继电器；58 主继电器；61 前氧传感器加热；62 前氧传感器信号；63 活性炭罐；73 负极。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p144:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0013
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2203
+  predicate: has_step
+  object_id: null
+  value: 波形验证：接通点火开关拧到起动档起动发动机的同时，用示波器测曲轴位置传感器，得到图 4-9 所示波形——工作正常。至此确认 ECU 供电、搭铁及与诊断座的接线都正常，系统线路正常；ECU 收到曲轴位置传感器信号后应输出点火及喷油信号，但因不能与解码器通信、又不输出点火喷油信号，判定发动机 ECU 损坏。换新 ECU 后顺利着车，解码器显示系统正常，试车行驶正常，数据流见表 4-2。
+  statement: 波形验证：接通点火开关拧到起动档起动发动机的同时，用示波器测曲轴位置传感器，得到图 4-9 所示波形——工作正常。至此确认 ECU 供电、搭铁及与诊断座的接线都正常，系统线路正常；ECU 收到曲轴位置传感器信号后应输出点火及喷油信号，但因不能与解码器通信、又不输出点火喷油信号，判定发动机 ECU 损坏。换新 ECU 后顺利着车，解码器显示系统正常，试车行驶正常，数据流见表 4-2。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p144:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 一汽佳宝 6161A3'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0014
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2203
+  predicate: has_reference
+  object_id: null
+  value: 冷却液 78℃；进气 52.5℃；TP 0.39V；MAP 1.33～1.31V；进气量 4.8～5.0kg/h；喷油 2.8～3.2ms；转速 870～829r/min；前氧 0.07～0.7V；后氧 0.45～0.47V
+  statement: 表 4-2 换新 ECU 后测得的数据流：冷却液温度 1.41V、78℃；进气温度 2.4V、52.5℃；节气门位置 0.39V；进气压力传感器信号电压 1.33～1.31V；进气量 4.8～5.0kg/h；第 1 列喷油时间 2.8～3.2ms；车速 0；发动机转速 870～829r/min；前氧传感器 0.07～0.7V；后氧传感器 0.45～0.47V。
+  source_kind: BOOK_TABLE_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p145:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 一汽佳宝 6161A3'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0015
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2203
+  predicate: shown_in_figure
+  object_id: null
+  value: 图 4-8 发动机 ECU 外形及端子；图 4-9 曲轴位置传感器输出电压波形图（图面均未目检）。
+  statement: 图 4-8 发动机 ECU 外形及端子；图 4-9 曲轴位置传感器输出电压波形图（图面均未目检）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p143:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 一汽佳宝 6161A3'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0016
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2205
+  predicate: has_symptom
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2205
+  value: 2010 年 9 月；3000km
+  statement: 故障现象：一辆 2010 年 9 月由长安重型汽车有限公司生产的远威 SXQ3310G（已行驶 3000km），接通转向灯开关时左边转向灯不闪、左边小灯闪；接通小灯开关时左小灯点亮、左转向灯不亮（后续诊断在 pdf 146 起）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p145:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安重型 远威 SXQ3310G'
+  counterexamples: ''
+  unknowns: 本问诊断步骤在 pdf 145 末刚开始，续于 pdf 146
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0001
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2301
+  predicate: has_step
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2301
+  value: null
+  statement: 检修：查转向灯开关及车灯总开关，接线均正确、接触良好；更换闪光继电器故障依旧；小灯与转向灯灯泡都正常。检查左前小灯及转向灯灯泡时发现集中搭铁线松动且锈蚀——打磨紧固后故障排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p146:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安重型 远威 SXQ3310G'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0002
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2301
+  predicate: root_cause
+  object_id: null
+  value: 原因分析：故障由左前灯光的集中搭铁不良引起电流窜接。转向灯开关接通时的窜电路径（图 4-10）为：转向灯开关→左前转向灯→左前那个搭铁不良的连接点→左前小灯→左后小灯→左后小灯的良好搭铁连接点。这条回路里三个灯泡都有电流流过，但左前转向灯功率大、电阻小，两个小灯功率小、电阻大，电压大部分落在小功率的小灯泡上——于是左边小灯闪烁，左前转向灯虽也过流，分到的电压却不足以让它闪烁。
+  statement: 原因分析：故障由左前灯光的集中搭铁不良引起电流窜接。转向灯开关接通时的窜电路径（图 4-10）为：转向灯开关→左前转向灯→左前那个搭铁不良的连接点→左前小灯→左后小灯→左后小灯的良好搭铁连接点。这条回路里三个灯泡都有电流流过，但左前转向灯功率大、电阻小，两个小灯功率小、电阻大，电压大部分落在小功率的小灯泡上——于是左边小灯闪烁，左前转向灯虽也过流，分到的电压却不足以让它闪烁。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p146:e1
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p146:e2
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p147:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安重型 远威 SXQ3310G'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0003
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2301
+  predicate: has_note
+  object_id: null
+  value: 小灯开关接通时（图 4-11）：电流路径是小灯开关→左前小灯→左前搭铁不良的连接点→左前转向灯→左后转向灯→左后转向灯的良好搭铁连接点——左前小灯、左前转向灯、左后转向灯都有电流通过；同样因为左前小灯功率较小，它依旧点亮。
+  statement: 小灯开关接通时（图 4-11）：电流路径是小灯开关→左前小灯→左前搭铁不良的连接点→左前转向灯→左后转向灯→左后转向灯的良好搭铁连接点——左前小灯、左前转向灯、左后转向灯都有电流通过；同样因为左前小灯功率较小，它依旧点亮。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p147:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安重型 远威 SXQ3310G'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0004
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2301
+  predicate: shown_in_figure
+  object_id: null
+  value: 图 4-10 接通转向灯开关时的电路；图 4-11 接通小灯开关时的电路（图面均未目检）。
+  statement: 图 4-10 接通转向灯开关时的电路；图 4-11 接通小灯开关时的电路（图面均未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p146:e3
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p147:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安重型 远威 SXQ3310G'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0005
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2302
+  predicate: has_part
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2303
+  value: null
+  statement: 情形 1）转向沉重，要用力打转向盘才能转动（以捷达轿车转向系统为例）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p147:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 捷达'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0006
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2303
+  predicate: has_step
+  object_id: null
+  value: 一次拧动 ≤30°
+  statement: ①确认此车没有出过事故，前轮定位失准可能性不大；②试车感觉转向器间隙太小，按图 4-12 微调转向器上的自锁式调整螺钉后故障排除。该螺钉在转向器与转向柱连接处的后部，每次拧动角度不要超过 30°，随后路试——方向要能自动回正、没有明显间隙即可。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p147:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 捷达'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0007
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2302
+  predicate: has_part
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2304
+  value: null
+  statement: 情形 2）不平整路面行驶时前部有轻微「咯啦」声。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p148:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 捷达'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0008
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2304
+  predicate: has_step
+  object_id: null
+  value: 多见于十几万公里车辆
+  statement: ①此故障多发生于行驶十几万公里的车辆；调整转向器间隙后试车异响不大；②按图 4-13 把转向盘向左打到底、沿箭头方向扳动转向拉杆，发现有一定旷量并发出「咯嗒咯嗒」异响——两个原因：转向器齿条严重磨损、间隙太大；或转向机壳体内右端的塑料套磨损太旷。两种情况按技术要求都不可修复；③更换转向器后试车故障排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p148:e2
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p149:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 捷达'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0009
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2302
+  predicate: has_part
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2305
+  value: null
+  statement: 情形 3）转向盘自由间隙太大且行驶有异响。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p149:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 捷达'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0010
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2305
+  predicate: has_step
+  object_id: null
+  value: 球碗寿命约 6 万km
+  statement: ①原地打方向时转向器内无异响，颠簸路面行驶时有明显「咯啦咯啦」异响且转向盘轻微打手；②举升车辆用手左右扳动车轮，发现两方向拉杆的内球头松旷；③更换两转向拉杆后异响排除。注意：球碗使用寿命约 6 万km。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p149:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 捷达'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0011
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2302
+  predicate: has_part
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2306
+  value: null
+  statement: 情形 4）说明：动力转向调整时发动机要熄火。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p149:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 捷达'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0012
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2306
+  predicate: has_step
+  object_id: null
+  value: 中间位置约 30°
+  statement: ①用举升机举起车辆；②车轮摆正；③若有过度间隙，转动转向盘（从中间位置约 30°）时会有噪声（图 4-14）；④用工具小心调节护盖上螺栓，直至车内听不到噪声；⑤路试保证转向盘自动回位不发卡；⑥紧固锁止螺母并做好标记（图 4-15）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p149:e3
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p150:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 捷达'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0013
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2302
+  predicate: shown_in_figure
+  object_id: null
+  value: 图 4-12 机械转向器间隙的调整；图 4-13 横拉杆及内球头；图 4-14 转向机有过度间隙情况；图 4-15 紧固锁止螺母并做好标记（图面均未目检）。
+  statement: 图 4-12 机械转向器间隙的调整；图 4-13 横拉杆及内球头；图 4-14 转向机有过度间隙情况；图 4-15 紧固锁止螺母并做好标记（图面均未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p148:e1
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p148:e3
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 捷达'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0014
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2307
+  predicate: has_symptom
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2307
+  value: BJG 发动机；5000km
+  statement: 现象：一辆 2008 款一汽大众捷达 CIF（装 BJG 发动机，行驶 5000km）喇叭不响。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p150:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008 款捷达 CIF'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0015
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2307
+  predicate: has_step
+  object_id: null
+  value: 30 号脚 12V；87 号脚 0V
+  statement: 检修：按压转向盘喇叭按钮，未听到喇叭继电器明显吸合声，万用表测喇叭插头电压为 0——故障在喇叭控制线路。继电器 30、85、86、87 为零件引脚编号，括号内 2、4、6、8 是电路图端子编号。测 J53（标号 53）的 30 号脚电压为 12V，说明来自熔丝 F13 的供电正常；按压按钮时测 87 号脚电压为 0——问题可能是 J53 控制线路故障或触点常开。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p150:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008 款捷达 CIF'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0016
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2308
+  predicate: root_cause
+  object_id: null
+  value: 实测 465Ω 对正常约 77Ω
+  statement: 测得 J53 控制端子线圈电阻 465Ω（正常约 77Ω），把故障锁定在 J53 内部控制线圈。拆解验证：控制线圈确实断路，85 与 86 号脚之间的实测阻值即保护电阻值——保护电阻与线圈并联，作用是线圈突然断电时释放自感电势；线圈断路后总电阻升到保护电阻值，控制端工作电流小于继电器吸合所需的最小额定电流，执行端无法有效吸合，喇叭继电器不工作，最终导致喇叭不响。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p150:e2
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p151:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008 款捷达 CIF'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0017
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2307
+  predicate: has_fix
+  object_id: null
+  value: 零件号 141 951 253B
+  statement: 更换零件号为 141 951 253B 的喇叭继电器，故障排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p151:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008 款捷达 CIF'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0018
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2307
+  predicate: shown_in_figure
+  object_id: null
+  value: 图 4-16 电路图及继电器结构（图面未目检）。
+  statement: 图 4-16 电路图及继电器结构（图面未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p151:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2008 款捷达 CIF'
+  counterexamples: ''
+  unknowns: ''
 edges:
 - id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0001
   from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k01
@@ -24843,6 +26016,106 @@ edges:
   to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1910
   predicate: has_definition
   claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q18up:0018
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0671
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2001
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2002
+  predicate: has_step
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q21up:0001
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0672
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2003
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2004
+  predicate: has_answer
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q21up:0005
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0673
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2003
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2005
+  predicate: has_part
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q21up:0007
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0674
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2006
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2007
+  predicate: has_part
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q21up:0013
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0675
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2008
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2009
+  predicate: has_step
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q21up:0016
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0676
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2010
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2011
+  predicate: has_definition
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c03q21up:0019
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0677
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2102
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2102
+  predicate: has_symptom
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q01up:0003
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0678
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2103
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2103
+  predicate: has_symptom
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q01up:0008
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0679
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2104
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2104
+  predicate: has_symptom
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q01up:0013
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0680
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2201
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2201
+  predicate: has_symptom
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0001
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0681
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2202
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2202
+  predicate: has_symptom
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0005
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0682
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2203
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2203
+  predicate: has_symptom
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0009
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0683
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2203
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2204
+  predicate: has_finding
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0010
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0684
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2205
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2205
+  predicate: has_symptom
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0016
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0685
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2301
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2301
+  predicate: has_step
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0001
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0686
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2302
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2303
+  predicate: has_part
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0005
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0687
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2302
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2304
+  predicate: has_part
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0007
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0688
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2302
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2305
+  predicate: has_part
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0009
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0689
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2302
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2306
+  predicate: has_part
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0011
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0690
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2307
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2307
+  predicate: has_symptom
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0014
 evidence:
 - id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p16:e1
   source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
@@ -27514,6 +28787,576 @@ evidence:
   source_kind: BOOK_FIGURE_DIRECT
   observation_summary: 图3-17 感载比例阀的检查与调整（图注 1-4、L）
   reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p128:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 128
+  printed_page_label: '118'
+  section_id: c03q21up
+  asset_id: ''
+  locator: MD page:128 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：问 21 真空开关阀 1)-5)（37～44Ω、不通电/通电导通方向）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p128:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 128
+  printed_page_label: '118'
+  section_id: c03q21up
+  asset_id: ''
+  locator: MD page:128 (text layer; page image not opened) 图3-18（仅按图题登记）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图3-18 检查真空开关阀两插孔间电阻
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p129:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 129
+  printed_page_label: '119'
+  section_id: c03q21up
+  asset_id: ''
+  locator: MD page:129 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：6) 接回软管收尾
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p129:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 129
+  printed_page_label: '119'
+  section_id: c03q21up
+  asset_id: ''
+  locator: MD page:129 (text layer; page image not opened) 图3-19（仅按图题登记）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图3-19 检查燃油压力调节器真空开关阀的导通性（a 不通电 b 通电时）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p129:e3
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 129
+  printed_page_label: '119'
+  section_id: c03q21up
+  asset_id: ''
+  locator: MD page:129 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：问 22 故障码 16/P0500 定义与 VSS 电路图引出
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p129:e4
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 129
+  printed_page_label: '119'
+  section_id: c03q21up
+  asset_id: ''
+  locator: MD page:129 (text layer; page image not opened) 图3-20（仅按图题登记）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图3-20 VSS 电路图（图注 1-7）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p130:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 130
+  printed_page_label: '120'
+  section_id: c03q21up
+  asset_id: ''
+  locator: MD page:130 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：（1）车速表观察、（2）VSS 检测 1)-5) 与排查条目 ①-⑤
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p130:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 130
+  printed_page_label: '120'
+  section_id: c03q21up
+  asset_id: ''
+  locator: MD page:130 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：清码与路试验证（4000r/min 滑行 7～10s 至 2000r/min，重复 ≥3 次）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p131:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 131
+  printed_page_label: '121'
+  section_id: c03q21up
+  asset_id: ''
+  locator: MD page:131 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：问 23 诊断仪检测 EGR（MISC. TEST、1500～3000r/min）与就车检查（20～24Ω、∞）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p131:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 131
+  printed_page_label: '121'
+  section_id: c03q21up
+  asset_id: ''
+  locator: MD page:131 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：EGR 阀就车检查与（3）阀体检查（石墨棒、断裂裂纹）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p131:e3
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 131
+  printed_page_label: '121'
+  section_id: c03q21up
+  asset_id: ''
+  locator: MD page:131 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：EGR 通道堵塞/漏气检查
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p132:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 132
+  printed_page_label: '122'
+  section_id: c03q21up
+  asset_id: ''
+  locator: MD page:132 (text layer; page image not opened) 图3-21、3-22（仅按图题登记）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图3-21 EGR 插头；图3-22 EGR 阀
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p132:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 132
+  printed_page_label: '122'
+  section_id: c03q21up
+  asset_id: ''
+  locator: MD page:132 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：问 24 CKP 就车检查 1)-3)（360～460Ω，跨页）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p132:e3
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 132
+  printed_page_label: '122'
+  section_id: c03q21up
+  asset_id: ''
+  locator: MD page:132 (text layer; page image not opened) 图3-23（仅按图题登记）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图3-23 就车检查CKP 传感器电阻值
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p133:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 133
+  printed_page_label: '123'
+  section_id: c03q21up
+  asset_id: ''
+  locator: MD page:133 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：4) 端子-地 ≥1MΩ、5) 更换；(2) 信号转子检查（图3-24）；问 25 TP 传感器开头（1.5kΩ、表3-1）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p133:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 133
+  printed_page_label: '123'
+  section_id: c03q21up
+  asset_id: ''
+  locator: MD page:133 (text layer; page image not opened) 图3-24、3-25（仅按图题登记）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图3-24 检查CKP 传感器信号转子；图3-25 图题（TP 传感器安装位置，图注后续页）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p134:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 134
+  printed_page_label: '124'
+  section_id: c04q01up
+  asset_id: ''
+  locator: MD page:134 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：图3-25 图题与表3-1 TP 传感器电阻值（MD 行序打散，A—C 行数值缺失）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p135:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 135
+  printed_page_label: '125'
+  section_id: c04q01up
+  asset_id: ''
+  locator: MD page:135 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：第四篇开头、问 1 现象/诊断/排除（图4-1）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p135:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 135
+  printed_page_label: '125'
+  section_id: c04q01up
+  asset_id: ''
+  locator: MD page:135 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：问 1 诊断细节（一字旋具推拨叉、弹簧挂钩位置）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p136:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 136
+  printed_page_label: '126'
+  section_id: c04q01up
+  asset_id: ''
+  locator: MD page:136 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：问 1 故障分析主体（互锁导向螺栓、顺/逆时针）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p136:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 136
+  printed_page_label: '126'
+  section_id: c04q01up
+  asset_id: ''
+  locator: MD page:136 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：故障分析收尾（5 档可入倒档不可入）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p136:e3
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 136
+  printed_page_label: '126'
+  section_id: c04q01up
+  asset_id: ''
+  locator: MD page:136 (text layer; page image not opened) 图4-1（仅按图题登记）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图4-1 故障车的换档选档轴总成
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p137:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 137
+  printed_page_label: '127'
+  section_id: c04q01up
+  asset_id: ''
+  locator: MD page:137 (text layer; page image not opened) 图4-2（仅按图题登记）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图4-2 图题：换档选档轴的转动受限情形
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p137:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 137
+  printed_page_label: '127'
+  section_id: c04q01up
+  asset_id: ''
+  locator: MD page:137 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：图4-2 图题
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p137:e3
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 137
+  printed_page_label: '127'
+  section_id: c04q01up
+  asset_id: ''
+  locator: MD page:137 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：问 2 现象与诊断过程 1)-4)
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p137:e4
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 137
+  printed_page_label: '127'
+  section_id: c04q01up
+  asset_id: ''
+  locator: MD page:137 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：诊断收尾与原因分析起（跨页）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p138:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 138
+  printed_page_label: '128'
+  section_id: c04q01up
+  asset_id: ''
+  locator: MD page:138 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：原因分析收尾、故障处理（换油 500km、球形衬套、齿隙 0.4/0.6mm）；图4-3 图题
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p138:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 138
+  printed_page_label: '128'
+  section_id: c04q01up
+  asset_id: ''
+  locator: MD page:138 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：处理方法与图4-4 引用句
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p139:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 139
+  printed_page_label: '129'
+  section_id: c04q01up
+  asset_id: ''
+  locator: MD page:139 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：图4-4 图题与案例点评（转角 >180°）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p139:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 139
+  printed_page_label: '129'
+  section_id: c04q01up
+  asset_id: ''
+  locator: MD page:139 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：问 3 现象（80～90km/h 5 档抖动）、诊断流程（图4-5）、5 档齿轮与同步器间隙过大、案例点评
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p140:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 140
+  printed_page_label: '130'
+  section_id: c04q04up
+  asset_id: ''
+  locator: MD page:140 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：图4-5 图题；问 4 现象与原因（前轮轴承装反、齿环信号无变化）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p141:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 141
+  printed_page_label: '131'
+  section_id: c04q04up
+  asset_id: ''
+  locator: MD page:141 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：原因收尾、对策（确认安装方向）；问 5 现象/七原因/排除 ①③（跨页）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p141:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 141
+  printed_page_label: '131'
+  section_id: c04q04up
+  asset_id: ''
+  locator: MD page:141 (text layer; page image not opened) 图4-6（仅按图题登记）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图4-6 前轮轴承（a 朝向传感器 b 背离）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p142:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 142
+  printed_page_label: '132'
+  section_id: c04q04up
+  asset_id: ''
+  locator: MD page:142 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：排除 ③-⑥ 收尾与图4-7 图题；问 6 现象（2010 佳宝 6161A3、3.5万km）与初步检测
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p142:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 142
+  printed_page_label: '132'
+  section_id: c04q04up
+  asset_id: ''
+  locator: MD page:142 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：问 6 初步检测（无高压火/无喷油脉宽/无法通信、5V 供电正常）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p143:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 143
+  printed_page_label: '133'
+  section_id: c04q04up
+  asset_id: ''
+  locator: MD page:143 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：ECU 型号（阳光泰克、73 脚、德尔福 MT20U 外形）与图4-8 引出
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p143:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 143
+  printed_page_label: '133'
+  section_id: c04q04up
+  asset_id: ''
+  locator: MD page:143 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：供电引脚实测（1/17/18/73）、12/28 曲轴位置、11↔诊断座7（缺一根通信线）、32/52 点火控制；表4-1 引出
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p144:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 144
+  printed_page_label: '134'
+  section_id: c04q04up
+  asset_id: ''
+  locator: MD page:144 (text layer; page image not opened)
+  source_kind: BOOK_TABLE_DIRECT
+  observation_summary: 本页：表4-1 德尔福 ECU 引脚功能表（双列交错已按配对归位）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p144:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 144
+  printed_page_label: '134'
+  section_id: c04q04up
+  asset_id: ''
+  locator: MD page:144 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：示波器波形验证正常→判定 ECU 损坏→换新后正常，表4-2 引出
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p145:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 145
+  printed_page_label: '135'
+  section_id: c04q04up
+  asset_id: ''
+  locator: MD page:145 (text layer; page image not opened)
+  source_kind: BOOK_TABLE_DIRECT
+  observation_summary: 本页：图4-9 图题与表4-2 数据流（10 项数值）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p145:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 145
+  printed_page_label: '135'
+  section_id: c04q04up
+  asset_id: ''
+  locator: MD page:145 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：问 7 现象（远威 SXQ3310G 转向灯/小灯互串，诊断续下页）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p146:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 146
+  printed_page_label: '136'
+  section_id: c04q07up
+  asset_id: ''
+  locator: MD page:146 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：检修过程（搭铁线松动锈蚀）与窜电原因分析、转向灯开关回路
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p146:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 146
+  printed_page_label: '136'
+  section_id: c04q07up
+  asset_id: ''
+  locator: MD page:146 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：窜电电路分析与功率/电阻解释
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p146:e3
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 146
+  printed_page_label: '136'
+  section_id: c04q07up
+  asset_id: ''
+  locator: MD page:146 (text layer; page image not opened) 图4-10（仅按图题登记）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图4-10 接通转向灯开关时的电路
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p147:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 147
+  printed_page_label: '137'
+  section_id: c04q07up
+  asset_id: ''
+  locator: MD page:147 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：小灯开关回路与左前小灯点亮道理
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p147:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 147
+  printed_page_label: '137'
+  section_id: c04q07up
+  asset_id: ''
+  locator: MD page:147 (text layer; page image not opened) 图4-11（仅按图题登记）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图4-11 接通小灯开关时的电路
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p147:e3
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 147
+  printed_page_label: '137'
+  section_id: c04q07up
+  asset_id: ''
+  locator: MD page:147 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：问 8 情形 1）转向沉重（事故排查、调整螺钉起句跨页）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p148:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 148
+  printed_page_label: '138'
+  section_id: c04q07up
+  asset_id: ''
+  locator: MD page:148 (text layer; page image not opened) 图4-12（仅按图题登记）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图4-12 机械转向器间隙的调整
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p148:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 148
+  printed_page_label: '138'
+  section_id: c04q07up
+  asset_id: ''
+  locator: MD page:148 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：情形 2）不平路面「咯啦」声（十几万公里、齿条磨损/塑料套旷、不可修复、换转向器）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p148:e3
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 148
+  printed_page_label: '138'
+  section_id: c04q07up
+  asset_id: ''
+  locator: MD page:148 (text layer; page image not opened) 图4-13（仅按图题登记）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图4-13 横拉杆及内球头
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p149:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 149
+  printed_page_label: '139'
+  section_id: c04q07up
+  asset_id: ''
+  locator: MD page:149 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：情形 2）收尾（更换转向器）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p149:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 149
+  printed_page_label: '139'
+  section_id: c04q07up
+  asset_id: ''
+  locator: MD page:149 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：情形 3）自由间隙大（内球头松旷、球碗 6 万km）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p149:e3
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 149
+  printed_page_label: '139'
+  section_id: c04q07up
+  asset_id: ''
+  locator: MD page:149 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：情形 4）动力转向调整（举升、摆正、30° 噪声、护盖螺栓，跨页）；图4-14 图题
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p150:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 150
+  printed_page_label: '140'
+  section_id: c04q07up
+  asset_id: ''
+  locator: MD page:150 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：④-⑥ 收尾（路试回位、锁止螺母做标记）；图4-15 图题
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p150:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 150
+  printed_page_label: '140'
+  section_id: c04q07up
+  asset_id: ''
+  locator: MD page:150 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：问 9 现象（BJG、5000km）与检修（30 脚 12V、87 脚 0V）与线圈电阻 465Ω 起（跨页）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p151:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 151
+  printed_page_label: '141'
+  section_id: c04q07up
+  asset_id: ''
+  locator: MD page:151 (text layer; page image not opened) 图4-16（仅按图题登记）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图4-16 电路图及继电器结构；保护电阻与线圈并联原理
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p151:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 151
+  printed_page_label: '141'
+  section_id: c04q07up
+  asset_id: ''
+  locator: MD page:151 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：拆解验证线圈断路与排除（零件号 141 951 253B）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
 sections:
 - id: c01q0509
   label: 第一篇 基础知识篇 Q5-Q9（起动/点火/燃油电控/润滑/冷却）
@@ -27611,14 +29454,35 @@ sections:
   start_pdf_page: 122
   end_pdf_page: 127
   section_status: EXTRACTED
+- id: c03q21up
+  label: 第三篇 Q21 长安之星真空开关阀（37～44Ω、通电反向导通）+ Q22 长安之星 VSS（故障码 16/P0500、a-b 10～14V、c-搭铁 >4V、路试 4000r/min 滑行 7～10s 至 2000r/min ≥3 次）+ Q23 长安之星 EGR 阀（MISC. TEST、20～24Ω、∞）+ Q24 哈飞 CKP 就车检查（360～460Ω、≥1MΩ）+ Q25
+    哈飞 TP 传感器开头（相差 1.5kΩ；图 3-18~3-25）
+  start_pdf_page: 128
+  end_pdf_page: 133
+  section_status: EXTRACTED
+- id: c04q01up
+  label: 第三篇收尾（表3-1 TP 传感器电阻值：怠速 0.17～11.4/A—B 2.5～2.6/全开 1.72～15.50kΩ，A—C 行 MD 缺值待复核）+ 第四篇 维修案例篇：Q1 长安铃木奥拓不能挂倒档（凸轮导向弹簧挂钩错位）+ Q2 捷达差速器异响（球形衬套磨损、齿隙 0.4/0.6mm）+ Q3 捷达变速杆抖动（5 档齿轮与同步器间隙过大；图 3-25、4-1~4-5）
+  start_pdf_page: 134
+  end_pdf_page: 139
+  section_status: EXTRACTED
+- id: c04q04up
+  label: 第四篇 Q4 长安铃木 ABS 灯亮（前轮轴承装反、信号齿环）+ Q5 东风 EQ2102 排气制动（七原因、试灯六步）+ Q6 一汽佳宝不着车（阳光泰克 ECU 73 脚、德尔福 MT20U 引脚类比、表4-1 二十七组引脚、表4-2 数据流、判定 ECU 损坏）+ Q7 长安重型转向灯开头（图 4-6~4-9）
+  start_pdf_page: 140
+  end_pdf_page: 145
+  section_status: EXTRACTED
+- id: c04q07up
+  label: 第四篇 Q7 收尾（左前集中搭铁不良窜电、两回路分析）+ Q8 捷达转向异响四情形（自锁螺钉 ≤30°、齿条/塑料套不可修复、内球头松旷球碗 6 万km、动力转向熄火调整 30°）+ Q9 2008 款捷达喇叭（J53 线圈断路 465Ω 对 77Ω、零件号 141 951 253B；图 4-10~4-16）
+  start_pdf_page: 146
+  end_pdf_page: 151
+  section_status: EXTRACTED
 coverage_summary:
   pages_total: 206
-  pages_processed: 113
-  pages_blocked: 93
+  pages_processed: 137
+  pages_blocked: 69
   assets_total: 65
   assets_processed: 59
-  sections_total: 19
-  sections_closed: 19
+  sections_total: 23
+  sections_closed: 23
 review_status: GENERATED_REVIEW_PENDING
 page_ledger_ref: page-ledger.yaml
 generation_receipt:
@@ -27629,7 +29493,7 @@ generation_receipt:
   - main-session (GLM-5.4)
   - main-session (k3.1-pro-highspeed)
   - main-session (k3.1-pro-highspeed, text layer only)
-  generated_utc: '2026-12-03T20:13:30+00:00'
+  generated_utc: '2026-12-03T20:30:26+00:00'
   source_pdf_sha256: 986e74c6fe6e58806013f27efe2fa3b39b5d7245c0df67970513210bc6d67d60
   chapters:
   - c01q0509
@@ -27651,5 +29515,9 @@ generation_receipt:
   - c03q09up
   - c03q12up
   - c03q18up
+  - c03q21up
+  - c04q01up
+  - c04q04up
+  - c04q07up
   observations: local-private (not committed); evidence observation_summary in graph
   rights_note: local processing only; no external API upload performed

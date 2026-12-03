@@ -3986,6 +3986,220 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p127:e2.  
 - **captioned_as**: 书中图3-69的图题为「测量车门多路控制单元端子」，B-CAN短路案例第9步测量33号与35号端子导通性时引用；reader无图像输入，图形内容未目检。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p127:e3.  
+- **has_step**: 案例4第10步：更换车门多路控制单元；换件并安装到位后，对电动车窗控制单元做重新设定，原先的故障现象全部消失。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p128:e1.  
+- **has_step**: 案例4第11步：用HDS复查没有故障码，仪表自诊断同样显示无故障码，故障已排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p128:e1.  
+- **has_fix**: 案例4的排除方法：更换车门多路控制单元并重新设定电动车窗控制单元；事后用HDS与仪表自诊断复查均无故障码，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p128:e1.  
+- **has_note**: 案例4维修小结①：处理车身电气故障前，应先把故障现象全面确认清楚再动手拆件检测；善用相关系统的自诊断功能和HDS读取故障码，是缩小故障范围的好办法；没做全面检查、没缩小范围就盲目拆卸车辆部件，容易损坏车上的电子元器件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p128:e1.  
+- **has_note**: 案例4维修小结②：处理B-CAN通信故障时，先要对多路控制系统的整体结构心中有数；把相关控制单元逐个隔离是处置该类故障的好办法，能很快缩小故障范围。若发现某个与B-CAN相关的控制单元有问题，就对该单元做输入测试，测试结果正常便可判定故障在该控制单元本身；若逐个隔离检查下来各单元都正常，则进一步检查通信线路自身的导通性，以及是否与电源或搭铁短路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p128:e1.  
+- **has_note**: 案例4维修小结③：这类故障也可以不用HDS，改用万用表来逐个排除相关控制单元的故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p128:e1.  
+- **has_symptom**: 2008年款广州本田雅阁2.4L轿车：左前门电动车窗主控开关只能控制左前门车窗，对其他门窗失去控制，各车门对应的电动车窗开关也不能控制本门车窗。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p128:e2.  
+- **has_step**: 第1步：用HDS读取车身控制系统，未发现故障码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p128:e2.  
+- **has_step**: 第2步：根据左前门工作正常、其他门无法工作的故障现象，判断故障一般出在主控开关与电动车窗继电器之间。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p128:e2.  
+- **has_step**: 第3步：换上一个良好的继电器再检查，故障依旧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p128:e2.  
+- **has_step**: 第4步：用万用表测仪表板下熔断器/继电器盒内电动车窗继电器的控制电压，12V属正常状态；再测电动车窗继电器与主控开关连接处的3号端子，电压为4V，而标准值应为1.75V，据此说明电动车窗车门多路控制器有故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p128:e2.  
+- **has_finding**: 第4步测得3号端子电压4V、偏离1.75V的标准值，书中据此判定电动车窗车门多路控制器故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p128:e2.  
+- **has_fix**: 第5步：更换车门多路控制装置，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p128:e2.  
+- **has_note**: 维修小结：电控车门的主控开关把车门多路控制集成在一起，排查此类故障时必须借助电路图来分析排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p128:e2.  
+- **has_value**: 本案例中电动车窗继电器的控制电压以12V为正常状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p128:e2.  
+- **has_value**: 本案例中电动车窗继电器与主控开关连接处3号端子的标准电压为1.75V（该车实测4V，偏离标准）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p128:e2.  
+- **has_symptom**: 2007年款广州本田雅阁2.4L轿车，已行驶11万km：车辆能起动，但仪表无显示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p128:e3.  
+- **has_step**: 第1步：根据故障现象分析，可能的原因有三类——一是仪表内部故障，二是驾驶人侧熔断器盒内部故障，三是熔丝熔断等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p128:e3.  
+- **has_step**: 第2步：先检查驾驶人侧仪表板下的熔断器/继电器盒，发现21号熔丝已经熔断；换上新熔丝后起动车辆，一挂入R位熔丝又熔断，说明线路中存在短路故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p128:e3.  
+- **has_step**: 第3步：查维修手册，21号熔丝涉及的电路包括：倒车灯、仪表控制模块、组合开关控制装置、导航装置、车门多路控制装置、多路集成控制装置（MICU）、前排乘客侧电动车窗开关指示灯、换档锁止电磁阀（A/T）等；其中包含倒车灯线路，而该车加装了倒车雷达并从倒车灯取电，一挂倒档就烧熔丝，说明故障与倒车线路短路有关。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p129:e1.  
+- **has_finding**: 故障与倒车线路短路有关：该车加装的倒车雷达从倒车灯接电源，一挂倒档21号熔丝就熔断。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p129:e1.  
+- **root_cause**: 故障点：加装的倒车雷达电源线连接处绝缘胶布脱落，形成短路，挂R位时烧断21号熔丝，导致仪表无显示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p129:e1.  
+- **has_fix**: 第4步：检查倒车雷达的电源线路，发现接倒车雷达的电源线连接处绝缘胶布已经脱落；用胶布重新包扎并换上新熔丝后，仪表显示恢复正常，挂倒档也不再烧熔丝，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p129:e1.  
+- **has_symptom**: 2008年款广州本田雅阁2.0L轿车，行驶5000km后车主反映：左前门玻璃能升降，但「AUTO」功能无法正常运行。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p129:e2.  
+- **has_step**: 第1步：先确认左前玻璃升降机、熔丝和线路完好；找到左前电动车窗控制线路图，分别测量车门多路控制与车窗电动机之间3号与5号、22号与6号、20号与3号端子的线路，均无短路或断路；车窗电动机2号端子与车身搭铁也正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p129:e2.  
+- **has_step**: 第2步：用试灯测车窗电动机5号端子，试灯点亮；测电动车窗6号端子，玻璃升降时试灯不亮；测电动机3号端子，玻璃升降时试灯只是微亮——说明缺少脉冲A信号。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p129:e2.  
+- **has_finding**: 第2步试灯检测表明缺少脉冲A信号：电动机5号端子试灯点亮，6号端子升降时不亮，3号端子升降时仅微亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p129:e2.  
+- **has_step**: 第3步：用HDS检测，左前玻璃升降过程中驾驶人侧电动车窗的脉冲A数值显示「无」，而正常应显示「检测」，据此判定左前车窗电动机内部的脉冲发生器故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p129:e2.  
+- **root_cause**: 故障点：左前车窗电动机内部的脉冲发生器故障，玻璃升降时无脉冲A信号输出，导致「AUTO」功能失效。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p129:e2.  
+- **has_fix**: 第4步：更换左前车窗电动机后，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p129:e2.  
+- **has_section**: 第四章「新款奥德赛车系维修案例」下设第一节「发动机系统故障诊断实例」（本范围page:130起进入第四章）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p130:e1.  
+- **has_section**: 第一节下设小节「一、发动机起动困难故障的诊断排除与实例」，本范围含该小节3个案例。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p130:e1.  
+- **has_section**: 第一节下设小节「二、发动机不能起动故障的诊断排除与实例」，本范围含该小节2个案例。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p131:e5.  
+- **has_section**: 第一节下设小节「三、发动机怠速不良故障的诊断排除与实例」，本范围含该小节第1个案例（热车怠速不稳），小节后续内容超出page:133。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p133:e4.  
+- **has_symptom**: 2008年款广州本田奥德赛轿车，配K24A6发动机：发动机熄火之后就再也无法起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p130:e2.  
+- **has_step**: 第1步：检查仪表上的故障指示灯（MIL），正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p130:e2.  
+- **has_step**: 第2步：用HDS读取发动机故障码，没有任何显示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p130:e2.  
+- **has_step**: 第3步：用万用表测得蓄电池电压12.8V，说明蓄电池正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p130:e2.  
+- **has_step**: 第4步：接上燃油压力表测得油压250kPa，明显偏低（一般约为350kPa），说明燃油系统有故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p130:e2.  
+- **has_step**: 第5步：拆下燃油泵，看到燃油泵滤网严重堵塞，正是它造成燃油压力过低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p130:e2.  
+- **has_fix**: 第6步：换上新的燃油泵滤网和过滤器后，发动机正常起动，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p130:e2.  
+- **root_cause**: 故障点：燃油泵滤网严重堵塞，燃油压力过低，导致发动机熄火后无法起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p130:e2.  
+- **has_value**: 本案例实测蓄电池电压12.8V，书中判定为正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p130:e2.  
+- **has_value**: 本案例实测燃油压力250kPa，书中判定为明显偏低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p130:e2.  
+- **has_value**: 书中给出的燃油压力一般水平约为350kPa。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p130:e2.  
+- **has_symptom**: 2008年款广州本田奥德赛2.4L轿车，配K24A6发动机，行驶8.9万km：冷车起动困难，热车后怠速和加速工况都正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p130:e3.  
+- **has_step**: 第1步：读取发动机故障码，没有任何故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p130:e3.  
+- **has_step**: 第2步：检查发现点火火花偏弱，更换4个点火线圈后再起动发动机，故障依旧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p130:e3.  
+- **has_step**: 第3步：查燃油压力——打开点火开关时压力表指示360kPa；关闭点火开关约15min后，保持压力（燃油保持压力）约230kPa，说明油压正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p130:e3.  
+- **has_step**: 第4步：拆下喷油器清洗后起动发动机重新检查，故障没有好转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p130:e3.  
+- **has_step**: 第5步：冷车难起动而热车正常，怀疑与发动机冷却液温度传感器有关；拆下发动机ECT传感器（即ECT传感器1），用加热法测试，发现其电阻变化与标准不符。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p130:e3.  
+- **has_fix**: 第6步：更换ECT传感器1后，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p130:e3.  
+- **root_cause**: 故障点：ECT传感器1的电阻变化偏离标准，向ECM/PCM提供错误信号，导致发动机冷车起动困难。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p130:e3, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p131:e1.  
+- **has_note**: 维修小结：冷却液温度传感器阻值变化出错，使ECM/PCM拿到错误的信号，从而引起发动机冷车起动困难。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p130:e3, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p131:e1.  
+- **has_value**: 本案例打开点火开关时燃油压力表指示360kPa。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p130:e3.  
+- **has_value**: 本案例关闭点火开关约15min后的燃油保持压力约为230kPa，书中判定油压正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p130:e3.  
+- **has_symptom**: 2009年款广州本田奥德赛2.4L轿车，行驶12万km：发动机起动困难，且起动后容易熄火。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p131:e2.  
+- **has_step**: 第1步：先用HDS读取故障码，没有任何故障码显示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p131:e2.  
+- **has_step**: 第2步：仔细检查发动机的电子控制系统，未发现任何异常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p131:e2.  
+- **has_step**: 第3步：点火线圈检查正常；拆下火花塞见间隙为1.1mm，但所有火花塞都呈灰白色，说明可燃混合气过稀；随后对燃油系统做免拆清洗，清洗后故障依旧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p131:e2.  
+- **has_step**: 第4步：测试燃油压力，发现发动机熄火瞬间油压偏低，说明燃油泵压力调节器可能存在故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p131:e2.  
+- **has_step**: 第5步：按图4-1所示，从燃油箱上拆下燃油泵总成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p131:e2.  
+- **has_step**: 第6步：按图4-2所示，更换燃油泵压力调节器，再按相反顺序把燃油泵总成安装好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p131:e2.  
+- **has_fix**: 第7步：起动发动机，发动机正常起动，故障现象消除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p131:e2.  
+- **root_cause**: 故障点：燃油泵压力调节器故障（发动机熄火瞬间燃油压力偏低），导致起动困难且起动后易熄火。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p131:e2.  
+- **captioned_as**: 书中图4-1的图题为「拆下燃油泵总成」，燃油泵压力调节器故障案例第5步从燃油箱拆燃油泵总成时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p131:e3.  
+- **captioned_as**: 书中图4-2的图题为「更换燃油泵压力调节器」，燃油泵压力调节器故障案例第6步更换调节器时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p131:e4.  
+- **has_symptom**: 2008年款广州本田奥德赛：发动机无法起动，仪表上故障指示灯点亮，防起动指示灯不亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p131:e5.  
+- **has_step**: 第1步：把点火开关置于ON（Ⅱ）位，在燃油加注口处听不到燃油泵运转的声音（正常情况下能听到燃油泵泵油声），说明燃油控制线路有故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p131:e5.  
+- **has_step**: 第2步：连接HDS故障诊断仪读取发动机故障码，没有任何故障码显示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p131:e5.  
+- **has_step**: 第3步（燃油泵控制原理，线路见图4-3）：PGM-FI继电器由两个单独的继电器组成——点火开关置于ON（Ⅱ）位置时，ECM/PCM通过E9端子接电源，进而控制E7端子搭铁，PGM-FI主继电器1（FIMAIN）的工作端因此通电，把蓄电池电压输出到PGM-FI主继电器2（FUELPUMP）的控制端；与此同时ECM/PCM控制主继电器2的E17端子搭铁2s，主继电器2吸合，给燃油泵提供2s工作电流，使燃油系统增压；发动机起动或运转期间，E17端子一直保持搭铁。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p131:e5, book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p132:e1.  
+- **has_step**: 第4步：测试PGM-FI主继电器2，工作正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p132:e2.  
+- **has_step**: 第5步：按图4-4，点火开关置于ON（Ⅱ）位置时，测PGM-FI主继电器2的4P插接器3号端子与车身搭铁之间的电压，为12V，正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p132:e2.  
+- **has_step**: 第6步：按图4-5，测PGM-FI主继电器2的4P插接器1号端子与车身搭铁之间的电压，为12V，正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p132:e2.  
+- **has_step**: 第7步：重新安装PGM-FI主继电器2。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p132:e2.  
+- **has_step**: 第8步：按图4-6，点火开关ON（Ⅱ）位置时检查车身搭铁与ECM/PCM插接器E17端子之间的导通性——不导通（正常应导通2s）；直接给E17端子搭铁，发动机能正常起动；说明ECM/PCM不能控制E17端子搭铁，防起动灯不亮，属ECM/PCM故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p132:e2.  
+- **has_finding**: 第8步测得E17端子与车身搭铁之间不导通（正常应导通2s），而直接给E17端子搭铁发动机即可起动，判定ECM/PCM存在故障；防起动灯不亮也指向ECM/PCM。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p132:e2.  
+- **root_cause**: 故障点：ECM/PCM故障，无法按控制逻辑让E17端子搭铁，PGM-FI主继电器2不吸合、燃油泵得不到工作电流，导致发动机无法起动、防起动指示灯不亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p132:e2.  
+- **has_fix**: 第9步：更换ECM/PCM并进行匹配，发动机能正常起动，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p132:e2.  
+- **has_note**: 维修小结：把ECM/PCM的燃油控制线路搞清楚，对维修起关键作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p133:e1.  
+- **captioned_as**: 书中图4-3的图题为「燃油泵控制线路图」，燃油泵电路故障案例第3步讲解PGM-FI继电器控制原理时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p132:e3.  
+- **captioned_as**: 书中图4-4的图题为「PGM-FI主继电器2的4P插接器（一）」，燃油泵电路故障案例第5步测3号端子电压时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p132:e4.  
+- **captioned_as**: 书中图4-5的图题为「PGM-FI主继电器2的4P插接器（二）」，燃油泵电路故障案例第6步测1号端子电压时引用；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p132:e5.  
+- **captioned_as**: 书中图4-6的图题为「检测ECM/PCM插接器E17端子」，燃油泵电路故障案例第8步检查E17端子导通性时引用，图体印在page:133；reader无图像输入，图形内容未目检。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p133:e2.  
+- **has_symptom**: 2008年款广州本田奥德赛2.4L轿车：有时能顺利起动，有时起动困难，还偶尔出现冷却液温度偏高的现象。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p133:e3.  
+- **has_step**: 第1步：针对起动困难，先用万用表测蓄电池，电压为14.5V，属正常状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p133:e3.  
+- **has_step**: 第2步：检查发电机的发电量——加速到2500r/min时，万用表显示电压在13.5~14.3V之间变化，处于规定技术范围内，说明发电机工作正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p133:e3.  
+- **has_step**: 第3步：用HDS读取发动机故障码，没有任何显示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p133:e3.  
+- **has_step**: 第4步：检查发动机冷却系统——冷却液面正常，冷却液温度高时风扇能正常工作，且冷却水泵与节温器在一星期前的10万km保养中已经更换，说明冷却系统没有故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p133:e3.  
+- **has_step**: 第5步：按维修经验，冷却液温度高多半是发动机冷却液温度传感器失灵所致，于是更换该传感器后起动发动机路试，故障依旧。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p133:e3.  
+- **has_step**: 第6步：经全面仔细检查，发现发动机缸体上的曲轴位置传感器安装螺栓有松动迹象；拆下后看到传感器的螺栓孔已经裂开。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p133:e3.  
+- **has_fix**: 第7步：重新更换曲轴位置传感器后起动发动机，恢复正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p133:e3.  
+- **root_cause**: 故障点：曲轴位置传感器本体并未损坏，但其安装螺栓孔裂开（安装位置出现裂痕），导致有时检测不到发动机信号，造成发动机有时无法起动的故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p133:e3.  
+- **has_note**: 维修小结：该传感器本身没有损坏，只是安装位置出现裂痕，引起有时无法检测到发动机信号而造成故障；检修或安装零件时要按规定的力矩拧紧，用力过大将会损坏元件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p133:e3.  
+- **has_value**: 本案例实测蓄电池电压14.5V，书中判定为正常状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p133:e3.  
+- **has_value**: 本案例加速到2500r/min时发电电压在13.5~14.3V之间变化，书中判定在规定技术范围内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p133:e3.  
+- **has_symptom**: 2009年款广州本田奥德赛2.4L轿车：维修过发动机之后出现热车怠速不稳，而冷车和加速工况均正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p133:e4.  
+- **has_step**: 第1步：先用HDS读取发动机故障码，没有任何故障码（DTC）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p133:e4.  
+- **has_step**: 第2步：检查发动机冷却液温度传感器和节气门体，以及发动机电脑控制系统，结果均正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p133:e4.  
+- **has_step**: 第3步：测得气缸压力1216kPa，处在正常的技术范围内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p133:e4.  
+- **has_step**: 第4步：询问车主得知该车曾因冷却液温度过高造成拉缸而大修；按维修经验怀疑气门调整不当，拆下发动机盖罩检查，进气门与排气门的间隙都是0.21mm（标准值：进气门0.21~0.25mm、排气门0.25~0.29mm），比正常值偏小。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p133:e4.  
+- **has_fix**: 第5步：按照标准重新调整进气门和排气门后，发动机工作正常，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p133:e4.  
+- **root_cause**: 故障点：气门调整不当——进气门与排气门间隙均只有0.21mm，小于标准值，使发动机充气量不足；热车时气门热态膨胀、间隙变得更小，导致热车怠速不稳。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p133:e4.  
+- **has_note**: 维修小结：该车因气门调整不当使发动机充气量不足，影响了发动机功率；热车时气门在热态下膨胀、间隙变得更小，更容易造成发动机转速不稳。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p133:e4.  
+- **has_value**: 本案例实测气缸压力1216kPa，书中判定在正常技术范围内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p133:e4.  
+- **has_value**: 本案例实测进气门与排气门间隙均为0.21mm，比正常值偏小。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p133:e4.  
+- **has_value**: 书中给出的气门间隙标准值：进气门0.21~0.25mm，排气门0.25~0.29mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p133:e4.  
 - **lists_dtc**: 表 1-2 中故障码 P0301 对应的检测项目是「检测到1号气缸缺火」，MIL 状态为点亮。  
   Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
 - **lists_dtc**: 表 1-2 中故障码 P0302 对应的检测项目是「检测到2号气缸缺火」，MIL 状态为点亮。  

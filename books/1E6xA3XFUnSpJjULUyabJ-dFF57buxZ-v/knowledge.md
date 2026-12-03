@@ -2374,3 +2374,119 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e6.  
 - **coordinated_with**: CVT 传动比的变化依靠主滑轮与次滑轮两者协调来控制；主滑轮和次滑轮必须同时张开、同时收缩，才能向传动链条加载载荷并提供对传动比的控制。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p172:e7.  
+- **has_effect**: 作用在滑轮上的油压若过高，会损坏滑轮与传动链；控制油压若过低，则会使传动链打滑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p173:e1.  
+- **requires_inspection**: 拆开 CVT 后若看到链条或滑轮已经开裂失效，在更换这些零件的同时还必须查清是什么导致零件上的作用油压不正常，因此需要仔细检查阀体。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p173:e1.  
+- **controls**: 主调压阀是阀体中直接参与滑轮油压控制的三个控制阀之一，在高里程时属于阀体中的易损伤部位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p173:e1.  
+- **controls**: 次级调压阀是阀体中直接参与滑轮油压控制的三个控制阀之一，在高里程时属于阀体中的易损伤部位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p173:e1.  
+- **controls**: 次滑轮控制阀是阀体中直接参与滑轮油压控制的三个控制阀之一，在高里程时属于阀体中的易损伤部位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p173:e1.  
+- **is_source_of**: 阀体内全部分支油路的油都来源于主油路；主油路油压一旦不正常，主滑轮与次滑轮上的油压也不会正常，所以应首先检查阀体中的主调压阀孔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p173:e2.  
+- **wears_with_mileage**: 随着里程数增加，主调压阀孔会逐渐磨出磨损，主调压阀对主油压的调节能力因此下降。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p173:e2.  
+- **results_in**: 主油压变得过高还是过低，取决于阀孔磨损的程度和位置：油压太高会撑破滑轮，油压太低则使前进档或倒档打滑、加速时发生颤抖。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p173:e2.  
+- **has_test_value**: 图11-9 给出了主调压阀孔的检测位置；采用真空测试法时，该检测点的真空压力至少要能保持在 18inHg 以上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p173:e3.  
+- **has_test_value**: 若采用湿气测试法检测主调压阀孔，图11-9 中所标注的泄漏点不应看到有油漏出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p173:e3.  
+- **depicts**: 图11-9 的图题为日产CVT 的主调压阀孔的测试点（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p173:e5.  
+- **repaired_by**: 修复主调压阀孔时，先用索奈克斯专用铰刀 F-113741-TL9 铰孔、修去已磨损区域，再装入改良型主调压阀修包 113741-09K，即可让此处的液压控制恢复到原厂标准。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p173:e4.  
+- **controls**: 次级调压阀主要控制次级滑轮（次滑轮）的传动比。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p173:e6.  
+- **results_in**: 按维修经验，次级调压阀孔会逐渐磨出磨损，使次级滑轮上的压力过高或过低：压力过高导致次滑轮开裂，压力过低使传动链条打滑，加速时产生发动机转速波动以及颤抖。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p173:e6.  
+- **has_test_method**: 次级调压阀孔的检测点在图11-10 中标出，其检测方法和判定标准与上述主调压阀孔相同。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p173:e7.  
+- **repaired_by**: 次级调压阀孔的修复方式：用索奈克斯专用铰刀 F-113741-TL13 对阀孔磨损处做铰孔处理，之后配以改良型次级调压阀修包。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p173:e7.  
+- **uses_part**: JF011E（REOF10A）的次级调压阀使用索奈克斯 113741-13K 滑阀修包（对应图11-11）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p173:e7.  
+- **uses_part**: JF010E（REOF09A）的次级调压阀使用索奈克斯 113741-15K 滑阀修包（对应图11-12）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p173:e7.  
+- **shared_between**: 要注意 JF010E 与 JF011E 的次级调压阀并不相同，但两者修复时所用的铰刀是一样的，都是 F-113741-TL13。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p173:e7.  
+- **controls**: 次滑轮上的压力由次滑轮控制阀来控制。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p173:e8.  
+- **results_in**: 维修实践表明，此处的主要失效形式是次滑轮控制阀孔被阀磨出磨损，造成次滑轮上的压力不足；压力过低会使传动链打滑、颤抖，滑轮表面磨损并出现金属污染物，而且还会让滑轮直径不再变化，传动比无法按要求改变。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p173:e8.  
+- **has_test_value**: 次滑轮控制阀孔的真空测试位置标注在图11-13 中；此处的真空压力不能低于 16inHg，低于这个数值就需要修复。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p173:e9.  
+- **depicts**: 图11-10 的图题为日产CVT 的次级调压阀孔测试点（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p174:e1.  
+- **depicts**: 图11-11 的图题为 REOF10A 的次级调压阀（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p174:e2.  
+- **depicts**: 图11-12 的图题为 REOF09A 的次级调压阀（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p174:e3.  
+- **depicts**: 图11-13 的图题为日产CVT 的次滑轮控制阀孔的测试点（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p174:e4.  
+- **repaired_by**: 次滑轮控制阀孔的修复方法：用专用铰刀 F-113741-TL17 对磨损处做铰孔修复，然后配以改良型的次滑轮控制阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p175:e1.  
+- **uses_part**: JF010E（REOF09A）使用的次滑轮控制阀为 113741-17K 滑阀修包，见图11-14。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p175:e1.  
+- **uses_part**: JF011E（REOF10A）使用的次滑轮控制阀为 113741-19K 修包，见图11-15。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p175:e1.  
+- **shared_between**: JF010E 与 JF011E 所用的次滑轮控制阀不同，但修复所用的铰刀相同，均为 F-113741-TL17。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p175:e1.  
+- **depicts**: 图11-14 的图题为 REOF10A 的次级调压阀（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p175:e2.  
+- **depicts**: 图11-15 的图题为 REOF09A 的次级调压阀（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p175:e3.  
+- **has_common_fault**: 日产CVT 带有变矩器，因此与锁止有关的故障也是常见故障之一；例如入档时发动机抖动甚至熄火，原因就是变矩器在不该锁止时处于锁止或半锁止状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p175:e4.  
+- **is_common_failure_point**: 锁止控制的一个常见失效点是 TCC 限压和润滑阀孔；里程数较大时，这个滑阀往往会把阀孔磨出磨损，使滑阀提前进入锁止或半锁止的位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p175:e4.  
+- **results_in**: TCC 限压和润滑阀孔磨损带来的油压泄漏，还会使变矩器在需要锁止时无法锁止，进而产生故障码、加速性能变差等与锁止有关的问题（此外还有入档熄火和抖动）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p175:e5.  
+- **has_test_location**: 图11-16 显示了这个 TCC 限压和润滑阀孔在 JF010E 和 JF011E 阀体中的测试位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p175:e5.  
+- **depicts**: 图11-16 的图题为 TCC 限压和润滑阀孔的测试点（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p175:e6.  
+- **repaired_by**: 修复 TCC 限压和润滑阀孔时，按图11-17 所示的专用铰刀对磨损处铰孔修复，再配以改良型替换滑阀（索奈克斯 113741-04K）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p176:e2.  
+- **same_across**: 改良型 TCC 限压和润滑阀（113741-04K）在 JF010E 与 JF011E 两种阀体中是一样的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p176:e2.  
+- **depicts**: 图11-17 的图题为改进型的 TCC 限压和润滑阀，图中阀的零件号为 113741-04K（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p176:e1.  
+- **results_in**: 阀套的内壁容易被其内部的滑阀磨出磨损，使锁止油路发生泄漏；锁止油压因此降低甚至完全丧失，锁止离合器接合与释放的时间性被破坏，锁止质量受到影响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p176:e3.  
+- **has_symptom**: 由此产生的常见故障包括：入前进档时冲击、车辆滑行时出现冲击，以及高速行驶时锁止离合器应该作用却无法锁止，使发动机转速超过正常值。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p176:e3.  
+- **has_test_value**: 图11-18 给出了锁止控制阀的检测位置；用真空测试法时，真空压力值不应低于 14inHg，否则就需要修复此处。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p176:e4.  
+- **repaired_by**: 锁止控制阀处的修复只要更换图11-19 中的阀套和阀芯（索奈克斯 113741-11K）即可，不需要任何机加工。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p176:e4.  
+- **depicts**: 图11-18 的图题为锁止控制阀的测试点（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p176:e5.  
+- **depicts**: 图11-19 的图题为改良型的锁止控制阀（113741-11K）（仅按图题登记，图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p177:e1.  
+- **root_cause_in**: 一些能用眼睛看到的表面失效（比如传动链和滑轮等失效），其故障来源仍然来自更深层次的液压控制。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p177:e2.  
+- **has_common_fault_locations**: 图11-20 列出了日产CVT 液压控制中的常见故障位置，共 7 处：电磁阀调压阀、次滑轮控制阀、锁止控制阀、主调压阀、次级调压阀、TCC 限压和润滑阀、油泵流量控制阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p177:e3.  
+- **has_variant**: 通用 6L 系列变速器是面向后驱车型的新款 6 速自动变速器，按转矩大小分为 6L45、6L50、6L80、6L90 四种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p178:e1.  
+- **applied_in**: 装车情况：宝马的多款车型使用 6L45；凯迪拉克按发动机大小从 6L45 到 6L90 都有采用；雪佛兰与 GMC 的多款重型皮卡和 SUV 采用 6L80；高端跑车 Corvette 新款以及悍马 H2、H3 也由原来的 4 档 4L60/65 系列升级为 6 档的 6L80。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p178:e1.  
+- **has_characteristic**: 与 4 档相比，6 档变速器的电控程序更复杂、设计更精密，液压控制零件的动作频率也高得多，所以其控制系统（阀体与电磁阀）更早失效；对维修而言故障点不再像过去那样明显，必须从控制系统入手寻找故障根源。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p178:e1.  
+- **illustrated_by**: 图12-1 与图12-2 以 6L80 阀体为例，标出了上阀板、下阀板以及油泵内各控制阀的真空检测位置，同时列出每个阀失效后会出现的故障现象，帮助修理人员做故障诊断；书中接下来对其中 5 个最常见的故障点作进一步分析。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p178:e2.  
+- **has_test_method**: 检测前提是先把阀体清洗干净（包括阀孔内部）并吹干；满足这一前提后，用真空测试法能够很准确地测出阀体哪里磨损、磨损到什么程度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p178:e2.  
+- **wears_in_reverse**: 一般变速器阀体里主调压阀的磨损是阀孔先于阀芯出现，而 6L 系列恰好相反——主调压阀先于阀孔磨损，这是 6L 系列变速器的一个常见问题；典型情形是油泵阀孔还完好时，主调压阀表面却已严重磨损（见图12-3 和图12-4）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p178:e3.  
+- **has_cause**: 这种过早磨损既与配合阀芯的制造工艺有关，也和该阀芯自身的结构与工作状态有关；此外，油泵材质硬度较高也是一个主要原因。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p178:e3.  
+- **results_in**: 6L 系列主调压阀磨损严重时，主油压与变矩器供油会从这一通道漏失；极端情况下变矩器得不到足够供油，车辆无法开动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p178:e4.  
+- **has_serial_circuit_with**: 变矩器油路与变速器散热器油路是串联关系；一旦变矩器供油不够，流过散热器的流量也会不足，结果就是变速器过热、离合器被烧毁。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p178:e4.  
+- **results_in**: 主调压阀上的磨损位置不同，主油压会表现为过高或过低，并分别引起换档冲击或打滑。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p178:e4.  

@@ -1,0 +1,523 @@
+{
+ "book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+ "chapter_id": "c04q04up",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2201",
+   "label": "第四篇问 4：长安铃木 ABS 指示灯点亮故障",
+   "kind": "Question",
+   "applicability": "长安铃木"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2202",
+   "label": "第四篇问 5：东风 EQ2102 越野车排气制动系统故障",
+   "kind": "Question",
+   "applicability": "东风 EQ2102"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2203",
+   "label": "第四篇问 6：一汽佳宝不着车故障",
+   "kind": "Question",
+   "applicability": "一汽佳宝 6161A3"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2204",
+   "label": "一汽佳宝发动机 ECU（北京阳光泰克系统，型号 FAW-JL36010FT6LDJ035 JQ41R209VA20282，73 脚）",
+   "kind": "Component",
+   "applicability": "一汽佳宝 6161A3"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2205",
+   "label": "第四篇问 7：长安重型汽车转向灯不闪小灯闪故障",
+   "kind": "Question",
+   "applicability": "长安重型汽车 远威 SXQ3310G"
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0001",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2201",
+   "predicate": "has_symptom",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2201",
+   "value": null,
+   "statement": "故障现象：更换前轮轴承后 ABS 指示灯点亮。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p140:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安铃木"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0002",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2201",
+   "predicate": "root_cause",
+   "object_id": null,
+   "value": "原因：前轮轴承的正反面安装错误。转速传感器的信号齿环装在前轮轴承上，装反后诊断仪读出「左或右前轮转速传感器电路或传感器齿环故障」的故障码；路试读数据流，左或右前轮转速传感器数值没有变化。此类故障多在更换前轮轴承后出现。",
+   "statement": "原因：前轮轴承的正反面安装错误。转速传感器的信号齿环装在前轮轴承上，装反后诊断仪读出「左或右前轮转速传感器电路或传感器齿环故障」的故障码；路试读数据流，左或右前轮转速传感器数值没有变化。此类故障多在更换前轮轴承后出现。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p140:e1",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p141:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安铃木"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0003",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2201",
+   "predicate": "has_fix",
+   "object_id": null,
+   "value": "对策：按正确方向安装前轮轴承即可排除故障；安装前应先确认安装方向（图 4-6：a 此面朝向传感器、b 此面背离传感器）。",
+   "statement": "对策：按正确方向安装前轮轴承即可排除故障；安装前应先确认安装方向（图 4-6：a 此面朝向传感器、b 此面背离传感器）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p141:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安铃木"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0004",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2201",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 4-6 前轮轴承（a 此面朝向传感器 b 此面背离传感器）（图面未目检）。",
+   "statement": "图 4-6 前轮轴承（a 此面朝向传感器 b 此面背离传感器）（图面未目检）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p141:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安铃木"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0005",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2202",
+   "predicate": "has_symptom",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2202",
+   "value": null,
+   "statement": "故障现象：把排气制动开关接通后，在不踩离合器踏板和加速踏板的前提下，排气制动系统并不工作。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p141:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风 EQ2102"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0006",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2202",
+   "predicate": "root_cause",
+   "object_id": null,
+   "value": "七个可能原因：①组合开关线束插头接触不良；②排气制动开关内部线接头脱焊；③离合器开关损坏；④发动机高压油泵上的油门开关损坏或接触不良；⑤排气制动电磁阀损坏或气压不够；⑥驾驶室前围线束插头接触不良；⑦熔丝熔断。",
+   "statement": "七个可能原因：①组合开关线束插头接触不良；②排气制动开关内部线接头脱焊；③离合器开关损坏；④发动机高压油泵上的油门开关损坏或接触不良；⑤排气制动电磁阀损坏或气压不够；⑥驾驶室前围线束插头接触不良；⑦熔丝熔断。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p141:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风 EQ2102"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0007",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2202",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "排除六步：①查组合开关线束插头有无接触不良或线头脱落；②用试灯测排气制动开关线束插头——无电说明该插头脱焊；③用试灯测排气制动电磁阀接头——无电说明离合器开关损坏或驾驶室前围线束接触不良；④电磁阀有电再用试灯查油门开关（图 4-7）——无电说明排气制动电磁阀损坏；⑤油门开关有电则检查其压缩行程是否太大，必要时调整；⑥打开排气制动开关，听到电磁阀开合声而排气制动仍不工作，说明气压不够或气管路有故障。",
+   "statement": "排除六步：①查组合开关线束插头有无接触不良或线头脱落；②用试灯测排气制动开关线束插头——无电说明该插头脱焊；③用试灯测排气制动电磁阀接头——无电说明离合器开关损坏或驾驶室前围线束接触不良；④电磁阀有电再用试灯查油门开关（图 4-7）——无电说明排气制动电磁阀损坏；⑤油门开关有电则检查其压缩行程是否太大，必要时调整；⑥打开排气制动开关，听到电磁阀开合声而排气制动仍不工作，说明气压不够或气管路有故障。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p141:e1",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p142:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风 EQ2102"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0008",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2202",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 4-7 东风 EQ2102 越野车排气制动系统的电路（图面未目检）。",
+   "statement": "图 4-7 东风 EQ2102 越野车排气制动系统的电路（图面未目检）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p142:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风 EQ2102"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0009",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2203",
+   "predicate": "has_symptom",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2203",
+   "value": "2010 年；3.5 万km",
+   "statement": "故障现象：一辆 2010 年生产的一汽佳宝 6161A3（行驶 3.5 万km），起动机运转有力、能听到正常的缸内压缩气体节奏声，但发动机着不了车。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p142:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 一汽佳宝 6161A3"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0010",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2203",
+   "predicate": "has_finding",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2204",
+   "value": null,
+   "statement": "初步检测情况：高压火没有、喷油脉宽没有、解码器通信不上、发动机故障灯不亮；但测传感器有 5V 电压，可见发动机供电没问题。该车 ECU 的安装位置在驾驶座下面的发动机舱里，电控系统为北京阳光泰克系统（ECU 具体型号登记在本问的 ECU 实体标签上），其插头外形与德尔福 MT20U 相同，属于 73 脚发动机 ECU 插头（图 4-8）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p142:e2",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p143:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 一汽佳宝 6161A3"
+   ],
+   "counterexamples": "",
+   "unknowns": "ECU 型号串长逾 25 字，按版权红线改登在实体标签，claim 正文不复抄"
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0011",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2203",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "1 有电；17/18 常电；73 搭铁；12/28 曲轴位置；11↔诊断座7；32/52 点火",
+   "statement": "ECU 供电与引脚测量：试灯测得 1 脚接通钥匙有电、17 与 18 脚为常电、73 脚为总搭铁线——供电引脚与德尔福 MT2U 型一样；万用表再找出：曲轴位置传感器为 12 脚和 28 脚，ECU 11 脚与诊断座 7 脚相通（该诊断座缺少一根与 ECU 连接的导线，德尔福系统有 2 根通信线），ECU 32 与 52 脚为点火线圈控制端——引脚功能与德尔福 MT20U 系统极为相似。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p143:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 一汽佳宝 6161A3"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0012",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2203",
+   "predicate": "has_reference",
+   "object_id": null,
+   "value": "27 组引脚-功能对照（详见 statement）",
+   "statement": "表 4-1 德尔福发动机 ECU 引脚功能表（MD 双列交错，按配对归位）：1 接通钥匙 12V；3 车速传感器；6 氧传感器信号负极；8 空调开关；9 空调压力开关；11 诊断座 7 号脚；12 曲轴位置传感器正极；17/18 常电；20 传感器 5V；21 传感器搭铁；24 节气门位置传感器；27 空气温度信号；28 曲轴位置传感器负极；30 诊断座 1 号脚；31 故障指示灯；32、52 点火线圈 1、4；2、3；33、34、53、54 怠速电动机；42 进气压力传感器；43 冷却液温度传感器；46 空调泵继电器；47 油泵继电器；50、67 风扇继电器；58 主继电器；61 前氧传感器加热；62 前氧传感器信号；63 活性炭罐；73 负极。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p144:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0013",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2203",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "波形验证：接通点火开关拧到起动档起动发动机的同时，用示波器测曲轴位置传感器，得到图 4-9 所示波形——工作正常。至此确认 ECU 供电、搭铁及与诊断座的接线都正常，系统线路正常；ECU 收到曲轴位置传感器信号后应输出点火及喷油信号，但因不能与解码器通信、又不输出点火喷油信号，判定发动机 ECU 损坏。换新 ECU 后顺利着车，解码器显示系统正常，试车行驶正常，数据流见表 4-2。",
+   "statement": "波形验证：接通点火开关拧到起动档起动发动机的同时，用示波器测曲轴位置传感器，得到图 4-9 所示波形——工作正常。至此确认 ECU 供电、搭铁及与诊断座的接线都正常，系统线路正常；ECU 收到曲轴位置传感器信号后应输出点火及喷油信号，但因不能与解码器通信、又不输出点火喷油信号，判定发动机 ECU 损坏。换新 ECU 后顺利着车，解码器显示系统正常，试车行驶正常，数据流见表 4-2。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p144:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 一汽佳宝 6161A3"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0014",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2203",
+   "predicate": "has_reference",
+   "object_id": null,
+   "value": "冷却液 78℃；进气 52.5℃；TP 0.39V；MAP 1.33～1.31V；进气量 4.8～5.0kg/h；喷油 2.8～3.2ms；转速 870～829r/min；前氧 0.07～0.7V；后氧 0.45～0.47V",
+   "statement": "表 4-2 换新 ECU 后测得的数据流：冷却液温度 1.41V、78℃；进气温度 2.4V、52.5℃；节气门位置 0.39V；进气压力传感器信号电压 1.33～1.31V；进气量 4.8～5.0kg/h；第 1 列喷油时间 2.8～3.2ms；车速 0；发动机转速 870～829r/min；前氧传感器 0.07～0.7V；后氧传感器 0.45～0.47V。",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p145:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 一汽佳宝 6161A3"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0015",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2203",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 4-8 发动机 ECU 外形及端子；图 4-9 曲轴位置传感器输出电压波形图（图面均未目检）。",
+   "statement": "图 4-8 发动机 ECU 外形及端子；图 4-9 曲轴位置传感器输出电压波形图（图面均未目检）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p143:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 一汽佳宝 6161A3"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0016",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2205",
+   "predicate": "has_symptom",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2205",
+   "value": "2010 年 9 月；3000km",
+   "statement": "故障现象：一辆 2010 年 9 月由长安重型汽车有限公司生产的远威 SXQ3310G（已行驶 3000km），接通转向灯开关时左边转向灯不闪、左边小灯闪；接通小灯开关时左小灯点亮、左转向灯不亮（后续诊断在 pdf 146 起）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p145:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安重型 远威 SXQ3310G"
+   ],
+   "counterexamples": "",
+   "unknowns": "本问诊断步骤在 pdf 145 末刚开始，续于 pdf 146"
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0680",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2201",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2201",
+   "predicate": "has_symptom",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0001"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0681",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2202",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2202",
+   "predicate": "has_symptom",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0005"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0682",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2203",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2203",
+   "predicate": "has_symptom",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0009"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0683",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2203",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2204",
+   "predicate": "has_finding",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0010"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0684",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2205",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2205",
+   "predicate": "has_symptom",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q04up:0016"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p140:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 140,
+   "printed_page_label": "130",
+   "section_id": "c04q04up",
+   "asset_id": "",
+   "locator": "MD page:140 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：图4-5 图题；问 4 现象与原因（前轮轴承装反、齿环信号无变化）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p141:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 141,
+   "printed_page_label": "131",
+   "section_id": "c04q04up",
+   "asset_id": "",
+   "locator": "MD page:141 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：原因收尾、对策（确认安装方向）；问 5 现象/七原因/排除 ①③（跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p141:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 141,
+   "printed_page_label": "131",
+   "section_id": "c04q04up",
+   "asset_id": "",
+   "locator": "MD page:141 (text layer; page image not opened) 图4-6（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图4-6 前轮轴承（a 朝向传感器 b 背离）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p142:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 142,
+   "printed_page_label": "132",
+   "section_id": "c04q04up",
+   "asset_id": "",
+   "locator": "MD page:142 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：排除 ③-⑥ 收尾与图4-7 图题；问 6 现象（2010 佳宝 6161A3、3.5万km）与初步检测",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p142:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 142,
+   "printed_page_label": "132",
+   "section_id": "c04q04up",
+   "asset_id": "",
+   "locator": "MD page:142 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 6 初步检测（无高压火/无喷油脉宽/无法通信、5V 供电正常）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p143:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 143,
+   "printed_page_label": "133",
+   "section_id": "c04q04up",
+   "asset_id": "",
+   "locator": "MD page:143 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：ECU 型号（阳光泰克、73 脚、德尔福 MT20U 外形）与图4-8 引出",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p143:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 143,
+   "printed_page_label": "133",
+   "section_id": "c04q04up",
+   "asset_id": "",
+   "locator": "MD page:143 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：供电引脚实测（1/17/18/73）、12/28 曲轴位置、11↔诊断座7（缺一根通信线）、32/52 点火控制；表4-1 引出",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p144:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 144,
+   "printed_page_label": "134",
+   "section_id": "c04q04up",
+   "asset_id": "",
+   "locator": "MD page:144 (text layer; page image not opened)",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "observation_summary": "本页：表4-1 德尔福 ECU 引脚功能表（双列交错已按配对归位）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p144:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 144,
+   "printed_page_label": "134",
+   "section_id": "c04q04up",
+   "asset_id": "",
+   "locator": "MD page:144 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：示波器波形验证正常→判定 ECU 损坏→换新后正常，表4-2 引出",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p145:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 145,
+   "printed_page_label": "135",
+   "section_id": "c04q04up",
+   "asset_id": "",
+   "locator": "MD page:145 (text layer; page image not opened)",
+   "source_kind": "BOOK_TABLE_DIRECT",
+   "observation_summary": "本页：图4-9 图题与表4-2 数据流（10 项数值）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p145:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 145,
+   "printed_page_label": "135",
+   "section_id": "c04q04up",
+   "asset_id": "",
+   "locator": "MD page:145 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 7 现象（远威 SXQ3310G 转向灯/小灯互串，诊断续下页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  }
+ ],
+ "open_questions": [
+  "本章六页均只读 MD 文字层、未开页图：图4-6~4-9 只按图题/图注登记，图中细节未抽取",
+  "表4-1 为 MD 双列交错，按「脚号-功用」自识别配对归位（27 组）；表4-2 双列同理（10 项）；均建议图像复核",
+  "pdf 145 的 MD 页锚 printed 作 0，按页脚 135 取值",
+  "问 7 诊断步骤在 pdf 145 末刚开始，续于 pdf 146"
+ ]
+}

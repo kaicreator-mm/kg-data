@@ -1,0 +1,647 @@
+{
+ "book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+ "chapter_id": "c04q07up",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2301",
+   "label": "第四篇问 7：长安重型汽车转向灯不闪小灯闪（续）",
+   "kind": "Question",
+   "applicability": "长安重型 远威 SXQ3310G"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2302",
+   "label": "第四篇问 8：捷达转向系统异响故障的诊断与排除",
+   "kind": "Question",
+   "applicability": "捷达"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2303",
+   "label": "转向沉重（自锁式调整螺钉）",
+   "kind": "Fault",
+   "applicability": "捷达"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2304",
+   "label": "不平路面「咯啦」声",
+   "kind": "Fault",
+   "applicability": "捷达"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2305",
+   "label": "转向盘自由间隙大且行驶异响",
+   "kind": "Fault",
+   "applicability": "捷达"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2306",
+   "label": "动力转向过度间隙的调整",
+   "kind": "Method",
+   "applicability": "捷达"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2307",
+   "label": "第四篇问 9：2008 款捷达喇叭不响故障",
+   "kind": "Question",
+   "applicability": "2008 款捷达 CIF"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2308",
+   "label": "喇叭继电器 J53",
+   "kind": "Component",
+   "applicability": "2008 款捷达 CIF"
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0001",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2301",
+   "predicate": "has_step",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2301",
+   "value": null,
+   "statement": "检修：查转向灯开关及车灯总开关，接线均正确、接触良好；更换闪光继电器故障依旧；小灯与转向灯灯泡都正常。检查左前小灯及转向灯灯泡时发现集中搭铁线松动且锈蚀——打磨紧固后故障排除。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p146:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安重型 远威 SXQ3310G"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0002",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2301",
+   "predicate": "root_cause",
+   "object_id": null,
+   "value": "原因分析：故障由左前灯光的集中搭铁不良引起电流窜接。转向灯开关接通时的窜电路径（图 4-10）为：转向灯开关→左前转向灯→左前那个搭铁不良的连接点→左前小灯→左后小灯→左后小灯的良好搭铁连接点。这条回路里三个灯泡都有电流流过，但左前转向灯功率大、电阻小，两个小灯功率小、电阻大，电压大部分落在小功率的小灯泡上——于是左边小灯闪烁，左前转向灯虽也过流，分到的电压却不足以让它闪烁。",
+   "statement": "原因分析：故障由左前灯光的集中搭铁不良引起电流窜接。转向灯开关接通时的窜电路径（图 4-10）为：转向灯开关→左前转向灯→左前那个搭铁不良的连接点→左前小灯→左后小灯→左后小灯的良好搭铁连接点。这条回路里三个灯泡都有电流流过，但左前转向灯功率大、电阻小，两个小灯功率小、电阻大，电压大部分落在小功率的小灯泡上——于是左边小灯闪烁，左前转向灯虽也过流，分到的电压却不足以让它闪烁。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p146:e1",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p146:e2",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p147:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安重型 远威 SXQ3310G"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0003",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2301",
+   "predicate": "has_note",
+   "object_id": null,
+   "value": "小灯开关接通时（图 4-11）：电流路径是小灯开关→左前小灯→左前搭铁不良的连接点→左前转向灯→左后转向灯→左后转向灯的良好搭铁连接点——左前小灯、左前转向灯、左后转向灯都有电流通过；同样因为左前小灯功率较小，它依旧点亮。",
+   "statement": "小灯开关接通时（图 4-11）：电流路径是小灯开关→左前小灯→左前搭铁不良的连接点→左前转向灯→左后转向灯→左后转向灯的良好搭铁连接点——左前小灯、左前转向灯、左后转向灯都有电流通过；同样因为左前小灯功率较小，它依旧点亮。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p147:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安重型 远威 SXQ3310G"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0004",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2301",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 4-10 接通转向灯开关时的电路；图 4-11 接通小灯开关时的电路（图面均未目检）。",
+   "statement": "图 4-10 接通转向灯开关时的电路；图 4-11 接通小灯开关时的电路（图面均未目检）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p146:e3",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p147:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安重型 远威 SXQ3310G"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0005",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2302",
+   "predicate": "has_part",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2303",
+   "value": null,
+   "statement": "情形 1）转向沉重，要用力打转向盘才能转动（以捷达轿车转向系统为例）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p147:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 捷达"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0006",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2303",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "一次拧动 ≤30°",
+   "statement": "①确认此车没有出过事故，前轮定位失准可能性不大；②试车感觉转向器间隙太小，按图 4-12 微调转向器上的自锁式调整螺钉后故障排除。该螺钉在转向器与转向柱连接处的后部，每次拧动角度不要超过 30°，随后路试——方向要能自动回正、没有明显间隙即可。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p147:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 捷达"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0007",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2302",
+   "predicate": "has_part",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2304",
+   "value": null,
+   "statement": "情形 2）不平整路面行驶时前部有轻微「咯啦」声。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p148:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 捷达"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0008",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2304",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "多见于十几万公里车辆",
+   "statement": "①此故障多发生于行驶十几万公里的车辆；调整转向器间隙后试车异响不大；②按图 4-13 把转向盘向左打到底、沿箭头方向扳动转向拉杆，发现有一定旷量并发出「咯嗒咯嗒」异响——两个原因：转向器齿条严重磨损、间隙太大；或转向机壳体内右端的塑料套磨损太旷。两种情况按技术要求都不可修复；③更换转向器后试车故障排除。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p148:e2",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p149:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 捷达"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0009",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2302",
+   "predicate": "has_part",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2305",
+   "value": null,
+   "statement": "情形 3）转向盘自由间隙太大且行驶有异响。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p149:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 捷达"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0010",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2305",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "球碗寿命约 6 万km",
+   "statement": "①原地打方向时转向器内无异响，颠簸路面行驶时有明显「咯啦咯啦」异响且转向盘轻微打手；②举升车辆用手左右扳动车轮，发现两方向拉杆的内球头松旷；③更换两转向拉杆后异响排除。注意：球碗使用寿命约 6 万km。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p149:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 捷达"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0011",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2302",
+   "predicate": "has_part",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2306",
+   "value": null,
+   "statement": "情形 4）说明：动力转向调整时发动机要熄火。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p149:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 捷达"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0012",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2306",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "中间位置约 30°",
+   "statement": "①用举升机举起车辆；②车轮摆正；③若有过度间隙，转动转向盘（从中间位置约 30°）时会有噪声（图 4-14）；④用工具小心调节护盖上螺栓，直至车内听不到噪声；⑤路试保证转向盘自动回位不发卡；⑥紧固锁止螺母并做好标记（图 4-15）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p149:e3",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p150:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 捷达"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0013",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2302",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 4-12 机械转向器间隙的调整；图 4-13 横拉杆及内球头；图 4-14 转向机有过度间隙情况；图 4-15 紧固锁止螺母并做好标记（图面均未目检）。",
+   "statement": "图 4-12 机械转向器间隙的调整；图 4-13 横拉杆及内球头；图 4-14 转向机有过度间隙情况；图 4-15 紧固锁止螺母并做好标记（图面均未目检）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p148:e1",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p148:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 捷达"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0014",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2307",
+   "predicate": "has_symptom",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2307",
+   "value": "BJG 发动机；5000km",
+   "statement": "现象：一辆 2008 款一汽大众捷达 CIF（装 BJG 发动机，行驶 5000km）喇叭不响。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p150:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008 款捷达 CIF"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0015",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2307",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "30 号脚 12V；87 号脚 0V",
+   "statement": "检修：按压转向盘喇叭按钮，未听到喇叭继电器明显吸合声，万用表测喇叭插头电压为 0——故障在喇叭控制线路。继电器 30、85、86、87 为零件引脚编号，括号内 2、4、6、8 是电路图端子编号。测 J53（标号 53）的 30 号脚电压为 12V，说明来自熔丝 F13 的供电正常；按压按钮时测 87 号脚电压为 0——问题可能是 J53 控制线路故障或触点常开。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p150:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008 款捷达 CIF"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0016",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2308",
+   "predicate": "root_cause",
+   "object_id": null,
+   "value": "实测 465Ω 对正常约 77Ω",
+   "statement": "测得 J53 控制端子线圈电阻 465Ω（正常约 77Ω），把故障锁定在 J53 内部控制线圈。拆解验证：控制线圈确实断路，85 与 86 号脚之间的实测阻值即保护电阻值——保护电阻与线圈并联，作用是线圈突然断电时释放自感电势；线圈断路后总电阻升到保护电阻值，控制端工作电流小于继电器吸合所需的最小额定电流，执行端无法有效吸合，喇叭继电器不工作，最终导致喇叭不响。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p150:e2",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p151:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008 款捷达 CIF"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0017",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2307",
+   "predicate": "has_fix",
+   "object_id": null,
+   "value": "零件号 141 951 253B",
+   "statement": "更换零件号为 141 951 253B 的喇叭继电器，故障排除。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p151:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008 款捷达 CIF"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0018",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2307",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 4-16 电路图及继电器结构（图面未目检）。",
+   "statement": "图 4-16 电路图及继电器结构（图面未目检）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p151:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2008 款捷达 CIF"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0685",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2301",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2301",
+   "predicate": "has_step",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0001"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0686",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2302",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2303",
+   "predicate": "has_part",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0005"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0687",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2302",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2304",
+   "predicate": "has_part",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0007"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0688",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2302",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2305",
+   "predicate": "has_part",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0009"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0689",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2302",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2306",
+   "predicate": "has_part",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0011"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0690",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2307",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2307",
+   "predicate": "has_symptom",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q07up:0014"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p146:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 146,
+   "printed_page_label": "136",
+   "section_id": "c04q07up",
+   "asset_id": "",
+   "locator": "MD page:146 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：检修过程（搭铁线松动锈蚀）与窜电原因分析、转向灯开关回路",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p146:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 146,
+   "printed_page_label": "136",
+   "section_id": "c04q07up",
+   "asset_id": "",
+   "locator": "MD page:146 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：窜电电路分析与功率/电阻解释",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p146:e3",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 146,
+   "printed_page_label": "136",
+   "section_id": "c04q07up",
+   "asset_id": "",
+   "locator": "MD page:146 (text layer; page image not opened) 图4-10（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图4-10 接通转向灯开关时的电路",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p147:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 147,
+   "printed_page_label": "137",
+   "section_id": "c04q07up",
+   "asset_id": "",
+   "locator": "MD page:147 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：小灯开关回路与左前小灯点亮道理",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p147:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 147,
+   "printed_page_label": "137",
+   "section_id": "c04q07up",
+   "asset_id": "",
+   "locator": "MD page:147 (text layer; page image not opened) 图4-11（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图4-11 接通小灯开关时的电路",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p147:e3",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 147,
+   "printed_page_label": "137",
+   "section_id": "c04q07up",
+   "asset_id": "",
+   "locator": "MD page:147 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 8 情形 1）转向沉重（事故排查、调整螺钉起句跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p148:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 148,
+   "printed_page_label": "138",
+   "section_id": "c04q07up",
+   "asset_id": "",
+   "locator": "MD page:148 (text layer; page image not opened) 图4-12（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图4-12 机械转向器间隙的调整",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p148:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 148,
+   "printed_page_label": "138",
+   "section_id": "c04q07up",
+   "asset_id": "",
+   "locator": "MD page:148 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：情形 2）不平路面「咯啦」声（十几万公里、齿条磨损/塑料套旷、不可修复、换转向器）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p148:e3",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 148,
+   "printed_page_label": "138",
+   "section_id": "c04q07up",
+   "asset_id": "",
+   "locator": "MD page:148 (text layer; page image not opened) 图4-13（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图4-13 横拉杆及内球头",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p149:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 149,
+   "printed_page_label": "139",
+   "section_id": "c04q07up",
+   "asset_id": "",
+   "locator": "MD page:149 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：情形 2）收尾（更换转向器）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p149:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 149,
+   "printed_page_label": "139",
+   "section_id": "c04q07up",
+   "asset_id": "",
+   "locator": "MD page:149 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：情形 3）自由间隙大（内球头松旷、球碗 6 万km）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p149:e3",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 149,
+   "printed_page_label": "139",
+   "section_id": "c04q07up",
+   "asset_id": "",
+   "locator": "MD page:149 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：情形 4）动力转向调整（举升、摆正、30° 噪声、护盖螺栓，跨页）；图4-14 图题",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p150:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 150,
+   "printed_page_label": "140",
+   "section_id": "c04q07up",
+   "asset_id": "",
+   "locator": "MD page:150 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：④-⑥ 收尾（路试回位、锁止螺母做标记）；图4-15 图题",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p150:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 150,
+   "printed_page_label": "140",
+   "section_id": "c04q07up",
+   "asset_id": "",
+   "locator": "MD page:150 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 9 现象（BJG、5000km）与检修（30 脚 12V、87 脚 0V）与线圈电阻 465Ω 起（跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p151:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 151,
+   "printed_page_label": "141",
+   "section_id": "c04q07up",
+   "asset_id": "",
+   "locator": "MD page:151 (text layer; page image not opened) 图4-16（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图4-16 电路图及继电器结构；保护电阻与线圈并联原理",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p151:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 151,
+   "printed_page_label": "141",
+   "section_id": "c04q07up",
+   "asset_id": "",
+   "locator": "MD page:151 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：拆解验证线圈断路与排除（零件号 141 951 253B）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  }
+ ],
+ "open_questions": [
+  "本章六页均只读 MD 文字层、未开页图：图4-10~4-16 只按图题登记，图中细节未抽取"
+ ]
+}

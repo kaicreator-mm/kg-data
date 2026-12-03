@@ -1,0 +1,521 @@
+{
+ "book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+ "chapter_id": "c04q01up",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2101",
+   "label": "哈飞微型车 TP 传感器电阻值（表3-1）",
+   "kind": "Component",
+   "applicability": "哈飞微型车"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2102",
+   "label": "第四篇 维修案例篇问 1：长安铃木奥拓不能挂倒档",
+   "kind": "Question",
+   "applicability": "长安铃木奥拓"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2103",
+   "label": "第四篇问 2：捷达差速器异响的故障原因",
+   "kind": "Question",
+   "applicability": "捷达"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2104",
+   "label": "第四篇问 3：捷达变速杆抖动的故障原因",
+   "kind": "Question",
+   "applicability": "捷达（速腾）"
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q01up:0001",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2101",
+   "predicate": "has_reference",
+   "object_id": null,
+   "value": "怠速 0.17～11.4；A—B 2.5～2.6；全开 1.72～15.50（kΩ）",
+   "statement": "表 3-1 TP 传感器电阻值（MD 文字层行序有打散，按可辨识配对登记）：节气门在怠速位置 0.17～11.4kΩ；A—B 端子间 2.5～2.6kΩ；节气门全开状态 1.72～15.50kΩ。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p134:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 哈飞微型车"
+   ],
+   "counterexamples": "",
+   "unknowns": "MD 层表格单元格打散且出现孤行「A—C」无对应数值，A—C 行的电阻值未登记（不臆造），待图像复核"
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q01up:0002",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2101",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 3-25 检查节气门位置传感器电阻（图面未目检）。",
+   "statement": "图 3-25 检查节气门位置传感器电阻（图面未目检）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p134:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 哈飞微型车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q01up:0003",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2102",
+   "predicate": "has_symptom",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2102",
+   "value": "新车 10km",
+   "statement": "故障现象：一辆长安奥拓手动变速器新车仅行驶 10km，无法挂入倒档，但其他档位能正常挂档、摘档，挂入后行驶正常。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p135:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安铃木奥拓"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q01up:0004",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2102",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "诊断：先复核故障确属存在；检查换档操纵杆总成及相关部件，未见异常；拆变速器解体，逐件查看倒档齿轮总成、倒档换档杆分总成、5 档和倒档的换档选档轴总成及相啮合齿轮，也都没有问题；重新组装后用手直接操作换档选档轴——1～5 档顺畅、倒档却推不动；再拆选档轴总成查 5 档/倒档换档轴与拨叉位置，仍正常；继续试验发现用一字旋具推动拨叉即可顺利挂入倒档，于是把故障点锁定在换档选档轴总成——其凸轮导向弹簧挂钩挂到 5 档/倒档凸轮上的位置不对（图 4-1），倒档因此挂不进去。",
+   "statement": "诊断：先复核故障确属存在；检查换档操纵杆总成及相关部件，未见异常；拆变速器解体，逐件查看倒档齿轮总成、倒档换档杆分总成、5 档和倒档的换档选档轴总成及相啮合齿轮，也都没有问题；重新组装后用手直接操作换档选档轴——1～5 档顺畅、倒档却推不动；再拆选档轴总成查 5 档/倒档换档轴与拨叉位置，仍正常；继续试验发现用一字旋具推动拨叉即可顺利挂入倒档，于是把故障点锁定在换档选档轴总成——其凸轮导向弹簧挂钩挂到 5 档/倒档凸轮上的位置不对（图 4-1），倒档因此挂不进去。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p135:e1",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p135:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安铃木奥拓"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q01up:0005",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2102",
+   "predicate": "has_fix",
+   "object_id": null,
+   "value": "排除：把凸轮导向弹簧挂钩挂到正确位置后装回变速器试车，各档挂摘顺畅，故障排除。",
+   "statement": "排除：把凸轮导向弹簧挂钩挂到正确位置后装回变速器试车，各档挂摘顺畅，故障排除。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p135:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安铃木奥拓"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q01up:0006",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2102",
+   "predicate": "has_note",
+   "object_id": null,
+   "value": "故障分析：正常时选档杆向 5 档及倒档方向移动（换档选档轴上移），5 档/倒档凸轮受倒档互锁导向螺栓限制；选档轴继续上移、凸轮导向弹簧被压缩，直至选换档拨块正对 5 档/倒档拨叉缺口，此时选档轴可顺时针（从上看）或逆时针转动，即能进 5 档或倒档。故障车的选档轴只能顺时针不能逆时针（图 4-2）：挂钩位置不正确时，选档轴上移过程中倒档互锁导向螺栓前端始终正对 5 档/倒档凸轮侧面——只能顺时针旋转，表现为只能进 5 档进不了倒档。",
+   "statement": "故障分析：正常时选档杆向 5 档及倒档方向移动（换档选档轴上移），5 档/倒档凸轮受倒档互锁导向螺栓限制；选档轴继续上移、凸轮导向弹簧被压缩，直至选换档拨块正对 5 档/倒档拨叉缺口，此时选档轴可顺时针（从上看）或逆时针转动，即能进 5 档或倒档。故障车的选档轴只能顺时针不能逆时针（图 4-2）：挂钩位置不正确时，选档轴上移过程中倒档互锁导向螺栓前端始终正对 5 档/倒档凸轮侧面——只能顺时针旋转，表现为只能进 5 档进不了倒档。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p136:e1",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p136:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安铃木奥拓"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q01up:0007",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2102",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 4-1 为故障车的换档选档轴总成；图 4-2 显示故障车的换档选档轴只可顺时针、不可逆时针转动（图面均未目检）。",
+   "statement": "图 4-1 为故障车的换档选档轴总成；图 4-2 显示故障车的换档选档轴只可顺时针、不可逆时针转动（图面均未目检）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p136:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安铃木奥拓"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q01up:0008",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2103",
+   "predicate": "has_symptom",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2103",
+   "value": null,
+   "statement": "故障现象：低速大角度转向时底盘发出「咕咕」异响。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p137:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 捷达"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q01up:0009",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2103",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "20km/h 转弯",
+   "statement": "诊断过程：1) 复核车辆以 20km/h 转弯时前部确有异响；2) 举升后对任一侧驱动轮制动，异响仍存在——排除车轮轴承与制动系统；3) 换上新驱动半轴，异响依旧——排除半轴；既然只在转弯时响，判断为差速器响；4) 分解变速器，测差速器行星齿轮的齿隙和啮合印痕，见啮合印痕落在齿根部位——判定差速器啮合不正常而产生异响。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p137:e3",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p137:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 捷达"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q01up:0010",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2103",
+   "predicate": "root_cause",
+   "object_id": null,
+   "value": "原因：差速器球形衬套的不正常磨损，使行星轮啮合部位达到齿轮根部（正常应在齿轮中部啮合）；差速器行星齿轮只在转弯时才转动，所以异响只在转弯出现——低速转弯时整车噪声小、异响明显（故障部位见图 4-3）。",
+   "statement": "原因：差速器球形衬套的不正常磨损，使行星轮啮合部位达到齿轮根部（正常应在齿轮中部啮合）；差速器行星齿轮只在转弯时才转动，所以异响只在转弯出现——低速转弯时整车噪声小、异响明显（故障部位见图 4-3）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p137:e4",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p138:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 捷达"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q01up:0011",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2103",
+   "predicate": "has_fix",
+   "object_id": null,
+   "value": "齿隙 0.4mm（新）对 0.6mm（故障）；行驶 500km 观察",
+   "statement": "处理：按最新信息通报可先更换手动变速器油，行驶 500km 后再看是否减轻；仍存在则只能更换球形衬套，再检查啮合印痕和齿隙。实测参考数据：新装差速器行星轮齿隙约 0.4mm，异响差速器约 0.6mm（书中注明仅供参考），故障差速器啮合印痕位于齿轮根部（图 4-4）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p138:e1",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p138:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 捷达"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q01up:0012",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2103",
+   "predicate": "has_note",
+   "object_id": null,
+   "value": "转向盘转角 >180°",
+   "statement": "案例点评：判断差速器异响时要求能做大角度（转向盘转角大于 180°）转弯并伴随不同加减速——异响能随车速改变的，一般是差速器故障的概率高。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p139:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 捷达"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q01up:0013",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2104",
+   "predicate": "has_symptom",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2104",
+   "value": "80～90km/h，5 档",
+   "statement": "故障现象：手动变速器速腾在车速约 80～90km/h 时 5 档变速杆抖动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p139:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 捷达（速腾）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q01up:0014",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2104",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "诊断过程按图 4-5 的诊断流程进行——据此检测到故障由变速器内部抖动造成；检查内部结构发现 5 档齿轮和同步器间隙过大。",
+   "statement": "诊断过程按图 4-5 的诊断流程进行——据此检测到故障由变速器内部抖动造成；检查内部结构发现 5 档齿轮和同步器间隙过大。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p139:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 捷达（速腾）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q01up:0015",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2104",
+   "predicate": "has_note",
+   "object_id": null,
+   "value": "案例点评：分析某一故障时，有无成型的诊断分析思路很关键——有了思路就确定了方向，能更快更准地解决故障。",
+   "statement": "案例点评：分析某一故障时，有无成型的诊断分析思路很关键——有了思路就确定了方向，能更快更准地解决故障。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p139:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 捷达（速腾）"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0677",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2102",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2102",
+   "predicate": "has_symptom",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q01up:0003"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0678",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2103",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2103",
+   "predicate": "has_symptom",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q01up:0008"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0679",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2104",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2104",
+   "predicate": "has_symptom",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q01up:0013"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p134:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 134,
+   "printed_page_label": "124",
+   "section_id": "c04q01up",
+   "asset_id": "",
+   "locator": "MD page:134 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：图3-25 图题与表3-1 TP 传感器电阻值（MD 行序打散，A—C 行数值缺失）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p135:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 135,
+   "printed_page_label": "125",
+   "section_id": "c04q01up",
+   "asset_id": "",
+   "locator": "MD page:135 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：第四篇开头、问 1 现象/诊断/排除（图4-1）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p135:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 135,
+   "printed_page_label": "125",
+   "section_id": "c04q01up",
+   "asset_id": "",
+   "locator": "MD page:135 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 1 诊断细节（一字旋具推拨叉、弹簧挂钩位置）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p136:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 136,
+   "printed_page_label": "126",
+   "section_id": "c04q01up",
+   "asset_id": "",
+   "locator": "MD page:136 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 1 故障分析主体（互锁导向螺栓、顺/逆时针）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p136:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 136,
+   "printed_page_label": "126",
+   "section_id": "c04q01up",
+   "asset_id": "",
+   "locator": "MD page:136 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：故障分析收尾（5 档可入倒档不可入）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p136:e3",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 136,
+   "printed_page_label": "126",
+   "section_id": "c04q01up",
+   "asset_id": "",
+   "locator": "MD page:136 (text layer; page image not opened) 图4-1（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图4-1 故障车的换档选档轴总成",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p137:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 137,
+   "printed_page_label": "127",
+   "section_id": "c04q01up",
+   "asset_id": "",
+   "locator": "MD page:137 (text layer; page image not opened) 图4-2（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图4-2 图题：换档选档轴的转动受限情形",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p137:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 137,
+   "printed_page_label": "127",
+   "section_id": "c04q01up",
+   "asset_id": "",
+   "locator": "MD page:137 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：图4-2 图题",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p137:e3",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 137,
+   "printed_page_label": "127",
+   "section_id": "c04q01up",
+   "asset_id": "",
+   "locator": "MD page:137 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 2 现象与诊断过程 1)-4)",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p137:e4",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 137,
+   "printed_page_label": "127",
+   "section_id": "c04q01up",
+   "asset_id": "",
+   "locator": "MD page:137 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：诊断收尾与原因分析起（跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p138:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 138,
+   "printed_page_label": "128",
+   "section_id": "c04q01up",
+   "asset_id": "",
+   "locator": "MD page:138 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：原因分析收尾、故障处理（换油 500km、球形衬套、齿隙 0.4/0.6mm）；图4-3 图题",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p138:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 138,
+   "printed_page_label": "128",
+   "section_id": "c04q01up",
+   "asset_id": "",
+   "locator": "MD page:138 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：处理方法与图4-4 引用句",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p139:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 139,
+   "printed_page_label": "129",
+   "section_id": "c04q01up",
+   "asset_id": "",
+   "locator": "MD page:139 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：图4-4 图题与案例点评（转角 >180°）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p139:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 139,
+   "printed_page_label": "129",
+   "section_id": "c04q01up",
+   "asset_id": "",
+   "locator": "MD page:139 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 3 现象（80～90km/h 5 档抖动）、诊断流程（图4-5）、5 档齿轮与同步器间隙过大、案例点评",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  }
+ ],
+ "open_questions": [
+  "本章六页均只读 MD 文字层、未开页图：图3-25、图4-1~4-5 只按图题登记（图4-5 诊断流程图图题在 pdf 139 正文引用，流程内部步骤未抽）",
+  "pdf 135 的 MD 页锚缺 printed 字段，按前后页反推为 125；表3-1 的 A—C 行在 MD 层无数值，不臆造待图像复核",
+  "第三篇至此完结（Q1-Q25 与表3-1），第四篇抽到问 3"
+ ]
+}

@@ -2629,3 +2629,143 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p156:e2.  
 - **shown_in**: 图19-28 示桑塔纳汽车后轮毂轴承预紧度调整的两个操作画面，分图（a）与（b）。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p156:e3.  
+- **connected_to**: 车桥（也称车轴）借助悬架与车架或承载式车身相连。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1.  
+- **mounted_on**: 车桥的两端安装汽车车轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1.  
+- **function**: 车桥承担车架与车轮之间力和力矩的双向传递：车架所受垂直载荷经车桥传到车轮；车轮上的滚动阻力、驱动力、制动力、侧向力以及相应弯矩、转矩则经车桥传给悬架和车架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1.  
+- **classified_as**: 按悬架的结构形式划分，车桥有整体式和断开式两种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1.  
+- **pairs_with**: 断开式车桥采用活动关节式结构，与独立悬架配合使用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1.  
+- **pairs_with**: 整体式车桥的中部是一根整体的刚性实心或空心梁（轴），大多与非独立悬架配合使用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1.  
+- **commonly_referred_as**: 大部分现代轿车的左右车轮之间实际上并没有车桥，而是各自通过悬架与车架连接，但习惯上仍称其为断开式车桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1.  
+- **classified_as**: 按车轮在车桥上的运动方式及其作用划分，车桥有四种类型：转向桥、驱动桥、转向驱动桥和支持桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1.  
+- **is_a**: 转向桥属于从动桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1.  
+- **is_a**: 支持桥属于从动桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1.  
+- **typical_layout**: 通常汽车的前桥多为转向桥，而驱动桥多见于后桥或中、后两桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1.  
+- **defined_as**: 越野汽车和一些轿车的前桥同时承担转向和驱动功能，称为转向驱动桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1.  
+- **applied_in**: 某些单桥驱动的三轴汽车（6×2汽车）其中桥或后桥为支持桥；挂车上的车桥都是支持桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1.  
+- **similar_to**: 支持桥除不能转向之外，其余功能和结构与转向桥相同；驱动桥内容已在汽车传动系统部分介绍。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e1.  
+- **composed_of**: 奥迪100型轿车的后支持桥（图20-1）主要由后车轴、纵臂、横向推力杆、支承臂、装在后轴头下端的减振器以及套装在减振器上的螺旋弹簧等部件组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e2.  
+- **labels_parts**: 图20-1（奥迪100型轿车后支持桥）图注标注的件号与部件对应为：1支承臂、2横向推力杆、3减振器、4纵臂、5螺旋弹簧、6车轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e2.  
+- **has_feature**: 该后支持桥的后轴两端连接轮毂轴，轮毂轴上安装制动器总成；为使后从动轮行驶稳定并减少轮胎磨损，后轮设有固定不变的车轮前束和外倾角。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p157:e2, book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e1.  
+- **function**: 转向桥的作用是借转向节连接两只转向车轮，使车轮可相对车轴偏转一定角度，并与转向系统配合实现汽车转向；此外还承受汽车的部分负荷以及制动、车轮侧滑等产生的作用力和力矩。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e3.  
+- **located_as**: 转向桥通常布置在汽车前部，因而也常称为前桥；转向桥分为整体式和断开式两种。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e3.  
+- **composed_of**: 各种类型汽车的整体式转向桥结构大体相同，其组成包括四部分：前轴（梁）、转向节、主销与轮毂（图20-2为东风EQ1090E型汽车转向桥）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e3.  
+- **has_part**: 整体式转向桥的组成部分之一是前轴（梁）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e3.  
+- **has_part**: 整体式转向桥的组成部分之一是转向节。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e3.  
+- **has_part**: 整体式转向桥的组成部分之一是主销。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e3.  
+- **has_part**: 整体式转向桥的组成部分之一是轮毂。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e3.  
+- **labels_parts**: 图20-2（东风EQ1090E型汽车转向桥）图注标注的件号与部件对应为：1制动鼓、2轮毂、3和4轮毂轴承、5转向节、6油封、7衬套、8调整垫片、9转向节臂、10主销、11滚子推力轴承、12前轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e4.  
+- **has_structure**: 前轴是转向桥的主体零件，由中碳钢经模锻和热处理制成，断面形状采用工字形或管形；为提高抗扭强度，接近两端处各有加粗的拳形部分，其中有通孔供主销插入。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e3.  
+- **design_purpose**: 前轴中部向下弯曲成凹形，目的是使发动机位置得以降低从而降低汽车重心、扩展驾驶员视野，并减小传动轴与变速器输出轴之间的夹角。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e3.  
+- **has_structure**: 转向节是车轮转向的铰链，为叉形件；上下两叉开有安装主销的两个同轴孔，转向节轴颈用来安装车轮；销孔两耳通过主销与前轴两端的拳形部分相连，使前轮可绕主销偏转一定角度实现转向。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p158:e3.  
+- **has_feature**: 为减小磨损，转向节销孔内压入青铜衬套，衬套通过装在转向节上的油嘴注入润滑脂润滑；转向节下耳与前轴拳形部分之间装有推力轴承以使转向灵活；上耳与拳形部分之间还装有调整垫片，用于调整间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e1.  
+- **function**: 主销的作用是铰接前轴与转向节，使转向节绕主销摆动从而实现车轮转向；主销中部切有凹槽，安装时由主销固定螺栓与凹槽配合将主销固定在前轴的拳形孔中；主销与转向节上的销孔为动配合，以便实现转向。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e2.  
+- **mounted_on**: 车轮轮毂通过两个圆锥滚子轴承支承在转向节外端的轴颈上，轴承松紧度由装在轴承外端的调整螺母调整；轮毂外端用冲压金属罩盖住，内端装有油封；制动底板与防尘罩一起固定在转向节上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e3.  
+- **pairs_with**: 断开式转向桥在轿车和微型客车上得到广泛采用，与独立悬架相配置，性能优良。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e4.  
+- **has_structure**: 红旗7560型轿车断开式转向桥（图20-3）中，上摆臂和下摆臂的内端分别通过上摆臂轴和下摆臂轴与车架横梁铰接，两者的外端分别通过上球头销和下球头销与转向节相连；双向作用筒式减振器的上、下两端分别经橡胶衬垫与车架和下摆臂的支承盘相连；螺旋弹簧的上、下两端分别经橡胶垫圈支承于车架横梁上的支承座和下摆臂上的支承盘内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e4.  
+- **has_feature**: 该转向桥的下摆臂和下球头销是可拆的，下球头销因磨损出现间隙时可通过适当减少垫片消除；上摆臂与上球头销为铆接不可拆结构，其中装有弹簧，当球头销与销座磨损时可自动消除两者之间的间隙。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e4.  
+- **kingpin_design**: 该轿车以球头结构取代主销，属无主销式结构：上、下球头销连心线即相当于主销轴线，转向时车轮绕这条轴线偏转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e4.  
+- **labels_parts**: 图20-3（红旗7560型轿车断开式转向桥）图注标注的件号与部件对应为：1下摆臂轴、2垫片、3下球头销、4下摆臂、5螺旋弹簧、6筒式减振器、7橡胶垫圈、8下缓冲块、9转向节、10上缓冲块、11上摆臂、12调整垫片、13弹簧、14上球头销、15上摆臂轴、16车架横梁。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e5.  
+- **load_path**: 断开式转向桥悬架的最大变形由上、下分置的两个缓冲块限制；路面对车轮的垂直力依次经转向节、下球头销、下摆臂和螺旋弹簧传到车架；纵向力、侧向力及其力矩均由转向节和导向机构（上、下摆臂及上、下球头销）传递；为可靠传递这些力与力矩，悬架须有足够的纵向和侧向刚度，故上、下两摆臂均做成叉形刚性架，内端为宽端、外端为窄端。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e6.  
+- **defined_as**: 无车轴断开式转向桥（图20-4）没有车轴，仅由一些杆系组成，具备承载和转向功能，适用于微型客车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e7, book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p160:e1.  
+- **labels_parts**: 图20-4（无车轴断开式转向桥）图注标注的件号与部件对应为：1车轮、2减振器、3上支点总成、4缓冲弹簧、5转向节、6大球头销总成、7横向稳定杆总成、8左梯形臂、9小球头销总成、10左横拉杆、11主转向臂、12右横拉杆、13右梯形臂、14悬臂总成、15中臂、16纵拉杆、17纵拉杆球头、18转向限位螺钉座、19转向限位杆、20转向限位螺钉。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p160:e2.  
+- **defined_as**: 能实现车轮转向和驱动的车桥称为转向驱动桥；前轮驱动和四轮驱动汽车的前桥为转向驱动桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p160:e1.  
+- **composed_of**: 整体式转向驱动桥在结构上与一般驱动桥一样，具有主减速器、差速器、转向节壳体、主销和轮毂等部件（图20-5）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p160:e1.  
+- **labels_parts**: 图20-5（整体式转向驱动桥示意）图注标注的件号与部件对应为：1主减速器、2主减速器壳、3差速器、4内半轴、5半轴套管、6万向节、7转向节轴颈、8外半轴、9轮毂、10轮毂轴承、11转向节壳体、12主销、13主销轴承、14球形支座。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p160:e3.  
+- **has_feature**: 整体式转向驱动桥与单独驱动桥的不同之处在于：为满足转向需要，半轴被分为与差速器相连的内半轴和与轮毂相连的外半轴两段，两段之间用等角速万向节连接；主销也因此分成上、下两段，分别固定在万向节的球形支座上；转向节轴颈制成空心，以便外半轴从中穿过；转向节的连接叉为球状转向节壳体，既满足转向需要，又适应转向节的传力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e1.  
+- **pairs_with**: 许多现代轿车采用发动机前置前驱动布置，其前桥既是转向桥又是驱动桥，为断开式转向驱动桥；该类型转向驱动桥多与麦弗逊式独立悬架配合使用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e2.  
+- **power_flow**: 上海桑塔纳轿车前转向驱动桥总成（图20-6）中，动力自主减速器与差速器输出，经左、右半轴及左、右内等角速万向节，再由球笼式左、右外半轴凸缘传至左、右两轮毂，驱动车轮旋转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e2.  
+- **labels_parts**: 图20-6（断开式转向驱动桥）图注标注的件号与部件对应为：1转向柱、2外等角速万向节、3左（半轴）传动轴、4悬架摆臂、5悬架臂后端的橡胶金属轴、6横向稳定杆、7发动机悬置、8内等角速万向节、9右（半轴）传动轴、10制动钳、11外半轴凸缘、12减振器支柱、13橡胶金属支架、14齿轮齿条式转向器、15转向减振器、16横拉杆。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e3.  
+- **purpose**: 车轮定位的目的是使汽车保持稳定地直线行驶并使转向轻便，同时减少汽车行驶中对轮胎和转向机件的磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e4.  
+- **defined_as**: 为使汽车稳定直线行驶、转向轻便并减少磨损，转向车轮、转向节和前轴三者在安装上须保持一定的相对位置，这种相对位置反映在主销与前轮的相对安装关系上，称为转向轮定位或前轮定位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e4.  
+- **requirements**: 正确的前轮定位应达到以下效果：直线行驶稳定不摆动；转向时转向盘所需作用力较小；转向结束后转向盘能自动回正；轮胎与地面间不发生滑移以降低油耗；轮胎使用寿命得以延长。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e4.  
+- **has_parameter**: 前轮定位参数之一为主销后倾角（前轮定位参数共四项：主销后倾角、主销内倾角、前轮外倾角及前轮前束）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e5.  
+- **has_parameter**: 前轮定位参数之一为主销内倾角。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e5.  
+- **has_parameter**: 前轮定位参数之一为前轮外倾角。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e5.  
+- **has_parameter**: 前轮定位参数之一为前轮前束。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e5.  
+- **has_parameter**: 传统车轮定位主要指前轮定位，现代汽车同时对后轮进行定位（即四轮定位）；后轮定位参数之一为后轮外倾角。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e5.  
+- **has_parameter**: 后轮定位参数之一为后轮前束。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e5.  
+- **defined_as**: 主销装于前轴上，沿汽车纵向（侧面）看其上端略向后倾，此称主销后倾；主销后倾角即纵向垂直平面内主销轴线与垂线的夹角（图20-7）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p161:e5.  
+- **mechanism**: 主销后倾后，主销轴线与路面的交点a落在车轮与路面接触点b之前，两交点间存在垂直距离l。汽车转弯（图20-7所示为向右转弯）时，离心力使路面产生作用于车轮的侧向反作用力F，F在b点处作用于轮胎，从而形成绕主销的稳定力矩，其方向恰与车轮偏转方向相反，令车轮产生回到中间位置的趋势；直线行驶中车轮偶因阻力而偏转时同样存在该作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e1.  
+- **defined_as**: 主销后倾形成的绕主销稳定力矩为M=Fl，其中F为路面对车轮的侧向反作用力，l为主销轴线与路面的交点a到车轮与路面接触点b之间的垂直距离；该力矩方向与车轮偏转方向相反。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e2.  
+- **effect**: 主销后倾所起的作用在于维持汽车直线行驶的稳定性，并促使转弯后的前轮自动回正；后倾角越大、车速越高，前轮稳定性越强，但后倾角过大将使转向盘沉重，一般控制在3°以内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e1.  
+  Counterexamples: 后；倾；角；过；大；会；造；成；转；向；盘；沉；重
+- **condition_value**: 现代高速轿车轮胎气压低、弹性较大，行驶时轮胎与地面的接触面中心向后移，使稳定力矩增大，因此其主销后倾角可小到接近零，甚至取负值，也就是主销前倾。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e1.  
+- **formed_by**: 主销后倾角通常在前轴、钢板弹簧与车架三者装配时形成——装配使前轴断面向后倾斜。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e4.  
+- **defined_as**: 主销装于前轴上，沿横向看其上端略向内倾，此称主销内倾；主销内倾角β即横向垂直平面内主销轴线与垂线的夹角（图20-8）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e5.  
+- **mechanism**: 主销内倾后，主销轴线延长线与地面的交点到车轮中心平面与地面交线的距离c减小，转向时路面作用在转向轮上的阻力矩因力臂c减小而减小，从而减小转向盘操纵力、使转向轻便，并减少从转向轮传到转向盘上的冲击力；车轮转向或偏转时有向下陷入地平面的倾向，实际只能使转向轮连同汽车前部向上抬起一个相应高度，在汽车本身重力作用下迫使车轮自动回到原来的中间位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e5.  
+- **effect**: 主销内倾的作用是使前轮自动回正、转向轻便；主销内倾角愈大或前轮转角愈大，汽车前部抬得愈高，前轮自动回正作用更明显，但不宜过大，否则会增大轮胎与路面的摩擦阻力，使转向变得很沉重并加速轮胎磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e5.  
+  Counterexamples: 内；倾；角；过；大；使；转；向；沉；重；并；加；速；轮；胎；磨；损
+- **has_limit**: 主销内倾角控制在5°～8°之间为宜；该角度由前轴制造时使主销孔轴线的上端向内倾斜而获得。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e5.  
+- **compared_with**: 主销后倾与主销内倾均能促使转向自动回正并维持直线行驶位置，但二者有别：后倾的回正作用随车速变化，内倾的回正作用几乎不受车速影响；故高速时后倾回正占主导，低速时主要依靠内倾回正；直线行驶中前轮偶受冲击而偏转，同样主要依靠内倾来回正。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e6.  
+- **defined_as**: 若前轮旋转平面的上端略向外倾，称为前轮外倾；前轮外倾角α即前轮旋转平面与纵向垂直平面所成的夹角（图20-8a）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e8.  
+- **effect**: 前轮外倾的作用在于提高前轮工作的安全性并使操纵轻便：考虑到主销与衬套间、轮毂与轴承处等均有间隙，若空车时车轮垂直于地面，则满载后车桥会因承载而变形……（原句跨入下一页pdf 163，超出本章范围，后续未抽取）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p162:e8.  
+- **has_part**: 断开式转向桥（红旗7560型轿车实例）通过上、下球头销与转向节相连，转向节是其组成部分之一。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p159:e4.  

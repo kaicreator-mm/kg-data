@@ -35,7 +35,7 @@
     {
       "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
       "@type": "auto:KnowledgeGraph",
-      "canonicalJson": "{\"book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"coverage_summary\":{\"assets_processed\":214,\"assets_total\":343,\"pages_blocked\":173,\"pages_processed\":127,\"pages_total\":300,\"sections_closed\":19,\"sections_total\":19},\"generation_receipt\":{\"chapters\":[\"c07\",\"c06s2\",\"c08\",\"c08b\",\"c08c\",\"c08d\",\"c08e\",\"c08f\",\"c08g\",\"c08h\",\"c09a\",\"c09b\",\"c09c\",\"c09d\",\"c09e\",\"c09f\",\"c10a\",\"c10b\",\"c10c\"],\"extractors\":[\"glm-flash-free\",\"glm-flash-user\",\"kimi-executor\",\"kimi-for-coding\",\"main-session (GLM-5.4)\",\"main-session (kimi-executor observations; claims completed by main session after kimi 5h-quota interruption)\",\"zcode-subagent (kimi-for-coding)\"],\"generated_utc\":\"2026-12-03T20:10:28+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"dcb4645196ba230f157282899851b8c4a5d1de8d11bcbee7e1b67cac5df7c862\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":16,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":146,\"id\":\"c07\",\"label\":\"第七章 发动机点火系与起动系\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":139},{\"end_pdf_page\":138,\"id\":\"c06s2\",\"label\":\"第六章第二节 发动机润滑系\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":128},{\"end_pdf_page\":155,\"id\":\"c08\",\"label\":\"第八章 汽车传动系：第一节 概述 + 第二节 手动传动装置（前段，至离合器）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":147},{\"end_pdf_page\":161,\"id\":\"c08b\",\"label\":\"第八章第二节（续）手动变速器：图 8-18 至图 8-28、传动比公式、五条动力传递路线（pdf 156-161）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":156},{\"end_pdf_page\":167,\"id\":\"c08c\",\"label\":\"第八章第二节（续）输入轴/输出轴分解图（图8-30、8-31）、表 8-1 桑塔纳 2000 轿车变速器动力传动路线、（四）三轴式变速器的变速传动机构（CA1092 六档变速器，图8-32）、（五）同步器：锁环式惯性同步器的构造（图8-33、8-34）与工作原理（图8-35）；锁销式开头（页末截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":162},{\"end_pdf_page\":173,\"id\":\"c08d\",\"label\":\"第八章第二节（续）锁销式惯性同步器（EQ1092 四、五档，图8-36）+（六）变速器操纵机构：直接操纵式（CA1092，图8-37）、远距离操纵式（桑塔纳 2000，图8-38、8-39）、换档锁装置（自锁 图8-40、互锁 图8-41/8-42、倒档锁 图8-43）+（七）分动器：齿轮传动机构（行星齿轮式两输出轴，图8-44）与操纵机构\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":168},{\"end_pdf_page\":179,\"id\":\"c08e\",\"label\":\"第八章（七）分动器操纵机构收尾（图8-45）+ 第三节 自动传动装置：AT/MT/DCT/CVT/ECVT、电控液力自动变速器五大组成、液力变矩器与锁止控制、齿轮变速机构与特征方程、换档执行机构（表8-2）、液压与电子控制系统开头\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":174},{\"end_pdf_page\":185,\"id\":\"c08f\",\"label\":\"第八章 电控液力自动变速器：电液控制系统组成与控制过程、控制原理、档位介绍（P/R/N/D/3/2/L 与闭锁档）、三、双离合器自动变速器（迈腾 02E K1/K2 与动力换档）、四、电控机械无级自动变速器（奥迪 A6 01J 传动路线与链式关键部件）+ 第四节 万向传动装置：一、组成、功用及其应用\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":180},{\"end_pdf_page\":191,\"id\":\"c08g\",\"label\":\"第八章 第四节 万向传动装置：二、万向节（刚性/挠性、十字轴式与不等速性、双十字轴等速传动两条件、等速万向节与球笼式 42°）+ 三、传动轴（功用、管式/实心、动平衡、CA1092、分段与中间支承）+ 第五节 驱动桥：一、功用组成分类 + 二、主减速器开头（EQ1090E i0=6.33）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":186},{\"end_pdf_page\":197,\"id\":\"c08h\",\"label\":\"第八章 二、主减速器收尾（图8-75/8-76、准双曲面齿轮、双级/贯通式）+ 三、差速器（功用种类、锥齿轮差速器结构与三工况原理、图8-82）+ 四、半轴（全浮式/半浮式，图8-83~8-85）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":192},{\"end_pdf_page\":203,\"id\":\"c09a\",\"label\":\"第九章 汽车行驶系：第一节 组成与功用 + 第二节 车架（边梁式/X形/梯形、中梁式、承载式车身）+ 第三节 车桥（功用种类、转向桥、转向驱动桥，图9-1~9-10，未完）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":198},{\"end_pdf_page\":209,\"id\":\"c09b\",\"label\":\"第九章 第三节 车桥（续）：整体式与断开式转向驱动桥（图9-9/9-10）、传动半轴总成（图9-11）+ 四、支持桥（奥迪 100，图9-12）+ 五、转向轮定位（主销后倾/内倾、车轮外倾、前轮前束，图9-13~9-18）+ 第四节 车轮与轮胎开头\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":204},{\"end_pdf_page\":215,\"id\":\"c09c\",\"label\":\"第九章 第四节 车轮与轮胎：车轮功用/组成/类型、轮辋规格代号、轮胎功用/分类/结构（斜交/子午线）、规格标记、胎面花纹 + 表9-1（图9-19~9-28）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":210},{\"end_pdf_page\":221,\"id\":\"c09d\",\"label\":\"第九章 第五节 悬架：一、悬架组成与功用、二、悬架主要部件（弹性元件：钢板弹簧/螺旋弹簧/扭杆弹簧/气体弹簧；减振器：双向作用筒式，图9-29~9-38，图9-39 起续于 pdf 222）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":216},{\"end_pdf_page\":227,\"id\":\"c09e\",\"label\":\"第九章 第五节 悬架（续）：三、非独立悬架（纵置板簧式 解放CA1091、螺旋弹簧 奥迪100、空气弹簧）+ 四、独立悬架（定义/优缺点、双纵臂扭杆、烛式/麦弗逊、多连杆式；图9-39~9-47；「五、电控悬架」续于 pdf 228）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":222},{\"end_pdf_page\":233,\"id\":\"c09f\",\"label\":\"第九章收尾（五、电控悬架：主动/半主动、三菱 GALANT A-ECS、LEXUS LS400；图9-48~9-51；思考题仅登记）+ 第十章 汽车转向系开头（功用、机械/动力转向系、转向中心 cotα=cotβ+B/L、Rmin=L/sinαmax、自由行程 10°～15°、转向操纵机构；图10-1~10-5）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":228},{\"end_pdf_page\":239,\"id\":\"c10a\",\"label\":\"第十章 二、转向器（齿轮齿条式、循环球-齿条齿扇式 效率 90%～95%）+ 三、转向传动机构（转向梯形三种布置 BJ2020N、与独立悬架配用、奥迪100）+ 第三节 动力转向系（常压式/常流式、整体式；图10-6~10-15）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":234},{\"end_pdf_page\":245,\"id\":\"c10b\",\"label\":\"第十章收尾（四、电子控制动力转向系：电动助力定义/优点/75A 原理、花冠 EMPS 三特点；思考题仅登记）+ 第十一章 汽车制动系开头（功用、行车/驻车、能源与回路分类、七条要求、组成四部分、图11-1 工作原理、第二节液压制动系与奥迪100 双回路交叉布置；图10-16/10-17、11-1~11-3）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":240},{\"end_pdf_page\":251,\"id\":\"c10c\",\"label\":\"第十一章第二节（续）：双回路布置适用车型 + 二、制动主缸（串联双腔、工作过程四阶段与两种漏油失效）+ 三、制动轮缸（三类型）+ 四、真空助力器（单膜片 A-B 腔加力、三模式、失效）+ 五、车轮制动器（鼓式四分类：领从蹄/双领蹄/双向双领蹄/自增力式开头；图11-4~11-13）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":246}],\"source\":{\"drive_file_id\":\"17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"edition\":\"第2版\",\"isbn\":null,\"pdf_page_count\":300,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"dcb4645196ba230f157282899851b8c4a5d1de8d11bcbee7e1b67cac5df7c862\",\"title\":\"汽车构造（第2版）\"}}",
+      "canonicalJson": "{\"book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"coverage_summary\":{\"assets_processed\":214,\"assets_total\":350,\"pages_blocked\":167,\"pages_processed\":133,\"pages_total\":300,\"sections_closed\":20,\"sections_total\":20},\"generation_receipt\":{\"chapters\":[\"c07\",\"c06s2\",\"c08\",\"c08b\",\"c08c\",\"c08d\",\"c08e\",\"c08f\",\"c08g\",\"c08h\",\"c09a\",\"c09b\",\"c09c\",\"c09d\",\"c09e\",\"c09f\",\"c10a\",\"c10b\",\"c10c\",\"c10d\"],\"extractors\":[\"glm-flash-free\",\"glm-flash-user\",\"kimi-executor\",\"kimi-for-coding\",\"main-session (GLM-5.4)\",\"main-session (kimi-executor observations; claims completed by main session after kimi 5h-quota interruption)\",\"zcode-subagent (kimi-for-coding)\"],\"generated_utc\":\"2026-12-03T20:28:08+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"dcb4645196ba230f157282899851b8c4a5d1de8d11bcbee7e1b67cac5df7c862\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":17,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":146,\"id\":\"c07\",\"label\":\"第七章 发动机点火系与起动系\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":139},{\"end_pdf_page\":138,\"id\":\"c06s2\",\"label\":\"第六章第二节 发动机润滑系\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":128},{\"end_pdf_page\":155,\"id\":\"c08\",\"label\":\"第八章 汽车传动系：第一节 概述 + 第二节 手动传动装置（前段，至离合器）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":147},{\"end_pdf_page\":161,\"id\":\"c08b\",\"label\":\"第八章第二节（续）手动变速器：图 8-18 至图 8-28、传动比公式、五条动力传递路线（pdf 156-161）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":156},{\"end_pdf_page\":167,\"id\":\"c08c\",\"label\":\"第八章第二节（续）输入轴/输出轴分解图（图8-30、8-31）、表 8-1 桑塔纳 2000 轿车变速器动力传动路线、（四）三轴式变速器的变速传动机构（CA1092 六档变速器，图8-32）、（五）同步器：锁环式惯性同步器的构造（图8-33、8-34）与工作原理（图8-35）；锁销式开头（页末截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":162},{\"end_pdf_page\":173,\"id\":\"c08d\",\"label\":\"第八章第二节（续）锁销式惯性同步器（EQ1092 四、五档，图8-36）+（六）变速器操纵机构：直接操纵式（CA1092，图8-37）、远距离操纵式（桑塔纳 2000，图8-38、8-39）、换档锁装置（自锁 图8-40、互锁 图8-41/8-42、倒档锁 图8-43）+（七）分动器：齿轮传动机构（行星齿轮式两输出轴，图8-44）与操纵机构\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":168},{\"end_pdf_page\":179,\"id\":\"c08e\",\"label\":\"第八章（七）分动器操纵机构收尾（图8-45）+ 第三节 自动传动装置：AT/MT/DCT/CVT/ECVT、电控液力自动变速器五大组成、液力变矩器与锁止控制、齿轮变速机构与特征方程、换档执行机构（表8-2）、液压与电子控制系统开头\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":174},{\"end_pdf_page\":185,\"id\":\"c08f\",\"label\":\"第八章 电控液力自动变速器：电液控制系统组成与控制过程、控制原理、档位介绍（P/R/N/D/3/2/L 与闭锁档）、三、双离合器自动变速器（迈腾 02E K1/K2 与动力换档）、四、电控机械无级自动变速器（奥迪 A6 01J 传动路线与链式关键部件）+ 第四节 万向传动装置：一、组成、功用及其应用\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":180},{\"end_pdf_page\":191,\"id\":\"c08g\",\"label\":\"第八章 第四节 万向传动装置：二、万向节（刚性/挠性、十字轴式与不等速性、双十字轴等速传动两条件、等速万向节与球笼式 42°）+ 三、传动轴（功用、管式/实心、动平衡、CA1092、分段与中间支承）+ 第五节 驱动桥：一、功用组成分类 + 二、主减速器开头（EQ1090E i0=6.33）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":186},{\"end_pdf_page\":197,\"id\":\"c08h\",\"label\":\"第八章 二、主减速器收尾（图8-75/8-76、准双曲面齿轮、双级/贯通式）+ 三、差速器（功用种类、锥齿轮差速器结构与三工况原理、图8-82）+ 四、半轴（全浮式/半浮式，图8-83~8-85）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":192},{\"end_pdf_page\":203,\"id\":\"c09a\",\"label\":\"第九章 汽车行驶系：第一节 组成与功用 + 第二节 车架（边梁式/X形/梯形、中梁式、承载式车身）+ 第三节 车桥（功用种类、转向桥、转向驱动桥，图9-1~9-10，未完）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":198},{\"end_pdf_page\":209,\"id\":\"c09b\",\"label\":\"第九章 第三节 车桥（续）：整体式与断开式转向驱动桥（图9-9/9-10）、传动半轴总成（图9-11）+ 四、支持桥（奥迪 100，图9-12）+ 五、转向轮定位（主销后倾/内倾、车轮外倾、前轮前束，图9-13~9-18）+ 第四节 车轮与轮胎开头\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":204},{\"end_pdf_page\":215,\"id\":\"c09c\",\"label\":\"第九章 第四节 车轮与轮胎：车轮功用/组成/类型、轮辋规格代号、轮胎功用/分类/结构（斜交/子午线）、规格标记、胎面花纹 + 表9-1（图9-19~9-28）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":210},{\"end_pdf_page\":221,\"id\":\"c09d\",\"label\":\"第九章 第五节 悬架：一、悬架组成与功用、二、悬架主要部件（弹性元件：钢板弹簧/螺旋弹簧/扭杆弹簧/气体弹簧；减振器：双向作用筒式，图9-29~9-38，图9-39 起续于 pdf 222）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":216},{\"end_pdf_page\":227,\"id\":\"c09e\",\"label\":\"第九章 第五节 悬架（续）：三、非独立悬架（纵置板簧式 解放CA1091、螺旋弹簧 奥迪100、空气弹簧）+ 四、独立悬架（定义/优缺点、双纵臂扭杆、烛式/麦弗逊、多连杆式；图9-39~9-47；「五、电控悬架」续于 pdf 228）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":222},{\"end_pdf_page\":233,\"id\":\"c09f\",\"label\":\"第九章收尾（五、电控悬架：主动/半主动、三菱 GALANT A-ECS、LEXUS LS400；图9-48~9-51；思考题仅登记）+ 第十章 汽车转向系开头（功用、机械/动力转向系、转向中心 cotα=cotβ+B/L、Rmin=L/sinαmax、自由行程 10°～15°、转向操纵机构；图10-1~10-5）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":228},{\"end_pdf_page\":239,\"id\":\"c10a\",\"label\":\"第十章 二、转向器（齿轮齿条式、循环球-齿条齿扇式 效率 90%～95%）+ 三、转向传动机构（转向梯形三种布置 BJ2020N、与独立悬架配用、奥迪100）+ 第三节 动力转向系（常压式/常流式、整体式；图10-6~10-15）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":234},{\"end_pdf_page\":245,\"id\":\"c10b\",\"label\":\"第十章收尾（四、电子控制动力转向系：电动助力定义/优点/75A 原理、花冠 EMPS 三特点；思考题仅登记）+ 第十一章 汽车制动系开头（功用、行车/驻车、能源与回路分类、七条要求、组成四部分、图11-1 工作原理、第二节液压制动系与奥迪100 双回路交叉布置；图10-16/10-17、11-1~11-3）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":240},{\"end_pdf_page\":251,\"id\":\"c10c\",\"label\":\"第十一章第二节（续）：双回路布置适用车型 + 二、制动主缸（串联双腔、工作过程四阶段与两种漏油失效）+ 三、制动轮缸（三类型）+ 四、真空助力器（单膜片 A-B 腔加力、三模式、失效）+ 五、车轮制动器（鼓式四分类：领从蹄/双领蹄/双向双领蹄/自增力式开头；图11-4~11-13）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":246},{\"end_pdf_page\":257,\"id\":\"c10d\",\"label\":\"第十一章（续）双向自增力式收尾 +（二）盘式制动器（钳盘式定钳/浮钳、全盘式；盘式 vs 鼓式优缺点；图11-14~11-17）+ 第三节 气压制动系开头（解放CA1091 双回路、0.8/0.85/0.45MPa、空气压缩机及调压阀、制动阀 CA1092 串联双腔结构；图11-18~11-20；制动阀工作过程续于 pdf 258）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":252}],\"source\":{\"drive_file_id\":\"17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"edition\":\"第2版\",\"isbn\":null,\"pdf_page_count\":300,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"dcb4645196ba230f157282899851b8c4a5d1de8d11bcbee7e1b67cac5df7c862\",\"title\":\"汽车构造（第2版）\"}}",
       "ontologyVersion": "automotive-books-kg-ontology-1.0",
       "reviewStatus": "GENERATED_REVIEW_PENDING",
       "schemaVersion": "1.0.0"
@@ -8415,6 +8415,306 @@
       "domain": "",
       "kind": "component",
       "label": "起动继电器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2001",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2001\",\"kind\":\"Component\",\"label\":\"双向自增力式制动器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "双向自增力式制动器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2002",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2002\",\"kind\":\"Component\",\"label\":\"盘式制动器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "盘式制动器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2003",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2003\",\"kind\":\"Component\",\"label\":\"钳盘式制动器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "钳盘式制动器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2004",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "重型和超重型载货汽车",
+      "canonicalJson": "{\"applicability\":\"重型和超重型载货汽车\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2004\",\"kind\":\"Component\",\"label\":\"全盘式制动器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "全盘式制动器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2005",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2005\",\"kind\":\"Component\",\"label\":\"定钳盘式制动器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "定钳盘式制动器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2006",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "轿车及轻型载货汽车",
+      "canonicalJson": "{\"applicability\":\"轿车及轻型载货汽车\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2006\",\"kind\":\"Component\",\"label\":\"浮钳盘式制动器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "浮钳盘式制动器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2007",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2007\",\"kind\":\"Component\",\"label\":\"制动盘\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "制动盘"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2008",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2008\",\"kind\":\"Component\",\"label\":\"制动钳\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "制动钳"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2009",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2009\",\"kind\":\"Component\",\"label\":\"鼓式制动器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "鼓式制动器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2010",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "中型和重型载货汽车",
+      "canonicalJson": "{\"applicability\":\"中型和重型载货汽车\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2010\",\"kind\":\"System\",\"label\":\"气压式制动传动装置\"}",
+      "domain": "",
+      "kind": "System",
+      "label": "气压式制动传动装置"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2011",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "解放CA1091型汽车",
+      "canonicalJson": "{\"applicability\":\"解放CA1091型汽车\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2011\",\"kind\":\"System\",\"label\":\"解放CA1091型汽车双回路气压制动系统\"}",
+      "domain": "",
+      "kind": "System",
+      "label": "解放CA1091型汽车双回路气压制动系统"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2012",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2012\",\"kind\":\"Component\",\"label\":\"湿储气筒\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "湿储气筒"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2013",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2013\",\"kind\":\"Component\",\"label\":\"储气筒\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "储气筒"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2014",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2014\",\"kind\":\"Component\",\"label\":\"串联双腔式制动阀\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "串联双腔式制动阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2015",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2015\",\"kind\":\"Component\",\"label\":\"气压调节阀\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "气压调节阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2016",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2016\",\"kind\":\"Component\",\"label\":\"安全阀\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "安全阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2017",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2017\",\"kind\":\"Component\",\"label\":\"气压过低报警开关\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "气压过低报警开关"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2018",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2018\",\"kind\":\"Component\",\"label\":\"挂车制动控制阀\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "挂车制动控制阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2019",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2019\",\"kind\":\"Component\",\"label\":\"双指针空气压力表\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "双指针空气压力表"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2020",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2020\",\"kind\":\"Component\",\"label\":\"空气压缩机\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "空气压缩机"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2021",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2021\",\"kind\":\"Component\",\"label\":\"调压阀\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "调压阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2022",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2022\",\"kind\":\"Component\",\"label\":\"制动阀\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "制动阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2023",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "解放CA1092型汽车",
+      "canonicalJson": "{\"applicability\":\"解放CA1092型汽车\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2023\",\"kind\":\"Component\",\"label\":\"解放CA1092型汽车串联双腔活塞式制动阀\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "解放CA1092型汽车串联双腔活塞式制动阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2024",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2024\",\"kind\":\"Component\",\"label\":\"制动气室\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "制动气室"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2025",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2025\",\"kind\":\"Component\",\"label\":\"矩形橡胶密封圈（活塞密封圈）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "矩形橡胶密封圈（活塞密封圈）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2026",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2026\",\"kind\":\"Component\",\"label\":\"导向销橡胶衬套\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "导向销橡胶衬套"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2027",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "一汽宝来轿车前轮",
+      "canonicalJson": "{\"applicability\":\"一汽宝来轿车前轮\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2027\",\"kind\":\"Component\",\"label\":\"一汽宝来轿车前轮制动器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "一汽宝来轿车前轮制动器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2028",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2028\",\"kind\":\"Component\",\"label\":\"制动块\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "制动块"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2029",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2029\",\"kind\":\"Component\",\"label\":\"前制动蹄\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "前制动蹄"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2030",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2030\",\"kind\":\"Component\",\"label\":\"后制动蹄\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "后制动蹄"
     },
     {
       "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k21",
@@ -50131,6 +50431,1229 @@
       "value": "双向自增力式制动器（结构原理见图11-14）行车制动时，两个制动蹄在相同的轮缸促动力 Fs 作用下一起向外张开并压靠到旋转的制动鼓上，摩擦力使两蹄都沿顺时针方向移动；在后制动蹄（件3）尚未顶靠支承销（件5）之前，前制动蹄（件1）与制动鼓产生的切向合力绕下支点的力矩同促动力造成的力矩同向，因此前蹄为领蹄。"
     },
     {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0001",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"倒\",\"车\",\"制\",\"动\",\"工\",\"况\",\"；\",\"前\",\"进\",\"制\",\"动\",\"时\",\"后\",\"制\",\"动\",\"蹄\",\"顶\",\"靠\",\"支\",\"承\",\"销\",\"后\",\"亦\",\"转\",\"为\",\"领\",\"蹄\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0001\",\"object_id\":null,\"predicate\":\"has_behavior\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"双向自增力式制动器在倒车制动时两制动蹄的工作情况与前进制动时正好相反，此时自动增力效果由前制动蹄获得（后制动蹄顶靠支承销后也成为领蹄且对制动鼓的压力比前制动蹄更大，是前进制动时的情形）。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2001\",\"unknowns\":\"\",\"value\":\"倒车制动时前制动蹄具有自动增力效果\"}",
+      "conditions": [
+        "倒",
+        "车",
+        "制",
+        "动",
+        "工",
+        "况",
+        "；",
+        "前",
+        "进",
+        "制",
+        "动",
+        "时",
+        "后",
+        "制",
+        "动",
+        "蹄",
+        "顶",
+        "靠",
+        "支",
+        "承",
+        "销",
+        "后",
+        "亦",
+        "转",
+        "为",
+        "领",
+        "蹄",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_behavior",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "双向自增力式制动器在倒车制动时两制动蹄的工作情况与前进制动时正好相反，此时自动增力效果由前制动蹄获得（后制动蹄顶靠支承销后也成为领蹄且对制动鼓的压力比前制动蹄更大，是前进制动时的情形）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2001",
+      "unknowns": "",
+      "value": "倒车制动时前制动蹄具有自动增力效果"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0002",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0002\",\"object_id\":null,\"predicate\":\"named_because\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"由于在行车制动和倒车制动两种工况下该制动器都能产生自动增力作用，因此被称为双向自增力式制动器。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2001\",\"unknowns\":\"\",\"value\":\"行车与倒车制动时均有自动增力作用\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e1"
+      ],
+      "measurement": null,
+      "predicate": "named_because",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "由于在行车制动和倒车制动两种工况下该制动器都能产生自动增力作用，因此被称为双向自增力式制动器。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2001",
+      "unknowns": "",
+      "value": "行车与倒车制动时均有自动增力作用"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0003",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e3\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0003\",\"object_id\":null,\"predicate\":\"has_figure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图11-14为双向自增力式制动器示意图，图注标注的件号为：1—前制动蹄，2—可调顶杆，3—后制动蹄，4—制动轮缸，5—支承销（仅按图注登记，图未目检）。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2001\",\"unknowns\":\"图形本体未目检（reader 无图像输入）\",\"value\":\"图11-14：1—前制动蹄 2—可调顶杆 3—后制动蹄 4—制动轮缸 5—支承销\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_figure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图11-14为双向自增力式制动器示意图，图注标注的件号为：1—前制动蹄，2—可调顶杆，3—后制动蹄，4—制动轮缸，5—支承销（仅按图注登记，图未目检）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2001",
+      "unknowns": "图形本体未目检（reader 无图像输入）",
+      "value": "图11-14：1—前制动蹄 2—可调顶杆 3—后制动蹄 4—制动轮缸 5—支承销"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0004",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e2\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0004\",\"object_id\":null,\"predicate\":\"has_definition\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"盘式制动器摩擦副中的旋转元件是一个以端面进行工作的金属圆盘，该圆盘称为制动盘；其固定元件有多种结构形式。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2002\",\"unknowns\":\"\",\"value\":\"旋转元件为以端面工作的金属圆盘（制动盘）\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_definition",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "盘式制动器摩擦副中的旋转元件是一个以端面进行工作的金属圆盘，该圆盘称为制动盘；其固定元件有多种结构形式。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2002",
+      "unknowns": "",
+      "value": "旋转元件为以端面工作的金属圆盘（制动盘）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0005",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"按\",\"固\",\"定\",\"元\",\"件\",\"结\",\"构\",\"形\",\"式\",\"分\",\"类\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e2\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0005\",\"object_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2003\",\"predicate\":\"has_subtype\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"根据固定元件的结构形式不同，盘式制动器大体可分为两类，其中一类为钳盘式制动器。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2002\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "按",
+        "固",
+        "定",
+        "元",
+        "件",
+        "结",
+        "构",
+        "形",
+        "式",
+        "分",
+        "类",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2003",
+      "predicate": "has_subtype",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "根据固定元件的结构形式不同，盘式制动器大体可分为两类，其中一类为钳盘式制动器。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2002",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0006",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"按\",\"固\",\"定\",\"元\",\"件\",\"结\",\"构\",\"形\",\"式\",\"分\",\"类\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e2\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0006\",\"object_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2004\",\"predicate\":\"has_subtype\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"根据固定元件的结构形式不同，盘式制动器大体可分为两类，其中另一类为全盘式制动器。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2002\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "按",
+        "固",
+        "定",
+        "元",
+        "件",
+        "结",
+        "构",
+        "形",
+        "式",
+        "分",
+        "类",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2004",
+      "predicate": "has_subtype",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "根据固定元件的结构形式不同，盘式制动器大体可分为两类，其中另一类为全盘式制动器。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2002",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0007",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e2\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0007\",\"object_id\":null,\"predicate\":\"has_structure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"钳盘式制动器的固定元件是制动块，它由工作面积不大的摩擦块和金属背板组成，每个制动器装2～4块；制动块连同其促动装置安装在一个钳型支架内，该支架横跨制动盘的两侧，合起来总称为制动钳。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2003\",\"unknowns\":\"\",\"value\":\"每个制动器中2～4块制动块\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_structure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "钳盘式制动器的固定元件是制动块，它由工作面积不大的摩擦块和金属背板组成，每个制动器装2～4块；制动块连同其促动装置安装在一个钳型支架内，该支架横跨制动盘的两侧，合起来总称为制动钳。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2003",
+      "unknowns": "",
+      "value": "每个制动器中2～4块制动块"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0008",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"按\",\"制\",\"动\",\"钳\",\"结\",\"构\",\"形\",\"式\",\"分\",\"类\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e2\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0008\",\"object_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2005\",\"predicate\":\"has_subtype\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"钳盘式制动器根据制动钳的结构形式不同分为两种，其中一种为定钳盘式制动器。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2003\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "按",
+        "制",
+        "动",
+        "钳",
+        "结",
+        "构",
+        "形",
+        "式",
+        "分",
+        "类",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2005",
+      "predicate": "has_subtype",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "钳盘式制动器根据制动钳的结构形式不同分为两种，其中一种为定钳盘式制动器。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2003",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0009",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"按\",\"制\",\"动\",\"钳\",\"结\",\"构\",\"形\",\"式\",\"分\",\"类\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e2\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0009\",\"object_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2006\",\"predicate\":\"has_subtype\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"钳盘式制动器根据制动钳的结构形式不同分为两种，其中另一种为浮钳盘式制动器。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2003\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "按",
+        "制",
+        "动",
+        "钳",
+        "结",
+        "构",
+        "形",
+        "式",
+        "分",
+        "类",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2006",
+      "predicate": "has_subtype",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "钳盘式制动器根据制动钳的结构形式不同分为两种，其中另一种为浮钳盘式制动器。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2003",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0010",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e2\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0010\",\"object_id\":null,\"predicate\":\"has_structure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"在定钳盘式制动器上，制动盘与车轮连接并随之一起转动；制动钳支架跨在制动盘两侧，其中布置轮缸活塞，活塞端部粘有摩擦片；整个制动钳通过螺栓固定在桥壳或转向节上，既不能转动，也无法沿轴向移动。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2005\",\"unknowns\":\"\",\"value\":\"制动钳固定于桥壳或转向节，不能旋转或轴向移动\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_structure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "在定钳盘式制动器上，制动盘与车轮连接并随之一起转动；制动钳支架跨在制动盘两侧，其中布置轮缸活塞，活塞端部粘有摩擦片；整个制动钳通过螺栓固定在桥壳或转向节上，既不能转动，也无法沿轴向移动。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2005",
+      "unknowns": "",
+      "value": "制动钳固定于桥壳或转向节，不能旋转或轴向移动"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0011",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e4\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0011\",\"object_id\":null,\"predicate\":\"has_figure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图11-15为定钳盘式制动器结构简图，图注标注的件号为：1—制动钳支架，2—摩擦片，3—轮缸活塞，4—制动盘，5—密封圈（仅按图注登记，图未目检）。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2005\",\"unknowns\":\"图形本体未目检（reader 无图像输入）\",\"value\":\"制动钳支架(1)、摩擦片(2)、轮缸活塞(3)、制动盘(4)、密封圈(5)\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_figure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图11-15为定钳盘式制动器结构简图，图注标注的件号为：1—制动钳支架，2—摩擦片，3—轮缸活塞，4—制动盘，5—密封圈（仅按图注登记，图未目检）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2005",
+      "unknowns": "图形本体未目检（reader 无图像输入）",
+      "value": "制动钳支架(1)、摩擦片(2)、轮缸活塞(3)、制动盘(4)、密封圈(5)"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0012",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"制\",\"动\",\"过\",\"程\",\"中\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0012\",\"object_id\":null,\"predicate\":\"has_behavior\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"定钳盘式制动器制动时，高压制动液被压入两侧制动轮缸推动轮缸活塞，使两个制动摩擦片同时压向制动盘而产生制动作用；此时活塞上矩形橡胶密封圈的刃边在活塞摩擦力作用下产生弹性变形，其极限变形量应等于制动器间隙为设定值时完全制动所需的活塞行程。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2005\",\"unknowns\":\"\",\"value\":\"密封圈极限变形量等于完全制动所需活塞行程\"}",
+      "conditions": [
+        "制",
+        "动",
+        "过",
+        "程",
+        "中",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_behavior",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "定钳盘式制动器制动时，高压制动液被压入两侧制动轮缸推动轮缸活塞，使两个制动摩擦片同时压向制动盘而产生制动作用；此时活塞上矩形橡胶密封圈的刃边在活塞摩擦力作用下产生弹性变形，其极限变形量应等于制动器间隙为设定值时完全制动所需的活塞行程。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2005",
+      "unknowns": "",
+      "value": "密封圈极限变形量等于完全制动所需活塞行程"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0013",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"解\",\"除\",\"制\",\"动\",\"时\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0013\",\"object_id\":null,\"predicate\":\"has_behavior\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"定钳盘式制动器解除制动时，活塞在密封圈的弹力作用下回位，直到密封圈变形完全消失为止，此时摩擦片与制动盘之间的间隙就是设定间隙。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2005\",\"unknowns\":\"\",\"value\":\"解除制动时靠密封圈弹力回位至设定间隙\"}",
+      "conditions": [
+        "解",
+        "除",
+        "制",
+        "动",
+        "时",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_behavior",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "定钳盘式制动器解除制动时，活塞在密封圈的弹力作用下回位，直到密封圈变形完全消失为止，此时摩擦片与制动盘之间的间隙就是设定间隙。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2005",
+      "unknowns": "",
+      "value": "解除制动时靠密封圈弹力回位至设定间隙"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0014",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"制\",\"动\",\"器\",\"存\",\"在\",\"过\",\"量\",\"间\",\"隙\",\"时\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0014\",\"object_id\":null,\"predicate\":\"has_behavior\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"若定钳盘式制动器存在过量间隙，制动过程中密封圈的变形一旦到达极限，液压仍会推动轮缸活塞克服密封圈的摩擦力继续前移，直至完全制动；解除制动后，密封圈把活塞拉回的距离正好对应制动器间隙恢复到设定值，间隙自动调整即由此实现。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2005\",\"unknowns\":\"\",\"value\":\"过量间隙经密封圈滑移自动调整\"}",
+      "conditions": [
+        "制",
+        "动",
+        "器",
+        "存",
+        "在",
+        "过",
+        "量",
+        "间",
+        "隙",
+        "时",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_behavior",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "若定钳盘式制动器存在过量间隙，制动过程中密封圈的变形一旦到达极限，液压仍会推动轮缸活塞克服密封圈的摩擦力继续前移，直至完全制动；解除制动后，密封圈把活塞拉回的距离正好对应制动器间隙恢复到设定值，间隙自动调整即由此实现。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2005",
+      "unknowns": "",
+      "value": "过量间隙经密封圈滑移自动调整"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0015",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e2\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0015\",\"object_id\":null,\"predicate\":\"has_structure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"浮钳盘式制动器的制动钳是浮动的，能够相对于制动盘做轴向移动；只在制动盘的内侧设置油缸用以驱动内侧制动块，而外侧制动块附着在钳体上，制动时随制动钳一起做轴向移动。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2006\",\"unknowns\":\"\",\"value\":\"仅内侧设油缸，制动钳可轴向移动\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_structure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "浮钳盘式制动器的制动钳是浮动的，能够相对于制动盘做轴向移动；只在制动盘的内侧设置油缸用以驱动内侧制动块，而外侧制动块附着在钳体上，制动时随制动钳一起做轴向移动。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2006",
+      "unknowns": "",
+      "value": "仅内侧设油缸，制动钳可轴向移动"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0016",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"制\",\"动\",\"过\",\"程\",\"中\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e2\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0016\",\"object_id\":null,\"predicate\":\"has_behavior\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"浮钳盘式制动器制动时，内侧活塞及摩擦片在液压作用力F1作用下向制动盘方向移动并压向制动盘；与此同时，液压的反作用力F2推动制动钳体向相反方向移动，使外侧摩擦片也压靠到制动盘上。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2006\",\"unknowns\":\"\",\"value\":\"液压反作用力推动钳体使外侧摩擦片压靠制动盘\"}",
+      "conditions": [
+        "制",
+        "动",
+        "过",
+        "程",
+        "中",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_behavior",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "浮钳盘式制动器制动时，内侧活塞及摩擦片在液压作用力F1作用下向制动盘方向移动并压向制动盘；与此同时，液压的反作用力F2推动制动钳体向相反方向移动，使外侧摩擦片也压靠到制动盘上。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2006",
+      "unknowns": "",
+      "value": "液压反作用力推动钳体使外侧摩擦片压靠制动盘"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0017",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e2\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0017\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"浮钳盘式制动器导向销上的橡胶衬套能够稍微变形以消除制动器间隙，并且可以使导向销免受泥污；解除制动时，橡胶衬套释放出来的弹性能有助于外侧制动块离开制动盘；活塞密封圈则使活塞回位。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2026\",\"unknowns\":\"\",\"value\":\"消除制动器间隙、防止导向销受泥污、助外侧制动块回位\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "浮钳盘式制动器导向销上的橡胶衬套能够稍微变形以消除制动器间隙，并且可以使导向销免受泥污；解除制动时，橡胶衬套释放出来的弹性能有助于外侧制动块离开制动盘；活塞密封圈则使活塞回位。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2026",
+      "unknowns": "",
+      "value": "消除制动器间隙、防止导向销受泥污、助外侧制动块回位"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0018",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"制\",\"动\",\"器\",\"产\",\"生\",\"过\",\"量\",\"间\",\"隙\",\"时\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e2\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0018\",\"object_id\":null,\"predicate\":\"has_behavior\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"浮钳盘式制动器若产生了过量的间隙，活塞会相对于密封圈滑移，借此实现制动器间隙的自动调整。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2006\",\"unknowns\":\"\",\"value\":\"活塞相对密封圈滑移实现间隙自动调整\"}",
+      "conditions": [
+        "制",
+        "动",
+        "器",
+        "产",
+        "生",
+        "过",
+        "量",
+        "间",
+        "隙",
+        "时",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_behavior",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "浮钳盘式制动器若产生了过量的间隙，活塞会相对于密封圈滑移，借此实现制动器间隙的自动调整。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2006",
+      "unknowns": "",
+      "value": "活塞相对密封圈滑移实现间隙自动调整"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0019",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"与\",\"定\",\"钳\",\"盘\",\"式\",\"制\",\"动\",\"器\",\"对\",\"比\",\"适用对象: 轿车及轻型载货汽车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e2\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0019\",\"object_id\":null,\"predicate\":\"has_advantage\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"同定钳盘式相比，浮钳盘式采用单侧油缸、结构更简单，制动器在轴向与径向上的尺寸都更小，因而有机会布置得离车轮轮毂更近；正因为优点较多，近年来它在轿车及轻型载货汽车上得到了广泛应用。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2006\",\"unknowns\":\"\",\"value\":\"单侧油缸结构简单，轴向与径向尺寸小\"}",
+      "conditions": [
+        "与",
+        "定",
+        "钳",
+        "盘",
+        "式",
+        "制",
+        "动",
+        "器",
+        "对",
+        "比",
+        "适用对象: 轿车及轻型载货汽车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_advantage",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "同定钳盘式相比，浮钳盘式采用单侧油缸、结构更简单，制动器在轴向与径向上的尺寸都更小，因而有机会布置得离车轮轮毂更近；正因为优点较多，近年来它在轿车及轻型载货汽车上得到了广泛应用。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2006",
+      "unknowns": "",
+      "value": "单侧油缸结构简单，轴向与径向尺寸小"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0020",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e4\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0020\",\"object_id\":null,\"predicate\":\"has_figure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图11-16为浮钳盘式制动器结构示意图，图注标注的件号为：1—制动钳体，2—导向销，3—制动钳支架，4—制动盘（仅按图注登记，图未目检）。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2006\",\"unknowns\":\"图形本体未目检（reader 无图像输入）\",\"value\":\"图11-16：1—制动钳体 2—导向销 3—制动钳支架 4—制动盘\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_figure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图11-16为浮钳盘式制动器结构示意图，图注标注的件号为：1—制动钳体，2—导向销，3—制动钳支架，4—制动盘（仅按图注登记，图未目检）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2006",
+      "unknowns": "图形本体未目检（reader 无图像输入）",
+      "value": "图11-16：1—制动钳体 2—导向销 3—制动钳支架 4—制动盘"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0021",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 重型和超重型载货汽车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e3\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0021\",\"object_id\":null,\"predicate\":\"has_structure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"重型和超重型载货汽车需要更大的制动力，因而采用全盘式制动器；这种制动器摩擦副中的固定元件与旋转元件都做成圆盘形，分别叫固定盘和旋转盘，其结构原理同摩擦离合器相似。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2004\",\"unknowns\":\"\",\"value\":\"固定盘与旋转盘均为圆盘形，原理类似摩擦离合器\"}",
+      "conditions": [
+        "适用对象: 重型和超重型载货汽车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_structure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "重型和超重型载货汽车需要更大的制动力，因而采用全盘式制动器；这种制动器摩擦副中的固定元件与旋转元件都做成圆盘形，分别叫固定盘和旋转盘，其结构原理同摩擦离合器相似。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2004",
+      "unknowns": "",
+      "value": "固定盘与旋转盘均为圆盘形，原理类似摩擦离合器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0022",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"与\",\"鼓\",\"式\",\"制\",\"动\",\"器\",\"对\",\"比\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e3\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0022\",\"object_id\":null,\"predicate\":\"has_advantage\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"盘式制动器与鼓式制动器相比的优点：鼓式制动器单面传热、内外两面温差大导致制动鼓变形，长时间制动后制动鼓因高温膨胀而减弱制动效能，而盘式制动器两面传热、圆盘旋转易冷却、不易变形、制动效果好；长时间使用后制动盘因高温膨胀反而使制动作用增强；且结构简单、维修方便、容易实现间隙自动调整。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2002\",\"unknowns\":\"\",\"value\":\"两面传热易冷却、热态下制动作用增强、结构简单维修方便\"}",
+      "conditions": [
+        "与",
+        "鼓",
+        "式",
+        "制",
+        "动",
+        "器",
+        "对",
+        "比",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_advantage",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "盘式制动器与鼓式制动器相比的优点：鼓式制动器单面传热、内外两面温差大导致制动鼓变形，长时间制动后制动鼓因高温膨胀而减弱制动效能，而盘式制动器两面传热、圆盘旋转易冷却、不易变形、制动效果好；长时间使用后制动盘因高温膨胀反而使制动作用增强；且结构简单、维修方便、容易实现间隙自动调整。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2002",
+      "unknowns": "",
+      "value": "两面传热易冷却、热态下制动作用增强、结构简单维修方便"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0023",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e3\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0023\",\"object_id\":null,\"predicate\":\"has_disadvantage\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"盘式制动器的不足在于：摩擦片直接压在圆盘上，不存在自动摩擦增力作用，所以系统里要另外装设动力辅助装置；若要兼用驻车制动，所需加装的驻车制动传动装置比鼓式制动器的复杂，因此把它用于后轮时会受到限制。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2002\",\"unknowns\":\"\",\"value\":\"无自动摩擦增力作用；驻车制动传动装置复杂\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_disadvantage",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "盘式制动器的不足在于：摩擦片直接压在圆盘上，不存在自动摩擦增力作用，所以系统里要另外装设动力辅助装置；若要兼用驻车制动，所需加装的驻车制动传动装置比鼓式制动器的复杂，因此把它用于后轮时会受到限制。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2002",
+      "unknowns": "",
+      "value": "无自动摩擦增力作用；驻车制动传动装置复杂"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0024",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 一汽宝来轿车前轮\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p254:e2\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0024\",\"object_id\":null,\"predicate\":\"has_figure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图11-17为一汽宝来轿车前轮制动器的结构图，图注标注的件号为：1—制动盘，2—制动摩擦片，3—制动钳，4—带环形连接和中空螺栓的制动管，5、8—车轮轴承，6—ABS车轮转速传感器，7—防溅板，9—卡簧，10—带齿圈的轮毂（仅按图注登记，图未目检）。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2027\",\"unknowns\":\"图形本体未目检（reader 无图像输入）\",\"value\":\"制动盘(1)、制动摩擦片(2)、制动钳(3)、带环形连接和中空螺栓的制动管(4)、车轮轴承(5、8)、ABS车轮转速传感器(6)、防溅板(7)、卡簧(9)、带齿圈的轮毂(10)\"}",
+      "conditions": [
+        "适用对象: 一汽宝来轿车前轮"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p254:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_figure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图11-17为一汽宝来轿车前轮制动器的结构图，图注标注的件号为：1—制动盘，2—制动摩擦片，3—制动钳，4—带环形连接和中空螺栓的制动管，5、8—车轮轴承，6—ABS车轮转速传感器，7—防溅板，9—卡簧，10—带齿圈的轮毂（仅按图注登记，图未目检）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2027",
+      "unknowns": "图形本体未目检（reader 无图像输入）",
+      "value": "制动盘(1)、制动摩擦片(2)、制动钳(3)、带环形连接和中空螺栓的制动管(4)、车轮轴承(5、8)、ABS车轮转速传感器(6)、防溅板(7)、卡簧(9)、带齿圈的轮毂(10)"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0025",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 中型和重型载货汽车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p254:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0025\",\"object_id\":null,\"predicate\":\"has_characteristic\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"在各种动力制动传动装置中，气压式出现得最早；它以空气压缩机产生的压缩空气作为制动能源，制动力大、制动灵活，因而被广泛用于中型和重型载货汽车。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2010\",\"unknowns\":\"\",\"value\":\"制动能源为压缩空气，制动力大、制动灵活\"}",
+      "conditions": [
+        "适用对象: 中型和重型载货汽车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p254:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_characteristic",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "在各种动力制动传动装置中，气压式出现得最早；它以空气压缩机产生的压缩空气作为制动能源，制动力大、制动灵活，因而被广泛用于中型和重型载货汽车。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2010",
+      "unknowns": "",
+      "value": "制动能源为压缩空气，制动力大、制动灵活"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0026",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 解放CA1091型汽车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p254:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0026\",\"object_id\":null,\"predicate\":\"has_structure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"解放CA1091型汽车采用双回路气压制动系统。发动机带动空气压缩机，压缩空气先经过单向阀进入湿储气筒；湿储气筒上装有安全阀、取气阀与油水放出阀；压缩空气在筒内得到冷却并完成油水分离，随后经两个单向阀分别送入储气筒的前腔与后腔。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2011\",\"unknowns\":\"\",\"value\":\"空压机经单向阀向湿储气筒供气，冷却油水分离后进储气筒前后腔\"}",
+      "conditions": [
+        "适用对象: 解放CA1091型汽车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p254:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_structure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "解放CA1091型汽车采用双回路气压制动系统。发动机带动空气压缩机，压缩空气先经过单向阀进入湿储气筒；湿储气筒上装有安全阀、取气阀与油水放出阀；压缩空气在筒内得到冷却并完成油水分离，随后经两个单向阀分别送入储气筒的前腔与后腔。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2011",
+      "unknowns": "",
+      "value": "空压机经单向阀向湿储气筒供气，冷却油水分离后进储气筒前后腔"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0027",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 解放CA1091型汽车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p254:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0027\",\"object_id\":null,\"predicate\":\"has_structure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"该系统中，储气筒的前腔与串联双腔式制动阀的上腔相连，用来控制后轮制动；储气筒的后腔与制动阀的下腔相连，用来控制前轮制动。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2011\",\"unknowns\":\"\",\"value\":\"储气筒前腔控制后轮、后腔控制前轮\"}",
+      "conditions": [
+        "适用对象: 解放CA1091型汽车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p254:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_structure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "该系统中，储气筒的前腔与串联双腔式制动阀的上腔相连，用来控制后轮制动；储气筒的后腔与制动阀的下腔相连，用来控制前轮制动。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2011",
+      "unknowns": "",
+      "value": "储气筒前腔控制后轮、后腔控制前轮"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0028",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 解放CA1091型汽车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p254:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0028\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"储气筒前、后两腔的气压还通过三通管分别引到双指针空气压力表的两个传感器上；该压力表的上指针显示储气筒前腔的气压，下指针显示后腔的气压。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2019\",\"unknowns\":\"原文此处作「储气管前腔」，按上下文应为储气筒前腔\",\"value\":\"上指针指示前腔气压，下指针指示后腔气压\"}",
+      "conditions": [
+        "适用对象: 解放CA1091型汽车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p254:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "储气筒前、后两腔的气压还通过三通管分别引到双指针空气压力表的两个传感器上；该压力表的上指针显示储气筒前腔的气压，下指针显示后腔的气压。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2019",
+      "unknowns": "原文此处作「储气管前腔」，按上下文应为储气筒前腔",
+      "value": "上指针指示前腔气压，下指针指示后腔气压"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0029",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"挂\",\"车\",\"采\",\"用\",\"放\",\"气\",\"制\",\"动\",\"适用对象: 解放CA1091型汽车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p254:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0029\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"前制动管路同时还接通挂车制动控制阀，该阀将由湿储气筒通向挂车的通路切断；由于挂车采用放气制动，所以当湿储气筒通往挂车的通路被切断时，挂车也同时制动。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2018\",\"unknowns\":\"\",\"value\":\"切断湿储气筒通往挂车的通路使挂车同时制动\"}",
+      "conditions": [
+        "挂",
+        "车",
+        "采",
+        "用",
+        "放",
+        "气",
+        "制",
+        "动",
+        "适用对象: 解放CA1091型汽车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p254:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "前制动管路同时还接通挂车制动控制阀，该阀将由湿储气筒通向挂车的通路切断；由于挂车采用放气制动，所以当湿储气筒通往挂车的通路被切断时，挂车也同时制动。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2018",
+      "unknowns": "",
+      "value": "切断湿储气筒通往挂车的通路使挂车同时制动"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0030",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 解放CA1091型汽车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p255:e2\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0030\",\"object_id\":null,\"predicate\":\"has_figure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图11-18为解放CA1091型汽车气压制动系统示意图，图注标注的件号为：1—空气压缩机，2—卸荷阀，3—单向阀，4—取气阀，5—湿储气筒，6—油水放出阀，7—安全阀，8—单向阀，9—挂车制动控制阀，10—分离开关，11—连接头，12—气压过低报警开关，13—后轮制动气室，14、17—制动灯开关，15—储气筒，16—串联双腔式制动阀，18—前轮制动气室，19—双指针空气压力表，20—气压调节阀（仅按图注登记，图未目检）。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2011\",\"unknowns\":\"图形本体未目检（reader 无图像输入）\",\"value\":\"空气压缩机(1)、卸荷阀(2)、单向阀(3、8)、取气阀(4)、湿储气筒(5)、油水放出阀(6)、安全阀(7)、挂车制动控制阀(9)、分离开关(10)、连接头(11)、气压过低报警开关(12)、后轮制动气室(13)、制动灯开关(14、17)、储气筒(15)、串联双腔式制动阀(16)、前轮制动气室(18)、双指针空气压力表(19)、气压调节阀(20)\"}",
+      "conditions": [
+        "适用对象: 解放CA1091型汽车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p255:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_figure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图11-18为解放CA1091型汽车气压制动系统示意图，图注标注的件号为：1—空气压缩机，2—卸荷阀，3—单向阀，4—取气阀，5—湿储气筒，6—油水放出阀，7—安全阀，8—单向阀，9—挂车制动控制阀，10—分离开关，11—连接头，12—气压过低报警开关，13—后轮制动气室，14、17—制动灯开关，15—储气筒，16—串联双腔式制动阀，18—前轮制动气室，19—双指针空气压力表，20—气压调节阀（仅按图注登记，图未目检）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2011",
+      "unknowns": "图形本体未目检（reader 无图像输入）",
+      "value": "空气压缩机(1)、卸荷阀(2)、单向阀(3、8)、取气阀(4)、湿储气筒(5)、油水放出阀(6)、安全阀(7)、挂车制动控制阀(9)、分离开关(10)、连接头(11)、气压过低报警开关(12)、后轮制动气室(13)、制动灯开关(14、17)、储气筒(15)、串联双腔式制动阀(16)、前轮制动气室(18)、双指针空气压力表(19)、气压调节阀(20)"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0031",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"储\",\"气\",\"筒\",\"气\",\"压\",\"超\",\"过\",\"0\",\".\",\"8\",\"M\",\"P\",\"a\",\"时\",\"气\",\"压\",\"调\",\"节\",\"阀\",\"动\",\"作\",\"适用对象: 解放CA1091型汽车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p255:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0031\",\"object_id\":null,\"predicate\":\"has_limit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"储气筒中的气压在正常情况下应不超过0.8MPa；一旦超过该值，气压调节阀便起作用，使空气压缩机卸荷空转。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2015\",\"unknowns\":\"\",\"value\":\"0.8MPa\"}",
+      "conditions": [
+        "储",
+        "气",
+        "筒",
+        "气",
+        "压",
+        "超",
+        "过",
+        "0",
+        ".",
+        "8",
+        "M",
+        "P",
+        "a",
+        "时",
+        "气",
+        "压",
+        "调",
+        "节",
+        "阀",
+        "动",
+        "作",
+        "适用对象: 解放CA1091型汽车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p255:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_limit",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "储气筒中的气压在正常情况下应不超过0.8MPa；一旦超过该值，气压调节阀便起作用，使空气压缩机卸荷空转。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2015",
+      "unknowns": "",
+      "value": "0.8MPa"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0032",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"调\",\"节\",\"阀\",\"或\",\"空\",\"气\",\"压\",\"缩\",\"机\",\"卸\",\"荷\",\"装\",\"置\",\"失\",\"效\",\"时\",\"适用对象: 解放CA1091型汽车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p255:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0032\",\"object_id\":null,\"predicate\":\"has_limit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"万一调节阀或空气压缩机的卸荷装置失效，湿储气筒上装的安全阀仍能起作用，把储气筒内的气压限制在0.85MPa以内。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2016\",\"unknowns\":\"\",\"value\":\"0.85MPa\"}",
+      "conditions": [
+        "调",
+        "节",
+        "阀",
+        "或",
+        "空",
+        "气",
+        "压",
+        "缩",
+        "机",
+        "卸",
+        "荷",
+        "装",
+        "置",
+        "失",
+        "效",
+        "时",
+        "适用对象: 解放CA1091型汽车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p255:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_limit",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "万一调节阀或空气压缩机的卸荷装置失效，湿储气筒上装的安全阀仍能起作用，把储气筒内的气压限制在0.85MPa以内。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2016",
+      "unknowns": "",
+      "value": "0.85MPa"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0033",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"储\",\"气\",\"筒\",\"气\",\"压\",\"低\",\"于\",\"0\",\".\",\"4\",\"5\",\"M\",\"P\",\"a\",\"时\",\"报\",\"警\",\"适用对象: 解放CA1091型汽车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p255:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0033\",\"object_id\":null,\"predicate\":\"has_limit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"储气筒气压一旦低于0.45MPa，气压过低报警开关的触点就会闭合而接通电路：报警灯点亮，蜂鸣器同时发出音响，驾驶人此时应立即停车、排除故障。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2017\",\"unknowns\":\"\",\"value\":\"0.45MPa\"}",
+      "conditions": [
+        "储",
+        "气",
+        "筒",
+        "气",
+        "压",
+        "低",
+        "于",
+        "0",
+        ".",
+        "4",
+        "5",
+        "M",
+        "P",
+        "a",
+        "时",
+        "报",
+        "警",
+        "适用对象: 解放CA1091型汽车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p255:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_limit",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "储气筒气压一旦低于0.45MPa，气压过低报警开关的触点就会闭合而接通电路：报警灯点亮，蜂鸣器同时发出音响，驾驶人此时应立即停车、排除故障。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2017",
+      "unknowns": "",
+      "value": "0.45MPa"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0034",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"踩\",\"下\",\"或\",\"放\",\"松\",\"制\",\"动\",\"踏\",\"板\",\"时\",\"适用对象: 解放CA1091型汽车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p255:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0034\",\"object_id\":null,\"predicate\":\"has_behavior\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"驾驶人踩下制动踏板时，经踏板机构拉动串联双腔式制动阀的拉臂，储气筒前腔与后腔的压缩空气便穿过制动阀，分别送入后制动气室和前制动气室，促动制动器产生制动；与此同时，前制动管路里的压缩空气也进入挂车制动控制阀，使挂车一起制动；当放松踏板时，制动阀让制动气室与大气相通，制动随之解除。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2014\",\"unknowns\":\"\",\"value\":\"踩踏板时前后腔压缩空气分别进入后、前制动气室\"}",
+      "conditions": [
+        "踩",
+        "下",
+        "或",
+        "放",
+        "松",
+        "制",
+        "动",
+        "踏",
+        "板",
+        "时",
+        "适用对象: 解放CA1091型汽车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p255:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_behavior",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "驾驶人踩下制动踏板时，经踏板机构拉动串联双腔式制动阀的拉臂，储气筒前腔与后腔的压缩空气便穿过制动阀，分别送入后制动气室和前制动气室，促动制动器产生制动；与此同时，前制动管路里的压缩空气也进入挂车制动控制阀，使挂车一起制动；当放松踏板时，制动阀让制动气室与大气相通，制动随之解除。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2014",
+      "unknowns": "",
+      "value": "踩踏板时前后腔压缩空气分别进入后、前制动气室"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0035",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p255:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0035\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"空气压缩机的作用是产生制动所用的压缩空气并输送到储气筒中；其结构有单缸式和双缸式两种。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2020\",\"unknowns\":\"\",\"value\":\"产生压缩空气输送至储气筒；分单缸式和双缸式\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p255:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "空气压缩机的作用是产生制动所用的压缩空气并输送到储气筒中；其结构有单缸式和双缸式两种。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2020",
+      "unknowns": "",
+      "value": "产生压缩空气输送至储气筒；分单缸式和双缸式"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0036",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p255:e1\",\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p256:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0036\",\"object_id\":null,\"predicate\":\"is_driven_by\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"空气压缩机一般安装在气缸体或气缸盖的一侧，其驱动方式有两种：一种由发动机经风扇带轮和V带来驱动；另一种由发动机曲轴上的正时齿轮经齿轮机构来驱动。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2020\",\"unknowns\":\"\",\"value\":\"风扇带轮和V带驱动，或曲轴正时齿轮经齿轮机构驱动\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p255:e1",
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p256:e1"
+      ],
+      "measurement": null,
+      "predicate": "is_driven_by",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "空气压缩机一般安装在气缸体或气缸盖的一侧，其驱动方式有两种：一种由发动机经风扇带轮和V带来驱动；另一种由发动机曲轴上的正时齿轮经齿轮机构来驱动。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2020",
+      "unknowns": "",
+      "value": "风扇带轮和V带驱动，或曲轴正时齿轮经齿轮机构驱动"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0037",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p256:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0037\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"调压阀的功用是把供气管路内压缩空气的压力调节并维持在规定范围之内，同时让空气压缩机能够卸荷空转，以降低发动机的功率损失。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2021\",\"unknowns\":\"\",\"value\":\"调节供气压力并使空压机卸荷空转\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p256:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "调压阀的功用是把供气管路内压缩空气的压力调节并维持在规定范围之内，同时让空气压缩机能够卸荷空转，以降低发动机的功率损失。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2021",
+      "unknowns": "",
+      "value": "调节供气压力并使空压机卸荷空转"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0038",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p256:e2\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0038\",\"object_id\":null,\"predicate\":\"has_figure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图11-19为空气压缩机卸荷装置与调压阀工作原理示意图，图注标注的件号为：1—曲柄连杆式空气压缩机，2—储气筒，3—调压阀，4—空气压缩机进气滤清器（仅按图注登记，图未目检）。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2021\",\"unknowns\":\"图形本体未目检（reader 无图像输入）\",\"value\":\"曲柄连杆式空气压缩机(1)、储气筒(2)、调压阀(3)、空气压缩机进气滤清器(4)\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p256:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_figure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图11-19为空气压缩机卸荷装置与调压阀工作原理示意图，图注标注的件号为：1—曲柄连杆式空气压缩机，2—储气筒，3—调压阀，4—空气压缩机进气滤清器（仅按图注登记，图未目检）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2021",
+      "unknowns": "图形本体未目检（reader 无图像输入）",
+      "value": "曲柄连杆式空气压缩机(1)、储气筒(2)、调压阀(3)、空气压缩机进气滤清器(4)"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0039",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p256:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0039\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"在汽车气压制动系中，制动阀是主要的控制装置：它控制从储气筒进入制动气室或挂车制动阀的压缩空气量，并具有渐近变化的随动作用，从而保证作用于制动器上的力同施加在制动踏板上的力成正比。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2022\",\"unknowns\":\"\",\"value\":\"控制进入制动气室或挂车制动阀的压缩空气量，有渐近随动作用\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p256:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "在汽车气压制动系中，制动阀是主要的控制装置：它控制从储气筒进入制动气室或挂车制动阀的压缩空气量，并具有渐近变化的随动作用，从而保证作用于制动器上的力同施加在制动踏板上的力成正比。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2022",
+      "unknowns": "",
+      "value": "控制进入制动气室或挂车制动阀的压缩空气量，有渐近随动作用"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0040",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"按\",\"汽\",\"车\",\"制\",\"动\",\"系\",\"回\",\"路\",\"分\",\"类\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p256:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0040\",\"object_id\":null,\"predicate\":\"has_type\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"制动阀的结构形式很多，但工作原理类似；按汽车制动系回路的不同可分为单腔式、双腔式与三腔式三类，双腔式内部再分串联式和并联式，三腔式则多采用并联式。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2022\",\"unknowns\":\"\",\"value\":\"单腔式、双腔式（串联/并联）、三腔式（多为并联）\"}",
+      "conditions": [
+        "按",
+        "汽",
+        "车",
+        "制",
+        "动",
+        "系",
+        "回",
+        "路",
+        "分",
+        "类",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p256:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_type",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "制动阀的结构形式很多，但工作原理类似；按汽车制动系回路的不同可分为单腔式、双腔式与三腔式三类，双腔式内部再分串联式和并联式，三腔式则多采用并联式。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2022",
+      "unknowns": "",
+      "value": "单腔式、双腔式（串联/并联）、三腔式（多为并联）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0041",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 解放CA1092型汽车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p256:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0041\",\"object_id\":null,\"predicate\":\"has_structure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"解放CA1092型汽车采用串联双腔活塞式制动阀，它由上盖、上阀体、中阀体、下阀体等通过螺钉连接成一体，各连接件之间都装有密封垫；下阀体上设有进出气孔A2与B2，分别通往前桥储气筒、前桥制动气室；中阀体上的进出气孔A1与B1则通往后桥储气筒、后桥制动气室。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2023\",\"unknowns\":\"\",\"value\":\"A2/B2接前桥储气筒与前桥制动气室，A1/B1接后桥储气筒与后桥制动气室\"}",
+      "conditions": [
+        "适用对象: 解放CA1092型汽车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p256:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_structure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "解放CA1092型汽车采用串联双腔活塞式制动阀，它由上盖、上阀体、中阀体、下阀体等通过螺钉连接成一体，各连接件之间都装有密封垫；下阀体上设有进出气孔A2与B2，分别通往前桥储气筒、前桥制动气室；中阀体上的进出气孔A1与B1则通往后桥储气筒、后桥制动气室。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2023",
+      "unknowns": "",
+      "value": "A2/B2接前桥储气筒与前桥制动气室，A1/B1接后桥储气筒与后桥制动气室"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0042",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 解放CA1092型汽车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p256:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0042\",\"object_id\":null,\"predicate\":\"has_structure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"该制动阀的上、下活塞与壳体之间均装有密封圈；下活塞由一大一小两个活塞套装而成，其中的下腔小活塞总成能相对于下腔大活塞向下单独运动；下腔阀门滑套在下阀体的中心孔内（该孔装有密封圈），上腔阀门则滑套在下腔小活塞上端的中空芯管上，其外圆还装有密封隔套。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2023\",\"unknowns\":\"\",\"value\":\"下活塞由大小两活塞套装，小活塞可向下单独运动\"}",
+      "conditions": [
+        "适用对象: 解放CA1092型汽车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p256:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_structure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "该制动阀的上、下活塞与壳体之间均装有密封圈；下活塞由一大一小两个活塞套装而成，其中的下腔小活塞总成能相对于下腔大活塞向下单独运动；下腔阀门滑套在下阀体的中心孔内（该孔装有密封圈），上腔阀门则滑套在下腔小活塞上端的中空芯管上，其外圆还装有密封隔套。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2023",
+      "unknowns": "",
+      "value": "下活塞由大小两活塞套装，小活塞可向下单独运动"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0043",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"开\",\"始\",\"制\",\"动\",\"阶\",\"段\",\"适用对象: 解放CA1092型汽车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p256:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0043\",\"object_id\":null,\"predicate\":\"has_behavior\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"串联双腔活塞式制动阀开始制动时：驾驶人踩下制动踏板，拉臂绕销轴19做顺时针转动（参见图11-20），经滚轮3和推杆4压缩平衡弹簧5，同时推动上腔活塞8下移；上腔活塞先消除其下端与上腔阀门11之间的排气间隙，随后把上腔阀门推开；于是，储气筒前腔来的压缩空气经进气口A1，穿过上阀门与中阀体10上阀座之间形成的进气间隙进入G腔，再经出气口B1送入后制动气室。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2023\",\"unknowns\":\"工作过程（1）开始制动的后半段及后续各阶段在范围外页面（page:258起），本范围未抽取\",\"value\":\"开始制动：压缩空气经A1进G腔，再经B1进入后制动气室\"}",
+      "conditions": [
+        "开",
+        "始",
+        "制",
+        "动",
+        "阶",
+        "段",
+        "适用对象: 解放CA1092型汽车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p256:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_behavior",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "串联双腔活塞式制动阀开始制动时：驾驶人踩下制动踏板，拉臂绕销轴19做顺时针转动（参见图11-20），经滚轮3和推杆4压缩平衡弹簧5，同时推动上腔活塞8下移；上腔活塞先消除其下端与上腔阀门11之间的排气间隙，随后把上腔阀门推开；于是，储气筒前腔来的压缩空气经进气口A1，穿过上阀门与中阀体10上阀座之间形成的进气间隙进入G腔，再经出气口B1送入后制动气室。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2023",
+      "unknowns": "工作过程（1）开始制动的后半段及后续各阶段在范围外页面（page:258起），本范围未抽取",
+      "value": "开始制动：压缩空气经A1进G腔，再经B1进入后制动气室"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0044",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 解放CA1092型汽车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p257:e1\"],\"id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0044\",\"object_id\":null,\"predicate\":\"has_figure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图11-20为解放CA1092型汽车制动阀，分a）结构与b）外形两部分；图注标注的件号为：1—下腔小活塞回位弹簧，2—下腔大活塞，3—滚轮，4—推杆，5—平衡弹簧，6—上盖，7—上阀体，8—上腔活塞，9—上腔活塞回位弹簧，10—中阀体，11—上腔阀门，12—下腔小活塞总成，13—下阀体，14—下腔阀门，15—防尘片，16—调整螺钉，17—锁紧螺母，18—拉臂，19—销轴；气口标注为：A1、A2—进气口，B1、B2—出气口，C—排气口，D—上腔排气孔，E、F—通气孔（仅按图注登记，图未目检）。\",\"subject_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2023\",\"unknowns\":\"图形本体未目检（reader 无图像输入）\",\"value\":\"下腔小活塞回位弹簧(1)、下腔大活塞(2)、滚轮(3)、推杆(4)、平衡弹簧(5)、上盖(6)、上阀体(7)、上腔活塞(8)、上腔活塞回位弹簧(9)、中阀体(10)、上腔阀门(11)、下腔小活塞总成(12)、下阀体(13)、下腔阀门(14)、防尘片(15)、调整螺钉(16)、锁紧螺母(17)、拉臂(18)、销轴(19)；进气口(A1、A2)、出气口(B1、B2)、排气口(C)、上腔排气孔(D)、通气孔(E、F)\"}",
+      "conditions": [
+        "适用对象: 解放CA1092型汽车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p257:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_figure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图11-20为解放CA1092型汽车制动阀，分a）结构与b）外形两部分；图注标注的件号为：1—下腔小活塞回位弹簧，2—下腔大活塞，3—滚轮，4—推杆，5—平衡弹簧，6—上盖，7—上阀体，8—上腔活塞，9—上腔活塞回位弹簧，10—中阀体，11—上腔阀门，12—下腔小活塞总成，13—下阀体，14—下腔阀门，15—防尘片，16—调整螺钉，17—锁紧螺母，18—拉臂，19—销轴；气口标注为：A1、A2—进气口，B1、B2—出气口，C—排气口，D—上腔排气孔，E、F—通气孔（仅按图注登记，图未目检）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2023",
+      "unknowns": "图形本体未目检（reader 无图像输入）",
+      "value": "下腔小活塞回位弹簧(1)、下腔大活塞(2)、滚轮(3)、推杆(4)、平衡弹簧(5)、上盖(6)、上阀体(7)、上腔活塞(8)、上腔活塞回位弹簧(9)、中阀体(10)、上腔阀门(11)、下腔小活塞总成(12)、下阀体(13)、下腔阀门(14)、防尘片(15)、调整螺钉(16)、锁紧螺母(17)、拉臂(18)、销轴(19)；进气口(A1、A2)、出气口(B1、B2)、排气口(C)、上腔排气孔(D)、通气孔(E、F)"
+    },
+    {
       "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p128:e1",
       "@type": "auto:Evidence",
       "assetId": null,
@@ -57433,6 +58956,231 @@
       "pdfPageIndex": 251,
       "printedPageLabel": "245",
       "sectionId": "c10c",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c10d-252-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10d-252-1\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e1\",\"locator\":\"MD page:252（文字层；reader 无图像输入）\",\"observation_summary\":\"双向自增力式制动器收尾段：后制动蹄顶靠支承销后也成领蹄且压力更大；倒车时前蹄有自动增力效果；由此得名的说明。\",\"pdf_page_index\":252,\"printed_page_label\":\"246\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10d\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:252（文字层；reader 无图像输入）",
+      "observationSummary": "双向自增力式制动器收尾段：后制动蹄顶靠支承销后也成领蹄且压力更大；倒车时前蹄有自动增力效果；由此得名的说明。",
+      "pdfPageIndex": 252,
+      "printedPageLabel": "246",
+      "sectionId": "c10d",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c10d-252-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10d-252-1\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e2\",\"locator\":\"MD page:252（文字层；reader 无图像输入）\",\"observation_summary\":\"盘式制动器引言与分类（钳盘式/全盘式）、钳盘式制动块构成与每制动器2～4块、定钳盘式结构（制动钳固定于桥壳或转向节）。\",\"pdf_page_index\":252,\"printed_page_label\":\"246\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10d\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:252（文字层；reader 无图像输入）",
+      "observationSummary": "盘式制动器引言与分类（钳盘式/全盘式）、钳盘式制动块构成与每制动器2～4块、定钳盘式结构（制动钳固定于桥壳或转向节）。",
+      "pdfPageIndex": 252,
+      "printedPageLabel": "246",
+      "sectionId": "c10d",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e3",
+      "@type": "auto:Evidence",
+      "assetId": "c10d-252-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10d-252-1\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e3\",\"locator\":\"MD page:252 图11-14（文字层；reader 无图像输入）\",\"observation_summary\":\"图11-14 双向自增力式制动器示意图的图题与五元件件号图注；图本体未目检。\",\"pdf_page_index\":252,\"printed_page_label\":\"246\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10d\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:252 图11-14（文字层；reader 无图像输入）",
+      "observationSummary": "图11-14 双向自增力式制动器示意图的图题与五元件件号图注；图本体未目检。",
+      "pdfPageIndex": 252,
+      "printedPageLabel": "246",
+      "sectionId": "c10d",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e4",
+      "@type": "auto:Evidence",
+      "assetId": "c10d-252-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10d-252-2\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p252:e4\",\"locator\":\"MD page:252 图11-15（文字层；reader 无图像输入）\",\"observation_summary\":\"图11-15 定钳盘式制动器结构简图的图题与五元件件号图注；图本体未目检。\",\"pdf_page_index\":252,\"printed_page_label\":\"246\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10d\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:252 图11-15（文字层；reader 无图像输入）",
+      "observationSummary": "图11-15 定钳盘式制动器结构简图的图题与五元件件号图注；图本体未目检。",
+      "pdfPageIndex": 252,
+      "printedPageLabel": "246",
+      "sectionId": "c10d",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c10d-253-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10d-253-1\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e1\",\"locator\":\"MD page:253（文字层；reader 无图像输入）\",\"observation_summary\":\"定钳盘式制动与解除制动过程、矩形橡胶密封圈变形量与活塞行程关系、过量间隙时密封圈滑移实现间隙自动调整。\",\"pdf_page_index\":253,\"printed_page_label\":\"247\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10d\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:253（文字层；reader 无图像输入）",
+      "observationSummary": "定钳盘式制动与解除制动过程、矩形橡胶密封圈变形量与活塞行程关系、过量间隙时密封圈滑移实现间隙自动调整。",
+      "pdfPageIndex": 253,
+      "printedPageLabel": "247",
+      "sectionId": "c10d",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c10d-253-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10d-253-1\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e2\",\"locator\":\"MD page:253（文字层；reader 无图像输入）\",\"observation_summary\":\"浮钳盘式制动器结构与制动过程（F1/F2作用）、导向销橡胶衬套作用、过量间隙调整、与定钳盘式相比的优点及适用车型。\",\"pdf_page_index\":253,\"printed_page_label\":\"247\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10d\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:253（文字层；reader 无图像输入）",
+      "observationSummary": "浮钳盘式制动器结构与制动过程（F1/F2作用）、导向销橡胶衬套作用、过量间隙调整、与定钳盘式相比的优点及适用车型。",
+      "pdfPageIndex": 253,
+      "printedPageLabel": "247",
+      "sectionId": "c10d",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e3",
+      "@type": "auto:Evidence",
+      "assetId": "c10d-253-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10d-253-1\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e3\",\"locator\":\"MD page:253（文字层；reader 无图像输入）\",\"observation_summary\":\"全盘式制动器应用场合与结构原理；盘式与鼓式制动器特点对比（优点三条、不足两条）。\",\"pdf_page_index\":253,\"printed_page_label\":\"247\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10d\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:253（文字层；reader 无图像输入）",
+      "observationSummary": "全盘式制动器应用场合与结构原理；盘式与鼓式制动器特点对比（优点三条、不足两条）。",
+      "pdfPageIndex": 253,
+      "printedPageLabel": "247",
+      "sectionId": "c10d",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e4",
+      "@type": "auto:Evidence",
+      "assetId": "c10d-253-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10d-253-1\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p253:e4\",\"locator\":\"MD page:253 图11-16（文字层；reader 无图像输入）\",\"observation_summary\":\"图11-16 浮钳盘式制动器结构示意图的图题与四元件件号图注；图本体未目检。\",\"pdf_page_index\":253,\"printed_page_label\":\"247\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10d\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:253 图11-16（文字层；reader 无图像输入）",
+      "observationSummary": "图11-16 浮钳盘式制动器结构示意图的图题与四元件件号图注；图本体未目检。",
+      "pdfPageIndex": 253,
+      "printedPageLabel": "247",
+      "sectionId": "c10d",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p254:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c10d-254-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10d-254-1\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p254:e1\",\"locator\":\"MD page:254（文字层；reader 无图像输入）；PDF 文字层（pdftotext 第255页）核对一致\",\"observation_summary\":\"气压制动系引言（能源、特点、适用车型）与解放CA1091双回路气压制动系统回路描述（湿储气筒、前后腔分工、压力表、挂车放气制动）。\",\"pdf_page_index\":254,\"printed_page_label\":\"248\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10d\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:254（文字层；reader 无图像输入）；PDF 文字层（pdftotext 第255页）核对一致",
+      "observationSummary": "气压制动系引言（能源、特点、适用车型）与解放CA1091双回路气压制动系统回路描述（湿储气筒、前后腔分工、压力表、挂车放气制动）。",
+      "pdfPageIndex": 254,
+      "printedPageLabel": "248",
+      "sectionId": "c10d",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p254:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c10d-254-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10d-254-1\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p254:e2\",\"locator\":\"MD page:254 图11-17（文字层；reader 无图像输入）；PDF 文字层（pdftotext 第255页）核对一致\",\"observation_summary\":\"图11-17 一汽宝来轿车前轮制动器的图题与十元件件号图注（含ABS车轮转速传感器等）；图本体未目检。\",\"pdf_page_index\":254,\"printed_page_label\":\"248\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10d\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:254 图11-17（文字层；reader 无图像输入）；PDF 文字层（pdftotext 第255页）核对一致",
+      "observationSummary": "图11-17 一汽宝来轿车前轮制动器的图题与十元件件号图注（含ABS车轮转速传感器等）；图本体未目检。",
+      "pdfPageIndex": 254,
+      "printedPageLabel": "248",
+      "sectionId": "c10d",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p255:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c10d-255-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10d-255-1\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p255:e1\",\"locator\":\"MD page:255（文字层；reader 无图像输入）；PDF 文字层（pdftotext 第256页）核对一致\",\"observation_summary\":\"储气筒气压限值（正常不超过0.8MPa、安全阀0.85MPa以内、低于0.45MPa报警）、制动与解除制动操作过程、空气压缩机作用与结构形式及驱动方式起句。\",\"pdf_page_index\":255,\"printed_page_label\":\"249\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10d\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:255（文字层；reader 无图像输入）；PDF 文字层（pdftotext 第256页）核对一致",
+      "observationSummary": "储气筒气压限值（正常不超过0.8MPa、安全阀0.85MPa以内、低于0.45MPa报警）、制动与解除制动操作过程、空气压缩机作用与结构形式及驱动方式起句。",
+      "pdfPageIndex": 255,
+      "printedPageLabel": "249",
+      "sectionId": "c10d",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p255:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c10d-255-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10d-255-1\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p255:e2\",\"locator\":\"MD page:255 图11-18（文字层；reader 无图像输入）\",\"observation_summary\":\"图11-18（解放CA1091气压制动系统示意图）的图题与20个元件的件号图注；图本体未目检。\",\"pdf_page_index\":255,\"printed_page_label\":\"249\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10d\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:255 图11-18（文字层；reader 无图像输入）",
+      "observationSummary": "图11-18（解放CA1091气压制动系统示意图）的图题与20个元件的件号图注；图本体未目检。",
+      "pdfPageIndex": 255,
+      "printedPageLabel": "249",
+      "sectionId": "c10d",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p256:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c10d-256-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10d-256-1\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p256:e1\",\"locator\":\"MD page:256（文字层；reader 无图像输入）\",\"observation_summary\":\"空压机驱动方式续句、调压阀功能、制动阀功能与结构分类、解放CA1092串联双腔活塞式制动阀结构及开始制动过程前半段。\",\"pdf_page_index\":256,\"printed_page_label\":\"250\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10d\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:256（文字层；reader 无图像输入）",
+      "observationSummary": "空压机驱动方式续句、调压阀功能、制动阀功能与结构分类、解放CA1092串联双腔活塞式制动阀结构及开始制动过程前半段。",
+      "pdfPageIndex": 256,
+      "printedPageLabel": "250",
+      "sectionId": "c10d",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p256:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c10d-256-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10d-256-1\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p256:e2\",\"locator\":\"MD page:256 图11-19（文字层；reader 无图像输入）\",\"observation_summary\":\"图11-19（空压机卸荷装置与调压阀工作原理示意图）的图题与4个元件的件号图注；图本体未目检。\",\"pdf_page_index\":256,\"printed_page_label\":\"250\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10d\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:256 图11-19（文字层；reader 无图像输入）",
+      "observationSummary": "图11-19（空压机卸荷装置与调压阀工作原理示意图）的图题与4个元件的件号图注；图本体未目检。",
+      "pdfPageIndex": 256,
+      "printedPageLabel": "250",
+      "sectionId": "c10d",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p257:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c10d-257-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+      "canonicalJson": "{\"asset_id\":\"c10d-257-1\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p257:e1\",\"locator\":\"MD page:257 图11-20（文字层；reader 无图像输入）\",\"observation_summary\":\"图11-20 解放CA1092型汽车制动阀（结构/外形）的图题、19个件号与A1-F气口标注；图本体未目检。\",\"pdf_page_index\":257,\"printed_page_label\":\"251\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c10d\",\"source_book_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:257 图11-20（文字层；reader 无图像输入）",
+      "observationSummary": "图11-20 解放CA1092型汽车制动阀（结构/外形）的图题、19个件号与A1-F气口标注；图本体未目检。",
+      "pdfPageIndex": 257,
+      "printedPageLabel": "251",
+      "sectionId": "c10d",
       "sourceKind": "BOOK_FIGURE_DIRECT"
     },
     {
@@ -64894,6 +66642,46 @@
       "predicate": "depicts",
       "status": null,
       "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1919"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0759",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0005\",\"from_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2002\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0759\",\"predicate\":\"has_subtype\",\"to_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2003\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0005",
+      "from": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2002",
+      "predicate": "has_subtype",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2003"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0760",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0006\",\"from_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2002\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0760\",\"predicate\":\"has_subtype\",\"to_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2004\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0006",
+      "from": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2002",
+      "predicate": "has_subtype",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2004"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0761",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0008\",\"from_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2003\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0761\",\"predicate\":\"has_subtype\",\"to_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2005\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0008",
+      "from": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2003",
+      "predicate": "has_subtype",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2005"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0762",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0009\",\"from_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2003\",\"id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0762\",\"predicate\":\"has_subtype\",\"to_id\":\"book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2006\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10d:0009",
+      "from": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2003",
+      "predicate": "has_subtype",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2006"
     }
   ]
 }

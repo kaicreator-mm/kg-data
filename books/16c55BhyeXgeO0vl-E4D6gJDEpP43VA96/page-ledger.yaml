@@ -1221,41 +1221,105 @@ pages:
   note: scanned book; markdown OCR layer only by kimi-executor (no image input, no
     PDF text layer)
 - pdf_index: 86
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c04d
+  assets:
+  - asset_id: c04d-86-1
+    asset_kind: TABLE
+    asset_status: PARTIAL
+    bbox: 整页
+    note: 左栏8行（4个车轮速度传感器电路、4个电磁阀）的故障代码在 OCR 文字层中缺失; 代码9是否存在无法确认
+  - asset_id: c04d-86-2
+    asset_kind: TABLE
+    asset_status: PARTIAL
+    bbox: 整页
+    note: A015 含义末尾字（OCR 残留噪声 910V）; ABS继电器线圈断路一行的代码（疑为 A016）
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p86:e1
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p86:e2
+  note: scanned book; fault-code tables by kimi-executor, MD 行序+语义校验 (no image input);
+    37 行 PARTIAL
 - pdf_index: 87
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c04d
+  assets:
+  - asset_id: c04d-87-1
+    asset_kind: TABLE
+    asset_status: PARTIAL
+    bbox: 整页
+    note: A046/A047/A048 与 A078/A081 行列归属不确定; 制动开关断路一行代码缺失（OCR 残留噪声 160V）
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p87:e1
+  note: scanned book; fault-code tables by kimi-executor, MD 行序+语义校验 (no image input);
+    37 行 PARTIAL
 - pdf_index: 88
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c04d
+  assets:
+  - asset_id: c04d-88-1
+    asset_kind: FIGURE
+    asset_status: PARTIAL
+    bbox: 整页
+    note: 插接器端子排列图形与端子编号小字（OCR 严重失真）
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p88:e1
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p88:e2
+  note: scanned book; fault-code tables by kimi-executor, MD 行序+语义校验 (no image input);
+    37 行 PARTIAL
 - pdf_index: 89
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c04d
+  assets:
+  - asset_id: c04d-89-1
+    asset_kind: TABLE
+    asset_status: PARTIAL
+    bbox: 整页
+    note: 个别 OCR 错字已按上下文重建（闽→间等），标准值数字本身清晰
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p89:e1
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p89:e2
+  note: scanned book; fault-code tables by kimi-executor, MD 行序+语义校验 (no image input);
+    37 行 PARTIAL
 - pdf_index: 90
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c04d
+  assets:
+  - asset_id: c04d-90-1
+    asset_kind: TABLE
+    asset_status: PARTIAL
+    bbox: 整页
+    note: 电磁阀监测电路的电阻标准值; 电磁阀继电器搭铁回路接点的端子号与电阻标准值; 电磁阀线圈控制端端子号写法（OCR 连写为 127号）
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p90:e1
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p90:e2
+  note: scanned book; fault-code tables by kimi-executor, MD 行序+语义校验 (no image input);
+    37 行 PARTIAL
 - pdf_index: 91
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: VISUAL_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c04d
+  assets:
+  - asset_id: c04d-91-1
+    asset_kind: FIGURE
+    asset_status: PARTIAL
+    bbox: 整页
+    note: 仪表盘图形与灯位细节
+  - asset_id: c04d-91-2
+    asset_kind: TABLE
+    asset_status: PARTIAL
+    bbox: 整页
+    note: 制动灯列（标题含制动灯，OCR 未见对应列）; 续表部分在 pdf 92，超出本范围
+  evidence_ids:
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p91:e1
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p91:e2
+  - book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p91:e3
+  note: scanned book; fault-code tables by kimi-executor, MD 行序+语义校验 (no image input);
+    37 行 PARTIAL
 - pdf_index: 92
   page_status: PENDING
   section_ids: []
