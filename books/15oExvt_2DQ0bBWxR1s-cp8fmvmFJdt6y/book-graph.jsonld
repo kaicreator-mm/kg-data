@@ -35,7 +35,7 @@
     {
       "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
       "@type": "auto:KnowledgeGraph",
-      "canonicalJson": "{\"book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"coverage_summary\":{\"assets_processed\":59,\"assets_total\":65,\"pages_blocked\":141,\"pages_processed\":65,\"pages_total\":206,\"sections_closed\":11,\"sections_total\":11},\"generation_receipt\":{\"chapters\":[\"c01q0509\",\"c01q1014\",\"c01q1417\",\"c01q18up\",\"c01q22up\",\"c02q01up\",\"c02q01c\",\"c02q05up\",\"c02q09up\",\"c02q11up\",\"c02q15up\"],\"extractors\":[\"glm-flash-free\",\"glm-flash-user\",\"main-session (GLM-5.4)\",\"main-session (k3.1-pro-highspeed)\",\"main-session (k3.1-pro-highspeed, text layer only)\"],\"generated_utc\":\"2026-11-30T12:25:39+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"986e74c6fe6e58806013f27efe2fa3b39b5d7245c0df67970513210bc6d67d60\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":11,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":22,\"id\":\"c01q0509\",\"label\":\"第一篇 基础知识篇 Q5-Q9（起动/点火/燃油电控/润滑/冷却）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":16},{\"end_pdf_page\":29,\"id\":\"c01q1014\",\"label\":\"第一篇 基础知识篇 Q10-Q14（传动系组成、离合器结构、离合器气压助力/液压操作机构、长安微型三轴式变速器）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":23},{\"end_pdf_page\":35,\"id\":\"c01q1417\",\"label\":\"第一篇 基础知识篇 图1-20 图注后半（编号 27-61）+ Q15 万向传动装置 + Q16 驱动桥 + Q17 转向系统（图1-21 至图1-24）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":30},{\"end_pdf_page\":40,\"id\":\"c01q18up\",\"label\":\"第一篇 基础知识篇 Q18 东风 EQ1118GA 主减速器与差速器 + Q19/Q20 五菱微型车前、后悬架 + Q21 制动系统组成与 EQ2102 排气制动（图1-25 至图1-29）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":35},{\"end_pdf_page\":43,\"id\":\"c01q22up\",\"label\":\"第一篇 基础知识篇 图1-30 东风 EQ2102 排气制动系统电路图 + Q22 五菱微型车 ABS 组成及部件功能（图1-31）+ Q23 蓄电池的组成及功用（图1-32）——第一篇至此完\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":41},{\"end_pdf_page\":49,\"id\":\"c02q01up\",\"label\":\"第二篇 使用维修篇 Q1 如何检修气缸的圆度、圆柱度误差（测量位置、量具与步骤 1)-8)、注意事项、读数方法、表 2-1；图 2-1~2-9）——答案在 pdf 49 末截断，第 (5) 条修理尺寸计算公式由下一章接续\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":44},{\"end_pdf_page\":55,\"id\":\"c02q01c\",\"label\":\"第二篇 Q1 收尾（气缸修理尺寸与镗削量计算公式、修理级数）+ Q2 选配与检修活塞 + Q3 检修连杆 + Q4 选配活塞销与连杆衬套（图 2-10~2-13）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":50},{\"end_pdf_page\":61,\"id\":\"c02q05up\",\"label\":\"第二篇 Q5 如何刮配连杆轴瓦 + Q6 选配、安装活塞环及测量“三隙”（弹力、漏光度、端隙、侧隙、背隙；图 2-14~2-17）+ Q7 活塞与缸壁间隙的测量（图 2-18）+ Q8 如何选配轴承（1-5 条；图 2-19；第 5 条末句在 pdf 61 截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":55},{\"end_pdf_page\":67,\"id\":\"c02q09up\",\"label\":\"第二篇 Q9 如何检修曲轴（裂纹磁力探伤/浸油敲击、轴颈磨损 0.025mm 限值、弯曲 0.15mm 限值）+ Q10 曲轴轴向/径向间隙检修与主轴承瓦盖安装顺序（塑性间隙规、色标选配、0.05～0.15mm/极限 0.35mm、65N·m 再转 90°；图 2-20~2-27）+ Q11 检修飞轮开头（pdf 67 末截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":62},{\"end_pdf_page\":73,\"id\":\"c02q11up\",\"label\":\"第二篇 Q11 飞轮检修收尾（齿圈 165℃ 翻面/350～400℃ 过盈 0.25～0.60mm、工作面 0.5mm/1.20mm、端面圆跳动 150mm 处 0.10mm、25g·cm）+ Q12 凸轮轴（弯曲 0.10mm、圆柱度 0.01mm、升程、磨损 1mm 堆焊、轴向间隙两组数值）+ Q13 液压挺柱（80℃/2500r/min、0.2mm 判定、漏降 200N 50s/mm、30min 不起动）+ Q14 从动盘开头（图 2-28~2-35）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":68},{\"end_pdf_page\":79,\"id\":\"c02q15up\",\"label\":\"第二篇 Q14 压紧弹簧收尾（极限 0.60mm/5mm、高度检测）+ Q15 离合器自由行程（10～15mm、拉索调整 4 步、液压式推杆/偏心螺栓、排气）+ Q16 五菱同步器间隙（1.0～1.4mm/0.5mm）+ Q17 五菱哈飞长安同步器组件 + Q18 车轮轴向间隙（0.1mm）+ Q19 真空助力器三项检查与制动踏板自由行程 1～8mm 开头（图 2-35~2-46）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":74}],\"source\":{\"drive_file_id\":\"15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"edition\":\"第2版\",\"isbn\":null,\"pdf_page_count\":206,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"986e74c6fe6e58806013f27efe2fa3b39b5d7245c0df67970513210bc6d67d60\",\"title\":\"汽车简单维修百问百答（第2版）\"}}",
+      "canonicalJson": "{\"book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"coverage_summary\":{\"assets_processed\":59,\"assets_total\":65,\"pages_blocked\":135,\"pages_processed\":71,\"pages_total\":206,\"sections_closed\":12,\"sections_total\":12},\"generation_receipt\":{\"chapters\":[\"c01q0509\",\"c01q1014\",\"c01q1417\",\"c01q18up\",\"c01q22up\",\"c02q01up\",\"c02q01c\",\"c02q05up\",\"c02q09up\",\"c02q11up\",\"c02q15up\",\"c02q19up\"],\"extractors\":[\"glm-flash-free\",\"glm-flash-user\",\"main-session (GLM-5.4)\",\"main-session (k3.1-pro-highspeed)\",\"main-session (k3.1-pro-highspeed, text layer only)\"],\"generated_utc\":\"2026-12-03T19:48:23+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"986e74c6fe6e58806013f27efe2fa3b39b5d7245c0df67970513210bc6d67d60\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":12,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":22,\"id\":\"c01q0509\",\"label\":\"第一篇 基础知识篇 Q5-Q9（起动/点火/燃油电控/润滑/冷却）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":16},{\"end_pdf_page\":29,\"id\":\"c01q1014\",\"label\":\"第一篇 基础知识篇 Q10-Q14（传动系组成、离合器结构、离合器气压助力/液压操作机构、长安微型三轴式变速器）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":23},{\"end_pdf_page\":35,\"id\":\"c01q1417\",\"label\":\"第一篇 基础知识篇 图1-20 图注后半（编号 27-61）+ Q15 万向传动装置 + Q16 驱动桥 + Q17 转向系统（图1-21 至图1-24）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":30},{\"end_pdf_page\":40,\"id\":\"c01q18up\",\"label\":\"第一篇 基础知识篇 Q18 东风 EQ1118GA 主减速器与差速器 + Q19/Q20 五菱微型车前、后悬架 + Q21 制动系统组成与 EQ2102 排气制动（图1-25 至图1-29）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":35},{\"end_pdf_page\":43,\"id\":\"c01q22up\",\"label\":\"第一篇 基础知识篇 图1-30 东风 EQ2102 排气制动系统电路图 + Q22 五菱微型车 ABS 组成及部件功能（图1-31）+ Q23 蓄电池的组成及功用（图1-32）——第一篇至此完\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":41},{\"end_pdf_page\":49,\"id\":\"c02q01up\",\"label\":\"第二篇 使用维修篇 Q1 如何检修气缸的圆度、圆柱度误差（测量位置、量具与步骤 1)-8)、注意事项、读数方法、表 2-1；图 2-1~2-9）——答案在 pdf 49 末截断，第 (5) 条修理尺寸计算公式由下一章接续\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":44},{\"end_pdf_page\":55,\"id\":\"c02q01c\",\"label\":\"第二篇 Q1 收尾（气缸修理尺寸与镗削量计算公式、修理级数）+ Q2 选配与检修活塞 + Q3 检修连杆 + Q4 选配活塞销与连杆衬套（图 2-10~2-13）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":50},{\"end_pdf_page\":61,\"id\":\"c02q05up\",\"label\":\"第二篇 Q5 如何刮配连杆轴瓦 + Q6 选配、安装活塞环及测量“三隙”（弹力、漏光度、端隙、侧隙、背隙；图 2-14~2-17）+ Q7 活塞与缸壁间隙的测量（图 2-18）+ Q8 如何选配轴承（1-5 条；图 2-19；第 5 条末句在 pdf 61 截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":55},{\"end_pdf_page\":67,\"id\":\"c02q09up\",\"label\":\"第二篇 Q9 如何检修曲轴（裂纹磁力探伤/浸油敲击、轴颈磨损 0.025mm 限值、弯曲 0.15mm 限值）+ Q10 曲轴轴向/径向间隙检修与主轴承瓦盖安装顺序（塑性间隙规、色标选配、0.05～0.15mm/极限 0.35mm、65N·m 再转 90°；图 2-20~2-27）+ Q11 检修飞轮开头（pdf 67 末截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":62},{\"end_pdf_page\":73,\"id\":\"c02q11up\",\"label\":\"第二篇 Q11 飞轮检修收尾（齿圈 165℃ 翻面/350～400℃ 过盈 0.25～0.60mm、工作面 0.5mm/1.20mm、端面圆跳动 150mm 处 0.10mm、25g·cm）+ Q12 凸轮轴（弯曲 0.10mm、圆柱度 0.01mm、升程、磨损 1mm 堆焊、轴向间隙两组数值）+ Q13 液压挺柱（80℃/2500r/min、0.2mm 判定、漏降 200N 50s/mm、30min 不起动）+ Q14 从动盘开头（图 2-28~2-35）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":68},{\"end_pdf_page\":79,\"id\":\"c02q15up\",\"label\":\"第二篇 Q14 压紧弹簧收尾（极限 0.60mm/5mm、高度检测）+ Q15 离合器自由行程（10～15mm、拉索调整 4 步、液压式推杆/偏心螺栓、排气）+ Q16 五菱同步器间隙（1.0～1.4mm/0.5mm）+ Q17 五菱哈飞长安同步器组件 + Q18 车轮轴向间隙（0.1mm）+ Q19 真空助力器三项检查与制动踏板自由行程 1～8mm 开头（图 2-35~2-46）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":74},{\"end_pdf_page\":85,\"id\":\"c02q19up\",\"label\":\"第二篇 Q19 收尾（踏板自由高度 300N/≥45mm/<34mm、U 形销距离（115±0.5）mm/25N·m、制动灯开关间隙 1.5～2.0mm/7.5N·m）+ Q20 减速器主从动齿轮啮合间隙（垫片=总厚度/2+0.05mm 七种规格、0.08～0.12mm 四点测量、轴跳动 0.05mm、啮合印痕红丹粉；图 2-46~2-58）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":80}],\"source\":{\"drive_file_id\":\"15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"edition\":\"第2版\",\"isbn\":null,\"pdf_page_count\":206,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"986e74c6fe6e58806013f27efe2fa3b39b5d7245c0df67970513210bc6d67d60\",\"title\":\"汽车简单维修百问百答（第2版）\"}}",
       "ontologyVersion": "automotive-books-kg-ontology-1.0",
       "reviewStatus": "GENERATED_REVIEW_PENDING",
       "schemaVersion": "1.0.0"
@@ -4799,6 +4799,96 @@
       "domain": "",
       "kind": "Component",
       "label": "节气门开关"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1201",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1201\",\"kind\":\"Question\",\"label\":\"第二篇问 19：制动踏板自由行程与高度调整（续）\"}",
+      "domain": "",
+      "kind": "Question",
+      "label": "第二篇问 19：制动踏板自由行程与高度调整（续）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1202",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1202\",\"kind\":\"Method\",\"label\":\"制动踏板检查收尾\"}",
+      "domain": "",
+      "kind": "Method",
+      "label": "制动踏板检查收尾"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1203",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1203\",\"kind\":\"Method\",\"label\":\"制动踏板自由高度的调整\"}",
+      "domain": "",
+      "kind": "Method",
+      "label": "制动踏板自由高度的调整"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1204",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1204\",\"kind\":\"Method\",\"label\":\"真空助力器 U 形销距离的调整\"}",
+      "domain": "",
+      "kind": "Method",
+      "label": "真空助力器 U 形销距离的调整"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1205",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1205\",\"kind\":\"Method\",\"label\":\"制动灯开关总成与踏板臂间隙的调整\"}",
+      "domain": "",
+      "kind": "Method",
+      "label": "制动灯开关总成与踏板臂间隙的调整"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1206",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1206\",\"kind\":\"Question\",\"label\":\"第二篇问 20：如何调整减速器主从动齿轮啮合间隙\"}",
+      "domain": "",
+      "kind": "Question",
+      "label": "第二篇问 20：如何调整减速器主从动齿轮啮合间隙"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1207",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1207\",\"kind\":\"Method\",\"label\":\"差速器轴承调整垫片的计算与装配\"}",
+      "domain": "",
+      "kind": "Method",
+      "label": "差速器轴承调整垫片的计算与装配"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1208",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1208\",\"kind\":\"Method\",\"label\":\"减速器主从动锥齿轮啮合间隙的测量与调整\"}",
+      "domain": "",
+      "kind": "Method",
+      "label": "减速器主从动锥齿轮啮合间隙的测量与调整"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1209",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1209\",\"kind\":\"Method\",\"label\":\"减速器主从动锥齿轮啮合印痕的调整\"}",
+      "domain": "",
+      "kind": "Method",
+      "label": "减速器主从动锥齿轮啮合印痕的调整"
     },
     {
       "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k121",
@@ -29351,6 +29441,512 @@
       "value": "若踏板自由行程不符合规定值，应检查踏板臂轴螺栓与主缸的安装是否松动、部件是否（本页截断，后续在 pdf 80）。"
     },
     {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0001",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p80:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0001\",\"object_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1202\",\"predicate\":\"has_answer\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"问 19 踏板自由行程检查项的收尾：若踏板臂轴螺栓、主缸安装松动或部件过度磨损，应予紧固或更换；同时还要检查踏板回位弹簧和制动灯开关总成装配是否正确，必要时适当调整。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1201\",\"unknowns\":\"检查项主句承自 pdf 79 末「应检查踏板臂轴螺栓和主缸的安装是否松动，或部件是否」\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p80:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1202",
+      "predicate": "has_answer",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "问 19 踏板自由行程检查项的收尾：若踏板臂轴螺栓、主缸安装松动或部件过度磨损，应予紧固或更换；同时还要检查踏板回位弹簧和制动灯开关总成装配是否正确，必要时适当调整。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1201",
+      "unknowns": "检查项主句承自 pdf 79 末「应检查踏板臂轴螺栓和主缸的安装是否松动，或部件是否」"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0002",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p80:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0002\",\"object_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1203\",\"predicate\":\"has_answer\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"问 19 第（3）部分是制动踏板自由高度的调整。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1201\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p80:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1203",
+      "predicate": "has_answer",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "问 19 第（3）部分是制动踏板自由高度的调整。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1201",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0003",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p80:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0003\",\"object_id\":null,\"predicate\":\"has_limit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"用约 300N 的力踏住制动踏板，踏板到车前围板内壁的距离应在 45mm 以上（图 2-47）。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1203\",\"unknowns\":\"\",\"value\":\"300N 踏力下 ≥45mm\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p80:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_limit",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "用约 300N 的力踏住制动踏板，踏板到车前围板内壁的距离应在 45mm 以上（图 2-47）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1203",
+      "unknowns": "",
+      "value": "300N 踏力下 ≥45mm"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0004",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p80:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0004\",\"object_id\":null,\"predicate\":\"has_consequence\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"该距离若小于 34mm，就要检查制动管路里有没有空气，以及制动器摩擦片是否磨损严重。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1203\",\"unknowns\":\"\",\"value\":\"<34mm 查空气/摩擦片\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p80:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_consequence",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "该距离若小于 34mm，就要检查制动管路里有没有空气，以及制动器摩擦片是否磨损严重。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1203",
+      "unknowns": "",
+      "value": "<34mm 查空气/摩擦片"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0005",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p80:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0005\",\"object_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1204\",\"predicate\":\"has_answer\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"问 19 还给出真空助力器安装尺寸的调整。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1201\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p80:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1204",
+      "predicate": "has_answer",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "问 19 还给出真空助力器安装尺寸的调整。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1201",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0006",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p80:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0006\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"按图 2-48 检查、调整助力器安装面到 U 形销孔中心的这段距离：规定长度 a 为（115±0.5）mm，螺母 2 用 25N·m 的力矩拧紧；以后重新装拉杆 U 形销时，也别忘了重新调节这一距离。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1204\",\"unknowns\":\"\",\"value\":\"a=（115±0.5）mm；螺母 25N·m\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p80:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "按图 2-48 检查、调整助力器安装面到 U 形销孔中心的这段距离：规定长度 a 为（115±0.5）mm，螺母 2 用 25N·m 的力矩拧紧；以后重新装拉杆 U 形销时，也别忘了重新调节这一距离。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1204",
+      "unknowns": "",
+      "value": "a=（115±0.5）mm；螺母 25N·m"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0007",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p81:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0007\",\"object_id\":null,\"predicate\":\"shown_in_figure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图 2-48 示出调整真空助力器 U 形销与销孔中心距离（1—拉杆 U 形销、2—螺母、a—距离）。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1204\",\"unknowns\":\"\",\"value\":\"图 2-48 示出调整真空助力器 U 形销与销孔中心距离（1—拉杆 U 形销、2—螺母、a—距离）。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p81:e1"
+      ],
+      "measurement": null,
+      "predicate": "shown_in_figure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图 2-48 示出调整真空助力器 U 形销与销孔中心距离（1—拉杆 U 形销、2—螺母、a—距离）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1204",
+      "unknowns": "",
+      "value": "图 2-48 示出调整真空助力器 U 形销与销孔中心距离（1—拉杆 U 形销、2—螺母、a—距离）。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0008",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p80:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0008\",\"object_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1205\",\"predicate\":\"has_answer\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"问 19 最后一项是制动灯开关总成与踏板臂的间隙调整。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1201\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p80:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1205",
+      "predicate": "has_answer",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "问 19 最后一项是制动灯开关总成与踏板臂的间隙调整。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1201",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0009",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p80:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0009\",\"object_id\":null,\"predicate\":\"has_limit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"制动灯开关总成与踏板臂的间隙为 1.5～2.0mm（图 2-49 中的 a）。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1205\",\"unknowns\":\"\",\"value\":\"1.5～2.0mm\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p80:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_limit",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "制动灯开关总成与踏板臂的间隙为 1.5～2.0mm（图 2-49 中的 a）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1205",
+      "unknowns": "",
+      "value": "1.5～2.0mm"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0010",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p80:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0010\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"间隙不符时先拧松制动灯开关总成的调整螺母，把间隙 a 调到规定值后再拧紧调整螺母，调整螺母拧紧力矩为 7.5N·m。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1205\",\"unknowns\":\"\",\"value\":\"调整螺母 7.5N·m\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p80:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "间隙不符时先拧松制动灯开关总成的调整螺母，把间隙 a 调到规定值后再拧紧调整螺母，调整螺母拧紧力矩为 7.5N·m。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1205",
+      "unknowns": "",
+      "value": "调整螺母 7.5N·m"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0011",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p81:e2\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0011\",\"object_id\":null,\"predicate\":\"shown_in_figure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图 2-49 示出制动灯开关总成间隙。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1205\",\"unknowns\":\"\",\"value\":\"图 2-49 示出制动灯开关总成间隙。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p81:e2"
+      ],
+      "measurement": null,
+      "predicate": "shown_in_figure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图 2-49 示出制动灯开关总成间隙。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1205",
+      "unknowns": "",
+      "value": "图 2-49 示出制动灯开关总成间隙。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0012",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p81:e3\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0012\",\"object_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1207\",\"predicate\":\"has_answer\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"问 20 第 1 步：把差速器壳放入减速器壳内，用塞尺测量差速器轴承的端隙，该端隙用来计算两侧调整垫片的厚度（图 2-50）。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1206\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p81:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1207",
+      "predicate": "has_answer",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "问 20 第 1 步：把差速器壳放入减速器壳内，用塞尺测量差速器轴承的端隙，该端隙用来计算两侧调整垫片的厚度（图 2-50）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1206",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0013",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p82:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0013\",\"object_id\":null,\"predicate\":\"has_formula\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"每一端差速器轴承的调整垫片厚度 = 塞尺测量总厚度的二分之一 + 0.05mm（图 2-51）。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1207\",\"unknowns\":\"\",\"value\":\"垫片厚度 = 总厚度/2 + 0.05mm\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p82:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_formula",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "每一端差速器轴承的调整垫片厚度 = 塞尺测量总厚度的二分之一 + 0.05mm（图 2-51）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1207",
+      "unknowns": "",
+      "value": "垫片厚度 = 总厚度/2 + 0.05mm"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0014",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p82:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0014\",\"object_id\":null,\"predicate\":\"has_reference\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"垫片厚度规格有 0.05、0.07、0.10、0.20、0.30、0.40、0.50mm 共 7 种；每端可选 1 片，也可多片成组使用。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1207\",\"unknowns\":\"\",\"value\":\"7 种规格 0.05~0.50mm\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p82:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_reference",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "垫片厚度规格有 0.05、0.07、0.10、0.20、0.30、0.40、0.50mm 共 7 种；每端可选 1 片，也可多片成组使用。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1207",
+      "unknowns": "",
+      "value": "7 种规格 0.05~0.50mm"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0015",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p82:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0015\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第 3 步：给差速器壳两端装上轴承，再按装配标记装上轴承盖，并按规定力矩拧紧轴承盖固定螺栓（图 2-52）。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1207\",\"unknowns\":\"\",\"value\":\"第 3 步：给差速器壳两端装上轴承，再按装配标记装上轴承盖，并按规定力矩拧紧轴承盖固定螺栓（图 2-52）。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p82:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第 3 步：给差速器壳两端装上轴承，再按装配标记装上轴承盖，并按规定力矩拧紧轴承盖固定螺栓（图 2-52）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1207",
+      "unknowns": "",
+      "value": "第 3 步：给差速器壳两端装上轴承，再按装配标记装上轴承盖，并按规定力矩拧紧轴承盖固定螺栓（图 2-52）。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0016",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p82:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0016\",\"object_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1208\",\"predicate\":\"has_answer\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"问 20 第 4 步是啮合间隙的测量。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1206\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p82:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1208",
+      "predicate": "has_answer",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "问 20 第 4 步是啮合间隙的测量。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1206",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0017",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p82:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0017\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"用百分表测减速器主、从动圆锥齿轮的啮合间隙，标准是 0.08～0.12mm；测量时让百分表指针垂直抵住从动圆锥齿轮的齿面大端（图 2-53），在均匀分布的四个点上测量并取平均值。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1208\",\"unknowns\":\"\",\"value\":\"标准 0.08～0.12mm，四点取平均\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p82:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "用百分表测减速器主、从动圆锥齿轮的啮合间隙，标准是 0.08～0.12mm；测量时让百分表指针垂直抵住从动圆锥齿轮的齿面大端（图 2-53），在均匀分布的四个点上测量并取平均值。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1208",
+      "unknowns": "",
+      "value": "标准 0.08～0.12mm，四点取平均"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0018",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p83:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0018\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第 5 步：啮合间隙不符时，通过左、右移动差速器壳两端的调整垫片（即左、右移动从动锥齿轮的安装位置）来调整；调整原理见图 2-54，要求两端调整垫片总厚度不变，以防改变轴承预紧度。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1208\",\"unknowns\":\"\",\"value\":\"第 5 步：啮合间隙不符时，通过左、右移动差速器壳两端的调整垫片（即左、右移动从动锥齿轮的安装位置）来调整；调整原理见图 2-54，要求两端调整垫片总厚度不变，以防改变轴承预紧度。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p83:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第 5 步：啮合间隙不符时，通过左、右移动差速器壳两端的调整垫片（即左、右移动从动锥齿轮的安装位置）来调整；调整原理见图 2-54，要求两端调整垫片总厚度不变，以防改变轴承预紧度。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1208",
+      "unknowns": "",
+      "value": "第 5 步：啮合间隙不符时，通过左、右移动差速器壳两端的调整垫片（即左、右移动从动锥齿轮的安装位置）来调整；调整原理见图 2-54，要求两端调整垫片总厚度不变，以防改变轴承预紧度。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0019",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p83:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0019\",\"object_id\":null,\"predicate\":\"has_limit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第 6 步：检查从动锥齿轮的轴跳动（图 2-55），要求不大于 0.05mm；不符合要求时应成对更换减速器主、从动锥齿轮。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1208\",\"unknowns\":\"\",\"value\":\"轴跳动 ≤0.05mm，成对更换\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p83:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_limit",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第 6 步：检查从动锥齿轮的轴跳动（图 2-55），要求不大于 0.05mm；不符合要求时应成对更换减速器主、从动锥齿轮。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1208",
+      "unknowns": "",
+      "value": "轴跳动 ≤0.05mm，成对更换"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0020",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p84:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0020\",\"object_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1209\",\"predicate\":\"has_answer\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"问 20 第 7 步是啮合印痕的调整。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1206\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p84:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1209",
+      "predicate": "has_answer",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "问 20 第 7 步是啮合印痕的调整。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1206",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0021",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p84:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0021\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"印痕检查准备：在从动锥齿轮的齿上均匀涂抹一层机器蓝或红丹粉（图 2-56），然后正反两个方向转动减速器齿轮，检查两个齿轮的啮合印痕部位（图 2-57）。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1209\",\"unknowns\":\"\",\"value\":\"印痕检查准备：在从动锥齿轮的齿上均匀涂抹一层机器蓝或红丹粉（图 2-56），然后正反两个方向转动减速器齿轮，检查两个齿轮的啮合印痕部位（图 2-57）。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p84:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "印痕检查准备：在从动锥齿轮的齿上均匀涂抹一层机器蓝或红丹粉（图 2-56），然后正反两个方向转动减速器齿轮，检查两个齿轮的啮合印痕部位（图 2-57）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1209",
+      "unknowns": "",
+      "value": "印痕检查准备：在从动锥齿轮的齿上均匀涂抹一层机器蓝或红丹粉（图 2-56），然后正反两个方向转动减速器齿轮，检查两个齿轮的啮合印痕部位（图 2-57）。"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0022",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p85:e1\"],\"id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0022\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"印痕调整：按照图 2-58，通过左右移动差速器轴承两边调整（本页截断，后续在 pdf 86）；图 2-58 分图注为 a）正常啮合、b）、c）调整不当、d）壳体零件缺陷、e）、f）齿轮或壳体缺陷。\",\"subject_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1209\",\"unknowns\":\"印痕调整的具体对应关系在 pdf 85 末截断，续于 pdf 86\",\"value\":\"印痕调整：按照图 2-58，通过左右移动差速器轴承两边调整（本页截断，后续在 pdf 86）；图 2-58 分图注为 a）正常啮合、b）、c）调整不当、d）壳体零件缺陷、e）、f）齿轮或壳体缺陷。\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p85:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "印痕调整：按照图 2-58，通过左右移动差速器轴承两边调整（本页截断，后续在 pdf 86）；图 2-58 分图注为 a）正常啮合、b）、c）调整不当、d）壳体零件缺陷、e）、f）齿轮或壳体缺陷。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1209",
+      "unknowns": "印痕调整的具体对应关系在 pdf 85 末截断，续于 pdf 86",
+      "value": "印痕调整：按照图 2-58，通过左右移动差速器轴承两边调整（本页截断，后续在 pdf 86）；图 2-58 分图注为 a）正常啮合、b）、c）调整不当、d）壳体零件缺陷、e）、f）齿轮或壳体缺陷。"
+    },
+    {
       "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p16:e1",
       "@type": "auto:Evidence",
       "assetId": null,
@@ -31763,6 +32359,126 @@
       "pdfPageIndex": 79,
       "printedPageLabel": "69",
       "sectionId": "c02q15up",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p80:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p80:e1\",\"locator\":\"MD page:80 (text layer; page image not opened)\",\"observation_summary\":\"本页：踏板检查收尾、自由高度 300N/45mm/34mm、U 形销距离（115±0.5）mm/25N·m、制动灯开关间隙 1.5～2.0mm/7.5N·m\",\"pdf_page_index\":80,\"printed_page_label\":\"70\",\"reader_model\":\"main-session (k3.1-pro-highspeed, text layer only)\",\"section_id\":\"c02q19up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:80 (text layer; page image not opened)",
+      "observationSummary": "本页：踏板检查收尾、自由高度 300N/45mm/34mm、U 形销距离（115±0.5）mm/25N·m、制动灯开关间隙 1.5～2.0mm/7.5N·m",
+      "pdfPageIndex": 80,
+      "printedPageLabel": "70",
+      "sectionId": "c02q19up",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p81:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p81:e1\",\"locator\":\"MD page:81 (text layer; page image not opened) 图2-48（仅按图题登记）\",\"observation_summary\":\"图2-48 调整真空助力器U 形销与销孔中心距离（图注 1、2、a）\",\"pdf_page_index\":81,\"printed_page_label\":\"71\",\"reader_model\":\"main-session (k3.1-pro-highspeed, text layer only)\",\"section_id\":\"c02q19up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:81 (text layer; page image not opened) 图2-48（仅按图题登记）",
+      "observationSummary": "图2-48 调整真空助力器U 形销与销孔中心距离（图注 1、2、a）",
+      "pdfPageIndex": 81,
+      "printedPageLabel": "71",
+      "sectionId": "c02q19up",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p81:e2",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p81:e2\",\"locator\":\"MD page:81 (text layer; page image not opened) 图2-49（仅按图题登记）\",\"observation_summary\":\"图2-49 制动灯开关总成间隙；图2-46 制动踏板的自由行程、图2-47 踏板自由高度（图题在 pdf 80）\",\"pdf_page_index\":81,\"printed_page_label\":\"71\",\"reader_model\":\"main-session (k3.1-pro-highspeed, text layer only)\",\"section_id\":\"c02q19up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:81 (text layer; page image not opened) 图2-49（仅按图题登记）",
+      "observationSummary": "图2-49 制动灯开关总成间隙；图2-46 制动踏板的自由行程、图2-47 踏板自由高度（图题在 pdf 80）",
+      "pdfPageIndex": 81,
+      "printedPageLabel": "71",
+      "sectionId": "c02q19up",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p81:e3",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p81:e3\",\"locator\":\"MD page:81 (text layer; page image not opened)\",\"observation_summary\":\"本页：问 20 开头——差速器轴承端隙测量（图2-50）\",\"pdf_page_index\":81,\"printed_page_label\":\"71\",\"reader_model\":\"main-session (k3.1-pro-highspeed, text layer only)\",\"section_id\":\"c02q19up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:81 (text layer; page image not opened)",
+      "observationSummary": "本页：问 20 开头——差速器轴承端隙测量（图2-50）",
+      "pdfPageIndex": 81,
+      "printedPageLabel": "71",
+      "sectionId": "c02q19up",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p82:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p82:e1\",\"locator\":\"MD page:82 (text layer; page image not opened)\",\"observation_summary\":\"本页：垫片厚度公式与 7 种规格、装轴承盖按规定力矩、啮合间隙 0.08～0.12mm 四点测量（图2-51/2-52/2-53 图题）\",\"pdf_page_index\":82,\"printed_page_label\":\"72\",\"reader_model\":\"main-session (k3.1-pro-highspeed, text layer only)\",\"section_id\":\"c02q19up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:82 (text layer; page image not opened)",
+      "observationSummary": "本页：垫片厚度公式与 7 种规格、装轴承盖按规定力矩、啮合间隙 0.08～0.12mm 四点测量（图2-51/2-52/2-53 图题）",
+      "pdfPageIndex": 82,
+      "printedPageLabel": "72",
+      "sectionId": "c02q19up",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p83:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p83:e1\",\"locator\":\"MD page:83 (text layer; page image not opened)\",\"observation_summary\":\"本页：垫片左右移动调整（总厚度不变）、从动锥齿轮轴跳动 0.05mm 成对更换（图2-52/2-53/2-54/2-55 图题）\",\"pdf_page_index\":83,\"printed_page_label\":\"73\",\"reader_model\":\"main-session (k3.1-pro-highspeed, text layer only)\",\"section_id\":\"c02q19up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:83 (text layer; page image not opened)",
+      "observationSummary": "本页：垫片左右移动调整（总厚度不变）、从动锥齿轮轴跳动 0.05mm 成对更换（图2-52/2-53/2-54/2-55 图题）",
+      "pdfPageIndex": 83,
+      "printedPageLabel": "73",
+      "sectionId": "c02q19up",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p84:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p84:e1\",\"locator\":\"MD page:84 (text layer; page image not opened)\",\"observation_summary\":\"本页：啮合印痕调整——涂机器蓝/红丹粉、正反转动检查印痕（图2-54/2-55/2-56/2-57 图题）\",\"pdf_page_index\":84,\"printed_page_label\":\"74\",\"reader_model\":\"main-session (k3.1-pro-highspeed, text layer only)\",\"section_id\":\"c02q19up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:84 (text layer; page image not opened)",
+      "observationSummary": "本页：啮合印痕调整——涂机器蓝/红丹粉、正反转动检查印痕（图2-54/2-55/2-56/2-57 图题）",
+      "pdfPageIndex": 84,
+      "printedPageLabel": "74",
+      "sectionId": "c02q19up",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p85:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p85:e1\",\"locator\":\"MD page:85 (text layer; page image not opened)\",\"observation_summary\":\"本页：按图2-58 左右移动调整（截断）与图2-58 分图注 a)-f)\",\"pdf_page_index\":85,\"printed_page_label\":\"75\",\"reader_model\":\"main-session (k3.1-pro-highspeed, text layer only)\",\"section_id\":\"c02q19up\",\"source_book_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:85 (text layer; page image not opened)",
+      "observationSummary": "本页：按图2-58 左右移动调整（截断）与图2-58 分图注 a)-f)",
+      "pdfPageIndex": 85,
+      "printedPageLabel": "75",
+      "sectionId": "c02q19up",
       "sourceKind": "BOOK_BODY_DIRECT"
     },
     {
@@ -37814,6 +38530,76 @@
       "predicate": "has_answer",
       "status": null,
       "to": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1115"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0607",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0001\",\"from_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1201\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0607\",\"predicate\":\"has_answer\",\"to_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1202\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0001",
+      "from": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1201",
+      "predicate": "has_answer",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1202"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0608",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0002\",\"from_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1201\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0608\",\"predicate\":\"has_answer\",\"to_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1203\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0002",
+      "from": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1201",
+      "predicate": "has_answer",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1203"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0609",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0005\",\"from_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1201\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0609\",\"predicate\":\"has_answer\",\"to_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1204\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0005",
+      "from": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1201",
+      "predicate": "has_answer",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1204"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0610",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0008\",\"from_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1201\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0610\",\"predicate\":\"has_answer\",\"to_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1205\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0008",
+      "from": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1201",
+      "predicate": "has_answer",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1205"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0611",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0012\",\"from_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1206\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0611\",\"predicate\":\"has_answer\",\"to_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1207\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0012",
+      "from": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1206",
+      "predicate": "has_answer",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1207"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0612",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0016\",\"from_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1206\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0612\",\"predicate\":\"has_answer\",\"to_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1208\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0016",
+      "from": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1206",
+      "predicate": "has_answer",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1208"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0613",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0020\",\"from_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1206\",\"id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0613\",\"predicate\":\"has_answer\",\"to_id\":\"book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1209\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c02q19up:0020",
+      "from": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1206",
+      "predicate": "has_answer",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k1209"
     }
   ]
 }

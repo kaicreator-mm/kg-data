@@ -1888,3 +1888,47 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p79:e1.  
 - **has_step**: 若踏板自由行程不符合规定值，应检查踏板臂轴螺栓与主缸的安装是否松动、部件是否（本页截断，后续在 pdf 80）。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p79:e1.  
+- **has_answer**: 问 19 踏板自由行程检查项的收尾：若踏板臂轴螺栓、主缸安装松动或部件过度磨损，应予紧固或更换；同时还要检查踏板回位弹簧和制动灯开关总成装配是否正确，必要时适当调整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p80:e1.  
+- **has_answer**: 问 19 第（3）部分是制动踏板自由高度的调整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p80:e1.  
+- **has_limit**: 用约 300N 的力踏住制动踏板，踏板到车前围板内壁的距离应在 45mm 以上（图 2-47）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p80:e1.  
+- **has_consequence**: 该距离若小于 34mm，就要检查制动管路里有没有空气，以及制动器摩擦片是否磨损严重。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p80:e1.  
+- **has_answer**: 问 19 还给出真空助力器安装尺寸的调整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p80:e1.  
+- **has_step**: 按图 2-48 检查、调整助力器安装面到 U 形销孔中心的这段距离：规定长度 a 为（115±0.5）mm，螺母 2 用 25N·m 的力矩拧紧；以后重新装拉杆 U 形销时，也别忘了重新调节这一距离。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p80:e1.  
+- **shown_in_figure**: 图 2-48 示出调整真空助力器 U 形销与销孔中心距离（1—拉杆 U 形销、2—螺母、a—距离）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p81:e1.  
+- **has_answer**: 问 19 最后一项是制动灯开关总成与踏板臂的间隙调整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p80:e1.  
+- **has_limit**: 制动灯开关总成与踏板臂的间隙为 1.5～2.0mm（图 2-49 中的 a）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p80:e1.  
+- **has_step**: 间隙不符时先拧松制动灯开关总成的调整螺母，把间隙 a 调到规定值后再拧紧调整螺母，调整螺母拧紧力矩为 7.5N·m。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p80:e1.  
+- **shown_in_figure**: 图 2-49 示出制动灯开关总成间隙。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p81:e2.  
+- **has_answer**: 问 20 第 1 步：把差速器壳放入减速器壳内，用塞尺测量差速器轴承的端隙，该端隙用来计算两侧调整垫片的厚度（图 2-50）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p81:e3.  
+- **has_formula**: 每一端差速器轴承的调整垫片厚度 = 塞尺测量总厚度的二分之一 + 0.05mm（图 2-51）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p82:e1.  
+- **has_reference**: 垫片厚度规格有 0.05、0.07、0.10、0.20、0.30、0.40、0.50mm 共 7 种；每端可选 1 片，也可多片成组使用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p82:e1.  
+- **has_step**: 第 3 步：给差速器壳两端装上轴承，再按装配标记装上轴承盖，并按规定力矩拧紧轴承盖固定螺栓（图 2-52）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p82:e1.  
+- **has_answer**: 问 20 第 4 步是啮合间隙的测量。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p82:e1.  
+- **has_step**: 用百分表测减速器主、从动圆锥齿轮的啮合间隙，标准是 0.08～0.12mm；测量时让百分表指针垂直抵住从动圆锥齿轮的齿面大端（图 2-53），在均匀分布的四个点上测量并取平均值。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p82:e1.  
+- **has_step**: 第 5 步：啮合间隙不符时，通过左、右移动差速器壳两端的调整垫片（即左、右移动从动锥齿轮的安装位置）来调整；调整原理见图 2-54，要求两端调整垫片总厚度不变，以防改变轴承预紧度。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p83:e1.  
+- **has_limit**: 第 6 步：检查从动锥齿轮的轴跳动（图 2-55），要求不大于 0.05mm；不符合要求时应成对更换减速器主、从动锥齿轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p83:e1.  
+- **has_answer**: 问 20 第 7 步是啮合印痕的调整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p84:e1.  
+- **has_step**: 印痕检查准备：在从动锥齿轮的齿上均匀涂抹一层机器蓝或红丹粉（图 2-56），然后正反两个方向转动减速器齿轮，检查两个齿轮的啮合印痕部位（图 2-57）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p84:e1.  
+- **has_step**: 印痕调整：按照图 2-58，通过左右移动差速器轴承两边调整（本页截断，后续在 pdf 86）；图 2-58 分图注为 a）正常啮合、b）、c）调整不当、d）壳体零件缺陷、e）、f）齿轮或壳体缺陷。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p85:e1.  

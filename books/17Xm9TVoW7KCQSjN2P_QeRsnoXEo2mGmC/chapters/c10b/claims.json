@@ -1,0 +1,1223 @@
+{
+ "book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+ "chapter_id": "c10b",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1801",
+   "label": "电子控制动力转向系",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1802",
+   "label": "花冠轿车电动转向系统 EMPS",
+   "kind": "System",
+   "applicability": "花冠轿车"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1803",
+   "label": "汽车制动系",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1804",
+   "label": "行车制动系（脚制动系）",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1805",
+   "label": "驻车制动系（手制动系）",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1806",
+   "label": "对制动系的要求",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1807",
+   "label": "制动系的组成",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1808",
+   "label": "液压制动系工作原理（图11-1）",
+   "kind": "Method",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1809",
+   "label": "液压制动系",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1810",
+   "label": "奥迪100 型轿车制动系统",
+   "kind": "System",
+   "applicability": "一汽奥迪100"
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0001",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1801",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "电子控制式动力转向系统属于电动助力式：辅助转矩直接由电动机提供。",
+   "statement": "电子控制式动力转向系统属于电动助力式：辅助转矩直接由电动机提供。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p240:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0002",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1801",
+   "predicate": "has_advantage",
+   "object_id": null,
+   "value": "借助微机控制电动机电流的方向和幅值，省去了复杂的控制机构，成本与重量随之下降。",
+   "statement": "借助微机控制电动机电流的方向和幅值，省去了复杂的控制机构，成本与重量随之下降。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p240:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0003",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1801",
+   "predicate": "has_advantage",
+   "object_id": null,
+   "value": "电动机、减速机构、转向柱和转向齿轮做成一个整体，系统小型轻量、便于布置、零件少、无泄漏、故障率低；且电动机只在转向时工作，节省能量。",
+   "statement": "电动机、减速机构、转向柱和转向齿轮做成一个整体，系统小型轻量、便于布置、零件少、无泄漏、故障率低；且电动机只在转向时工作，节省能量。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p240:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0004",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1801",
+   "predicate": "has_principle",
+   "object_id": null,
+   "value": "工作原理：齿轮齿条式转向器输入轴上装有传感器，用来检测转向盘的转动；电控单元收到转动方向与载荷大小后，通过控制供给电动机的电流方向和大小完成助力。",
+   "statement": "工作原理：齿轮齿条式转向器输入轴上装有传感器，用来检测转向盘的转动；电控单元收到转动方向与载荷大小后，通过控制供给电动机的电流方向和大小完成助力。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p240:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0005",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1801",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "电流可达 75A",
+   "statement": "系统供给电动机的电流可达 75A；电流越强，施加于齿条上的力越大；改变供电极性即可控制电动机的旋转方向。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p240:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0006",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1801",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 10-16 为电子控制式动力转向系统的组成简图。",
+   "statement": "图 10-16 为电子控制式动力转向系统的组成简图。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p240:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0007",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1802",
+   "predicate": "has_feature",
+   "object_id": null,
+   "value": "特点一：采用车速传感式 EMPS，由装在转向柱上的直流电动机与减速机构生成扭矩辅助驾驶人转向；EMPS 的 ECU 依据车速信号计算辅助动力的大小。",
+   "statement": "特点一：采用车速传感式 EMPS，由装在转向柱上的直流电动机与减速机构生成扭矩辅助驾驶人转向；EMPS 的 ECU 依据车速信号计算辅助动力的大小。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p240:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 花冠轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0008",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1802",
+   "predicate": "has_feature",
+   "object_id": null,
+   "value": "特点二：燃油经济性极好——辅助动力由转向柱上的直流电动机提供，只在需要辅助时才消耗能量。",
+   "statement": "特点二：燃油经济性极好——辅助动力由转向柱上的直流电动机提供，只在需要辅助时才消耗能量。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p240:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 花冠轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0009",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1802",
+   "predicate": "has_feature",
+   "object_id": null,
+   "value": "特点三：与普通液压动力转向不同，可维护性优良——不需要管路、动力转向泵、带轮和动力转向液。",
+   "statement": "特点三：与普通液压动力转向不同，可维护性优良——不需要管路、动力转向泵、带轮和动力转向液。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p240:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 花冠轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0010",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1802",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 10-17 为花冠轿车 EMPS 的组成与工作示意图（图面未目检）。",
+   "statement": "图 10-17 为花冠轿车 EMPS 的组成与工作示意图（图面未目检）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p241:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 花冠轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0011",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1803",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "功用：按需要让行驶中的汽车减速以至停车；让下坡汽车保持车速稳定；让已停驶的汽车保持原地不动。",
+   "statement": "功用：按需要让行驶中的汽车减速以至停车；让下坡汽车保持车速稳定；让已停驶的汽车保持原地不动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p242:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0012",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1803",
+   "predicate": "has_part",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1804",
+   "value": null,
+   "statement": "一般汽车应有两套彼此独立的制动系：其一是行车制动系，由驾驶人用脚操纵，故又称脚制动系，任务是在最短距离内使行驶中的汽车减速或停车。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p242:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0013",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1803",
+   "predicate": "has_part",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1805",
+   "value": null,
+   "statement": "其二是驻车制动系，由驾驶人用手操纵，任务是把已停在各种路面上的汽车驻留原地不动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p242:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0014",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1803",
+   "predicate": "has_rule",
+   "object_id": null,
+   "value": "紧急情况下两套制动系统可同时使用，以增大制动效果。",
+   "statement": "紧急情况下两套制动系统可同时使用，以增大制动效果。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p242:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0015",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1803",
+   "predicate": "has_type",
+   "object_id": null,
+   "value": "按制动能源分三类：以驾驶人力量为唯一能源的人力制动系；完全靠发动机动力转化成的气压或液压作能源的动力制动系；兼用人力与发动机动力的伺服制动系。",
+   "statement": "按制动能源分三类：以驾驶人力量为唯一能源的人力制动系；完全靠发动机动力转化成的气压或液压作能源的动力制动系；兼用人力与发动机动力的伺服制动系。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p242:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0016",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1803",
+   "predicate": "has_type",
+   "object_id": null,
+   "value": "按制动回路形式分单路、双路、多回路；现在普遍采用双回路液压与双回路气压——行车制动的气压/液压管路分属两个以上彼此独立的回路，任一回路失效时仍可由其余回路获得部分制动力。",
+   "statement": "按制动回路形式分单路、双路、多回路；现在普遍采用双回路液压与双回路气压——行车制动的气压/液压管路分属两个以上彼此独立的回路，任一回路失效时仍可由其余回路获得部分制动力。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p242:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0017",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1803",
+   "predicate": "has_rule",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1806",
+   "value": null,
+   "statement": "制动系须满足多项要求（见 E_REQ 系列条目）以保证安全发挥高速行驶能力。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p242:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0018",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1806",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "7m/8m/12m；坡度 25%/20%",
+   "statement": "要求 1）制动力足够、工作可靠：水平干燥混凝土路面以 30km/h 初速完全制动到停车，制动距离轻型货车及轿车不大于 7m、中型货车不大于 8m、重型货车不大于 12m；停车制动坡度轻型汽车不小于 25%、中型汽车不小于 20%。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p242:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0019",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1806",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "踏板 200～300N（紧急 700N）；驻车杆 250～350N",
+   "statement": "要求 2）操纵轻便：踏板力一般不大于 200～300N，紧急制动不超过 700N；驻车制动杆上的力不大于 250～350N。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p243:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0020",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1806",
+   "predicate": "has_rule",
+   "object_id": null,
+   "value": "要求 3）前后桥制动力分配应合理，左右车轮制动力应相等。",
+   "statement": "要求 3）前后桥制动力分配应合理，左右车轮制动力应相等。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p243:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0021",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1806",
+   "predicate": "has_rule",
+   "object_id": null,
+   "value": "要求 4）制动平稳：制动力应逐渐而迅速地增加，解除制动时制动作用应迅速消失。",
+   "statement": "要求 4）制动平稳：制动力应逐渐而迅速地增加，解除制动时制动作用应迅速消失。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p243:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0022",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1806",
+   "predicate": "has_rule",
+   "object_id": null,
+   "value": "要求 5）避免自行制动：车轮跳动或汽车转向时不应引起自行制动。",
+   "statement": "要求 5）避免自行制动：车轮跳动或汽车转向时不应引起自行制动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p243:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0023",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1806",
+   "predicate": "has_rule",
+   "object_id": null,
+   "value": "要求 6）散热性好：摩擦片抗热衰退能力要好，磨损后间隙可调，且能防水、防油、防尘。",
+   "statement": "要求 6）散热性好：摩擦片抗热衰退能力要好，磨损后间隙可调，且能防水、防油、防尘。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p243:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0024",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1806",
+   "predicate": "has_rule",
+   "object_id": null,
+   "value": "要求 7）挂车制动作用应略早于主车；挂车自行脱挂时能自动应急制动。",
+   "statement": "要求 7）挂车制动作用应略早于主车；挂车自行脱挂时能自动应急制动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p243:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0025",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1803",
+   "predicate": "has_part",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1807",
+   "value": null,
+   "statement": "制动系主要由四部分组成（详见 E_COMP 系列）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p243:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0026",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1807",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "1）制动器：产生制动力矩、阻止车轮转动的装置。",
+   "statement": "1）制动器：产生制动力矩、阻止车轮转动的装置。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p243:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0027",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1807",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "2）制动操纵机构：用来控制制动器工作的那部分机构，例如操纵手柄、制动踏板等。",
+   "statement": "2）制动操纵机构：用来控制制动器工作的那部分机构，例如操纵手柄、制动踏板等。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p243:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0028",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1807",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "3）制动传动机构：把操纵力传到制动器。",
+   "statement": "3）制动传动机构：把操纵力传到制动器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p243:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0029",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1807",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "4）制动力调节机构：用来调节前后车轮制动力的分配。",
+   "statement": "4）制动力调节机构：用来调节前后车轮制动力的分配。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p243:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0030",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1807",
+   "predicate": "applies_when",
+   "object_id": null,
+   "value": "经常在山区行驶及某些特殊用途汽车还应装备辅助制动系，用于下坡稳定车速，同时减轻行车制动系的性能衰退与制动器磨损。",
+   "statement": "经常在山区行驶及某些特殊用途汽车还应装备辅助制动系，用于下坡稳定车速，同时减轻行车制动系的性能衰退与制动器磨损。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p243:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0031",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1808",
+   "predicate": "has_part",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1808",
+   "value": null,
+   "statement": "图 11-1 的简单液压制动系由制动器、操纵机构和液压传动机构组成。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p243:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0032",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1808",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "车轮制动器分旋转、固定两部分与张开机构：旋转部分是固定在轮毂上随车轮旋转的制动鼓（件 8），工作面为内圆柱面；固定部分包括制动蹄（件 10）和制动底板（件 11，用螺栓固定于转向节凸缘或桥壳凸缘），底板上两个支承销（件 12）支承两弧形制动蹄下端；制动蹄外圆面装摩擦片（件 9），上端由回位弹簧（件 13）拉紧压靠轮缸活塞（件 7）；液压轮缸（或凸轮）作为张开机构也装在底板上。",
+   "statement": "车轮制动器分旋转、固定两部分与张开机构：旋转部分是固定在轮毂上随车轮旋转的制动鼓（件 8），工作面为内圆柱面；固定部分包括制动蹄（件 10）和制动底板（件 11，用螺栓固定于转向节凸缘或桥壳凸缘），底板上两个支承销（件 12）支承两弧形制动蹄下端；制动蹄外圆面装摩擦片（件 9），上端由回位弹簧（件 13）拉紧压靠轮缸活塞（件 7）；液压轮缸（或凸轮）作为张开机构也装在底板上。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p243:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "部件编号按图 11-1 图注文字层（图面未目检）"
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0033",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1808",
+   "predicate": "has_part",
+   "object_id": null,
+   "value": "操纵机构主要是制动踏板（件 1）；传动机构主要由推杆（件 2）、制动主缸（件 4）、制动轮缸（件 6）和油管（件 5）组成；主缸装在车架上，其活塞（件 3）由驾驶人经踏板操纵。",
+   "statement": "操纵机构主要是制动踏板（件 1）；传动机构主要由推杆（件 2）、制动主缸（件 4）、制动轮缸（件 6）和油管（件 5）组成；主缸装在车架上，其活塞（件 3）由驾驶人经踏板操纵。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p243:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0034",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1808",
+   "predicate": "has_rule",
+   "object_id": null,
+   "value": "不工作时，制动鼓内圆面与制动蹄摩擦片外圆面之间保留一定间隙，制动鼓可随车轮自由旋转。",
+   "statement": "不工作时，制动鼓内圆面与制动蹄摩擦片外圆面之间保留一定间隙，制动鼓可随车轮自由旋转。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p243:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0035",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1808",
+   "predicate": "has_principle",
+   "object_id": null,
+   "value": "制动时：踩下踏板 → 推杆推动主缸活塞 → 主缸油液以一定压力流入轮缸 → 轮缸活塞把两制动蹄上端向外张开 → 摩擦片压紧制动鼓内圆面；不旋转的制动蹄对旋转的制动鼓产生与车轮旋向相反的摩擦力矩 Mµ。",
+   "statement": "制动时：踩下踏板 → 推杆推动主缸活塞 → 主缸油液以一定压力流入轮缸 → 轮缸活塞把两制动蹄上端向外张开 → 摩擦片压紧制动鼓内圆面；不旋转的制动蹄对旋转的制动鼓产生与车轮旋向相反的摩擦力矩 Mµ。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p243:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0036",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1808",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "摩擦力矩 Mµ 的大小取决于轮缸的张力、摩擦因数以及制动鼓和制动蹄的尺寸等。",
+   "statement": "摩擦力矩 Mµ 的大小取决于轮缸的张力、摩擦因数以及制动鼓和制动蹄的尺寸等。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p243:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0037",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1808",
+   "predicate": "has_principle",
+   "object_id": null,
+   "value": "力传递链：制动鼓把 Mµ 传到车轮后，借助车轮与路面间的附着作用，车轮对路面作用向前的周缘力 Fµ，路面则给车轮向后的反作用力 FB（即制动力）；FB 经车桥和悬架传给车架与车身，迫使整车产生减速度——制动力越大减速度越大。",
+   "statement": "力传递链：制动鼓把 Mµ 传到车轮后，借助车轮与路面间的附着作用，车轮对路面作用向前的周缘力 Fµ，路面则给车轮向后的反作用力 FB（即制动力）；FB 经车桥和悬架传给车架与车身，迫使整车产生减速度——制动力越大减速度越大。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p244:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0038",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1808",
+   "predicate": "has_rule",
+   "object_id": null,
+   "value": "松开踏板时，回位弹簧把制动蹄拉回原位，摩擦力矩与制动力消失，制动解除。",
+   "statement": "松开踏板时，回位弹簧把制动蹄拉回原位，摩擦力矩与制动力消失，制动解除。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p244:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0039",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1808",
+   "predicate": "has_consequence",
+   "object_id": null,
+   "value": "制动力 FB 还取决于轮胎与路面间的附着条件：完全丧失附着时不产生制动效果——车轮停止转动被抱死，汽车仍向前滑移；讨论结构问题时一般假设附着条件良好。",
+   "statement": "制动力 FB 还取决于轮胎与路面间的附着条件：完全丧失附着时不产生制动效果——车轮停止转动被抱死，汽车仍向前滑移；讨论结构问题时一般假设附着条件良好。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p244:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0040",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1808",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 11-1 图注标出 13 个编号部件：1 制动踏板、2 推杆、3 主缸活塞、4 制动主缸、5 油管、6 制动轮缸、7 轮缸活塞、8 制动鼓、9 摩擦片、10 制动蹄、11 制动底板、12 支承销、13 制动蹄回位弹簧（图面未目检）。",
+   "statement": "图 11-1 图注标出 13 个编号部件：1 制动踏板、2 推杆、3 主缸活塞、4 制动主缸、5 油管、6 制动轮缸、7 轮缸活塞、8 制动鼓、9 摩擦片、10 制动蹄、11 制动底板、12 支承销、13 制动蹄回位弹簧（图面未目检）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p244:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0041",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1809",
+   "predicate": "has_application",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1809",
+   "value": null,
+   "statement": "液压制动系在轿车与轻型货车的行车制动系上应用广泛：以制动油液为传力介质，把踏板力转换为油液压力，经管路传到车轮制动器，再把油压转换为使制动蹄张开的机械推力。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p244:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0042",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1810",
+   "predicate": "has_definition",
+   "object_id": null,
+   "value": "一汽奥迪100 制动系统（图 11-2）采用真空助力、双回路交叉布置；前轮盘式制动器，后轮鼓式制动器，且后轮鼓式制动器兼作驻车制动系的制动器。",
+   "statement": "一汽奥迪100 制动系统（图 11-2）采用真空助力、双回路交叉布置；前轮盘式制动器，后轮鼓式制动器，且后轮鼓式制动器兼作驻车制动系的制动器。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p244:e3",
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p245:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 一汽奥迪100"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0043",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1810",
+   "predicate": "has_rule",
+   "object_id": null,
+   "value": "回路分配：制动主缸（件 4）后腔与右前、左后轮的制动回路（件 3）相通；前腔与左前、右后轮的制动回路（件 5）相通。",
+   "statement": "回路分配：制动主缸（件 4）后腔与右前、左后轮的制动回路（件 3）相通；前腔与左前、右后轮的制动回路（件 5）相通。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p244:e3",
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p245:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 一汽奥迪100"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0044",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1810",
+   "predicate": "has_principle",
+   "object_id": null,
+   "value": "制动时踏板力经真空助力器（件 2）放大后作用于主缸，主缸把制动液加压后分送两个回路，使制动器产生制动作用。",
+   "statement": "制动时踏板力经真空助力器（件 2）放大后作用于主缸，主缸把制动液加压后分送两个回路，使制动器产生制动作用。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p245:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 一汽奥迪100"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0045",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1810",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "单回路故障仍得约 50% 制动效能",
+   "statement": "这种对角线双回路系统能保证任一回路故障时仍获得总制动效能的 50% 左右；且结构简单，直行紧急制动稳定性好。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p245:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 一汽奥迪100"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0046",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1810",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "驻车制动：向后拉驻车制动操纵杆（件 7）到位，由自锁机构锁住；操纵杆带动操纵缆绳（件 8），缆绳牵引制动软轴，软轴带动制动器内拉杆，使两后轮制动器的制动蹄外张、制动鼓产生制动作用。",
+   "statement": "驻车制动：向后拉驻车制动操纵杆（件 7）到位，由自锁机构锁住；操纵杆带动操纵缆绳（件 8），缆绳牵引制动软轴，软轴带动制动器内拉杆，使两后轮制动器的制动蹄外张、制动鼓产生制动作用。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p245:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 一汽奥迪100"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0047",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1810",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "驻车解除：先压下操纵杆头部按钮解除锁止，再把操纵杆向前推到不能移动为止。",
+   "statement": "驻车解除：先压下操纵杆头部按钮解除锁止，再把操纵杆向前推到不能移动为止。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p245:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 一汽奥迪100"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0048",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1810",
+   "predicate": "has_rule",
+   "object_id": null,
+   "value": "制动显示：制动踏板机构和驻车操纵杆在施行制动时与电气开关接触，指示灯点亮。",
+   "statement": "制动显示：制动踏板机构和驻车操纵杆在施行制动时与电气开关接触，指示灯点亮。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p245:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0049",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1810",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 11-2 图注标出 10 个编号部件：1 制动踏板、2 真空助力器、3 和 5 制动回路、4 制动主缸、6 前轮盘式制动器、7 驻车制动操纵杆、8 驻车制动操纵缆绳、9 感载比例阀、10 后轮鼓式制动器（图面未目检）。",
+   "statement": "图 11-2 图注标出 10 个编号部件：1 制动踏板、2 真空助力器、3 和 5 制动回路、4 制动主缸、6 前轮盘式制动器、7 驻车制动操纵杆、8 驻车制动操纵缆绳、9 感载比例阀、10 后轮鼓式制动器（图面未目检）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p245:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0050",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1809",
+   "predicate": "has_type",
+   "object_id": null,
+   "value": "双回路液压制动的管路设置有前后独立（前后分开式）与交叉（对角线分开式）两种布置形式（图 11-3）。",
+   "statement": "双回路液压制动的管路设置有前后独立（前后分开式）与交叉（对角线分开式）两种布置形式（图 11-3）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p245:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0051",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1809",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 11-3 图注：1 盘式制动器、2 双腔制动主缸、3 单轮缸鼓式制动器、4 制动力调节器；分图 a）前后分开式、b）交叉式（图面未目检）。",
+   "statement": "图 11-3 图注：1 盘式制动器、2 双腔制动主缸、3 单轮缸鼓式制动器、4 制动力调节器；分图 a）前后分开式、b）交叉式（图面未目检）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p245:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0741",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1803",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1804",
+   "predicate": "has_part",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0012"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0742",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1803",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1805",
+   "predicate": "has_part",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0013"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0743",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1803",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1806",
+   "predicate": "has_rule",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0017"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0744",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1803",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1807",
+   "predicate": "has_part",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0025"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0745",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1808",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1808",
+   "predicate": "has_part",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0031"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0746",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1809",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k1809",
+   "predicate": "has_application",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10b:0041"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p240:e1",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 240,
+   "printed_page_label": "234",
+   "section_id": "c10b",
+   "asset_id": "",
+   "locator": "MD page:240 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：电控动力转向定义/优点/原理（75A、极性换向）与花冠 EMPS 三特点",
+   "reader_model": "main-session (kimi-executor observations; claims completed by main session after kimi 5h-quota interruption)"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p240:e2",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 240,
+   "printed_page_label": "234",
+   "section_id": "c10b",
+   "asset_id": "c10b-240-1",
+   "locator": "MD page:240 (text layer; page image not opened) 图10-16（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图10-16 电子控制动力转向系组成简图（图面未目检）",
+   "reader_model": "main-session (kimi-executor observations; claims completed by main session after kimi 5h-quota interruption)"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p241:e1",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 241,
+   "printed_page_label": "235",
+   "section_id": "c10b",
+   "asset_id": "c10b-241-1",
+   "locator": "MD page:241 (text layer; page image not opened) 图10-17（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图10-17 花冠轿车EMPS 示意图（图面未目检）；本页另有思考题 4 道仅登记",
+   "reader_model": "main-session (kimi-executor observations; claims completed by main session after kimi 5h-quota interruption)"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p242:e1",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 242,
+   "printed_page_label": "236",
+   "section_id": "c10b",
+   "asset_id": "",
+   "locator": "MD page:242 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：第十一章开头——功用、行车/驻车两套、能源三分类、回路分类、要求 1）制动距离与坡度限值",
+   "reader_model": "main-session (kimi-executor observations; claims completed by main session after kimi 5h-quota interruption)"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p243:e1",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 243,
+   "printed_page_label": "237",
+   "section_id": "c10b",
+   "asset_id": "",
+   "locator": "MD page:243 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：要求 2)-7)、组成四部分、辅助制动系、工作原理开头（图11-1 系统组成与制动过程）",
+   "reader_model": "main-session (kimi-executor observations; claims completed by main session after kimi 5h-quota interruption)"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p244:e1",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 244,
+   "printed_page_label": "238",
+   "section_id": "c10b",
+   "asset_id": "",
+   "locator": "MD page:244 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：力传递（Fµ/FB/减速度）、制动解除、附着条件与抱死滑移",
+   "reader_model": "main-session (kimi-executor observations; claims completed by main session after kimi 5h-quota interruption)"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p244:e2",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 244,
+   "printed_page_label": "238",
+   "section_id": "c10b",
+   "asset_id": "c10b-244-1",
+   "locator": "MD page:244 (text layer; page image not opened) 图11-1（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图11-1 制动系工作原理示意图及图注 13 件（图面未目检）",
+   "reader_model": "main-session (kimi-executor observations; claims completed by main session after kimi 5h-quota interruption)"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p244:e3",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 244,
+   "printed_page_label": "238",
+   "section_id": "c10b",
+   "asset_id": "",
+   "locator": "MD page:244 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：第二节液压制动系、奥迪100 真空助力双回路交叉布置与主缸前后腔回路分配（至页末跨页）",
+   "reader_model": "main-session (kimi-executor observations; claims completed by main session after kimi 5h-quota interruption)"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p245:e1",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 245,
+   "printed_page_label": "239",
+   "section_id": "c10b",
+   "asset_id": "",
+   "locator": "MD page:245 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：回路分配收尾、50% 制动效能、驻车操作与解除、制动显示、双回路两种布置",
+   "reader_model": "main-session (kimi-executor observations; claims completed by main session after kimi 5h-quota interruption)"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p245:e2",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 245,
+   "printed_page_label": "239",
+   "section_id": "c10b",
+   "asset_id": "c10b-245-1",
+   "locator": "MD page:245 (text layer; page image not opened) 图11-2（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图11-2 奥迪100 制动系统示意图及图注 10 件（图面未目检）",
+   "reader_model": "main-session (kimi-executor observations; claims completed by main session after kimi 5h-quota interruption)"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p245:e3",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 245,
+   "printed_page_label": "239",
+   "section_id": "c10b",
+   "asset_id": "c10b-245-2",
+   "locator": "MD page:245 (text layer; page image not opened) 图11-3（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图11-3 双回路布置示意图（a 前后分开式 b 交叉式）及图注 4 件（图面未目检）",
+   "reader_model": "main-session (kimi-executor observations; claims completed by main session after kimi 5h-quota interruption)"
+  }
+ ],
+ "open_questions": [
+  "本章节由 kimi-executor 写完 6 页 observations 后触发 5 小时用量上限中断，claims/evidence 由主会话按 MD 文字层补完；observations 与 asset id 原样沿用未改动",
+  "图10-16/10-17、图11-1/11-2/11-3 均未目检，只按图题与图注文字层登记；pdf 241 思考题 4 道仅登记未抽知识",
+  "第十一章第二节液压制动回路（奥迪100）主句跨 pdf 244-245，已按合并句登记"
+ ]
+}

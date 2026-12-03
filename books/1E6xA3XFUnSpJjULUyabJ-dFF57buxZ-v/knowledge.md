@@ -2203,3 +2203,81 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p159:e1.  
 - **has_repair_solution**: 表9-4 第 12 行：滑阀内部端塞（7 个）失效时的症状为换档感觉疲软/生硬；对应修复零件 95740-30K，不需要专用工具（工具栏为无）。  
   Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p159:e1.  
+- **has_part**: 第十章第一节讲 UV 可调端塞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p161:e1.  
+- **has_symptom**: 书中案例：常规保养后故障指示灯亮、行驶打滑；拆开阀体发现 UV 端塞破裂（图 10-2），换阀体总成后故障才排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p161:e1.  
+- **root_cause**: 端塞破裂是 01J/01T 的常见故障之一，根源是 UV 端塞设计壁厚太薄，破损位置都在端塞的螺旋线部位；断裂后油压从此泄漏，影响同一阀孔内 UV 降压阀的工作，造成加速无力与颤抖。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p161:e1.  
+- **has_fix**: 改良件为图 10-1 中的件 3（零件号 33741B-10），设计上加厚了原断裂处的壁厚；不必再换昂贵的阀体总成，单独以极小成本更换此 UV 端塞即可。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p161:e1.  
+- **shown_in_figure**: 图 10-2 为破损的 UV 端塞（图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p161:e2.  
+- **has_part**: 第二节讲 UV 降压阀——它与 UV 端塞同处一个阀孔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p161:e3.  
+- **has_function**: 该滑阀对换档油压控制非常重要：控制主动链轮与被动链轮油腔内的油压变化。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p161:e3.  
+- **has_consequence**: 阀孔磨损后传动链条反应变慢、链条载荷降低，导致打滑；具体现象：加速颤抖、传动比错误、链轮及传动链表面受损。另一些情况下 UV 减振销会断裂，对阀孔和端塞造成进一步破坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p161:e3.  
+- **has_step**: 检查：目测基本无效（此处对滑阀与阀孔配合间隙要求高），应按图 10-3 指出的测试点做真空测试。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p161:e3.  
+- **has_limit**: 该测试点真空压不应低于 18inHg。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p162:e1.  
+- **has_fix**: 修复零件为 33741B-08K、专用工具 F-33741B-TL8（图 10-4）；用工具铰孔后装上改良的 UV 降压阀修包即可彻底修复磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p162:e1.  
+- **shown_in_figure**: 图 10-3 为 UV 降压阀油路的测试点；图 10-4 为 UV 降压阀和修复工具（图面均未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p161:e4, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p162:e2.  
+- **has_part**: 第三节讲 SIV 安全阀——在 01J/01T 阀体上位于 UV 降压阀同一侧（图 10-1 中的④），是常见易损点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p162:e3.  
+- **has_function**: SIV 安全阀控制前进档离合器的油压，因此故障多与前进档相关。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p162:e3.  
+- **has_symptom**: 较常见故障：入前进档延迟或冲击，有时入前进档颤抖；原因是安全阀把阀孔磨损后，前进档 V 离合器油压不正常——按磨损情况与部位不同出现油压过高或过低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p162:e3.  
+- **has_step**: 按图 10-5 指出的位置做真空测试；真空压若不能维持在 20inHg 以上，此处就会产生麻烦。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p162:e3.  
+- **has_fix**: 修复零件与工具：33741B-01 和 F-33741B-TL1（图 10-6）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p162:e3.  
+- **shown_in_figure**: 图 10-5 为 SIV 安全阀油路的检测点，图 10-6 为修复零件和工具（图面均未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p163:e1.  
+- **has_part**: 第四节讲流量速率阀——位于同一阀板另一侧，关键且常见易损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p163:e2.  
+- **has_principle**: 01J/01T 的设计中，阀体给链轮油腔充油时，流量速率达到足够高才能正常推动链轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p163:e2.  
+- **has_consequence**: 流量速率阀磨损阀孔后，链轮油腔充油达不到足够流量速率，链轮与链条的动力传动出问题；常见现象：加速颤抖伴异响、链条和链轮表面受损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p163:e2.  
+- **has_limit**: 在图 10-7 所指位置做真空测试，此处真空压须能保持在 16inHg 以上；达不到时要用图 10-8 所示的修复零件与工具（33741B-04K、F-33741B-TL4）对阀体进行修复。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p163:e2.  
+- **shown_in_figure**: 图 10-7 为流量速率阀的检测点，图 10-8 为修复零件和工具（图面均未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p163:e3.  
+- **has_part**: 第五节：主控阀板下方还有两个常见易损点——VSTV 导向阀与 KSV 离合器控制阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p163:e4.  
+- **has_function**: VSTV 阀充当 N88 换档油压电磁阀与 N215 主油压控制电磁阀二者的调节阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p163:e4.  
+- **has_consequence**: VSTV 阀孔磨损后，电磁阀输出油压不再与控制模块要求匹配，最终引发「超出适应极限」的故障码；输出油压不稳定时入档延迟、加速颤抖并有异响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p163:e4, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p164:e1.  
+- **has_rule**: 电磁阀输出油压不正常时，除检查电磁阀本身，还要检查 VSTV 导向阀是否磨损泄压；该阀运动频率很高（类似其他变速器的电磁阀调压阀），属常见失效点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p164:e1.  
+- **has_rule**: 此阀与油路在早期 01J 与改良后的 01T 上并不相同，维修时要按阀体版本选修复零件：01J 修包 33741B-06（图 10-9），01T 修包 33741B-07（图 10-10），两者形状不同但工具包同为 F-33741B-TL6。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p164:e1.  
+- **has_rule**: 油路板区分（图 10-11）：01T 的油路上有一个缺口，需用 33741B-07 修包；01J 无缺口，用 33741B-06 修包。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p165:e1.  
+- **has_limit**: 按图 10-12 检测 VSTV 油路，测试点真空压必须达到 18inHg。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p165:e1.  
+- **shown_in_figure**: 图 10-9/10-10 为两版本 VSTV 导向阀修包，图 10-11 为 01J 与 01T 导向油路的区别，图 10-12 为检测点（图面均未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p164:e2, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p165:e2.  
+- **has_part**: 第六节讲 KSV 离合器控制阀——01J/01T 主阀板上另一处常见失效点。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p165:e1.  
+- **has_function**: KSV 阀控制倒档离合器（RK）与前进档离合器（VK）的接合和紧固油压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p165:e1.  
+- **root_cause**: 污染杂质加上很高的系统油压设计，使此部位磨损非常普遍；不论阀还是阀孔磨损，都会让入前进档或倒档时离合器颤抖、摩擦片磨损和过热——根源是 KSV 阀孔过度磨损导致关键油压交叉泄漏到相邻油路或直接漏进油底壳。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p165:e1, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p166:e1.  
+- **has_consequence**: 磨损位置不同后果不同：阀孔大圆一侧磨损会降低电磁阀对 KSV 阀的控制能力；小圆一侧磨损则会降低主油压和系统控制油压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p166:e1.  
+- **has_rule**: 原车阀体有两个版本：多数 01J/01T 的 KSV 阀不带流量控制槽（图 10-13），部分带流量控制槽（图 10-14）；修复前先查原配阀是否带槽口，再选修包。两个版本共用同一工具包 F-33741B-TL2；修包内含端塞 O 形密封圈，替换旧密封圈以消除旧阀体端塞的泄漏隐患。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p166:e1, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p166:e2.  
+- **has_limit**: KSV 油路检测（图 10-15）：图中右侧油路达到 14inHg 即可，左侧油路位置需达到 16inHg；测试时要将阀略微移动以堵住测试油路开口才能做真空测试。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p166:e2.  
+- **shown_in_figure**: 图 10-13 不带流量控制槽的 KSV 阀、图 10-14 KSV 阀的两个版本、图 10-15 KSV 油路的检测（图面均未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p166:e3.  
+- **has_part**: 第七节的对象是 01T 阀体的 VSPV 阀：01T 变速器常见问题有打滑、锥轮与钢链磨损、传动比故障以及燃油经济性差等（本页截断，续于 pdf 167）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p166:e4.  

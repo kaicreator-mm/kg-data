@@ -3277,3 +3277,105 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p239:e2.  
 - **has_figure**: 图10-15为整体式动力转向系工作原理图。文字层只有图题、没有图注零件表，图面未目检。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p239:e3.  
+- **has_definition**: 电子控制式动力转向系统属于电动助力式：辅助转矩直接由电动机提供。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p240:e1.  
+- **has_advantage**: 借助微机控制电动机电流的方向和幅值，省去了复杂的控制机构，成本与重量随之下降。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p240:e1.  
+- **has_advantage**: 电动机、减速机构、转向柱和转向齿轮做成一个整体，系统小型轻量、便于布置、零件少、无泄漏、故障率低；且电动机只在转向时工作，节省能量。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p240:e1.  
+- **has_principle**: 工作原理：齿轮齿条式转向器输入轴上装有传感器，用来检测转向盘的转动；电控单元收到转动方向与载荷大小后，通过控制供给电动机的电流方向和大小完成助力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p240:e1.  
+- **has_limit**: 系统供给电动机的电流可达 75A；电流越强，施加于齿条上的力越大；改变供电极性即可控制电动机的旋转方向。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p240:e1.  
+- **shown_in_figure**: 图 10-16 为电子控制式动力转向系统的组成简图。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p240:e2.  
+- **has_feature**: 特点一：采用车速传感式 EMPS，由装在转向柱上的直流电动机与减速机构生成扭矩辅助驾驶人转向；EMPS 的 ECU 依据车速信号计算辅助动力的大小。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p240:e1.  
+- **has_feature**: 特点二：燃油经济性极好——辅助动力由转向柱上的直流电动机提供，只在需要辅助时才消耗能量。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p240:e1.  
+- **has_feature**: 特点三：与普通液压动力转向不同，可维护性优良——不需要管路、动力转向泵、带轮和动力转向液。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p240:e1.  
+- **shown_in_figure**: 图 10-17 为花冠轿车 EMPS 的组成与工作示意图（图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p241:e1.  
+- **has_function**: 功用：按需要让行驶中的汽车减速以至停车；让下坡汽车保持车速稳定；让已停驶的汽车保持原地不动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p242:e1.  
+- **has_part**: 一般汽车应有两套彼此独立的制动系：其一是行车制动系，由驾驶人用脚操纵，故又称脚制动系，任务是在最短距离内使行驶中的汽车减速或停车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p242:e1.  
+- **has_part**: 其二是驻车制动系，由驾驶人用手操纵，任务是把已停在各种路面上的汽车驻留原地不动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p242:e1.  
+- **has_rule**: 紧急情况下两套制动系统可同时使用，以增大制动效果。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p242:e1.  
+- **has_type**: 按制动能源分三类：以驾驶人力量为唯一能源的人力制动系；完全靠发动机动力转化成的气压或液压作能源的动力制动系；兼用人力与发动机动力的伺服制动系。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p242:e1.  
+- **has_type**: 按制动回路形式分单路、双路、多回路；现在普遍采用双回路液压与双回路气压——行车制动的气压/液压管路分属两个以上彼此独立的回路，任一回路失效时仍可由其余回路获得部分制动力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p242:e1.  
+- **has_rule**: 制动系须满足多项要求（见 E_REQ 系列条目）以保证安全发挥高速行驶能力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p242:e1.  
+- **has_limit**: 要求 1）制动力足够、工作可靠：水平干燥混凝土路面以 30km/h 初速完全制动到停车，制动距离轻型货车及轿车不大于 7m、中型货车不大于 8m、重型货车不大于 12m；停车制动坡度轻型汽车不小于 25%、中型汽车不小于 20%。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p242:e1.  
+- **has_limit**: 要求 2）操纵轻便：踏板力一般不大于 200～300N，紧急制动不超过 700N；驻车制动杆上的力不大于 250～350N。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p243:e1.  
+- **has_rule**: 要求 3）前后桥制动力分配应合理，左右车轮制动力应相等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p243:e1.  
+- **has_rule**: 要求 4）制动平稳：制动力应逐渐而迅速地增加，解除制动时制动作用应迅速消失。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p243:e1.  
+- **has_rule**: 要求 5）避免自行制动：车轮跳动或汽车转向时不应引起自行制动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p243:e1.  
+- **has_rule**: 要求 6）散热性好：摩擦片抗热衰退能力要好，磨损后间隙可调，且能防水、防油、防尘。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p243:e1.  
+- **has_rule**: 要求 7）挂车制动作用应略早于主车；挂车自行脱挂时能自动应急制动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p243:e1.  
+- **has_part**: 制动系主要由四部分组成（详见 E_COMP 系列）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p243:e1.  
+- **has_part**: 1）制动器：产生制动力矩、阻止车轮转动的装置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p243:e1.  
+- **has_part**: 2）制动操纵机构：用来控制制动器工作的那部分机构，例如操纵手柄、制动踏板等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p243:e1.  
+- **has_part**: 3）制动传动机构：把操纵力传到制动器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p243:e1.  
+- **has_part**: 4）制动力调节机构：用来调节前后车轮制动力的分配。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p243:e1.  
+- **applies_when**: 经常在山区行驶及某些特殊用途汽车还应装备辅助制动系，用于下坡稳定车速，同时减轻行车制动系的性能衰退与制动器磨损。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p243:e1.  
+- **has_part**: 图 11-1 的简单液压制动系由制动器、操纵机构和液压传动机构组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p243:e1.  
+- **has_part**: 车轮制动器分旋转、固定两部分与张开机构：旋转部分是固定在轮毂上随车轮旋转的制动鼓（件 8），工作面为内圆柱面；固定部分包括制动蹄（件 10）和制动底板（件 11，用螺栓固定于转向节凸缘或桥壳凸缘），底板上两个支承销（件 12）支承两弧形制动蹄下端；制动蹄外圆面装摩擦片（件 9），上端由回位弹簧（件 13）拉紧压靠轮缸活塞（件 7）；液压轮缸（或凸轮）作为张开机构也装在底板上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p243:e1.  
+- **has_part**: 操纵机构主要是制动踏板（件 1）；传动机构主要由推杆（件 2）、制动主缸（件 4）、制动轮缸（件 6）和油管（件 5）组成；主缸装在车架上，其活塞（件 3）由驾驶人经踏板操纵。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p243:e1.  
+- **has_rule**: 不工作时，制动鼓内圆面与制动蹄摩擦片外圆面之间保留一定间隙，制动鼓可随车轮自由旋转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p243:e1.  
+- **has_principle**: 制动时：踩下踏板 → 推杆推动主缸活塞 → 主缸油液以一定压力流入轮缸 → 轮缸活塞把两制动蹄上端向外张开 → 摩擦片压紧制动鼓内圆面；不旋转的制动蹄对旋转的制动鼓产生与车轮旋向相反的摩擦力矩 Mµ。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p243:e1.  
+- **has_limit**: 摩擦力矩 Mµ 的大小取决于轮缸的张力、摩擦因数以及制动鼓和制动蹄的尺寸等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p243:e1.  
+- **has_principle**: 力传递链：制动鼓把 Mµ 传到车轮后，借助车轮与路面间的附着作用，车轮对路面作用向前的周缘力 Fµ，路面则给车轮向后的反作用力 FB（即制动力）；FB 经车桥和悬架传给车架与车身，迫使整车产生减速度——制动力越大减速度越大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p244:e1.  
+- **has_rule**: 松开踏板时，回位弹簧把制动蹄拉回原位，摩擦力矩与制动力消失，制动解除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p244:e1.  
+- **has_consequence**: 制动力 FB 还取决于轮胎与路面间的附着条件：完全丧失附着时不产生制动效果——车轮停止转动被抱死，汽车仍向前滑移；讨论结构问题时一般假设附着条件良好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p244:e1.  
+- **shown_in_figure**: 图 11-1 图注标出 13 个编号部件：1 制动踏板、2 推杆、3 主缸活塞、4 制动主缸、5 油管、6 制动轮缸、7 轮缸活塞、8 制动鼓、9 摩擦片、10 制动蹄、11 制动底板、12 支承销、13 制动蹄回位弹簧（图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p244:e2.  
+- **has_application**: 液压制动系在轿车与轻型货车的行车制动系上应用广泛：以制动油液为传力介质，把踏板力转换为油液压力，经管路传到车轮制动器，再把油压转换为使制动蹄张开的机械推力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p244:e3.  
+- **has_definition**: 一汽奥迪100 制动系统（图 11-2）采用真空助力、双回路交叉布置；前轮盘式制动器，后轮鼓式制动器，且后轮鼓式制动器兼作驻车制动系的制动器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p244:e3, book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p245:e1.  
+- **has_rule**: 回路分配：制动主缸（件 4）后腔与右前、左后轮的制动回路（件 3）相通；前腔与左前、右后轮的制动回路（件 5）相通。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p244:e3, book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p245:e1.  
+- **has_principle**: 制动时踏板力经真空助力器（件 2）放大后作用于主缸，主缸把制动液加压后分送两个回路，使制动器产生制动作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p245:e1.  
+- **has_limit**: 这种对角线双回路系统能保证任一回路故障时仍获得总制动效能的 50% 左右；且结构简单，直行紧急制动稳定性好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p245:e1.  
+- **has_step**: 驻车制动：向后拉驻车制动操纵杆（件 7）到位，由自锁机构锁住；操纵杆带动操纵缆绳（件 8），缆绳牵引制动软轴，软轴带动制动器内拉杆，使两后轮制动器的制动蹄外张、制动鼓产生制动作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p245:e1.  
+- **has_step**: 驻车解除：先压下操纵杆头部按钮解除锁止，再把操纵杆向前推到不能移动为止。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p245:e1.  
+- **has_rule**: 制动显示：制动踏板机构和驻车操纵杆在施行制动时与电气开关接触，指示灯点亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p245:e1.  
+- **shown_in_figure**: 图 11-2 图注标出 10 个编号部件：1 制动踏板、2 真空助力器、3 和 5 制动回路、4 制动主缸、6 前轮盘式制动器、7 驻车制动操纵杆、8 驻车制动操纵缆绳、9 感载比例阀、10 后轮鼓式制动器（图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p245:e2.  
+- **has_type**: 双回路液压制动的管路设置有前后独立（前后分开式）与交叉（对角线分开式）两种布置形式（图 11-3）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p245:e1.  
+- **shown_in_figure**: 图 11-3 图注：1 盘式制动器、2 双腔制动主缸、3 单轮缸鼓式制动器、4 制动力调节器；分图 a）前后分开式、b）交叉式（图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p245:e3.  

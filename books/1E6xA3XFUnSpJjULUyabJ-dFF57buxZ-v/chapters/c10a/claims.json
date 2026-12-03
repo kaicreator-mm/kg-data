@@ -1,0 +1,1089 @@
+{
+ "book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+ "chapter_id": "c10a",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2101",
+   "label": "奥迪CVT（01J/01T）阀体油路故障分析与修复",
+   "kind": "Chapter",
+   "applicability": "奥迪 01J/01T CVT"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2102",
+   "label": "UV 可调端塞的失效与修复",
+   "kind": "Component",
+   "applicability": "奥迪 01J/01T"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2103",
+   "label": "UV 降压阀的检测与修复",
+   "kind": "Component",
+   "applicability": "奥迪 01J/01T"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2104",
+   "label": "SIV 安全阀的检测与修复",
+   "kind": "Component",
+   "applicability": "奥迪 01J/01T"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2105",
+   "label": "流量速率阀的检测与修复",
+   "kind": "Component",
+   "applicability": "奥迪 01J/01T"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2106",
+   "label": "VSTV 导向阀的检测与修复",
+   "kind": "Component",
+   "applicability": "奥迪 01J/01T"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2107",
+   "label": "KSV 离合器控制阀的检测与修复",
+   "kind": "Component",
+   "applicability": "奥迪 01J/01T"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2108",
+   "label": "01T 阀体 VSPV 阀的检测与修复",
+   "kind": "Component",
+   "applicability": "奥迪 01T"
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0001",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2101",
+   "predicate": "has_part",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2102",
+   "value": null,
+   "statement": "第十章第一节讲 UV 可调端塞。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p161:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪 01J/01T"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0002",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2102",
+   "predicate": "has_symptom",
+   "object_id": null,
+   "value": "书中案例：常规保养后故障指示灯亮、行驶打滑；拆开阀体发现 UV 端塞破裂（图 10-2），换阀体总成后故障才排除。",
+   "statement": "书中案例：常规保养后故障指示灯亮、行驶打滑；拆开阀体发现 UV 端塞破裂（图 10-2），换阀体总成后故障才排除。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p161:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪 01J/01T"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0003",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2102",
+   "predicate": "root_cause",
+   "object_id": null,
+   "value": "端塞破裂是 01J/01T 的常见故障之一，根源是 UV 端塞设计壁厚太薄，破损位置都在端塞的螺旋线部位；断裂后油压从此泄漏，影响同一阀孔内 UV 降压阀的工作，造成加速无力与颤抖。",
+   "statement": "端塞破裂是 01J/01T 的常见故障之一，根源是 UV 端塞设计壁厚太薄，破损位置都在端塞的螺旋线部位；断裂后油压从此泄漏，影响同一阀孔内 UV 降压阀的工作，造成加速无力与颤抖。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p161:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪 01J/01T"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0004",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2102",
+   "predicate": "has_fix",
+   "object_id": null,
+   "value": "改良件 33741B-10",
+   "statement": "改良件为图 10-1 中的件 3（零件号 33741B-10），设计上加厚了原断裂处的壁厚；不必再换昂贵的阀体总成，单独以极小成本更换此 UV 端塞即可。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p161:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪 01J/01T"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0005",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2102",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 10-2 为破损的 UV 端塞（图面未目检）。",
+   "statement": "图 10-2 为破损的 UV 端塞（图面未目检）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p161:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0006",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2101",
+   "predicate": "has_part",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2103",
+   "value": null,
+   "statement": "第二节讲 UV 降压阀——它与 UV 端塞同处一个阀孔。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p161:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪 01J/01T"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0007",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2103",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "该滑阀对换档油压控制非常重要：控制主动链轮与被动链轮油腔内的油压变化。",
+   "statement": "该滑阀对换档油压控制非常重要：控制主动链轮与被动链轮油腔内的油压变化。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p161:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪 01J/01T"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0008",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2103",
+   "predicate": "has_consequence",
+   "object_id": null,
+   "value": "阀孔磨损后传动链条反应变慢、链条载荷降低，导致打滑；具体现象：加速颤抖、传动比错误、链轮及传动链表面受损。另一些情况下 UV 减振销会断裂，对阀孔和端塞造成进一步破坏。",
+   "statement": "阀孔磨损后传动链条反应变慢、链条载荷降低，导致打滑；具体现象：加速颤抖、传动比错误、链轮及传动链表面受损。另一些情况下 UV 减振销会断裂，对阀孔和端塞造成进一步破坏。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p161:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪 01J/01T"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0009",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2103",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "检查：目测基本无效（此处对滑阀与阀孔配合间隙要求高），应按图 10-3 指出的测试点做真空测试。",
+   "statement": "检查：目测基本无效（此处对滑阀与阀孔配合间隙要求高），应按图 10-3 指出的测试点做真空测试。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p161:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪 01J/01T"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0010",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2103",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "≥18inHg",
+   "statement": "该测试点真空压不应低于 18inHg。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p162:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪 01J/01T"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0011",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2103",
+   "predicate": "has_fix",
+   "object_id": null,
+   "value": "33741B-08K + F-33741B-TL8",
+   "statement": "修复零件为 33741B-08K、专用工具 F-33741B-TL8（图 10-4）；用工具铰孔后装上改良的 UV 降压阀修包即可彻底修复磨损。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p162:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪 01J/01T"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0012",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2103",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 10-3 为 UV 降压阀油路的测试点；图 10-4 为 UV 降压阀和修复工具（图面均未目检）。",
+   "statement": "图 10-3 为 UV 降压阀油路的测试点；图 10-4 为 UV 降压阀和修复工具（图面均未目检）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p161:e4",
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p162:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0013",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2101",
+   "predicate": "has_part",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2104",
+   "value": null,
+   "statement": "第三节讲 SIV 安全阀——在 01J/01T 阀体上位于 UV 降压阀同一侧（图 10-1 中的④），是常见易损点。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p162:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪 01J/01T"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0014",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2104",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "SIV 安全阀控制前进档离合器的油压，因此故障多与前进档相关。",
+   "statement": "SIV 安全阀控制前进档离合器的油压，因此故障多与前进档相关。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p162:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪 01J/01T"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0015",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2104",
+   "predicate": "has_symptom",
+   "object_id": null,
+   "value": "较常见故障：入前进档延迟或冲击，有时入前进档颤抖；原因是安全阀把阀孔磨损后，前进档 V 离合器油压不正常——按磨损情况与部位不同出现油压过高或过低。",
+   "statement": "较常见故障：入前进档延迟或冲击，有时入前进档颤抖；原因是安全阀把阀孔磨损后，前进档 V 离合器油压不正常——按磨损情况与部位不同出现油压过高或过低。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p162:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪 01J/01T"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0016",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2104",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "≥20inHg",
+   "statement": "按图 10-5 指出的位置做真空测试；真空压若不能维持在 20inHg 以上，此处就会产生麻烦。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p162:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪 01J/01T"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0017",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2104",
+   "predicate": "has_fix",
+   "object_id": null,
+   "value": "33741B-01 + F-33741B-TL1",
+   "statement": "修复零件与工具：33741B-01 和 F-33741B-TL1（图 10-6）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p162:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪 01J/01T"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0018",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2104",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 10-5 为 SIV 安全阀油路的检测点，图 10-6 为修复零件和工具（图面均未目检）。",
+   "statement": "图 10-5 为 SIV 安全阀油路的检测点，图 10-6 为修复零件和工具（图面均未目检）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p163:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0019",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2101",
+   "predicate": "has_part",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2105",
+   "value": null,
+   "statement": "第四节讲流量速率阀——位于同一阀板另一侧，关键且常见易损。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p163:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪 01J/01T"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0020",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2105",
+   "predicate": "has_principle",
+   "object_id": null,
+   "value": "01J/01T 的设计中，阀体给链轮油腔充油时，流量速率达到足够高才能正常推动链轮。",
+   "statement": "01J/01T 的设计中，阀体给链轮油腔充油时，流量速率达到足够高才能正常推动链轮。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p163:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪 01J/01T"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0021",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2105",
+   "predicate": "has_consequence",
+   "object_id": null,
+   "value": "流量速率阀磨损阀孔后，链轮油腔充油达不到足够流量速率，链轮与链条的动力传动出问题；常见现象：加速颤抖伴异响、链条和链轮表面受损。",
+   "statement": "流量速率阀磨损阀孔后，链轮油腔充油达不到足够流量速率，链轮与链条的动力传动出问题；常见现象：加速颤抖伴异响、链条和链轮表面受损。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p163:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪 01J/01T"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0022",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2105",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "≥16inHg；33741B-04K + F-33741B-TL4",
+   "statement": "在图 10-7 所指位置做真空测试，此处真空压须能保持在 16inHg 以上；达不到时要用图 10-8 所示的修复零件与工具（33741B-04K、F-33741B-TL4）对阀体进行修复。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p163:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪 01J/01T"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0023",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2105",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 10-7 为流量速率阀的检测点，图 10-8 为修复零件和工具（图面均未目检）。",
+   "statement": "图 10-7 为流量速率阀的检测点，图 10-8 为修复零件和工具（图面均未目检）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p163:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0024",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2101",
+   "predicate": "has_part",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2106",
+   "value": null,
+   "statement": "第五节：主控阀板下方还有两个常见易损点——VSTV 导向阀与 KSV 离合器控制阀。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p163:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪 01J/01T"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0025",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2106",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "VSTV 阀充当 N88 换档油压电磁阀与 N215 主油压控制电磁阀二者的调节阀。",
+   "statement": "VSTV 阀充当 N88 换档油压电磁阀与 N215 主油压控制电磁阀二者的调节阀。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p163:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪 01J/01T"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0026",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2106",
+   "predicate": "has_consequence",
+   "object_id": null,
+   "value": "VSTV 阀孔磨损后，电磁阀输出油压不再与控制模块要求匹配，最终引发「超出适应极限」的故障码；输出油压不稳定时入档延迟、加速颤抖并有异响。",
+   "statement": "VSTV 阀孔磨损后，电磁阀输出油压不再与控制模块要求匹配，最终引发「超出适应极限」的故障码；输出油压不稳定时入档延迟、加速颤抖并有异响。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p163:e4",
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p164:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪 01J/01T"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0027",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2106",
+   "predicate": "has_rule",
+   "object_id": null,
+   "value": "电磁阀输出油压不正常时，除检查电磁阀本身，还要检查 VSTV 导向阀是否磨损泄压；该阀运动频率很高（类似其他变速器的电磁阀调压阀），属常见失效点。",
+   "statement": "电磁阀输出油压不正常时，除检查电磁阀本身，还要检查 VSTV 导向阀是否磨损泄压；该阀运动频率很高（类似其他变速器的电磁阀调压阀），属常见失效点。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p164:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪 01J/01T"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0028",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2106",
+   "predicate": "has_rule",
+   "object_id": null,
+   "value": "01J：33741B-06；01T：33741B-07；工具 F-33741B-TL6",
+   "statement": "此阀与油路在早期 01J 与改良后的 01T 上并不相同，维修时要按阀体版本选修复零件：01J 修包 33741B-06（图 10-9），01T 修包 33741B-07（图 10-10），两者形状不同但工具包同为 F-33741B-TL6。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p164:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪 01J/01T"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0029",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2106",
+   "predicate": "has_rule",
+   "object_id": null,
+   "value": "油路板区分（图 10-11）：01T 的油路上有一个缺口，需用 33741B-07 修包；01J 无缺口，用 33741B-06 修包。",
+   "statement": "油路板区分（图 10-11）：01T 的油路上有一个缺口，需用 33741B-07 修包；01J 无缺口，用 33741B-06 修包。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p165:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪 01J/01T"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0030",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2106",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "≥18inHg",
+   "statement": "按图 10-12 检测 VSTV 油路，测试点真空压必须达到 18inHg。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p165:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪 01J/01T"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0031",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2106",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 10-9/10-10 为两版本 VSTV 导向阀修包，图 10-11 为 01J 与 01T 导向油路的区别，图 10-12 为检测点（图面均未目检）。",
+   "statement": "图 10-9/10-10 为两版本 VSTV 导向阀修包，图 10-11 为 01J 与 01T 导向油路的区别，图 10-12 为检测点（图面均未目检）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p164:e2",
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p165:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0032",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2101",
+   "predicate": "has_part",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2107",
+   "value": null,
+   "statement": "第六节讲 KSV 离合器控制阀——01J/01T 主阀板上另一处常见失效点。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p165:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪 01J/01T"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0033",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2107",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "KSV 阀控制倒档离合器（RK）与前进档离合器（VK）的接合和紧固油压。",
+   "statement": "KSV 阀控制倒档离合器（RK）与前进档离合器（VK）的接合和紧固油压。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p165:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪 01J/01T"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0034",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2107",
+   "predicate": "root_cause",
+   "object_id": null,
+   "value": "污染杂质加上很高的系统油压设计，使此部位磨损非常普遍；不论阀还是阀孔磨损，都会让入前进档或倒档时离合器颤抖、摩擦片磨损和过热——根源是 KSV 阀孔过度磨损导致关键油压交叉泄漏到相邻油路或直接漏进油底壳。",
+   "statement": "污染杂质加上很高的系统油压设计，使此部位磨损非常普遍；不论阀还是阀孔磨损，都会让入前进档或倒档时离合器颤抖、摩擦片磨损和过热——根源是 KSV 阀孔过度磨损导致关键油压交叉泄漏到相邻油路或直接漏进油底壳。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p165:e1",
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p166:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪 01J/01T"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0035",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2107",
+   "predicate": "has_consequence",
+   "object_id": null,
+   "value": "磨损位置不同后果不同：阀孔大圆一侧磨损会降低电磁阀对 KSV 阀的控制能力；小圆一侧磨损则会降低主油压和系统控制油压。",
+   "statement": "磨损位置不同后果不同：阀孔大圆一侧磨损会降低电磁阀对 KSV 阀的控制能力；小圆一侧磨损则会降低主油压和系统控制油压。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p166:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪 01J/01T"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0036",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2107",
+   "predicate": "has_rule",
+   "object_id": null,
+   "value": "工具 F-33741B-TL2",
+   "statement": "原车阀体有两个版本：多数 01J/01T 的 KSV 阀不带流量控制槽（图 10-13），部分带流量控制槽（图 10-14）；修复前先查原配阀是否带槽口，再选修包。两个版本共用同一工具包 F-33741B-TL2；修包内含端塞 O 形密封圈，替换旧密封圈以消除旧阀体端塞的泄漏隐患。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p166:e1",
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p166:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪 01J/01T"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0037",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2107",
+   "predicate": "has_limit",
+   "object_id": null,
+   "value": "右侧 ≥14inHg；左侧 ≥16inHg",
+   "statement": "KSV 油路检测（图 10-15）：图中右侧油路达到 14inHg 即可，左侧油路位置需达到 16inHg；测试时要将阀略微移动以堵住测试油路开口才能做真空测试。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p166:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪 01J/01T"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0038",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2107",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 10-13 不带流量控制槽的 KSV 阀、图 10-14 KSV 阀的两个版本、图 10-15 KSV 油路的检测（图面均未目检）。",
+   "statement": "图 10-13 不带流量控制槽的 KSV 阀、图 10-14 KSV 阀的两个版本、图 10-15 KSV 油路的检测（图面均未目检）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p166:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0039",
+   "subject_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2101",
+   "predicate": "has_part",
+   "object_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2108",
+   "value": null,
+   "statement": "第七节的对象是 01T 阀体的 VSPV 阀：01T 变速器常见问题有打滑、锥轮与钢链磨损、传动比故障以及燃油经济性差等（本页截断，续于 pdf 167）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p166:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奥迪 01T"
+   ],
+   "counterexamples": "",
+   "unknowns": "第七节正文在 pdf 166 末刚开始，具体内容在 pdf 167"
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0243",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2101",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2102",
+   "predicate": "has_part",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0001"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0244",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2101",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2103",
+   "predicate": "has_part",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0006"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0245",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2101",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2104",
+   "predicate": "has_part",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0013"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0246",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2101",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2105",
+   "predicate": "has_part",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0019"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0247",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2101",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2106",
+   "predicate": "has_part",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0024"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0248",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2101",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2107",
+   "predicate": "has_part",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0032"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0249",
+   "from_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2101",
+   "to_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2108",
+   "predicate": "has_part",
+   "claim_id": "claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c10a:0039"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p161:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 161,
+   "printed_page_label": "153",
+   "section_id": "c10a",
+   "asset_id": "",
+   "locator": "MD page:161 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：第十章开头与第一节 UV 端塞（案例、螺旋线部位断裂、33741B-10 改良件）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only; chapter taken over after kimi 5h-quota interruption)"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p161:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 161,
+   "printed_page_label": "153",
+   "section_id": "c10a",
+   "asset_id": "",
+   "locator": "MD page:161 (text layer; page image not opened) 图10-2（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图10-2 破损的UV 端塞（图10-1 中的3 零件号 33741B-10 在正文引用）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only; chapter taken over after kimi 5h-quota interruption)"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p161:e3",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 161,
+   "printed_page_label": "153",
+   "section_id": "c10a",
+   "asset_id": "",
+   "locator": "MD page:161 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：第二节 UV 降压阀（功能、磨损后果、真空测试方法起）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only; chapter taken over after kimi 5h-quota interruption)"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p161:e4",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 161,
+   "printed_page_label": "153",
+   "section_id": "c10a",
+   "asset_id": "",
+   "locator": "MD page:161 (text layer; page image not opened) 图10-3（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图10-3 UV 降压阀油路的测试点",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only; chapter taken over after kimi 5h-quota interruption)"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p162:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 162,
+   "printed_page_label": "154",
+   "section_id": "c10a",
+   "asset_id": "",
+   "locator": "MD page:162 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：18inHg 门槛、33741B-08K + F-33741B-TL8 修复；第三节 SIV 安全阀（功能、症状、20inHg、33741B-01 + F-33741B-TL1）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only; chapter taken over after kimi 5h-quota interruption)"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p162:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 162,
+   "printed_page_label": "154",
+   "section_id": "c10a",
+   "asset_id": "",
+   "locator": "MD page:162 (text layer; page image not opened) 图10-4（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图10-4 UV 降压阀和修复工具",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only; chapter taken over after kimi 5h-quota interruption)"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p162:e3",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 162,
+   "printed_page_label": "154",
+   "section_id": "c10a",
+   "asset_id": "",
+   "locator": "MD page:162 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：第三节 SIV 安全阀——位置（图10-1 ④）、控制前进档离合器油压、症状、20inHg 真空测试、33741B-01 + F-33741B-TL1",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only; chapter taken over after kimi 5h-quota interruption)"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p163:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 163,
+   "printed_page_label": "155",
+   "section_id": "c10a",
+   "asset_id": "",
+   "locator": "MD page:163 (text layer; page image not opened) 图10-5、10-6（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图10-5 SIV 安全阀油路的检测点；图10-6 SIV 安全阀的修复零件和工具",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only; chapter taken over after kimi 5h-quota interruption)"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p163:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 163,
+   "printed_page_label": "155",
+   "section_id": "c10a",
+   "asset_id": "",
+   "locator": "MD page:163 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：第四节流量速率阀（充油原理、磨损后果、16inHg、33741B-04K + F-33741B-TL4）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only; chapter taken over after kimi 5h-quota interruption)"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p163:e3",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 163,
+   "printed_page_label": "155",
+   "section_id": "c10a",
+   "asset_id": "",
+   "locator": "MD page:163 (text layer; page image not opened) 图10-7、10-8（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图10-7 流量速率阀的检测点；图10-8 流量速率阀的修复零件和工具",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only; chapter taken over after kimi 5h-quota interruption)"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p163:e4",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 163,
+   "printed_page_label": "155",
+   "section_id": "c10a",
+   "asset_id": "",
+   "locator": "MD page:163 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：第五节开头——主控阀板两个易损点、VSTV 是 N88/N215 的调节阀、磨损后果（续至下页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only; chapter taken over after kimi 5h-quota interruption)"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p164:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 164,
+   "printed_page_label": "156",
+   "section_id": "c10a",
+   "asset_id": "",
+   "locator": "MD page:164 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：VSTV 症状收尾、运动频率高、01J/01T 版本差异与修包 33741B-06/07、共用工具 F-33741B-TL6",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only; chapter taken over after kimi 5h-quota interruption)"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p164:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 164,
+   "printed_page_label": "156",
+   "section_id": "c10a",
+   "asset_id": "",
+   "locator": "MD page:164 (text layer; page image not opened) 图10-9、10-10（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图10-9 01J 的VSTV 导向阀修包；图10-10 01T 的VSTV 导向阀修包",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only; chapter taken over after kimi 5h-quota interruption)"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p165:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 165,
+   "printed_page_label": "157",
+   "section_id": "c10a",
+   "asset_id": "",
+   "locator": "MD page:165 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：01T 油路缺口区分修包、VSTV 油路检测 18inHg；第六节 KSV 开头（控制 RK/VK、磨损根源起）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only; chapter taken over after kimi 5h-quota interruption)"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p165:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 165,
+   "printed_page_label": "157",
+   "section_id": "c10a",
+   "asset_id": "",
+   "locator": "MD page:165 (text layer; page image not opened) 图10-11、10-12（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图10-11 展示 01J 与 01T 两种 VSTV 导向油路的区别；图10-12 是 VSTV 导向油路的检测点",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only; chapter taken over after kimi 5h-quota interruption)"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p166:e1",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 166,
+   "printed_page_label": "158",
+   "section_id": "c10a",
+   "asset_id": "",
+   "locator": "MD page:166 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：KSV 磨损后果收尾、大圆/小圆两侧磨损的不同后果、两个版本 KSV 阀（图10-13/10-14）与按槽口选修包、共用 F-33741B-TL2 与 O 形圈",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only; chapter taken over after kimi 5h-quota interruption)"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p166:e2",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 166,
+   "printed_page_label": "158",
+   "section_id": "c10a",
+   "asset_id": "",
+   "locator": "MD page:166 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：KSV 油路检测 14inHg/16inHg 与移阀堵口操作；第七节 VSPV 开头（01T 打滑等问题，截断）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only; chapter taken over after kimi 5h-quota interruption)"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p166:e3",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 166,
+   "printed_page_label": "158",
+   "section_id": "c10a",
+   "asset_id": "",
+   "locator": "MD page:166 (text layer; page image not opened) 图10-13、10-14、10-15（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图10-13 不带流量控制槽的KSV 阀；图10-14 KSV 阀的两个版本；图10-15 KSV 离合器控制阀油路的检测",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only; chapter taken over after kimi 5h-quota interruption)"
+  },
+  {
+   "id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p166:e4",
+   "source_book_id": "book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+   "pdf_page_index": 166,
+   "printed_page_label": "158",
+   "section_id": "c10a",
+   "asset_id": "",
+   "locator": "MD page:166 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页末：第七节标题与首句",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only; chapter taken over after kimi 5h-quota interruption)"
+  }
+ ],
+ "open_questions": [
+  "本章节原派给 kimi-executor，其触发 5 小时限额且未落盘任何文件，改由主会话按 MD 文字层完整抽取",
+  "图10-1~10-15 均只按图题/正文引用登记，图面未目检；图10-1 的件号 3（33741B-10）与件④（SIV）按正文引用记录",
+  "第七节 01T VSPV 阀正文在 pdf 166 末刚开始，续于 pdf 167"
+ ]
+}
