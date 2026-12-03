@@ -35,7 +35,7 @@
     {
       "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
       "@type": "auto:KnowledgeGraph",
-      "canonicalJson": "{\"book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"coverage_summary\":{\"assets_processed\":141,\"assets_total\":224,\"pages_blocked\":291,\"pages_processed\":75,\"pages_total\":366,\"sections_closed\":12,\"sections_total\":12},\"generation_receipt\":{\"chapters\":[\"p18\",\"p17\",\"p17b\",\"p18a\",\"p18b\",\"p18c\",\"p19\",\"p19b\",\"p19c\",\"p20\",\"p20b\",\"p20c\"],\"extractors\":[\"glm-flash-free\",\"glm-flash-user\",\"kimi-executor\",\"kimi-for-coding\"],\"generated_utc\":\"2026-12-03T21:28:22+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"09e2046b0fb8c918778e1a6bda78c43b0820cc4d8bef69e3b871ddb9d43afc41\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":12,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":138,\"id\":\"p18\",\"label\":\"项目十八 驱动桥与维修：任务5 后半（全轮驱动）+ 任务6 驱动桥维修（pdf 132-138）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":132},{\"end_pdf_page\":107,\"id\":\"p17\",\"label\":\"项目十七 万向传动装置与维修：章首续句、任务1-2、任务3 前半（pdf 100-107）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":100},{\"end_pdf_page\":113,\"id\":\"p17b\",\"label\":\"项目十七后半：传动轴与中间支承结构（图17-19~17-22）+ 任务4 万向传动装置维修（维护、拆装、检修含表17-1~17-3、故障诊断）——项目十七在本章完整结束\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":108},{\"end_pdf_page\":119,\"id\":\"p18a\",\"label\":\"项目十八 驱动桥与维修：任务1 组成/功用/结构分类/齿轮类型 + 任务2 主减速器 2.1-2.3（单级、双级，图18-1~18-10，表18-1，传动比公式，啮合印迹与间隙调整；2.3 正文在 pdf 119 截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":114},{\"end_pdf_page\":125,\"id\":\"p18b\",\"label\":\"项目十八（续）主减速器调整垫片 7/6/13 与中间轴轴承预紧度 + 2.4 轮边减速器（i02=1+z2/z1，总传动比 18.64）+ 2.5 双速主减速器 + 任务3 差速器（功用、分类、对称式锥齿轮差速器、运动特性方程 n1+n2=2n0、转矩分配、锁紧系数 K、强制锁止式/摩擦片式自锁/托森式；图18-11~18-19）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":120},{\"end_pdf_page\":131,\"id\":\"p18c\",\"label\":\"项目十八（续）托森差速器结构收尾（蜗轮轴7/蜗轮8、转矩分配 25%～75%、锁紧系数 0.7～0.8）+ 任务4 半轴与桥壳（全浮式 EQ1090E、半浮式、整体式/分段式桥壳、CA1091/桑塔纳/BJ1040）+ 任务5 四轮驱动（可转换四驱、BJ2020 分动器、高低挡变换、球销式互锁、锁定毂；图18-20~18-31）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":126},{\"end_pdf_page\":144,\"id\":\"p19\",\"label\":\"项目十九 车轮、轮胎与维修：车轮功用/组成（辐板式、双式后轮防松螺纹、辐条式）、轮辋三分类与平衡块/平衡试验、GB/T2933—1995 轮辋规格（5.5J×13、6.5—20）、轮胎功用与气压（0.5～0.7/0.15～0.5MPa）、有内胎/无内胎轮胎、斜交胎与子午线胎结构及五优点、禁混装（图19-1~19-11；规格标注续于 pdf 145）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":139},{\"end_pdf_page\":150,\"id\":\"p19b\",\"label\":\"项目十九（续）1.2.3 轮胎规格收尾（D/d/B/H、斜交胎 Bd 9.00-20、子午线 175/70HR13、扁平率五系列、GB2977-89 195/70SR14TL、速度等级与 GB2978-89、表19-1/19-2）+ 1.2.4 TPMS（直接/间接式、CAN/LIN、工作过程）+ 任务2 轮胎维护（日常/一级/二级维护、四种换位）+ 2.2 轮胎检修（花纹深度、四种异常磨损；图19-12~19-18）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":145},{\"end_pdf_page\":156,\"id\":\"p19c\",\"label\":\"项目十九（续）2.2.3 轮胎修补（冷补/热补/胶条法）+ 2.3 车轮总成拆装（扒胎机、充气安全、换位、对角线 2～3 次、双胎气门嘴互成 180°）+ 2.3.3 静/动不平衡与平衡机（离车/就车、<5g、60km/h）+ 2.3.4 轮毂轴承预紧度（CA1092 196～245N·m、桑塔纳/奥迪；图19-19~19-28；课后活动仅登记）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":151},{\"end_pdf_page\":162,\"id\":\"p20\",\"label\":\"项目二十 车桥、车架与维修：任务1 车桥功用与分类、支持桥（奥迪100）、转向桥（整体式四部分、断开式红旗7560、无车轴断开式）、转向驱动桥（整体式/断开式桑塔纳动力流）+ 任务2 车轮定位（目的/五项要求、主销后倾 M=Fl 且 <3°、内倾 5°~8°、前轮外倾；图20-1~20-8）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":157},{\"end_pdf_page\":168,\"id\":\"p20b\",\"label\":\"项目二十（续）前轮外倾收尾（防内倾/约1°/转向节决定）+ 2.1.4 前轮前束 + 2.2 后轮定位（ABS 前束、驱动力作用线）+ 任务3 车架（定义、五项要求、边梁式 5～10t 7～8 根横梁、X 型、中梁式、综合式、半车架、承载式）+ 任务4 车架检验（三段法 ≤5mm、拉线/角尺 ≤0.5mm/直尺、同轴度 1mm、裂纹与焊修 100～140A 反接、预热 100～150℃、咬边 ≤0.5mm ≤15%）+ 4.2 转向桥与前轴（≤0.4mm 等；图20-9~20-22）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":163},{\"end_pdf_page\":174,\"id\":\"p20c\",\"label\":\"项目二十（续）前轴变形的检验与校正（钢板弹簧座之间/两对角线等）+ 转向节检修及后续内容（按写集实际覆盖为准；图20-23 起）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":169}],\"source\":{\"drive_file_id\":\"1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"edition\":null,\"isbn\":null,\"pdf_page_count\":366,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"09e2046b0fb8c918778e1a6bda78c43b0820cc4d8bef69e3b871ddb9d43afc41\",\"title\":\"汽车构造与维修（下）底盘与车身（李彦主编，职教项目式教材）\"}}",
+      "canonicalJson": "{\"book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"coverage_summary\":{\"assets_processed\":141,\"assets_total\":224,\"pages_blocked\":291,\"pages_processed\":75,\"pages_total\":366,\"sections_closed\":12,\"sections_total\":12},\"generation_receipt\":{\"chapters\":[\"p18\",\"p17\",\"p17b\",\"p18a\",\"p18b\",\"p18c\",\"p19\",\"p19b\",\"p19c\",\"p20\",\"p20b\",\"p20c\"],\"extractors\":[\"glm-flash-free\",\"glm-flash-user\",\"kimi-executor\",\"kimi-for-coding\"],\"generated_utc\":\"2026-12-03T21:32:16+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"09e2046b0fb8c918778e1a6bda78c43b0820cc4d8bef69e3b871ddb9d43afc41\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":12,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":138,\"id\":\"p18\",\"label\":\"项目十八 驱动桥与维修：任务5 后半（全轮驱动）+ 任务6 驱动桥维修（pdf 132-138）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":132},{\"end_pdf_page\":107,\"id\":\"p17\",\"label\":\"项目十七 万向传动装置与维修：章首续句、任务1-2、任务3 前半（pdf 100-107）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":100},{\"end_pdf_page\":113,\"id\":\"p17b\",\"label\":\"项目十七后半：传动轴与中间支承结构（图17-19~17-22）+ 任务4 万向传动装置维修（维护、拆装、检修含表17-1~17-3、故障诊断）——项目十七在本章完整结束\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":108},{\"end_pdf_page\":119,\"id\":\"p18a\",\"label\":\"项目十八 驱动桥与维修：任务1 组成/功用/结构分类/齿轮类型 + 任务2 主减速器 2.1-2.3（单级、双级，图18-1~18-10，表18-1，传动比公式，啮合印迹与间隙调整；2.3 正文在 pdf 119 截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":114},{\"end_pdf_page\":125,\"id\":\"p18b\",\"label\":\"项目十八（续）主减速器调整垫片 7/6/13 与中间轴轴承预紧度 + 2.4 轮边减速器（i02=1+z2/z1，总传动比 18.64）+ 2.5 双速主减速器 + 任务3 差速器（功用、分类、对称式锥齿轮差速器、运动特性方程 n1+n2=2n0、转矩分配、锁紧系数 K、强制锁止式/摩擦片式自锁/托森式；图18-11~18-19）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":120},{\"end_pdf_page\":131,\"id\":\"p18c\",\"label\":\"项目十八（续）托森差速器结构收尾（蜗轮轴7/蜗轮8、转矩分配 25%～75%、锁紧系数 0.7～0.8）+ 任务4 半轴与桥壳（全浮式 EQ1090E、半浮式、整体式/分段式桥壳、CA1091/桑塔纳/BJ1040）+ 任务5 四轮驱动（可转换四驱、BJ2020 分动器、高低挡变换、球销式互锁、锁定毂；图18-20~18-31）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":126},{\"end_pdf_page\":144,\"id\":\"p19\",\"label\":\"项目十九 车轮、轮胎与维修：车轮功用/组成（辐板式、双式后轮防松螺纹、辐条式）、轮辋三分类与平衡块/平衡试验、GB/T2933—1995 轮辋规格（5.5J×13、6.5—20）、轮胎功用与气压（0.5～0.7/0.15～0.5MPa）、有内胎/无内胎轮胎、斜交胎与子午线胎结构及五优点、禁混装（图19-1~19-11；规格标注续于 pdf 145）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":139},{\"end_pdf_page\":150,\"id\":\"p19b\",\"label\":\"项目十九（续）1.2.3 轮胎规格收尾（D/d/B/H、斜交胎 Bd 9.00-20、子午线 175/70HR13、扁平率五系列、GB2977-89 195/70SR14TL、速度等级与 GB2978-89、表19-1/19-2）+ 1.2.4 TPMS（直接/间接式、CAN/LIN、工作过程）+ 任务2 轮胎维护（日常/一级/二级维护、四种换位）+ 2.2 轮胎检修（花纹深度、四种异常磨损；图19-12~19-18）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":145},{\"end_pdf_page\":156,\"id\":\"p19c\",\"label\":\"项目十九（续）2.2.3 轮胎修补（冷补/热补/胶条法）+ 2.3 车轮总成拆装（扒胎机、充气安全、换位、对角线 2～3 次、双胎气门嘴互成 180°）+ 2.3.3 静/动不平衡与平衡机（离车/就车、<5g、60km/h）+ 2.3.4 轮毂轴承预紧度（CA1092 196～245N·m、桑塔纳/奥迪；图19-19~19-28；课后活动仅登记）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":151},{\"end_pdf_page\":162,\"id\":\"p20\",\"label\":\"项目二十 车桥、车架与维修：任务1 车桥功用与分类、支持桥（奥迪100）、转向桥（整体式四部分、断开式红旗7560、无车轴断开式）、转向驱动桥（整体式/断开式桑塔纳动力流）+ 任务2 车轮定位（目的/五项要求、主销后倾 M=Fl 且 <3°、内倾 5°~8°、前轮外倾；图20-1~20-8）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":157},{\"end_pdf_page\":168,\"id\":\"p20b\",\"label\":\"项目二十（续）前轮外倾收尾（防内倾/约1°/转向节决定）+ 2.1.4 前轮前束 + 2.2 后轮定位（ABS 前束、驱动力作用线）+ 任务3 车架（定义、五项要求、边梁式 5～10t 7～8 根横梁、X 型、中梁式、综合式、半车架、承载式）+ 任务4 车架检验（三段法 ≤5mm、拉线/角尺 ≤0.5mm/直尺、同轴度 1mm、裂纹与焊修 100～140A 反接、预热 100～150℃、咬边 ≤0.5mm ≤15%）+ 4.2 转向桥与前轴（≤0.4mm 等；图20-9~20-22）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":163},{\"end_pdf_page\":174,\"id\":\"p20c\",\"label\":\"项目二十收尾（前轴变形检验校正、主销孔检修 0.15/0.10mm、转向节磨损限值、轮毂轴承过盈 ≥0.009mm、桑塔纳外倾 (−30′±20′)）+ 项目二十一开头：悬架定义与四项功用、固有频率公式 n=(1/2π)·√(g/f)（OCR 乱码按图重建）、悬架分类、减振器功用与双向作用筒式/充气式（图20-23~20-27、21-1~21-3）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":169}],\"source\":{\"drive_file_id\":\"1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"edition\":null,\"isbn\":null,\"pdf_page_count\":366,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"09e2046b0fb8c918778e1a6bda78c43b0820cc4d8bef69e3b871ddb9d43afc41\",\"title\":\"汽车构造与维修（下）底盘与车身（李彦主编，职教项目式教材）\"}}",
       "ontologyVersion": "automotive-books-kg-ontology-1.0",
       "reviewStatus": "GENERATED_REVIEW_PENDING",
       "schemaVersion": "1.0.0"
@@ -42698,7 +42698,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e6\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0011\",\"object_id\":null,\"predicate\":\"repaired_by\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"前轴主销孔磨损超限后按修理尺寸法修复：把孔加工到下一级修理尺寸并换用相应尺寸的主销恢复配合间隙，同时按同级修理尺寸选配推力轴承并加工转向节主销衬套孔。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1204\",\"unknowns\":\"\",\"value\":\"磨损超过极限后用修理尺寸法修复；孔加大后换配相应主销并同级选配推力轴承、加工衬套孔\"}",
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e6\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0011\",\"object_id\":null,\"predicate\":\"repaired_by\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"前轴主销孔磨损超限后按修理尺寸法修复：将孔加工到加大后的尺寸并配用相应主销，使间隙回到许用范围；同时按同一级修理尺寸选配推力轴承，并对转向节主销衬套孔进行配套加工。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1204\",\"unknowns\":\"\",\"value\":\"磨损超过极限后用修理尺寸法修复；孔加大后换配相应主销并同级选配推力轴承、加工衬套孔\"}",
       "conditions": [
         "适用对象: "
       ],
@@ -42710,7 +42710,7 @@
       "predicate": "repaired_by",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "前轴主销孔磨损超限后按修理尺寸法修复：把孔加工到下一级修理尺寸并换用相应尺寸的主销恢复配合间隙，同时按同级修理尺寸选配推力轴承并加工转向节主销衬套孔。",
+      "statement": "前轴主销孔磨损超限后按修理尺寸法修复：将孔加工到加大后的尺寸并配用相应主销，使间隙回到许用范围；同时按同一级修理尺寸选配推力轴承，并对转向节主销衬套孔进行配套加工。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1204",
       "unknowns": "",
@@ -42917,7 +42917,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"内\",\"外\",\"径\",\"量\",\"具\",\"测\",\"量\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e2\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0020\",\"object_id\":null,\"predicate\":\"has_limit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"用内外径量具检测：转向节主销衬套的内孔磨损量超过 0.07mm，或者衬套与主销之间的配合间隙超过 0.2mm 时，就应更换衬套。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1217\",\"unknowns\":\"\",\"value\":\"衬套内孔磨损超0.07mm或与主销配合间隙超0.2mm即换衬套\"}",
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"内\",\"外\",\"径\",\"量\",\"具\",\"测\",\"量\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e2\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0020\",\"object_id\":null,\"predicate\":\"has_limit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"转向节主销衬套用内外径量具检测：内孔磨损量超过0.07mm，或衬套与主销间隙超过0.2mm，即须更换衬套。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1217\",\"unknowns\":\"\",\"value\":\"衬套内孔磨损超0.07mm或与主销配合间隙超0.2mm即换衬套\"}",
       "conditions": [
         "内",
         "外",
@@ -42936,7 +42936,7 @@
       "predicate": "has_limit",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "用内外径量具检测：转向节主销衬套的内孔磨损量超过 0.07mm，或者衬套与主销之间的配合间隙超过 0.2mm 时，就应更换衬套。",
+      "statement": "转向节主销衬套用内外径量具检测：内孔磨损量超过0.07mm，或衬套与主销间隙超过0.2mm，即须更换衬套。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1217",
       "unknowns": "",
@@ -42993,7 +42993,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"两\",\"端\",\"面\",\"磨\",\"损\",\"起\",\"槽\",\"后\",\"修\",\"理\",\"平\",\"整\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e2\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0023\",\"object_id\":null,\"predicate\":\"has_limit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"转向节主销孔两端面磨损起槽时应修理平整：上端面平面度误差不得超过 0.15mm，下端面平面度误差不得超过 0.10mm。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1204\",\"unknowns\":\"\",\"value\":\"上端面平面度不大于0.15mm，下端面不大于0.10mm\"}",
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"两\",\"端\",\"面\",\"磨\",\"损\",\"起\",\"槽\",\"后\",\"修\",\"理\",\"平\",\"整\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e2\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0023\",\"object_id\":null,\"predicate\":\"has_limit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"转向节主销孔两端面磨损起槽时应修理平整：平面度上限为上端面0.15mm、下端面0.10mm。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1204\",\"unknowns\":\"\",\"value\":\"上端面平面度不大于0.15mm，下端面不大于0.10mm\"}",
       "conditions": [
         "两",
         "端",
@@ -43017,7 +43017,7 @@
       "predicate": "has_limit",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "转向节主销孔两端面磨损起槽时应修理平整：上端面平面度误差不得超过 0.15mm，下端面平面度误差不得超过 0.10mm。",
+      "statement": "转向节主销孔两端面磨损起槽时应修理平整：平面度上限为上端面0.15mm、下端面0.10mm。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1204",
       "unknowns": "",
@@ -43298,7 +43298,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e4\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0034\",\"object_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1212\",\"predicate\":\"adjusted_by\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"前束值不合规定时，松开横拉杆接头的紧固螺母，旋转横拉杆调到前束值正确为止，随后把有关螺栓紧固。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1213\",\"unknowns\":\"\",\"value\":null}",
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e4\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0034\",\"object_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1212\",\"predicate\":\"adjusted_by\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"前束不合格时的处理：拧松横拉杆接头上的锁紧螺母，转动横拉杆把前束调到规定值，随后重新紧固相关螺栓。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1213\",\"unknowns\":\"\",\"value\":null}",
       "conditions": [
         "适用对象: "
       ],
@@ -43311,7 +43311,7 @@
       "predicate": "adjusted_by",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "前束值不合规定时，松开横拉杆接头的紧固螺母，旋转横拉杆调到前束值正确为止，随后把有关螺栓紧固。",
+      "statement": "前束不合格时的处理：拧松横拉杆接头上的锁紧螺母，转动横拉杆把前束调到规定值，随后重新紧固相关螺栓。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1213",
       "unknowns": ""
@@ -43676,7 +43676,7 @@
       "@type": "auto:Claim",
       "applicability": null,
       "assumptions": [],
-      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0048\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"悬架的第四项功用是稳定防侧倾：借助悬架中的辅助弹性元件——横向稳定器，避免车身在转向等行驶工况下出现过大侧倾。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1222\",\"unknowns\":\"\",\"value\":\"防侧倾：辅助弹性元件横向稳定器防止转向等工况车身过大侧向倾斜\"}",
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0048\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"悬架功用之四是抑制侧倾：借助悬架中的辅助弹性元件即横向稳定器，在转向等行驶工况下避免车身出现明显过度的侧向倾斜。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1222\",\"unknowns\":\"\",\"value\":\"防侧倾：辅助弹性元件横向稳定器防止转向等工况车身过大侧向倾斜\"}",
       "conditions": [
         "适用对象: "
       ],
@@ -43688,7 +43688,7 @@
       "predicate": "has_function",
       "safetyScope": null,
       "sourceKind": "BOOK_BODY_DIRECT",
-      "statement": "悬架的第四项功用是稳定防侧倾：借助悬架中的辅助弹性元件——横向稳定器，避免车身在转向等行驶工况下出现过大侧倾。",
+      "statement": "悬架功用之四是抑制侧倾：借助悬架中的辅助弹性元件即横向稳定器，在转向等行驶工况下避免车身出现明显过度的侧向倾斜。",
       "status": "EXTRACTED_UNCHECKED",
       "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1222",
       "unknowns": "",
@@ -43831,6 +43831,784 @@
       "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1228",
       "unknowns": "",
       "value": "图21-1中编号5对应横向推力杆"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0055",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0055\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"悬架的四个组成部分分工明确：弹性元件承担缓冲任务。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1223\",\"unknowns\":\"\",\"value\":\"弹性元件在悬架中起缓冲作用\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "悬架的四个组成部分分工明确：弹性元件承担缓冲任务。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1223",
+      "unknowns": "",
+      "value": "弹性元件在悬架中起缓冲作用"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0056",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0056\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"悬架四组成中，减振元件负责减振功能。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1224\",\"unknowns\":\"\",\"value\":\"减振元件承担减振任务\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "悬架四组成中，减振元件负责减振功能。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1224",
+      "unknowns": "",
+      "value": "减振元件承担减振任务"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0057",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0057\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"悬架四组成中，导向装置同时负责传力和导向。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1225\",\"unknowns\":\"\",\"value\":\"导向装置兼具传力与导向两项作用\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "悬架四组成中，导向装置同时负责传力和导向。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1225",
+      "unknowns": "",
+      "value": "导向装置兼具传力与导向两项作用"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0058",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"受\",\"侧\",\"向\",\"力\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0058\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"悬架四组成中，横向稳定器在承受侧向力时抑制车身发生过度侧倾。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1226\",\"unknowns\":\"\",\"value\":\"受侧向力时防止车身过度侧倾\"}",
+      "conditions": [
+        "受",
+        "侧",
+        "向",
+        "力",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "悬架四组成中，横向稳定器在承受侧向力时抑制车身发生过度侧倾。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1226",
+      "unknowns": "",
+      "value": "受侧向力时防止车身过度侧倾"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0059",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"把\",\"汽\",\"车\",\"看\",\"成\",\"在\",\"弹\",\"性\",\"悬\",\"架\",\"上\",\"作\",\"单\",\"自\",\"由\",\"度\",\"振\",\"动\",\"的\",\"质\",\"量\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e2\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0059\",\"object_id\":null,\"predicate\":\"has_formula\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FORMULA_DIRECT\",\"statement\":\"悬架固有频率公式：n=(1/2π)·√(K/M)=(1/2π)·√(g/f)。式中g为重力加速度；f为悬架垂直变形；M为簧载质量，即悬架弹簧支承的质量；K为悬架刚度，指使悬架产生单位垂直压缩变形所需施加的垂直载荷，且K=Mg/f。书内此公式未编号。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1232\",\"unknowns\":\"MD OCR 公式区完全乱码，公式按页面图像重建并核对\",\"value\":\"n=(1/2π)·√(K/M)=(1/2π)·√(g/f)\"}",
+      "conditions": [
+        "把",
+        "汽",
+        "车",
+        "看",
+        "成",
+        "在",
+        "弹",
+        "性",
+        "悬",
+        "架",
+        "上",
+        "作",
+        "单",
+        "自",
+        "由",
+        "度",
+        "振",
+        "动",
+        "的",
+        "质",
+        "量",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_formula",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FORMULA_DIRECT",
+      "statement": "悬架固有频率公式：n=(1/2π)·√(K/M)=(1/2π)·√(g/f)。式中g为重力加速度；f为悬架垂直变形；M为簧载质量，即悬架弹簧支承的质量；K为悬架刚度，指使悬架产生单位垂直压缩变形所需施加的垂直载荷，且K=Mg/f。书内此公式未编号。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1232",
+      "unknowns": "MD OCR 公式区完全乱码，公式按页面图像重建并核对",
+      "value": "n=(1/2π)·√(K/M)=(1/2π)·√(g/f)"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0060",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e3\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0060\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"悬架固有频率与汽车平顺性（舒适性）直接相关；人体习惯的垂直方向最舒适频率范围为1～1.6Hz，行驶中的振动频率最好维持在该区间。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1232\",\"unknowns\":\"\",\"value\":\"人体习惯的垂直方向最舒适频率范围1～1.6Hz\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "悬架固有频率与汽车平顺性（舒适性）直接相关；人体习惯的垂直方向最舒适频率范围为1～1.6Hz，行驶中的振动频率最好维持在该区间。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1232",
+      "unknowns": "",
+      "value": "人体习惯的垂直方向最舒适频率范围1～1.6Hz"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0061",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"悬\",\"架\",\"所\",\"受\",\"垂\",\"直\",\"载\",\"荷\",\"一\",\"定\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e3\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0061\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"由公式可知：悬架所受垂直载荷一定时，刚度越小则固有振动频率越低，但垂直变形越大，即车轮上下跳动所需空间越大；簧载质量大的货车在结构上做不到，故货车车身固有频率往往偏高，明显超出理想区间。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1232\",\"unknowns\":\"\",\"value\":\"垂直载荷一定时：刚度越小频率越低、变形越大；货车结构难保证、频率偏高\"}",
+      "conditions": [
+        "悬",
+        "架",
+        "所",
+        "受",
+        "垂",
+        "直",
+        "载",
+        "荷",
+        "一",
+        "定",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "由公式可知：悬架所受垂直载荷一定时，刚度越小则固有振动频率越低，但垂直变形越大，即车轮上下跳动所需空间越大；簧载质量大的货车在结构上做不到，故货车车身固有频率往往偏高，明显超出理想区间。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1232",
+      "unknowns": "",
+      "value": "垂直载荷一定时：刚度越小频率越低、变形越大；货车结构难保证、频率偏高"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0062",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"悬\",\"架\",\"刚\",\"度\",\"一\",\"定\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e3\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0062\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"由公式可知：悬架刚度一定时，簧载质量越大则垂直变形越大、固有频率越低，因此空车行驶的车身固有频率比满载时高；簧载质量变化范围越大，频率变化范围也随之越大。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1232\",\"unknowns\":\"\",\"value\":\"刚度一定时：簧载质量越大变形越大、频率越低；空车频率高于满载\"}",
+      "conditions": [
+        "悬",
+        "架",
+        "刚",
+        "度",
+        "一",
+        "定",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "由公式可知：悬架刚度一定时，簧载质量越大则垂直变形越大、固有频率越低，因此空车行驶的车身固有频率比满载时高；簧载质量变化范围越大，频率变化范围也随之越大。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1232",
+      "unknowns": "",
+      "value": "刚度一定时：簧载质量越大变形越大、频率越低；空车频率高于满载"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0063",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e3\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0063\",\"object_id\":null,\"predicate\":\"has_method\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"为使簧载质量变化时车身固有频率基本不变，需让悬架刚度可变：一是载荷增加时刚度随之增加，如气体弹簧悬架；二是弹性元件自身刚度不变，但装入系统后使整个悬架具有可变刚度，如空气弹簧、扭杆弹簧悬架。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1222\",\"unknowns\":\"\",\"value\":\"刚度做成可变：气体弹簧悬架；或系统层面可变刚度：空气弹簧、扭杆弹簧悬架\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_method",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "为使簧载质量变化时车身固有频率基本不变，需让悬架刚度可变：一是载荷增加时刚度随之增加，如气体弹簧悬架；二是弹性元件自身刚度不变，但装入系统后使整个悬架具有可变刚度，如空气弹簧、扭杆弹簧悬架。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1222",
+      "unknowns": "",
+      "value": "刚度做成可变：气体弹簧悬架；或系统层面可变刚度：空气弹簧、扭杆弹簧悬架"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0064",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e5\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0064\",\"object_id\":null,\"predicate\":\"has_feature\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"非独立悬架的特点：两侧车轮通过整体式车桥相连，车桥再经悬架与车架（或车身）相连；行驶中路面不平时，一侧车轮被抬高，整体式车桥会迫使另一侧车轮随之运动。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1233\",\"unknowns\":\"\",\"value\":\"两侧车轮经整体式车桥相连；一侧车轮抬高会迫使另一侧车轮运动\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e5"
+      ],
+      "measurement": null,
+      "predicate": "has_feature",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "非独立悬架的特点：两侧车轮通过整体式车桥相连，车桥再经悬架与车架（或车身）相连；行驶中路面不平时，一侧车轮被抬高，整体式车桥会迫使另一侧车轮随之运动。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1233",
+      "unknowns": "",
+      "value": "两侧车轮经整体式车桥相连；一侧车轮抬高会迫使另一侧车轮运动"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0065",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e5\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0065\",\"object_id\":null,\"predicate\":\"has_feature\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"独立悬架的特点：车桥为断开式，每一侧车轮单独地经悬架与车架（或车身）相连，各侧车轮能独立跳动、互不干扰。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1234\",\"unknowns\":\"\",\"value\":\"车桥断开，每侧车轮单独经悬架与车架（或车身）相连，可独立跳动互不影响\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e5"
+      ],
+      "measurement": null,
+      "predicate": "has_feature",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "独立悬架的特点：车桥为断开式，每一侧车轮单独地经悬架与车架（或车身）相连，各侧车轮能独立跳动、互不干扰。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1234",
+      "unknowns": "",
+      "value": "车桥断开，每侧车轮单独经悬架与车架（或车身）相连，可独立跳动互不影响"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0066",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e5\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0066\",\"object_id\":null,\"predicate\":\"has_classification\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"汽车悬架依导向机构形式的差异，分为非独立悬架和独立悬架两大类（图21-2）。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1222\",\"unknowns\":\"\",\"value\":\"按导向机构不同分为非独立悬架与独立悬架\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e5"
+      ],
+      "measurement": null,
+      "predicate": "has_classification",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "汽车悬架依导向机构形式的差异，分为非独立悬架和独立悬架两大类（图21-2）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1222",
+      "unknowns": "",
+      "value": "按导向机构不同分为非独立悬架与独立悬架"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0067",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e4\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0067\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图21-2悬架类型图中，(a)子图表示非独立悬架。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1233\",\"unknowns\":\"\",\"value\":\"图21-2(a)为非独立悬架\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e4"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图21-2悬架类型图中，(a)子图表示非独立悬架。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1233",
+      "unknowns": "",
+      "value": "图21-2(a)为非独立悬架"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0068",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e4\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0068\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图21-2悬架类型图中，(b)子图表示独立悬架。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1234\",\"unknowns\":\"\",\"value\":\"图21-2(b)为独立悬架\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e4"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图21-2悬架类型图中，(b)子图表示独立悬架。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1234",
+      "unknowns": "",
+      "value": "图21-2(b)为独立悬架"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0069",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0069\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"为迅速衰减车架和车身振动，大多数悬架装有减振器；减振器与弹性元件并联安装，除提高乘坐舒适性外，还能提高轮胎的方向稳定性和转向稳定性。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1224\",\"unknowns\":\"\",\"value\":\"减振器与弹性元件并联安装；兼提高舒适性、轮胎方向稳定性与转向稳定性\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "为迅速衰减车架和车身振动，大多数悬架装有减振器；减振器与弹性元件并联安装，除提高乘坐舒适性外，还能提高轮胎的方向稳定性和转向稳定性。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1224",
+      "unknowns": "",
+      "value": "减振器与弹性元件并联安装；兼提高舒适性、轮胎方向稳定性与转向稳定性"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0070",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e2\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0070\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图21-3给出减振器和弹性元件的安装示意，图注标号：1—车架，2—减振器，3—弹性元件。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1224\",\"unknowns\":\"\",\"value\":\"图21-3减振器和弹性元件的安装示意：1—车架；2—减振器；3—弹性元件\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e2"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图21-3给出减振器和弹性元件的安装示意，图注标号：1—车架，2—减振器，3—弹性元件。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1224",
+      "unknowns": "",
+      "value": "图21-3减振器和弹性元件的安装示意：1—车架；2—减振器；3—弹性元件"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0071",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e3\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0071\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"汽车广泛使用液力减振器：车架与车桥往复相对运动时活塞在缸筒内随之往复，壳体内油液反复经窄小孔隙从一个内腔进入另一内腔；孔壁与油液的摩擦以及液体分子内的摩擦形成阻尼力，把车身和车架的振动能量转为热能，由油液和减振器壳体吸收并散入大气。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1224\",\"unknowns\":\"\",\"value\":\"液力减振器靠油液经窄小孔隙流动的摩擦形成阻尼力，振动能量转化为热能散失\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "汽车广泛使用液力减振器：车架与车桥往复相对运动时活塞在缸筒内随之往复，壳体内油液反复经窄小孔隙从一个内腔进入另一内腔；孔壁与油液的摩擦以及液体分子内的摩擦形成阻尼力，把车身和车架的振动能量转为热能，由油液和减振器壳体吸收并散入大气。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1224",
+      "unknowns": "",
+      "value": "液力减振器靠油液经窄小孔隙流动的摩擦形成阻尼力，振动能量转化为热能散失"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0072",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e3\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0072\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"液力减振器阻尼力的大小随车架与车桥相对运动速度的增减而增减，同时受油液黏度、孔道数量及孔道截面积等因素影响。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1224\",\"unknowns\":\"\",\"value\":\"阻尼力随车架与车桥相对运动速度增减，并与油液黏度、孔道数量及截面积有关\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "液力减振器阻尼力的大小随车架与车桥相对运动速度的增减而增减，同时受油液黏度、孔道数量及孔道截面积等因素影响。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1224",
+      "unknowns": "",
+      "value": "阻尼力随车架与车桥相对运动速度增减，并与油液黏度、孔道数量及截面积有关"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0073",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e4\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0073\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"减振器与弹性元件共同承担缓冲减振，但阻尼力过大时振动虽消除得快，并联弹性元件却不能充分发挥作用，悬架弹性变小；过大的阻尼力还会损坏减振器连接件，因此需要在这对矛盾之间取得平衡。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1224\",\"unknowns\":\"\",\"value\":\"阻尼力过大：弹性元件作用受限、悬架弹性变小、连接件易损坏\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "减振器与弹性元件共同承担缓冲减振，但阻尼力过大时振动虽消除得快，并联弹性元件却不能充分发挥作用，悬架弹性变小；过大的阻尼力还会损坏减振器连接件，因此需要在这对矛盾之间取得平衡。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1224",
+      "unknowns": "",
+      "value": "阻尼力过大：弹性元件作用受限、悬架弹性变小、连接件易损坏"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0074",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"压\",\"缩\",\"行\",\"程\",\"（\",\"车\",\"桥\",\"和\",\"车\",\"架\",\"相\",\"互\",\"靠\",\"近\",\"）\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e4\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0074\",\"object_id\":null,\"predicate\":\"has_requirement\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"对减振器要求之一：压缩行程（车桥和车架相互靠近）时阻尼力应较小，以充分发挥弹性元件的弹性作用来缓和冲击，此阶段弹性元件起主要作用。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1224\",\"unknowns\":\"\",\"value\":\"压缩行程阻尼力较小，让弹性元件充分发挥弹性缓和冲击\"}",
+      "conditions": [
+        "压",
+        "缩",
+        "行",
+        "程",
+        "（",
+        "车",
+        "桥",
+        "和",
+        "车",
+        "架",
+        "相",
+        "互",
+        "靠",
+        "近",
+        "）",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_requirement",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "对减振器要求之一：压缩行程（车桥和车架相互靠近）时阻尼力应较小，以充分发挥弹性元件的弹性作用来缓和冲击，此阶段弹性元件起主要作用。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1224",
+      "unknowns": "",
+      "value": "压缩行程阻尼力较小，让弹性元件充分发挥弹性缓和冲击"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0075",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"伸\",\"张\",\"行\",\"程\",\"（\",\"车\",\"桥\",\"和\",\"车\",\"架\",\"相\",\"互\",\"远\",\"离\",\"）\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e4\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0075\",\"object_id\":null,\"predicate\":\"has_requirement\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"对减振器要求之二：悬架伸张行程（车桥和车架相互远离）中阻尼力应较大，实现迅速减振。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1224\",\"unknowns\":\"\",\"value\":\"伸张行程阻尼力应大，迅速减振\"}",
+      "conditions": [
+        "伸",
+        "张",
+        "行",
+        "程",
+        "（",
+        "车",
+        "桥",
+        "和",
+        "车",
+        "架",
+        "相",
+        "互",
+        "远",
+        "离",
+        "）",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_requirement",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "对减振器要求之二：悬架伸张行程（车桥和车架相互远离）中阻尼力应较大，实现迅速减振。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1224",
+      "unknowns": "",
+      "value": "伸张行程阻尼力应大，迅速减振"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0076",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"车\",\"桥\",\"（\",\"或\",\"车\",\"轮\",\"）\",\"与\",\"车\",\"架\",\"相\",\"对\",\"速\",\"度\",\"过\",\"大\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e4\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0076\",\"object_id\":null,\"predicate\":\"has_requirement\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"对减振器要求之三：当车桥（或车轮）与车架间相对速度过大时，减振器应能自动加大液流量，把阻尼力始终限制在一定限度内，以免承受过大的冲击载荷。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1224\",\"unknowns\":\"\",\"value\":\"相对速度过大时自动加大液流量，阻尼力保持一定限度，避免过大冲击载荷\"}",
+      "conditions": [
+        "车",
+        "桥",
+        "（",
+        "或",
+        "车",
+        "轮",
+        "）",
+        "与",
+        "车",
+        "架",
+        "相",
+        "对",
+        "速",
+        "度",
+        "过",
+        "大",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_requirement",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "对减振器要求之三：当车桥（或车轮）与车架间相对速度过大时，减振器应能自动加大液流量，把阻尼力始终限制在一定限度内，以免承受过大的冲击载荷。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1224",
+      "unknowns": "",
+      "value": "相对速度过大时自动加大液流量，阻尼力保持一定限度，避免过大冲击载荷"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0077",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"压\",\"缩\",\"行\",\"程\",\"（\",\"车\",\"轮\",\"移\",\"近\",\"车\",\"身\",\"）\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e5\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0077\",\"object_id\":null,\"predicate\":\"has_feature\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"双向作用筒式减振器压缩行程（车轮移近车身）：减振器受压缩，活塞3向下移动使下腔容积减小、油压升高，油液经流通阀10进入上腔；上腔被活塞杆1占据部分空间，其增加容积小于下腔减小的容积，多余油液推开压缩阀6流回储油缸5；阀对油的节流即形成压缩行程阻尼力。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1235\",\"unknowns\":\"\",\"value\":\"压缩行程：活塞3下移，油液经流通阀10入上腔，多余油液推开压缩阀6流回储油缸5\"}",
+      "conditions": [
+        "压",
+        "缩",
+        "行",
+        "程",
+        "（",
+        "车",
+        "轮",
+        "移",
+        "近",
+        "车",
+        "身",
+        "）",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e5"
+      ],
+      "measurement": null,
+      "predicate": "has_feature",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "双向作用筒式减振器压缩行程（车轮移近车身）：减振器受压缩，活塞3向下移动使下腔容积减小、油压升高，油液经流通阀10进入上腔；上腔被活塞杆1占据部分空间，其增加容积小于下腔减小的容积，多余油液推开压缩阀6流回储油缸5；阀对油的节流即形成压缩行程阻尼力。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1235",
+      "unknowns": "",
+      "value": "压缩行程：活塞3下移，油液经流通阀10入上腔，多余油液推开压缩阀6流回储油缸5"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0078",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"伸\",\"张\",\"行\",\"程\",\"（\",\"车\",\"轮\",\"远\",\"离\",\"车\",\"身\",\"）\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e5\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0078\",\"object_id\":null,\"predicate\":\"has_feature\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"双向作用筒式减振器伸张行程（车轮远离车身）：减振器受拉伸，活塞上移使上腔油压升高，流通阀10关闭，上腔油液推开伸张阀4进入下腔；因活塞杆占据空间，上腔流来的油液不足以填满下腔新增容积，下腔出现真空度，储油缸5中的油液随即推开补偿阀11流入下腔补充。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1235\",\"unknowns\":\"\",\"value\":\"伸张行程：流通阀10关闭，油液推开伸张阀4入下腔，补偿阀11自储油缸补油\"}",
+      "conditions": [
+        "伸",
+        "张",
+        "行",
+        "程",
+        "（",
+        "车",
+        "轮",
+        "远",
+        "离",
+        "车",
+        "身",
+        "）",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e5"
+      ],
+      "measurement": null,
+      "predicate": "has_feature",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "双向作用筒式减振器伸张行程（车轮远离车身）：减振器受拉伸，活塞上移使上腔油压升高，流通阀10关闭，上腔油液推开伸张阀4进入下腔；因活塞杆占据空间，上腔流来的油液不足以填满下腔新增容积，下腔出现真空度，储油缸5中的油液随即推开补偿阀11流入下腔补充。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1235",
+      "unknowns": "",
+      "value": "伸张行程：流通阀10关闭，油液推开伸张阀4入下腔，补偿阀11自储油缸补油"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0079",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e6\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0079\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"由于伸张阀弹簧的刚度与预紧力设计得比压缩阀大，同等压力下伸张阀及其常通缝隙的通道截面积总和小于压缩阀一侧，因此伸张行程产生的阻尼力大于压缩行程，满足迅速减振的要求。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1235\",\"unknowns\":\"\",\"value\":\"伸张阀弹簧刚度与预紧力大于压缩阀，故伸张行程阻尼力大于压缩行程\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e6"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "由于伸张阀弹簧的刚度与预紧力设计得比压缩阀大，同等压力下伸张阀及其常通缝隙的通道截面积总和小于压缩阀一侧，因此伸张行程产生的阻尼力大于压缩行程，满足迅速减振的要求。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1235",
+      "unknowns": "",
+      "value": "伸张阀弹簧刚度与预紧力大于压缩阀，故伸张行程阻尼力大于压缩行程"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0080",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e7\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0080\",\"object_id\":null,\"predicate\":\"has_feature\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"充气式减振器的结构特点：缸筒下部装有浮动活塞，它与缸筒一端围成密闭气室并充入高压氮气；浮动活塞上装有大断面O形密封圈，把油与气完全隔开；工作活塞上装有随运动速度改变通道截面积的压缩阀和伸张阀。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1236\",\"unknowns\":\"\",\"value\":\"缸筒下部设浮动活塞与密闭高压氮气室，大断面O形密封圈油气分隔；工作活塞带压缩阀与伸张阀\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e7"
+      ],
+      "measurement": null,
+      "predicate": "has_feature",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "充气式减振器的结构特点：缸筒下部装有浮动活塞，它与缸筒一端围成密闭气室并充入高压氮气；浮动活塞上装有大断面O形密封圈，把油与气完全隔开；工作活塞上装有随运动速度改变通道截面积的压缩阀和伸张阀。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1236",
+      "unknowns": "",
+      "value": "缸筒下部设浮动活塞与密闭高压氮气室，大断面O形密封圈油气分隔；工作活塞带压缩阀与伸张阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0081",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e7\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0081\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"充气式减振器工作原理：车轮上下跳动时工作活塞在油液中往复运动，其上腔与下腔之间形成油压差，压力油推开压缩阀和伸张阀来回流动，阀对压力油的较大阻尼使振动衰减。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1236\",\"unknowns\":\"\",\"value\":\"车轮跳动使工作活塞往复、上下腔产生油压差，压力油推开两阀来回流动形成阻尼\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e7"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "充气式减振器工作原理：车轮上下跳动时工作活塞在油液中往复运动，其上腔与下腔之间形成油压差，压力油推开压缩阀和伸张阀来回流动，阀对压力油的较大阻尼使振动衰减。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1236",
+      "unknowns": "",
+      "value": "车轮跳动使工作活塞往复、上下腔产生油压差，压力油推开两阀来回流动形成阻尼"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0082",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e7\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0082\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"充气式减振器相对双向作用筒式减振器的优点之一：结构明显简化，零件总数约减少15%。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1236\",\"unknowns\":\"\",\"value\":\"结构大为简化，零件数约减少15%\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e7"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "充气式减振器相对双向作用筒式减振器的优点之一：结构明显简化，零件总数约减少15%。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1236",
+      "unknowns": "",
+      "value": "结构大为简化，零件数约减少15%"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0083",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e7\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0083\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"充气式减振器优点之二：内部充有高压气体，能明显抑制车轮遭突然冲击时的高频振动，并有助于消除噪声，改善汽车行驶平顺性和轮胎接地性能。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1236\",\"unknowns\":\"\",\"value\":\"高压气体减少突然冲击时的高频振动，消除噪声，改善平顺性与轮胎接地性\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e7"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "充气式减振器优点之二：内部充有高压气体，能明显抑制车轮遭突然冲击时的高频振动，并有助于消除噪声，改善汽车行驶平顺性和轮胎接地性能。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1236",
+      "unknowns": "",
+      "value": "高压气体减少突然冲击时的高频振动，消除噪声，改善平顺性与轮胎接地性"
     },
     {
       "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e1",
@@ -48991,6 +49769,186 @@
       "printedPageLabel": "163",
       "sectionId": "p20c",
       "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e1",
+      "@type": "auto:Evidence",
+      "assetId": "p20c-173-0",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"p20c-173-0\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e1\",\"locator\":\"MD page:173 + page image p0173_150dpi\",\"observation_summary\":\"支持悬架四组成各自分工（弹性元件缓冲、减振元件减振、导向装置传力导向、稳定器防侧倾）\",\"pdf_page_index\":173,\"printed_page_label\":\"164\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20c\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:173 + page image p0173_150dpi",
+      "observationSummary": "支持悬架四组成各自分工（弹性元件缓冲、减振元件减振、导向装置传力导向、稳定器防侧倾）",
+      "pdfPageIndex": 173,
+      "printedPageLabel": "164",
+      "sectionId": "p20c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e2",
+      "@type": "auto:Evidence",
+      "assetId": "p20c-173-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"p20c-173-1\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e2\",\"locator\":\"MD page:173 公式 + page image p0173_150dpi\",\"observation_summary\":\"支持悬架固有频率公式 n=(1/2π)√(K/M)=(1/2π)√(g/f) 及 g、f、M、K 符号定义与K=Mg/f\",\"pdf_page_index\":173,\"printed_page_label\":\"164\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20c\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_FORMULA_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:173 公式 + page image p0173_150dpi",
+      "observationSummary": "支持悬架固有频率公式 n=(1/2π)√(K/M)=(1/2π)√(g/f) 及 g、f、M、K 符号定义与K=Mg/f",
+      "pdfPageIndex": 173,
+      "printedPageLabel": "164",
+      "sectionId": "p20c",
+      "sourceKind": "BOOK_FORMULA_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e3",
+      "@type": "auto:Evidence",
+      "assetId": "p20c-173-0",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"p20c-173-0\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e3\",\"locator\":\"MD page:173 + page image p0173_150dpi\",\"observation_summary\":\"支持1～1.6Hz舒适频率区间、由公式得出的两条推论及可变刚度实现途径\",\"pdf_page_index\":173,\"printed_page_label\":\"164\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20c\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:173 + page image p0173_150dpi",
+      "observationSummary": "支持1～1.6Hz舒适频率区间、由公式得出的两条推论及可变刚度实现途径",
+      "pdfPageIndex": 173,
+      "printedPageLabel": "164",
+      "sectionId": "p20c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e4",
+      "@type": "auto:Evidence",
+      "assetId": "p20c-173-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"p20c-173-2\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e4\",\"locator\":\"MD page:173 图21-2 + page image p0173_150dpi\",\"observation_summary\":\"支持图21-2悬架类型图(a)非独立悬架、(b)独立悬架两子图标注\",\"pdf_page_index\":173,\"printed_page_label\":\"164\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20c\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:173 图21-2 + page image p0173_150dpi",
+      "observationSummary": "支持图21-2悬架类型图(a)非独立悬架、(b)独立悬架两子图标注",
+      "pdfPageIndex": 173,
+      "printedPageLabel": "164",
+      "sectionId": "p20c",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e5",
+      "@type": "auto:Evidence",
+      "assetId": "p20c-173-0",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"p20c-173-0\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e5\",\"locator\":\"MD page:173 + page image p0173_150dpi\",\"observation_summary\":\"支持悬架按导向机构分为非独立与独立两类及两类各自结构特点\",\"pdf_page_index\":173,\"printed_page_label\":\"164\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20c\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:173 + page image p0173_150dpi",
+      "observationSummary": "支持悬架按导向机构分为非独立与独立两类及两类各自结构特点",
+      "pdfPageIndex": 173,
+      "printedPageLabel": "164",
+      "sectionId": "p20c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e1",
+      "@type": "auto:Evidence",
+      "assetId": "p20c-174-0",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"p20c-174-0\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e1\",\"locator\":\"MD page:174 + page image p0174_150dpi\",\"observation_summary\":\"支持减振器并联安装及提高舒适性、方向稳定性、转向稳定性的功用\",\"pdf_page_index\":174,\"printed_page_label\":\"165\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20c\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:174 + page image p0174_150dpi",
+      "observationSummary": "支持减振器并联安装及提高舒适性、方向稳定性、转向稳定性的功用",
+      "pdfPageIndex": 174,
+      "printedPageLabel": "165",
+      "sectionId": "p20c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e2",
+      "@type": "auto:Evidence",
+      "assetId": "p20c-174-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"p20c-174-1\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e2\",\"locator\":\"MD page:174 图21-3 + page image p0174_150dpi\",\"observation_summary\":\"支持图21-3安装示意图注（1车架、2减振器、3弹性元件）\",\"pdf_page_index\":174,\"printed_page_label\":\"165\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20c\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:174 图21-3 + page image p0174_150dpi",
+      "observationSummary": "支持图21-3安装示意图注（1车架、2减振器、3弹性元件）",
+      "pdfPageIndex": 174,
+      "printedPageLabel": "165",
+      "sectionId": "p20c",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e3",
+      "@type": "auto:Evidence",
+      "assetId": "p20c-174-0",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"p20c-174-0\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e3\",\"locator\":\"MD page:174 + page image p0174_150dpi\",\"observation_summary\":\"支持液力减振器油液节流阻尼原理及阻尼力随速度、黏度、孔道变化的规律\",\"pdf_page_index\":174,\"printed_page_label\":\"165\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20c\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:174 + page image p0174_150dpi",
+      "observationSummary": "支持液力减振器油液节流阻尼原理及阻尼力随速度、黏度、孔道变化的规律",
+      "pdfPageIndex": 174,
+      "printedPageLabel": "165",
+      "sectionId": "p20c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e4",
+      "@type": "auto:Evidence",
+      "assetId": "p20c-174-0",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"p20c-174-0\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e4\",\"locator\":\"MD page:174 + page image p0174_150dpi\",\"observation_summary\":\"支持阻尼力过大弊端与压缩小、伸张大、限流限压三项要求\",\"pdf_page_index\":174,\"printed_page_label\":\"165\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20c\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:174 + page image p0174_150dpi",
+      "observationSummary": "支持阻尼力过大弊端与压缩小、伸张大、限流限压三项要求",
+      "pdfPageIndex": 174,
+      "printedPageLabel": "165",
+      "sectionId": "p20c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e5",
+      "@type": "auto:Evidence",
+      "assetId": "p20c-174-0",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"p20c-174-0\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e5\",\"locator\":\"MD page:174 + page image p0174_150dpi\",\"observation_summary\":\"支持双向作用筒式减振器压缩与伸张行程油路及活塞3、活塞杆1、流通阀10、压缩阀6、储油缸5、伸张阀4、补偿阀11编号\",\"pdf_page_index\":174,\"printed_page_label\":\"165\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20c\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:174 + page image p0174_150dpi",
+      "observationSummary": "支持双向作用筒式减振器压缩与伸张行程油路及活塞3、活塞杆1、流通阀10、压缩阀6、储油缸5、伸张阀4、补偿阀11编号",
+      "pdfPageIndex": 174,
+      "printedPageLabel": "165",
+      "sectionId": "p20c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e6",
+      "@type": "auto:Evidence",
+      "assetId": "p20c-174-0",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"p20c-174-0\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e6\",\"locator\":\"MD page:174 + page image p0174_150dpi\",\"observation_summary\":\"支持伸张阀刚度预紧力大于压缩阀导致伸张行程阻尼力更大的结论\",\"pdf_page_index\":174,\"printed_page_label\":\"165\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20c\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:174 + page image p0174_150dpi",
+      "observationSummary": "支持伸张阀刚度预紧力大于压缩阀导致伸张行程阻尼力更大的结论",
+      "pdfPageIndex": 174,
+      "printedPageLabel": "165",
+      "sectionId": "p20c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e7",
+      "@type": "auto:Evidence",
+      "assetId": "p20c-174-0",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"p20c-174-0\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e7\",\"locator\":\"MD page:174 + page image p0174_150dpi\",\"observation_summary\":\"支持充气式减振器浮动活塞与高压氮气结构、工作原理及零件数减15%等两条优点\",\"pdf_page_index\":174,\"printed_page_label\":\"165\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20c\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:174 + page image p0174_150dpi",
+      "observationSummary": "支持充气式减振器浮动活塞与高压氮气结构、工作原理及零件数减15%等两条优点",
+      "pdfPageIndex": 174,
+      "printedPageLabel": "165",
+      "sectionId": "p20c",
+      "sourceKind": "BOOK_BODY_DIRECT"
     },
     {
       "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0001",

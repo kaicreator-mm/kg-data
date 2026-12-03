@@ -3,8 +3,8 @@
 - Scope: p18, p17, p17b, p18a, p18b, p18c, p19, p19b, p19c, p20, p20b, p20c; whole-book status BOOK_IN_PROGRESS (partial, not complete).
 - Pages: 75/366 processed (blocked/pending 291 honestly PENDING in ledger).
 - Assets: 141/224 INTERPRETED_SCOPED.
-- Claims: 1517 total = 1516 book-direct + 1 model-inference; all EXTRACTED_UNCHECKED (no self-promotion).
-- Evidence records: 344; every direct claim carries matching-kind evidence registered in page ledger.
+- Claims: 1546 total = 1545 book-direct + 1 model-inference; all EXTRACTED_UNCHECKED (no self-promotion).
+- Evidence records: 356; every direct claim carries matching-kind evidence registered in page ledger.
 - Open questions (unknowns carried, not fabricated): see chapter bundles / graph claims.
 - External API upload: NONE (local processing only). Rights: UNKNOWN, recorded not assumed.
 
@@ -2598,6 +2598,35 @@
 - claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0052: string applicability moved to conditions (not a vehicle tuple)
 - claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0053: string applicability moved to conditions (not a vehicle tuple)
 - claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0054: string applicability moved to conditions (not a vehicle tuple)
+- claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0055: string applicability moved to conditions (not a vehicle tuple)
+- claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0056: string applicability moved to conditions (not a vehicle tuple)
+- claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0057: string applicability moved to conditions (not a vehicle tuple)
+- claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0058: string applicability moved to conditions (not a vehicle tuple)
+- claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0059: string applicability moved to conditions (not a vehicle tuple)
+- claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0060: string applicability moved to conditions (not a vehicle tuple)
+- claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0061: string applicability moved to conditions (not a vehicle tuple)
+- claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0062: string applicability moved to conditions (not a vehicle tuple)
+- claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0063: string applicability moved to conditions (not a vehicle tuple)
+- claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0064: string applicability moved to conditions (not a vehicle tuple)
+- claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0065: string applicability moved to conditions (not a vehicle tuple)
+- claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0066: string applicability moved to conditions (not a vehicle tuple)
+- claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0067: string applicability moved to conditions (not a vehicle tuple)
+- claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0068: string applicability moved to conditions (not a vehicle tuple)
+- claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0069: string applicability moved to conditions (not a vehicle tuple)
+- claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0070: string applicability moved to conditions (not a vehicle tuple)
+- claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0071: string applicability moved to conditions (not a vehicle tuple)
+- claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0072: string applicability moved to conditions (not a vehicle tuple)
+- claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0073: string applicability moved to conditions (not a vehicle tuple)
+- claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0074: string applicability moved to conditions (not a vehicle tuple)
+- claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0075: string applicability moved to conditions (not a vehicle tuple)
+- claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0076: string applicability moved to conditions (not a vehicle tuple)
+- claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0077: string applicability moved to conditions (not a vehicle tuple)
+- claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0078: string applicability moved to conditions (not a vehicle tuple)
+- claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0079: string applicability moved to conditions (not a vehicle tuple)
+- claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0080: string applicability moved to conditions (not a vehicle tuple)
+- claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0081: string applicability moved to conditions (not a vehicle tuple)
+- claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0082: string applicability moved to conditions (not a vehicle tuple)
+- claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0083: string applicability moved to conditions (not a vehicle tuple)
 - edge book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0001 -> book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0480 (cross-chapter id dedup)
 - edge book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0002 -> book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0481 (cross-chapter id dedup)
 - edge book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0003 -> book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0482 (cross-chapter id dedup)
@@ -2709,6 +2738,11 @@
 - evidence book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p168:e2: asset p20b-168-b03 is a reading-order block -> registered as a TEXT asset
 - evidence book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p168:e3: asset p20b-168-b04 is a reading-order block -> registered as a TEXT asset
 - evidence book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p168:e4: asset p20b-168-b05 is a reading-order block -> registered as a TEXT asset
+- reword skipped for claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0011.statement: source text changed since reword
+- reword skipped for claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0020.statement: source text changed since reword
+- reword skipped for claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0023.statement: source text changed since reword
+- reword skipped for claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0034.statement: source text changed since reword
+- reword skipped for claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0048.statement: source text changed since reword
 
 ## Residual risks / unfinished
 - Remaining pages are PENDING (not silently skipped); completion requires full-page accounting per SKILL section 5.
@@ -2724,6 +2758,7 @@
 - pdf 151-156（p19c）由 kimi-executor 按文字层完成：轮胎修补三法、车轮拆装与充气安全、平衡机（离车/就车、<5g、60km/h）、轮毂轴承预紧度（CA1092 196～245N·m）；pdf151 页锚 printed OCR 作 13 按偏移取 142；页眉「项目十九」OCR 作「项自十九」；步骤序号 ③/⑤ 混用已重建为连续序号；图19-24 图题 OCR 作「图19-243」、「压人钢圈」重建为「压入」、图19-28 分图 (q) 重建为 (b)，均已注明；图19-19~19-28 未目检；课后活动 9 题按体例登记未抽
 - pdf 157-162（p20）由 kimi-executor 按文字层完成：项目二十车桥四类与车轮定位前三项；页锚 printed OCR 错乱（157「?」/159「16」/160「12」/161「10」）按 pdf−9 并以页脚核对取值；page 162 几何符号 a/b/c/l 误识为 α/6/℃ 等已按上下文重建注明；图20-3 图注 OCR 粘连「7-橡上胶垫圈」按橡胶垫圈登记；图20-1~20-8 未目检；前轮外倾作用解释句跨入 pdf 163 待续
 - pdf 163-168（p20b）由 kimi-executor 按文字层完成：前轮定位收尾、后轮定位、车架五种形式与检验焊修、转向桥开头；pdf 163 的 2.1.4 段末 OCR 仅存「调整。」二字疑前束调整句缺失未抽；2.2 节后轮外倾小节标题 OCR 缺失按编号体例推知；pdf 165 边梁式应用句句首缺字（存「置其他总成…」）按上下文重建注明；pdf 165/168 页锚 printed OCR 错乱（13、20）按偏移取 156/159；图20-9~20-22 未目检（图20-19 坡口尺寸标注对应不明）
+- pdf 169-174（p20c）由 glm-flash-user 完成（6 张页图、0 裁块）：项目二十收尾（前轴/转向节/轮毂/前轮定位调整，外倾角两侧差 OCR 15° 按图实为 15′）+ 项目二十一开头（悬架四功用、固有频率公式 OCR 乱码按图重建 n=(1/2π)·√(g/f)、减振器）；MD 漏掉的「轮毂轴承孔磨损检修」小节及 0.009mm 过盈值经图确认补抽；课后活动栏目未抽；图21-4/21-5 图版在 p175（范围外），减振器阀件编号取自正文并经页面图核对
 - MD 为 OCR 结果：pdf 134 缺一整句、pdf 112 表17-3 漏列头、pdf 111 表17-2 行值乱序，均按页面图像纠正；表18-2 接触区示意图的接触区位置无法据图确定
 - 全书其余页 PENDING
-- RIGHTS GATE PASS: no published text field shares >= 25 identical characters with the book text (3061 fields checked against markdown (OCR, approximate)).
+- RIGHTS GATE PASS: no published text field shares >= 25 identical characters with the book text (3143 fields checked against markdown (OCR, approximate)).

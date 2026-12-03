@@ -2957,7 +2957,7 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e6.  
 - **has_clearance**: 用游标卡尺测量前轴主销孔与主销的配合间隙，许用值为0.01～0.08mm。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e6.  
-- **repaired_by**: 前轴主销孔磨损超限后按修理尺寸法修复：把孔加工到下一级修理尺寸并换用相应尺寸的主销恢复配合间隙，同时按同级修理尺寸选配推力轴承并加工转向节主销衬套孔。  
+- **repaired_by**: 前轴主销孔磨损超限后按修理尺寸法修复：将孔加工到加大后的尺寸并配用相应主销，使间隙回到许用范围；同时按同一级修理尺寸选配推力轴承，并对转向节主销衬套孔进行配套加工。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e6.  
 - **has_value**: 前轴主销孔磨损达到最后一级修理尺寸时，可采取镶套修复或直接更换前轴。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e6.  
@@ -2975,13 +2975,13 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e2.  
 - **has_limit**: 转向节轴锁止螺纹的损伤应不多于两牙，锁止螺母应无明显松旷，否则应修复或更换转向节。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e2.  
-- **has_limit**: 用内外径量具检测：转向节主销衬套的内孔磨损量超过 0.07mm，或者衬套与主销之间的配合间隙超过 0.2mm 时，就应更换衬套。  
+- **has_limit**: 转向节主销衬套用内外径量具检测：内孔磨损量超过0.07mm，或衬套与主销间隙超过0.2mm，即须更换衬套。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e2.  
 - **has_limit**: 主销直径磨损量超过0.01mm时，应更换主销。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e2.  
 - **has_value**: 更换衬套时，旧衬套用冲子冲出，压入新衬套的过程中必须对正油孔。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e2.  
-- **has_limit**: 转向节主销孔两端面磨损起槽时应修理平整：上端面平面度误差不得超过 0.15mm，下端面平面度误差不得超过 0.10mm。  
+- **has_limit**: 转向节主销孔两端面磨损起槽时应修理平整：平面度上限为上端面0.15mm、下端面0.10mm。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e2.  
 - **has_clearance**: 轮毂轴承孔与轴承的配合过盈量不得小于0.009mm。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e3.  
@@ -3004,7 +3004,7 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e4.  
 - **has_method**: 前束测量：汽车置于水平地面、两前轮居中后支起前桥，用前束尺（图20-26）或钢卷尺测量两前轮轮胎中线上与前轴中心线等高点在轮轴前方与后方的距离B与A，A减B即前束值；也可在两轮胎冠各任取一点，分别转到轴前、轴后与中心线等高位置测出两点间长度B与A，A减B为前束值，结果应符合原厂规定。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e4.  
-- **adjusted_by**: 前束值不合规定时，松开横拉杆接头的紧固螺母，旋转横拉杆调到前束值正确为止，随后把有关螺栓紧固。  
+- **adjusted_by**: 前束不合格时的处理：拧松横拉杆接头上的锁紧螺母，转动横拉杆把前束调到规定值，随后重新紧固相关螺栓。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e4.  
 - **has_value**: 断开式转向桥的转向轴线内倾、后倾一般由结构保证而不能调整，但前轮外倾角是可以调整的。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e5.  
@@ -3032,7 +3032,7 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e1.  
 - **has_function**: 悬架功用之三是导向：利用悬架的某些传力构件，使车轮按一定轨迹相对于车架或车身跳动。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e1.  
-- **has_function**: 悬架的第四项功用是稳定防侧倾：借助悬架中的辅助弹性元件——横向稳定器，避免车身在转向等行驶工况下出现过大侧倾。  
+- **has_function**: 悬架功用之四是抑制侧倾：借助悬架中的辅助弹性元件即横向稳定器，在转向等行驶工况下避免车身出现明显过度的侧向倾斜。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e1.  
 - **has_part**: 现代汽车悬架结构形式虽多，但一般都由弹性元件、减振器、导向装置和横向稳定器四部分组成。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e2.  
@@ -3046,3 +3046,61 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e3.  
 - **labelled_as**: 图21-1悬架结构图中，标号5所指部件为横向推力杆。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e3.  
+- **has_function**: 悬架的四个组成部分分工明确：弹性元件承担缓冲任务。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e1.  
+- **has_function**: 悬架四组成中，减振元件负责减振功能。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e1.  
+- **has_function**: 悬架四组成中，导向装置同时负责传力和导向。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e1.  
+- **has_function**: 悬架四组成中，横向稳定器在承受侧向力时抑制车身发生过度侧倾。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e1.  
+- **has_formula**: 悬架固有频率公式：n=(1/2π)·√(K/M)=(1/2π)·√(g/f)。式中g为重力加速度；f为悬架垂直变形；M为簧载质量，即悬架弹簧支承的质量；K为悬架刚度，指使悬架产生单位垂直压缩变形所需施加的垂直载荷，且K=Mg/f。书内此公式未编号。  
+  Source kind: `BOOK_FORMULA_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e2.  
+- **has_value**: 悬架固有频率与汽车平顺性（舒适性）直接相关；人体习惯的垂直方向最舒适频率范围为1～1.6Hz，行驶中的振动频率最好维持在该区间。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e3.  
+- **has_value**: 由公式可知：悬架所受垂直载荷一定时，刚度越小则固有振动频率越低，但垂直变形越大，即车轮上下跳动所需空间越大；簧载质量大的货车在结构上做不到，故货车车身固有频率往往偏高，明显超出理想区间。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e3.  
+- **has_value**: 由公式可知：悬架刚度一定时，簧载质量越大则垂直变形越大、固有频率越低，因此空车行驶的车身固有频率比满载时高；簧载质量变化范围越大，频率变化范围也随之越大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e3.  
+- **has_method**: 为使簧载质量变化时车身固有频率基本不变，需让悬架刚度可变：一是载荷增加时刚度随之增加，如气体弹簧悬架；二是弹性元件自身刚度不变，但装入系统后使整个悬架具有可变刚度，如空气弹簧、扭杆弹簧悬架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e3.  
+- **has_feature**: 非独立悬架的特点：两侧车轮通过整体式车桥相连，车桥再经悬架与车架（或车身）相连；行驶中路面不平时，一侧车轮被抬高，整体式车桥会迫使另一侧车轮随之运动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e5.  
+- **has_feature**: 独立悬架的特点：车桥为断开式，每一侧车轮单独地经悬架与车架（或车身）相连，各侧车轮能独立跳动、互不干扰。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e5.  
+- **has_classification**: 汽车悬架依导向机构形式的差异，分为非独立悬架和独立悬架两大类（图21-2）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e5.  
+- **labelled_as**: 图21-2悬架类型图中，(a)子图表示非独立悬架。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e4.  
+- **labelled_as**: 图21-2悬架类型图中，(b)子图表示独立悬架。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p173:e4.  
+- **has_value**: 为迅速衰减车架和车身振动，大多数悬架装有减振器；减振器与弹性元件并联安装，除提高乘坐舒适性外，还能提高轮胎的方向稳定性和转向稳定性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e1.  
+- **labelled_as**: 图21-3给出减振器和弹性元件的安装示意，图注标号：1—车架，2—减振器，3—弹性元件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e2.  
+- **has_value**: 汽车广泛使用液力减振器：车架与车桥往复相对运动时活塞在缸筒内随之往复，壳体内油液反复经窄小孔隙从一个内腔进入另一内腔；孔壁与油液的摩擦以及液体分子内的摩擦形成阻尼力，把车身和车架的振动能量转为热能，由油液和减振器壳体吸收并散入大气。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e3.  
+- **has_value**: 液力减振器阻尼力的大小随车架与车桥相对运动速度的增减而增减，同时受油液黏度、孔道数量及孔道截面积等因素影响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e3.  
+- **has_value**: 减振器与弹性元件共同承担缓冲减振，但阻尼力过大时振动虽消除得快，并联弹性元件却不能充分发挥作用，悬架弹性变小；过大的阻尼力还会损坏减振器连接件，因此需要在这对矛盾之间取得平衡。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e4.  
+- **has_requirement**: 对减振器要求之一：压缩行程（车桥和车架相互靠近）时阻尼力应较小，以充分发挥弹性元件的弹性作用来缓和冲击，此阶段弹性元件起主要作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e4.  
+- **has_requirement**: 对减振器要求之二：悬架伸张行程（车桥和车架相互远离）中阻尼力应较大，实现迅速减振。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e4.  
+- **has_requirement**: 对减振器要求之三：当车桥（或车轮）与车架间相对速度过大时，减振器应能自动加大液流量，把阻尼力始终限制在一定限度内，以免承受过大的冲击载荷。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e4.  
+- **has_feature**: 双向作用筒式减振器压缩行程（车轮移近车身）：减振器受压缩，活塞3向下移动使下腔容积减小、油压升高，油液经流通阀10进入上腔；上腔被活塞杆1占据部分空间，其增加容积小于下腔减小的容积，多余油液推开压缩阀6流回储油缸5；阀对油的节流即形成压缩行程阻尼力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e5.  
+- **has_feature**: 双向作用筒式减振器伸张行程（车轮远离车身）：减振器受拉伸，活塞上移使上腔油压升高，流通阀10关闭，上腔油液推开伸张阀4进入下腔；因活塞杆占据空间，上腔流来的油液不足以填满下腔新增容积，下腔出现真空度，储油缸5中的油液随即推开补偿阀11流入下腔补充。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e5.  
+- **has_value**: 由于伸张阀弹簧的刚度与预紧力设计得比压缩阀大，同等压力下伸张阀及其常通缝隙的通道截面积总和小于压缩阀一侧，因此伸张行程产生的阻尼力大于压缩行程，满足迅速减振的要求。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e6.  
+- **has_feature**: 充气式减振器的结构特点：缸筒下部装有浮动活塞，它与缸筒一端围成密闭气室并充入高压氮气；浮动活塞上装有大断面O形密封圈，把油与气完全隔开；工作活塞上装有随运动速度改变通道截面积的压缩阀和伸张阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e7.  
+- **has_value**: 充气式减振器工作原理：车轮上下跳动时工作活塞在油液中往复运动，其上腔与下腔之间形成油压差，压力油推开压缩阀和伸张阀来回流动，阀对压力油的较大阻尼使振动衰减。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e7.  
+- **has_value**: 充气式减振器相对双向作用筒式减振器的优点之一：结构明显简化，零件总数约减少15%。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e7.  
+- **has_value**: 充气式减振器优点之二：内部充有高压气体，能明显抑制车轮遭突然冲击时的高频振动，并有助于消除噪声，改善汽车行驶平顺性和轮胎接地性能。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p174:e7.  
