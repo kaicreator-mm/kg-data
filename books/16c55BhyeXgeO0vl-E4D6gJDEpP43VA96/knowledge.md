@@ -1246,3 +1246,103 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p92:e1.  
 - **may_indicate**: 续表3-4：故障现象为灯亮时ABS不起作用、灯熄灭后ABS作用正常（车辆运行中灯亮、后又熄灭）时，表中列出的原因有发动机供电量不足（电压过低）、ABS电源连接点不良（电源电压低于10.5V）共 2 项。  
   Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p92:e1.  
+- **has_part**: 车轮速度传感器的传感头内带电磁线圈，做电阻检测时须先把传感头拆下来。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e1.  
+- **has_value_range**: 用万用表电阻R×10档测量传感头电磁线圈阻值，正常值随车型不同而变化，一般落在900～1500Ω之间。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e1.  
+- **has_fault_criterion**: 线圈阻值若无限大说明已断路；若阻值极小甚至为零说明内部短路；断路与短路两种情形都要求换件处理。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e1.  
+- **has_type_variant**: 波许ABS的车轮速度传感器按结构分三种：轮毂一体型、驱动轴一体型与差速器内藏型，各自的电阻范围在表3-6中列出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e1.  
+- **has_value**: 按表3-6，轮毂一体型车轮速度传感器的电阻范围是0.9～2.2千欧。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e2.  
+- **has_value**: 按表3-6，驱动轴一体型车轮速度传感器的电阻范围是0.8～1.8千欧。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e2.  
+- **has_value**: 按表3-6，差速器内藏型车轮速度传感器的电阻范围是0.6～1.6千欧。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e2.  
+- **has_maintenance_action**: 检查传感头磁铁（心）端部有无吸着的铁磁性物质或脏污，发现即清除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e1.  
+- **uses_tool**: 车轮速度信号电压及其波形的检测使用示波器进行。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e1.  
+- **has_procedure**: 做法：把车举升让轮胎离地，示波器测试线接到ABS电子控制器插接器上被测传感器对应的端子，再用手转动该车轮；若传感器装在差速器上，则要挂上前进档并让发动机低速运转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e1.  
+- **has_judgement_criterion**: 观察信号电压大小是否与车轮速度对应、波形有无残缺或变形，据此判断传感头或齿圈是否被脏污或损坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e1.  
+- **has_abnormal_waveform_example**: 图3-10（异常波形之一）给出齿圈缺齿以及齿间卡有异物两种工况下轮速传感器的异常波形形态。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e3.  
+- **has_abnormal_waveform_example**: 图3-11（异常波形之二）给出齿圈安装不正即偏斜时轮速传感器的异常波形形态。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p99:e1.  
+- **alternative_tool**: 手头没有示波器时，可以改用高阻抗数字万用表的交流电压(AC)档来测车轮速度信号电压。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p99:e2.  
+- **has_abnormal_result_action**: 经过测试，若信号电压数值或波形不正常，就要对传感头和齿圈进行更换与修理。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p99:e2.  
+- **has_step**: 坦孚(Teves)ABS前轮速度传感器拆装第(1)步：先把点火开关转到OFF，再举升汽车并卸下被查车轮一侧的前轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p99:e2.  
+- **has_step**: 拆装第(2)步：拧松传感器支架上的固定螺钉（见图3-12），再穿过盘式制动器挡泥板孔把传感头取出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p99:e2.  
+- **illustrated_by**: 图3-12（前轮速度传感器的调整）标注了五个部件：传感器固定螺钉、调整纸垫、5mm固定螺钉、传感器支架和钢套。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p99:e3.  
+- **has_step**: 拆装第(3)步：用平口起子一类钝刃金属工具，把传感头端面上的脏物和吸附的铁磁性颗粒清理掉。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p100:e1.  
+- **has_step**: 拆装第(4)步：往传感头端面粘贴一片厚薄合适的调整纸片；32端子电子控制器的ABS使用1.3mm厚的纸片。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p100:e1.  
+- **has_step**: 拆装第(5)步：拧松固定衬套用的螺钉，再转动衬套，给固定螺钉让出一个新的锁止凹面。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p100:e1.  
+- **has_step**: 拆装第(6)步：重新穿过挡泥板孔，把传感头装进车架上的衬套里，同时保证调整纸片仍贴在传感头端面上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p100:e1.  
+- **has_step**: 拆装第(7)步：把固定衬套的螺钉拧紧，随后检查传感器导线，确保其连接良好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p100:e1.  
+- **has_step**: 拆装第(8)步：把传感头朝齿圈齿顶的方向推，直到调整纸片碰到齿顶，随后用约3N·m的拧紧力矩紧固螺钉，传感头即告定位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p100:e1.  
+- **verifies_indicator**: 拆装第(9)步：装回车轮、放下汽车、起动发动机做运行检查，同时查看ABS系统故障警告灯的显示是否正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p100:e1.  
+- **has_maintenance_note**: 后车轮速度传感器的拆装比前轮更复杂，调整时可参照前轮的办法进行。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p100:e1.  
+- **controlled_by**: ABS压力调节器结构型式虽然多样，但共同点都是借助电磁阀的开启与断开来改变制动回路的压力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p100:e1.  
+- **has_test_method**: 检查压力调节器时，可以测量电源提供给电磁阀的电压值，也可以通电看它实际动作，两种办法都能判定其工作性能。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p100:e1.  
+- **has_maintenance_prerequisite**: 对ABS系统的液压控制装置做维护时，应当先完成泄压，然后才能开始检修。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p100:e1.  
+- **has_component**: 整体式ABS压力系统内含一个蓄压器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p101:e1.  
+- **has_value_range**: 该蓄压器内的压力最高能达到14000～18000千帕，拆液压件前若不泄压，高压制动液喷出会伤人。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p101:e1.  
+- **has_procedure**: 泄压做法：把点火开关断开(OFF)，反复踩踏制动踏板25次上下，直到感觉踏板力明显变大为止；个别ABS泄压所需踩踏次数更多，操作中要留意踏板力的变化。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p101:e1.  
+- **has_applicable_parts**: 检修下列五类液压部件之前都必须先泄压：制动总泵和车轮制动分泵；压力调节器的任何部件，如电磁阀体、电动液压泵、蓄压器、储液箱等；后轮制动压力比例阀；高压制动液管路；压力警告/压力控制开关。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p101:e1.  
+- **exemplified_by**: 电磁阀技术状态好坏靠测电压与电阻来判断，书中以奔驰车系ABS为例讲解其检测办法。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p101:e2.  
+- **has_step**: 测量电磁阀线圈电阻的第(1)步：把点火开关断开，使其处于OFF状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p101:e2.  
+- **disconnects_connector**: 测量电磁阀线圈电阻的第(2)步：拆下ABS电子控制器(ECU)的插接器（书内图3-6示其位置）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p101:e2.  
+- **measures**: 第(3)步：按图3-13所示方法，用万用表电阻R×1档测各电磁阀线圈阻值，正常值一律为0.7～1.7Ω。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p101:e2.  
+- **has_fault_criterion**: 电磁阀线圈电阻若测出无限大，说明线圈本身或电磁阀到电子控制器插头一段存在断路；阻值很小甚至为零则说明存在短路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p101:e2.  
+- **disconnects_connector**: 为区分故障部位，把压力调节器电磁阀插接器的插头拔下，改在电磁阀插座上用R×1档直测线圈电阻；阻值正常时说明问题出在电磁阀到ECU之间的导线或插接器（断路、接触不良或短路），应更换导线或插接器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p101:e2, book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p102:e1.  
+- **has_step**: 测量电磁阀线圈两端电压的第(1)步：接通点火开关，使其处在ON位置。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p102:e1.  
+- **has_step**: 第(2)步：按图3-14所示方法用万用表直流电压(DC)档，分别量取2、18、35三个端子的对地电压，正常读数都应是12V。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p102:e1.  
+- **zero_voltage_check_component**: 若测得电磁阀电压为零，应进一步检查电磁阀继电器及其电路是否良好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p102:e1.  
+- **zero_voltage_check_component**: 若测得电磁阀电压为零，还应进一步检查电动液压泵继电器及其电路是否良好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p102:e1.  
+- **has_replacement_constraint**: 压力调节器的电磁阀一旦损坏，只允许整体换新（书内图3-15），不允许拆开分解修理。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p102:e1.  
+- **has_removal_step**: 电磁阀拆卸顺序第(1)步：把固定电磁阀组件的两颗固定螺钉拆下来。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p102:e1.  
+- **removes_part**: 电磁阀拆卸顺序第(2)步：取下电磁阀，并把它的O形环一同拿下。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p102:e1.  
+- **installs_part**: 安装第(3)步：挑一只良好的同规格电磁阀，O形环先用洁净制动液润滑，再把电磁阀连同O形环一起装进压力调节器，靠突缘定位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p103:e1.  
+- **illustrated_by**: 图3-13给出电阻测量点在ECU插接器上的位置：35端子分上下两排（1～18、19～35），欧姆表接左前电磁阀端子2、后轮电磁阀端子18、右前电磁阀端子35，电源监视在端子31与33之间。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p102:e2.  
+- **illustrated_by**: 图3-14给出电压测量点在ECU插接器上的位置，端子排布与图3-13相同，电压表接左前电磁阀端子2、后轮电磁阀端子18、右前电磁阀端子35，电源监视接端子31与33。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p103:e2.  
+- **illustrated_by**: 图3-15（更换电磁阀）在压力调节器总成图上标注了电磁阀、螺钉、O形环与电磁阀线束接头，并注明FRONT（前方）朝向。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p103:e3.  

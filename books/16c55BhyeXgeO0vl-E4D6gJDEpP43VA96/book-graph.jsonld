@@ -35,7 +35,7 @@
     {
       "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
       "@type": "auto:KnowledgeGraph",
-      "canonicalJson": "{\"book_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96\",\"coverage_summary\":{\"assets_processed\":53,\"assets_total\":94,\"pages_blocked\":229,\"pages_processed\":61,\"pages_total\":290,\"sections_closed\":10,\"sections_total\":10},\"generation_receipt\":{\"chapters\":[\"c02s1s2a\",\"c02b\",\"c03a\",\"c03b\",\"c03c\",\"c04a\",\"c04b\",\"c04c\",\"c04d\",\"c04e\"],\"extractors\":[\"glm-flash-free\",\"kimi-for-coding\"],\"generated_utc\":\"2026-12-03T20:38:54+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"ed17c5309131660bdaa2d8423004fcd003259bd7fb417c6e050a9e675da9cc24\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":10,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":43,\"id\":\"c02s1s2a\",\"label\":\"第二章 第一节 车轮速度传感器 + 第二节 制动压力调节器功用与类型\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":38},{\"end_pdf_page\":49,\"id\":\"c02b\",\"label\":\"第二章（续）整体式压力调节器分解图（图2-9）、表2-1、供能装置（电动液压泵、蓄压器、压力控制/警告开关、限压阀、储液箱与液位开关）、电磁阀功用与类型（图2-10~2-13）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":44},{\"end_pdf_page\":55,\"id\":\"c03a\",\"label\":\"第二章（续）电磁阀：二位二通（常开/常闭）、三位三通（图2-14，增压/保压/减压）、二位三通（图2-15）、电磁阀体、主电磁阀；四、组合式液压制动压力调节器的结构特点（图2-16，未完）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":50},{\"end_pdf_page\":61,\"id\":\"c03b\",\"label\":\"第二章（续）压力调节器：图2-17 结构与传动链（电动机→大齿轮→传动螺杆→柱塞）、图2-18/2-19 前后轮调节回路、增压/保压/减压循环、五、气压制动压力调节器（直接/引导控制式、图2-20、膜片阀三态）+ 第三节 ECU 功用/组成/输入电路（图2-21，未完）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":56},{\"end_pdf_page\":67,\"id\":\"c03c\",\"label\":\"第三节 ECU（续）（二）数字中央处理器（10位数字、滑移率/角速度、双CPU）+（三）输出电路 +（四）电源控制电路 + 第四节 继电器（主继电器、电动液压泵继电器 86/85/87/30、电磁阀继电器）+ 二、故障警告灯（红/黄、14000kPa）+ 三、电路连接（电源/传感器/电磁阀/泵电路、保护装置、连接原则(1)-(3)前半）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":62},{\"end_pdf_page\":73,\"id\":\"c04a\",\"label\":\"电路连接原则(3)收尾+(4)屏蔽线 + 第五节 波许ABS2S：常规制动电磁阀状态、ABS 工作判定、压力降低（5~5.5A）/保持（5A→2A）/升高、滑移率 S 20% + 二位二通阀小节（蓄压器 14000~18000kPa、图2-30 图注 1-18、输入常开/输出常闭；常规制动踏板-剪刀杆-控制阀续于 pdf 74）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":68},{\"end_pdf_page\":79,\"id\":\"c04b\",\"label\":\"第五节收尾：常规制动蓄压器供压路线（后轮直接供压/前轮推总泵活塞）、踏板保持与放松的控制阀动作（图2-32/2-33）+ ABS 工作过程（关常开输入阀保压、开常闭输出阀泄压、左前轮抱死闭环、每秒 4～12 次、蓄压器低压警告灯）+ 第三章开头：使用注意 (1)-(11) 与维护注意 (1)-(2) 开头（图2-31/2-34）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":74},{\"end_pdf_page\":85,\"id\":\"c04c\",\"label\":\"第三章（续）维护注意 (2) 收尾与 (3)-(9)（蓄压器释压、标准件、制动液蚀漆、轮速传感器、高压管路）+ 第二节 检测工具（跨接线/维修手册/万用表/示波器/电路分析盒/液压表/诊断测试仪两大类；图3-1~3-5）+ 二、检测程序（初步检查 (1)-(9)、自我诊断与故障代码开头；表3-1/3-2 在 pdf 86 起）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":80},{\"end_pdf_page\":91,\"id\":\"c04d\",\"label\":\"第二节自我诊断（续）：表3-1 奔驰 ABS 故障代码 26 行 + 表3-2 达科车系 57 行（FaultCode 实体 72 个）+ 故障代码三种读取方法（仪表快速检测 7/9 号端子、图3-6）+ 表3-3 端子电阻电压标准 12 行 + 警告灯诊断法与图3-7 + 表3-4 首行（续表在 pdf 92）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":86},{\"end_pdf_page\":97,\"id\":\"c04e\",\"label\":\"续表3-4 四行（PARTIAL，语义重建）+ 第三节 制动液（沸点要高、性能指标、表3-5 DOT3/4/5 限值与实测八条、吸湿沸点与更换周期 1～2 年/12 个月）+ 排气方法（压力调节器排气 T-100/TECH-1、分泵排气顺序 1/2～3/4 圈、注意事项）+ 第四节 车轮速度传感器维护开头（图3-8/3-9）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":92}],\"source\":{\"drive_file_id\":\"16c55BhyeXgeO0vl-E4D6gJDEpP43VA96\",\"edition\":null,\"isbn\":null,\"pdf_page_count\":290,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"ed17c5309131660bdaa2d8423004fcd003259bd7fb417c6e050a9e675da9cc24\",\"title\":\"汽车防抱死制动系统（ABS）结构与使用维护（田沛然、陈丙辰编著）\"}}",
+      "canonicalJson": "{\"book_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96\",\"coverage_summary\":{\"assets_processed\":60,\"assets_total\":101,\"pages_blocked\":223,\"pages_processed\":67,\"pages_total\":290,\"sections_closed\":11,\"sections_total\":11},\"generation_receipt\":{\"chapters\":[\"c02s1s2a\",\"c02b\",\"c03a\",\"c03b\",\"c03c\",\"c04a\",\"c04b\",\"c04c\",\"c04d\",\"c04e\",\"c04f\"],\"extractors\":[\"glm-flash-free\",\"kimi-for-coding\"],\"generated_utc\":\"2026-12-03T21:05:09+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"ed17c5309131660bdaa2d8423004fcd003259bd7fb417c6e050a9e675da9cc24\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":11,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":43,\"id\":\"c02s1s2a\",\"label\":\"第二章 第一节 车轮速度传感器 + 第二节 制动压力调节器功用与类型\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":38},{\"end_pdf_page\":49,\"id\":\"c02b\",\"label\":\"第二章（续）整体式压力调节器分解图（图2-9）、表2-1、供能装置（电动液压泵、蓄压器、压力控制/警告开关、限压阀、储液箱与液位开关）、电磁阀功用与类型（图2-10~2-13）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":44},{\"end_pdf_page\":55,\"id\":\"c03a\",\"label\":\"第二章（续）电磁阀：二位二通（常开/常闭）、三位三通（图2-14，增压/保压/减压）、二位三通（图2-15）、电磁阀体、主电磁阀；四、组合式液压制动压力调节器的结构特点（图2-16，未完）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":50},{\"end_pdf_page\":61,\"id\":\"c03b\",\"label\":\"第二章（续）压力调节器：图2-17 结构与传动链（电动机→大齿轮→传动螺杆→柱塞）、图2-18/2-19 前后轮调节回路、增压/保压/减压循环、五、气压制动压力调节器（直接/引导控制式、图2-20、膜片阀三态）+ 第三节 ECU 功用/组成/输入电路（图2-21，未完）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":56},{\"end_pdf_page\":67,\"id\":\"c03c\",\"label\":\"第三节 ECU（续）（二）数字中央处理器（10位数字、滑移率/角速度、双CPU）+（三）输出电路 +（四）电源控制电路 + 第四节 继电器（主继电器、电动液压泵继电器 86/85/87/30、电磁阀继电器）+ 二、故障警告灯（红/黄、14000kPa）+ 三、电路连接（电源/传感器/电磁阀/泵电路、保护装置、连接原则(1)-(3)前半）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":62},{\"end_pdf_page\":73,\"id\":\"c04a\",\"label\":\"电路连接原则(3)收尾+(4)屏蔽线 + 第五节 波许ABS2S：常规制动电磁阀状态、ABS 工作判定、压力降低（5~5.5A）/保持（5A→2A）/升高、滑移率 S 20% + 二位二通阀小节（蓄压器 14000~18000kPa、图2-30 图注 1-18、输入常开/输出常闭；常规制动踏板-剪刀杆-控制阀续于 pdf 74）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":68},{\"end_pdf_page\":79,\"id\":\"c04b\",\"label\":\"第五节收尾：常规制动蓄压器供压路线（后轮直接供压/前轮推总泵活塞）、踏板保持与放松的控制阀动作（图2-32/2-33）+ ABS 工作过程（关常开输入阀保压、开常闭输出阀泄压、左前轮抱死闭环、每秒 4～12 次、蓄压器低压警告灯）+ 第三章开头：使用注意 (1)-(11) 与维护注意 (1)-(2) 开头（图2-31/2-34）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":74},{\"end_pdf_page\":85,\"id\":\"c04c\",\"label\":\"第三章（续）维护注意 (2) 收尾与 (3)-(9)（蓄压器释压、标准件、制动液蚀漆、轮速传感器、高压管路）+ 第二节 检测工具（跨接线/维修手册/万用表/示波器/电路分析盒/液压表/诊断测试仪两大类；图3-1~3-5）+ 二、检测程序（初步检查 (1)-(9)、自我诊断与故障代码开头；表3-1/3-2 在 pdf 86 起）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":80},{\"end_pdf_page\":91,\"id\":\"c04d\",\"label\":\"第二节自我诊断（续）：表3-1 奔驰 ABS 故障代码 26 行 + 表3-2 达科车系 57 行（FaultCode 实体 72 个）+ 故障代码三种读取方法（仪表快速检测 7/9 号端子、图3-6）+ 表3-3 端子电阻电压标准 12 行 + 警告灯诊断法与图3-7 + 表3-4 首行（续表在 pdf 92）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":86},{\"end_pdf_page\":97,\"id\":\"c04e\",\"label\":\"续表3-4 四行（PARTIAL，语义重建）+ 第三节 制动液（沸点要高、性能指标、表3-5 DOT3/4/5 限值与实测八条、吸湿沸点与更换周期 1～2 年/12 个月）+ 排气方法（压力调节器排气 T-100/TECH-1、分泵排气顺序 1/2～3/4 圈、注意事项）+ 第四节 车轮速度传感器维护开头（图3-8/3-9）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":92},{\"end_pdf_page\":103,\"id\":\"c04f\",\"label\":\"第四节（续）传感头检测收尾 + 表3-6 波许 ABS 轮速传感器电阻三行（0.9~2.2/0.8~1.8/0.6~1.6kΩ，页图核对行序）+ 信号电压测试（图3-10/3-11）+ 坦孚前轮传感器拆装 9 步（图3-12）+ 第五节压力调节器（泄压、奔驰 ABS 电磁阀端子电阻/电压检测、整体更换；图3-13~3-15）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":98}],\"source\":{\"drive_file_id\":\"16c55BhyeXgeO0vl-E4D6gJDEpP43VA96\",\"edition\":null,\"isbn\":null,\"pdf_page_count\":290,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"ed17c5309131660bdaa2d8423004fcd003259bd7fb417c6e050a9e675da9cc24\",\"title\":\"汽车防抱死制动系统（ABS）结构与使用维护（田沛然、陈丙辰编著）\"}}",
       "ontologyVersion": "automotive-books-kg-ontology-1.0",
       "reviewStatus": "GENERATED_REVIEW_PENDING",
       "schemaVersion": "1.0.0"
@@ -3489,6 +3489,396 @@
       "domain": "",
       "kind": "component",
       "label": "制动压力调节器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1101",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1101\",\"kind\":\"Sensor\",\"label\":\"车轮速度传感器\"}",
+      "domain": "",
+      "kind": "Sensor",
+      "label": "车轮速度传感器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1102",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1102\",\"kind\":\"Component\",\"label\":\"传感头电磁线圈\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "传感头电磁线圈"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1103",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1103\",\"kind\":\"Component\",\"label\":\"轮毂一体型车轮速度传感器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "轮毂一体型车轮速度传感器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1104",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1104\",\"kind\":\"Component\",\"label\":\"驱动轴一体型车轮速度传感器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "驱动轴一体型车轮速度传感器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1105",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1105\",\"kind\":\"Component\",\"label\":\"差速器内藏型车轮速度传感器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "差速器内藏型车轮速度传感器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1106",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1106\",\"kind\":\"Component\",\"label\":\"传感头磁铁端部\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "传感头磁铁端部"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1107",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1107\",\"kind\":\"Signal\",\"label\":\"车轮速度传感器速度信号电压\"}",
+      "domain": "",
+      "kind": "Signal",
+      "label": "车轮速度传感器速度信号电压"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1108",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1108\",\"kind\":\"Method\",\"label\":\"车轮速度信号电压测试方法\"}",
+      "domain": "",
+      "kind": "Method",
+      "label": "车轮速度信号电压测试方法"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1109",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1109\",\"kind\":\"Tool\",\"label\":\"示波器\"}",
+      "domain": "",
+      "kind": "Tool",
+      "label": "示波器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1110",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1110\",\"kind\":\"Tool\",\"label\":\"高阻抗数字万用表\"}",
+      "domain": "",
+      "kind": "Tool",
+      "label": "高阻抗数字万用表"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1111",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1111\",\"kind\":\"Component\",\"label\":\"齿圈\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "齿圈"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1112",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1112\",\"kind\":\"Component\",\"label\":\"坦孚(Teves)ABS前轮速度传感器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "坦孚(Teves)ABS前轮速度传感器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1113",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1113\",\"kind\":\"Method\",\"label\":\"坦孚前轮速度传感器拆装清洁调整流程\"}",
+      "domain": "",
+      "kind": "Method",
+      "label": "坦孚前轮速度传感器拆装清洁调整流程"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1114",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1114\",\"kind\":\"Component\",\"label\":\"传感器支架\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "传感器支架"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1115",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1115\",\"kind\":\"Material\",\"label\":\"调整纸片\"}",
+      "domain": "",
+      "kind": "Material",
+      "label": "调整纸片"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1116",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1116\",\"kind\":\"Component\",\"label\":\"固定衬套\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "固定衬套"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1117",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1117\",\"kind\":\"Component\",\"label\":\"ABS系统故障警告灯\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "ABS系统故障警告灯"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1118",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1118\",\"kind\":\"Component\",\"label\":\"后车轮速度传感器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "后车轮速度传感器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1119",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1119\",\"kind\":\"Component\",\"label\":\"ABS压力调节器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "ABS压力调节器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1120",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1120\",\"kind\":\"Actuator\",\"label\":\"压力调节器电磁阀\"}",
+      "domain": "",
+      "kind": "Actuator",
+      "label": "压力调节器电磁阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1121",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1121\",\"kind\":\"Component\",\"label\":\"电磁阀线圈\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "电磁阀线圈"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1122",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "奔驰车系",
+      "canonicalJson": "{\"applicability\":\"奔驰车系\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1122\",\"kind\":\"System\",\"label\":\"奔驰车系ABS\"}",
+      "domain": "",
+      "kind": "System",
+      "label": "奔驰车系ABS"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1123",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1123\",\"kind\":\"Method\",\"label\":\"ABS液压系统泄压操作\"}",
+      "domain": "",
+      "kind": "Method",
+      "label": "ABS液压系统泄压操作"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1124",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1124\",\"kind\":\"System\",\"label\":\"整体式ABS压力系统\"}",
+      "domain": "",
+      "kind": "System",
+      "label": "整体式ABS压力系统"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1125",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1125\",\"kind\":\"Component\",\"label\":\"蓄压器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "蓄压器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1126",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1126\",\"kind\":\"Component\",\"label\":\"制动总泵\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "制动总泵"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1127",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1127\",\"kind\":\"Component\",\"label\":\"车轮制动分泵\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "车轮制动分泵"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1128",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1128\",\"kind\":\"Component\",\"label\":\"电磁阀体\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "电磁阀体"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1129",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1129\",\"kind\":\"Component\",\"label\":\"电动液压泵\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "电动液压泵"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1130",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1130\",\"kind\":\"Component\",\"label\":\"储液箱\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "储液箱"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1131",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1131\",\"kind\":\"Component\",\"label\":\"后轮制动压力比例阀\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "后轮制动压力比例阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1132",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1132\",\"kind\":\"Component\",\"label\":\"高压制动液管路\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "高压制动液管路"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1133",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1133\",\"kind\":\"Component\",\"label\":\"压力警告/压力控制开关\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "压力警告/压力控制开关"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1134",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "奔驰车系",
+      "canonicalJson": "{\"applicability\":\"奔驰车系\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1134\",\"kind\":\"Method\",\"label\":\"奔驰ABS电磁阀检测方法\"}",
+      "domain": "",
+      "kind": "Method",
+      "label": "奔驰ABS电磁阀检测方法"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1135",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1135\",\"kind\":\"ECU\",\"label\":\"ABS电子控制器(ECU)\"}",
+      "domain": "",
+      "kind": "ECU",
+      "label": "ABS电子控制器(ECU)"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1136",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1136\",\"kind\":\"Connector\",\"label\":\"压力调节器电磁阀插接器\"}",
+      "domain": "",
+      "kind": "Connector",
+      "label": "压力调节器电磁阀插接器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1137",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "奔驰车系",
+      "canonicalJson": "{\"applicability\":\"奔驰车系\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1137\",\"kind\":\"Relay\",\"label\":\"电磁阀继电器\"}",
+      "domain": "",
+      "kind": "Relay",
+      "label": "电磁阀继电器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1138",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "奔驰车系",
+      "canonicalJson": "{\"applicability\":\"奔驰车系\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1138\",\"kind\":\"Relay\",\"label\":\"电动液压泵继电器\"}",
+      "domain": "",
+      "kind": "Relay",
+      "label": "电动液压泵继电器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1139",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1139\",\"kind\":\"Material\",\"label\":\"电磁阀O形环\"}",
+      "domain": "",
+      "kind": "Material",
+      "label": "电磁阀O形环"
     },
     {
       "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k12",
@@ -20264,6 +20654,1324 @@
       "value": "1.发动机供电量不足（电压过低）；2.ABS电源连接点不良（电源电压低于10.5V）"
     },
     {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0001",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e1\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0001\",\"object_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1102\",\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"车轮速度传感器的传感头内带电磁线圈，做电阻检测时须先把传感头拆下来。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1101\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1102",
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "车轮速度传感器的传感头内带电磁线圈，做电阻检测时须先把传感头拆下来。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1101",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0002",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e1\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0002\",\"object_id\":null,\"predicate\":\"has_value_range\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"用万用表电阻R×10档测量传感头电磁线圈阻值，正常值随车型不同而变化，一般落在900～1500Ω之间。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1102\",\"unknowns\":\"\",\"value\":\"900～1500Ω（通常范围，因车型而异）\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value_range",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "用万用表电阻R×10档测量传感头电磁线圈阻值，正常值随车型不同而变化，一般落在900～1500Ω之间。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1102",
+      "unknowns": "",
+      "value": "900～1500Ω（通常范围，因车型而异）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0003",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e1\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0003\",\"object_id\":null,\"predicate\":\"has_fault_criterion\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"线圈阻值若无限大说明已断路；若阻值极小甚至为零说明内部短路；断路与短路两种情形都要求换件处理。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1102\",\"unknowns\":\"\",\"value\":\"阻值无限大=断路；阻值很小或为零=内部短路；均应换件修理\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_fault_criterion",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "线圈阻值若无限大说明已断路；若阻值极小甚至为零说明内部短路；断路与短路两种情形都要求换件处理。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1102",
+      "unknowns": "",
+      "value": "阻值无限大=断路；阻值很小或为零=内部短路；均应换件修理"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0004",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e1\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0004\",\"object_id\":null,\"predicate\":\"has_type_variant\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"波许ABS的车轮速度传感器按结构分三种：轮毂一体型、驱动轴一体型与差速器内藏型，各自的电阻范围在表3-6中列出。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1101\",\"unknowns\":\"\",\"value\":\"轮毂一体型／驱动轴一体型／差速器内藏型\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_type_variant",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "波许ABS的车轮速度传感器按结构分三种：轮毂一体型、驱动轴一体型与差速器内藏型，各自的电阻范围在表3-6中列出。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1101",
+      "unknowns": "",
+      "value": "轮毂一体型／驱动轴一体型／差速器内藏型"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0005",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e2\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0005\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"按表3-6，轮毂一体型车轮速度传感器的电阻范围是0.9～2.2千欧。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1103\",\"unknowns\":\"表中未指明适用车型\",\"value\":\"0.9～2.2 kΩ\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "按表3-6，轮毂一体型车轮速度传感器的电阻范围是0.9～2.2千欧。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1103",
+      "unknowns": "表中未指明适用车型",
+      "value": "0.9～2.2 kΩ"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0006",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e2\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0006\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"按表3-6，驱动轴一体型车轮速度传感器的电阻范围是0.8～1.8千欧。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1104\",\"unknowns\":\"表中未指明适用车型\",\"value\":\"0.8～1.8 kΩ\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "按表3-6，驱动轴一体型车轮速度传感器的电阻范围是0.8～1.8千欧。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1104",
+      "unknowns": "表中未指明适用车型",
+      "value": "0.8～1.8 kΩ"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0007",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e2\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0007\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"按表3-6，差速器内藏型车轮速度传感器的电阻范围是0.6～1.6千欧。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1105\",\"unknowns\":\"表中未指明适用车型\",\"value\":\"0.6～1.6 kΩ\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "按表3-6，差速器内藏型车轮速度传感器的电阻范围是0.6～1.6千欧。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1105",
+      "unknowns": "表中未指明适用车型",
+      "value": "0.6～1.6 kΩ"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0008",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e1\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0008\",\"object_id\":null,\"predicate\":\"has_maintenance_action\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"检查传感头磁铁（心）端部有无吸着的铁磁性物质或脏污，发现即清除。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1106\",\"unknowns\":\"\",\"value\":\"吸附铁磁性物质或沾染脏污时应清除\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_maintenance_action",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "检查传感头磁铁（心）端部有无吸着的铁磁性物质或脏污，发现即清除。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1106",
+      "unknowns": "",
+      "value": "吸附铁磁性物质或沾染脏污时应清除"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0009",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e1\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0009\",\"object_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1109\",\"predicate\":\"uses_tool\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"车轮速度信号电压及其波形的检测使用示波器进行。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1108\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1109",
+      "predicate": "uses_tool",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "车轮速度信号电压及其波形的检测使用示波器进行。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1108",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0010",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e1\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0010\",\"object_id\":null,\"predicate\":\"has_procedure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"做法：把车举升让轮胎离地，示波器测试线接到ABS电子控制器插接器上被测传感器对应的端子，再用手转动该车轮；若传感器装在差速器上，则要挂上前进档并让发动机低速运转。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1108\",\"unknowns\":\"\",\"value\":\"举升车辆→示波器接ECU对应端子→手转车轮；差速器上的传感器需挂前进档低速运转\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_procedure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "做法：把车举升让轮胎离地，示波器测试线接到ABS电子控制器插接器上被测传感器对应的端子，再用手转动该车轮；若传感器装在差速器上，则要挂上前进档并让发动机低速运转。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1108",
+      "unknowns": "",
+      "value": "举升车辆→示波器接ECU对应端子→手转车轮；差速器上的传感器需挂前进档低速运转"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0011",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e1\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0011\",\"object_id\":null,\"predicate\":\"has_judgement_criterion\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"观察信号电压大小是否与车轮速度对应、波形有无残缺或变形，据此判断传感头或齿圈是否被脏污或损坏。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1108\",\"unknowns\":\"\",\"value\":\"电压与车轮速度相当＋波形无残缺变形为正常\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_judgement_criterion",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "观察信号电压大小是否与车轮速度对应、波形有无残缺或变形，据此判断传感头或齿圈是否被脏污或损坏。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1108",
+      "unknowns": "",
+      "value": "电压与车轮速度相当＋波形无残缺变形为正常"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0012",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e3\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0012\",\"object_id\":null,\"predicate\":\"has_abnormal_waveform_example\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3-10（异常波形之一）给出齿圈缺齿以及齿间卡有异物两种工况下轮速传感器的异常波形形态。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1111\",\"unknowns\":\"\",\"value\":\"图3-10：齿圈缺齿、齿间有异物\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_abnormal_waveform_example",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3-10（异常波形之一）给出齿圈缺齿以及齿间卡有异物两种工况下轮速传感器的异常波形形态。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1111",
+      "unknowns": "",
+      "value": "图3-10：齿圈缺齿、齿间有异物"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0013",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p99:e1\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0013\",\"object_id\":null,\"predicate\":\"has_abnormal_waveform_example\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3-11（异常波形之二）给出齿圈安装不正即偏斜时轮速传感器的异常波形形态。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1111\",\"unknowns\":\"\",\"value\":\"图3-11：齿圈偏斜\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p99:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_abnormal_waveform_example",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3-11（异常波形之二）给出齿圈安装不正即偏斜时轮速传感器的异常波形形态。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1111",
+      "unknowns": "",
+      "value": "图3-11：齿圈偏斜"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0014",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p99:e2\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0014\",\"object_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1110\",\"predicate\":\"alternative_tool\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"手头没有示波器时，可以改用高阻抗数字万用表的交流电压(AC)档来测车轮速度信号电压。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1108\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p99:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1110",
+      "predicate": "alternative_tool",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "手头没有示波器时，可以改用高阻抗数字万用表的交流电压(AC)档来测车轮速度信号电压。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1108",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0015",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p99:e2\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0015\",\"object_id\":null,\"predicate\":\"has_abnormal_result_action\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"经过测试，若信号电压数值或波形不正常，就要对传感头和齿圈进行更换与修理。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1107\",\"unknowns\":\"\",\"value\":\"更换并修理传感头和齿圈\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p99:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_abnormal_result_action",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "经过测试，若信号电压数值或波形不正常，就要对传感头和齿圈进行更换与修理。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1107",
+      "unknowns": "",
+      "value": "更换并修理传感头和齿圈"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0016",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p99:e2\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0016\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"坦孚(Teves)ABS前轮速度传感器拆装第(1)步：先把点火开关转到OFF，再举升汽车并卸下被查车轮一侧的前轮。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1113\",\"unknowns\":\"\",\"value\":\"步骤(1)：断点火开关OFF、举升、拆前轮\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p99:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "坦孚(Teves)ABS前轮速度传感器拆装第(1)步：先把点火开关转到OFF，再举升汽车并卸下被查车轮一侧的前轮。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1113",
+      "unknowns": "",
+      "value": "步骤(1)：断点火开关OFF、举升、拆前轮"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0017",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p99:e2\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0017\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"拆装第(2)步：拧松传感器支架上的固定螺钉（见图3-12），再穿过盘式制动器挡泥板孔把传感头取出。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1113\",\"unknowns\":\"\",\"value\":\"步骤(2)：旋松支架固定螺钉、经挡泥板孔取下传感头\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p99:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "拆装第(2)步：拧松传感器支架上的固定螺钉（见图3-12），再穿过盘式制动器挡泥板孔把传感头取出。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1113",
+      "unknowns": "",
+      "value": "步骤(2)：旋松支架固定螺钉、经挡泥板孔取下传感头"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0018",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p99:e3\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0018\",\"object_id\":null,\"predicate\":\"illustrated_by\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3-12（前轮速度传感器的调整）标注了五个部件：传感器固定螺钉、调整纸垫、5mm固定螺钉、传感器支架和钢套。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1113\",\"unknowns\":\"\",\"value\":\"图3-12：传感器固定螺钉、调整纸垫、5mm固定螺钉、传感器支架、钢套\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p99:e3"
+      ],
+      "measurement": null,
+      "predicate": "illustrated_by",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3-12（前轮速度传感器的调整）标注了五个部件：传感器固定螺钉、调整纸垫、5mm固定螺钉、传感器支架和钢套。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1113",
+      "unknowns": "",
+      "value": "图3-12：传感器固定螺钉、调整纸垫、5mm固定螺钉、传感器支架、钢套"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0019",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p100:e1\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0019\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"拆装第(3)步：用平口起子一类钝刃金属工具，把传感头端面上的脏物和吸附的铁磁性颗粒清理掉。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1113\",\"unknowns\":\"\",\"value\":\"步骤(3)：钝刃金属工具清除端面脏物与铁磁颗粒\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p100:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "拆装第(3)步：用平口起子一类钝刃金属工具，把传感头端面上的脏物和吸附的铁磁性颗粒清理掉。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1113",
+      "unknowns": "",
+      "value": "步骤(3)：钝刃金属工具清除端面脏物与铁磁颗粒"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0020",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"3\",\"2\",\"端\",\"子\",\"电\",\"子\",\"控\",\"制\",\"器\",\"的\",\"A\",\"B\",\"S\",\"使\",\"用\",\"1\",\".\",\"3\",\"m\",\"m\",\"厚\",\"度\",\"纸\",\"片\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p100:e1\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0020\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"拆装第(4)步：往传感头端面粘贴一片厚薄合适的调整纸片；32端子电子控制器的ABS使用1.3mm厚的纸片。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1113\",\"unknowns\":\"\",\"value\":\"步骤(4)：端面粘贴调整纸片，32端子ECU的ABS用1.3mm厚\"}",
+      "conditions": [
+        "3",
+        "2",
+        "端",
+        "子",
+        "电",
+        "子",
+        "控",
+        "制",
+        "器",
+        "的",
+        "A",
+        "B",
+        "S",
+        "使",
+        "用",
+        "1",
+        ".",
+        "3",
+        "m",
+        "m",
+        "厚",
+        "度",
+        "纸",
+        "片",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p100:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "拆装第(4)步：往传感头端面粘贴一片厚薄合适的调整纸片；32端子电子控制器的ABS使用1.3mm厚的纸片。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1113",
+      "unknowns": "",
+      "value": "步骤(4)：端面粘贴调整纸片，32端子ECU的ABS用1.3mm厚"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0021",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p100:e1\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0021\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"拆装第(5)步：拧松固定衬套用的螺钉，再转动衬套，给固定螺钉让出一个新的锁止凹面。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1113\",\"unknowns\":\"\",\"value\":\"步骤(5)：旋松衬套螺钉并转动衬套形成新锁止凹面\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p100:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "拆装第(5)步：拧松固定衬套用的螺钉，再转动衬套，给固定螺钉让出一个新的锁止凹面。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1113",
+      "unknowns": "",
+      "value": "步骤(5)：旋松衬套螺钉并转动衬套形成新锁止凹面"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0022",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p100:e1\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0022\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"拆装第(6)步：重新穿过挡泥板孔，把传感头装进车架上的衬套里，同时保证调整纸片仍贴在传感头端面上。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1113\",\"unknowns\":\"\",\"value\":\"步骤(6)：经挡泥板孔装回传感头入车架衬套，纸片贴端面\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p100:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "拆装第(6)步：重新穿过挡泥板孔，把传感头装进车架上的衬套里，同时保证调整纸片仍贴在传感头端面上。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1113",
+      "unknowns": "",
+      "value": "步骤(6)：经挡泥板孔装回传感头入车架衬套，纸片贴端面"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0023",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p100:e1\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0023\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"拆装第(7)步：把固定衬套的螺钉拧紧，随后检查传感器导线，确保其连接良好。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1113\",\"unknowns\":\"\",\"value\":\"步骤(7)：拧紧衬套固定螺钉并检查导线连接\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p100:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "拆装第(7)步：把固定衬套的螺钉拧紧，随后检查传感器导线，确保其连接良好。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1113",
+      "unknowns": "",
+      "value": "步骤(7)：拧紧衬套固定螺钉并检查导线连接"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0024",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p100:e1\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0024\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"拆装第(8)步：把传感头朝齿圈齿顶的方向推，直到调整纸片碰到齿顶，随后用约3N·m的拧紧力矩紧固螺钉，传感头即告定位。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1113\",\"unknowns\":\"\",\"value\":\"步骤(8)：传感头推向齿顶至纸片接触，约3N·m拧紧定位\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p100:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "拆装第(8)步：把传感头朝齿圈齿顶的方向推，直到调整纸片碰到齿顶，随后用约3N·m的拧紧力矩紧固螺钉，传感头即告定位。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1113",
+      "unknowns": "",
+      "value": "步骤(8)：传感头推向齿顶至纸片接触，约3N·m拧紧定位"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0025",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p100:e1\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0025\",\"object_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1117\",\"predicate\":\"verifies_indicator\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"拆装第(9)步：装回车轮、放下汽车、起动发动机做运行检查，同时查看ABS系统故障警告灯的显示是否正常。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1113\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p100:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1117",
+      "predicate": "verifies_indicator",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "拆装第(9)步：装回车轮、放下汽车、起动发动机做运行检查，同时查看ABS系统故障警告灯的显示是否正常。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1113",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0026",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p100:e1\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0026\",\"object_id\":null,\"predicate\":\"has_maintenance_note\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"后车轮速度传感器的拆装比前轮更复杂，调整时可参照前轮的办法进行。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1118\",\"unknowns\":\"\",\"value\":\"拆装较前轮复杂，调整方法参照前轮\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p100:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_maintenance_note",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "后车轮速度传感器的拆装比前轮更复杂，调整时可参照前轮的办法进行。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1118",
+      "unknowns": "",
+      "value": "拆装较前轮复杂，调整方法参照前轮"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0027",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p100:e1\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0027\",\"object_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1120\",\"predicate\":\"controlled_by\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"ABS压力调节器结构型式虽然多样，但共同点都是借助电磁阀的开启与断开来改变制动回路的压力。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1119\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p100:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1120",
+      "predicate": "controlled_by",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "ABS压力调节器结构型式虽然多样，但共同点都是借助电磁阀的开启与断开来改变制动回路的压力。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1119",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0028",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p100:e1\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0028\",\"object_id\":null,\"predicate\":\"has_test_method\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"检查压力调节器时，可以测量电源提供给电磁阀的电压值，也可以通电看它实际动作，两种办法都能判定其工作性能。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1119\",\"unknowns\":\"\",\"value\":\"测电源供给电磁阀的电压值或通电观察动作\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p100:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_test_method",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "检查压力调节器时，可以测量电源提供给电磁阀的电压值，也可以通电看它实际动作，两种办法都能判定其工作性能。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1119",
+      "unknowns": "",
+      "value": "测电源供给电磁阀的电压值或通电观察动作"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0029",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p100:e1\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0029\",\"object_id\":null,\"predicate\":\"has_maintenance_prerequisite\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"对ABS系统的液压控制装置做维护时，应当先完成泄压，然后才能开始检修。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1119\",\"unknowns\":\"\",\"value\":\"维护液压控制装置前先泄压\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p100:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_maintenance_prerequisite",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "对ABS系统的液压控制装置做维护时，应当先完成泄压，然后才能开始检修。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1119",
+      "unknowns": "",
+      "value": "维护液压控制装置前先泄压"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0030",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p101:e1\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0030\",\"object_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1125\",\"predicate\":\"has_component\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"整体式ABS压力系统内含一个蓄压器。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1124\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p101:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1125",
+      "predicate": "has_component",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "整体式ABS压力系统内含一个蓄压器。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1124",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0031",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p101:e1\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0031\",\"object_id\":null,\"predicate\":\"has_value_range\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"该蓄压器内的压力最高能达到14000～18000千帕，拆液压件前若不泄压，高压制动液喷出会伤人。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1125\",\"unknowns\":\"\",\"value\":\"14000～18000 kPa\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p101:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_value_range",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "该蓄压器内的压力最高能达到14000～18000千帕，拆液压件前若不泄压，高压制动液喷出会伤人。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1125",
+      "unknowns": "",
+      "value": "14000～18000 kPa"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0032",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p101:e1\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0032\",\"object_id\":null,\"predicate\":\"has_procedure\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"泄压做法：把点火开关断开(OFF)，反复踩踏制动踏板25次上下，直到感觉踏板力明显变大为止；个别ABS泄压所需踩踏次数更多，操作中要留意踏板力的变化。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1123\",\"unknowns\":\"\",\"value\":\"断点火开关OFF，反复踩制动踏板约25次至踏板力明显增加\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p101:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_procedure",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "泄压做法：把点火开关断开(OFF)，反复踩踏制动踏板25次上下，直到感觉踏板力明显变大为止；个别ABS泄压所需踩踏次数更多，操作中要留意踏板力的变化。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1123",
+      "unknowns": "",
+      "value": "断点火开关OFF，反复踩制动踏板约25次至踏板力明显增加"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0033",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p101:e1\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0033\",\"object_id\":null,\"predicate\":\"has_applicable_parts\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"检修下列五类液压部件之前都必须先泄压：制动总泵和车轮制动分泵；压力调节器的任何部件，如电磁阀体、电动液压泵、蓄压器、储液箱等；后轮制动压力比例阀；高压制动液管路；压力警告/压力控制开关。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1123\",\"unknowns\":\"\",\"value\":\"制动总泵与车轮制动分泵／压力调节器任何部件（电磁阀体、电动液压泵、蓄压器、储液箱等）／后轮制动压力比例阀／高压制动液管路／压力警告/压力控制开关\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p101:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_applicable_parts",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "检修下列五类液压部件之前都必须先泄压：制动总泵和车轮制动分泵；压力调节器的任何部件，如电磁阀体、电动液压泵、蓄压器、储液箱等；后轮制动压力比例阀；高压制动液管路；压力警告/压力控制开关。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1123",
+      "unknowns": "",
+      "value": "制动总泵与车轮制动分泵／压力调节器任何部件（电磁阀体、电动液压泵、蓄压器、储液箱等）／后轮制动压力比例阀／高压制动液管路／压力警告/压力控制开关"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0034",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 奔驰车系\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p101:e2\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0034\",\"object_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1122\",\"predicate\":\"exemplified_by\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"电磁阀技术状态好坏靠测电压与电阻来判断，书中以奔驰车系ABS为例讲解其检测办法。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1134\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 奔驰车系"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p101:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1122",
+      "predicate": "exemplified_by",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "电磁阀技术状态好坏靠测电压与电阻来判断，书中以奔驰车系ABS为例讲解其检测办法。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1134",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0035",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 奔驰车系\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p101:e2\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0035\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"测量电磁阀线圈电阻的第(1)步：把点火开关断开，使其处于OFF状态。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1134\",\"unknowns\":\"\",\"value\":\"步骤(一)(1)：断开点火开关OFF\"}",
+      "conditions": [
+        "适用对象: 奔驰车系"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p101:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "测量电磁阀线圈电阻的第(1)步：把点火开关断开，使其处于OFF状态。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1134",
+      "unknowns": "",
+      "value": "步骤(一)(1)：断开点火开关OFF"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0036",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 奔驰车系\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p101:e2\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0036\",\"object_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1135\",\"predicate\":\"disconnects_connector\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"测量电磁阀线圈电阻的第(2)步：拆下ABS电子控制器(ECU)的插接器（书内图3-6示其位置）。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1134\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 奔驰车系"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p101:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1135",
+      "predicate": "disconnects_connector",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "测量电磁阀线圈电阻的第(2)步：拆下ABS电子控制器(ECU)的插接器（书内图3-6示其位置）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1134",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0037",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 奔驰车系\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p101:e2\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0037\",\"object_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1121\",\"predicate\":\"measures\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第(3)步：按图3-13所示方法，用万用表电阻R×1档测各电磁阀线圈阻值，正常值一律为0.7～1.7Ω。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1134\",\"unknowns\":\"\",\"value\":\"万用表R×1档，正常值均为0.7～1.7Ω\"}",
+      "conditions": [
+        "适用对象: 奔驰车系"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p101:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1121",
+      "predicate": "measures",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第(3)步：按图3-13所示方法，用万用表电阻R×1档测各电磁阀线圈阻值，正常值一律为0.7～1.7Ω。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1134",
+      "unknowns": "",
+      "value": "万用表R×1档，正常值均为0.7～1.7Ω"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0038",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 奔驰车系\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p101:e2\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0038\",\"object_id\":null,\"predicate\":\"has_fault_criterion\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"电磁阀线圈电阻若测出无限大，说明线圈本身或电磁阀到电子控制器插头一段存在断路；阻值很小甚至为零则说明存在短路。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1121\",\"unknowns\":\"\",\"value\":\"阻值无限大=线圈或至ECU插头断路；很小或零=短路\"}",
+      "conditions": [
+        "适用对象: 奔驰车系"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p101:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_fault_criterion",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "电磁阀线圈电阻若测出无限大，说明线圈本身或电磁阀到电子控制器插头一段存在断路；阻值很小甚至为零则说明存在短路。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1121",
+      "unknowns": "",
+      "value": "阻值无限大=线圈或至ECU插头断路；很小或零=短路"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0039",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 奔驰车系\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p101:e2\",\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p102:e1\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0039\",\"object_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1136\",\"predicate\":\"disconnects_connector\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"为区分故障部位，把压力调节器电磁阀插接器的插头拔下，改在电磁阀插座上用R×1档直测线圈电阻；阻值正常时说明问题出在电磁阀到ECU之间的导线或插接器（断路、接触不良或短路），应更换导线或插接器。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1134\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 奔驰车系"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p101:e2",
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p102:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1136",
+      "predicate": "disconnects_connector",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "为区分故障部位，把压力调节器电磁阀插接器的插头拔下，改在电磁阀插座上用R×1档直测线圈电阻；阻值正常时说明问题出在电磁阀到ECU之间的导线或插接器（断路、接触不良或短路），应更换导线或插接器。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1134",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0040",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 奔驰车系\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p102:e1\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0040\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"测量电磁阀线圈两端电压的第(1)步：接通点火开关，使其处在ON位置。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1134\",\"unknowns\":\"\",\"value\":\"步骤(二)(1)：接通点火开关ON\"}",
+      "conditions": [
+        "适用对象: 奔驰车系"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p102:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "测量电磁阀线圈两端电压的第(1)步：接通点火开关，使其处在ON位置。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1134",
+      "unknowns": "",
+      "value": "步骤(二)(1)：接通点火开关ON"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0041",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 奔驰车系\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p102:e1\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0041\",\"object_id\":null,\"predicate\":\"has_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"第(2)步：按图3-14所示方法用万用表直流电压(DC)档，分别量取2、18、35三个端子的对地电压，正常读数都应是12V。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1134\",\"unknowns\":\"\",\"value\":\"步骤(二)(2)：DC电压档测2、18、35端子对地电压，正常均12V\"}",
+      "conditions": [
+        "适用对象: 奔驰车系"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p102:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "第(2)步：按图3-14所示方法用万用表直流电压(DC)档，分别量取2、18、35三个端子的对地电压，正常读数都应是12V。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1134",
+      "unknowns": "",
+      "value": "步骤(二)(2)：DC电压档测2、18、35端子对地电压，正常均12V"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0042",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"所\",\"测\",\"电\",\"磁\",\"阀\",\"电\",\"压\",\"值\",\"为\",\"零\",\"时\",\"适用对象: 奔驰车系\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p102:e1\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0042\",\"object_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1137\",\"predicate\":\"zero_voltage_check_component\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"若测得电磁阀电压为零，应进一步检查电磁阀继电器及其电路是否良好。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1134\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "所",
+        "测",
+        "电",
+        "磁",
+        "阀",
+        "电",
+        "压",
+        "值",
+        "为",
+        "零",
+        "时",
+        "适用对象: 奔驰车系"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p102:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1137",
+      "predicate": "zero_voltage_check_component",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "若测得电磁阀电压为零，应进一步检查电磁阀继电器及其电路是否良好。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1134",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0043",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"所\",\"测\",\"电\",\"磁\",\"阀\",\"电\",\"压\",\"值\",\"为\",\"零\",\"时\",\"适用对象: 奔驰车系\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p102:e1\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0043\",\"object_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1138\",\"predicate\":\"zero_voltage_check_component\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"若测得电磁阀电压为零，还应进一步检查电动液压泵继电器及其电路是否良好。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1134\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "所",
+        "测",
+        "电",
+        "磁",
+        "阀",
+        "电",
+        "压",
+        "值",
+        "为",
+        "零",
+        "时",
+        "适用对象: 奔驰车系"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p102:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1138",
+      "predicate": "zero_voltage_check_component",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "若测得电磁阀电压为零，还应进一步检查电动液压泵继电器及其电路是否良好。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1134",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0044",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p102:e1\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0044\",\"object_id\":null,\"predicate\":\"has_replacement_constraint\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"压力调节器的电磁阀一旦损坏，只允许整体换新（书内图3-15），不允许拆开分解修理。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1120\",\"unknowns\":\"\",\"value\":\"只能整体更换，不能分解修理\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p102:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_replacement_constraint",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "压力调节器的电磁阀一旦损坏，只允许整体换新（书内图3-15），不允许拆开分解修理。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1120",
+      "unknowns": "",
+      "value": "只能整体更换，不能分解修理"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0045",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p102:e1\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0045\",\"object_id\":null,\"predicate\":\"has_removal_step\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"电磁阀拆卸顺序第(1)步：把固定电磁阀组件的两颗固定螺钉拆下来。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1120\",\"unknowns\":\"\",\"value\":\"拆卸(1)：拆下固定电磁阀组件的两个固定螺钉\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p102:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_removal_step",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "电磁阀拆卸顺序第(1)步：把固定电磁阀组件的两颗固定螺钉拆下来。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1120",
+      "unknowns": "",
+      "value": "拆卸(1)：拆下固定电磁阀组件的两个固定螺钉"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0046",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p102:e1\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0046\",\"object_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1139\",\"predicate\":\"removes_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"电磁阀拆卸顺序第(2)步：取下电磁阀，并把它的O形环一同拿下。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1120\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p102:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1139",
+      "predicate": "removes_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "电磁阀拆卸顺序第(2)步：取下电磁阀，并把它的O形环一同拿下。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1120",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0047",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p103:e1\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0047\",\"object_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1139\",\"predicate\":\"installs_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"安装第(3)步：挑一只良好的同规格电磁阀，O形环先用洁净制动液润滑，再把电磁阀连同O形环一起装进压力调节器，靠突缘定位。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1120\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p103:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1139",
+      "predicate": "installs_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "安装第(3)步：挑一只良好的同规格电磁阀，O形环先用洁净制动液润滑，再把电磁阀连同O形环一起装进压力调节器，靠突缘定位。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1120",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0048",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 奔驰车系\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p102:e2\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0048\",\"object_id\":null,\"predicate\":\"illustrated_by\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3-13给出电阻测量点在ECU插接器上的位置：35端子分上下两排（1～18、19～35），欧姆表接左前电磁阀端子2、后轮电磁阀端子18、右前电磁阀端子35，电源监视在端子31与33之间。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1134\",\"unknowns\":\"\",\"value\":\"图3-13：左前电磁阀—端子2，后轮电磁阀—端子18，右前电磁阀—端子35，电磁阀电源监视—端子31与33之间\"}",
+      "conditions": [
+        "适用对象: 奔驰车系"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p102:e2"
+      ],
+      "measurement": null,
+      "predicate": "illustrated_by",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3-13给出电阻测量点在ECU插接器上的位置：35端子分上下两排（1～18、19～35），欧姆表接左前电磁阀端子2、后轮电磁阀端子18、右前电磁阀端子35，电源监视在端子31与33之间。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1134",
+      "unknowns": "",
+      "value": "图3-13：左前电磁阀—端子2，后轮电磁阀—端子18，右前电磁阀—端子35，电磁阀电源监视—端子31与33之间"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0049",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 奔驰车系\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p103:e2\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0049\",\"object_id\":null,\"predicate\":\"illustrated_by\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3-14给出电压测量点在ECU插接器上的位置，端子排布与图3-13相同，电压表接左前电磁阀端子2、后轮电磁阀端子18、右前电磁阀端子35，电源监视接端子31与33。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1134\",\"unknowns\":\"\",\"value\":\"图3-14：左前电磁阀—端子2，后轮电磁阀—端子18，右前电磁阀—端子35，电磁阀电源监视—端子31与33之间\"}",
+      "conditions": [
+        "适用对象: 奔驰车系"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p103:e2"
+      ],
+      "measurement": null,
+      "predicate": "illustrated_by",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3-14给出电压测量点在ECU插接器上的位置，端子排布与图3-13相同，电压表接左前电磁阀端子2、后轮电磁阀端子18、右前电磁阀端子35，电源监视接端子31与33。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1134",
+      "unknowns": "",
+      "value": "图3-14：左前电磁阀—端子2，后轮电磁阀—端子18，右前电磁阀—端子35，电磁阀电源监视—端子31与33之间"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0050",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p103:e3\"],\"id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0050\",\"object_id\":null,\"predicate\":\"illustrated_by\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图3-15（更换电磁阀）在压力调节器总成图上标注了电磁阀、螺钉、O形环与电磁阀线束接头，并注明FRONT（前方）朝向。\",\"subject_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1120\",\"unknowns\":\"\",\"value\":\"图3-15：电磁阀、螺钉、O形环、电磁阀线束接头、FRONT方向标注\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p103:e3"
+      ],
+      "measurement": null,
+      "predicate": "illustrated_by",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图3-15（更换电磁阀）在压力调节器总成图上标注了电磁阀、螺钉、O形环与电磁阀线束接头，并注明FRONT（前方）朝向。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1120",
+      "unknowns": "",
+      "value": "图3-15：电磁阀、螺钉、O形环、电磁阀线束接头、FRONT方向标注"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p100:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p100:e1\",\"locator\":\"MD page:100 + page image p0100_150dpi\",\"observation_summary\":\"该页给出坦孚前轮传感器拆装第(3)～(9)步（清理端面、贴1.3mm调整纸片、转衬套、装回、紧固、3N·m定位、运行看警告灯）、后轮参照前轮的说明，以及第五节引言（电磁阀控制压力原理、检查手段、先泄压）。\",\"pdf_page_index\":100,\"printed_page_label\":\"90\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c04f\",\"source_book_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:100 + page image p0100_150dpi",
+      "observationSummary": "该页给出坦孚前轮传感器拆装第(3)～(9)步（清理端面、贴1.3mm调整纸片、转衬套、装回、紧固、3N·m定位、运行看警告灯）、后轮参照前轮的说明，以及第五节引言（电磁阀控制压力原理、检查手段、先泄压）。",
+      "pdfPageIndex": 100,
+      "printedPageLabel": "90",
+      "sectionId": "c04f",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p101:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p101:e1\",\"locator\":\"MD page:101 + page image p0101_150dpi\",\"observation_summary\":\"泄压一节：整体式ABS蓄压器压力上限区间14000～18000kPa、断点火开关踩踏板约25次的泄压手法，以及检修前必须泄压的五类液压部件清单。\",\"pdf_page_index\":101,\"printed_page_label\":\"91\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c04f\",\"source_book_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:101 + page image p0101_150dpi",
+      "observationSummary": "泄压一节：整体式ABS蓄压器压力上限区间14000～18000kPa、断点火开关踩踏板约25次的泄压手法，以及检修前必须泄压的五类液压部件清单。",
+      "pdfPageIndex": 101,
+      "printedPageLabel": "91",
+      "sectionId": "c04f",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p101:e2",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p101:e2\",\"locator\":\"MD page:101 + page image p0101_150dpi\",\"observation_summary\":\"奔驰ABS电磁阀线圈电阻检测前三步：断点火、拆ECU插接器（图3-6）、R×1档按图3-13测量，正常值0.7～1.7Ω，并给出断路/短路判读与拔插接器复测区分故障部位的做法（句子跨页至下一页）。\",\"pdf_page_index\":101,\"printed_page_label\":\"91\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c04f\",\"source_book_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:101 + page image p0101_150dpi",
+      "observationSummary": "奔驰ABS电磁阀线圈电阻检测前三步：断点火、拆ECU插接器（图3-6）、R×1档按图3-13测量，正常值0.7～1.7Ω，并给出断路/短路判读与拔插接器复测区分故障部位的做法（句子跨页至下一页）。",
+      "pdfPageIndex": 101,
+      "printedPageLabel": "91",
+      "sectionId": "c04f",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p102:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p102:e1\",\"locator\":\"MD page:102 + page image p0102_150dpi\",\"observation_summary\":\"跨页句收尾（复测正常即更换导线或插接器）、电磁阀工作电压测量（ON档、DC档测2/18/35端子对地12V、零电压查两个继电器），以及电磁阀只能整体更换的约束与拆卸顺序(1)(2)。\",\"pdf_page_index\":102,\"printed_page_label\":\"92\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c04f\",\"source_book_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:102 + page image p0102_150dpi",
+      "observationSummary": "跨页句收尾（复测正常即更换导线或插接器）、电磁阀工作电压测量（ON档、DC档测2/18/35端子对地12V、零电压查两个继电器），以及电磁阀只能整体更换的约束与拆卸顺序(1)(2)。",
+      "pdfPageIndex": 102,
+      "printedPageLabel": "92",
+      "sectionId": "c04f",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p102:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c04f-102-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+      "canonicalJson": "{\"asset_id\":\"c04f-102-1\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p102:e2\",\"locator\":\"MD page:102 图3-13 + page image p0102_150dpi + crop _tmp/c04f/p0102_fig13_zoom.png\",\"observation_summary\":\"图3-13经裁块放大核对：35端子插接器两排布置，欧姆表测点为左前电磁阀端子2、后轮电磁阀端子18、右前电磁阀端子35、电源监视端子31与33之间。\",\"pdf_page_index\":102,\"printed_page_label\":\"92\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c04f\",\"source_book_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:102 图3-13 + page image p0102_150dpi + crop _tmp/c04f/p0102_fig13_zoom.png",
+      "observationSummary": "图3-13经裁块放大核对：35端子插接器两排布置，欧姆表测点为左前电磁阀端子2、后轮电磁阀端子18、右前电磁阀端子35、电源监视端子31与33之间。",
+      "pdfPageIndex": 102,
+      "printedPageLabel": "92",
+      "sectionId": "c04f",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p103:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p103:e1\",\"locator\":\"MD page:103 + page image p0103_150dpi\",\"observation_summary\":\"电磁阀安装第(3)步：同规格新阀、O形环以清洁制动液润滑后与阀一同装入压力调节器并靠突缘定位。\",\"pdf_page_index\":103,\"printed_page_label\":\"93\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c04f\",\"source_book_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:103 + page image p0103_150dpi",
+      "observationSummary": "电磁阀安装第(3)步：同规格新阀、O形环以清洁制动液润滑后与阀一同装入压力调节器并靠突缘定位。",
+      "pdfPageIndex": 103,
+      "printedPageLabel": "93",
+      "sectionId": "c04f",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p103:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c04f-103-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+      "canonicalJson": "{\"asset_id\":\"c04f-103-1\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p103:e2\",\"locator\":\"MD page:103 图3-14 + page image p0103_150dpi\",\"observation_summary\":\"图3-14电压测量点标注：端子排布同图3-13，电压表接端子2、18、35，电源监视在端子31与33之间；已与p102裁块版式互证。\",\"pdf_page_index\":103,\"printed_page_label\":\"93\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c04f\",\"source_book_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:103 图3-14 + page image p0103_150dpi",
+      "observationSummary": "图3-14电压测量点标注：端子排布同图3-13，电压表接端子2、18、35，电源监视在端子31与33之间；已与p102裁块版式互证。",
+      "pdfPageIndex": 103,
+      "printedPageLabel": "93",
+      "sectionId": "c04f",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p103:e3",
+      "@type": "auto:Evidence",
+      "assetId": "c04f-103-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+      "canonicalJson": "{\"asset_id\":\"c04f-103-2\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p103:e3\",\"locator\":\"MD page:103 图3-15 + page image p0103_150dpi\",\"observation_summary\":\"图3-15总成图标注电磁阀、螺钉、O形环、电磁阀线束接头并注明FRONT朝向。\",\"pdf_page_index\":103,\"printed_page_label\":\"93\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c04f\",\"source_book_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:103 图3-15 + page image p0103_150dpi",
+      "observationSummary": "图3-15总成图标注电磁阀、螺钉、O形环、电磁阀线束接头并注明FRONT朝向。",
+      "pdfPageIndex": 103,
+      "printedPageLabel": "93",
+      "sectionId": "c04f",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
       "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p38:e1",
       "@type": "auto:Evidence",
       "assetId": null,
@@ -23339,6 +25047,96 @@
       "sourceKind": "BOOK_BODY_DIRECT"
     },
     {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c04f-98-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+      "canonicalJson": "{\"asset_id\":\"c04f-98-1\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e1\",\"locator\":\"MD page:98 + page image p0098_150dpi\",\"observation_summary\":\"该页正文给出传感头电磁线圈电阻的检测手段（万用表R×10档）、正常阻值区间、断路与短路的判读规则，以及用示波器测轮速信号电压的操作要领。\",\"pdf_page_index\":98,\"printed_page_label\":\"88\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c04f\",\"source_book_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:98 + page image p0098_150dpi",
+      "observationSummary": "该页正文给出传感头电磁线圈电阻的检测手段（万用表R×10档）、正常阻值区间、断路与短路的判读规则，以及用示波器测轮速信号电压的操作要领。",
+      "pdfPageIndex": 98,
+      "printedPageLabel": "88",
+      "sectionId": "c04f",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c04f-98-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+      "canonicalJson": "{\"asset_id\":\"c04f-98-1\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e2\",\"locator\":\"MD page:98 表3-6 + page image p0098_150dpi\",\"observation_summary\":\"表3-6按轮毂一体型、驱动轴一体型、差速器内藏型三行分别给出波许ABS轮速传感器的电阻千欧范围，行序与数值已经页图核对。\",\"pdf_page_index\":98,\"printed_page_label\":\"88\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c04f\",\"source_book_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96\",\"source_kind\":\"BOOK_TABLE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:98 表3-6 + page image p0098_150dpi",
+      "observationSummary": "表3-6按轮毂一体型、驱动轴一体型、差速器内藏型三行分别给出波许ABS轮速传感器的电阻千欧范围，行序与数值已经页图核对。",
+      "pdfPageIndex": 98,
+      "printedPageLabel": "88",
+      "sectionId": "c04f",
+      "sourceKind": "BOOK_TABLE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e3",
+      "@type": "auto:Evidence",
+      "assetId": "c04f-98-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+      "canonicalJson": "{\"asset_id\":\"c04f-98-2\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p98:e3\",\"locator\":\"MD page:98 图3-10 + page image p0098_150dpi\",\"observation_summary\":\"图3-10为异常波形第一例，正弦波上以缺齿、异物两处标注对应齿圈缺齿与齿间有异物的情形。\",\"pdf_page_index\":98,\"printed_page_label\":\"88\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c04f\",\"source_book_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:98 图3-10 + page image p0098_150dpi",
+      "observationSummary": "图3-10为异常波形第一例，正弦波上以缺齿、异物两处标注对应齿圈缺齿与齿间有异物的情形。",
+      "pdfPageIndex": 98,
+      "printedPageLabel": "88",
+      "sectionId": "c04f",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p99:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c04f-99-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+      "canonicalJson": "{\"asset_id\":\"c04f-99-1\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p99:e1\",\"locator\":\"MD page:99 图3-11 + page image p0099_150dpi\",\"observation_summary\":\"图3-11为异常波形第二例，波形中部标注偏斜，对应齿圈安装不正的工况。\",\"pdf_page_index\":99,\"printed_page_label\":\"89\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c04f\",\"source_book_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:99 图3-11 + page image p0099_150dpi",
+      "observationSummary": "图3-11为异常波形第二例，波形中部标注偏斜，对应齿圈安装不正的工况。",
+      "pdfPageIndex": 99,
+      "printedPageLabel": "89",
+      "sectionId": "c04f",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p99:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c04f-99-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+      "canonicalJson": "{\"asset_id\":\"c04f-99-1\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p99:e2\",\"locator\":\"MD page:99 + page image p0099_150dpi\",\"observation_summary\":\"该页正文给出无示波器时改用高阻抗数字万用表交流档的替代测量、信号异常时更换修理传感头与齿圈的处置，以及坦孚前轮传感器拆装步骤(1)(2)。\",\"pdf_page_index\":99,\"printed_page_label\":\"89\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c04f\",\"source_book_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:99 + page image p0099_150dpi",
+      "observationSummary": "该页正文给出无示波器时改用高阻抗数字万用表交流档的替代测量、信号异常时更换修理传感头与齿圈的处置，以及坦孚前轮传感器拆装步骤(1)(2)。",
+      "pdfPageIndex": 99,
+      "printedPageLabel": "89",
+      "sectionId": "c04f",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p99:e3",
+      "@type": "auto:Evidence",
+      "assetId": "c04f-99-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96",
+      "canonicalJson": "{\"asset_id\":\"c04f-99-2\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ev:p99:e3\",\"locator\":\"MD page:99 图3-12 + page image p0099_150dpi\",\"observation_summary\":\"图3-12为前轮速度传感器调整部件图，标注传感器固定螺钉、调整纸垫、5mm固定螺钉、传感器支架与钢套共五项。\",\"pdf_page_index\":99,\"printed_page_label\":\"89\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c04f\",\"source_book_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:99 图3-12 + page image p0099_150dpi",
+      "observationSummary": "图3-12为前轮速度传感器调整部件图，标注传感器固定螺钉、调整纸垫、5mm固定螺钉、传感器支架与钢套共五项。",
+      "pdfPageIndex": 99,
+      "printedPageLabel": "89",
+      "sectionId": "c04f",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
       "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0001",
       "@type": "auto:Relation",
       "canonicalJson": "{\"claim_id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c02s1s2a:0001\",\"from_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k10\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0001\",\"predicate\":\"has_part\",\"to_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k01\"}",
@@ -25457,6 +27255,146 @@
       "predicate": "uses_tool",
       "status": null,
       "to": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1024"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0213",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0001\",\"from_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1101\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0213\",\"predicate\":\"has_part\",\"to_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1102\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0001",
+      "from": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1101",
+      "predicate": "has_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1102"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0214",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0009\",\"from_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1108\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0214\",\"predicate\":\"uses_tool\",\"to_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1109\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0009",
+      "from": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1108",
+      "predicate": "uses_tool",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1109"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0215",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0014\",\"from_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1108\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0215\",\"predicate\":\"alternative_tool\",\"to_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1110\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0014",
+      "from": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1108",
+      "predicate": "alternative_tool",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1110"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0216",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0025\",\"from_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1113\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0216\",\"predicate\":\"verifies_indicator\",\"to_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1117\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0025",
+      "from": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1113",
+      "predicate": "verifies_indicator",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1117"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0217",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0027\",\"from_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1119\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0217\",\"predicate\":\"controlled_by\",\"to_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1120\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0027",
+      "from": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1119",
+      "predicate": "controlled_by",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1120"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0218",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0030\",\"from_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1124\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0218\",\"predicate\":\"has_component\",\"to_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1125\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0030",
+      "from": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1124",
+      "predicate": "has_component",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1125"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0219",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0034\",\"from_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1134\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0219\",\"predicate\":\"exemplified_by\",\"to_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1122\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0034",
+      "from": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1134",
+      "predicate": "exemplified_by",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1122"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0220",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0036\",\"from_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1134\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0220\",\"predicate\":\"disconnects_connector\",\"to_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1135\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0036",
+      "from": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1134",
+      "predicate": "disconnects_connector",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1135"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0221",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0037\",\"from_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1134\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0221\",\"predicate\":\"measures\",\"to_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1121\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0037",
+      "from": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1134",
+      "predicate": "measures",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1121"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0222",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0039\",\"from_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1134\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0222\",\"predicate\":\"disconnects_connector\",\"to_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1136\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0039",
+      "from": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1134",
+      "predicate": "disconnects_connector",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1136"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0223",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0042\",\"from_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1134\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0223\",\"predicate\":\"zero_voltage_check_component\",\"to_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1137\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0042",
+      "from": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1134",
+      "predicate": "zero_voltage_check_component",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1137"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0224",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0043\",\"from_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1134\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0224\",\"predicate\":\"zero_voltage_check_component\",\"to_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1138\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0043",
+      "from": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1134",
+      "predicate": "zero_voltage_check_component",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1138"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0225",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0046\",\"from_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1120\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0225\",\"predicate\":\"removes_part\",\"to_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1139\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0046",
+      "from": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1120",
+      "predicate": "removes_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1139"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0226",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0047\",\"from_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1120\",\"id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:edg:0226\",\"predicate\":\"installs_part\",\"to_id\":\"book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1139\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:c04f:0047",
+      "from": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1120",
+      "predicate": "installs_part",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:16c55BhyeXgeO0vl-E4D6gJDEpP43VA96:ent:k1139"
     }
   ]
 }

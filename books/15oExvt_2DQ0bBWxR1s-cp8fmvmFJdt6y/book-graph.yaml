@@ -1,7 +1,7 @@
 book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
 schema_version: 1.0.0
 ontology_version: automotive-books-kg-ontology-1.0
-graph_revision: 28
+graph_revision: 32
 source:
   drive_file_id: 15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
   title: 汽车简单维修百问百答（第2版）
@@ -2992,6 +2992,78 @@ entities:
   label: 第四篇问 25：捷达 GIF 怠速时发动机转速偏高
   kind: Question
   applicability: 2006 款捷达 GIF
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2901
+  label: 第四篇问 25：捷达 GIF 怠速偏高（续）
+  kind: Question
+  applicability: 2006 款捷达 GIF
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2902
+  label: 第四篇问 26：长安之星大修后无法起动
+  kind: Question
+  applicability: 长安之星
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2903
+  label: 第四篇问 27：奇瑞 QQ6 修复后危险警告灯不能工作
+  kind: Question
+  applicability: 奇瑞 QQ6
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3001
+  label: 第四篇问 27：奇瑞 QQ6 危险警告灯（续）
+  kind: Question
+  applicability: 奇瑞 QQ6
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3002
+  label: 第四篇问 28：新款捷达高位制动灯故障
+  kind: Question
+  applicability: 2012 款捷达 FV7160FG
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3003
+  label: 第四篇问 29：长安新款奥拓发动机怠速抖动
+  kind: Question
+  applicability: 长安铃木新奥拓
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3004
+  label: 第四篇问 30：长安铃木轿车排气管冒黑烟
+  kind: Question
+  applicability: 长安铃木羚羊
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3101
+  label: 第四篇问 30：长安铃木排气管冒黑烟（续）
+  kind: Question
+  applicability: 长安铃木羚羊
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3102
+  label: 第四篇问 31：金杯乘用车发动机无法起动
+  kind: Question
+  applicability: 金杯乘用车（多点燃油喷射）
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3103
+  label: 第四篇问 32：奇瑞 QQ1.1L 远光长亮、喇叭长响
+  kind: Question
+  applicability: 奇瑞 QQ1.1L
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3104
+  label: 第四篇问 33：捷达轿车充电指示灯长亮
+  kind: Question
+  applicability: 捷达
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3105
+  label: 第四篇问 34：斯太尔柴油汽车充电指示灯不亮
+  kind: Question
+  applicability: 斯太尔柴油汽车
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3106
+  label: 第四篇问 35：桑塔纳 2000 轿车转向信号故障
+  kind: Question
+  applicability: 桑塔纳 2000
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3201
+  label: 第四篇问 35：桑塔纳 2000 转向信号故障（续）
+  kind: Question
+  applicability: 桑塔纳 2000
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3202
+  label: 第四篇问 36：空调冷气不足的故障
+  kind: Question
+  applicability: ''
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3203
+  label: 第四篇问 37：长安之星面包车起动无力
+  kind: Question
+  applicability: 长安之星面包车
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3204
+  label: 第四篇问 38：东风 EQ1118G 制动系统气压不足抱死
+  kind: Question
+  applicability: 东风 EQ1118G
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3205
+  label: 第四篇问 39：奇瑞轿车起动困难
+  kind: Question
+  applicability: 奇瑞轿车
 claims:
 - id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c01q0509:0001
   subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k01
@@ -24148,6 +24220,1125 @@ claims:
   - '适用对象: 2006 款捷达 GIF'
   counterexamples: ''
   unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q25up:0001
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2901
+  predicate: has_step
+  object_id: null
+  value: 15 号线 127V（疑 12.7V）；30 号正电 12.9V
+  statement: 再向前追：查到点火开关处——测点火开关处 15 号线电压为 127V（原文如此，疑为 12.7V 小数点漏印）、点火开关处 30 号正电电压为 12.9V，电压仍偏低。继续向前：点火开关的 30 线由继电器支架的 18 号接点直接供电（图 4-39）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p182:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006 款捷达 GIF'
+  counterexamples: ''
+  unknowns: 原文「15 号线电压为127V」疑小数点漏印（应为 12.7V 级），数字按原样照录
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q25up:0002
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2901
+  predicate: root_cause
+  object_id: null
+  value: 18 号接点过热；铆接不实
+  statement: 检查 18 号接点，发现该处温度特别高——温度高就意味着线路有虚接，但接点螺栓并不松动。把继电器支架拆下来检查 18 号螺栓接线柱的后部，发现铆接处不实（图 4-40），接线柱是松动的、用手就能晃动——问题的根源正在这里。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p183:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006 款捷达 GIF'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q25up:0003
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2901
+  predicate: has_fix
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2901
+  value: null
+  statement: 排除：更换继电器支架，试车发动机转速不再偏高。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p183:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006 款捷达 GIF'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q25up:0004
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2901
+  predicate: shown_in_figure
+  object_id: null
+  value: 图 4-38 发动机控制单元供电电路图；图 4-39 18 号接点；图 4-40 螺栓接线柱铆接不实（图面均未目检）。
+  statement: 图 4-38 发动机控制单元供电电路图；图 4-39 18 号接点；图 4-40 螺栓接线柱铆接不实（图面均未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p182:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2006 款捷达 GIF'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q25up:0005
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2902
+  predicate: has_symptom
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2902
+  value: null
+  statement: 现象：一辆长安之星因发动机磨损严重、排气管冒蓝烟进厂大修；发动机装配完试车时无法起动着机。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p183:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安之星'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q25up:0006
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2902
+  predicate: has_step
+  object_id: null
+  value: 初查：维修人员先疑装配问题（该车开进厂、本次只修发动机机械部分，油路电路均为原车）；仔细检查机械部分无问题；再查点火与供油——火花塞不跳火、喷油器不喷油，确定是电子控制系统电路问题，但仔细检查也未发现异常；更换点火模块、曲轴位置传感器和发动机 ECU 故障依旧；起动机运转有力、转速正常但无任何着机迹象；初查发动机线束、ECU 电源线/搭铁线/熔丝及各元件连接均无异常；外接火花塞试火无高压火，LED
+    灯查喷油器控制信号不闪烁——ECU 没有控制喷油。
+  statement: 初查：维修人员先疑装配问题（该车开进厂、本次只修发动机机械部分，油路电路均为原车）；仔细检查机械部分无问题；再查点火与供油——火花塞不跳火、喷油器不喷油，确定是电子控制系统电路问题，但仔细检查也未发现异常；更换点火模块、曲轴位置传感器和发动机 ECU 故障依旧；起动机运转有力、转速正常但无任何着机迹象；初查发动机线束、ECU 电源线/搭铁线/熔丝及各元件连接均无异常；外接火花塞试火无高压火，LED
+    灯查喷油器控制信号不闪烁——ECU 没有控制喷油。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p183:e2
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p184:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安之星'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q25up:0007
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2902
+  predicate: has_step
+  object_id: null
+  value: 信号模拟→高压火与喷油恢复
+  statement: 信号模拟验证：按原理 ECU 收到曲轴位置传感器信号后应控制点火和喷油，但感觉电控系统根本没工作。查曲轴位置传感器——是新换的、与线束连接正常。用专用仪（可查电控系统信号、也可模拟传感器信号的便携仪器）选「曲轴位置传感器信号模拟」功能，拆下传感器线束侧插接器、把模拟信号发给 ECU——高压火和喷油器信号都出现了：显然是曲轴位置传感器没有把信号送给 ECU。再用「脉冲信号检测」功能单查该传感器性能——传感器是好的、能感应曲轴位置信号，看来还是装配问题。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p184:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安之星'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q25up:0008
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2902
+  predicate: root_cause
+  object_id: null
+  value: 自制厚纸垫→传感间隙增大
+  statement: 根源：仔细检查曲轴位置传感器的安装情况终于发现问题——该车曲轴位置传感器安装在油底壳上、穿过油底壳边的孔伸到曲轴前端以感应信号齿轮位置（图 4-41）；装配时修理为防油底壳漏油自制了一个较厚的纸垫，装上传感器后其前端到信号齿轮的距离增大许多，曲轴旋转时传感器感应不到曲轴位置，ECU 一直不能正常工作，发动机无法起动。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p184:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安之星'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q25up:0009
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2902
+  predicate: has_fix
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2902
+  value: null
+  statement: 排除：更换油底壳垫后试车，故障排除。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p185:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安之星'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q25up:0010
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2902
+  predicate: shown_in_figure
+  object_id: null
+  value: 图 4-41 曲轴位置传感器安装位置（图面未目检）。
+  statement: 图 4-41 曲轴位置传感器安装位置（图面未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p185:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安之星'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q25up:0011
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2903
+  predicate: has_symptom
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2903
+  value: SQR473；QR513
+  statement: 现象：一辆奇瑞 QQ6（搭载联合电子控制系统的 SQR473 发动机、匹配 QR513 手动变速器），此前发生过一次事故，修复后危险警告灯一直不能工作。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p185:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 奇瑞 QQ6'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q25up:0012
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2903
+  predicate: has_step
+  object_id: null
+  value: F7（15A1 熔丝）完好
+  statement: 初判与排查：试车发现左右转向灯均正常、只有危险警告灯不工作。初步分析可能原因：危险警告开关 30 号电源线 F7（15A1 熔丝）烧毁、危险警告灯开关损坏、BCM 内部故障；因左右转向灯正常，暂不考虑其他线路。查危险警告开关熔丝完好、万用表测量完全正常；试换危险警告开关故障依旧；再试换 BCM 仍不见好转。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p185:e2
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p186:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 奇瑞 QQ6'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q25up:0013
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2903
+  predicate: has_finding
+  object_id: null
+  value: 开一次闪一次
+  statement: 细察现象：每次打开危险警告开关时危险警告灯只闪一次便再无反应，关闭开关再次打开又闪一次——据此确定 BCM、开关和熔丝均正常。与用户再沟通无线索，于是查询上次事故维修档案：该车曾更换过两个前照灯（图 4-42）。断开两个前照灯线束插接器再开危险警告灯——居然恢复正常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p186:e1
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p186:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 奇瑞 QQ6'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q25up:0014
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2903
+  predicate: root_cause
+  object_id: null
+  value: 灯泡式总成误装→BCM 过载保护切断
+  statement: 对照发现：更换的两个前照灯总成内转向灯由四个灯泡组成（图 4-43），而原车转向灯是一组 LED 灯（图 4-44）——换错了前照灯。机理：该车 BCM 具有智能过载保护功能，检测到用电器负载电流超过额定范围后便切断该用电器电源，防止负载过大烧毁线路（及后续部件）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p186:e2
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p187:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 奇瑞 QQ6'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q25up:0015
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2903
+  predicate: has_note
+  object_id: null
+  value: 注意事项：该车前照灯总成从外观无法看出装的是 LED 式还是灯泡式转向灯——更换时最好打开前照灯后盖确认转向灯形式，避免换错。
+  statement: 注意事项：该车前照灯总成从外观无法看出装的是 LED 式还是灯泡式转向灯——更换时最好打开前照灯后盖确认转向灯形式，避免换错。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p187:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 奇瑞 QQ6'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q25up:0016
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2903
+  predicate: shown_in_figure
+  object_id: null
+  value: 图 4-42 QQ6 两种形式的前照灯总成；图 4-43 灯泡形式转向灯；图 4-44 LED 形式转向灯（图面均未目检）。
+  statement: 图 4-42 QQ6 两种形式的前照灯总成；图 4-43 灯泡形式转向灯；图 4-44 LED 形式转向灯（图面均未目检）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p186:e2
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p187:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 奇瑞 QQ6'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0001
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3001
+  predicate: has_finding
+  object_id: null
+  value: LED 约 2A；灯泡式约 8A
+  statement: 为验证判断，实测危险警告灯工作电流：装 LED 式转向灯前照灯时约 2A；装灯泡式转向灯前照灯时约 8A——所以换上灯泡式前照灯后，每开一次危险警告开关，灯只闪一次就被 BCM 切断电源。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p188:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 奇瑞 QQ6'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0002
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3001
+  predicate: has_fix
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3001
+  value: null
+  statement: 排除：更换与该车匹配的两个前照灯总成后，故障彻底排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p188:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 奇瑞 QQ6'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0003
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3002
+  predicate: has_symptom
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3002
+  value: 约 2 万km
+  statement: 现象：2012 款捷达（型号 FV7160FG，行驶约 2 万km）高位制动灯工作不正常——打开小灯时，高位制动灯也跟着亮。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p188:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2012 款捷达 FV7160FG'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0004
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3002
+  predicate: has_step
+  object_id: null
+  value: 确认现象：灯光开关在示宽灯位时左右尾灯和高位制动灯同亮；只踩制动踏板时制动灯与高位制动灯正常点亮；其他灯光控制正常。初步结论：高位制动灯同时受尾灯开关和制动开关控制。该车用车载网络系统——J519（车载电源控制单元）收到灯光开关信号后控制各灯。电路（图 4-45）：高位制动灯为 J519→S44 熔丝→F 制动开关→M25 高位制动灯→58→G6 搭铁；尾灯为 J519→S7、S8→M4/M2→T5m/3、T5n/3→T5m/4、T5n/4→58→G6；制动灯为
+    J519→S44→F→M20/M21→T5m/2、T5n/2→T5m/4、T5n/4→58→G6。
+  statement: 确认现象：灯光开关在示宽灯位时左右尾灯和高位制动灯同亮；只踩制动踏板时制动灯与高位制动灯正常点亮；其他灯光控制正常。初步结论：高位制动灯同时受尾灯开关和制动开关控制。该车用车载网络系统——J519（车载电源控制单元）收到灯光开关信号后控制各灯。电路（图 4-45）：高位制动灯为 J519→S44 熔丝→F 制动开关→M25 高位制动灯→58→G6 搭铁；尾灯为 J519→S7、S8→M4/M2→T5m/3、T5n/3→T5m/4、T5n/4→58→G6；制动灯为
+    J519→S44→F→M20/M21→T5m/2、T5n/2→T5m/4、T5n/4→58→G6。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p188:e1
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p189:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2012 款捷达 FV7160FG'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0005
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3002
+  predicate: has_step
+  object_id: null
+  value: 假设 1（排除）：制动开关内部短路、由 J519 直接供电常亮——实车高位制动灯与制动灯并未常亮、受尾灯开关控制，不符合，排除。假设 2：T5m/4、T5n/4 任一断开时，尾灯 M4/M2 会与制动灯 M20/M21 串并联后再与高位制动灯 M25 串联而点亮；倒车灯开关 F47 闭合时倒车灯 M16/M17 与制动灯串并联后也能点亮 M25——即高位制动灯同时受尾灯与倒车灯开关控制。实车查车尾右侧有碰撞痕迹：测右尾灯
+    4 号端子电压为蓄电池电压、正常；左侧同样正常；倒车灯工作正常、高位制动灯也不受倒车灯开关控制——两条假设都不成立。
+  statement: 假设 1（排除）：制动开关内部短路、由 J519 直接供电常亮——实车高位制动灯与制动灯并未常亮、受尾灯开关控制，不符合，排除。假设 2：T5m/4、T5n/4 任一断开时，尾灯 M4/M2 会与制动灯 M20/M21 串并联后再与高位制动灯 M25 串联而点亮；倒车灯开关 F47 闭合时倒车灯 M16/M17 与制动灯串并联后也能点亮 M25——即高位制动灯同时受尾灯与倒车灯开关控制。实车查车尾右侧有碰撞痕迹：测右尾灯
+    4 号端子电压为蓄电池电压、正常；左侧同样正常；倒车灯工作正常、高位制动灯也不受倒车灯开关控制——两条假设都不成立。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p189:e1
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p190:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2012 款捷达 FV7160FG'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0006
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3002
+  predicate: root_cause
+  object_id: null
+  value: 单灯丝误装使 M21-T5n/2 与 M2-T5n/3 串接
+  statement: 线索与根源：该车右侧尾部曾追尾、在小修理部更换过右侧组合灯光（副厂件性能不佳之疑），换尾灯灯泡后故障依旧。用比较法发现左右尾灯灯泡不一样——左侧为原厂双灯丝灯泡，右侧是单灯丝灯泡；而该车应为双灯丝。换成单灯丝后相当于把右后制动灯 M21 的 T5n/2 端子与右尾灯 M2 的 T5n/3 端子串接为一点、右尾灯与右制动灯共用一个灯丝——灯光开关在尾灯位时，左侧尾灯 M4 正常，右侧尾灯
+    M2（即 M21）、左后制动灯 M20 与高位制动灯 M25 并联同亮，高位制动灯变成双开关控制（既受尾灯开关也受制动开关控制）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p190:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2012 款捷达 FV7160FG'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0007
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3002
+  predicate: has_fix
+  object_id: null
+  value: 换双灯丝灯泡
+  statement: 排除：右侧尾灯换回双灯丝灯泡后实车检查——踩制动踏板高位制动灯点亮；灯光开关在尾灯位时高位制动灯不亮。故障消除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p191:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2012 款捷达 FV7160FG'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0008
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3002
+  predicate: shown_in_figure
+  object_id: null
+  value: 图 4-45 捷达高位制动灯控制电路图（图面未目检）。
+  statement: 图 4-45 捷达高位制动灯控制电路图（图面未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p189:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 2012 款捷达 FV7160FG'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0009
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3003
+  predicate: has_symptom
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3003
+  value: 约 2 万km
+  statement: 现象：2012 年出厂长安铃木新奥拓（行驶约 2 万km），正常行驶后发动机怠速有时抖动、油耗高。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p191:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安铃木新奥拓'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0010
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3003
+  predicate: has_step
+  object_id: null
+  value: 静态检查：SDT 读码无码储存；起动试验运转正常；路试约 2km 后停车挂空档时发动机偶尔抖动一下、怠速一段时间后又恢复。回厂怠速下 SDT 读数据流基本正常、高速运转也在正常范围。分析怠速不稳受进排气、燃油系统及相关线路影响大——范围应为真空泄漏、废气泄漏、燃油压力不稳、ECM、ECT 传感器、冷却系统。查进排气无泄漏；燃油压力正常；线路及连接器无异常。
+  statement: 静态检查：SDT 读码无码储存；起动试验运转正常；路试约 2km 后停车挂空档时发动机偶尔抖动一下、怠速一段时间后又恢复。回厂怠速下 SDT 读数据流基本正常、高速运转也在正常范围。分析怠速不稳受进排气、燃油系统及相关线路影响大——范围应为真空泄漏、废气泄漏、燃油压力不稳、ECM、ECT 传感器、冷却系统。查进排气无泄漏；燃油压力正常；线路及连接器无异常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p191:e2
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p192:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安铃木新奥拓'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0011
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3003
+  predicate: has_step
+  object_id: null
+  value: 水温最低 46℃；所需怠速升到 1200r/min 以上；79℃ 起每降 1℃ 升 7～8r/min
+  statement: 路试数据流：连接 SDT 路试，行驶一段时间后数据流变化——冷却液温度不断下降、「所需怠速」逐渐升高、其他数据随之大幅变化。换冷却液温度传感器后试车数据流无明显变化、故障未排除。细察：所需怠速 878r/min 本身正常，但车速越快水温越低（最低降到 46℃）、所需怠速升到 1200r/min 以上；水温控制在不低于 80℃ 时数据流正常；从 79℃ 起每下降 1℃，所需怠速升高
+    7～8r/min。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p192:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安铃木新奥拓'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0012
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3003
+  predicate: root_cause
+  object_id: null
+  value: 节温器损坏不能完全关闭
+  statement: 分析：节温器关闭不严，冷却液常处大循环，发动机不能在正常工作温度范围工作；行驶中车速快、风的冷却作用使冷却系统温度持续降低、发动机低温工作，导致上述故障。拆检节温器证实已损坏（图 4-46）、不能完全关闭；正常节温器应如图 4-47 所示。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p192:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安铃木新奥拓'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0013
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3003
+  predicate: has_fix
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3003
+  value: null
+  statement: 排除：更换节温器、排除冷却系统内空气，连接 SDT 试车读数据流——所有数据恢复正常，故障彻底排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p193:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安铃木新奥拓'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0014
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3003
+  predicate: shown_in_figure
+  object_id: null
+  value: 图 4-46 故障车上的节温器；图 4-47 正常的节温器（图面均未目检）。
+  statement: 图 4-46 故障车上的节温器；图 4-47 正常的节温器（图面均未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p192:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安铃木新奥拓'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0015
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3004
+  predicate: has_symptom
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3004
+  value: null
+  statement: 现象：一辆长安铃木羚羊，发动机工作时排气管冒黑色浓烟。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p193:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安铃木羚羊'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0016
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3004
+  predicate: has_step
+  object_id: null
+  value: 第 4 缸喷油器信号线对搭铁短路
+  statement: 检查：确认现象属实；检测仪读码无故障码储存；读数据流发现混合气浓；查火花塞发现第 4 缸火花塞发黑；继续查喷油器——第 4 缸喷油器工作异常，其信号线与搭铁短路：真空助力器外壳与线束干涉导致线束绝缘破损（图 4-48）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p193:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安铃木羚羊'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0017
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3004
+  predicate: root_cause
+  object_id: null
+  value: 机理：4 缸喷油信号线短路使喷油器一直处于喷油状态；三元催化转化器把多余 HC 转化为 CO2 和 H2O，从而产生冒黑烟现象。
+  statement: 机理：4 缸喷油信号线短路使喷油器一直处于喷油状态；三元催化转化器把多余 HC 转化为 CO2 和 H2O，从而产生冒黑烟现象。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p193:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安铃木羚羊'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q31up:0001
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3101
+  predicate: has_fix
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3101
+  value: null
+  statement: 排除：将破损的导线重新包裹好（图 4-48：4 缸喷油器信号线破损）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p194:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安铃木羚羊'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q31up:0002
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3101
+  predicate: shown_in_figure
+  object_id: null
+  value: 图 4-48 4 缸喷油器信号线破损（图面未目检）。
+  statement: 图 4-48 4 缸喷油器信号线破损（图面未目检）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p194:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安铃木羚羊'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q31up:0003
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3102
+  predicate: has_symptom
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3102
+  value: null
+  statement: 现象：金杯乘用车（装多点燃油喷射汽油发动机）起动时起动机工作正常，但发动机就是无法起动着机，发动机故障灯也不亮。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p194:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 金杯乘用车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q31up:0004
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3102
+  predicate: has_step
+  object_id: null
+  value: 油压 150→250kPa；歧管压力 45/55kPa（应 100kPa）；喷油脉宽 4.5ms
+  statement: 检查：起动时拔高压线试火——蓝色强火花；接燃油压力表起动，油压 150kPa 偏低；换燃油泵后油压 250kPa，仍无法起动；拆节气门前进气管喷化油器清洗剂——发动机很快着机。读数据流：起动时进气歧管绝对压力 45kPa、喷油脉宽 4.5ms——脉宽过小当然无法起动；且点火开关接通未起动时歧管绝对压力显示 55kPa（正常应为 100kPa）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p194:e1
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p195:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 金杯乘用车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q31up:0005
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3102
+  predicate: root_cause
+  object_id: null
+  value: 传感器上下两部分分离
+  statement: 查进气歧管绝对压力传感器，发现是一个新件；准备拆下检查时，该传感器的上下两部分竟然完全分开了——故障即由此导致。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p195:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 金杯乘用车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q31up:0006
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3102
+  predicate: has_fix
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3102
+  value: null
+  statement: 排除：更换进气歧管绝对压力传感器。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p195:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 金杯乘用车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q31up:0007
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3103
+  predicate: has_symptom
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3103
+  value: null
+  statement: 现象：奇瑞 QQ1.1L 轿车停放一段时间后，突然前照灯远光长亮、喇叭长响。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p195:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 奇瑞 QQ1.1L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q31up:0008
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3103
+  predicate: has_step
+  object_id: null
+  value: 拔任一继电器两用电器即停
+  statement: 现象观察：只要插上前照灯熔丝，故障立即出现；而触发一下喇叭，喇叭不响、前照灯熄灭。检查两个相关继电器——拔掉其中任意一个，两个用电器都会立即停止。据此初步判定为两个继电器的 85 脚短路。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p195:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 奇瑞 QQ1.1L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q31up:0009
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3103
+  predicate: root_cause
+  object_id: null
+  value: 85-85 经远光继电器 86 脚接地
+  statement: 电路分析（图 4-49）：查线路最终确认：是通往组合开关远光开关与通往喇叭开关的两路线路在插头内部短路。前照灯长亮是因喇叭继电器 85 脚输出的电源使前照灯继电器开关吸合；按喇叭开关时喇叭继电器 85 脚电压变 0，前照灯继电器失去磁场电源断开、前照灯熄灭。喇叭长响是因为远光继电器 86 脚是地线——喇叭继电器 85 脚与远光继电器 85 脚经远光继电器 86 脚形成接地，使喇叭继电器开关闭合而长鸣。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p195:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 奇瑞 QQ1.1L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q31up:0010
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3103
+  predicate: has_fix
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3103
+  value: null
+  statement: 排除：把两条线从插头的两端跨接出来后，故障排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p195:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 奇瑞 QQ1.1L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q31up:0011
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3103
+  predicate: shown_in_figure
+  object_id: null
+  value: 图 4-49 喇叭、前照灯相关电路图（图面未目检）。
+  statement: 图 4-49 喇叭、前照灯相关电路图（图面未目检）。
+  source_kind: BOOK_FIGURE_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p196:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 奇瑞 QQ1.1L'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q31up:0012
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3104
+  predicate: has_symptom
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3104
+  value: null
+  statement: 现象：捷达轿车行驶途中仪表板充电指示灯突然亮起；发动机加速后，充电指示灯也不熄灭。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p196:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 捷达'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q31up:0013
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3104
+  predicate: root_cause
+  object_id: null
+  value: 可能原因四种：①电压调节器损坏（内部短路）；②发电机发电量低于蓄电池电压，充电指示灯经电压调节器构成闭合回路而亮；③充电指示灯线路有接地之处，不经调节器直接构成回路而闪亮；④发电机不发电，指示灯经调节器构成闭合电路而闪亮（电路见图 4-50）。
+  statement: 可能原因四种：①电压调节器损坏（内部短路）；②发电机发电量低于蓄电池电压，充电指示灯经电压调节器构成闭合回路而亮；③充电指示灯线路有接地之处，不经调节器直接构成回路而闪亮；④发电机不发电，指示灯经调节器构成闭合电路而闪亮（电路见图 4-50）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p196:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 捷达'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q31up:0014
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3104
+  predicate: has_step
+  object_id: null
+  value: B+ 12.4V（升速不变）；D+ 励磁侧 12.4V
+  statement: 诊断：起动发动机，万用表测发电机输出端 B+ 接线柱（发电机上粗线柱）对地电压 12.4V——即蓄电池电压；踩加速踏板提高转速后再测 B+ 对地仍为 12.4V——表明发电机不发电。继续查不发电原因：点火开关转到 ON，测与发电机 D+ 接线柱相连的激磁绕组对地电压 12.4V——表明励磁电路没有故障。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p196:e2
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p197:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 捷达'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q31up:0015
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3104
+  predicate: has_fix
+  object_id: null
+  value: 换电压调节器
+  statement: 排除：按修理经验判断为发电机电压调节器内部集成电路短路——更换电压调节器后起动发动机，充电指示灯熄灭；万用表测量发电机发电正常。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p197:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 捷达'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q31up:0016
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3104
+  predicate: shown_in_figure
+  object_id: null
+  value: 图 4-50 捷达轿车充电系统电路图（图注：15 接点火开关、C 发电机、JFT 电压调节器、B 蓄电池、Q 起动机、K2 充电指示灯、RF 转子磁场绕组、T10 单孔插头）（图面未目检）。
+  statement: 图 4-50 捷达轿车充电系统电路图（图注：15 接点火开关、C 发电机、JFT 电压调节器、B 蓄电池、Q 起动机、K2 充电指示灯、RF 转子磁场绕组、T10 单孔插头）（图面未目检）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p197:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 捷达'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q31up:0017
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3105
+  predicate: has_symptom
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3105
+  value: null
+  statement: 现象：接通电源开关后充电指示灯不亮（电路图见图 4-51；图注：G1、G2 蓄电池，G3 交流发电机，H2/3 充电指示灯，B+ 电源线，D+ 励磁电路，S1 钥匙开关，IC 集成电路调节器）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p197:e2
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p198:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 斯太尔柴油汽车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q31up:0018
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3105
+  predicate: root_cause
+  object_id: null
+  value: 可能原因：熔丝熔断或接线松脱、充电指示灯的灯泡坏了；调节器出了毛病；或者转子绕组断路、电刷同滑环接触不良。
+  statement: 可能原因：熔丝熔断或接线松脱、充电指示灯的灯泡坏了；调节器出了毛病；或者转子绕组断路、电刷同滑环接触不良。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p198:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 斯太尔柴油汽车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q31up:0019
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3105
+  predicate: has_step
+  object_id: null
+  value: X56/3 一号端子浅蓝色线；励磁绕组约 10Ω
+  statement: 诊断：钥匙开关闭合后、未起动前充电指示灯应当点亮——不亮说明发电机激磁回路断路。拔开发动机线束插接器 X56/3，用一根搭铁线接 X56/3 插头的一号端子（浅蓝色线）：此时指示灯仍不亮，说明故障在充电指示灯线路一侧——检查 H2/3 本身与熔丝 F10 是否完好；若指示灯亮了，说明故障在发电机励磁回路——应拆检发电机，检查电压调节器与励磁绕组；有刷式发电机检查电刷与集电环接触。发电机励磁绕组的电阻值应在
+    10Ω 左右。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p198:e1
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p199:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 斯太尔柴油汽车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q31up:0020
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3105
+  predicate: has_note
+  object_id: null
+  value: W-壳体 450Ω/反向∞；W-B、D+ 450Ω；B-D+ ∞
+  statement: 注意（端子电阻参考）：W 端子与发电机壳体间正向阻值 450Ω、反向无穷大；W 端与 B、D+ 正向阻值 450Ω；B 与 D+ 端子间电阻为无穷大。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p199:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 斯太尔柴油汽车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q31up:0021
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3105
+  predicate: shown_in_figure
+  object_id: null
+  value: 图 4-51 斯太尔硅整流发电机充电系统简图（图面未目检）。
+  statement: 图 4-51 斯太尔硅整流发电机充电系统简图（图面未目检）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p198:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 斯太尔柴油汽车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q31up:0022
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3106
+  predicate: has_definition
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3106
+  value: null
+  statement: 转向信号灯电路（图 4-52）由转向灯、闪光继电器、转向组合开关等组成；四个转向灯（左前 M5、左后 M6、右前 M7、右后 M8）兼作警报灯用；后转向灯与尾灯、制动灯、倒车灯等组合在一起。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p199:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 桑塔纳 2000'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q31up:0023
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3106
+  predicate: root_cause
+  object_id: null
+  value: （2）左右转向信号灯都不亮的可能原因：转向信号灯熔丝烧断；蓄电池至转向开关之间线路断路或接触不良；转向灯开关故障；转向闪光器失灵或损坏。
+  statement: （2）左右转向信号灯都不亮的可能原因：转向信号灯熔丝烧断；蓄电池至转向开关之间线路断路或接触不良；转向灯开关故障；转向闪光器失灵或损坏。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p199:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 桑塔纳 2000'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q31up:0024
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3106
+  predicate: has_step
+  object_id: null
+  value: 闪光器电源接线柱应 12V
+  statement: 检查排除：沿电源、熔丝、闪光器、转向开关、转向指示灯及转向信号灯的顺序，逐段查有无断路与短路，并查看闪光器和开关有无损坏；再查闪光器电源接线柱上的电压（应 12V）——若不正常，说明蓄电池到闪光器之间的线断了；正常的话，接着检查闪光器、转向灯、转向指示灯及其电路。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p199:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 桑塔纳 2000'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q31up:0025
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3106
+  predicate: has_note
+  object_id: null
+  value: （3）转向灯一边亮一边不亮的可能原因：不亮一侧的转向灯灯丝烧断；闪光继电器损坏；或该侧转向灯至转向开关之间的电路存在断路或短路（后续排除在 pdf 200 起）。
+  statement: （3）转向灯一边亮一边不亮的可能原因：不亮一侧的转向灯灯丝烧断；闪光继电器损坏；或该侧转向灯至转向开关之间的电路存在断路或短路（后续排除在 pdf 200 起）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p199:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 桑塔纳 2000'
+  counterexamples: ''
+  unknowns: （3）的排除方法在 pdf 200 起
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0001
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3201
+  predicate: has_step
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3201
+  value: null
+  statement: 检查排除：拆下闪光器 B、L 两个接线柱上的导线并连接在一起，拨动转向开关——转向灯不亮不闪为闪光器损坏；一边亮一边不亮，则不亮一端的转向灯至转向开关有短路、断路故障或灯泡烧坏；灯仍不亮时把电源直接引到转向灯接柱，灯亮了说明闪光器至转向开关间导线断路、转向开关损坏。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p200:e1
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p200:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 桑塔纳 2000'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0002
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3201
+  predicate: shown_in_figure
+  object_id: null
+  value: 图 4-52 转向信号灯电路图（图面未目检）。
+  statement: 图 4-52 转向信号灯电路图（图面未目检）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p200:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 桑塔纳 2000'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0003
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3202
+  predicate: root_cause
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3202
+  value: null
+  statement: 冷气不足有八种可能：制冷剂太少；系统内部混入了空气、水汽或异物；制冷剂加得过多；冷凝器散热不好；鼓风电动机不转或转速太低；压缩机驱动带挠度过大而丢转；压缩机有故障、电磁离合器打滑；空调系统里冷冻油加得过多。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p200:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0004
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3202
+  predicate: has_step
+  object_id: null
+  value: 高压 1100～1400kPa；低压约 150kPa
+  statement: 排除：发现冷气不足时，用支管压力表（高、低压力表组）检查系统压力——高压应为 1100～1400kPa、低压应为 150kPa 左右；并查看储液干燥器观察玻璃孔处制冷剂的状态进行诊断。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p201:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: '
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0005
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3203
+  predicate: has_symptom
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3203
+  value: 15 万km
+  statement: 现象：长安之星面包车（行驶 15 万km），连日雨天未出车，近几天起动机起动无力，有时起动几次也不能起动。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p201:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安之星面包车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0006
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3203
+  predicate: has_step
+  object_id: null
+  value: 排查：换充足电的蓄电池试验效果不明显；保养起动机后在蓄电池上直接连线做空载试验运转良好；装回发动机上起动症状仍无改善——故障不在蓄电池或起动机，应在起动机主电源线及接线。重新打磨、紧固主电源线连接部位；拆线时感到蓄电池接线一端发烫。
+  statement: 排查：换充足电的蓄电池试验效果不明显；保养起动机后在蓄电池上直接连线做空载试验运转良好；装回发动机上起动症状仍无改善——故障不在蓄电池或起动机，应在起动机主电源线及接线。重新打磨、紧固主电源线连接部位；拆线时感到蓄电池接线一端发烫。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p201:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安之星面包车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0007
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3203
+  predicate: root_cause
+  object_id: null
+  value: 连接部位进水生锈→接触电阻过大
+  statement: 根源：拆掉连接螺钉发现雨天水渗进了电线连接部位、内部生锈，接触面间接触电阻过大，起动时产生过高压降致使起动无力。另发现正极线是从其他地方绕过的（走线过长）。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p201:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安之星面包车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0008
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3203
+  predicate: has_fix
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3203
+  value: null
+  statement: 排除：去掉蓄电池线过长的部分，重新打磨、紧固后，故障排除。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p201:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 长安之星面包车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0009
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3204
+  predicate: has_symptom
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3204
+  value: null
+  statement: 现象：东风 EQ1118G 行驶中制动系统突然因气压不足而抱死。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p201:e3
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p202:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 东风 EQ1118G'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0010
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3204
+  predicate: has_step
+  object_id: null
+  value: 检查：先查空气压缩机出气口——有压缩空气排出；卸下调压阀出气口螺栓——只有少量气体排出，怀疑干燥器过脏；查干燥器发现其下侧排气口确有油污，更换干燥器后试车，调压阀出气情况明显好转；但装复气管接头起动试车，气压表仍不上升、气压依旧打不上来。再次拆下调压阀清洁维护未见明显问题。继续排查发现空气压缩机上盖上的出气口锈蚀、封闭不严。
+  statement: 检查：先查空气压缩机出气口——有压缩空气排出；卸下调压阀出气口螺栓——只有少量气体排出，怀疑干燥器过脏；查干燥器发现其下侧排气口确有油污，更换干燥器后试车，调压阀出气情况明显好转；但装复气管接头起动试车，气压表仍不上升、气压依旧打不上来。再次拆下调压阀清洁维护未见明显问题。继续排查发现空气压缩机上盖上的出气口锈蚀、封闭不严。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p202:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 东风 EQ1118G'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0011
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3204
+  predicate: root_cause
+  object_id: null
+  value: 成因链：干燥器长期没有清洁及更换、失去过滤作用→空气压缩机出气不畅→空压机长期在较大出气阻力下工作→上盖出气口密封铁片锈蚀、密封阀密封不严→压缩空气返回空气压缩机内。
+  statement: 成因链：干燥器长期没有清洁及更换、失去过滤作用→空气压缩机出气不畅→空压机长期在较大出气阻力下工作→上盖出气口密封铁片锈蚀、密封阀密封不严→压缩空气返回空气压缩机内。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p202:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 东风 EQ1118G'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0012
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3204
+  predicate: has_fix
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3204
+  value: null
+  statement: 排除：更换空气压缩机上盖。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p202:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 东风 EQ1118G'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0013
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3205
+  predicate: has_symptom
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3205
+  value: 约 5 万km
+  statement: 现象：奇瑞轿车（累计约 5 万km）发动机起动困难。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p202:e2
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 奇瑞轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0014
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3205
+  predicate: has_step
+  object_id: null
+  value: 各缸压力均不足 600kPa 且不均衡
+  statement: 检查分析：试车复核，起动确实困难。可能的方面有：点火系统故障，点火正时或配气正时不对，蓄电池亏电严重，燃烧室里积炭过多，以及发动机电控系统故障等。检查电控系统，一切正常。起动时感觉很像气缸压力不足——拆下火花塞测气缸压力，各缸均不足 600kPa 且各缸很不均衡，怀疑燃烧室积炭过多。拆下气缸盖检查，果然燃烧室内有很多积炭。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p202:e2
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p203:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 奇瑞轿车'
+  counterexamples: ''
+  unknowns: ''
+- id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0015
+  subject_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3205
+  predicate: has_fix
+  object_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3205
+  value: null
+  statement: 排除：清除燃烧室内的积炭。
+  source_kind: BOOK_BODY_DIRECT
+  evidence_ids:
+  - book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p203:e1
+  qualification_status: EXTRACTED_UNCHECKED
+  applicability: null
+  conditions:
+  - '适用对象: 奇瑞轿车'
+  counterexamples: ''
+  unknowns: ''
 edges:
 - id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0001
   from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k01
@@ -27719,6 +28910,131 @@ edges:
   to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2805
   predicate: has_symptom
   claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q21up:0018
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0716
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2901
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2901
+  predicate: has_fix
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q25up:0003
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0717
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2902
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2902
+  predicate: has_symptom
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q25up:0005
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0718
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2902
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2902
+  predicate: has_fix
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q25up:0009
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0719
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2903
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k2903
+  predicate: has_symptom
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q25up:0011
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0720
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3001
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3001
+  predicate: has_fix
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0002
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0721
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3002
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3002
+  predicate: has_symptom
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0003
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0722
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3003
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3003
+  predicate: has_symptom
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0009
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0723
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3003
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3003
+  predicate: has_fix
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0013
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0724
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3004
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3004
+  predicate: has_symptom
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0015
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0725
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3101
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3101
+  predicate: has_fix
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q31up:0001
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0726
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3102
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3102
+  predicate: has_symptom
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q31up:0003
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0727
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3102
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3102
+  predicate: has_fix
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q31up:0006
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0728
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3103
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3103
+  predicate: has_symptom
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q31up:0007
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0729
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3103
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3103
+  predicate: has_fix
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q31up:0010
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0730
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3104
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3104
+  predicate: has_symptom
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q31up:0012
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0731
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3105
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3105
+  predicate: has_symptom
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q31up:0017
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0732
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3106
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3106
+  predicate: has_definition
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q31up:0022
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0733
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3201
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3201
+  predicate: has_step
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0001
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0734
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3202
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3202
+  predicate: root_cause
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0003
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0735
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3203
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3203
+  predicate: has_symptom
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0005
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0736
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3203
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3203
+  predicate: has_fix
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0008
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0737
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3204
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3204
+  predicate: has_symptom
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0009
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0738
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3204
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3204
+  predicate: has_fix
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0012
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0739
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3205
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3205
+  predicate: has_symptom
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0013
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0740
+  from_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3205
+  to_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3205
+  predicate: has_fix
+  claim_id: claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0015
 evidence:
 - id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p16:e1
   source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
@@ -31440,6 +32756,416 @@ evidence:
   source_kind: BOOK_BODY_DIRECT
   observation_summary: 本页：问 25 检查分析续（跨页）
   reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p182:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 182
+  printed_page_label: '172'
+  section_id: c04q25up
+  asset_id: ''
+  locator: MD page:182 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：点火开关处 15 号线 127V（疑 12.7V 漏印）、30 号正电 12.9V、18 号接点供电（图4-38/4-39 图题）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p182:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 182
+  printed_page_label: '172'
+  section_id: c04q25up
+  asset_id: ''
+  locator: MD page:182 (text layer; page image not opened) 图4-38、4-39（仅按图题登记）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图4-38 发动机控制单元供电电路图；图4-39 18 号接点
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p183:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 183
+  printed_page_label: '173'
+  section_id: c04q25up
+  asset_id: ''
+  locator: MD page:183 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：18 号接点过热、铆接不实（图4-40 图题）、更换继电器支架排除；问 26 现象与初查（跨页）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p183:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 183
+  printed_page_label: '173'
+  section_id: c04q25up
+  asset_id: ''
+  locator: MD page:183 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：问 26 现象与初查起（跨页）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p184:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 184
+  printed_page_label: '174'
+  section_id: c04q25up
+  asset_id: ''
+  locator: MD page:184 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：信号模拟验证、传感器单检正常、油底壳厚纸垫致间隙增大根源
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p185:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 185
+  printed_page_label: '175'
+  section_id: c04q25up
+  asset_id: ''
+  locator: MD page:185 (text layer; page image not opened) 图4-41（仅按图题登记）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图4-41 曲轴位置传感器安装位置；更换油底壳垫排除
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p185:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 185
+  printed_page_label: '175'
+  section_id: c04q25up
+  asset_id: ''
+  locator: MD page:185 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：问 27 现象（SQR473/QR513）与初判排查（跨页）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p186:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 186
+  printed_page_label: '176'
+  section_id: c04q25up
+  asset_id: ''
+  locator: MD page:186 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：熔丝/开关/BCM 逐一排除、开一次闪一次现象、维修档案与断开前照灯验证
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p186:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 186
+  printed_page_label: '176'
+  section_id: c04q25up
+  asset_id: ''
+  locator: MD page:186 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：灯泡式对 LED 式对照（图4-42 图题）与 BCM 过载保护机理起（跨页）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p187:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 187
+  printed_page_label: '177'
+  section_id: c04q25up
+  asset_id: ''
+  locator: MD page:187 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：BCM 过载保护机理、外观无法区分两种转向灯的注意事项；图4-43/4-44 图题
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p187:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 187
+  printed_page_label: '177'
+  section_id: c04q25up
+  asset_id: ''
+  locator: MD page:187 (text layer; page image not opened) 图4-43、4-44（仅按图题登记）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图4-43 灯泡形式转向灯；图4-44 LED 形式转向灯
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p188:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 188
+  printed_page_label: '178'
+  section_id: c04q28up
+  asset_id: ''
+  locator: MD page:188 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：问 27 电流实测（LED 2A/灯泡 8A）与排除；问 28 现象与三回路梳理（跨页）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p189:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 189
+  printed_page_label: '179'
+  section_id: c04q28up
+  asset_id: ''
+  locator: MD page:189 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：制动灯回路收尾、假设 1/2 与实车排查（跨页）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p189:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 189
+  printed_page_label: '179'
+  section_id: c04q28up
+  asset_id: ''
+  locator: MD page:189 (text layer; page image not opened) 图4-45（仅按图题登记）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图4-45 捷达高位制动灯控制电路图
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p190:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 190
+  printed_page_label: '180'
+  section_id: c04q28up
+  asset_id: ''
+  locator: MD page:190 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：假设 2 展开、碰撞史与灯泡比较、单灯丝误装根源分析
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p191:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 191
+  printed_page_label: '181'
+  section_id: c04q28up
+  asset_id: ''
+  locator: MD page:191 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：问 28 排除（换双灯丝灯泡）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p191:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 191
+  printed_page_label: '181'
+  section_id: c04q28up
+  asset_id: ''
+  locator: MD page:191 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：问 29 现象与静态检查（跨页）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p192:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 192
+  printed_page_label: '182'
+  section_id: c04q28up
+  asset_id: ''
+  locator: MD page:192 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：路试数据流（46℃、1200r/min、每降 1℃ 升 7～8r/min）与节温器损坏（图4-46 图题，跨页）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p192:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 192
+  printed_page_label: '182'
+  section_id: c04q28up
+  asset_id: ''
+  locator: MD page:192 (text layer; page image not opened) 图4-46（仅按图题登记）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图4-46 故障车上的节温器
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p193:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 193
+  printed_page_label: '183'
+  section_id: c04q28up
+  asset_id: ''
+  locator: MD page:193 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：图4-47 图题、更换节温器与排空气验证；问 30 现象与检查（第 4 缸信号线短路）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p193:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 193
+  printed_page_label: '183'
+  section_id: c04q28up
+  asset_id: ''
+  locator: MD page:193 (text layer; page image not opened) 图4-47（仅按图题登记）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图4-47 正常的节温器；问 30 真空助力器干涉线束（图4-48 引文）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p194:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 194
+  printed_page_label: '184'
+  section_id: c04q31up
+  asset_id: ''
+  locator: MD page:194 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：图4-48 图题与问 30 排除；问 31 现象与检查（油压/歧管压力/脉宽，跨页）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p195:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 195
+  printed_page_label: '185'
+  section_id: c04q31up
+  asset_id: ''
+  locator: MD page:195 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：55kPa 异常、传感器上下分离根源与更换
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p195:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 195
+  printed_page_label: '185'
+  section_id: c04q31up
+  asset_id: ''
+  locator: MD page:195 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：问 32 现象、继电器观察与 85 脚短路分析（跨页）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p196:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 196
+  printed_page_label: '186'
+  section_id: c04q31up
+  asset_id: ''
+  locator: MD page:196 (text layer; page image not opened) 图4-49（仅按图题登记）
+  source_kind: BOOK_FIGURE_DIRECT
+  observation_summary: 图4-49 喇叭、前照灯相关电路图；问 33 现象与四种原因
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p196:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 196
+  printed_page_label: '186'
+  section_id: c04q31up
+  asset_id: ''
+  locator: MD page:196 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：问 33 现象、原因与诊断 B+/D+ 12.4V（跨页）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p197:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 197
+  printed_page_label: '187'
+  section_id: c04q31up
+  asset_id: ''
+  locator: MD page:197 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：励磁 12.4V、换调节器排除；图4-50 图注；问 34 现象（图4-51 引出，跨页）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p197:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 197
+  printed_page_label: '187'
+  section_id: c04q31up
+  asset_id: ''
+  locator: MD page:197 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：问 34 现象引出（跨页）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p198:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 198
+  printed_page_label: '188'
+  section_id: c04q31up
+  asset_id: ''
+  locator: MD page:198 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：图4-51 图注、可能原因、X56/3 诊断与励磁绕组 10Ω（跨页）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p199:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 199
+  printed_page_label: '189'
+  section_id: c04q31up
+  asset_id: ''
+  locator: MD page:199 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：端子电阻注意事项（450Ω/∞）；问 35 电路组成、不亮原因与检查、一边亮一边不亮原因开头
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p199:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 199
+  printed_page_label: '189'
+  section_id: c04q31up
+  asset_id: ''
+  locator: MD page:199 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：问 35 电路组成与故障分类
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p200:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 200
+  printed_page_label: '190'
+  section_id: c04q35up
+  asset_id: ''
+  locator: MD page:200 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：图4-52 图题；问 35 检查排除（闪光器 B/L 短接法）；问 36 冷气不足八原因
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p200:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 200
+  printed_page_label: '190'
+  section_id: c04q35up
+  asset_id: ''
+  locator: MD page:200 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：问 35 闪光器 B/L 短接法与三种结果判定
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p201:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 201
+  printed_page_label: '191'
+  section_id: c04q35up
+  asset_id: ''
+  locator: MD page:201 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：问 36 排除（压力表标准 1100～1400/150kPa、观察窗）；问 37 现象与排查（跨页）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p201:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 201
+  printed_page_label: '191'
+  section_id: c04q35up
+  asset_id: ''
+  locator: MD page:201 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：问 37 排查、根源（进水生锈）与排除
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p201:e3
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 201
+  printed_page_label: '191'
+  section_id: c04q35up
+  asset_id: ''
+  locator: MD page:201 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：问 38 现象起句（跨页）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p202:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 202
+  printed_page_label: '192'
+  section_id: c04q35up
+  asset_id: ''
+  locator: MD page:202 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：问 38 检查（干燥器/空压机上盖出气口）、成因链与排除；问 39 现象与检查（跨页）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p202:e2
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 202
+  printed_page_label: '192'
+  section_id: c04q35up
+  asset_id: ''
+  locator: MD page:202 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：问 39 现象与检查分析（跨页）
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p203:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 203
+  printed_page_label: '193'
+  section_id: c04q35up
+  asset_id: ''
+  locator: MD page:203 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 本页：气缸盖积炭确认与排除——全书正文至此结束
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p204:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 204
+  printed_page_label: CIP页
+  section_id: c04q35up
+  asset_id: ''
+  locator: MD page:204 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: CIP 版权页（图书在版编目数据、ISBN 978-7-111-47765-5、2014 年 11 月第 2 版、印次 0001—3000 册、定价 19.80 元）——非知识内容，仅登记
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
+- id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p205:e1
+  source_book_id: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y
+  pdf_page_index: 205
+  printed_page_label: 封底
+  section_id: c04q35up
+  asset_id: ''
+  locator: MD page:205 (text layer; page image not opened)
+  source_kind: BOOK_BODY_DIRECT
+  observation_summary: 封底（丛书名、扫一扫推广、定价等，OCR 噪声较多）——非知识内容，仅登记
+  reader_model: main-session (k3.1-pro-highspeed, text layer only)
 sections:
 - id: c01q0509
   label: 第一篇 基础知识篇 Q5-Q9（起动/点火/燃油电控/润滑/冷却）
@@ -31586,14 +33312,35 @@ sections:
   start_pdf_page: 176
   end_pdf_page: 181
   section_status: EXTRACTED
+- id: c04q25up
+  label: 第四篇 Q25 收尾（点火开关 15 号线 127V 疑漏印小数点、18 号接点铆接不实、换继电器支架）+ Q26 长安之星大修后无法起动（信号模拟验证、油底壳厚纸垫致 CKP 间隙过大）+ Q27 奇瑞 QQ6 危险警告灯（灯泡式误代 LED 式前照灯、BCM 过载保护；图 4-38~4-44）
+  start_pdf_page: 182
+  end_pdf_page: 187
+  section_status: EXTRACTED
+- id: c04q28up
+  label: 第四篇 Q27 收尾（LED 2A/灯泡 8A 电流实测）+ Q28 捷达高位制动灯（单灯丝误装使 M21/M2 端子串接、双开关控制）+ Q29 长安新奥拓怠速抖动（节温器损坏、水温每降 1℃ 所需怠速升 7～8r/min）+ Q30 长安羚羊冒黑烟（第 4 缸喷油信号线被真空助力器磨破对地短路；图 4-45~4-48）
+  start_pdf_page: 188
+  end_pdf_page: 193
+  section_status: EXTRACTED
+- id: c04q31up
+  label: 第四篇 Q30 收尾（包裹破损导线）+ Q31 金杯无法起动（歧管压力 45/55kPa 对 100kPa、MAP 上下分离）+ Q32 奇瑞 QQ 远光长亮喇叭长响（85 脚短路经 86 脚接地、插头跨接）+ Q33 捷达充电指示灯长亮（B+/D+ 均 12.4V、换调节器）+ Q34 斯太尔指示灯不亮（X56/3 诊断、励磁 10Ω、W 端子 450Ω）+ Q35 桑塔纳 2000
+    转向信号开头（图 4-49~4-52）
+  start_pdf_page: 194
+  end_pdf_page: 199
+  section_status: EXTRACTED
+- id: c04q35up
+  label: 第四篇 Q35 收尾（闪光器 B/L 短接法）+ Q36 空调冷气不足（八原因、压力标准 1100～1400/150kPa）+ Q37 长安之星起动无力（电池线进水生锈）+ Q38 EQ1118G 气压不足抱死（干燥器失滤→空压机出气口密封片锈蚀）+ Q39 奇瑞起动困难（燃烧室积炭、缸压 <600kPa）——全书正文完；pdf 204-205 CIP 版权页与封底仅登记（图 4-52）
+  start_pdf_page: 200
+  end_pdf_page: 205
+  section_status: EXTRACTED
 coverage_summary:
   pages_total: 206
-  pages_processed: 167
-  pages_blocked: 39
+  pages_processed: 191
+  pages_blocked: 15
   assets_total: 65
   assets_processed: 59
-  sections_total: 28
-  sections_closed: 28
+  sections_total: 32
+  sections_closed: 32
 review_status: GENERATED_REVIEW_PENDING
 page_ledger_ref: page-ledger.yaml
 generation_receipt:
@@ -31604,7 +33351,7 @@ generation_receipt:
   - main-session (GLM-5.4)
   - main-session (k3.1-pro-highspeed)
   - main-session (k3.1-pro-highspeed, text layer only)
-  generated_utc: '2026-12-03T20:47:36+00:00'
+  generated_utc: '2026-12-03T21:01:48+00:00'
   source_pdf_sha256: 986e74c6fe6e58806013f27efe2fa3b39b5d7245c0df67970513210bc6d67d60
   chapters:
   - c01q0509
@@ -31635,5 +33382,9 @@ generation_receipt:
   - c04q15up
   - c04q17up
   - c04q21up
+  - c04q25up
+  - c04q28up
+  - c04q31up
+  - c04q35up
   observations: local-private (not committed); evidence observation_summary in graph
   rights_note: local processing only; no external API upload performed

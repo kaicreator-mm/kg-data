@@ -2588,3 +2588,163 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p184:e2.  
 - **labelled_as**: 图12-12的图题标注为回位补偿调压油路的测试位置。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p184:e3.  
+- **serves**: 6L系列变速器主要装在大转矩后驱车上；急加速或重载行驶时离合器会因转矩容量不足而打滑，引起换档滞后甚至摩擦片烧毁；内部磨损增多还会带来更多油路泄漏点，关键油压因此难以及时调高，衍生出多种换档问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e1.  
+- **drives**: 主油路增压阀的职能是按外界载荷的需要推动主调压阀移动，借此对系统主油压进行调节。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e1.  
+- **responds_to**: 只要系统主油压能跟着节气门开度及时调到所需值，许多换档问题往往就能被弥补；对阀体内部油路不够了解时，先想办法抬高主油压是个快捷的初步处理思路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e1.  
+- **benefits_from**: 抬高系统主油压带来的性能收益：离合器最大转矩接合力更强，摩擦片打滑得以避免和减少，发动机动力能更有效地传给变速器，换档动作也变得更加干脆。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e1.  
+- **results_in**: 不顾内部工作机理、只用换弹簧的办法一味抬高主油压会产生副作用：低速行驶时系统油压偏高会引起换档冲击，油泵工作载荷过大使其寿命大幅缩短。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e1.  
+- **has_limit**: 真正需要改良的是转矩需求增大时系统油压随之迅速上升的能力，即提高油压曲线的斜率，而不是把曲线整体抬高；仅仅更换弹簧改变不了曲线斜率。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e1.  
+- **labelled_as**: 图12-14图面：纵轴标主油压（低→高），横轴标EPC/转矩信号压（低→高），图题内注明比较主油压提升的不同方法效果；图中画出OE原厂、高性能增压阀、改弹簧三条曲线，改弹簧在原书为红色虚线，曲线两端用A、B配箭头标注差值。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e3.  
+- **has_design**: 这款高性能增压阀采用更高的增压比设计，阀芯、阀套与增压弹簧都做了改进，能在提升性能的同时不带来影响驾驶感或损害变速器的副作用；从6L45到6L90的所有6L系列变速器都能使用，直接替换安装、不需任何机加工。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e1.  
+- **results_in**: 按书中所述，装上这款高性能增压阀后驾驶时会感觉换档速度加快，换档变得紧凑干脆且没有冲击感。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e1.  
+- **labelled_as**: 图12-13照片示出该总成的两个零件并带引出标注：高性能调压弹簧与高性能增压阀，弹簧旁另印有代号6L80-LB1。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e2.  
+- **covers**: 图12-15和表12-1汇总了6L系列阀体更全面的常见失效部位及其引发的症状，并且每一项都配有相应的修复方案。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e1.  
+- **labelled_as**: 图12-15为6L系列阀体总成的爆炸图，油泵、上下阀板及各阀与弹簧零件分离摆放，图上以编号1～11指示各失效点位置。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e2.  
+- **may_indicate**: 表12-1第1行：锁止调压阀部位失效时对应症状为故障码741/742、锁止滑差过大或锁止冲击；修复零件104740-07K，工具F-104740-TL7。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e3.  
+- **may_indicate**: 表12-1第2行：变矩器供油限压阀部位失效时对应症状为锁止打滑与变矩器过热；修复零件104520-11，工具F-104520-TL11C。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e3.  
+- **may_indicate**: 表12-1第3行：主油路增压阀部位失效时对应症状为换档疲软与主油压增压不足；修复用104520-01K，无需专用工具。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e3.  
+- **may_indicate**: 表12-1第4行：主调压阀部位失效时对应症状为主油压过高或过低、换档疲软或冲击；修复用104520-03K，无需专用工具。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e3.  
+- **may_indicate**: 表12-1第5行：出现主油压过高或过低、变速器过热的情形按增大型主调压阀和增压阀方案升级处理；零件号104520-07K，工具F-104520-TL7。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e3.  
+- **may_indicate**: 表12-1第6行：补偿供油调压阀部位失效时对应症状为换档冲击、CPC故障码与换档耸车；修复用104740-09K，无需专用工具。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e3.  
+- **may_indicate**: 表12-1第7行：AFL阀部位失效时对应症状为电磁阀故障码与起动档位错误；修复零件104740-12，工具F-104740-TL12。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e3.  
+- **may_indicate**: 表12-1第8行：离合器增压阀（阀体上共3个位置）失效时对应症状为换档冲击或打滑、离合器油压电磁阀故障码；修复零件104740-01，工具F-104740-TL。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e3.  
+- **may_indicate**: 表12-1第9行（续表）：端塞（阀体上共6个）部位失效时对应症状为换档问题与离合器烧毁；修复零件104740-23K，无需专用工具。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e1.  
+- **may_indicate**: 表12-1第10行（续表）：离合器选择弹簧失效时对应症状为P0751故障码与巡航控制失灵；修复零件104740-02K，无需专用工具。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e1.  
+- **may_indicate**: 表12-1第11行（续表）：中心支撑密封件失效时对应症状为离合器烧毁与润滑油路泄漏；修复零件104740-14K，无需专用工具。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e1.  
+- **documented_by**: 原配阀体的分解图（图12-16、图12-17）以及各电磁阀和离合器在各档位上的应用情况（表12-2），是维修人员判断阀体、离合器和电磁阀故障时需要用到的资料。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e2.  
+- **labelled_as**: 图12-16油泵图例：序号101对应主调压阀和增压阀总成。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e3.  
+- **labelled_as**: 图12-16油泵图例：序号102对应变矩器供油限压阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e3.  
+- **labelled_as**: 图12-16油泵图例：序号103对应单向球和弹簧。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e3.  
+- **labelled_as**: 图12-16油泵图例：序号104对应TCC控制阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e3.  
+- **labelled_as**: 图12-16下阀板图例：序号301对应手控阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e3.  
+- **labelled_as**: 图12-16下阀板图例：序号302对应TCC调压作用阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e3.  
+- **labelled_as**: 图12-16下阀板图例：序号303对应补偿供油阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e3.  
+- **labelled_as**: 图12-16下阀板图例：序号304对应3号离合器选择阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e3.  
+- **labelled_as**: 图12-16下阀板图例：序号305对应2号离合器选择阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e3.  
+- **labelled_as**: 图12-17图题标注为上阀板，图内左上另有标题6L80上阀板；图为上阀板与各阀零件的爆炸图。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e1.  
+- **labelled_as**: 图12-17上阀板图例：序号201对应1-2-3-4档离合器增压阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e1.  
+- **labelled_as**: 图12-17上阀板图例：序号202对应1-2-3-4档离合器调压阀和往复阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e1.  
+- **labelled_as**: 图12-17上阀板图例：序号203对应3-5-倒档离合器调压阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e1.  
+- **labelled_as**: 图12-17上阀板图例：序号204对应3-5-倒档离合器调压阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e1.  
+- **labelled_as**: 图12-17上阀板图例：序号205对应2-6档离合器调压阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e1.  
+- **labelled_as**: 图12-17上阀板图例：序号206对应回油泄压阀；图上另有警示框指出该件不要拆下，出厂时已精确设定好。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e1.  
+- **labelled_as**: 图12-17上阀板图例：序号207对应4-5-6档离合器增压阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e1.  
+- **labelled_as**: 图12-17上阀板图例：序号208对应CBR1/C456离合器调压阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e1.  
+- **labelled_as**: 图12-17上阀板图例：序号209对应AFL阀。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e1.  
+- **covers**: 表12-2按P、R、N及D-1至D-6共10个档位行列出6L系列各换档电磁阀的通断状态与各离合器、单向轴承的接合情况。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2.  
+- **has_gear_state**: 表12-2行1：P档时两颗换档电磁阀与低速/R4-5-6档电磁阀通电，其余三颗档位电磁阀断电；离合器仅低速/倒档离合器接合，且标注①（接合时没有载荷）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2.  
+- **has_gear_state**: 表12-2行2：R档时换档电磁阀1、3-5-R档电磁阀与低速/R4-5-6档电磁阀通电，换档电磁阀2与其余档位电磁阀断电；3-5-R档离合器和低速/倒档离合器接合。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2.  
+- **has_gear_state**: 表12-2行3：N档通电组合与P档相同（换档电磁阀1、2及低速/R4-5-6档电磁阀通电）；仅低速/倒档离合器接合并带①注（接合时没有载荷）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2.  
+- **has_gear_state**: 表12-2行4：D-1制动时除2-6档与3-5-R档电磁阀外全部通电；1-2-3-4档离合器与低速/倒档离合器接合，单向轴承状态为不动。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2.  
+- **has_gear_state**: 表12-2行5：D-1档（滑行）时仅换档电磁阀2、1-2-3-4档电磁阀通电；1-2-3-4档离合器接合，单向轴承不动，低速/倒档离合器不再接合。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2.  
+- **has_gear_state**: 表12-2行6：D-2档时换档电磁阀2、1-2-3-4档与2-6档电磁阀通电；1-2-3-4档离合器与2-6档离合器接合。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2.  
+- **has_gear_state**: 表12-2行7：D-3档时换档电磁阀2、1-2-3-4档与3-5-R档电磁阀通电；1-2-3-4档离合器与3-5-R档离合器接合。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2.  
+- **has_gear_state**: 表12-2行8：D-4档时换档电磁阀2、1-2-3-4档与低速/R4-5-6档电磁阀通电；1-2-3-4档离合器与4-5-6档离合器接合。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2.  
+- **has_gear_state**: 表12-2行9：D-5档时换档电磁阀2、3-5-R档与低速/R4-5-6档电磁阀通电；3-5-R档离合器与4-5-6档离合器接合。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2.  
+- **has_gear_state**: 表12-2行10：D-6档时换档电磁阀2、2-6档与低速/R4-5-6档电磁阀通电；4-5-6档离合器与2-6档离合器接合。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2.  
+- **has_legend**: 表12-2表注给出符号约定：ON表示电磁阀通电，OFF表示电磁阀不通电。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2.  
+- **has_legend**: 表12-2脚注①的含义是离合器虽处接合状态但没有载荷；P档与N档行中低速/倒档离合器的接合单元格带此标记。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2.  
+- **serves**: 6T40这款变速器在前驱的别克、雪佛兰等通用车型上使用很广；它有第一代与第二代之分，本节讲的是其中第一代阀体的检查与翻新（涉及图12-18、图12-19）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e1.  
+- **labelled_as**: 图12-18图题为前阀板的真空测试位置；图面为前阀板剖视并附下阀板，四周以标注框给出各阀失效症状与索奈克斯方案零件号，图内多处标有「堵住背面的孔」提示和★位置标记。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e2.  
+- **may_indicate**: 图12-18标注框：3-5-倒档离合器调压阀部位失效关联的症状为3-5-倒档离合器烧毁、倒档延迟、3-5档换档问题以及2-3档和4-5换档失控。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e3.  
+- **may_indicate**: 图12-18标注框：1-2-3-4档离合器调压阀部位失效关联的症状为1-2-3-4档离合器烧毁、前进档延迟与1-2-3-4档换档问题。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e3.  
+- **may_indicate**: 图12-18标注框：1-2-3-4档离合器增压阀部位失效关联的症状同为一组（烧毁、前进档延迟、换档问题）；图内给出的索奈克斯方案为144740-22，工具F-144740-TL21和VB-FIX。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e3.  
+- **may_indicate**: 图12-18标注框：低速倒档4-5-6档离合器调压阀部位关联的条目为L/R档和4-5-6档离合器（原框此条无谓语，照录）、倒档延迟、4-5-6档换档问题、3-4档换档失控。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e3.  
+- **may_indicate**: 图12-18标注框：补偿供油调节阀部位失效关联的症状为换档冲击、CPC故障码、升档/降档冲击与换档质量不稳定；图内索奈克斯方案标为104740-09K。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e3.  
+- **may_indicate**: 图12-18标注框：2-6档离合器调压阀部位失效关联的症状为2-6档离合器烧毁、2和6档换档问题以及1-2和5-6档换档失控。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e3.  
+- **may_indicate**: 图12-18标注框：TCC调压接合阀部位失效关联的症状为无TCC/打滑、接合疲软与TCC接合冲击；图内索奈克斯方案为144740-16K，工具F-144740-TL16和VB-FIX。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e3.  
+- **may_indicate**: 图12-18标注框：离合器切换阀部位失效关联的症状为多种换档问题及与换档相关的故障码，未给出索奈克斯方案号。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e3.  
+- **may_indicate**: 图12-18标注框：执行供油限压阀（AFL）部位失效关联的症状为换档冲击、不换档/换档打滑与离合器油压低；图内索奈克斯方案为144740-01与144740-TL。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e3.  
+- **may_indicate**: 图12-18标注框：带密封圈的端塞失效关联的症状为离合器/制动器烧毁与多种换档问题；框内提示对端塞做真空测试时需用手堵住阀孔开口，并注明其索奈克斯方案适用于图中☆（★）位置；150dpi下方案号读作104740-02K。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e3.  
+- **has_test_technique**: 图12-18给出的真空测试手法要点：多处油路标注「堵住背面的孔」，★位置与端塞方案对应，图下提示在真空测试时堵住这些孔（图中已标明），并可用泡沫、油灰或尺寸合适的O形圈盖住来密封油路。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e2.  
+- **has_checklist**: 书中列出一款6T40阀体需要检查的部位共6项：①电磁阀调压阀、②锁止调压阀、③离合器增压阀、④阀体端塞、⑤主调压阀、⑥锁止控制阀，随后对各主要零件逐一展开介绍。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e1.  
+- **has_function**: 电磁阀调压阀负责向换档电磁阀供给调制油压，进入电磁阀的油压须被限定在一定范围内；该阀孔内一旦磨损，离合器油压会过低，进而造成变速器换档打滑和冲击。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e1, book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e1.  
+- **has_limit**: 电磁阀供油压力的下限后果：低于48lbf/in²时会造成起动档位错误，或4档到6档缺失；上限后果：高于115lbf/in²时会造成3档缺失。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e1.  
+- **results_in**: 因电磁阀调压阀始终处于工作状态，书中称它是6T40阀体里最早出现问题的部位。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e1.  
+- **has_test_standard**: 图12-21给出该油路的真空检测位置与测试标准；真空压若不能保持在16inHg，即说明此处需要修复。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e1.  
+- **has_repair_method**: 修复途径有二：其一是按图12-20所示工具先对阀孔铰孔，再配上增大型改良阀，成本较低但必须铰孔；其二是换用图12-22快速阀体修包中免铰孔的电磁阀调压阀，该改良阀自带阀套设计，直接替换即可，寿命极长，缺点是价格较高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e1.  
+- **may_indicate**: 图12-19标注框：主调压阀部位失效关联的症状为换档冲击/疲软、主油压过高或过低、离合器烧毁；图内索奈克斯方案为144510-01K，工具F-144510-TLC和VB-FIX。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e2.  
+- **may_indicate**: 图12-19标注框：TCC控制阀部位失效关联的症状为TCC接合/释放错误、润滑/冷却不足、变速器过热与变速器故障码；图内索奈克斯方案为144510-05K，工具F-144510-TL5C和VB-FIX。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e2.  
+- **labelled_as**: 图12-19图题为油泵体；图面除主调压阀、TCC控制阀两个标注框外，还有与图12-18相同的测试手法提示——用泡沫、油灰或尺寸合适的O形圈盖住来密封油路。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e3.  
+- **labelled_as**: 图12-20照片示电磁阀调压阀修复件与工具包，修复阀标注144740-01电磁阀调压阀，工具标注工具包144740-TL，与图12-18中AFL框所列方案号一致。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e4.  
+- **labelled_as**: 图12-21照片示前阀板接真空表做电磁阀调压阀油路测试，表旁标注16inHg读数框，另有「无泄漏」标注指向测试部位。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e5.  

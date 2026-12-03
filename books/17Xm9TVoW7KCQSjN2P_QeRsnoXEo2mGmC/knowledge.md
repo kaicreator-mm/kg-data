@@ -3698,3 +3698,127 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p263:e1.  
 - **has_working_stage**: 制动压力保持阶段：随着制动压力增加，车轮被制动减速；当车轮趋于抱死时，轮速传感器发出抱死危险信号，电子控制单元随即向液压控制单元下达保持压力指令，给常开阀通电使其关闭，常闭阀因无电仍保持关闭。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p263:e1.  
+- **has_working_stage**: ABS压力保持阶段：通往轮缸的液路被截断后，常开阀与常闭阀之间的制动液压力维持恒定（书中此处指向图11-28）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p264:e1.  
+- **has_working_stage**: 制动压力下降阶段：压力保持期间车轮若仍继续减速、再现抱死倾向，电子控制单元即下达减压指令，使常开阀通电后关闭、常闭阀通电后开启，制动液经回液通道流入储能器，同时电动ABS泵把多余制动液送回制动主缸；此时制动踏板出现轻微向上抖动，轮缸内制动液减少、压力下降，车轮转速回升（书中此处指向图11-29）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p264:e1.  
+- **has_working_stage**: 制动压力上升阶段：轮缸压力下降后车轮转速升得过快时，电子控制单元便命令液压控制单元提高制动压力，使常开阀断电开启、常闭阀断电转为关闭；制动液在ABS泵电动机和制动踏板力的推动下重回轮缸，轮缸压力升高、车轮转速再度回落，随后周而复始进入下一个循环。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p264:e1, book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p265:e1.  
+- **depicts**: 图11-27示常开阀开启、常闭阀关闭时制动压力增大的ABS工作状态。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p264:e2.  
+- **has_numbered_parts**: 图注编号1、2、3、4依次标注ABS泵电动机、常开电磁阀、常闭电磁阀、液压储能器；同一组编号同时适用于图11-28与图11-29。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p264:e2, book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p264:e3.  
+- **depicts**: 图11-28示常开阀与常闭阀均关闭、制动压力保持的ABS工作状态。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p264:e3.  
+- **depicts**: 图11-29示常开阀关闭、常闭阀开启时制动压力下降的ABS工作状态。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p264:e3.  
+- **has_name_origin**: ESP由英文词组缩写而来，中文译作电子稳定程序；在丰田车系中同类系统称VSC，意为车辆稳定性控制系统。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p265:e2.  
+- **has_architecture**: 电子稳定性程序是改善汽车行驶性能的一种控制系统，由两部分构成：一部分位于制动系统中，另一部分位于驱动—传动系统中；与ABS协同控制可避免制动时车轮抱死，借助驱动防滑系统（TCS或ASR）能抑制起步时驱动轮滑转；只要行驶未超出物理极限，ESP兼具防止转向滑移、失稳与侧向驶出车道的综合功能。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p265:e2.  
+- **improves_stability_scope**: 扩大汽车行驶稳定性范围：在全制动、部分制动、车轮空转、驱动、滑行及负载变化等各类行驶工况下，仍能让汽车保持在车道内行驶。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p265:e2.  
+- **improves_extreme_stability**: 扩大极端情况下的行驶稳定性，例如驾驶人在惊慌中需要特殊转向技巧的局面，从而降低汽车横甩的危险。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p265:e2.  
+- **improves_adhesion_use**: 借助ABS、TCS系统与发动机倒拖转矩控制（当发动机制动力矩过高时自动提高发动机转速），可进一步挖掘轮胎与路面间的附着潜力，从而缩短制动距离、提高牵引力并改善操控性与行驶稳定性。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p265:e2.  
+- **has_working_principle**: ESP的基本思路是借助于车上的制动系统让汽车“转向”：车轮制动器本来的职责是让汽车减速或停车，而在物理极限允许的范围内，ESP通过操纵车轮制动器的工作，让汽车在各种行驶状况下沿车道稳定行进。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p265:e3.  
+- **identifies_via_sensors**: ESP的识别信息来自两类传感器：横摆角速度传感器用于感知车辆绕垂直于地面轴线的旋转角度，侧向加速度传感器用于判定车辆的实际运动方向。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p265:e3.  
+- **counteracts_understeer**: 当ESP判定出现不足转向时，会对内侧后轮实施制动，使车辆沿驾驶人转弯方向进一步偏转，从而稳定车辆（教材图11-30示该“漂出”抑制原理）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p265:e3.  
+- **counteracts_oversteer**: 当ESP判定出现过度转向时，则对外侧前轮实施制动，以防车尾甩出并减弱过度转向趋势，使车辆恢复稳定（教材图11-31示该“甩尾”抑制原理）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p265:e3.  
+- **depicts**: 图11-30为避免“漂出”的原理示意：图中对比不带ESP与带ESP车辆的弯道轨迹，带ESP车标注内旋动量并施加减速。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p266:e2.  
+- **depicts**: 图11-31为避免“甩尾”的原理示意：图中对比不带ESP与带ESP车辆的弯道轨迹，带ESP车标注外旋动量并施加减速。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p266:e3.  
+- **has_system_nature**: 电子稳定程序是构建在其他防滑控制系统之上的非独立系统，其大部分元件可与ABS及驱动防滑转系统（TCS）通用；整个电控系统由传感器、控制单元与执行元件三部分构成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p266:e1.  
+- **has_dedicated_sensors**: ESP特有的传感器主要有四类：G85转向盘转角传感器、G200侧向加速度传感器、G202横摆角速度传感器，以及G201制动压力传感器等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p266:e4.  
+- **has_install_position**: 转向盘转角传感器G85安装于转向柱上、转向开关与转向盘之间，并与安全气囊螺旋电缆集成一体。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p266:e4.  
+- **sends_signal_to**: 转向盘转角传感器G85把转向盘转角信号传送给具备EDL/TCS/ESP功能的ABS控制单元。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p266:e4.  
+- **has_failure_effect**: 转向盘转角传感器G85失效后，系统将无法识别驾驶人期望的车辆行驶方向（驾驶人意愿），导致ESP不起作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p266:e4.  
+- **has_install_position**: 侧向加速度传感器G200安装位置在转向柱下方偏右侧，与横摆角速度传感器做成一体；其任务是确定侧向力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p266:e4.  
+- **has_failure_effect**: 若缺少G200信号，便无法辨识车辆状态，ESP随之失效。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p267:e2.  
+- **has_install_position**: 横摆角速度传感器G202装在转向柱下方偏右处，与侧向加速度传感器合成一体；用于感知作用在整车上的扭矩，识别车辆绕垂直于地面轴线的旋转运动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p267:e2.  
+- **has_failure_effect**: 横摆角速度传感器G202没有信号输出时，控制单元无法判断车辆是否正在转向，ESP功能随之失效。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p267:e2.  
+- **has_install_position**: 制动压力传感器G201装于主缸上，用来计算制动力并控制预压力。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p267:e2.  
+- **has_failure_effect**: 制动压力传感器G201一旦失效，ESP功能便无法起作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p267:e2.  
+- **depicts**: 图11-32示宝来轿车电子稳定程序相关部件的组成，编号1～18标注各部件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p267:e1.  
+- **has_component**: 图11-32中编号1所指部件为ABS液压单元N55。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p267:e1.  
+- **has_component**: 图11-32中编号3所指部件为制动灯开关F。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p267:e1.  
+- **has_component**: 图11-32中编号6所指部件为纵向加速度传感器G251。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p267:e1.  
+- **has_component**: 图11-32中编号8所指部件为制动助力器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p267:e1.  
+- **has_component**: 图11-32中编号10所指部件为制动真空泵V192。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p267:e1.  
+- **has_component**: 图11-32中编号12所指部件为右前/左前转速传感器G45/G47。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p267:e1.  
+- **has_component**: 图11-32中编号14所指部件为右后/左后转速传感器G44/G46。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p267:e1.  
+- **has_component**: 图11-32中编号16所指部件为ABS报警灯K47。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p267:e1.  
+- **has_component**: 图11-32中编号17所指部件为制动系统报警灯K118。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p267:e1.  
+- **has_component**: 图11-32中编号11所指部件为自诊断接口。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p267:e1.  
+- **has_component**: ESP电控系统的控制单元为ABS控制单元J104（集成EDL/TCS/ESP功能），其执行元件与ABS通用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p267:e2.  
+- **has_self_test_behavior**: 点火开关接通后该控制单元执行自测试，持续监测全部电器连接，并周期性检查电磁阀功能，以此支持自诊断系统。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p267:e2.  
+- **can_be_disabled_when**: 书中给出应关闭ESP的三种场合：需在积雪或松软路面上让车轮自由转动、前后挪动车辆时；车辆装了防滑链时；在测功机上检测车辆时。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p268:e1.  
+- **has_usage_restriction**: ESP正在介入工作时无法将其关闭；若E256失效，ESP将不起作用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p268:e1.  
+- **has_indicator_behavior**: 点火开关打开且自检结束后，稳定程序报警灯K155若仍不熄灭，表明ASR/ESP系统存在故障；该故障仅波及ASR/ESP安全系统，车上ABS安全系统功能保持正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p268:e1.  
+- **has_indicator_behavior**: 车辆行驶中，稳定程序报警灯K155闪亮，表示ASR与ESP正在介入工作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p268:e1.  
+- **is_defined_as**: EPB是电子驻车制动系统的简称，俗称电子手刹；它把行车中的临时制动与停车后的长时间制动整合为一，采用电子控制方式实现停车制动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p268:e2.  
+- **has_function**: 其功能从基本驻车延伸到自动驻车（AUTO HOLD）：停车时只需按下AUTO HOLD按钮，无须长时间踩住制动踏板再拉驻车制动杆即可自动驻车；启用后车辆起步时电控驻车制动器自行松开，避免坡道起步向后溜车。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p268:e2.  
+- **depicts**: 图11-33示电子驻车制动系统的主要功能：四格情景图分别标注“一键激活 不怕堵车”（AUTO HOLD牌）、“给油就走 制动即停”（红绿灯）、“坡路不溜 双脚放松”（12%坡度牌）、“起步简便 停车自动”（P牌）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p268:e3.  
+- **has_working_principle**: EPB的工作原理与机械式驻车制动一致，都是依靠摩擦片对制动盘或制动鼓的摩擦力实现停车制动，差别只是把机械拉杆操作换成了电子按钮控制。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p268:e4, book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p269:e1.  
+- **has_component**: EPB的组成部件包括驻车制动控制单元（图11-34将其标注为电子机械式驻车制动控制单元J540）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p269:e1.  
+- **has_component**: EPB的组成部件包括驻车制动开关。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p269:e1.  
+- **has_component**: EPB的组成部件包括AUTO HOLD开关。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p269:e1.  
+- **has_component**: EPB的组成部件包括制动执行元件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p269:e1.  
+- **labelled_as**: 图11-34将EPB的控制单元标注为电子机械式驻车制动控制单元J540，同图还标注了ABS控制单元J104。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p269:e2.  
+- **has_component**: 图11-34所示EPB组成中还标注有离合器位置传感器（正文组成列举未提及该件）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p269:e2.  
+- **depicts**: 图11-34示电子驻车制动系统的组成：图中标注ABS控制单元J104、电子机械式驻车制动控制单元J540、制动执行元件、离合器位置传感器、驻车制动开关与AUTO HOLD开关。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p269:e2.  
+- **has_working_mode**: 动态起动辅助模式：车辆从静止起步、车轮扭矩达到一定程度时，电子驻车制动自动释放，操作得以简化。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p269:e3.  
+- **has_working_mode**: 斜坡停车模式：EPB利用其控制单元内置的纵向加速传感器测算坡度，据此算出车辆因重力在坡上产生的下滑力，再由控制单元经电动机对后轮施加制动力来抵消下滑力，使车辆停稳在坡上。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p269:e3.  
+- **has_working_mode**: 动态紧急制动模式：行车中遇极端情况时操作电子驻车制动按键可对车辆紧急制动；此时并非机械驻车制动，高速下由ESP控制单元以略小于全力制动的力度对全部四个车轮执行液压制动，待车辆接近静止才改用电子驻车制动降速或驻车；书中以大众车型为例：车速在7km/h以上按前述液压制动执行，降到7km/h以下才直接施以驻车制动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p269:e3.  
+- **has_working_principle**: AUTO HOLD模式是ESP的一项扩展功能，由ESP部件掌控，制动管理系统经该扩展功能完成对四个车轮的制动控制：车辆临时停驻且稍后重新起步时，驻车改由ESP控制的制动承担，计算机借一组传感器测量车身水平度与车轮扭矩、判定车辆溜动趋势，并对车轮施加恰好能阻止移动又不过大的制动力，使再次踩加速踏板前行时不会明显前窜；临时驻车超过一定时限后，制动系统转为后轮机械驻车（打开电子驻车制动）来取代四轮液压制动；车辆欲前行时，电子系统检测加速踏板踩踏力度及手动档车型的离合器踏板行程，用以判定制动是否解除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p269:e3.  
+- **has_usage_note**: AUTO HOLD省去对电子驻车制动的手动操作而简化操作，自动档车辆也免于在D与N、D与P位间频繁切换，并减少溜车带来的意外；不过书中建议，出于环保和降低传动系统磨损考虑，自动档车型短时停车还是适时挂入N位更好。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p269:e3.  

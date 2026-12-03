@@ -1,0 +1,511 @@
+{
+ "book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+ "chapter_id": "c04q35up",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3201",
+   "label": "第四篇问 35：桑塔纳 2000 转向信号故障（续）",
+   "kind": "Question",
+   "applicability": "桑塔纳 2000"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3202",
+   "label": "第四篇问 36：空调冷气不足的故障",
+   "kind": "Question",
+   "applicability": ""
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3203",
+   "label": "第四篇问 37：长安之星面包车起动无力",
+   "kind": "Question",
+   "applicability": "长安之星面包车"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3204",
+   "label": "第四篇问 38：东风 EQ1118G 制动系统气压不足抱死",
+   "kind": "Question",
+   "applicability": "东风 EQ1118G"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3205",
+   "label": "第四篇问 39：奇瑞轿车起动困难",
+   "kind": "Question",
+   "applicability": "奇瑞轿车"
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0001",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3201",
+   "predicate": "has_step",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3201",
+   "value": null,
+   "statement": "检查排除：拆下闪光器 B、L 两个接线柱上的导线并连接在一起，拨动转向开关——转向灯不亮不闪为闪光器损坏；一边亮一边不亮，则不亮一端的转向灯至转向开关有短路、断路故障或灯泡烧坏；灯仍不亮时把电源直接引到转向灯接柱，灯亮了说明闪光器至转向开关间导线断路、转向开关损坏。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p200:e1",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p200:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 桑塔纳 2000"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0002",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3201",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 4-52 转向信号灯电路图（图面未目检）。",
+   "statement": "图 4-52 转向信号灯电路图（图面未目检）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p200:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 桑塔纳 2000"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0003",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3202",
+   "predicate": "root_cause",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3202",
+   "value": null,
+   "statement": "冷气不足有八种可能：制冷剂太少；系统内部混入了空气、水汽或异物；制冷剂加得过多；冷凝器散热不好；鼓风电动机不转或转速太低；压缩机驱动带挠度过大而丢转；压缩机有故障、电磁离合器打滑；空调系统里冷冻油加得过多。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p200:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0004",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3202",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "高压 1100～1400kPa；低压约 150kPa",
+   "statement": "排除：发现冷气不足时，用支管压力表（高、低压力表组）检查系统压力——高压应为 1100～1400kPa、低压应为 150kPa 左右；并查看储液干燥器观察玻璃孔处制冷剂的状态进行诊断。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p201:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0005",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3203",
+   "predicate": "has_symptom",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3203",
+   "value": "15 万km",
+   "statement": "现象：长安之星面包车（行驶 15 万km），连日雨天未出车，近几天起动机起动无力，有时起动几次也不能起动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p201:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安之星面包车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0006",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3203",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "排查：换充足电的蓄电池试验效果不明显；保养起动机后在蓄电池上直接连线做空载试验运转良好；装回发动机上起动症状仍无改善——故障不在蓄电池或起动机，应在起动机主电源线及接线。重新打磨、紧固主电源线连接部位；拆线时感到蓄电池接线一端发烫。",
+   "statement": "排查：换充足电的蓄电池试验效果不明显；保养起动机后在蓄电池上直接连线做空载试验运转良好；装回发动机上起动症状仍无改善——故障不在蓄电池或起动机，应在起动机主电源线及接线。重新打磨、紧固主电源线连接部位；拆线时感到蓄电池接线一端发烫。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p201:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安之星面包车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0007",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3203",
+   "predicate": "root_cause",
+   "object_id": null,
+   "value": "连接部位进水生锈→接触电阻过大",
+   "statement": "根源：拆掉连接螺钉发现雨天水渗进了电线连接部位、内部生锈，接触面间接触电阻过大，起动时产生过高压降致使起动无力。另发现正极线是从其他地方绕过的（走线过长）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p201:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安之星面包车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0008",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3203",
+   "predicate": "has_fix",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3203",
+   "value": null,
+   "statement": "排除：去掉蓄电池线过长的部分，重新打磨、紧固后，故障排除。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p201:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安之星面包车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0009",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3204",
+   "predicate": "has_symptom",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3204",
+   "value": null,
+   "statement": "现象：东风 EQ1118G 行驶中制动系统突然因气压不足而抱死。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p201:e3",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p202:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风 EQ1118G"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0010",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3204",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "检查：先查空气压缩机出气口——有压缩空气排出；卸下调压阀出气口螺栓——只有少量气体排出，怀疑干燥器过脏；查干燥器发现其下侧排气口确有油污，更换干燥器后试车，调压阀出气情况明显好转；但装复气管接头起动试车，气压表仍不上升、气压依旧打不上来。再次拆下调压阀清洁维护未见明显问题。继续排查发现空气压缩机上盖上的出气口锈蚀、封闭不严。",
+   "statement": "检查：先查空气压缩机出气口——有压缩空气排出；卸下调压阀出气口螺栓——只有少量气体排出，怀疑干燥器过脏；查干燥器发现其下侧排气口确有油污，更换干燥器后试车，调压阀出气情况明显好转；但装复气管接头起动试车，气压表仍不上升、气压依旧打不上来。再次拆下调压阀清洁维护未见明显问题。继续排查发现空气压缩机上盖上的出气口锈蚀、封闭不严。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p202:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风 EQ1118G"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0011",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3204",
+   "predicate": "root_cause",
+   "object_id": null,
+   "value": "成因链：干燥器长期没有清洁及更换、失去过滤作用→空气压缩机出气不畅→空压机长期在较大出气阻力下工作→上盖出气口密封铁片锈蚀、密封阀密封不严→压缩空气返回空气压缩机内。",
+   "statement": "成因链：干燥器长期没有清洁及更换、失去过滤作用→空气压缩机出气不畅→空压机长期在较大出气阻力下工作→上盖出气口密封铁片锈蚀、密封阀密封不严→压缩空气返回空气压缩机内。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p202:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风 EQ1118G"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0012",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3204",
+   "predicate": "has_fix",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3204",
+   "value": null,
+   "statement": "排除：更换空气压缩机上盖。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p202:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 东风 EQ1118G"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0013",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3205",
+   "predicate": "has_symptom",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3205",
+   "value": "约 5 万km",
+   "statement": "现象：奇瑞轿车（累计约 5 万km）发动机起动困难。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p202:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奇瑞轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0014",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3205",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "各缸压力均不足 600kPa 且不均衡",
+   "statement": "检查分析：试车复核，起动确实困难。可能的方面有：点火系统故障，点火正时或配气正时不对，蓄电池亏电严重，燃烧室里积炭过多，以及发动机电控系统故障等。检查电控系统，一切正常。起动时感觉很像气缸压力不足——拆下火花塞测气缸压力，各缸均不足 600kPa 且各缸很不均衡，怀疑燃烧室积炭过多。拆下气缸盖检查，果然燃烧室内有很多积炭。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p202:e2",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p203:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奇瑞轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0015",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3205",
+   "predicate": "has_fix",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3205",
+   "value": null,
+   "statement": "排除：清除燃烧室内的积炭。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p203:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奇瑞轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0733",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3201",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3201",
+   "predicate": "has_step",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0001"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0734",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3202",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3202",
+   "predicate": "root_cause",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0003"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0735",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3203",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3203",
+   "predicate": "has_symptom",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0005"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0736",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3203",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3203",
+   "predicate": "has_fix",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0008"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0737",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3204",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3204",
+   "predicate": "has_symptom",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0009"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0738",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3204",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3204",
+   "predicate": "has_fix",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0012"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0739",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3205",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3205",
+   "predicate": "has_symptom",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0013"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0740",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3205",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3205",
+   "predicate": "has_fix",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q35up:0015"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p200:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 200,
+   "printed_page_label": "190",
+   "section_id": "c04q35up",
+   "asset_id": "",
+   "locator": "MD page:200 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：图4-52 图题；问 35 检查排除（闪光器 B/L 短接法）；问 36 冷气不足八原因",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p200:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 200,
+   "printed_page_label": "190",
+   "section_id": "c04q35up",
+   "asset_id": "",
+   "locator": "MD page:200 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 35 闪光器 B/L 短接法与三种结果判定",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p201:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 201,
+   "printed_page_label": "191",
+   "section_id": "c04q35up",
+   "asset_id": "",
+   "locator": "MD page:201 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 36 排除（压力表标准 1100～1400/150kPa、观察窗）；问 37 现象与排查（跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p201:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 201,
+   "printed_page_label": "191",
+   "section_id": "c04q35up",
+   "asset_id": "",
+   "locator": "MD page:201 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 37 排查、根源（进水生锈）与排除",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p201:e3",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 201,
+   "printed_page_label": "191",
+   "section_id": "c04q35up",
+   "asset_id": "",
+   "locator": "MD page:201 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 38 现象起句（跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p202:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 202,
+   "printed_page_label": "192",
+   "section_id": "c04q35up",
+   "asset_id": "",
+   "locator": "MD page:202 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 38 检查（干燥器/空压机上盖出气口）、成因链与排除；问 39 现象与检查（跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p202:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 202,
+   "printed_page_label": "192",
+   "section_id": "c04q35up",
+   "asset_id": "",
+   "locator": "MD page:202 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 39 现象与检查分析（跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p203:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 203,
+   "printed_page_label": "193",
+   "section_id": "c04q35up",
+   "asset_id": "",
+   "locator": "MD page:203 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：气缸盖积炭确认与排除——全书正文至此结束",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p204:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 204,
+   "printed_page_label": "CIP页",
+   "section_id": "c04q35up",
+   "asset_id": "",
+   "locator": "MD page:204 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "CIP 版权页（图书在版编目数据、ISBN 978-7-111-47765-5、2014 年 11 月第 2 版、印次 0001—3000 册、定价 19.80 元）——非知识内容，仅登记",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p205:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 205,
+   "printed_page_label": "封底",
+   "section_id": "c04q35up",
+   "asset_id": "",
+   "locator": "MD page:205 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "封底（丛书名、扫一扫推广、定价等，OCR 噪声较多）——非知识内容，仅登记",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  }
+ ],
+ "open_questions": [
+  "pdf 204-205 为 CIP 版权页与封底，仅登记观察未抽知识（OCR 噪声多，不采信）",
+  "本章后全书 206 页处理完毕：正文 Q1-Q39 全抽，第一/二篇篇首及附录（若有）已按前章覆盖"
+ ]
+}

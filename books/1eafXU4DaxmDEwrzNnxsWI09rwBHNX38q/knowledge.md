@@ -2937,3 +2937,112 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p168:e5.  
 - **has_figure**: 图20-22 为钢板弹簧座平面度的检验图（仅按图题登记，图面未目检）。  
   Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p168:e5.  
+- **uses_tool**: 检验前轴弯、扭变形可使用前轴检验仪：测量精度较高，但依赖专用仪器，主要面向生产规模大的维修企业。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e1.  
+- **has_method**: 中小型维修企业检验前轴变形一般不专用检验仪，而是借助直尺、厚薄规、水平仪、试棒、角尺及拉线等简易器具进行。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e1.  
+- **is_used_for**: 直尺配合厚薄规用于检验两钢板弹簧座之间的变形，检验前提是两座应处于同一平面内（图20-23a）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e2.  
+- **has_limit**: 两钢板弹簧座之间的平面度误差应不大于0.8mm，用直尺与厚薄规按图20-23(a)的方式检验。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e2.  
+- **is_used_for**: 水平仪法检验两钢板弹簧座间变形：把前轴夹固在台虎钳或专用支架上，先用水平仪将一侧弹簧座调成水平，再把水平仪放到另一座上检查；若水珠不在水平仪中间位置，说明两座之间存在垂直方向的弯曲或扭曲（图20-23b）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e2.  
+- **has_value**: 两钢板弹簧座之间若存在明显弯、扭变形，应先予以校正，然后再重新检验两座的变形情况。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e2.  
+- **is_used_for**: 试棒加角尺用于检验钢板弹簧座与主销孔之间的变形：按被测车型的主销内倾角安放试棒和角尺，两者之间若出现间隙，表明前轴存在垂直方向的弯曲变形（图20-24a）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e5.  
+- **is_used_for**: 拉线法检验钢板弹簧座与主销孔间变形：在前轴主销孔上端中间拉一根细线，用直尺量取细线到两弹簧座的距离，与原设计规定不符即为垂直方向弯曲；若拉线偏离弹簧座中心（偏离程度应不大于4mm），则表明前轴两端存在水平方向的弯曲或扭曲（图20-24b）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e5.  
+- **has_value**: 前轴弯、扭变形的校正通常在专用液压校正器上进行，由校正器上的液压油缸对前轴相应部位施加压力或扭力完成（图20-25）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e6.  
+- **has_clearance**: 用游标卡尺测量前轴主销孔与主销的配合间隙，许用值为0.01～0.08mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e6.  
+- **repaired_by**: 前轴主销孔磨损超限后按修理尺寸法修复：把孔加工到下一级修理尺寸并换用相应尺寸的主销恢复配合间隙，同时按同级修理尺寸选配推力轴承并加工转向节主销衬套孔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e6.  
+- **has_value**: 前轴主销孔磨损达到最后一级修理尺寸时，可采取镶套修复或直接更换前轴。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e6.  
+- **has_value**: 转向节检修工作的重点集中在隐伤和磨损两个方面。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e7.  
+- **inspected_by**: 转向节隐伤用磁力探伤法或浸油敲击法检验，一经发现疲劳裂纹，只允许更换新件，不允许焊修。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e7.  
+- **labelled_as**: 图20-23给出两钢板弹簧座之间变形检验的两幅方法图：(a)为直尺、厚薄规检验，(b)为水平仪检验。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e3.  
+- **labelled_as**: 图20-24给出钢板弹簧座与主销孔之间变形检测的两幅图：(a)为试棒、角尺检验，(b)为拉线检验，(a)图左下角标有角度符号α。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e4.  
+- **has_limit**: 转向节轴颈处，轮毂外轴承与轴颈的配合间隙应不大于0.040mm，用内径量表及外径千分尺测量。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e2.  
+- **has_limit**: 轮毂内轴承与转向节轴颈的配合间隙应不大于0.055mm；轴颈磨损过大时更换新件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e2.  
+- **has_limit**: 转向节轴锁止螺纹的损伤应不多于两牙，锁止螺母应无明显松旷，否则应修复或更换转向节。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e2.  
+- **has_limit**: 用内外径量具检测：转向节主销衬套的内孔磨损量超过 0.07mm，或者衬套与主销之间的配合间隙超过 0.2mm 时，就应更换衬套。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e2.  
+- **has_limit**: 主销直径磨损量超过0.01mm时，应更换主销。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e2.  
+- **has_value**: 更换衬套时，旧衬套用冲子冲出，压入新衬套的过程中必须对正油孔。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e2.  
+- **has_limit**: 转向节主销孔两端面磨损起槽时应修理平整：上端面平面度误差不得超过 0.15mm，下端面平面度误差不得超过 0.10mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e2.  
+- **has_clearance**: 轮毂轴承孔与轴承的配合过盈量不得小于0.009mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e3.  
+- **repaired_by**: 轮毂轴承孔磨损后可刷镀或喷焊修理；禁止铜焊修理，因为铜焊层硬度过低，修复后寿命过短、可靠性很低，还会加大修理费用。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e3.  
+  Counterexamples: 禁；止；铜；焊；修；理
+- **has_value**: 轮毂变形会带来三类不良后果：车轮不平衡、制动鼓跳动误差加大、汽车操纵性能和制动效能受影响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e3.  
+- **repaired_by**: 轮毂变形后，以两轮毂轴承外座圈的锥面为基准车削接合凸缘，凸缘的圆跳动公差为0.15mm。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e3.  
+- **has_value**: 整体式车桥的前轮定位中，主销内倾角由前桥结构保证，属于不可调整项。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e4.  
+- **has_value**: 整体式车桥的前轮定位中，前轮外倾角由前桥结构保证，属于不可调整项。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e4.  
+- **has_value**: 整体式车桥的主销后倾由前钢板弹簧在空载状态下的弧度、或由钢板弹簧与前轴之间的楔形垫铁保证，基本不能调整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e4.  
+- **has_value**: 整体式车桥的前轮定位各参数中，只有前束值是可以调整的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e4.  
+- **has_method**: 调整前束前先做预备检查：检查调整好前轮轴承预紧度（间隙）和转向系统各杆件的相互配合间隙，两侧前轮轮胎气压保持一致，车辆左右同名点离地高度相同，并紧固相关部位确保连接可靠。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e4.  
+- **has_method**: 前束测量：汽车置于水平地面、两前轮居中后支起前桥，用前束尺（图20-26）或钢卷尺测量两前轮轮胎中线上与前轴中心线等高点在轮轴前方与后方的距离B与A，A减B即前束值；也可在两轮胎冠各任取一点，分别转到轴前、轴后与中心线等高位置测出两点间长度B与A，A减B为前束值，结果应符合原厂规定。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e4.  
+- **adjusted_by**: 前束值不合规定时，松开横拉杆接头的紧固螺母，旋转横拉杆调到前束值正确为止，随后把有关螺栓紧固。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e4.  
+- **has_value**: 断开式转向桥的转向轴线内倾、后倾一般由结构保证而不能调整，但前轮外倾角是可以调整的。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e5.  
+- **labelled_as**: 图20-25以前轴的校正为题，用四幅受力示意给出四种变形情形：(a)垂直方向弯曲、(b)水平方向弯曲、(c)两钢板弹簧座之间扭曲、(d)两钢板弹簧座之外扭曲。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e1.  
+- **adjusted_by**: 桑塔纳轿车前轮外倾角用专用前轮外倾调整杆调整：先松开下悬架臂与前轮连接螺栓的固定螺母，把调整杆插入调整孔，右侧调整杆自前方插入、左侧自后方插入，再横向移动球头销使前轮下方作轴向移动，直至外倾角达到规定值(−30′±20′)。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p171:e1.  
+- **has_limit**: 桑塔纳轿车调整后，两侧前轮外倾角的差值不得大于15′；调整结束后应恢复原样并紧固螺母，再按前述方法检查调整前束。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p171:e1.  
+- **labelled_as**: 图20-26为前束尺测量前束的实例图，题注说明使用的是指针式前束尺。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p171:e2.  
+- **labelled_as**: 图20-27给出桑塔纳外倾调整杆插入调整孔后的安装位置示意。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p171:e2.  
+- **adjusted_by**: 对前述图20-3所示的转向桥，主销后倾角靠改变上摆臂在摆臂轴上的位置来调整，而上摆臂的移动通过转动上摆臂轴实现。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p171:e3.  
+- **has_value**: 图20-3所示转向桥的前轮外倾角，由加装在上摆臂轴与固定支架之间的调整垫片（图中编号12）来调整。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p171:e3.  
+- **has_value**: 在该转向桥上，主销内倾角和前轮外倾角的关系已由转向节的结构确定，所以调整前轮外倾角之后，主销内倾角随之自然正确。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p171:e3.  
+- **is_defined_as**: 悬架被定义为车架（或承载式车身）与车桥（或车轮）之间的全部传力连接装置的总称。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e1.  
+- **has_function**: 悬架功用之一是传力：把路面作用于车轮的垂直反力、纵向反力和侧向反力以及这些反力造成的力矩传递到车架（或承载式车身），保证汽车正常行驶。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e1.  
+- **has_function**: 悬架功用之二是缓冲减振，由弹性元件和减振器共同实现。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e1.  
+- **has_function**: 悬架功用之三是导向：利用悬架的某些传力构件，使车轮按一定轨迹相对于车架或车身跳动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e1.  
+- **has_function**: 悬架的第四项功用是稳定防侧倾：借助悬架中的辅助弹性元件——横向稳定器，避免车身在转向等行驶工况下出现过大侧倾。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e1.  
+- **has_part**: 现代汽车悬架结构形式虽多，但一般都由弹性元件、减振器、导向装置和横向稳定器四部分组成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e2.  
+- **labelled_as**: 图21-1悬架结构图中，标号1所指部件为弹性元件。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e3.  
+- **labelled_as**: 图21-1悬架结构图中，标号2所指部件为纵向推力杆。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e3.  
+- **labelled_as**: 图21-1悬架结构图中，标号3所指部件为减振器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e3.  
+- **labelled_as**: 图21-1悬架结构图中，标号4所指部件为横向稳定器。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e3.  
+- **labelled_as**: 图21-1悬架结构图中，标号5所指部件为横向推力杆。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e3.  

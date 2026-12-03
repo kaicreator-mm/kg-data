@@ -2147,3 +2147,147 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p133:e3.  
 - **has_component**: 机械部件包括1个多片式制动器。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p133:e3.  
+- **has_part**: 机械部件清单第6项：该变速器的机械部件中含 1 个滚柱式单向离合器与 2 个楔块式单向离合器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p134:e1.  
+- **has_part**: 机械部件清单第7项：齿轮变速主体为经过改进的辛普森式行星齿轮机构。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p134:e1.  
+- **has_part**: 机械部件清单第8项：主减速器与差速器采用行星齿轮式结构，同属该变速器的机械部件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p134:e1.  
+- **has_part**: 机械部件清单第9项为控制阀体。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p134:e1.  
+- **has_part**: 电器部件清单第1项：换档电磁阀，共 2 个。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p134:e1.  
+- **has_part**: 电器部件清单第2项为油压控制电磁阀。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p134:e1.  
+- **has_part**: 电器部件清单第3项为自动变速器油温传感器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p134:e1.  
+- **has_part**: 电器部件清单第4项为输入轴转速传感器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p134:e1.  
+- **has_part**: 电器部件清单第5项为输出轴转速传感器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p134:e1.  
+- **has_part**: 电器部件清单第6项为油液压力手控阀位置开关。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p134:e1.  
+- **has_part**: 电器部件清单第7项为多功能开关。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p134:e1.  
+- **has_value**: 换档操纵装置共设 7 个位置，按顺序为 P、R、N、D、3、2、1。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p134:e2.  
+- **has_value**: P 位即驻车档，能把车辆锁止在既不前滚也不后滚的状态；书中强调出于安全考虑，它不能拿来替代驻车制动器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p134:e2.  
+- **has_value**: R 位即倒档，用于使车辆向后移动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p134:e2.  
+- **has_value**: N 位即空档，发动机可在该位起动；若行车途中发动机熄火，也可改挂此位，让发动机在车辆仍在行进时重新起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p134:e2.  
+- **has_value**: D 位为前进档，覆盖一切正常行驶工况；变速器随工况差异在 D1 至 D4 档范围内自动切换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p134:e2.  
+- **has_value**: 3 位面向市区行驶或多坡路段：最高驱动档被限制在 3 档，且 3 档能产生发动机制动；因为不会升入 4 档，也就避免了 4 档与 3 档之间来回频繁跳档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p134:e2.  
+- **has_value**: 2 位下变速器只在 1、2 档间运行，兼顾加速与发动机制动；若高速行驶中直接挂入 2 位，须等车速降到大约 100km/h 后，2 档齿轮才投入工作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p134:e2.  
+- **has_value**: 1 位能提供最强的发动机制动；若高速行驶中挂入 1 位，须等车速降到低于约 60km/h 后，1 档齿轮才会接合工作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p134:e2.  
+- **has_value**: 齿轮变速系统的构成：改进型辛普森行星齿轮机构，由两排行星齿轮机构和 10 个换档执行元件组合而成。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p134:e3.  
+- **has_value**: 双排行星齿轮机构里前后两排的太阳轮各自独立旋转；前行星架与后内齿圈固连成一体，前内齿圈与后行星架固连成一体并充当动力输出端，因此整个机构共形成 4 个独立元件。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p134:e3.  
+- **has_part**: 4 个独立元件之一：前排太阳轮，书中也称输入太阳轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p134:e3.  
+- **has_part**: 4 个独立元件之二：前排行星架与后排内齿圈的组合件，也称输入行星架。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p134:e3.  
+- **has_part**: 4 个独立元件之三：后排太阳轮，也称被动太阳轮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p134:e3.  
+- **has_part**: 4 个独立元件之四：后排行星架与前排内齿圈的组合件，也称被动行星架，是整机的动力输出端。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p134:e3.  
+- **has_value**: 由于后排行星架/前排内齿圈承担动力输出，它既不能当驱动件也不能当固定件；能被驱动或固定的元件因此只剩 3 个，各档位下的具体状态见表 5-8。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p134:e3.  
+- **has_value**: 表5-8 中 1 档一行：输入部件为前排太阳轮，固定部件为后排太阳轮，输出部件为后排行星架/前排内齿圈。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p135:e1.  
+- **has_value**: 表5-8 中 2 档一行：由前排行星架/后排内齿圈输入，前排太阳轮被固定，输出部件仍是后排行星架/前排内齿圈。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p135:e1.  
+- **has_value**: 表5-8 中 3 档一行：前排太阳轮与前排行星架一同作为输入，没有固定部件，输出部件为后排行星架/前排内齿圈。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p135:e1.  
+- **has_value**: 表5-8 中 4 档一行：输入部件为前排行星架/后排内齿圈，前排太阳轮固定，输出部件为后排行星架/前排内齿圈。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p135:e1.  
+- **has_value**: 表5-8 中 R 档一行：前排太阳轮输入，固定部件为前排行星架/后排内齿圈，输出部件为后排行星架/前排内齿圈。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p135:e1.  
+- **has_value**: 10 个换档执行元件按类型划分：离合器 3 个、带式制动器 3 个、片式制动器 1 个、单向离合器 3 个。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p135:e2.  
+- **connects**: 表5-9：离合器 C1 接合时，把变速器输入的动力引至前排行星架/后排内齿圈，使两者连为一体。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p135:e3.  
+- **connects**: 表5-9：离合器 C2 接合时，将输入动力与单向离合器 F1 的外圈连成一体。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p135:e3.  
+- **connects**: 表5-9：离合器 C3 接合时，将输入动力与单向离合器 F2 的外圈连成一体。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p135:e3.  
+- **brakes**: 表5-9：片式制动器 B1 工作时负责对前排太阳轮制动。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p135:e3.  
+- **brakes**: 表5-9：带式制动器 B2 工作时对前排行星架/后排内齿圈制动。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p135:e3.  
+- **brakes**: 表5-9：带式制动器 B3 工作时直接把后排太阳轮制动。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p135:e3.  
+- **brakes**: 表5-9：带式制动器 B4 工作时对单向离合器 F3 的外圈制动。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p135:e3.  
+- **conveys_input_to**: 表5-9：单向离合器 F1 外圈顺时针转动时，把输入动力传给前排太阳轮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p135:e3.  
+- **conveys_input_to**: 表5-9：单向离合器 F2 外圈逆时针转动时，把输入动力传给前排太阳轮。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p135:e3.  
+- **locks**: 表5-9：单向离合器 F3 与制动器 B4 配合使用，能把后排太阳轮锁死在变速器壳体上。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p135:e3.  
+- **has_value**: 该变速器内部集成了主减速器和差速器，因此又被称为自动变速驱动桥。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p135:e4.  
+- **has_value**: 主减速器布置在双排行星齿轮机构的后端，属于单排单级行星齿轮机构式的结构。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p135:e4.  
+- **has_value**: 主减速器里太阳轮充当主动件，内齿圈与壳体固连，行星架则与差速器壳连成一体并作为动力输出件；动力路线为太阳轮传给行星架再输出，因此属于减速传动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p135:e4.  
+- **has_value**: 图5-56 的主减速器/差速器分解图上标注了太阳轮（主动）、内齿圈（固定）、行星架（与差速器壳为一体）、行星齿轮和输出轴。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p135:e5.  
+- **has_value**: 表5-10 的 P 位一行：只有 C3 标记为○（接合但不传力），其余元件均无动作符号。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p136:e2.  
+- **has_value**: 表5-10 的 R 位一行：C3 与 B2 接合传力（●），F2 也处于接合传力状态。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p136:e2.  
+- **has_value**: 表5-10 的 N 位一行：只有 C3 标记为○（接合但不传力），其余元件均无动作符号。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p136:e2.  
+- **has_value**: 表5-10 的 D 位 1 档一行：C3、B4 接合传力（●），F2、F3 亦为接合传力（●）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p136:e2.  
+- **has_value**: 表5-10 的 D 位 2 档一行：C1 接合传力（●），C3 为○（接合但不传力），B4 与 F3 接合传力（●）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p136:e2.  
+- **has_value**: 表5-10 的 D 位 3 档一行：C1、C2 与 F1 接合传力（●），B4 为○（接合但不传力）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p136:e2.  
+- **has_value**: 表5-10 的 D 位 4 档一行：C1 与 B1 接合传力（●），C2 与 B4 为○（接合但不传力）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p136:e2.  
+- **has_value**: 表5-10 的 3 位 1 档一行：C3、B4 接合传力（●），F2、F3 亦为接合传力（●）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p136:e2.  
+- **has_value**: 表5-10 的 3 位 2 档一行：C1 接合传力（●），C3 为○（接合但不传力），B4 与 F3 接合传力（●）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p136:e2.  
+- **has_value**: 表5-10 的 3 位 3 档一行：C1、C2、F1 为●（接合传力），C3 与 F2 标注【●】（反向驱动时接合传力），B4 为○（接合但不传力）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p136:e2.  
+- **has_value**: 表5-10 的 2 位 1 档一行：C3、B4 接合传力（●），F2、F3 亦为接合传力（●）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p136:e2.  
+- **has_value**: 表5-10 的 2 位 2 档一行：C1 与 B3 接合传力（●），B4 为○（接合但不传力）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p136:e2.  
+- **has_value**: 表5-10 的 1 位 1 档一行：C3、B3、F2 为●（接合传力），C2 与 F1 标注【●】（反向驱动时接合传力），B4 为○（接合但不传力）。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p136:e2.  
+- **has_value**: 表5-10 表注给出图例：●代表接合传力，【●】代表反向驱动时接合传力，○代表接合但不传力。  
+  Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p136:e2.  
+- **has_value**: 变速杆放在 P 位或 N 位时：C3 接合并驱动 F2 的外圈，F2 随即锁止，动力传到前排太阳轮；但此时前排太阳轮、前排行星架/后排内齿圈以及后排太阳轮这三个构件中没有一个被固定，全在空转，因此没有动力输出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p136:e1.  
+- **has_value**: D1 档动力流：C3 接合驱动 F2 的外圈，F2 锁止后动力送到前排太阳轮；由于后排行星架/前排内齿圈与车轮相连、可视为固定或限定转速，前排太阳轮便驱动前排行星架/后排内齿圈同向旋转，后排太阳轮随之出现反向旋转趋势；此时 B4 工作、F3 锁止把后排太阳轮固定住，后排行星架/前排内齿圈便被同向减速驱动，车辆前行。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p137:e1.  
+- **has_value**: 由该档分析得出的结论：F2 与 F3 的锁止是动力传递不可缺少的环节；当转矩来自车轮时，前排太阳轮出现同向增速旋转趋势，F2 和 F3 随之滑转，动力无法反向传递，所以 D1 档没有发动机制动效果。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p137:e1.  
+- **has_value**: D2 档动力流：C1 接合，经 2 档驱动套让前排行星架/后排内齿圈旋转；就后行星排而言，后内齿圈是驱动件，后行星架与车轮相连、可视为固定或限定转速，后排太阳轮于是出现反向旋转趋势；B4 工作且 F3 锁止把后排太阳轮固定，后排行星架/前排内齿圈被同向减速驱动，车辆前行。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p137:e2.  
+- **has_value**: D2 档下 C3 仍保持接合，但 F2 处于滑转状态：就前行星排而言，后排行星架/前排内齿圈连着车轮、可视为固定或限定转速，前排太阳轮出现同向增速趋势，因此 F2 超速滑转；同理，D2 档也没有发动机制动效果。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p137:e2.  
+- **has_value**: D3 档动力流：C1 接合并经 2 档驱动套驱动前排行星架/后排内齿圈，同时 C2 接合；前排行星架被驱动，后排行星架/前排内齿圈随车轮相连视为固定或限定转速，前排太阳轮本想同向增速，却被接合的 C2 与锁止的 F1 限制住，转速被压在输入转速；这相当于同时驱动了前排行星架和前排太阳轮，整个行星齿轮机构整体旋转，传动比为 1。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p138:e1.  
+- **has_value**: D3 档反向工况：转矩来自车轮时，前行星架被 C1 驱动、可视为固定或限定转速，前排太阳轮出现减速旋转的趋势，此时单向离合器 F1 超越（打滑），发动机制动效果并不存在。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p138:e1.  
+- **has_value**: D4 档动力流：C1 接合，经 2 档驱动套把动力送往前排行星架/后排内齿圈；B1 工作将前排太阳轮固定，后排行星架/前排内齿圈实现同向增速输出，车辆前行。由于 D4 档的动力传递没有用到单向离合器，因此有发动机制动效果，只是很不明显。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p138:e2.  
+- **has_value**: R 位动力流：C3 接合并驱动 F2 的外圈，F2 锁止后动力送至前排太阳轮；B2 工作将前排行星架固定，后排行星架/前排内齿圈作出反向减速输出，车辆倒向行驶。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p139:e1.  
+- **has_value**: 变速杆处于 3 位时，实际档位只在 1、2、3 档之间变换、不会升到 4 档；手动 3 位中的 1、2 档与 D1、D2 档完全一致、同样没有发动机制动，书中分析的手动 3 档专指其中的实际 3 档状态。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p139:e2.  
+- **has_value**: 手动 3 档（即其实际 3 档状态）的动力流：C1 接合经 2 档驱动套驱动前排行星架/后排内齿圈；C2 接合把前排太阳轮转速压到输入转速；相当于同时驱动前排行星架与前排太阳轮，整个行星齿轮机构整体旋转，传动比为 1。此时 C3 也接合，但不传递动力，只是为了获得发动机制动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p139:e2.  
+- **has_value**: 手动 3 档的发动机制动机理：转矩来自车轮时，前行星架被驱动、可视为固定或限定转速，前排太阳轮出现减速旋转趋势，此时 F1 超速、起不到发动机制动作用；但 C3 在工作、F2 被锁止，F2 与 F1 的锁止方向相反，F2 挡住了前排太阳轮的减速趋势，从而实现发动机制动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv:ev:p139:e2.  

@@ -35,7 +35,7 @@
     {
       "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
       "@type": "auto:KnowledgeGraph",
-      "canonicalJson": "{\"book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"coverage_summary\":{\"assets_processed\":176,\"assets_total\":381,\"pages_blocked\":150,\"pages_processed\":153,\"pages_total\":303,\"sections_closed\":24,\"sections_total\":24},\"generation_receipt\":{\"chapters\":[\"c03s123\",\"c03s3\",\"c04a\",\"c04b\",\"c04c\",\"c04d\",\"c05a\",\"c05b\",\"c05c\",\"c05d\",\"c06a\",\"c06b\",\"c07a\",\"c07b\",\"c07c\",\"c08a\",\"c09zf\",\"c09zg\",\"c09zh\",\"c09zi\",\"c10a\",\"c10b\",\"c11a\",\"c12a\"],\"extractors\":[\"glm-flash-free\",\"kimi-executor\",\"kimi-for-coding\",\"main-session (GLM-5.4)\",\"main-session (k3.1-pro-highspeed)\",\"main-session (k3.1-pro-highspeed, text layer only; chapter taken over after kimi 5h-quota interruption)\"],\"generated_utc\":\"2026-12-03T20:38:32+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"b0d3c1dde4b05b9fdf8a2def34f8bab3a34709cf984bc0b106ec5d70406c53fd\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":21,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":41,\"id\":\"c03s123\",\"label\":\"第三章 阀体的失效与检测 一、二节及三节开头\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":36},{\"end_pdf_page\":52,\"id\":\"c03s3\",\"label\":\"第三章 三、阀体检测方法（续：湿气/真空/气压/光照/摆动等测试法、真空测试台及校验、流量测试）+ 四、巧用油压表开头（pdf 42-52）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":42},{\"end_pdf_page\":58,\"id\":\"c04a\",\"label\":\"第三章末：使用油压表诊断（解码器油压值的局限、油压测试口、使用油压表的五种情况与五条规则、主油压与离合器油路检测口、10% 判据、油泵检查、换档冲击与电控单元命令、读数波动）+ 第四章 阀体的翻新工艺 一、工具的使用：1. 阀体零件卡死后使用的工具（图4-1~4-4）、2. 其他实用小工具（图4-5 清单 1-18，图4-6）、3. 阀体的清洁工具（图4-7）、4. 密封圈的安装工具（起始）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":53},{\"end_pdf_page\":64,\"id\":\"c04b\",\"label\":\"第四章 一、4. 密封圈的安装工具（续：O-Lube 润滑膏与 PTFE 环，图4-8~4-10）+ 二、阀体平面的平整（图4-11~4-15）+ 三、如何建立一个简单实用的阀体修复平台（图4-16、4-17）+ 01M/01N 主调压阀孔铰孔修复的定位与夹紧（图4-18~4-20，未完）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":59},{\"end_pdf_page\":70,\"id\":\"c04c\",\"label\":\"第四章 三（续）铰孔的驱动与去毛刺、平台用于油泵体与 AFL 阀盖板（图4-21~4-25）+ 四、如何延长铰刀的使用寿命（定位不准、失圆、粗糙、偏小的原因，铝屑堆积与 EZE-LAP-HONE，吹气法；图4-26~4-35，末句截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":65},{\"end_pdf_page\":76,\"id\":\"c04d\",\"label\":\"第四章末：吹气法收尾与手工铰孔（图4-36、4-37）+ 第五章 变速器的电磁阀：一、电磁阀的失效与检测（机械/电路失效、供油、加热检查）+ 1. 开关电磁阀（阻值、供电、底座、输入油压、欧姆表/气压/示波器测试）+ 2. 电磁阀组（5R55N）+ 3. 脉宽调制电磁阀开头\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":71},{\"end_pdf_page\":82,\"id\":\"c05a\",\"label\":\"第五章 变速器的电磁阀：3. 脉宽调制电磁阀收尾 + 4. 线性电磁阀（原理对比、表5-1、GM 4T60E 32Hz、AW55-50SN 300Hz、应用与安装、检查要点、09G/AW6 真空测试与热态卡滞检测）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":77},{\"end_pdf_page\":88,\"id\":\"c05b\",\"label\":\"第五章（续）通用 6T40 VFS 电磁阀（600～900Hz、常开/常闭）、ZF6HP 900～1200Hz、有效占空比、低频 250～600Hz、供油与淹没机理、09G N90/N92/N93、AFL 阀与真空测试、6HP 锁止油路、调压阀修复（01M/01N 句截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":83},{\"end_pdf_page\":94,\"id\":\"c05c\",\"label\":\"第五章（续）01M/01N 调压阀磨损、奔驰 722.9 双调压阀、5HP19/01V 小阀板降压阀、09G 双调压阀与阀套改良、爱信线性电磁阀的再制造（分解、铜套更换、压合、接头修复件 59947-60）+ 四、不同流量设计对离合器的作用（引言截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":89},{\"end_pdf_page\":100,\"id\":\"c05d\",\"label\":\"第五章 四、电磁阀不同流量的设计对离合器的作用：1. 线性电磁阀（09G/N92 K1 油路、U660E 高流量直接控制）+ 2. EDS 电磁阀（ZF6HP/6T40/6R80，流量波段与互换性、污染清洗、节流孔扩大法失效）+ 第六章 通用6档变速器的压力开关 第一页\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":95},{\"end_pdf_page\":106,\"id\":\"c06a\",\"label\":\"第六章 通用6档变速器的压力开关：结构与功能、失效与翻新检查、常闭原理、修复包 144510-09K 与工具 124740-TL30、压力开关与油路关系（表6-1）、第二代改动、6T70 电阻与测试台 + 二、维修技巧 1. 电路测试（6T70/75 完整，6L45-6L90 截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":101},{\"end_pdf_page\":112,\"id\":\"c06b\",\"label\":\"第六章（续）6L45-6L90 电路正常值 3.5-6.2Ω + 2. 拆卸密封圈和薄膜 + 3. 组装压力开关（10 步，含 6T40 O 形圈无需专用工具）+ 第七章 大众09G油路故障分析和维修：引言与一、阀体的测试位置首段\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":107},{\"end_pdf_page\":118,\"id\":\"c07a\",\"label\":\"第七章 一、阀体的测试位置：真空测试台保持干燥、图7-1~7-3 测试点、最早失效点与维修菜单 + 二、电磁阀调压阀的检测与修复开头\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":113},{\"end_pdf_page\":124,\"id\":\"c07b\",\"label\":\"第七章 二、电磁阀调压阀的检测与修复收尾（F-15741-TL29PL、阀套安装与乐泰胶、自制工具）+ 三、K2/K3/B1 离合器控制阀（18inHg 真空测试与铰孔改良）+ 四、锁止控制阀（4档与爱信6档差异、降档冲击）+ 五、次级调压阀（SLT/调制油压交叉渗漏、18inHg 与带阀套修复件）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":119},{\"end_pdf_page\":130,\"id\":\"c07c\",\"label\":\"第七章 六、主调压阀和增压阀的检测与修复（09G）+ 七、09G 阀体故障诊断思路（5 条）+ 八、变速器壳体上的 K2 离合器衬套的修复方式（改良衬套 15759-01K、安装 10 步、防滑销孔径 1.58mm 深 9.65mm、最终检验 3 项）+ 第八章 大众09D：引言与一、主调压阀（≥18inHg、铰孔改良）+ 二、次级调压阀开头\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":125},{\"end_pdf_page\":136,\"id\":\"c08a\",\"label\":\"第八章 大众09D：二、次级调压阀收尾（16inHg/18inHg、图8-3/8-4）+ 三、电磁阀调压阀（图8-5/8-6）+ 四、锁止控制阀（图8-7/8-8）+ 图8-9 与表8-1 09D 阀体常见故障诊断 10 行 + 第九章 宝马ZF6HP系列开头与版本识别前半\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":131},{\"end_pdf_page\":142,\"id\":\"c09zf\",\"label\":\"第九章 宝马ZF6HP：版本识别收尾（表9-1 六档型号、图9-1~9-3 两代阀体）+ 电磁阀失效形式 + 油封/密封件 + 五、阀体拆卸 + 六、阀体解体开头（步骤1-2，步骤3 续于 pdf 143）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":137},{\"end_pdf_page\":148,\"id\":\"c09zg\",\"label\":\"第九章 ZF6HP：六、阀体解体收尾（步骤3 撬阀板 图9-17、步骤4 更换阀体隔板、A036/B036 与 A051/B051 隔板互换、95740-051）+ 表9-2 隔板匹配 9 行 + 清洗吹干与真空测试 + 七、阀体检测（一/二代区分、电磁阀调压阀两位置测试、变矩器释放调压阀、第二代 A/E 离合器油压调节阀测试螺栓定位；「最常见磨损位置」续于 pdf 149）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":143},{\"end_pdf_page\":154,\"id\":\"c09zh\",\"label\":\"第九章 ZF6HP：七、阀体检测 1-6 小节（阀体蓄能器老化 图9-27、端塞泄漏、锁止离合器控制阀与变矩器释放调压阀、电磁阀调压阀 6bar/800mA、主调压阀 14/16/18inHg、A 离合器控制阀）+ 表9-3 修包 95740-19K/25K 十六行（词坐标重建）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":149},{\"end_pdf_page\":160,\"id\":\"c09zi\",\"label\":\"第九章 ZF6HP 收尾：七、阀体检测 7-8 小节（D1/E 离合器控制阀 18inHg、润滑控制阀 16inHg、平衡活塞、共用铰刀 F-95740-TL8）+ 图9-42/9-43 十二失效点 + 表9-4 修理方案 12 行（跨页词坐标重建）——第九章完，pdf 160 已进入第十章（仅登记）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":155},{\"end_pdf_page\":166,\"id\":\"c10a\",\"label\":\"第十章 奥迪CVT（01J/01T）油路故障分析和修复：一、UV 可调端塞（螺旋线部位断裂、改良件 33741B-10）+ 二、UV 降压阀（18inHg、33741B-08K + F-33741B-TL8）+ 三、SIV 安全阀（20inHg、33741B-01 + F-33741B-TL1）+ 四、流量速率阀（16inHg、33741B-04K + F-33741B-TL4）+ 五、VSTV 导向阀（01J 33741B-06 / 01T 33741B-07 缺口区分、18inHg）+ 六、KSV 离合器控制阀（两版本、F-33741B-TL2、14/16inHg）+ 七、01T VSPV 阀开头（pdf 166 末截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":161},{\"end_pdf_page\":172,\"id\":\"c10b\",\"label\":\"第十章（续）七、VSPV 阀收尾（01T 独有磨损、01J/01T 阀芯差异、18inHg、33741B-11K）+ 第十一章 日产RE0F10A/RE0F09A：油泵流量控制阀（14inHg、33510N-02/01 与 F-33510N-TL、铰孔 4 点要求 200r/min 上限）、电磁阀供油不足 4 症状与电磁阀调压阀 113741-01K（18inHg）+ 第三节滑轮协调控制开头（图10-16~10-19、11-1~11-8）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":167},{\"end_pdf_page\":178,\"id\":\"c11a\",\"label\":\"第十一章（续）第三节收尾（滑轮油压过高/过低后果）+ 主调压阀孔（18inHg、113741-09K + F-113741-TL9）、次级调压阀孔（JF011E 113741-13K / JF010E 113741-15K + F-113741-TL13）、次滑轮控制阀孔（16inHg、113741-17K/19K + F-113741-TL17）+ 第四节锁止故障（TCC 限压润滑阀、锁止控制阀与阀套 14inHg、113741-04K/11K；图11-9~11-20）+ 第十二章 6L 系列开头（图题疑排印错误两处已注明）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":173},{\"end_pdf_page\":184,\"id\":\"c12a\",\"label\":\"第十二章 通用6L 系列：主调压阀偏载/晃动磨损机理与改良阀（加长工作面+硬阳极电镀层、平衡油路改道 4 步、45° 钻孔角、104520-01K、装复真空 18inHg）+ 离合器增压阀 K/F/B 钢印分工（16inHg、F-104740-TL + 104740-01，适用 6L45/50/80/90）+ 回位补偿调压阀（残余油离心、换档生硬/CPC 故障码、18inHg 免铰孔替换；图12-1~12-12）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":179}],\"source\":{\"drive_file_id\":\"1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"edition\":\"第2版\",\"isbn\":null,\"pdf_page_count\":303,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"b0d3c1dde4b05b9fdf8a2def34f8bab3a34709cf984bc0b106ec5d70406c53fd\",\"title\":\"汽车自动变速器阀体诊断与修复技术（第2版）\"}}",
+      "canonicalJson": "{\"book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"coverage_summary\":{\"assets_processed\":188,\"assets_total\":393,\"pages_blocked\":144,\"pages_processed\":159,\"pages_total\":303,\"sections_closed\":25,\"sections_total\":25},\"generation_receipt\":{\"chapters\":[\"c03s123\",\"c03s3\",\"c04a\",\"c04b\",\"c04c\",\"c04d\",\"c05a\",\"c05b\",\"c05c\",\"c05d\",\"c06a\",\"c06b\",\"c07a\",\"c07b\",\"c07c\",\"c08a\",\"c09zf\",\"c09zg\",\"c09zh\",\"c09zi\",\"c10a\",\"c10b\",\"c11a\",\"c12a\",\"c12b\"],\"extractors\":[\"glm-flash-free\",\"kimi-executor\",\"kimi-for-coding\",\"main-session (GLM-5.4)\",\"main-session (k3.1-pro-highspeed)\",\"main-session (k3.1-pro-highspeed, text layer only; chapter taken over after kimi 5h-quota interruption)\"],\"generated_utc\":\"2026-12-03T21:13:05+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"b0d3c1dde4b05b9fdf8a2def34f8bab3a34709cf984bc0b106ec5d70406c53fd\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":22,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":41,\"id\":\"c03s123\",\"label\":\"第三章 阀体的失效与检测 一、二节及三节开头\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":36},{\"end_pdf_page\":52,\"id\":\"c03s3\",\"label\":\"第三章 三、阀体检测方法（续：湿气/真空/气压/光照/摆动等测试法、真空测试台及校验、流量测试）+ 四、巧用油压表开头（pdf 42-52）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":42},{\"end_pdf_page\":58,\"id\":\"c04a\",\"label\":\"第三章末：使用油压表诊断（解码器油压值的局限、油压测试口、使用油压表的五种情况与五条规则、主油压与离合器油路检测口、10% 判据、油泵检查、换档冲击与电控单元命令、读数波动）+ 第四章 阀体的翻新工艺 一、工具的使用：1. 阀体零件卡死后使用的工具（图4-1~4-4）、2. 其他实用小工具（图4-5 清单 1-18，图4-6）、3. 阀体的清洁工具（图4-7）、4. 密封圈的安装工具（起始）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":53},{\"end_pdf_page\":64,\"id\":\"c04b\",\"label\":\"第四章 一、4. 密封圈的安装工具（续：O-Lube 润滑膏与 PTFE 环，图4-8~4-10）+ 二、阀体平面的平整（图4-11~4-15）+ 三、如何建立一个简单实用的阀体修复平台（图4-16、4-17）+ 01M/01N 主调压阀孔铰孔修复的定位与夹紧（图4-18~4-20，未完）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":59},{\"end_pdf_page\":70,\"id\":\"c04c\",\"label\":\"第四章 三（续）铰孔的驱动与去毛刺、平台用于油泵体与 AFL 阀盖板（图4-21~4-25）+ 四、如何延长铰刀的使用寿命（定位不准、失圆、粗糙、偏小的原因，铝屑堆积与 EZE-LAP-HONE，吹气法；图4-26~4-35，末句截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":65},{\"end_pdf_page\":76,\"id\":\"c04d\",\"label\":\"第四章末：吹气法收尾与手工铰孔（图4-36、4-37）+ 第五章 变速器的电磁阀：一、电磁阀的失效与检测（机械/电路失效、供油、加热检查）+ 1. 开关电磁阀（阻值、供电、底座、输入油压、欧姆表/气压/示波器测试）+ 2. 电磁阀组（5R55N）+ 3. 脉宽调制电磁阀开头\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":71},{\"end_pdf_page\":82,\"id\":\"c05a\",\"label\":\"第五章 变速器的电磁阀：3. 脉宽调制电磁阀收尾 + 4. 线性电磁阀（原理对比、表5-1、GM 4T60E 32Hz、AW55-50SN 300Hz、应用与安装、检查要点、09G/AW6 真空测试与热态卡滞检测）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":77},{\"end_pdf_page\":88,\"id\":\"c05b\",\"label\":\"第五章（续）通用 6T40 VFS 电磁阀（600～900Hz、常开/常闭）、ZF6HP 900～1200Hz、有效占空比、低频 250～600Hz、供油与淹没机理、09G N90/N92/N93、AFL 阀与真空测试、6HP 锁止油路、调压阀修复（01M/01N 句截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":83},{\"end_pdf_page\":94,\"id\":\"c05c\",\"label\":\"第五章（续）01M/01N 调压阀磨损、奔驰 722.9 双调压阀、5HP19/01V 小阀板降压阀、09G 双调压阀与阀套改良、爱信线性电磁阀的再制造（分解、铜套更换、压合、接头修复件 59947-60）+ 四、不同流量设计对离合器的作用（引言截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":89},{\"end_pdf_page\":100,\"id\":\"c05d\",\"label\":\"第五章 四、电磁阀不同流量的设计对离合器的作用：1. 线性电磁阀（09G/N92 K1 油路、U660E 高流量直接控制）+ 2. EDS 电磁阀（ZF6HP/6T40/6R80，流量波段与互换性、污染清洗、节流孔扩大法失效）+ 第六章 通用6档变速器的压力开关 第一页\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":95},{\"end_pdf_page\":106,\"id\":\"c06a\",\"label\":\"第六章 通用6档变速器的压力开关：结构与功能、失效与翻新检查、常闭原理、修复包 144510-09K 与工具 124740-TL30、压力开关与油路关系（表6-1）、第二代改动、6T70 电阻与测试台 + 二、维修技巧 1. 电路测试（6T70/75 完整，6L45-6L90 截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":101},{\"end_pdf_page\":112,\"id\":\"c06b\",\"label\":\"第六章（续）6L45-6L90 电路正常值 3.5-6.2Ω + 2. 拆卸密封圈和薄膜 + 3. 组装压力开关（10 步，含 6T40 O 形圈无需专用工具）+ 第七章 大众09G油路故障分析和维修：引言与一、阀体的测试位置首段\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":107},{\"end_pdf_page\":118,\"id\":\"c07a\",\"label\":\"第七章 一、阀体的测试位置：真空测试台保持干燥、图7-1~7-3 测试点、最早失效点与维修菜单 + 二、电磁阀调压阀的检测与修复开头\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":113},{\"end_pdf_page\":124,\"id\":\"c07b\",\"label\":\"第七章 二、电磁阀调压阀的检测与修复收尾（F-15741-TL29PL、阀套安装与乐泰胶、自制工具）+ 三、K2/K3/B1 离合器控制阀（18inHg 真空测试与铰孔改良）+ 四、锁止控制阀（4档与爱信6档差异、降档冲击）+ 五、次级调压阀（SLT/调制油压交叉渗漏、18inHg 与带阀套修复件）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":119},{\"end_pdf_page\":130,\"id\":\"c07c\",\"label\":\"第七章 六、主调压阀和增压阀的检测与修复（09G）+ 七、09G 阀体故障诊断思路（5 条）+ 八、变速器壳体上的 K2 离合器衬套的修复方式（改良衬套 15759-01K、安装 10 步、防滑销孔径 1.58mm 深 9.65mm、最终检验 3 项）+ 第八章 大众09D：引言与一、主调压阀（≥18inHg、铰孔改良）+ 二、次级调压阀开头\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":125},{\"end_pdf_page\":136,\"id\":\"c08a\",\"label\":\"第八章 大众09D：二、次级调压阀收尾（16inHg/18inHg、图8-3/8-4）+ 三、电磁阀调压阀（图8-5/8-6）+ 四、锁止控制阀（图8-7/8-8）+ 图8-9 与表8-1 09D 阀体常见故障诊断 10 行 + 第九章 宝马ZF6HP系列开头与版本识别前半\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":131},{\"end_pdf_page\":142,\"id\":\"c09zf\",\"label\":\"第九章 宝马ZF6HP：版本识别收尾（表9-1 六档型号、图9-1~9-3 两代阀体）+ 电磁阀失效形式 + 油封/密封件 + 五、阀体拆卸 + 六、阀体解体开头（步骤1-2，步骤3 续于 pdf 143）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":137},{\"end_pdf_page\":148,\"id\":\"c09zg\",\"label\":\"第九章 ZF6HP：六、阀体解体收尾（步骤3 撬阀板 图9-17、步骤4 更换阀体隔板、A036/B036 与 A051/B051 隔板互换、95740-051）+ 表9-2 隔板匹配 9 行 + 清洗吹干与真空测试 + 七、阀体检测（一/二代区分、电磁阀调压阀两位置测试、变矩器释放调压阀、第二代 A/E 离合器油压调节阀测试螺栓定位；「最常见磨损位置」续于 pdf 149）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":143},{\"end_pdf_page\":154,\"id\":\"c09zh\",\"label\":\"第九章 ZF6HP：七、阀体检测 1-6 小节（阀体蓄能器老化 图9-27、端塞泄漏、锁止离合器控制阀与变矩器释放调压阀、电磁阀调压阀 6bar/800mA、主调压阀 14/16/18inHg、A 离合器控制阀）+ 表9-3 修包 95740-19K/25K 十六行（词坐标重建）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":149},{\"end_pdf_page\":160,\"id\":\"c09zi\",\"label\":\"第九章 ZF6HP 收尾：七、阀体检测 7-8 小节（D1/E 离合器控制阀 18inHg、润滑控制阀 16inHg、平衡活塞、共用铰刀 F-95740-TL8）+ 图9-42/9-43 十二失效点 + 表9-4 修理方案 12 行（跨页词坐标重建）——第九章完，pdf 160 已进入第十章（仅登记）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":155},{\"end_pdf_page\":166,\"id\":\"c10a\",\"label\":\"第十章 奥迪CVT（01J/01T）油路故障分析和修复：一、UV 可调端塞（螺旋线部位断裂、改良件 33741B-10）+ 二、UV 降压阀（18inHg、33741B-08K + F-33741B-TL8）+ 三、SIV 安全阀（20inHg、33741B-01 + F-33741B-TL1）+ 四、流量速率阀（16inHg、33741B-04K + F-33741B-TL4）+ 五、VSTV 导向阀（01J 33741B-06 / 01T 33741B-07 缺口区分、18inHg）+ 六、KSV 离合器控制阀（两版本、F-33741B-TL2、14/16inHg）+ 七、01T VSPV 阀开头（pdf 166 末截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":161},{\"end_pdf_page\":172,\"id\":\"c10b\",\"label\":\"第十章（续）七、VSPV 阀收尾（01T 独有磨损、01J/01T 阀芯差异、18inHg、33741B-11K）+ 第十一章 日产RE0F10A/RE0F09A：油泵流量控制阀（14inHg、33510N-02/01 与 F-33510N-TL、铰孔 4 点要求 200r/min 上限）、电磁阀供油不足 4 症状与电磁阀调压阀 113741-01K（18inHg）+ 第三节滑轮协调控制开头（图10-16~10-19、11-1~11-8）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":167},{\"end_pdf_page\":178,\"id\":\"c11a\",\"label\":\"第十一章（续）第三节收尾（滑轮油压过高/过低后果）+ 主调压阀孔（18inHg、113741-09K + F-113741-TL9）、次级调压阀孔（JF011E 113741-13K / JF010E 113741-15K + F-113741-TL13）、次滑轮控制阀孔（16inHg、113741-17K/19K + F-113741-TL17）+ 第四节锁止故障（TCC 限压润滑阀、锁止控制阀与阀套 14inHg、113741-04K/11K；图11-9~11-20）+ 第十二章 6L 系列开头（图题疑排印错误两处已注明）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":173},{\"end_pdf_page\":184,\"id\":\"c12a\",\"label\":\"第十二章 通用6L 系列：主调压阀偏载/晃动磨损机理与改良阀（加长工作面+硬阳极电镀层、平衡油路改道 4 步、45° 钻孔角、104520-01K、装复真空 18inHg）+ 离合器增压阀 K/F/B 钢印分工（16inHg、F-104740-TL + 104740-01，适用 6L45/50/80/90）+ 回位补偿调压阀（残余油离心、换档生硬/CPC 故障码、18inHg 免铰孔替换；图12-1~12-12）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":179},{\"end_pdf_page\":190,\"id\":\"c12b\",\"label\":\"第十二章（续）4.主油压增压阀（高性能增压阀三曲线、表12-1 十一行症状/修包/工具）+ 5.阀体分解图（图12-15~12-17 图例经 300dpi 裁块读取、表12-2 十档位×12列矩阵）+ 二、6T系列开头（图12-18 十标注框、144740 系列零件号、16inHg、48/115 lbf/in²；图12-13~12-21）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":185}],\"source\":{\"drive_file_id\":\"1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"edition\":\"第2版\",\"isbn\":null,\"pdf_page_count\":303,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"b0d3c1dde4b05b9fdf8a2def34f8bab3a34709cf984bc0b106ec5d70406c53fd\",\"title\":\"汽车自动变速器阀体诊断与修复技术（第2版）\"}}",
       "ontologyVersion": "automotive-books-kg-ontology-1.0",
       "reviewStatus": "GENERATED_REVIEW_PENDING",
       "schemaVersion": "1.0.0"
@@ -5913,6 +5913,396 @@
       "domain": "",
       "kind": "phenomenon",
       "label": "电磁阀输出油压不正常"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2501",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "通用6L系列6档自动变速器",
+      "canonicalJson": "{\"applicability\":\"通用6L系列6档自动变速器\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2501\",\"kind\":\"System\",\"label\":\"6L系列阀体\"}",
+      "domain": "",
+      "kind": "System",
+      "label": "6L系列阀体"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2502",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "通用6L系列",
+      "canonicalJson": "{\"applicability\":\"通用6L系列\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2502\",\"kind\":\"Component\",\"label\":\"主调压阀\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "主调压阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2506",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "通用6L系列",
+      "canonicalJson": "{\"applicability\":\"通用6L系列\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2506\",\"kind\":\"Component\",\"label\":\"离合器增压阀\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "离合器增压阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2518",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "通用6L系列",
+      "canonicalJson": "{\"applicability\":\"通用6L系列\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2518\",\"kind\":\"Component\",\"label\":\"增压阀总成\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "增压阀总成"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2533",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "6L系列",
+      "canonicalJson": "{\"applicability\":\"6L系列\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2533\",\"kind\":\"Document\",\"label\":\"图12-13 通用6L系列的高性能增压阀\"}",
+      "domain": "",
+      "kind": "Document",
+      "label": "图12-13 通用6L系列的高性能增压阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2534",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "6L45～6L90",
+      "canonicalJson": "{\"applicability\":\"6L45～6L90\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2534\",\"kind\":\"Component\",\"label\":\"高性能增压阀（6L系列主油路增压阀改良件）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "高性能增压阀（6L系列主油路增压阀改良件）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2535",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "6L系列",
+      "canonicalJson": "{\"applicability\":\"6L系列\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2535\",\"kind\":\"Method\",\"label\":\"仅改增压弹簧的传统提压法\"}",
+      "domain": "",
+      "kind": "Method",
+      "label": "仅改增压弹簧的传统提压法"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2536",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "6L系列",
+      "canonicalJson": "{\"applicability\":\"6L系列\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2536\",\"kind\":\"Document\",\"label\":\"图12-14 不同方法的增压效果\"}",
+      "domain": "",
+      "kind": "Document",
+      "label": "图12-14 不同方法的增压效果"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2537",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "6L系列",
+      "canonicalJson": "{\"applicability\":\"6L系列\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2537\",\"kind\":\"Document\",\"label\":\"图12-15 通用6L系列的阀体失效点\"}",
+      "domain": "",
+      "kind": "Document",
+      "label": "图12-15 通用6L系列的阀体失效点"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2538",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "6L系列",
+      "canonicalJson": "{\"applicability\":\"6L系列\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2538\",\"kind\":\"Document\",\"label\":\"表12-1 阀体失效点和修复方案列表\"}",
+      "domain": "",
+      "kind": "Document",
+      "label": "表12-1 阀体失效点和修复方案列表"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2539",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "通用6L系列",
+      "canonicalJson": "{\"applicability\":\"通用6L系列\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2539\",\"kind\":\"Component\",\"label\":\"锁止调压阀（6L系列）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "锁止调压阀（6L系列）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2540",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "通用6L系列",
+      "canonicalJson": "{\"applicability\":\"通用6L系列\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2540\",\"kind\":\"Component\",\"label\":\"变矩器供油限压阀（6L系列）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "变矩器供油限压阀（6L系列）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2541",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "通用6L系列",
+      "canonicalJson": "{\"applicability\":\"通用6L系列\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2541\",\"kind\":\"Component\",\"label\":\"补偿供油调压阀（6L系列）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "补偿供油调压阀（6L系列）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2542",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "通用6L系列",
+      "canonicalJson": "{\"applicability\":\"通用6L系列\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2542\",\"kind\":\"Component\",\"label\":\"AFL阀（6L系列）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "AFL阀（6L系列）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2543",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "通用6L系列",
+      "canonicalJson": "{\"applicability\":\"通用6L系列\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2543\",\"kind\":\"Material\",\"label\":\"增大型主调压阀和增压阀（104520-07K）\"}",
+      "domain": "",
+      "kind": "Material",
+      "label": "增大型主调压阀和增压阀（104520-07K）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2544",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "6L80",
+      "canonicalJson": "{\"applicability\":\"6L80\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2544\",\"kind\":\"Document\",\"label\":\"图12-16 油泵和下阀板\"}",
+      "domain": "",
+      "kind": "Document",
+      "label": "图12-16 油泵和下阀板"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2545",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "通用6L系列",
+      "canonicalJson": "{\"applicability\":\"通用6L系列\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2545\",\"kind\":\"Component\",\"label\":\"端塞（6L系列阀体，6个）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "端塞（6L系列阀体，6个）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2546",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "通用6L系列",
+      "canonicalJson": "{\"applicability\":\"通用6L系列\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2546\",\"kind\":\"Component\",\"label\":\"离合器选择弹簧（6L系列）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "离合器选择弹簧（6L系列）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2547",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "通用6L系列",
+      "canonicalJson": "{\"applicability\":\"通用6L系列\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2547\",\"kind\":\"Component\",\"label\":\"中心支撑密封件（6L系列）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "中心支撑密封件（6L系列）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2548",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "6L80",
+      "canonicalJson": "{\"applicability\":\"6L80\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2548\",\"kind\":\"Document\",\"label\":\"图12-17 上阀板\"}",
+      "domain": "",
+      "kind": "Document",
+      "label": "图12-17 上阀板"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2549",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "6L系列",
+      "canonicalJson": "{\"applicability\":\"6L系列\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2549\",\"kind\":\"Document\",\"label\":\"表12-2 电磁阀和离合器在各档位应用表\"}",
+      "domain": "",
+      "kind": "Document",
+      "label": "表12-2 电磁阀和离合器在各档位应用表"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2550",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "6T40第一代",
+      "canonicalJson": "{\"applicability\":\"6T40第一代\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2550\",\"kind\":\"Component\",\"label\":\"3-5-倒档离合器调压阀（6T40）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "3-5-倒档离合器调压阀（6T40）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2551",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "6T40第一代",
+      "canonicalJson": "{\"applicability\":\"6T40第一代\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2551\",\"kind\":\"Component\",\"label\":\"1-2-3-4档离合器调压阀（6T40）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "1-2-3-4档离合器调压阀（6T40）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2552",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "6T40第一代",
+      "canonicalJson": "{\"applicability\":\"6T40第一代\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2552\",\"kind\":\"Component\",\"label\":\"1-2-3-4档离合器增压阀（6T40）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "1-2-3-4档离合器增压阀（6T40）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2553",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "6T40第一代",
+      "canonicalJson": "{\"applicability\":\"6T40第一代\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2553\",\"kind\":\"Component\",\"label\":\"低速倒档4-5-6档离合器调压阀（6T40）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "低速倒档4-5-6档离合器调压阀（6T40）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2554",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "6T40第一代",
+      "canonicalJson": "{\"applicability\":\"6T40第一代\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2554\",\"kind\":\"Component\",\"label\":\"补偿供油调节阀（6T40）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "补偿供油调节阀（6T40）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2555",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "6T40第一代",
+      "canonicalJson": "{\"applicability\":\"6T40第一代\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2555\",\"kind\":\"Component\",\"label\":\"2-6档离合器调压阀（6T40）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "2-6档离合器调压阀（6T40）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2556",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "6T40第一代",
+      "canonicalJson": "{\"applicability\":\"6T40第一代\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2556\",\"kind\":\"Component\",\"label\":\"TCC调压接合阀（6T40）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "TCC调压接合阀（6T40）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2557",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "6T40第一代",
+      "canonicalJson": "{\"applicability\":\"6T40第一代\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2557\",\"kind\":\"Component\",\"label\":\"离合器切换阀（6T40）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "离合器切换阀（6T40）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2558",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "6T40第一代",
+      "canonicalJson": "{\"applicability\":\"6T40第一代\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2558\",\"kind\":\"Component\",\"label\":\"执行供油限压阀AFL（6T40）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "执行供油限压阀AFL（6T40）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2559",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "6T40第一代",
+      "canonicalJson": "{\"applicability\":\"6T40第一代\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2559\",\"kind\":\"Component\",\"label\":\"带密封圈的端塞（6T40）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "带密封圈的端塞（6T40）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2560",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "6T40第一代",
+      "canonicalJson": "{\"applicability\":\"6T40第一代\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2560\",\"kind\":\"Document\",\"label\":\"图12-18 前阀板的真空测试位置\"}",
+      "domain": "",
+      "kind": "Document",
+      "label": "图12-18 前阀板的真空测试位置"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2561",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "6T40/6T45/6T50第一代；前驱通用别克和雪佛兰车型",
+      "canonicalJson": "{\"applicability\":\"6T40/6T45/6T50第一代；前驱通用别克和雪佛兰车型\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2561\",\"kind\":\"System\",\"label\":\"6T系列阀体（6T40/45/50，第一代）\"}",
+      "domain": "",
+      "kind": "System",
+      "label": "6T系列阀体（6T40/45/50，第一代）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2562",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "6T40第一代",
+      "canonicalJson": "{\"applicability\":\"6T40第一代\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2562\",\"kind\":\"Document\",\"label\":\"图12-19 油泵体\"}",
+      "domain": "",
+      "kind": "Document",
+      "label": "图12-19 油泵体"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2563",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "6T40第一代",
+      "canonicalJson": "{\"applicability\":\"6T40第一代\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2563\",\"kind\":\"Component\",\"label\":\"电磁阀调压阀（6T40）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "电磁阀调压阀（6T40）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2564",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "6T40第一代",
+      "canonicalJson": "{\"applicability\":\"6T40第一代\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2564\",\"kind\":\"Component\",\"label\":\"主调压阀（6T40）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "主调压阀（6T40）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2565",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "6T40第一代",
+      "canonicalJson": "{\"applicability\":\"6T40第一代\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2565\",\"kind\":\"Component\",\"label\":\"TCC控制阀（6T40）\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "TCC控制阀（6T40）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2566",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "6T40第一代",
+      "canonicalJson": "{\"applicability\":\"6T40第一代\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2566\",\"kind\":\"Document\",\"label\":\"图12-20 6T40电磁阀调压阀修复件\"}",
+      "domain": "",
+      "kind": "Document",
+      "label": "图12-20 6T40电磁阀调压阀修复件"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2567",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "6T40第一代",
+      "canonicalJson": "{\"applicability\":\"6T40第一代\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2567\",\"kind\":\"Document\",\"label\":\"图12-21 6T40电磁阀调压阀的真空测试\"}",
+      "domain": "",
+      "kind": "Document",
+      "label": "图12-21 6T40电磁阀调压阀的真空测试"
     },
     {
       "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k26",
@@ -38509,6 +38899,1958 @@
       "value": "回位补偿调压油路的测试位置"
     },
     {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0001",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"急\",\"加\",\"速\",\"或\",\"载\",\"荷\",\"很\",\"重\",\"的\",\"驾\",\"驶\",\"工\",\"况\",\"适用对象: 6L系列\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0001\",\"object_id\":null,\"predicate\":\"serves\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"6L系列变速器主要装在大转矩后驱车上；急加速或重载行驶时离合器会因转矩容量不足而打滑，引起换档滞后甚至摩擦片烧毁；内部磨损增多还会带来更多油路泄漏点，关键油压因此难以及时调高，衍生出多种换档问题。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2501\",\"unknowns\":\"\",\"value\":\"转矩较大的后驱车型\"}",
+      "conditions": [
+        "急",
+        "加",
+        "速",
+        "或",
+        "载",
+        "荷",
+        "很",
+        "重",
+        "的",
+        "驾",
+        "驶",
+        "工",
+        "况",
+        "适用对象: 6L系列"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e1"
+      ],
+      "measurement": null,
+      "predicate": "serves",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "6L系列变速器主要装在大转矩后驱车上；急加速或重载行驶时离合器会因转矩容量不足而打滑，引起换档滞后甚至摩擦片烧毁；内部磨损增多还会带来更多油路泄漏点，关键油压因此难以及时调高，衍生出多种换档问题。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2501",
+      "unknowns": "",
+      "value": "转矩较大的后驱车型"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0002",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6L系列\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0002\",\"object_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2502\",\"predicate\":\"drives\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"主油路增压阀的职能是按外界载荷的需要推动主调压阀移动，借此对系统主油压进行调节。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2518\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 6L系列"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2502",
+      "predicate": "drives",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "主油路增压阀的职能是按外界载荷的需要推动主调压阀移动，借此对系统主油压进行调节。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2518",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0003",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6L系列\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0003\",\"object_id\":null,\"predicate\":\"responds_to\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"只要系统主油压能跟着节气门开度及时调到所需值，许多换档问题往往就能被弥补；对阀体内部油路不够了解时，先想办法抬高主油压是个快捷的初步处理思路。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2501\",\"unknowns\":\"\",\"value\":\"主油压按节气门开度及时调整到所需值可弥补很多换档问题；对阀体内部油路不熟悉时，提升系统主油压是快捷的初步解决方法\"}",
+      "conditions": [
+        "适用对象: 6L系列"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e1"
+      ],
+      "measurement": null,
+      "predicate": "responds_to",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "只要系统主油压能跟着节气门开度及时调到所需值，许多换档问题往往就能被弥补；对阀体内部油路不够了解时，先想办法抬高主油压是个快捷的初步处理思路。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2501",
+      "unknowns": "",
+      "value": "主油压按节气门开度及时调整到所需值可弥补很多换档问题；对阀体内部油路不熟悉时，提升系统主油压是快捷的初步解决方法"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0004",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6L系列\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0004\",\"object_id\":null,\"predicate\":\"benefits_from\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"抬高系统主油压带来的性能收益：离合器最大转矩接合力更强，摩擦片打滑得以避免和减少，发动机动力能更有效地传给变速器，换档动作也变得更加干脆。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2501\",\"unknowns\":\"\",\"value\":\"增强离合器最大转矩接合力；减少摩擦片打滑；动力传递更充分；换档更干脆\"}",
+      "conditions": [
+        "适用对象: 6L系列"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e1"
+      ],
+      "measurement": null,
+      "predicate": "benefits_from",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "抬高系统主油压带来的性能收益：离合器最大转矩接合力更强，摩擦片打滑得以避免和减少，发动机动力能更有效地传给变速器，换档动作也变得更加干脆。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2501",
+      "unknowns": "",
+      "value": "增强离合器最大转矩接合力；减少摩擦片打滑；动力传递更充分；换档更干脆"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0005",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"车\",\"辆\",\"低\",\"速\",\"行\",\"驶\",\"工\",\"况\",\"适用对象: 6L系列\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0005\",\"object_id\":null,\"predicate\":\"results_in\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"不顾内部工作机理、只用换弹簧的办法一味抬高主油压会产生副作用：低速行驶时系统油压偏高会引起换档冲击，油泵工作载荷过大使其寿命大幅缩短。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2535\",\"unknowns\":\"\",\"value\":\"低速行驶换档冲击；油泵寿命大幅缩短\"}",
+      "conditions": [
+        "车",
+        "辆",
+        "低",
+        "速",
+        "行",
+        "驶",
+        "工",
+        "况",
+        "适用对象: 6L系列"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e1"
+      ],
+      "measurement": null,
+      "predicate": "results_in",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "不顾内部工作机理、只用换弹簧的办法一味抬高主油压会产生副作用：低速行驶时系统油压偏高会引起换档冲击，油泵工作载荷过大使其寿命大幅缩短。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2535",
+      "unknowns": "",
+      "value": "低速行驶换档冲击；油泵寿命大幅缩短"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0006",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6L系列\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0006\",\"object_id\":null,\"predicate\":\"has_limit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"真正需要改良的是转矩需求增大时系统油压随之迅速上升的能力，即提高油压曲线的斜率，而不是把曲线整体抬高；仅仅更换弹簧改变不了曲线斜率。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2535\",\"unknowns\":\"\",\"value\":\"只改弹簧无法改变油压曲线的斜率\"}",
+      "conditions": [
+        "适用对象: 6L系列"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_limit",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "真正需要改良的是转矩需求增大时系统油压随之迅速上升的能力，即提高油压曲线的斜率，而不是把曲线整体抬高；仅仅更换弹簧改变不了曲线斜率。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2535",
+      "unknowns": "",
+      "value": "只改弹簧无法改变油压曲线的斜率"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0007",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6L系列\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0007\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-14图面：纵轴标主油压（低→高），横轴标EPC/转矩信号压（低→高），图题内注明比较主油压提升的不同方法效果；图中画出OE原厂、高性能增压阀、改弹簧三条曲线，改弹簧在原书为红色虚线，曲线两端用A、B配箭头标注差值。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2536\",\"unknowns\":\"A/B两点与各曲线的精确对应关系在150dpi下不完全可辨；虚线颜色按正文描述记录为红色，灰度页图无法核实颜色\",\"value\":\"不同方法的增压效果\"}",
+      "conditions": [
+        "适用对象: 6L系列"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e3"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-14图面：纵轴标主油压（低→高），横轴标EPC/转矩信号压（低→高），图题内注明比较主油压提升的不同方法效果；图中画出OE原厂、高性能增压阀、改弹簧三条曲线，改弹簧在原书为红色虚线，曲线两端用A、B配箭头标注差值。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2536",
+      "unknowns": "A/B两点与各曲线的精确对应关系在150dpi下不完全可辨；虚线颜色按正文描述记录为红色，灰度页图无法核实颜色",
+      "value": "不同方法的增压效果"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0008",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6L45～6L90\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0008\",\"object_id\":null,\"predicate\":\"has_design\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"这款高性能增压阀采用更高的增压比设计，阀芯、阀套与增压弹簧都做了改进，能在提升性能的同时不带来影响驾驶感或损害变速器的副作用；从6L45到6L90的所有6L系列变速器都能使用，直接替换安装、不需任何机加工。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2534\",\"unknowns\":\"\",\"value\":\"更高的增压比设计；阀芯、阀套、增压弹簧均改进；直接替换、无需任何机加工\"}",
+      "conditions": [
+        "适用对象: 6L45～6L90"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_design",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "这款高性能增压阀采用更高的增压比设计，阀芯、阀套与增压弹簧都做了改进，能在提升性能的同时不带来影响驾驶感或损害变速器的副作用；从6L45到6L90的所有6L系列变速器都能使用，直接替换安装、不需任何机加工。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2534",
+      "unknowns": "",
+      "value": "更高的增压比设计；阀芯、阀套、增压弹簧均改进；直接替换、无需任何机加工"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0009",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6L45～6L90\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0009\",\"object_id\":null,\"predicate\":\"results_in\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"按书中所述，装上这款高性能增压阀后驾驶时会感觉换档速度加快，换档变得紧凑干脆且没有冲击感。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2534\",\"unknowns\":\"\",\"value\":\"换档速度加快、紧凑干脆、无冲击感\"}",
+      "conditions": [
+        "适用对象: 6L45～6L90"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e1"
+      ],
+      "measurement": null,
+      "predicate": "results_in",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "按书中所述，装上这款高性能增压阀后驾驶时会感觉换档速度加快，换档变得紧凑干脆且没有冲击感。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2534",
+      "unknowns": "",
+      "value": "换档速度加快、紧凑干脆、无冲击感"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0010",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6L系列\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0010\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-13照片示出该总成的两个零件并带引出标注：高性能调压弹簧与高性能增压阀，弹簧旁另印有代号6L80-LB1。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2534\",\"unknowns\":\"\",\"value\":\"图面标注：高性能调压弹簧、高性能增压阀、6L80-LB1\"}",
+      "conditions": [
+        "适用对象: 6L系列"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e2"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-13照片示出该总成的两个零件并带引出标注：高性能调压弹簧与高性能增压阀，弹簧旁另印有代号6L80-LB1。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2534",
+      "unknowns": "",
+      "value": "图面标注：高性能调压弹簧、高性能增压阀、6L80-LB1"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0011",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6L系列\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0011\",\"object_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2501\",\"predicate\":\"covers\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"图12-15和表12-1汇总了6L系列阀体更全面的常见失效部位及其引发的症状，并且每一项都配有相应的修复方案。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2538\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 6L系列"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2501",
+      "predicate": "covers",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "图12-15和表12-1汇总了6L系列阀体更全面的常见失效部位及其引发的症状，并且每一项都配有相应的修复方案。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2538",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0012",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6L系列\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0012\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-15为6L系列阀体总成的爆炸图，油泵、上下阀板及各阀与弹簧零件分离摆放，图上以编号1～11指示各失效点位置。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2537\",\"unknowns\":\"编号与表12-1行号的逐一对应关系未在图面或正文文字中明示，仅两者数量一致（均为11）\",\"value\":\"通用6L系列的阀体失效点\"}",
+      "conditions": [
+        "适用对象: 6L系列"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e2"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-15为6L系列阀体总成的爆炸图，油泵、上下阀板及各阀与弹簧零件分离摆放，图上以编号1～11指示各失效点位置。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2537",
+      "unknowns": "编号与表12-1行号的逐一对应关系未在图面或正文文字中明示，仅两者数量一致（均为11）",
+      "value": "通用6L系列的阀体失效点"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0013",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 通用6L系列阀体\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0013\",\"object_id\":null,\"predicate\":\"may_indicate\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表12-1第1行：锁止调压阀部位失效时对应症状为故障码741/742、锁止滑差过大或锁止冲击；修复零件104740-07K，工具F-104740-TL7。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2539\",\"unknowns\":\"\",\"value\":\"故障码741/742；锁止滑差过大/锁止冲击\"}",
+      "conditions": [
+        "适用对象: 通用6L系列阀体"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e3"
+      ],
+      "measurement": null,
+      "predicate": "may_indicate",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表12-1第1行：锁止调压阀部位失效时对应症状为故障码741/742、锁止滑差过大或锁止冲击；修复零件104740-07K，工具F-104740-TL7。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2539",
+      "unknowns": "",
+      "value": "故障码741/742；锁止滑差过大/锁止冲击"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0014",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 通用6L系列阀体\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0014\",\"object_id\":null,\"predicate\":\"may_indicate\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表12-1第2行：变矩器供油限压阀部位失效时对应症状为锁止打滑与变矩器过热；修复零件104520-11，工具F-104520-TL11C。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2540\",\"unknowns\":\"\",\"value\":\"锁止打滑；变矩器过热\"}",
+      "conditions": [
+        "适用对象: 通用6L系列阀体"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e3"
+      ],
+      "measurement": null,
+      "predicate": "may_indicate",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表12-1第2行：变矩器供油限压阀部位失效时对应症状为锁止打滑与变矩器过热；修复零件104520-11，工具F-104520-TL11C。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2540",
+      "unknowns": "",
+      "value": "锁止打滑；变矩器过热"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0015",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 通用6L系列阀体\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0015\",\"object_id\":null,\"predicate\":\"may_indicate\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表12-1第3行：主油路增压阀部位失效时对应症状为换档疲软与主油压增压不足；修复用104520-01K，无需专用工具。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2518\",\"unknowns\":\"\",\"value\":\"换档疲软；主油压增压不足\"}",
+      "conditions": [
+        "适用对象: 通用6L系列阀体"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e3"
+      ],
+      "measurement": null,
+      "predicate": "may_indicate",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表12-1第3行：主油路增压阀部位失效时对应症状为换档疲软与主油压增压不足；修复用104520-01K，无需专用工具。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2518",
+      "unknowns": "",
+      "value": "换档疲软；主油压增压不足"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0016",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 通用6L系列阀体\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0016\",\"object_id\":null,\"predicate\":\"may_indicate\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表12-1第4行：主调压阀部位失效时对应症状为主油压过高或过低、换档疲软或冲击；修复用104520-03K，无需专用工具。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2502\",\"unknowns\":\"\",\"value\":\"主油压过高或过低；换档疲软或冲击\"}",
+      "conditions": [
+        "适用对象: 通用6L系列阀体"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e3"
+      ],
+      "measurement": null,
+      "predicate": "may_indicate",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表12-1第4行：主调压阀部位失效时对应症状为主油压过高或过低、换档疲软或冲击；修复用104520-03K，无需专用工具。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2502",
+      "unknowns": "",
+      "value": "主油压过高或过低；换档疲软或冲击"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0017",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 通用6L系列阀体\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0017\",\"object_id\":null,\"predicate\":\"may_indicate\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表12-1第5行：出现主油压过高或过低、变速器过热的情形按增大型主调压阀和增压阀方案升级处理；零件号104520-07K，工具F-104520-TL7。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2543\",\"unknowns\":\"\",\"value\":\"主油压过高或过低；变速器过热\"}",
+      "conditions": [
+        "适用对象: 通用6L系列阀体"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e3"
+      ],
+      "measurement": null,
+      "predicate": "may_indicate",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表12-1第5行：出现主油压过高或过低、变速器过热的情形按增大型主调压阀和增压阀方案升级处理；零件号104520-07K，工具F-104520-TL7。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2543",
+      "unknowns": "",
+      "value": "主油压过高或过低；变速器过热"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0018",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 通用6L系列阀体\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0018\",\"object_id\":null,\"predicate\":\"may_indicate\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表12-1第6行：补偿供油调压阀部位失效时对应症状为换档冲击、CPC故障码与换档耸车；修复用104740-09K，无需专用工具。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2541\",\"unknowns\":\"\",\"value\":\"换档冲击；CPC故障码；换档耸车\"}",
+      "conditions": [
+        "适用对象: 通用6L系列阀体"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e3"
+      ],
+      "measurement": null,
+      "predicate": "may_indicate",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表12-1第6行：补偿供油调压阀部位失效时对应症状为换档冲击、CPC故障码与换档耸车；修复用104740-09K，无需专用工具。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2541",
+      "unknowns": "",
+      "value": "换档冲击；CPC故障码；换档耸车"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0019",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 通用6L系列阀体\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0019\",\"object_id\":null,\"predicate\":\"may_indicate\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表12-1第7行：AFL阀部位失效时对应症状为电磁阀故障码与起动档位错误；修复零件104740-12，工具F-104740-TL12。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2542\",\"unknowns\":\"\",\"value\":\"电磁阀故障码；起动档位错误\"}",
+      "conditions": [
+        "适用对象: 通用6L系列阀体"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e3"
+      ],
+      "measurement": null,
+      "predicate": "may_indicate",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表12-1第7行：AFL阀部位失效时对应症状为电磁阀故障码与起动档位错误；修复零件104740-12，工具F-104740-TL12。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2542",
+      "unknowns": "",
+      "value": "电磁阀故障码；起动档位错误"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0020",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 通用6L系列阀体\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0020\",\"object_id\":null,\"predicate\":\"may_indicate\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表12-1第8行：离合器增压阀（阀体上共3个位置）失效时对应症状为换档冲击或打滑、离合器油压电磁阀故障码；修复零件104740-01，工具F-104740-TL。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2506\",\"unknowns\":\"\",\"value\":\"换档冲击或打滑；离合器油压电磁阀故障码\"}",
+      "conditions": [
+        "适用对象: 通用6L系列阀体"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e3"
+      ],
+      "measurement": null,
+      "predicate": "may_indicate",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表12-1第8行：离合器增压阀（阀体上共3个位置）失效时对应症状为换档冲击或打滑、离合器油压电磁阀故障码；修复零件104740-01，工具F-104740-TL。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2506",
+      "unknowns": "",
+      "value": "换档冲击或打滑；离合器油压电磁阀故障码"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0021",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 通用6L系列阀体\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0021\",\"object_id\":null,\"predicate\":\"may_indicate\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表12-1第9行（续表）：端塞（阀体上共6个）部位失效时对应症状为换档问题与离合器烧毁；修复零件104740-23K，无需专用工具。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2545\",\"unknowns\":\"\",\"value\":\"换档问题；离合器烧毁\"}",
+      "conditions": [
+        "适用对象: 通用6L系列阀体"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e1"
+      ],
+      "measurement": null,
+      "predicate": "may_indicate",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表12-1第9行（续表）：端塞（阀体上共6个）部位失效时对应症状为换档问题与离合器烧毁；修复零件104740-23K，无需专用工具。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2545",
+      "unknowns": "",
+      "value": "换档问题；离合器烧毁"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0022",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 通用6L系列阀体\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0022\",\"object_id\":null,\"predicate\":\"may_indicate\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表12-1第10行（续表）：离合器选择弹簧失效时对应症状为P0751故障码与巡航控制失灵；修复零件104740-02K，无需专用工具。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2546\",\"unknowns\":\"\",\"value\":\"P0751故障码；巡航控制失灵\"}",
+      "conditions": [
+        "适用对象: 通用6L系列阀体"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e1"
+      ],
+      "measurement": null,
+      "predicate": "may_indicate",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表12-1第10行（续表）：离合器选择弹簧失效时对应症状为P0751故障码与巡航控制失灵；修复零件104740-02K，无需专用工具。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2546",
+      "unknowns": "",
+      "value": "P0751故障码；巡航控制失灵"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0023",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 通用6L系列阀体\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0023\",\"object_id\":null,\"predicate\":\"may_indicate\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表12-1第11行（续表）：中心支撑密封件失效时对应症状为离合器烧毁与润滑油路泄漏；修复零件104740-14K，无需专用工具。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2547\",\"unknowns\":\"\",\"value\":\"离合器烧毁；润滑油路泄漏\"}",
+      "conditions": [
+        "适用对象: 通用6L系列阀体"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e1"
+      ],
+      "measurement": null,
+      "predicate": "may_indicate",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表12-1第11行（续表）：中心支撑密封件失效时对应症状为离合器烧毁与润滑油路泄漏；修复零件104740-14K，无需专用工具。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2547",
+      "unknowns": "",
+      "value": "离合器烧毁；润滑油路泄漏"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0024",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6L系列\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0024\",\"object_id\":null,\"predicate\":\"documented_by\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"原配阀体的分解图（图12-16、图12-17）以及各电磁阀和离合器在各档位上的应用情况（表12-2），是维修人员判断阀体、离合器和电磁阀故障时需要用到的资料。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2501\",\"unknowns\":\"\",\"value\":\"图12-16、图12-17分解图；表12-2各档位应用情况\"}",
+      "conditions": [
+        "适用对象: 6L系列"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e2"
+      ],
+      "measurement": null,
+      "predicate": "documented_by",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "原配阀体的分解图（图12-16、图12-17）以及各电磁阀和离合器在各档位上的应用情况（表12-2），是维修人员判断阀体、离合器和电磁阀故障时需要用到的资料。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2501",
+      "unknowns": "",
+      "value": "图12-16、图12-17分解图；表12-2各档位应用情况"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0025",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6L80\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0025\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-16油泵图例：序号101对应主调压阀和增压阀总成。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2544\",\"unknowns\":\"\",\"value\":\"序号101—主调压阀和增压阀总成\"}",
+      "conditions": [
+        "适用对象: 6L80"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e3"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-16油泵图例：序号101对应主调压阀和增压阀总成。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2544",
+      "unknowns": "",
+      "value": "序号101—主调压阀和增压阀总成"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0026",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6L80\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0026\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-16油泵图例：序号102对应变矩器供油限压阀。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2544\",\"unknowns\":\"\",\"value\":\"序号102—变矩器供油限压阀\"}",
+      "conditions": [
+        "适用对象: 6L80"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e3"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-16油泵图例：序号102对应变矩器供油限压阀。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2544",
+      "unknowns": "",
+      "value": "序号102—变矩器供油限压阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0027",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6L80\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0027\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-16油泵图例：序号103对应单向球和弹簧。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2544\",\"unknowns\":\"\",\"value\":\"序号103—单向球和弹簧\"}",
+      "conditions": [
+        "适用对象: 6L80"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e3"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-16油泵图例：序号103对应单向球和弹簧。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2544",
+      "unknowns": "",
+      "value": "序号103—单向球和弹簧"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0028",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6L80\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0028\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-16油泵图例：序号104对应TCC控制阀。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2544\",\"unknowns\":\"\",\"value\":\"序号104—TCC控制阀\"}",
+      "conditions": [
+        "适用对象: 6L80"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e3"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-16油泵图例：序号104对应TCC控制阀。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2544",
+      "unknowns": "",
+      "value": "序号104—TCC控制阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0029",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6L80\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0029\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-16下阀板图例：序号301对应手控阀。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2544\",\"unknowns\":\"\",\"value\":\"序号301—手控阀\"}",
+      "conditions": [
+        "适用对象: 6L80"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e3"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-16下阀板图例：序号301对应手控阀。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2544",
+      "unknowns": "",
+      "value": "序号301—手控阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0030",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6L80\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0030\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-16下阀板图例：序号302对应TCC调压作用阀。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2544\",\"unknowns\":\"\",\"value\":\"序号302—TCC调压作用阀\"}",
+      "conditions": [
+        "适用对象: 6L80"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e3"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-16下阀板图例：序号302对应TCC调压作用阀。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2544",
+      "unknowns": "",
+      "value": "序号302—TCC调压作用阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0031",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6L80\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0031\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-16下阀板图例：序号303对应补偿供油阀。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2544\",\"unknowns\":\"\",\"value\":\"序号303—补偿供油阀\"}",
+      "conditions": [
+        "适用对象: 6L80"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e3"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-16下阀板图例：序号303对应补偿供油阀。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2544",
+      "unknowns": "",
+      "value": "序号303—补偿供油阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0032",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6L80\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0032\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-16下阀板图例：序号304对应3号离合器选择阀。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2544\",\"unknowns\":\"\",\"value\":\"序号304—3号离合器选择阀\"}",
+      "conditions": [
+        "适用对象: 6L80"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e3"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-16下阀板图例：序号304对应3号离合器选择阀。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2544",
+      "unknowns": "",
+      "value": "序号304—3号离合器选择阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0033",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6L80\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0033\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-16下阀板图例：序号305对应2号离合器选择阀。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2544\",\"unknowns\":\"\",\"value\":\"序号305—2号离合器选择阀\"}",
+      "conditions": [
+        "适用对象: 6L80"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e3"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-16下阀板图例：序号305对应2号离合器选择阀。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2544",
+      "unknowns": "",
+      "value": "序号305—2号离合器选择阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0034",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6L80\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0034\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-17图题标注为上阀板，图内左上另有标题6L80上阀板；图为上阀板与各阀零件的爆炸图。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2548\",\"unknowns\":\"\",\"value\":\"上阀板（图内标题：6L80上阀板）\"}",
+      "conditions": [
+        "适用对象: 6L80"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e1"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-17图题标注为上阀板，图内左上另有标题6L80上阀板；图为上阀板与各阀零件的爆炸图。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2548",
+      "unknowns": "",
+      "value": "上阀板（图内标题：6L80上阀板）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0035",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6L80\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0035\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-17上阀板图例：序号201对应1-2-3-4档离合器增压阀。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2548\",\"unknowns\":\"\",\"value\":\"序号201—1-2-3-4档离合器增压阀\"}",
+      "conditions": [
+        "适用对象: 6L80"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e1"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-17上阀板图例：序号201对应1-2-3-4档离合器增压阀。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2548",
+      "unknowns": "",
+      "value": "序号201—1-2-3-4档离合器增压阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0036",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6L80\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0036\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-17上阀板图例：序号202对应1-2-3-4档离合器调压阀和往复阀。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2548\",\"unknowns\":\"\",\"value\":\"序号202—1-2-3-4档离合器调压阀和往复阀\"}",
+      "conditions": [
+        "适用对象: 6L80"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e1"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-17上阀板图例：序号202对应1-2-3-4档离合器调压阀和往复阀。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2548",
+      "unknowns": "",
+      "value": "序号202—1-2-3-4档离合器调压阀和往复阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0037",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6L80\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0037\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-17上阀板图例：序号203对应3-5-倒档离合器调压阀。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2548\",\"unknowns\":\"\",\"value\":\"序号203—3-5-倒档离合器调压阀\"}",
+      "conditions": [
+        "适用对象: 6L80"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e1"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-17上阀板图例：序号203对应3-5-倒档离合器调压阀。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2548",
+      "unknowns": "",
+      "value": "序号203—3-5-倒档离合器调压阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0038",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6L80\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0038\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-17上阀板图例：序号204对应3-5-倒档离合器调压阀。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2548\",\"unknowns\":\"原书203与204两行图例名称排印完全相同（已经300dpi裁块核实确为相同文字），疑为原书排印重复，照录不改\",\"value\":\"序号204—3-5-倒档离合器调压阀\"}",
+      "conditions": [
+        "适用对象: 6L80"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e1"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-17上阀板图例：序号204对应3-5-倒档离合器调压阀。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2548",
+      "unknowns": "原书203与204两行图例名称排印完全相同（已经300dpi裁块核实确为相同文字），疑为原书排印重复，照录不改",
+      "value": "序号204—3-5-倒档离合器调压阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0039",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6L80\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0039\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-17上阀板图例：序号205对应2-6档离合器调压阀。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2548\",\"unknowns\":\"\",\"value\":\"序号205—2-6档离合器调压阀\"}",
+      "conditions": [
+        "适用对象: 6L80"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e1"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-17上阀板图例：序号205对应2-6档离合器调压阀。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2548",
+      "unknowns": "",
+      "value": "序号205—2-6档离合器调压阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0040",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6L80\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0040\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-17上阀板图例：序号206对应回油泄压阀；图上另有警示框指出该件不要拆下，出厂时已精确设定好。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2548\",\"unknowns\":\"\",\"value\":\"序号206—回油泄压阀（不可拆卸）\"}",
+      "conditions": [
+        "适用对象: 6L80"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e1"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-17上阀板图例：序号206对应回油泄压阀；图上另有警示框指出该件不要拆下，出厂时已精确设定好。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2548",
+      "unknowns": "",
+      "value": "序号206—回油泄压阀（不可拆卸）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0041",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6L80\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0041\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-17上阀板图例：序号207对应4-5-6档离合器增压阀。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2548\",\"unknowns\":\"\",\"value\":\"序号207—4-5-6档离合器增压阀\"}",
+      "conditions": [
+        "适用对象: 6L80"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e1"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-17上阀板图例：序号207对应4-5-6档离合器增压阀。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2548",
+      "unknowns": "",
+      "value": "序号207—4-5-6档离合器增压阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0042",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6L80\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0042\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-17上阀板图例：序号208对应CBR1/C456离合器调压阀。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2548\",\"unknowns\":\"\",\"value\":\"序号208—CBR1/C456离合器调压阀\"}",
+      "conditions": [
+        "适用对象: 6L80"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e1"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-17上阀板图例：序号208对应CBR1/C456离合器调压阀。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2548",
+      "unknowns": "",
+      "value": "序号208—CBR1/C456离合器调压阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0043",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6L80\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0043\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-17上阀板图例：序号209对应AFL阀。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2548\",\"unknowns\":\"\",\"value\":\"序号209—AFL阀\"}",
+      "conditions": [
+        "适用对象: 6L80"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e1"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-17上阀板图例：序号209对应AFL阀。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2548",
+      "unknowns": "",
+      "value": "序号209—AFL阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0044",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6L系列\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0044\",\"object_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2501\",\"predicate\":\"covers\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表12-2按P、R、N及D-1至D-6共10个档位行列出6L系列各换档电磁阀的通断状态与各离合器、单向轴承的接合情况。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2549\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: 6L系列"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2501",
+      "predicate": "covers",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表12-2按P、R、N及D-1至D-6共10个档位行列出6L系列各换档电磁阀的通断状态与各离合器、单向轴承的接合情况。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2549",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0045",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"档\",\"位\",\"P\",\"适用对象: 6L系列\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0045\",\"object_id\":null,\"predicate\":\"has_gear_state\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表12-2行1：P档时两颗换档电磁阀与低速/R4-5-6档电磁阀通电，其余三颗档位电磁阀断电；离合器仅低速/倒档离合器接合，且标注①（接合时没有载荷）。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2549\",\"unknowns\":\"\",\"value\":\"P档：换档电磁阀1通电、换档电磁阀2通电、1-2-3-4档电磁阀断电、2-6档电磁阀断电、3-5-R档电磁阀断电、低速/R4-5-6档电磁阀通电；低速/倒档离合器接合①\"}",
+      "conditions": [
+        "档",
+        "位",
+        "P",
+        "适用对象: 6L系列"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_gear_state",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表12-2行1：P档时两颗换档电磁阀与低速/R4-5-6档电磁阀通电，其余三颗档位电磁阀断电；离合器仅低速/倒档离合器接合，且标注①（接合时没有载荷）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2549",
+      "unknowns": "",
+      "value": "P档：换档电磁阀1通电、换档电磁阀2通电、1-2-3-4档电磁阀断电、2-6档电磁阀断电、3-5-R档电磁阀断电、低速/R4-5-6档电磁阀通电；低速/倒档离合器接合①"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0046",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"档\",\"位\",\"R\",\"适用对象: 6L系列\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0046\",\"object_id\":null,\"predicate\":\"has_gear_state\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表12-2行2：R档时换档电磁阀1、3-5-R档电磁阀与低速/R4-5-6档电磁阀通电，换档电磁阀2与其余档位电磁阀断电；3-5-R档离合器和低速/倒档离合器接合。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2549\",\"unknowns\":\"\",\"value\":\"R档：换档电磁阀1通电、换档电磁阀2断电、1-2-3-4档电磁阀断电、2-6档电磁阀断电、3-5-R档电磁阀通电、低速/R4-5-6档电磁阀通电；3-5-R档离合器接合、低速/倒档离合器接合\"}",
+      "conditions": [
+        "档",
+        "位",
+        "R",
+        "适用对象: 6L系列"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_gear_state",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表12-2行2：R档时换档电磁阀1、3-5-R档电磁阀与低速/R4-5-6档电磁阀通电，换档电磁阀2与其余档位电磁阀断电；3-5-R档离合器和低速/倒档离合器接合。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2549",
+      "unknowns": "",
+      "value": "R档：换档电磁阀1通电、换档电磁阀2断电、1-2-3-4档电磁阀断电、2-6档电磁阀断电、3-5-R档电磁阀通电、低速/R4-5-6档电磁阀通电；3-5-R档离合器接合、低速/倒档离合器接合"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0047",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"档\",\"位\",\"N\",\"适用对象: 6L系列\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0047\",\"object_id\":null,\"predicate\":\"has_gear_state\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表12-2行3：N档通电组合与P档相同（换档电磁阀1、2及低速/R4-5-6档电磁阀通电）；仅低速/倒档离合器接合并带①注（接合时没有载荷）。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2549\",\"unknowns\":\"\",\"value\":\"N档：换档电磁阀1通电、换档电磁阀2通电、1-2-3-4档电磁阀断电、2-6档电磁阀断电、3-5-R档电磁阀断电、低速/R4-5-6档电磁阀通电；低速/倒档离合器接合①\"}",
+      "conditions": [
+        "档",
+        "位",
+        "N",
+        "适用对象: 6L系列"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_gear_state",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表12-2行3：N档通电组合与P档相同（换档电磁阀1、2及低速/R4-5-6档电磁阀通电）；仅低速/倒档离合器接合并带①注（接合时没有载荷）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2549",
+      "unknowns": "",
+      "value": "N档：换档电磁阀1通电、换档电磁阀2通电、1-2-3-4档电磁阀断电、2-6档电磁阀断电、3-5-R档电磁阀断电、低速/R4-5-6档电磁阀通电；低速/倒档离合器接合①"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0048",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"档\",\"位\",\"D\",\"-\",\"1\",\"制\",\"动\",\"适用对象: 6L系列\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0048\",\"object_id\":null,\"predicate\":\"has_gear_state\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表12-2行4：D-1制动时除2-6档与3-5-R档电磁阀外全部通电；1-2-3-4档离合器与低速/倒档离合器接合，单向轴承状态为不动。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2549\",\"unknowns\":\"\",\"value\":\"D-1制动：换档电磁阀1通电、换档电磁阀2通电、1-2-3-4档电磁阀通电、2-6档电磁阀断电、3-5-R档电磁阀断电、低速/R4-5-6档电磁阀通电；1-2-3-4档离合器接合、低速/倒档离合器接合、单向轴承不动\"}",
+      "conditions": [
+        "档",
+        "位",
+        "D",
+        "-",
+        "1",
+        "制",
+        "动",
+        "适用对象: 6L系列"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_gear_state",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表12-2行4：D-1制动时除2-6档与3-5-R档电磁阀外全部通电；1-2-3-4档离合器与低速/倒档离合器接合，单向轴承状态为不动。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2549",
+      "unknowns": "",
+      "value": "D-1制动：换档电磁阀1通电、换档电磁阀2通电、1-2-3-4档电磁阀通电、2-6档电磁阀断电、3-5-R档电磁阀断电、低速/R4-5-6档电磁阀通电；1-2-3-4档离合器接合、低速/倒档离合器接合、单向轴承不动"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0049",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"档\",\"位\",\"D\",\"-\",\"1\",\"档\",\"适用对象: 6L系列\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0049\",\"object_id\":null,\"predicate\":\"has_gear_state\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表12-2行5：D-1档（滑行）时仅换档电磁阀2、1-2-3-4档电磁阀通电；1-2-3-4档离合器接合，单向轴承不动，低速/倒档离合器不再接合。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2549\",\"unknowns\":\"\",\"value\":\"D-1档：换档电磁阀1断电、换档电磁阀2通电、1-2-3-4档电磁阀通电、2-6档电磁阀断电、3-5-R档电磁阀断电、低速/R4-5-6档电磁阀断电；1-2-3-4档离合器接合、单向轴承不动\"}",
+      "conditions": [
+        "档",
+        "位",
+        "D",
+        "-",
+        "1",
+        "档",
+        "适用对象: 6L系列"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_gear_state",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表12-2行5：D-1档（滑行）时仅换档电磁阀2、1-2-3-4档电磁阀通电；1-2-3-4档离合器接合，单向轴承不动，低速/倒档离合器不再接合。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2549",
+      "unknowns": "",
+      "value": "D-1档：换档电磁阀1断电、换档电磁阀2通电、1-2-3-4档电磁阀通电、2-6档电磁阀断电、3-5-R档电磁阀断电、低速/R4-5-6档电磁阀断电；1-2-3-4档离合器接合、单向轴承不动"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0050",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"档\",\"位\",\"D\",\"-\",\"2\",\"适用对象: 6L系列\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0050\",\"object_id\":null,\"predicate\":\"has_gear_state\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表12-2行6：D-2档时换档电磁阀2、1-2-3-4档与2-6档电磁阀通电；1-2-3-4档离合器与2-6档离合器接合。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2549\",\"unknowns\":\"\",\"value\":\"D-2档：换档电磁阀1断电、换档电磁阀2通电、1-2-3-4档电磁阀通电、2-6档电磁阀通电、3-5-R档电磁阀断电、低速/R4-5-6档电磁阀断电；1-2-3-4档离合器接合、2-6档离合器接合\"}",
+      "conditions": [
+        "档",
+        "位",
+        "D",
+        "-",
+        "2",
+        "适用对象: 6L系列"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_gear_state",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表12-2行6：D-2档时换档电磁阀2、1-2-3-4档与2-6档电磁阀通电；1-2-3-4档离合器与2-6档离合器接合。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2549",
+      "unknowns": "",
+      "value": "D-2档：换档电磁阀1断电、换档电磁阀2通电、1-2-3-4档电磁阀通电、2-6档电磁阀通电、3-5-R档电磁阀断电、低速/R4-5-6档电磁阀断电；1-2-3-4档离合器接合、2-6档离合器接合"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0051",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"档\",\"位\",\"D\",\"-\",\"3\",\"适用对象: 6L系列\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0051\",\"object_id\":null,\"predicate\":\"has_gear_state\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表12-2行7：D-3档时换档电磁阀2、1-2-3-4档与3-5-R档电磁阀通电；1-2-3-4档离合器与3-5-R档离合器接合。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2549\",\"unknowns\":\"\",\"value\":\"D-3档：换档电磁阀1断电、换档电磁阀2通电、1-2-3-4档电磁阀通电、2-6档电磁阀断电、3-5-R档电磁阀通电、低速/R4-5-6档电磁阀断电；1-2-3-4档离合器接合、3-5-R档离合器接合\"}",
+      "conditions": [
+        "档",
+        "位",
+        "D",
+        "-",
+        "3",
+        "适用对象: 6L系列"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_gear_state",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表12-2行7：D-3档时换档电磁阀2、1-2-3-4档与3-5-R档电磁阀通电；1-2-3-4档离合器与3-5-R档离合器接合。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2549",
+      "unknowns": "",
+      "value": "D-3档：换档电磁阀1断电、换档电磁阀2通电、1-2-3-4档电磁阀通电、2-6档电磁阀断电、3-5-R档电磁阀通电、低速/R4-5-6档电磁阀断电；1-2-3-4档离合器接合、3-5-R档离合器接合"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0052",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"档\",\"位\",\"D\",\"-\",\"4\",\"适用对象: 6L系列\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0052\",\"object_id\":null,\"predicate\":\"has_gear_state\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表12-2行8：D-4档时换档电磁阀2、1-2-3-4档与低速/R4-5-6档电磁阀通电；1-2-3-4档离合器与4-5-6档离合器接合。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2549\",\"unknowns\":\"\",\"value\":\"D-4档：换档电磁阀1断电、换档电磁阀2通电、1-2-3-4档电磁阀通电、2-6档电磁阀断电、3-5-R档电磁阀断电、低速/R4-5-6档电磁阀通电；1-2-3-4档离合器接合、4-5-6档离合器接合\"}",
+      "conditions": [
+        "档",
+        "位",
+        "D",
+        "-",
+        "4",
+        "适用对象: 6L系列"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_gear_state",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表12-2行8：D-4档时换档电磁阀2、1-2-3-4档与低速/R4-5-6档电磁阀通电；1-2-3-4档离合器与4-5-6档离合器接合。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2549",
+      "unknowns": "",
+      "value": "D-4档：换档电磁阀1断电、换档电磁阀2通电、1-2-3-4档电磁阀通电、2-6档电磁阀断电、3-5-R档电磁阀断电、低速/R4-5-6档电磁阀通电；1-2-3-4档离合器接合、4-5-6档离合器接合"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0053",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"档\",\"位\",\"D\",\"-\",\"5\",\"适用对象: 6L系列\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0053\",\"object_id\":null,\"predicate\":\"has_gear_state\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表12-2行9：D-5档时换档电磁阀2、3-5-R档与低速/R4-5-6档电磁阀通电；3-5-R档离合器与4-5-6档离合器接合。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2549\",\"unknowns\":\"\",\"value\":\"D-5档：换档电磁阀1断电、换档电磁阀2通电、1-2-3-4档电磁阀断电、2-6档电磁阀断电、3-5-R档电磁阀通电、低速/R4-5-6档电磁阀通电；3-5-R档离合器接合、4-5-6档离合器接合\"}",
+      "conditions": [
+        "档",
+        "位",
+        "D",
+        "-",
+        "5",
+        "适用对象: 6L系列"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_gear_state",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表12-2行9：D-5档时换档电磁阀2、3-5-R档与低速/R4-5-6档电磁阀通电；3-5-R档离合器与4-5-6档离合器接合。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2549",
+      "unknowns": "",
+      "value": "D-5档：换档电磁阀1断电、换档电磁阀2通电、1-2-3-4档电磁阀断电、2-6档电磁阀断电、3-5-R档电磁阀通电、低速/R4-5-6档电磁阀通电；3-5-R档离合器接合、4-5-6档离合器接合"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0054",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"档\",\"位\",\"D\",\"-\",\"6\",\"适用对象: 6L系列\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0054\",\"object_id\":null,\"predicate\":\"has_gear_state\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表12-2行10：D-6档时换档电磁阀2、2-6档与低速/R4-5-6档电磁阀通电；4-5-6档离合器与2-6档离合器接合。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2549\",\"unknowns\":\"\",\"value\":\"D-6档：换档电磁阀1断电、换档电磁阀2通电、1-2-3-4档电磁阀断电、2-6档电磁阀通电、3-5-R档电磁阀断电、低速/R4-5-6档电磁阀通电；4-5-6档离合器接合、2-6档离合器接合\"}",
+      "conditions": [
+        "档",
+        "位",
+        "D",
+        "-",
+        "6",
+        "适用对象: 6L系列"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_gear_state",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表12-2行10：D-6档时换档电磁阀2、2-6档与低速/R4-5-6档电磁阀通电；4-5-6档离合器与2-6档离合器接合。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2549",
+      "unknowns": "",
+      "value": "D-6档：换档电磁阀1断电、换档电磁阀2通电、1-2-3-4档电磁阀断电、2-6档电磁阀通电、3-5-R档电磁阀断电、低速/R4-5-6档电磁阀通电；4-5-6档离合器接合、2-6档离合器接合"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0055",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6L系列\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0055\",\"object_id\":null,\"predicate\":\"has_legend\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表12-2表注给出符号约定：ON表示电磁阀通电，OFF表示电磁阀不通电。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2549\",\"unknowns\":\"\",\"value\":\"ON—电磁阀通电；OFF—电磁阀不通电\"}",
+      "conditions": [
+        "适用对象: 6L系列"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_legend",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表12-2表注给出符号约定：ON表示电磁阀通电，OFF表示电磁阀不通电。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2549",
+      "unknowns": "",
+      "value": "ON—电磁阀通电；OFF—电磁阀不通电"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0056",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6L系列\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0056\",\"object_id\":null,\"predicate\":\"has_legend\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_TABLE_DIRECT\",\"statement\":\"表12-2脚注①的含义是离合器虽处接合状态但没有载荷；P档与N档行中低速/倒档离合器的接合单元格带此标记。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2549\",\"unknowns\":\"\",\"value\":\"① 离合器接合时没有载荷\"}",
+      "conditions": [
+        "适用对象: 6L系列"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_legend",
+      "safetyScope": null,
+      "sourceKind": "BOOK_TABLE_DIRECT",
+      "statement": "表12-2脚注①的含义是离合器虽处接合状态但没有载荷；P档与N档行中低速/倒档离合器的接合单元格带此标记。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2549",
+      "unknowns": "",
+      "value": "① 离合器接合时没有载荷"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0057",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6T40第一代；前驱通用别克和雪佛兰车型\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0057\",\"object_id\":null,\"predicate\":\"serves\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"6T40这款变速器在前驱的别克、雪佛兰等通用车型上使用很广；它有第一代与第二代之分，本节讲的是其中第一代阀体的检查与翻新（涉及图12-18、图12-19）。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2561\",\"unknowns\":\"\",\"value\":\"前驱通用别克、雪佛兰车型\"}",
+      "conditions": [
+        "适用对象: 6T40第一代；前驱通用别克和雪佛兰车型"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e1"
+      ],
+      "measurement": null,
+      "predicate": "serves",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "6T40这款变速器在前驱的别克、雪佛兰等通用车型上使用很广；它有第一代与第二代之分，本节讲的是其中第一代阀体的检查与翻新（涉及图12-18、图12-19）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2561",
+      "unknowns": "",
+      "value": "前驱通用别克、雪佛兰车型"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0058",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6T40第一代\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0058\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-18图题为前阀板的真空测试位置；图面为前阀板剖视并附下阀板，四周以标注框给出各阀失效症状与索奈克斯方案零件号，图内多处标有「堵住背面的孔」提示和★位置标记。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2560\",\"unknowns\":\"\",\"value\":\"前阀板的真空测试位置\"}",
+      "conditions": [
+        "适用对象: 6T40第一代"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e2"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-18图题为前阀板的真空测试位置；图面为前阀板剖视并附下阀板，四周以标注框给出各阀失效症状与索奈克斯方案零件号，图内多处标有「堵住背面的孔」提示和★位置标记。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2560",
+      "unknowns": "",
+      "value": "前阀板的真空测试位置"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0059",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6T40第一代\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0059\",\"object_id\":null,\"predicate\":\"may_indicate\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-18标注框：3-5-倒档离合器调压阀部位失效关联的症状为3-5-倒档离合器烧毁、倒档延迟、3-5档换档问题以及2-3档和4-5换档失控。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2550\",\"unknowns\":\"\",\"value\":\"3-5-倒档离合器烧毁；倒档延迟；3-5档换档问题；2-3档和4-5换档失控\"}",
+      "conditions": [
+        "适用对象: 6T40第一代"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e3"
+      ],
+      "measurement": null,
+      "predicate": "may_indicate",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-18标注框：3-5-倒档离合器调压阀部位失效关联的症状为3-5-倒档离合器烧毁、倒档延迟、3-5档换档问题以及2-3档和4-5换档失控。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2550",
+      "unknowns": "",
+      "value": "3-5-倒档离合器烧毁；倒档延迟；3-5档换档问题；2-3档和4-5换档失控"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0060",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6T40第一代\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0060\",\"object_id\":null,\"predicate\":\"may_indicate\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-18标注框：1-2-3-4档离合器调压阀部位失效关联的症状为1-2-3-4档离合器烧毁、前进档延迟与1-2-3-4档换档问题。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2551\",\"unknowns\":\"\",\"value\":\"1-2-3-4档离合器烧毁；前进档延迟；1-2-3-4档换档问题\"}",
+      "conditions": [
+        "适用对象: 6T40第一代"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e3"
+      ],
+      "measurement": null,
+      "predicate": "may_indicate",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-18标注框：1-2-3-4档离合器调压阀部位失效关联的症状为1-2-3-4档离合器烧毁、前进档延迟与1-2-3-4档换档问题。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2551",
+      "unknowns": "",
+      "value": "1-2-3-4档离合器烧毁；前进档延迟；1-2-3-4档换档问题"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0061",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6T40第一代\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0061\",\"object_id\":null,\"predicate\":\"may_indicate\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-18标注框：1-2-3-4档离合器增压阀部位失效关联的症状同为一组（烧毁、前进档延迟、换档问题）；图内给出的索奈克斯方案为144740-22，工具F-144740-TL21和VB-FIX。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2552\",\"unknowns\":\"\",\"value\":\"1-2-3-4档离合器烧毁；前进档延迟；1-2-3-4档换档问题\"}",
+      "conditions": [
+        "适用对象: 6T40第一代"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e3"
+      ],
+      "measurement": null,
+      "predicate": "may_indicate",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-18标注框：1-2-3-4档离合器增压阀部位失效关联的症状同为一组（烧毁、前进档延迟、换档问题）；图内给出的索奈克斯方案为144740-22，工具F-144740-TL21和VB-FIX。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2552",
+      "unknowns": "",
+      "value": "1-2-3-4档离合器烧毁；前进档延迟；1-2-3-4档换档问题"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0062",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6T40第一代\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0062\",\"object_id\":null,\"predicate\":\"may_indicate\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-18标注框：低速倒档4-5-6档离合器调压阀部位关联的条目为L/R档和4-5-6档离合器（原框此条无谓语，照录）、倒档延迟、4-5-6档换档问题、3-4档换档失控。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2553\",\"unknowns\":\"首条文字「L/R档和4-5-6档离合器」依据150dpi整页图，未及300dpi裁块（预算已用完）；原框疑似省略了症状谓语\",\"value\":\"L/R档和4-5-6档离合器（原文如此）；倒档延迟；4-5-6档换档问题；3-4档换档失控\"}",
+      "conditions": [
+        "适用对象: 6T40第一代"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e3"
+      ],
+      "measurement": null,
+      "predicate": "may_indicate",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-18标注框：低速倒档4-5-6档离合器调压阀部位关联的条目为L/R档和4-5-6档离合器（原框此条无谓语，照录）、倒档延迟、4-5-6档换档问题、3-4档换档失控。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2553",
+      "unknowns": "首条文字「L/R档和4-5-6档离合器」依据150dpi整页图，未及300dpi裁块（预算已用完）；原框疑似省略了症状谓语",
+      "value": "L/R档和4-5-6档离合器（原文如此）；倒档延迟；4-5-6档换档问题；3-4档换档失控"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0063",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6T40第一代\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0063\",\"object_id\":null,\"predicate\":\"may_indicate\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-18标注框：补偿供油调节阀部位失效关联的症状为换档冲击、CPC故障码、升档/降档冲击与换档质量不稳定；图内索奈克斯方案标为104740-09K。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2554\",\"unknowns\":\"该框零件号经300dpi裁块核实确为104740-09K（第二位为0），与本图其余框的144740系列不同，且与表12-1第6行（6L系列补偿供油调压阀）的104740-09K相同，疑为原书沿用6L编号，照录待考\",\"value\":\"换档冲击；CPC故障码；升档/降档冲击；换档质量不稳定\"}",
+      "conditions": [
+        "适用对象: 6T40第一代"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e3"
+      ],
+      "measurement": null,
+      "predicate": "may_indicate",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-18标注框：补偿供油调节阀部位失效关联的症状为换档冲击、CPC故障码、升档/降档冲击与换档质量不稳定；图内索奈克斯方案标为104740-09K。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2554",
+      "unknowns": "该框零件号经300dpi裁块核实确为104740-09K（第二位为0），与本图其余框的144740系列不同，且与表12-1第6行（6L系列补偿供油调压阀）的104740-09K相同，疑为原书沿用6L编号，照录待考",
+      "value": "换档冲击；CPC故障码；升档/降档冲击；换档质量不稳定"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0064",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6T40第一代\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0064\",\"object_id\":null,\"predicate\":\"may_indicate\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-18标注框：2-6档离合器调压阀部位失效关联的症状为2-6档离合器烧毁、2和6档换档问题以及1-2和5-6档换档失控。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2555\",\"unknowns\":\"\",\"value\":\"2-6档离合器烧毁；2和6档换档问题；1-2和5-6档换档失控\"}",
+      "conditions": [
+        "适用对象: 6T40第一代"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e3"
+      ],
+      "measurement": null,
+      "predicate": "may_indicate",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-18标注框：2-6档离合器调压阀部位失效关联的症状为2-6档离合器烧毁、2和6档换档问题以及1-2和5-6档换档失控。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2555",
+      "unknowns": "",
+      "value": "2-6档离合器烧毁；2和6档换档问题；1-2和5-6档换档失控"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0065",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6T40第一代\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0065\",\"object_id\":null,\"predicate\":\"may_indicate\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-18标注框：TCC调压接合阀部位失效关联的症状为无TCC/打滑、接合疲软与TCC接合冲击；图内索奈克斯方案为144740-16K，工具F-144740-TL16和VB-FIX。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2556\",\"unknowns\":\"\",\"value\":\"无TCC/打滑，接合疲软；TCC接合冲击\"}",
+      "conditions": [
+        "适用对象: 6T40第一代"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e3"
+      ],
+      "measurement": null,
+      "predicate": "may_indicate",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-18标注框：TCC调压接合阀部位失效关联的症状为无TCC/打滑、接合疲软与TCC接合冲击；图内索奈克斯方案为144740-16K，工具F-144740-TL16和VB-FIX。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2556",
+      "unknowns": "",
+      "value": "无TCC/打滑，接合疲软；TCC接合冲击"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0066",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6T40第一代\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0066\",\"object_id\":null,\"predicate\":\"may_indicate\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-18标注框：离合器切换阀部位失效关联的症状为多种换档问题及与换档相关的故障码，未给出索奈克斯方案号。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2557\",\"unknowns\":\"\",\"value\":\"多种换档问题；与换档相关的故障码\"}",
+      "conditions": [
+        "适用对象: 6T40第一代"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e3"
+      ],
+      "measurement": null,
+      "predicate": "may_indicate",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-18标注框：离合器切换阀部位失效关联的症状为多种换档问题及与换档相关的故障码，未给出索奈克斯方案号。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2557",
+      "unknowns": "",
+      "value": "多种换档问题；与换档相关的故障码"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0067",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6T40第一代\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0067\",\"object_id\":null,\"predicate\":\"may_indicate\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-18标注框：执行供油限压阀（AFL）部位失效关联的症状为换档冲击、不换档/换档打滑与离合器油压低；图内索奈克斯方案为144740-01与144740-TL。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2558\",\"unknowns\":\"\",\"value\":\"换档冲击；不换档/换档打滑；离合器油压低\"}",
+      "conditions": [
+        "适用对象: 6T40第一代"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e3"
+      ],
+      "measurement": null,
+      "predicate": "may_indicate",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-18标注框：执行供油限压阀（AFL）部位失效关联的症状为换档冲击、不换档/换档打滑与离合器油压低；图内索奈克斯方案为144740-01与144740-TL。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2558",
+      "unknowns": "",
+      "value": "换档冲击；不换档/换档打滑；离合器油压低"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0068",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6T40第一代\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0068\",\"object_id\":null,\"predicate\":\"may_indicate\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-18标注框：带密封圈的端塞失效关联的症状为离合器/制动器烧毁与多种换档问题；框内提示对端塞做真空测试时需用手堵住阀孔开口，并注明其索奈克斯方案适用于图中☆（★）位置；150dpi下方案号读作104740-02K。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2559\",\"unknowns\":\"该框索奈克斯方案号第二位数字无法在已用完的裁块预算内核实：150dpi读作104740-02K，但同图其余框经300dpi核实均为144740系列，存在144740-02K的可能，登记待高分辨复核\",\"value\":\"离合器/制动器烧毁；多种换档问题\"}",
+      "conditions": [
+        "适用对象: 6T40第一代"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e3"
+      ],
+      "measurement": null,
+      "predicate": "may_indicate",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-18标注框：带密封圈的端塞失效关联的症状为离合器/制动器烧毁与多种换档问题；框内提示对端塞做真空测试时需用手堵住阀孔开口，并注明其索奈克斯方案适用于图中☆（★）位置；150dpi下方案号读作104740-02K。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2559",
+      "unknowns": "该框索奈克斯方案号第二位数字无法在已用完的裁块预算内核实：150dpi读作104740-02K，但同图其余框经300dpi核实均为144740系列，存在144740-02K的可能，登记待高分辨复核",
+      "value": "离合器/制动器烧毁；多种换档问题"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0069",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"真\",\"空\",\"测\",\"试\",\"操\",\"作\",\"时\",\"适用对象: 6T40第一代\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0069\",\"object_id\":null,\"predicate\":\"has_test_technique\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-18给出的真空测试手法要点：多处油路标注「堵住背面的孔」，★位置与端塞方案对应，图下提示在真空测试时堵住这些孔（图中已标明），并可用泡沫、油灰或尺寸合适的O形圈盖住来密封油路。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2560\",\"unknowns\":\"\",\"value\":\"堵住背面的孔；用泡沫、油灰或尺寸合适的O形圈盖住密封油路；真空测试时堵住这些孔（图中已标明）\"}",
+      "conditions": [
+        "真",
+        "空",
+        "测",
+        "试",
+        "操",
+        "作",
+        "时",
+        "适用对象: 6T40第一代"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_test_technique",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-18给出的真空测试手法要点：多处油路标注「堵住背面的孔」，★位置与端塞方案对应，图下提示在真空测试时堵住这些孔（图中已标明），并可用泡沫、油灰或尺寸合适的O形圈盖住来密封油路。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2560",
+      "unknowns": "",
+      "value": "堵住背面的孔；用泡沫、油灰或尺寸合适的O形圈盖住密封油路；真空测试时堵住这些孔（图中已标明）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0070",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6T40第一代\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0070\",\"object_id\":null,\"predicate\":\"has_checklist\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"书中列出一款6T40阀体需要检查的部位共6项：①电磁阀调压阀、②锁止调压阀、③离合器增压阀、④阀体端塞、⑤主调压阀、⑥锁止控制阀，随后对各主要零件逐一展开介绍。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2561\",\"unknowns\":\"\",\"value\":\"6个主要零件：①电磁阀调压阀 ②锁止调压阀 ③离合器增压阀 ④阀体端塞 ⑤主调压阀 ⑥锁止控制阀\"}",
+      "conditions": [
+        "适用对象: 6T40第一代"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_checklist",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "书中列出一款6T40阀体需要检查的部位共6项：①电磁阀调压阀、②锁止调压阀、③离合器增压阀、④阀体端塞、⑤主调压阀、⑥锁止控制阀，随后对各主要零件逐一展开介绍。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2561",
+      "unknowns": "",
+      "value": "6个主要零件：①电磁阀调压阀 ②锁止调压阀 ③离合器增压阀 ④阀体端塞 ⑤主调压阀 ⑥锁止控制阀"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0071",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6T40第一代\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e1\",\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0071\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"电磁阀调压阀负责向换档电磁阀供给调制油压，进入电磁阀的油压须被限定在一定范围内；该阀孔内一旦磨损，离合器油压会过低，进而造成变速器换档打滑和冲击。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2563\",\"unknowns\":\"\",\"value\":\"给换档电磁阀提供调制油压，油压必须限定在一定范围内\"}",
+      "conditions": [
+        "适用对象: 6T40第一代"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e1",
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "电磁阀调压阀负责向换档电磁阀供给调制油压，进入电磁阀的油压须被限定在一定范围内；该阀孔内一旦磨损，离合器油压会过低，进而造成变速器换档打滑和冲击。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2563",
+      "unknowns": "",
+      "value": "给换档电磁阀提供调制油压，油压必须限定在一定范围内"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0072",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"以\",\"电\",\"磁\",\"阀\",\"供\",\"油\",\"压\",\"力\",\"判\",\"定\",\"适用对象: 6T40第一代\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0072\",\"object_id\":null,\"predicate\":\"has_limit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"电磁阀供油压力的下限后果：低于48lbf/in²时会造成起动档位错误，或4档到6档缺失；上限后果：高于115lbf/in²时会造成3档缺失。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2563\",\"unknowns\":\"\",\"value\":\"低于48lbf/in²→起动档位错误或4档到6档缺失；高于115lbf/in²→3档缺失\"}",
+      "conditions": [
+        "以",
+        "电",
+        "磁",
+        "阀",
+        "供",
+        "油",
+        "压",
+        "力",
+        "判",
+        "定",
+        "适用对象: 6T40第一代"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_limit",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "电磁阀供油压力的下限后果：低于48lbf/in²时会造成起动档位错误，或4档到6档缺失；上限后果：高于115lbf/in²时会造成3档缺失。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2563",
+      "unknowns": "",
+      "value": "低于48lbf/in²→起动档位错误或4档到6档缺失；高于115lbf/in²→3档缺失"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0073",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6T40第一代\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0073\",\"object_id\":null,\"predicate\":\"results_in\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"因电磁阀调压阀始终处于工作状态，书中称它是6T40阀体里最早出现问题的部位。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2563\",\"unknowns\":\"\",\"value\":\"6T40阀体中最早出现问题的部位\"}",
+      "conditions": [
+        "适用对象: 6T40第一代"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e1"
+      ],
+      "measurement": null,
+      "predicate": "results_in",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "因电磁阀调压阀始终处于工作状态，书中称它是6T40阀体里最早出现问题的部位。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2563",
+      "unknowns": "",
+      "value": "6T40阀体中最早出现问题的部位"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0074",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"真\",\"空\",\"检\",\"测\",\"，\",\"阈\",\"值\",\"1\",\"6\",\"i\",\"n\",\"H\",\"g\",\"适用对象: 6T40第一代\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0074\",\"object_id\":null,\"predicate\":\"has_test_standard\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"图12-21给出该油路的真空检测位置与测试标准；真空压若不能保持在16inHg，即说明此处需要修复。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2563\",\"unknowns\":\"\",\"value\":\"真空压不能维持16inHg则需修复\"}",
+      "conditions": [
+        "真",
+        "空",
+        "检",
+        "测",
+        "，",
+        "阈",
+        "值",
+        "1",
+        "6",
+        "i",
+        "n",
+        "H",
+        "g",
+        "适用对象: 6T40第一代"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_test_standard",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "图12-21给出该油路的真空检测位置与测试标准；真空压若不能保持在16inHg，即说明此处需要修复。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2563",
+      "unknowns": "",
+      "value": "真空压不能维持16inHg则需修复"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0075",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6T40第一代\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e1\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0075\",\"object_id\":null,\"predicate\":\"has_repair_method\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"修复途径有二：其一是按图12-20所示工具先对阀孔铰孔，再配上增大型改良阀，成本较低但必须铰孔；其二是换用图12-22快速阀体修包中免铰孔的电磁阀调压阀，该改良阀自带阀套设计，直接替换即可，寿命极长，缺点是价格较高。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2563\",\"unknowns\":\"\",\"value\":\"方式一：图12-20工具铰孔+增大型改良阀（成本低，需铰孔）；方式二：图12-22快速阀体修包免铰孔电磁阀调压阀（带阀套、直接替换、寿命极长、成本较高）\"}",
+      "conditions": [
+        "适用对象: 6T40第一代"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_repair_method",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "修复途径有二：其一是按图12-20所示工具先对阀孔铰孔，再配上增大型改良阀，成本较低但必须铰孔；其二是换用图12-22快速阀体修包中免铰孔的电磁阀调压阀，该改良阀自带阀套设计，直接替换即可，寿命极长，缺点是价格较高。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2563",
+      "unknowns": "",
+      "value": "方式一：图12-20工具铰孔+增大型改良阀（成本低，需铰孔）；方式二：图12-22快速阀体修包免铰孔电磁阀调压阀（带阀套、直接替换、寿命极长、成本较高）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0076",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6T40第一代\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0076\",\"object_id\":null,\"predicate\":\"may_indicate\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-19标注框：主调压阀部位失效关联的症状为换档冲击/疲软、主油压过高或过低、离合器烧毁；图内索奈克斯方案为144510-01K，工具F-144510-TLC和VB-FIX。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2564\",\"unknowns\":\"工具号F-144510-TLC的L与C之间是否有数字5，150dpi下无法绝对确认（TCC框同类号为F-144510-TL5C）\",\"value\":\"换档冲击/疲软；主油压过高/低；离合器烧毁\"}",
+      "conditions": [
+        "适用对象: 6T40第一代"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e2"
+      ],
+      "measurement": null,
+      "predicate": "may_indicate",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-19标注框：主调压阀部位失效关联的症状为换档冲击/疲软、主油压过高或过低、离合器烧毁；图内索奈克斯方案为144510-01K，工具F-144510-TLC和VB-FIX。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2564",
+      "unknowns": "工具号F-144510-TLC的L与C之间是否有数字5，150dpi下无法绝对确认（TCC框同类号为F-144510-TL5C）",
+      "value": "换档冲击/疲软；主油压过高/低；离合器烧毁"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0077",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6T40第一代\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e2\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0077\",\"object_id\":null,\"predicate\":\"may_indicate\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-19标注框：TCC控制阀部位失效关联的症状为TCC接合/释放错误、润滑/冷却不足、变速器过热与变速器故障码；图内索奈克斯方案为144510-05K，工具F-144510-TL5C和VB-FIX。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2565\",\"unknowns\":\"\",\"value\":\"TCC接合/释放错误；润滑/冷却不足；变速器过热；变速器故障码\"}",
+      "conditions": [
+        "适用对象: 6T40第一代"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e2"
+      ],
+      "measurement": null,
+      "predicate": "may_indicate",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-19标注框：TCC控制阀部位失效关联的症状为TCC接合/释放错误、润滑/冷却不足、变速器过热与变速器故障码；图内索奈克斯方案为144510-05K，工具F-144510-TL5C和VB-FIX。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2565",
+      "unknowns": "",
+      "value": "TCC接合/释放错误；润滑/冷却不足；变速器过热；变速器故障码"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0078",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6T40第一代\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e3\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0078\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-19图题为油泵体；图面除主调压阀、TCC控制阀两个标注框外，还有与图12-18相同的测试手法提示——用泡沫、油灰或尺寸合适的O形圈盖住来密封油路。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2562\",\"unknowns\":\"\",\"value\":\"油泵体\"}",
+      "conditions": [
+        "适用对象: 6T40第一代"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e3"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-19图题为油泵体；图面除主调压阀、TCC控制阀两个标注框外，还有与图12-18相同的测试手法提示——用泡沫、油灰或尺寸合适的O形圈盖住来密封油路。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2562",
+      "unknowns": "",
+      "value": "油泵体"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0079",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 6T40第一代\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e4\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0079\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-20照片示电磁阀调压阀修复件与工具包，修复阀标注144740-01电磁阀调压阀，工具标注工具包144740-TL，与图12-18中AFL框所列方案号一致。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2566\",\"unknowns\":\"\",\"value\":\"6T40电磁阀调压阀修复件；图面标注144740-01电磁阀调压阀、工具包144740-TL\"}",
+      "conditions": [
+        "适用对象: 6T40第一代"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e4"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-20照片示电磁阀调压阀修复件与工具包，修复阀标注144740-01电磁阀调压阀，工具标注工具包144740-TL，与图12-18中AFL框所列方案号一致。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2566",
+      "unknowns": "",
+      "value": "6T40电磁阀调压阀修复件；图面标注144740-01电磁阀调压阀、工具包144740-TL"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0080",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"真\",\"空\",\"检\",\"测\",\"，\",\"阈\",\"值\",\"1\",\"6\",\"i\",\"n\",\"H\",\"g\",\"适用对象: 6T40第一代\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e5\"],\"id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0080\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图12-21照片示前阀板接真空表做电磁阀调压阀油路测试，表旁标注16inHg读数框，另有「无泄漏」标注指向测试部位。\",\"subject_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2567\",\"unknowns\":\"\",\"value\":\"6T40电磁阀调压阀的真空测试；图面标注16inHg与无泄漏\"}",
+      "conditions": [
+        "真",
+        "空",
+        "检",
+        "测",
+        "，",
+        "阈",
+        "值",
+        "1",
+        "6",
+        "i",
+        "n",
+        "H",
+        "g",
+        "适用对象: 6T40第一代"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e5"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图12-21照片示前阀板接真空表做电磁阀调压阀油路测试，表旁标注16inHg读数框，另有「无泄漏」标注指向测试部位。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2567",
+      "unknowns": "",
+      "value": "6T40电磁阀调压阀的真空测试；图面标注16inHg与无泄漏"
+    },
+    {
       "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p100:e1",
       "@type": "auto:Evidence",
       "assetId": "c05d-100-b02",
@@ -41866,6 +44208,291 @@
       "pdfPageIndex": 184,
       "printedPageLabel": "176",
       "sectionId": "c12a",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e1\",\"locator\":\"MD page:185 + page image p0185_150dpi\",\"observation_summary\":\"支持6L用途与打滑机理、主油路增压阀职能、随节气门及时提主油压的思路、提主油压的性能收益、改弹簧法的副作用与斜率结论、高性能增压阀设计/适用范围/装用效果等正文要点\",\"pdf_page_index\":185,\"printed_page_label\":\"177\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c12b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:185 + page image p0185_150dpi",
+      "observationSummary": "支持6L用途与打滑机理、主油路增压阀职能、随节气门及时提主油压的思路、提主油压的性能收益、改弹簧法的副作用与斜率结论、高性能增压阀设计/适用范围/装用效果等正文要点",
+      "pdfPageIndex": 185,
+      "printedPageLabel": "177",
+      "sectionId": "c12b",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c12b-185-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c12b-185-1\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e2\",\"locator\":\"MD page:185 图12-13 + page image p0185_150dpi\",\"observation_summary\":\"图12-13照片上三个引出标注（高性能调压弹簧、高性能增压阀）与弹簧旁代号6L80-LB1\",\"pdf_page_index\":185,\"printed_page_label\":\"177\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c12b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:185 图12-13 + page image p0185_150dpi",
+      "observationSummary": "图12-13照片上三个引出标注（高性能调压弹簧、高性能增压阀）与弹簧旁代号6L80-LB1",
+      "pdfPageIndex": 185,
+      "printedPageLabel": "177",
+      "sectionId": "c12b",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e3",
+      "@type": "auto:Evidence",
+      "assetId": "c12b-185-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c12b-185-2\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e3\",\"locator\":\"MD page:185 图12-14 + page image p0185_150dpi\",\"observation_summary\":\"图12-14坐标轴（主油压、EPC/转矩信号压）与OE、高性能增压阀、改弹簧三条曲线及A/B端点标注\",\"pdf_page_index\":185,\"printed_page_label\":\"177\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c12b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:185 图12-14 + page image p0185_150dpi",
+      "observationSummary": "图12-14坐标轴（主油压、EPC/转矩信号压）与OE、高性能增压阀、改弹簧三条曲线及A/B端点标注",
+      "pdfPageIndex": 185,
+      "printedPageLabel": "177",
+      "sectionId": "c12b",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e1\",\"locator\":\"MD page:186 + page image p0186_150dpi\",\"observation_summary\":\"支持跨页句收尾——图12-15与表12-1列出6L系列阀体更全面的常见失效位置及症状且均有修复方案\",\"pdf_page_index\":186,\"printed_page_label\":\"178\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c12b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:186 + page image p0186_150dpi",
+      "observationSummary": "支持跨页句收尾——图12-15与表12-1列出6L系列阀体更全面的常见失效位置及症状且均有修复方案",
+      "pdfPageIndex": 186,
+      "printedPageLabel": "178",
+      "sectionId": "c12b",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c12b-186-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c12b-186-1\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e2\",\"locator\":\"MD page:186 图12-15 + page image p0186_150dpi\",\"observation_summary\":\"图12-15爆炸图版面与编号1～11的失效点标注\",\"pdf_page_index\":186,\"printed_page_label\":\"178\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c12b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:186 图12-15 + page image p0186_150dpi",
+      "observationSummary": "图12-15爆炸图版面与编号1～11的失效点标注",
+      "pdfPageIndex": 186,
+      "printedPageLabel": "178",
+      "sectionId": "c12b",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e3",
+      "@type": "auto:Evidence",
+      "assetId": "c12b-186-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c12b-186-2\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e3\",\"locator\":\"MD page:186 表12-1 + page image p0186_150dpi\",\"observation_summary\":\"表12-1列头（No./名称/症状/修复零件/工具）与第1～8行的部位、症状、零件号、工具号\",\"pdf_page_index\":186,\"printed_page_label\":\"178\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c12b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_TABLE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:186 表12-1 + page image p0186_150dpi",
+      "observationSummary": "表12-1列头（No./名称/症状/修复零件/工具）与第1～8行的部位、症状、零件号、工具号",
+      "pdfPageIndex": 186,
+      "printedPageLabel": "178",
+      "sectionId": "c12b",
+      "sourceKind": "BOOK_TABLE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c12b-187-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c12b-187-1\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e1\",\"locator\":\"MD page:187 表12-1（续） + page image p0187_150dpi\",\"observation_summary\":\"表12-1续表表头及第9～11行（端塞、离合器选择弹簧、中心支撑密封件）的症状、零件号、工具号\",\"pdf_page_index\":187,\"printed_page_label\":\"179\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c12b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_TABLE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:187 表12-1（续） + page image p0187_150dpi",
+      "observationSummary": "表12-1续表表头及第9～11行（端塞、离合器选择弹簧、中心支撑密封件）的症状、零件号、工具号",
+      "pdfPageIndex": 187,
+      "printedPageLabel": "179",
+      "sectionId": "c12b",
+      "sourceKind": "BOOK_TABLE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e2",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e2\",\"locator\":\"MD page:187 + page image p0187_150dpi\",\"observation_summary\":\"支持小节5阀体分解图引言——三份图资资料供阀体/离合器/电磁阀故障判断使用\",\"pdf_page_index\":187,\"printed_page_label\":\"179\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c12b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:187 + page image p0187_150dpi",
+      "observationSummary": "支持小节5阀体分解图引言——三份图资资料供阀体/离合器/电磁阀故障判断使用",
+      "pdfPageIndex": 187,
+      "printedPageLabel": "179",
+      "sectionId": "c12b",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e3",
+      "@type": "auto:Evidence",
+      "assetId": "c12b-187-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c12b-187-2\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e3\",\"locator\":\"MD page:187 图12-16 + page image p0187_150dpi + crop p187_fig1216_legend-188.png + crop p187_fig1216_legend2-188.png\",\"observation_summary\":\"图12-16图内油泵图例（101～104）与下阀板图例（301～305）的序号部件名对应\",\"pdf_page_index\":187,\"printed_page_label\":\"179\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c12b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:187 图12-16 + page image p0187_150dpi + crop p187_fig1216_legend-188.png + crop p187_fig1216_legend2-188.png",
+      "observationSummary": "图12-16图内油泵图例（101～104）与下阀板图例（301～305）的序号部件名对应",
+      "pdfPageIndex": 187,
+      "printedPageLabel": "179",
+      "sectionId": "c12b",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e1",
+      "@type": "auto:Evidence",
+      "assetId": "c12b-188-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c12b-188-1\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e1\",\"locator\":\"MD page:188 图12-17 + page image p0188_150dpi + crop p188_fig1217_legend-189.png\",\"observation_summary\":\"图12-17图内上阀板图例201～209的序号部件名对应及206旁不可拆卸警示框\",\"pdf_page_index\":188,\"printed_page_label\":\"180\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c12b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:188 图12-17 + page image p0188_150dpi + crop p188_fig1217_legend-189.png",
+      "observationSummary": "图12-17图内上阀板图例201～209的序号部件名对应及206旁不可拆卸警示框",
+      "pdfPageIndex": 188,
+      "printedPageLabel": "180",
+      "sectionId": "c12b",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c12b-188-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c12b-188-2\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2\",\"locator\":\"MD page:188 表12-2 + page image p0188_150dpi\",\"observation_summary\":\"表12-2表头12列、10个档位行的电磁阀通断与离合器/单向轴承状态及两条表注\",\"pdf_page_index\":188,\"printed_page_label\":\"180\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c12b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_TABLE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:188 表12-2 + page image p0188_150dpi",
+      "observationSummary": "表12-2表头12列、10个档位行的电磁阀通断与离合器/单向轴承状态及两条表注",
+      "pdfPageIndex": 188,
+      "printedPageLabel": "180",
+      "sectionId": "c12b",
+      "sourceKind": "BOOK_TABLE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e1\",\"locator\":\"MD page:189 + page image p0189_150dpi\",\"observation_summary\":\"支持6T40用途与代际、6个主要检查部位清单及电磁阀调压阀作用的开头句（跨页）\",\"pdf_page_index\":189,\"printed_page_label\":\"181\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c12b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:189 + page image p0189_150dpi",
+      "observationSummary": "支持6T40用途与代际、6个主要检查部位清单及电磁阀调压阀作用的开头句（跨页）",
+      "pdfPageIndex": 189,
+      "printedPageLabel": "181",
+      "sectionId": "c12b",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c12b-189-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c12b-189-1\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e2\",\"locator\":\"MD page:189 图12-18 + page image p0189_150dpi\",\"observation_summary\":\"图12-18图题、堵背面孔提示、★位置标记、O形圈密封提示与底部测试手法说明\",\"pdf_page_index\":189,\"printed_page_label\":\"181\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c12b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:189 图12-18 + page image p0189_150dpi",
+      "observationSummary": "图12-18图题、堵背面孔提示、★位置标记、O形圈密封提示与底部测试手法说明",
+      "pdfPageIndex": 189,
+      "printedPageLabel": "181",
+      "sectionId": "c12b",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e3",
+      "@type": "auto:Evidence",
+      "assetId": "c12b-189-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c12b-189-1\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e3\",\"locator\":\"MD page:189 图12-18 + page image p0189_150dpi + crop p189_fig1218_left-190.png + crop p189_fig1218_right-190.png\",\"observation_summary\":\"图12-18左右两栏10个标注框的部件名、症状条目与索奈克斯方案零件号（300dpi核实）\",\"pdf_page_index\":189,\"printed_page_label\":\"181\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c12b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:189 图12-18 + page image p0189_150dpi + crop p189_fig1218_left-190.png + crop p189_fig1218_right-190.png",
+      "observationSummary": "图12-18左右两栏10个标注框的部件名、症状条目与索奈克斯方案零件号（300dpi核实）",
+      "pdfPageIndex": 189,
+      "printedPageLabel": "181",
+      "sectionId": "c12b",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e1",
+      "@type": "auto:Evidence",
+      "assetId": "",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e1\",\"locator\":\"MD page:190 + page image p0190_150dpi\",\"observation_summary\":\"支持跨页句收尾、48/115lbf/in²供油压力后果、最早出问题部位、16inHg真空标准与两种修复方式等正文要点\",\"pdf_page_index\":190,\"printed_page_label\":\"182\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c12b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:190 + page image p0190_150dpi",
+      "observationSummary": "支持跨页句收尾、48/115lbf/in²供油压力后果、最早出问题部位、16inHg真空标准与两种修复方式等正文要点",
+      "pdfPageIndex": 190,
+      "printedPageLabel": "182",
+      "sectionId": "c12b",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e2",
+      "@type": "auto:Evidence",
+      "assetId": "c12b-190-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c12b-190-1\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e2\",\"locator\":\"MD page:190 图12-19 + page image p0190_150dpi\",\"observation_summary\":\"图12-19内主调压阀与TCC控制阀标注框的症状条目及144510系列索奈克斯方案号\",\"pdf_page_index\":190,\"printed_page_label\":\"182\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c12b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:190 图12-19 + page image p0190_150dpi",
+      "observationSummary": "图12-19内主调压阀与TCC控制阀标注框的症状条目及144510系列索奈克斯方案号",
+      "pdfPageIndex": 190,
+      "printedPageLabel": "182",
+      "sectionId": "c12b",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e3",
+      "@type": "auto:Evidence",
+      "assetId": "c12b-190-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c12b-190-1\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e3\",\"locator\":\"MD page:190 图12-19 + page image p0190_150dpi\",\"observation_summary\":\"图12-19图题（油泵体）与O形圈密封油路提示框\",\"pdf_page_index\":190,\"printed_page_label\":\"182\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c12b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:190 图12-19 + page image p0190_150dpi",
+      "observationSummary": "图12-19图题（油泵体）与O形圈密封油路提示框",
+      "pdfPageIndex": 190,
+      "printedPageLabel": "182",
+      "sectionId": "c12b",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e4",
+      "@type": "auto:Evidence",
+      "assetId": "c12b-190-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c12b-190-2\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e4\",\"locator\":\"MD page:190 图12-20 + page image p0190_150dpi\",\"observation_summary\":\"图12-20图面标注144740-01电磁阀调压阀与工具包144740-TL\",\"pdf_page_index\":190,\"printed_page_label\":\"182\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c12b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:190 图12-20 + page image p0190_150dpi",
+      "observationSummary": "图12-20图面标注144740-01电磁阀调压阀与工具包144740-TL",
+      "pdfPageIndex": 190,
+      "printedPageLabel": "182",
+      "sectionId": "c12b",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e5",
+      "@type": "auto:Evidence",
+      "assetId": "c12b-190-3",
+      "bookRef": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v",
+      "canonicalJson": "{\"asset_id\":\"c12b-190-3\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e5\",\"locator\":\"MD page:190 图12-21 + page image p0190_150dpi\",\"observation_summary\":\"图12-21图面的16inHg真空表读数框与「无泄漏」标注\",\"pdf_page_index\":190,\"printed_page_label\":\"182\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"c12b\",\"source_book_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:190 图12-21 + page image p0190_150dpi",
+      "observationSummary": "图12-21图面的16inHg真空表读数框与「无泄漏」标注",
+      "pdfPageIndex": 190,
+      "printedPageLabel": "182",
+      "sectionId": "c12b",
       "sourceKind": "BOOK_FIGURE_DIRECT"
     },
     {
@@ -48132,6 +50759,36 @@
       "predicate": "repaired_with",
       "status": null,
       "to": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2414"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0284",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0002\",\"from_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2518\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0284\",\"predicate\":\"drives\",\"to_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2502\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0002",
+      "from": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2518",
+      "predicate": "drives",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2502"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0285",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0011\",\"from_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2538\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0285\",\"predicate\":\"covers\",\"to_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2501\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0011",
+      "from": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2538",
+      "predicate": "covers",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2501"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0286",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0044\",\"from_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2549\",\"id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:edg:0286\",\"predicate\":\"covers\",\"to_id\":\"book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2501\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:c12b:0044",
+      "from": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2549",
+      "predicate": "covers",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ent:k2501"
     }
   ]
 }

@@ -1,0 +1,522 @@
+{
+ "book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+ "chapter_id": "c04q28up",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3001",
+   "label": "第四篇问 27：奇瑞 QQ6 危险警告灯（续）",
+   "kind": "Question",
+   "applicability": "奇瑞 QQ6"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3002",
+   "label": "第四篇问 28：新款捷达高位制动灯故障",
+   "kind": "Question",
+   "applicability": "2012 款捷达 FV7160FG"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3003",
+   "label": "第四篇问 29：长安新款奥拓发动机怠速抖动",
+   "kind": "Question",
+   "applicability": "长安铃木新奥拓"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3004",
+   "label": "第四篇问 30：长安铃木轿车排气管冒黑烟",
+   "kind": "Question",
+   "applicability": "长安铃木羚羊"
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0001",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3001",
+   "predicate": "has_finding",
+   "object_id": null,
+   "value": "LED 约 2A；灯泡式约 8A",
+   "statement": "为验证判断，实测危险警告灯工作电流：装 LED 式转向灯前照灯时约 2A；装灯泡式转向灯前照灯时约 8A——所以换上灯泡式前照灯后，每开一次危险警告开关，灯只闪一次就被 BCM 切断电源。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p188:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奇瑞 QQ6"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0002",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3001",
+   "predicate": "has_fix",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3001",
+   "value": null,
+   "statement": "排除：更换与该车匹配的两个前照灯总成后，故障彻底排除。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p188:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 奇瑞 QQ6"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0003",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3002",
+   "predicate": "has_symptom",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3002",
+   "value": "约 2 万km",
+   "statement": "现象：2012 款捷达（型号 FV7160FG，行驶约 2 万km）高位制动灯工作不正常——打开小灯时，高位制动灯也跟着亮。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p188:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2012 款捷达 FV7160FG"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0004",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3002",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "确认现象：灯光开关在示宽灯位时左右尾灯和高位制动灯同亮；只踩制动踏板时制动灯与高位制动灯正常点亮；其他灯光控制正常。初步结论：高位制动灯同时受尾灯开关和制动开关控制。该车用车载网络系统——J519（车载电源控制单元）收到灯光开关信号后控制各灯。电路（图 4-45）：高位制动灯为 J519→S44 熔丝→F 制动开关→M25 高位制动灯→58→G6 搭铁；尾灯为 J519→S7、S8→M4/M2→T5m/3、T5n/3→T5m/4、T5n/4→58→G6；制动灯为 J519→S44→F→M20/M21→T5m/2、T5n/2→T5m/4、T5n/4→58→G6。",
+   "statement": "确认现象：灯光开关在示宽灯位时左右尾灯和高位制动灯同亮；只踩制动踏板时制动灯与高位制动灯正常点亮；其他灯光控制正常。初步结论：高位制动灯同时受尾灯开关和制动开关控制。该车用车载网络系统——J519（车载电源控制单元）收到灯光开关信号后控制各灯。电路（图 4-45）：高位制动灯为 J519→S44 熔丝→F 制动开关→M25 高位制动灯→58→G6 搭铁；尾灯为 J519→S7、S8→M4/M2→T5m/3、T5n/3→T5m/4、T5n/4→58→G6；制动灯为 J519→S44→F→M20/M21→T5m/2、T5n/2→T5m/4、T5n/4→58→G6。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p188:e1",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p189:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2012 款捷达 FV7160FG"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0005",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3002",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "假设 1（排除）：制动开关内部短路、由 J519 直接供电常亮——实车高位制动灯与制动灯并未常亮、受尾灯开关控制，不符合，排除。假设 2：T5m/4、T5n/4 任一断开时，尾灯 M4/M2 会与制动灯 M20/M21 串并联后再与高位制动灯 M25 串联而点亮；倒车灯开关 F47 闭合时倒车灯 M16/M17 与制动灯串并联后也能点亮 M25——即高位制动灯同时受尾灯与倒车灯开关控制。实车查车尾右侧有碰撞痕迹：测右尾灯 4 号端子电压为蓄电池电压、正常；左侧同样正常；倒车灯工作正常、高位制动灯也不受倒车灯开关控制——两条假设都不成立。",
+   "statement": "假设 1（排除）：制动开关内部短路、由 J519 直接供电常亮——实车高位制动灯与制动灯并未常亮、受尾灯开关控制，不符合，排除。假设 2：T5m/4、T5n/4 任一断开时，尾灯 M4/M2 会与制动灯 M20/M21 串并联后再与高位制动灯 M25 串联而点亮；倒车灯开关 F47 闭合时倒车灯 M16/M17 与制动灯串并联后也能点亮 M25——即高位制动灯同时受尾灯与倒车灯开关控制。实车查车尾右侧有碰撞痕迹：测右尾灯 4 号端子电压为蓄电池电压、正常；左侧同样正常；倒车灯工作正常、高位制动灯也不受倒车灯开关控制——两条假设都不成立。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p189:e1",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p190:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2012 款捷达 FV7160FG"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0006",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3002",
+   "predicate": "root_cause",
+   "object_id": null,
+   "value": "单灯丝误装使 M21-T5n/2 与 M2-T5n/3 串接",
+   "statement": "线索与根源：该车右侧尾部曾追尾、在小修理部更换过右侧组合灯光（副厂件性能不佳之疑），换尾灯灯泡后故障依旧。用比较法发现左右尾灯灯泡不一样——左侧为原厂双灯丝灯泡，右侧是单灯丝灯泡；而该车应为双灯丝。换成单灯丝后相当于把右后制动灯 M21 的 T5n/2 端子与右尾灯 M2 的 T5n/3 端子串接为一点、右尾灯与右制动灯共用一个灯丝——灯光开关在尾灯位时，左侧尾灯 M4 正常，右侧尾灯 M2（即 M21）、左后制动灯 M20 与高位制动灯 M25 并联同亮，高位制动灯变成双开关控制（既受尾灯开关也受制动开关控制）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p190:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2012 款捷达 FV7160FG"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0007",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3002",
+   "predicate": "has_fix",
+   "object_id": null,
+   "value": "换双灯丝灯泡",
+   "statement": "排除：右侧尾灯换回双灯丝灯泡后实车检查——踩制动踏板高位制动灯点亮；灯光开关在尾灯位时高位制动灯不亮。故障消除。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p191:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2012 款捷达 FV7160FG"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0008",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3002",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 4-45 捷达高位制动灯控制电路图（图面未目检）。",
+   "statement": "图 4-45 捷达高位制动灯控制电路图（图面未目检）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p189:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 2012 款捷达 FV7160FG"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0009",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3003",
+   "predicate": "has_symptom",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3003",
+   "value": "约 2 万km",
+   "statement": "现象：2012 年出厂长安铃木新奥拓（行驶约 2 万km），正常行驶后发动机怠速有时抖动、油耗高。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p191:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安铃木新奥拓"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0010",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3003",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "静态检查：SDT 读码无码储存；起动试验运转正常；路试约 2km 后停车挂空档时发动机偶尔抖动一下、怠速一段时间后又恢复。回厂怠速下 SDT 读数据流基本正常、高速运转也在正常范围。分析怠速不稳受进排气、燃油系统及相关线路影响大——范围应为真空泄漏、废气泄漏、燃油压力不稳、ECM、ECT 传感器、冷却系统。查进排气无泄漏；燃油压力正常；线路及连接器无异常。",
+   "statement": "静态检查：SDT 读码无码储存；起动试验运转正常；路试约 2km 后停车挂空档时发动机偶尔抖动一下、怠速一段时间后又恢复。回厂怠速下 SDT 读数据流基本正常、高速运转也在正常范围。分析怠速不稳受进排气、燃油系统及相关线路影响大——范围应为真空泄漏、废气泄漏、燃油压力不稳、ECM、ECT 传感器、冷却系统。查进排气无泄漏；燃油压力正常；线路及连接器无异常。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p191:e2",
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p192:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安铃木新奥拓"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0011",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3003",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "水温最低 46℃；所需怠速升到 1200r/min 以上；79℃ 起每降 1℃ 升 7～8r/min",
+   "statement": "路试数据流：连接 SDT 路试，行驶一段时间后数据流变化——冷却液温度不断下降、「所需怠速」逐渐升高、其他数据随之大幅变化。换冷却液温度传感器后试车数据流无明显变化、故障未排除。细察：所需怠速 878r/min 本身正常，但车速越快水温越低（最低降到 46℃）、所需怠速升到 1200r/min 以上；水温控制在不低于 80℃ 时数据流正常；从 79℃ 起每下降 1℃，所需怠速升高 7～8r/min。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p192:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安铃木新奥拓"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0012",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3003",
+   "predicate": "root_cause",
+   "object_id": null,
+   "value": "节温器损坏不能完全关闭",
+   "statement": "分析：节温器关闭不严，冷却液常处大循环，发动机不能在正常工作温度范围工作；行驶中车速快、风的冷却作用使冷却系统温度持续降低、发动机低温工作，导致上述故障。拆检节温器证实已损坏（图 4-46）、不能完全关闭；正常节温器应如图 4-47 所示。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p192:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安铃木新奥拓"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0013",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3003",
+   "predicate": "has_fix",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3003",
+   "value": null,
+   "statement": "排除：更换节温器、排除冷却系统内空气，连接 SDT 试车读数据流——所有数据恢复正常，故障彻底排除。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p193:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安铃木新奥拓"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0014",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3003",
+   "predicate": "shown_in_figure",
+   "object_id": null,
+   "value": "图 4-46 故障车上的节温器；图 4-47 正常的节温器（图面均未目检）。",
+   "statement": "图 4-46 故障车上的节温器；图 4-47 正常的节温器（图面均未目检）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p192:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安铃木新奥拓"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0015",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3004",
+   "predicate": "has_symptom",
+   "object_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3004",
+   "value": null,
+   "statement": "现象：一辆长安铃木羚羊，发动机工作时排气管冒黑色浓烟。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p193:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安铃木羚羊"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0016",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3004",
+   "predicate": "has_step",
+   "object_id": null,
+   "value": "第 4 缸喷油器信号线对搭铁短路",
+   "statement": "检查：确认现象属实；检测仪读码无故障码储存；读数据流发现混合气浓；查火花塞发现第 4 缸火花塞发黑；继续查喷油器——第 4 缸喷油器工作异常，其信号线与搭铁短路：真空助力器外壳与线束干涉导致线束绝缘破损（图 4-48）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p193:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安铃木羚羊"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0017",
+   "subject_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3004",
+   "predicate": "root_cause",
+   "object_id": null,
+   "value": "机理：4 缸喷油信号线短路使喷油器一直处于喷油状态；三元催化转化器把多余 HC 转化为 CO2 和 H2O，从而产生冒黑烟现象。",
+   "statement": "机理：4 缸喷油信号线短路使喷油器一直处于喷油状态；三元催化转化器把多余 HC 转化为 CO2 和 H2O，从而产生冒黑烟现象。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p193:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 长安铃木羚羊"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0720",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3001",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3001",
+   "predicate": "has_fix",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0002"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0721",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3002",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3002",
+   "predicate": "has_symptom",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0003"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0722",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3003",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3003",
+   "predicate": "has_symptom",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0009"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0723",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3003",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3003",
+   "predicate": "has_fix",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0013"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:edg:0724",
+   "from_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3004",
+   "to_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ent:k3004",
+   "predicate": "has_symptom",
+   "claim_id": "claim:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:c04q28up:0015"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p188:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 188,
+   "printed_page_label": "178",
+   "section_id": "c04q28up",
+   "asset_id": "",
+   "locator": "MD page:188 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 27 电流实测（LED 2A/灯泡 8A）与排除；问 28 现象与三回路梳理（跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p189:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 189,
+   "printed_page_label": "179",
+   "section_id": "c04q28up",
+   "asset_id": "",
+   "locator": "MD page:189 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：制动灯回路收尾、假设 1/2 与实车排查（跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p189:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 189,
+   "printed_page_label": "179",
+   "section_id": "c04q28up",
+   "asset_id": "",
+   "locator": "MD page:189 (text layer; page image not opened) 图4-45（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图4-45 捷达高位制动灯控制电路图",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p190:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 190,
+   "printed_page_label": "180",
+   "section_id": "c04q28up",
+   "asset_id": "",
+   "locator": "MD page:190 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：假设 2 展开、碰撞史与灯泡比较、单灯丝误装根源分析",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p191:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 191,
+   "printed_page_label": "181",
+   "section_id": "c04q28up",
+   "asset_id": "",
+   "locator": "MD page:191 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 28 排除（换双灯丝灯泡）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p191:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 191,
+   "printed_page_label": "181",
+   "section_id": "c04q28up",
+   "asset_id": "",
+   "locator": "MD page:191 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：问 29 现象与静态检查（跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p192:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 192,
+   "printed_page_label": "182",
+   "section_id": "c04q28up",
+   "asset_id": "",
+   "locator": "MD page:192 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：路试数据流（46℃、1200r/min、每降 1℃ 升 7～8r/min）与节温器损坏（图4-46 图题，跨页）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p192:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 192,
+   "printed_page_label": "182",
+   "section_id": "c04q28up",
+   "asset_id": "",
+   "locator": "MD page:192 (text layer; page image not opened) 图4-46（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图4-46 故障车上的节温器",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p193:e1",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 193,
+   "printed_page_label": "183",
+   "section_id": "c04q28up",
+   "asset_id": "",
+   "locator": "MD page:193 (text layer; page image not opened)",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "本页：图4-47 图题、更换节温器与排空气验证；问 30 现象与检查（第 4 缸信号线短路）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  },
+  {
+   "id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p193:e2",
+   "source_book_id": "book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y",
+   "pdf_page_index": 193,
+   "printed_page_label": "183",
+   "section_id": "c04q28up",
+   "asset_id": "",
+   "locator": "MD page:193 (text layer; page image not opened) 图4-47（仅按图题登记）",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图4-47 正常的节温器；问 30 真空助力器干涉线束（图4-48 引文）",
+   "reader_model": "main-session (k3.1-pro-highspeed, text layer only)"
+  }
+ ],
+ "open_questions": [
+  "本章六页均只读 MD 文字层、未开页图：图4-45~4-48 只按图题登记，图中细节未抽取",
+  "问 30 的处理措施（修复线束）在 pdf 194 起，本页未抽取"
+ ]
+}

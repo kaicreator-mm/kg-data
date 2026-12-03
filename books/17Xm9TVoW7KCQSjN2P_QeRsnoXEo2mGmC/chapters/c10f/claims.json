@@ -1,0 +1,2092 @@
+{
+ "book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+ "chapter_id": "c10f",
+ "note": "normalized projection of the canonical book-graph.yaml for this chapter (post rights gate); the graph is canonical",
+ "entities": [
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2201",
+   "label": "制动防抱死系统（ABS）的制动压力调节",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2202",
+   "label": "图11-27 常开阀开、常闭阀关，制动压力增大",
+   "kind": "Document",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2203",
+   "label": "图11-28 常开阀和常闭阀均关闭，保持压力",
+   "kind": "Document",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2204",
+   "label": "图11-29 常开阀关、常闭阀开，制动压力下降",
+   "kind": "Document",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "label": "电子稳定程序（ESP）",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2206",
+   "label": "图11-30 避免“漂出”的原理",
+   "kind": "Document",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2207",
+   "label": "图11-31 避免“甩尾”的原理",
+   "kind": "Document",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2208",
+   "label": "图11-32 宝来轿车电子稳定程序的组成",
+   "kind": "Document",
+   "applicability": "宝来轿车"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2209",
+   "label": "转向盘转角传感器G85",
+   "kind": "Sensor",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2210",
+   "label": "侧向加速度传感器G200",
+   "kind": "Sensor",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2211",
+   "label": "横摆角速度传感器G202",
+   "kind": "Sensor",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2212",
+   "label": "制动压力传感器G201",
+   "kind": "Sensor",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2213",
+   "label": "ABS控制单元J104（集成EDL/TCS/ESP功能）",
+   "kind": "ECU",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2215",
+   "label": "稳定程序报警灯K155",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2216",
+   "label": "电子驻车制动系统（EPB）",
+   "kind": "System",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2217",
+   "label": "AUTO HOLD（自动驻车功能）",
+   "kind": "Concept",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2218",
+   "label": "图11-33 电子驻车制动系统的主要功能",
+   "kind": "Document",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2219",
+   "label": "图11-34 电子驻车制动系统组成",
+   "kind": "Document",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2220",
+   "label": "ABS液压单元N55",
+   "kind": "Component",
+   "applicability": "宝来轿车"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2221",
+   "label": "制动灯开关F",
+   "kind": "Component",
+   "applicability": "宝来轿车"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2222",
+   "label": "纵向加速度传感器G251",
+   "kind": "Sensor",
+   "applicability": "宝来轿车"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2223",
+   "label": "制动助力器",
+   "kind": "Component",
+   "applicability": "宝来轿车"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2224",
+   "label": "制动真空泵V192",
+   "kind": "Component",
+   "applicability": "宝来轿车"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2225",
+   "label": "转速传感器G45/G47（右前/左前）",
+   "kind": "Sensor",
+   "applicability": "宝来轿车"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2226",
+   "label": "转速传感器G44/G46（右后/左后）",
+   "kind": "Sensor",
+   "applicability": "宝来轿车"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2227",
+   "label": "ABS报警灯K47",
+   "kind": "Component",
+   "applicability": "宝来轿车"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2228",
+   "label": "制动系统报警灯K118",
+   "kind": "Component",
+   "applicability": "宝来轿车"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2229",
+   "label": "自诊断接口",
+   "kind": "Component",
+   "applicability": "宝来轿车"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2230",
+   "label": "电子机械式驻车制动控制单元J540",
+   "kind": "ECU",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2231",
+   "label": "驻车制动开关",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2232",
+   "label": "AUTO HOLD开关",
+   "kind": "Component",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2233",
+   "label": "制动执行元件（EPB）",
+   "kind": "Actuator",
+   "applicability": ""
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2234",
+   "label": "离合器位置传感器",
+   "kind": "Sensor",
+   "applicability": ""
+  }
+ ],
+ "claims": [
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0001",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2201",
+   "predicate": "has_working_stage",
+   "object_id": null,
+   "value": "保持阶段：通往轮缸的液路被截断后，常开阀与常闭阀之间的制动液压力维持恒定（书中此处指向图11-28）",
+   "statement": "ABS压力保持阶段：通往轮缸的液路被截断后，常开阀与常闭阀之间的制动液压力维持恒定（书中此处指向图11-28）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p264:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "车",
+    "轮",
+    "出",
+    "现",
+    "抱",
+    "死",
+    "趋",
+    "势",
+    "、",
+    "需",
+    "维",
+    "持",
+    "当",
+    "前",
+    "制",
+    "动",
+    "压",
+    "力",
+    "的",
+    "工",
+    "况",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0002",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2201",
+   "predicate": "has_working_stage",
+   "object_id": null,
+   "value": "减压阶段：压力不变而车轮仍减速、再现抱死趋势时，ECU令常开阀通电关闭、常闭阀通电开启，制动液入储能器并由ABS泵送回主缸，轮缸压力下降、轮速回升",
+   "statement": "制动压力下降阶段：压力保持期间车轮若仍继续减速、再现抱死倾向，电子控制单元即下达减压指令，使常开阀通电后关闭、常闭阀通电后开启，制动液经回液通道流入储能器，同时电动ABS泵把多余制动液送回制动主缸；此时制动踏板出现轻微向上抖动，轮缸内制动液减少、压力下降，车轮转速回升（书中此处指向图11-29）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p264:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "制",
+    "动",
+    "压",
+    "力",
+    "保",
+    "持",
+    "不",
+    "变",
+    "而",
+    "车",
+    "轮",
+    "进",
+    "一",
+    "步",
+    "减",
+    "速",
+    "、",
+    "仍",
+    "现",
+    "抱",
+    "死",
+    "趋",
+    "势",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0003",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2201",
+   "predicate": "has_working_stage",
+   "object_id": null,
+   "value": "增压阶段：轮速回升过快时ECU令常开阀断电开启、常闭阀断电关闭，制动液在ABS泵电动机与踏板力作用下重回轮缸，压力升高、轮速再降，周而复始循环",
+   "statement": "制动压力上升阶段：轮缸压力下降后车轮转速升得过快时，电子控制单元便命令液压控制单元提高制动压力，使常开阀断电开启、常闭阀断电转为关闭；制动液在ABS泵电动机和制动踏板力的推动下重回轮缸，轮缸压力升高、车轮转速再度回落，随后周而复始进入下一个循环。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p264:e1",
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p265:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "轮",
+    "缸",
+    "制",
+    "动",
+    "压",
+    "力",
+    "下",
+    "降",
+    "后",
+    "车",
+    "轮",
+    "转",
+    "速",
+    "上",
+    "升",
+    "太",
+    "快",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0004",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2202",
+   "predicate": "depicts",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2201",
+   "value": null,
+   "statement": "图11-27示常开阀开启、常闭阀关闭时制动压力增大的ABS工作状态。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p264:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "上章c10e将常规制动阶段指向图11-27，而本页图注明写“制动压力增大”，与增压阶段语义相符；正文增压段未标图号，故本图按图注归入增压语义"
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0005",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2202",
+   "predicate": "has_numbered_parts",
+   "object_id": null,
+   "value": "图注编号1、2、3、4依次为ABS泵电动机、常开电磁阀、常闭电磁阀、液压储能器；该组编号为图11-27、图11-28、图11-29共用",
+   "statement": "图注编号1、2、3、4依次标注ABS泵电动机、常开电磁阀、常闭电磁阀、液压储能器；同一组编号同时适用于图11-28与图11-29。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p264:e2",
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p264:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0006",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2203",
+   "predicate": "depicts",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2201",
+   "value": null,
+   "statement": "图11-28示常开阀与常闭阀均关闭、制动压力保持的ABS工作状态。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p264:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0007",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2204",
+   "predicate": "depicts",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2201",
+   "value": null,
+   "statement": "图11-29示常开阀关闭、常闭阀开启时制动压力下降的ABS工作状态。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p264:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0008",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "predicate": "has_name_origin",
+   "object_id": null,
+   "value": "ESP由英文词组缩写而来，中文译作电子稳定程序；丰田车系对同类系统称VSC，意为车辆稳定性控制系统",
+   "statement": "ESP由英文词组缩写而来，中文译作电子稳定程序；在丰田车系中同类系统称VSC，意为车辆稳定性控制系统。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p265:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "页面图像中英文全称拼为Programme，MD文字层作Programe，拼写存在制版/OCR差异，claim中未采用英文全称"
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0009",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "predicate": "has_architecture",
+   "object_id": null,
+   "value": "由两部分构成：一部分在制动系统中，另一部分在驱动—传动系统中；与ABS协同防制动抱死，借TCS/ASR抑制起步驱动轮滑转，物理极限内兼具防滑移、防失稳、防侧向驶出车道功能",
+   "statement": "电子稳定性程序是改善汽车行驶性能的一种控制系统，由两部分构成：一部分位于制动系统中，另一部分位于驱动—传动系统中；与ABS协同控制可避免制动时车轮抱死，借助驱动防滑系统（TCS或ASR）能抑制起步时驱动轮滑转；只要行驶未超出物理极限，ESP兼具防止转向滑移、失稳与侧向驶出车道的综合功能。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p265:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "汽",
+    "车",
+    "行",
+    "驶",
+    "不",
+    "超",
+    "出",
+    "物",
+    "理",
+    "极",
+    "限",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0010",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "predicate": "improves_stability_scope",
+   "object_id": null,
+   "value": "在全制动、部分制动、车轮空转、驱动、滑行及负载变化等工况下仍能让汽车保持在车道内行驶",
+   "statement": "扩大汽车行驶稳定性范围：在全制动、部分制动、车轮空转、驱动、滑行及负载变化等各类行驶工况下，仍能让汽车保持在车道内行驶。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p265:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0011",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "predicate": "improves_extreme_stability",
+   "object_id": null,
+   "value": "扩大极端情况下的行驶稳定性，降低惊慌等局面下对特殊转向技巧的要求，减少汽车横甩危险",
+   "statement": "扩大极端情况下的行驶稳定性，例如驾驶人在惊慌中需要特殊转向技巧的局面，从而降低汽车横甩的危险。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p265:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0012",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "predicate": "improves_adhesion_use",
+   "object_id": null,
+   "value": "经ABS、TCS与发动机倒拖转矩控制进一步挖掘轮胎附着潜力，缩短制动距离、提高牵引力、改善操控与行驶稳定性",
+   "statement": "借助ABS、TCS系统与发动机倒拖转矩控制（当发动机制动力矩过高时自动提高发动机转速），可进一步挖掘轮胎与路面间的附着潜力，从而缩短制动距离、提高牵引力并改善操控性与行驶稳定性。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p265:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "发",
+    "动",
+    "机",
+    "制",
+    "动",
+    "力",
+    "矩",
+    "过",
+    "高",
+    "时",
+    "倒",
+    "拖",
+    "转",
+    "矩",
+    "控",
+    "制",
+    "自",
+    "动",
+    "提",
+    "高",
+    "发",
+    "动",
+    "机",
+    "转",
+    "速",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0013",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "predicate": "has_working_principle",
+   "object_id": null,
+   "value": "借助车上制动系统让汽车“转向”：在物理极限允许范围内通过操纵车轮制动器，使汽车在各种行驶状况下沿车道稳定行进",
+   "statement": "ESP的基本思路是借助于车上的制动系统让汽车“转向”：车轮制动器本来的职责是让汽车减速或停车，而在物理极限允许的范围内，ESP通过操纵车轮制动器的工作，让汽车在各种行驶状况下沿车道稳定行进。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p265:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "在",
+    "允",
+    "许",
+    "的",
+    "物",
+    "理",
+    "极",
+    "限",
+    "范",
+    "围",
+    "内",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0014",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "predicate": "identifies_via_sensors",
+   "object_id": null,
+   "value": "横摆角速度传感器感知车辆绕垂直于地面轴线的旋转角度，侧向加速度传感器判定车辆实际运动方向",
+   "statement": "ESP的识别信息来自两类传感器：横摆角速度传感器用于感知车辆绕垂直于地面轴线的旋转角度，侧向加速度传感器用于判定车辆的实际运动方向。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p265:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0015",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "predicate": "counteracts_understeer",
+   "object_id": null,
+   "value": "判定不足转向时对内侧后轮实施制动，使车头沿驾驶人转弯方向进一步偏转从而稳定车辆（图11-30）",
+   "statement": "当ESP判定出现不足转向时，会对内侧后轮实施制动，使车辆沿驾驶人转弯方向进一步偏转，从而稳定车辆（教材图11-30示该“漂出”抑制原理）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p265:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "E",
+    "S",
+    "P",
+    "判",
+    "定",
+    "车",
+    "辆",
+    "出",
+    "现",
+    "不",
+    "足",
+    "转",
+    "向",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0016",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "predicate": "counteracts_oversteer",
+   "object_id": null,
+   "value": "判定过度转向时对外侧前轮实施制动，防止甩尾并减弱过度转向趋势从而稳定车辆（图11-31）",
+   "statement": "当ESP判定出现过度转向时，则对外侧前轮实施制动，以防车尾甩出并减弱过度转向趋势，使车辆恢复稳定（教材图11-31示该“甩尾”抑制原理）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p265:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "E",
+    "S",
+    "P",
+    "判",
+    "定",
+    "车",
+    "辆",
+    "出",
+    "现",
+    "过",
+    "度",
+    "转",
+    "向",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0017",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2206",
+   "predicate": "depicts",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "value": null,
+   "statement": "图11-30为避免“漂出”的原理示意：图中对比不带ESP与带ESP车辆的弯道轨迹，带ESP车标注内旋动量并施加减速。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p266:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0018",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2207",
+   "predicate": "depicts",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "value": null,
+   "statement": "图11-31为避免“甩尾”的原理示意：图中对比不带ESP与带ESP车辆的弯道轨迹，带ESP车标注外旋动量并施加减速。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p266:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0019",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "predicate": "has_system_nature",
+   "object_id": null,
+   "value": "构建在其他防滑控制系统之上的非独立系统，大部分元件可与ABS及TCS通用；电控系统由传感器、控制单元与执行元件三部分构成",
+   "statement": "电子稳定程序是构建在其他防滑控制系统之上的非独立系统，其大部分元件可与ABS及驱动防滑转系统（TCS）通用；整个电控系统由传感器、控制单元与执行元件三部分构成。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p266:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0020",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "predicate": "has_dedicated_sensors",
+   "object_id": null,
+   "value": "G85转向盘转角传感器、G200侧向加速度传感器、G202横摆角速度传感器、G201制动压力传感器等",
+   "statement": "ESP特有的传感器主要有四类：G85转向盘转角传感器、G200侧向加速度传感器、G202横摆角速度传感器，以及G201制动压力传感器等。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p266:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "图11-32图注第5项将G200写作“横向加速度传感器”，正文作“侧向加速度传感器”，同一代号两种称谓"
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0021",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2209",
+   "predicate": "has_install_position",
+   "object_id": null,
+   "value": "转向柱上、转向开关与转向盘之间，与安全气囊螺旋电缆集成一体",
+   "statement": "转向盘转角传感器G85安装于转向柱上、转向开关与转向盘之间，并与安全气囊螺旋电缆集成一体。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p266:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0022",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2209",
+   "predicate": "sends_signal_to",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2213",
+   "value": null,
+   "statement": "转向盘转角传感器G85把转向盘转角信号传送给具备EDL/TCS/ESP功能的ABS控制单元。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p266:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0023",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2209",
+   "predicate": "has_failure_effect",
+   "object_id": null,
+   "value": "系统无法识别驾驶人期望的行驶方向，ESP不起作用",
+   "statement": "转向盘转角传感器G85失效后，系统将无法识别驾驶人期望的车辆行驶方向（驾驶人意愿），导致ESP不起作用。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p266:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "G",
+    "8",
+    "5",
+    "失",
+    "效",
+    "时",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0024",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2210",
+   "predicate": "has_install_position",
+   "object_id": null,
+   "value": "转向柱下方偏右侧，与横摆角速度传感器做成一体；用于确定侧向力",
+   "statement": "侧向加速度传感器G200安装位置在转向柱下方偏右侧，与横摆角速度传感器做成一体；其任务是确定侧向力。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p266:e4"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0025",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2210",
+   "predicate": "has_failure_effect",
+   "object_id": null,
+   "value": "无G200信号时无法辨识车辆状态，ESP失效",
+   "statement": "若缺少G200信号，便无法辨识车辆状态，ESP随之失效。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p267:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "G",
+    "2",
+    "0",
+    "0",
+    "无",
+    "信",
+    "号",
+    "输",
+    "出",
+    "时",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0026",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2211",
+   "predicate": "has_install_position",
+   "object_id": null,
+   "value": "转向柱下方偏右处，与侧向加速度传感器合成一体；感知作用于车辆的扭矩、识别绕垂直于地面轴线的旋转运动",
+   "statement": "横摆角速度传感器G202装在转向柱下方偏右处，与侧向加速度传感器合成一体；用于感知作用在整车上的扭矩，识别车辆绕垂直于地面轴线的旋转运动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p267:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0027",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2211",
+   "predicate": "has_failure_effect",
+   "object_id": null,
+   "value": "控制单元无法判断车辆是否正在转向，ESP功能失效",
+   "statement": "横摆角速度传感器G202没有信号输出时，控制单元无法判断车辆是否正在转向，ESP功能随之失效。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p267:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "G",
+    "2",
+    "0",
+    "2",
+    "无",
+    "信",
+    "号",
+    "时",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0028",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2212",
+   "predicate": "has_install_position",
+   "object_id": null,
+   "value": "主缸上；用于计算制动力、控制预压力",
+   "statement": "制动压力传感器G201装于主缸上，用来计算制动力并控制预压力。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p267:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0029",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2212",
+   "predicate": "has_failure_effect",
+   "object_id": null,
+   "value": "ESP功能不起作用",
+   "statement": "制动压力传感器G201一旦失效，ESP功能便无法起作用。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p267:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "G",
+    "2",
+    "0",
+    "1",
+    "失",
+    "效",
+    "时",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0030",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2208",
+   "predicate": "depicts",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "value": null,
+   "statement": "图11-32示宝来轿车电子稳定程序相关部件的组成，编号1～18标注各部件。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p267:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 宝来轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0031",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "predicate": "has_component",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2220",
+   "value": null,
+   "statement": "图11-32中编号1所指部件为ABS液压单元N55。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p267:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 宝来轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0032",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "predicate": "has_component",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2221",
+   "value": null,
+   "statement": "图11-32中编号3所指部件为制动灯开关F。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p267:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 宝来轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0033",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "predicate": "has_component",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2222",
+   "value": null,
+   "statement": "图11-32中编号6所指部件为纵向加速度传感器G251。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p267:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 宝来轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0034",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "predicate": "has_component",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2223",
+   "value": null,
+   "statement": "图11-32中编号8所指部件为制动助力器。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p267:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 宝来轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0035",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "predicate": "has_component",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2224",
+   "value": null,
+   "statement": "图11-32中编号10所指部件为制动真空泵V192。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p267:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 宝来轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0036",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "predicate": "has_component",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2225",
+   "value": null,
+   "statement": "图11-32中编号12所指部件为右前/左前转速传感器G45/G47。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p267:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 宝来轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0037",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "predicate": "has_component",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2226",
+   "value": null,
+   "statement": "图11-32中编号14所指部件为右后/左后转速传感器G44/G46。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p267:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 宝来轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0038",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "predicate": "has_component",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2227",
+   "value": null,
+   "statement": "图11-32中编号16所指部件为ABS报警灯K47。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p267:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 宝来轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0039",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "predicate": "has_component",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2228",
+   "value": null,
+   "statement": "图11-32中编号17所指部件为制动系统报警灯K118。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p267:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 宝来轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0040",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "predicate": "has_component",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2229",
+   "value": null,
+   "statement": "图11-32中编号11所指部件为自诊断接口。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p267:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: 宝来轿车"
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0041",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "predicate": "has_component",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2213",
+   "value": null,
+   "statement": "ESP电控系统的控制单元为ABS控制单元J104（集成EDL/TCS/ESP功能），其执行元件与ABS通用。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p267:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0042",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2213",
+   "predicate": "has_self_test_behavior",
+   "object_id": null,
+   "value": "点火开关接通后自测试，连续监测全部电器连接，周期性检查电磁阀功能，支持自诊断系统",
+   "statement": "点火开关接通后该控制单元执行自测试，持续监测全部电器连接，并周期性检查电磁阀功能，以此支持自诊断系统。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p267:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "打",
+    "开",
+    "点",
+    "火",
+    "开",
+    "关",
+    "后",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0043",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "predicate": "can_be_disabled_when",
+   "object_id": null,
+   "value": "积雪或松软路面需让车轮自由转动前后挪车时；装防滑链时；测功机上检测车辆时",
+   "statement": "书中给出应关闭ESP的三种场合：需在积雪或松软路面上让车轮自由转动、前后挪动车辆时；车辆装了防滑链时；在测功机上检测车辆时。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p268:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0044",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "predicate": "has_usage_restriction",
+   "object_id": null,
+   "value": "ESP介入中无法关闭；E256失效时ESP不起作用",
+   "statement": "ESP正在介入工作时无法将其关闭；若E256失效，ESP将不起作用。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p268:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "E",
+    "S",
+    "P",
+    "正",
+    "在",
+    "介",
+    "入",
+    "时",
+    "无",
+    "法",
+    "关",
+    "闭",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "E256代号系原文照录，书中未说明其指向的元件（按上下文疑与TCS/ESP开关相关，属读者推断）"
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0045",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2215",
+   "predicate": "has_indicator_behavior",
+   "object_id": null,
+   "value": "自检结束后K155仍不熄灭＝ASR/ESP系统故障，仅影响ASR/ESP，ABS功能正常",
+   "statement": "点火开关打开且自检结束后，稳定程序报警灯K155若仍不熄灭，表明ASR/ESP系统存在故障；该故障仅波及ASR/ESP安全系统，车上ABS安全系统功能保持正常。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p268:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "打",
+    "开",
+    "点",
+    "火",
+    "开",
+    "关",
+    "且",
+    "检",
+    "测",
+    "结",
+    "束",
+    "后",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0046",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2215",
+   "predicate": "has_indicator_behavior",
+   "object_id": null,
+   "value": "行驶中K155闪亮＝ASR及ESP正在工作",
+   "statement": "车辆行驶中，稳定程序报警灯K155闪亮，表示ASR与ESP正在介入工作。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p268:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "车",
+    "辆",
+    "行",
+    "驶",
+    "中",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "原文印作“说现ASR及ESP正在工作”，疑为“说明”的印刷讹误，页面图像同样印作“说现”"
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0047",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2216",
+   "predicate": "is_defined_as",
+   "object_id": null,
+   "value": "电子驻车制动系统简称EPB，俗称电子手刹；整合行车临时制动与停车后长时间制动，以电子控制方式实现停车制动",
+   "statement": "EPB是电子驻车制动系统的简称，俗称电子手刹；它把行车中的临时制动与停车后的长时间制动整合为一，采用电子控制方式实现停车制动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p268:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0048",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2216",
+   "predicate": "has_function",
+   "object_id": null,
+   "value": "基本驻车延伸到自动驻车（AUTO HOLD）：按AUTO HOLD按钮即自动驻车，起步时驻车制动自行松开，防坡道起步后溜",
+   "statement": "其功能从基本驻车延伸到自动驻车（AUTO HOLD）：停车时只需按下AUTO HOLD按钮，无须长时间踩住制动踏板再拉驻车制动杆即可自动驻车；启用后车辆起步时电控驻车制动器自行松开，避免坡道起步向后溜车。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p268:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "启",
+    "用",
+    "自",
+    "动",
+    "电",
+    "子",
+    "驻",
+    "车",
+    "制",
+    "动",
+    "的",
+    "情",
+    "况",
+    "下",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0049",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2218",
+   "predicate": "depicts",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2216",
+   "value": null,
+   "statement": "图11-33示电子驻车制动系统的主要功能：四格情景图分别标注“一键激活 不怕堵车”（AUTO HOLD牌）、“给油就走 制动即停”（红绿灯）、“坡路不溜 双脚放松”（12%坡度牌）、“起步简便 停车自动”（P牌）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p268:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0050",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2216",
+   "predicate": "has_working_principle",
+   "object_id": null,
+   "value": "与机械式驻车制动一致：靠摩擦片对制动盘或制动鼓的摩擦力实现停车制动，控制方式由机械拉杆改为电子按钮",
+   "statement": "EPB的工作原理与机械式驻车制动一致，都是依靠摩擦片对制动盘或制动鼓的摩擦力实现停车制动，差别只是把机械拉杆操作换成了电子按钮控制。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p268:e4",
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p269:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0051",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2216",
+   "predicate": "has_component",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2230",
+   "value": null,
+   "statement": "EPB的组成部件包括驻车制动控制单元（图11-34将其标注为电子机械式驻车制动控制单元J540）。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p269:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "J540代号出自图11-34图上标注（BOOK_FIGURE_DIRECT），正文文字未给代号"
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0052",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2216",
+   "predicate": "has_component",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2231",
+   "value": null,
+   "statement": "EPB的组成部件包括驻车制动开关。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p269:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0053",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2216",
+   "predicate": "has_component",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2232",
+   "value": null,
+   "statement": "EPB的组成部件包括AUTO HOLD开关。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p269:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0054",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2216",
+   "predicate": "has_component",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2233",
+   "value": null,
+   "statement": "EPB的组成部件包括制动执行元件。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p269:e1"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0055",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2230",
+   "predicate": "labelled_as",
+   "object_id": null,
+   "value": "图11-34中该控制单元标注为“电子机械式驻车制动控制单元J540”，同图另标注ABS控制单元J104",
+   "statement": "图11-34将EPB的控制单元标注为电子机械式驻车制动控制单元J540，同图还标注了ABS控制单元J104。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p269:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0056",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2216",
+   "predicate": "has_component",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2234",
+   "value": null,
+   "statement": "图11-34所示EPB组成中还标注有离合器位置传感器（正文组成列举未提及该件）。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p269:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0057",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2219",
+   "predicate": "depicts",
+   "object_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2216",
+   "value": null,
+   "statement": "图11-34示电子驻车制动系统的组成：图中标注ABS控制单元J104、电子机械式驻车制动控制单元J540、制动执行元件、离合器位置传感器、驻车制动开关与AUTO HOLD开关。",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p269:e2"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0058",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2216",
+   "predicate": "has_working_mode",
+   "object_id": null,
+   "value": "动态起动辅助模式：静止起步且车轮扭矩达一定程度时自动释放，简化操作",
+   "statement": "动态起动辅助模式：车辆从静止起步、车轮扭矩达到一定程度时，电子驻车制动自动释放，操作得以简化。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p269:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "车",
+    "辆",
+    "从",
+    "静",
+    "止",
+    "起",
+    "步",
+    "、",
+    "车",
+    "轮",
+    "扭",
+    "矩",
+    "达",
+    "到",
+    "一",
+    "定",
+    "程",
+    "度",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0059",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2216",
+   "predicate": "has_working_mode",
+   "object_id": null,
+   "value": "斜坡停车模式：控制单元内置纵向加速传感器测算坡度并算出重力下滑力，经电动机对后轮施加制动力平衡下滑力",
+   "statement": "斜坡停车模式：EPB利用其控制单元内置的纵向加速传感器测算坡度，据此算出车辆因重力在坡上产生的下滑力，再由控制单元经电动机对后轮施加制动力来抵消下滑力，使车辆停稳在坡上。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p269:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "车",
+    "辆",
+    "停",
+    "在",
+    "斜",
+    "坡",
+    "上",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "原文此处理纵向加速传感器（未带“度”字与代号），与图11-32的纵向加速度传感器G251是否同型书中未说明"
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0060",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2216",
+   "predicate": "has_working_mode",
+   "object_id": null,
+   "value": "动态紧急制动模式：行车极端情况按EPB按键紧急制动；高速时由ESP控制单元以略小于全力制动的力对四轮液压制动，接近静止才直接驻车制动；大众车型7km/h为直接驻车制动的速度阈值",
+   "statement": "动态紧急制动模式：行车中遇极端情况时操作电子驻车制动按键可对车辆紧急制动；此时并非机械驻车制动，高速下由ESP控制单元以略小于全力制动的力度对全部四个车轮执行液压制动，待车辆接近静止才改用电子驻车制动降速或驻车；书中以大众车型为例：车速在7km/h以上按前述液压制动执行，降到7km/h以下才直接施以驻车制动。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p269:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "行",
+    "车",
+    "过",
+    "程",
+    "中",
+    "发",
+    "生",
+    "极",
+    "端",
+    "情",
+    "况",
+    "；",
+    "高",
+    "速",
+    "与",
+    "接",
+    "近",
+    "静",
+    "止",
+    "两",
+    "种",
+    "车",
+    "速",
+    "区",
+    "间",
+    "行",
+    "为",
+    "不",
+    "同",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": "7km/h阈值出自书中大众车型示例，该模式本身未限定车型"
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0061",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2217",
+   "predicate": "has_working_principle",
+   "object_id": null,
+   "value": "AUTO HOLD是ESP扩展功能、由ESP部件控制，经其实现四轮制动控制；临时停驻由ESP控制的制动承担，超时限后转后轮机械驻车，起步时按踏板信号解除",
+   "statement": "AUTO HOLD模式是ESP的一项扩展功能，由ESP部件掌控，制动管理系统经该扩展功能完成对四个车轮的制动控制：车辆临时停驻且稍后重新起步时，驻车改由ESP控制的制动承担，计算机借一组传感器测量车身水平度与车轮扭矩、判定车辆溜动趋势，并对车轮施加恰好能阻止移动又不过大的制动力，使再次踩加速踏板前行时不会明显前窜；临时驻车超过一定时限后，制动系统转为后轮机械驻车（打开电子驻车制动）来取代四轮液压制动；车辆欲前行时，电子系统检测加速踏板踩踏力度及手动档车型的离合器踏板行程，用以判定制动是否解除。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p269:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "车",
+    "辆",
+    "临",
+    "时",
+    "停",
+    "驻",
+    "且",
+    "很",
+    "短",
+    "一",
+    "段",
+    "时",
+    "间",
+    "后",
+    "需",
+    "重",
+    "新",
+    "起",
+    "动",
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  },
+  {
+   "id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0062",
+   "subject_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2217",
+   "predicate": "has_usage_note",
+   "object_id": null,
+   "value": "AUTO HOLD免手动操作电子驻车制动、自动档免D-N/P频繁切换、减少溜车意外；书中建议自动档短时停车适时挂N位",
+   "statement": "AUTO HOLD省去对电子驻车制动的手动操作而简化操作，自动档车辆也免于在D与N、D与P位间频繁切换，并减少溜车带来的意外；不过书中建议，出于环保和降低传动系统磨损考虑，自动档车型短时停车还是适时挂入N位更好。",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "evidence_ids": [
+    "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p269:e3"
+   ],
+   "qualification_status": "EXTRACTED_UNCHECKED",
+   "applicability": null,
+   "conditions": [
+    "适用对象: "
+   ],
+   "counterexamples": "",
+   "unknowns": ""
+  }
+ ],
+ "edges": [
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0786",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2202",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2201",
+   "predicate": "depicts",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0004"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0787",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2203",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2201",
+   "predicate": "depicts",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0006"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0788",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2204",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2201",
+   "predicate": "depicts",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0007"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0789",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2206",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "predicate": "depicts",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0017"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0790",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2207",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "predicate": "depicts",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0018"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0791",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2209",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2213",
+   "predicate": "sends_signal_to",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0022"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0792",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2208",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "predicate": "depicts",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0030"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0793",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2220",
+   "predicate": "has_component",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0031"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0794",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2221",
+   "predicate": "has_component",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0032"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0795",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2222",
+   "predicate": "has_component",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0033"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0796",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2223",
+   "predicate": "has_component",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0034"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0797",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2224",
+   "predicate": "has_component",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0035"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0798",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2225",
+   "predicate": "has_component",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0036"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0799",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2226",
+   "predicate": "has_component",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0037"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0800",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2227",
+   "predicate": "has_component",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0038"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0801",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2228",
+   "predicate": "has_component",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0039"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0802",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2229",
+   "predicate": "has_component",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0040"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0803",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2205",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2213",
+   "predicate": "has_component",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0041"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0804",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2218",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2216",
+   "predicate": "depicts",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0049"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0805",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2216",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2230",
+   "predicate": "has_component",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0051"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0806",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2216",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2231",
+   "predicate": "has_component",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0052"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0807",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2216",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2232",
+   "predicate": "has_component",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0053"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0808",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2216",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2233",
+   "predicate": "has_component",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0054"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0809",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2216",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2234",
+   "predicate": "has_component",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0056"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:edg:0810",
+   "from_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2219",
+   "to_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ent:k2216",
+   "predicate": "depicts",
+   "claim_id": "claim:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:c10f:0057"
+  }
+ ],
+ "evidence": [
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p264:e1",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 264,
+   "printed_page_label": "258",
+   "section_id": "c10f",
+   "asset_id": "c10f-264-b02",
+   "locator": "MD page:264 + page image p0264_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "ABS压力保持阶段收尾句、制动压力下降阶段全过程（减压指令、阀状态、储能器与泵回液、踏板上抖、轮速回升）及制动压力上升阶段起始段",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p264:e2",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 264,
+   "printed_page_label": "258",
+   "section_id": "c10f",
+   "asset_id": "c10f-264-1",
+   "locator": "MD page:264 图11-27 + page image p0264_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图11-27题注（常开阀开、常闭阀关、制动压力增大）及编号1-4图注元件（ABS泵电动机、常开、常闭电磁阀、液压储能器），整页图目检",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p264:e3",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 264,
+   "printed_page_label": "258",
+   "section_id": "c10f",
+   "asset_id": "c10f-264-2",
+   "locator": "MD page:264 图11-28、图11-29 + page image p0264_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图11-28题注（两阀均关保持压力）与图11-29题注（常开阀关常闭阀开压力下降），两图共用编号1-4图注，整页图目检",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p265:e1",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 265,
+   "printed_page_label": "259",
+   "section_id": "c10f",
+   "asset_id": "c10f-265-b02",
+   "locator": "MD page:265 + page image p0265_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "制动压力上升阶段收尾句——制动液在泵电动机与踏板力作用下重回轮缸、压力回升、轮速再降、进入下一循环往复",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p265:e2",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 265,
+   "printed_page_label": "259",
+   "section_id": "c10f",
+   "asset_id": "c10f-265-b04",
+   "locator": "MD page:265 + page image p0265_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "第五节标题、ESP名称来源与丰田VSC称谓、ESP双系统构成与ABS/TCS协同功能、改善行驶安全性的三方面论述",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p265:e3",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 265,
+   "printed_page_label": "259",
+   "section_id": "c10f",
+   "asset_id": "c10f-265-b06",
+   "locator": "MD page:265 + page image p0265_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "ESP借制动系统实现转向的基本原理、两类传感器的识别职能、不足转向制动内侧后轮与过度转向制动外侧前轮的对策（指向图11-30、图11-31）、组成起始句",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p266:e1",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 266,
+   "printed_page_label": "260",
+   "section_id": "c10f",
+   "asset_id": "c10f-266-b02",
+   "locator": "MD page:266 + page image p0266_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "ESP为非独立系统、大部分元件与ABS/TCS共用、电控系统三部分组成的承接句",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p266:e2",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 266,
+   "printed_page_label": "260",
+   "section_id": "c10f",
+   "asset_id": "c10f-266-1",
+   "locator": "MD page:266 图11-30 + page image p0266_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图11-30避免漂出原理——不带ESP与带ESP弯道轨迹对比，带ESP车标注内旋动量与减速，整页图目检",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p266:e3",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 266,
+   "printed_page_label": "260",
+   "section_id": "c10f",
+   "asset_id": "c10f-266-2",
+   "locator": "MD page:266 图11-31 + page image p0266_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图11-31避免甩尾原理——不带ESP与带ESP弯道轨迹对比，带ESP车标注外旋动量与减速，整页图目检",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p266:e4",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 266,
+   "printed_page_label": "260",
+   "section_id": "c10f",
+   "asset_id": "c10f-266-b05",
+   "locator": "MD page:266 + page image p0266_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "ESP特有传感器清单（G85、G200、G202、G201）、G85安装位置/作用/失效影响、G200安装位置与确定侧向力的作用",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p267:e1",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 267,
+   "printed_page_label": "261",
+   "section_id": "c10f",
+   "asset_id": "c10f-267-1",
+   "locator": "MD page:267 图11-32 + page image p0267_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图11-32宝来轿车ESP组成——编号1-18图注部件清单（N55液压单元、J104控制单元、F开关、G202/G200/G251/G201传感器、助力器、G85、V192、自诊断接口、转速传感器、轮毂、K47/K118/K155报警灯），整页图目检",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p267:e2",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 267,
+   "printed_page_label": "261",
+   "section_id": "c10f",
+   "asset_id": "c10f-267-b02",
+   "locator": "MD page:267 + page image p0267_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "G200失效影响、G202与G201的位置/作用/失效影响、J104控制单元与执行元件和ABS共用、点火后自测试与连续监控电磁阀、TCS/ESP开关位置与开闭作用起始段",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p268:e1",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 268,
+   "printed_page_label": "262",
+   "section_id": "c10f",
+   "asset_id": "c10f-268-b03",
+   "locator": "MD page:268 + page image p0268_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "TCS/ESP开关段收尾、应关闭ESP的三种场合、ESP介入中无法关闭与E256失效则ESP不起作用、K155常亮与闪亮两种指示含义",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p268:e2",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 268,
+   "printed_page_label": "262",
+   "section_id": "c10f",
+   "asset_id": "c10f-268-b06",
+   "locator": "MD page:268 + page image p0268_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "第六节标题、EPB定义（简称/俗称/功能整合/电子控制方式）及功能由基本驻车延伸到AUTO HOLD、按钮操作与起步自行松开防后溜",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p268:e3",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 268,
+   "printed_page_label": "262",
+   "section_id": "c10f",
+   "asset_id": "c10f-268-1",
+   "locator": "MD page:268 图11-33 + page image p0268_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图11-33四格情景标注（一键激活不怕堵车、给油就走制动即停、坡路不溜双脚放松含12%坡度、起步简便停车自动），整页图目检",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p268:e4",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 268,
+   "printed_page_label": "262",
+   "section_id": "c10f",
+   "asset_id": "c10f-268-b08",
+   "locator": "MD page:268 + page image p0268_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "EPB结构与工作原理起始句——工作原理与机械式驻车制动相同、靠摩擦片与制动盘或制动鼓的摩擦力（跨页句前半）",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p269:e1",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 269,
+   "printed_page_label": "263",
+   "section_id": "c10f",
+   "asset_id": "c10f-269-b03",
+   "locator": "MD page:269 + page image p0269_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "原理收尾（控制方式由机械拉杆变电子按钮）与EPB组成列举：驻车制动控制单元、两个开关（驻车制动与AUTO HOLD）及制动执行元件等，见教材图11-34",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p269:e2",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 269,
+   "printed_page_label": "263",
+   "section_id": "c10f",
+   "asset_id": "c10f-269-1",
+   "locator": "MD page:269 图11-34 + page image p0269_150dpi",
+   "source_kind": "BOOK_FIGURE_DIRECT",
+   "observation_summary": "图11-34图上标注ABS控制单元J104、电子机械式驻车制动控制单元J540、制动执行元件、离合器位置传感器、驻车制动开关、AUTO HOLD开关，整页图目检",
+   "reader_model": "glm-flash-free"
+  },
+  {
+   "id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC:ev:p269:e3",
+   "source_book_id": "book:17Xm9TVoW7KCQSjN2P_QeRsnoXEo2mGmC",
+   "pdf_page_index": 269,
+   "printed_page_label": "263",
+   "section_id": "c10f",
+   "asset_id": "c10f-269-b05",
+   "locator": "MD page:269 + page image p0269_150dpi",
+   "source_kind": "BOOK_BODY_DIRECT",
+   "observation_summary": "四种工作模式（动态起动辅助、斜坡停车含纵向加速传感器测坡、动态紧急制动含大众7km/h阈值示例、AUTO HOLD的ESP扩展控制与解除判定）及AUTO HOLD优缺点收尾段",
+   "reader_model": "glm-flash-free"
+  }
+ ],
+ "open_questions": [
+  "图11-27图注明写“制动压力增大”，上章c10e曾将常规制动阶段指向该图；正文增压段未标图号，本册按图注将图11-27对应增压语义，待与c10e合并时统一。",
+  "E256代号为原文照录，书中未说明其指向的元件（按上下文疑与TCS/ESP开关相关，属推断），claim 0044的unknowns已注明。",
+  "图11-32图注第5项作“横向加速度传感器G200”，正文作“侧向加速度传感器”，同一代号G200称谓不一致，未强行统一。",
+  "MD文字层“Electronic Stability Programe”与页面图像“Programme”拼写不一致（OCR/制版差异），claim未采用英文全称。",
+  "图11-34图上标注出J540（电子机械式驻车制动控制单元）与离合器位置传感器，正文组成列举未给代号、未提该传感器，已按BOOK_FIGURE_DIRECT单列claim 0055/0056。",
+  "EPB斜坡停车模式原文写作“纵向加速传感器”（无代号），与ESP的纵向加速度传感器G251是否同型书中未说明。",
+  "本范围未含第十一章章末思考题（范围止于印页263正文），第十二章未在本范围出现，无需跨章登记。"
+ ]
+}

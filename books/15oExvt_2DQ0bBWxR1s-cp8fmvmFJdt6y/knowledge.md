@@ -2658,3 +2658,149 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p181:e2.  
 - **shown_in_figure**: 图 4-38（62 号脚至 15 号线的 82 号接点位置，图面未目检）。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p181:e2.  
+- **has_step**: 再向前追：查到点火开关处——测点火开关处 15 号线电压为 127V（原文如此，疑为 12.7V 小数点漏印）、点火开关处 30 号正电电压为 12.9V，电压仍偏低。继续向前：点火开关的 30 线由继电器支架的 18 号接点直接供电（图 4-39）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p182:e1.  
+- **root_cause**: 检查 18 号接点，发现该处温度特别高——温度高就意味着线路有虚接，但接点螺栓并不松动。把继电器支架拆下来检查 18 号螺栓接线柱的后部，发现铆接处不实（图 4-40），接线柱是松动的、用手就能晃动——问题的根源正在这里。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p183:e1.  
+- **has_fix**: 排除：更换继电器支架，试车发动机转速不再偏高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p183:e1.  
+- **shown_in_figure**: 图 4-38 发动机控制单元供电电路图；图 4-39 18 号接点；图 4-40 螺栓接线柱铆接不实（图面均未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p182:e2.  
+- **has_symptom**: 现象：一辆长安之星因发动机磨损严重、排气管冒蓝烟进厂大修；发动机装配完试车时无法起动着机。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p183:e2.  
+- **has_step**: 初查：维修人员先疑装配问题（该车开进厂、本次只修发动机机械部分，油路电路均为原车）；仔细检查机械部分无问题；再查点火与供油——火花塞不跳火、喷油器不喷油，确定是电子控制系统电路问题，但仔细检查也未发现异常；更换点火模块、曲轴位置传感器和发动机 ECU 故障依旧；起动机运转有力、转速正常但无任何着机迹象；初查发动机线束、ECU 电源线/搭铁线/熔丝及各元件连接均无异常；外接火花塞试火无高压火，LED 灯查喷油器控制信号不闪烁——ECU 没有控制喷油。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p183:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p184:e1.  
+- **has_step**: 信号模拟验证：按原理 ECU 收到曲轴位置传感器信号后应控制点火和喷油，但感觉电控系统根本没工作。查曲轴位置传感器——是新换的、与线束连接正常。用专用仪（可查电控系统信号、也可模拟传感器信号的便携仪器）选「曲轴位置传感器信号模拟」功能，拆下传感器线束侧插接器、把模拟信号发给 ECU——高压火和喷油器信号都出现了：显然是曲轴位置传感器没有把信号送给 ECU。再用「脉冲信号检测」功能单查该传感器性能——传感器是好的、能感应曲轴位置信号，看来还是装配问题。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p184:e1.  
+- **root_cause**: 根源：仔细检查曲轴位置传感器的安装情况终于发现问题——该车曲轴位置传感器安装在油底壳上、穿过油底壳边的孔伸到曲轴前端以感应信号齿轮位置（图 4-41）；装配时修理为防油底壳漏油自制了一个较厚的纸垫，装上传感器后其前端到信号齿轮的距离增大许多，曲轴旋转时传感器感应不到曲轴位置，ECU 一直不能正常工作，发动机无法起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p184:e1.  
+- **has_fix**: 排除：更换油底壳垫后试车，故障排除。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p185:e1.  
+- **shown_in_figure**: 图 4-41 曲轴位置传感器安装位置（图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p185:e1.  
+- **has_symptom**: 现象：一辆奇瑞 QQ6（搭载联合电子控制系统的 SQR473 发动机、匹配 QR513 手动变速器），此前发生过一次事故，修复后危险警告灯一直不能工作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p185:e2.  
+- **has_step**: 初判与排查：试车发现左右转向灯均正常、只有危险警告灯不工作。初步分析可能原因：危险警告开关 30 号电源线 F7（15A1 熔丝）烧毁、危险警告灯开关损坏、BCM 内部故障；因左右转向灯正常，暂不考虑其他线路。查危险警告开关熔丝完好、万用表测量完全正常；试换危险警告开关故障依旧；再试换 BCM 仍不见好转。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p185:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p186:e1.  
+- **has_finding**: 细察现象：每次打开危险警告开关时危险警告灯只闪一次便再无反应，关闭开关再次打开又闪一次——据此确定 BCM、开关和熔丝均正常。与用户再沟通无线索，于是查询上次事故维修档案：该车曾更换过两个前照灯（图 4-42）。断开两个前照灯线束插接器再开危险警告灯——居然恢复正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p186:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p186:e2.  
+- **root_cause**: 对照发现：更换的两个前照灯总成内转向灯由四个灯泡组成（图 4-43），而原车转向灯是一组 LED 灯（图 4-44）——换错了前照灯。机理：该车 BCM 具有智能过载保护功能，检测到用电器负载电流超过额定范围后便切断该用电器电源，防止负载过大烧毁线路（及后续部件）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p186:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p187:e1.  
+- **has_note**: 注意事项：该车前照灯总成从外观无法看出装的是 LED 式还是灯泡式转向灯——更换时最好打开前照灯后盖确认转向灯形式，避免换错。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p187:e1.  
+- **shown_in_figure**: 图 4-42 QQ6 两种形式的前照灯总成；图 4-43 灯泡形式转向灯；图 4-44 LED 形式转向灯（图面均未目检）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p186:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p187:e1.  
+- **has_finding**: 为验证判断，实测危险警告灯工作电流：装 LED 式转向灯前照灯时约 2A；装灯泡式转向灯前照灯时约 8A——所以换上灯泡式前照灯后，每开一次危险警告开关，灯只闪一次就被 BCM 切断电源。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p188:e1.  
+- **has_fix**: 排除：更换与该车匹配的两个前照灯总成后，故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p188:e1.  
+- **has_symptom**: 现象：2012 款捷达（型号 FV7160FG，行驶约 2 万km）高位制动灯工作不正常——打开小灯时，高位制动灯也跟着亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p188:e1.  
+- **has_step**: 确认现象：灯光开关在示宽灯位时左右尾灯和高位制动灯同亮；只踩制动踏板时制动灯与高位制动灯正常点亮；其他灯光控制正常。初步结论：高位制动灯同时受尾灯开关和制动开关控制。该车用车载网络系统——J519（车载电源控制单元）收到灯光开关信号后控制各灯。电路（图 4-45）：高位制动灯为 J519→S44 熔丝→F 制动开关→M25 高位制动灯→58→G6 搭铁；尾灯为 J519→S7、S8→M4/M2→T5m/3、T5n/3→T5m/4、T5n/4→58→G6；制动灯为 J519→S44→F→M20/M21→T5m/2、T5n/2→T5m/4、T5n/4→58→G6。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p188:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p189:e1.  
+- **has_step**: 假设 1（排除）：制动开关内部短路、由 J519 直接供电常亮——实车高位制动灯与制动灯并未常亮、受尾灯开关控制，不符合，排除。假设 2：T5m/4、T5n/4 任一断开时，尾灯 M4/M2 会与制动灯 M20/M21 串并联后再与高位制动灯 M25 串联而点亮；倒车灯开关 F47 闭合时倒车灯 M16/M17 与制动灯串并联后也能点亮 M25——即高位制动灯同时受尾灯与倒车灯开关控制。实车查车尾右侧有碰撞痕迹：测右尾灯 4 号端子电压为蓄电池电压、正常；左侧同样正常；倒车灯工作正常、高位制动灯也不受倒车灯开关控制——两条假设都不成立。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p189:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p190:e1.  
+- **root_cause**: 线索与根源：该车右侧尾部曾追尾、在小修理部更换过右侧组合灯光（副厂件性能不佳之疑），换尾灯灯泡后故障依旧。用比较法发现左右尾灯灯泡不一样——左侧为原厂双灯丝灯泡，右侧是单灯丝灯泡；而该车应为双灯丝。换成单灯丝后相当于把右后制动灯 M21 的 T5n/2 端子与右尾灯 M2 的 T5n/3 端子串接为一点、右尾灯与右制动灯共用一个灯丝——灯光开关在尾灯位时，左侧尾灯 M4 正常，右侧尾灯 M2（即 M21）、左后制动灯 M20 与高位制动灯 M25 并联同亮，高位制动灯变成双开关控制（既受尾灯开关也受制动开关控制）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p190:e1.  
+- **has_fix**: 排除：右侧尾灯换回双灯丝灯泡后实车检查——踩制动踏板高位制动灯点亮；灯光开关在尾灯位时高位制动灯不亮。故障消除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p191:e1.  
+- **shown_in_figure**: 图 4-45 捷达高位制动灯控制电路图（图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p189:e2.  
+- **has_symptom**: 现象：2012 年出厂长安铃木新奥拓（行驶约 2 万km），正常行驶后发动机怠速有时抖动、油耗高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p191:e2.  
+- **has_step**: 静态检查：SDT 读码无码储存；起动试验运转正常；路试约 2km 后停车挂空档时发动机偶尔抖动一下、怠速一段时间后又恢复。回厂怠速下 SDT 读数据流基本正常、高速运转也在正常范围。分析怠速不稳受进排气、燃油系统及相关线路影响大——范围应为真空泄漏、废气泄漏、燃油压力不稳、ECM、ECT 传感器、冷却系统。查进排气无泄漏；燃油压力正常；线路及连接器无异常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p191:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p192:e1.  
+- **has_step**: 路试数据流：连接 SDT 路试，行驶一段时间后数据流变化——冷却液温度不断下降、「所需怠速」逐渐升高、其他数据随之大幅变化。换冷却液温度传感器后试车数据流无明显变化、故障未排除。细察：所需怠速 878r/min 本身正常，但车速越快水温越低（最低降到 46℃）、所需怠速升到 1200r/min 以上；水温控制在不低于 80℃ 时数据流正常；从 79℃ 起每下降 1℃，所需怠速升高 7～8r/min。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p192:e1.  
+- **root_cause**: 分析：节温器关闭不严，冷却液常处大循环，发动机不能在正常工作温度范围工作；行驶中车速快、风的冷却作用使冷却系统温度持续降低、发动机低温工作，导致上述故障。拆检节温器证实已损坏（图 4-46）、不能完全关闭；正常节温器应如图 4-47 所示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p192:e1.  
+- **has_fix**: 排除：更换节温器、排除冷却系统内空气，连接 SDT 试车读数据流——所有数据恢复正常，故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p193:e1.  
+- **shown_in_figure**: 图 4-46 故障车上的节温器；图 4-47 正常的节温器（图面均未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p192:e2.  
+- **has_symptom**: 现象：一辆长安铃木羚羊，发动机工作时排气管冒黑色浓烟。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p193:e2.  
+- **has_step**: 检查：确认现象属实；检测仪读码无故障码储存；读数据流发现混合气浓；查火花塞发现第 4 缸火花塞发黑；继续查喷油器——第 4 缸喷油器工作异常，其信号线与搭铁短路：真空助力器外壳与线束干涉导致线束绝缘破损（图 4-48）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p193:e2.  
+- **root_cause**: 机理：4 缸喷油信号线短路使喷油器一直处于喷油状态；三元催化转化器把多余 HC 转化为 CO2 和 H2O，从而产生冒黑烟现象。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p193:e2.  
+- **has_fix**: 排除：将破损的导线重新包裹好（图 4-48：4 缸喷油器信号线破损）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p194:e1.  
+- **shown_in_figure**: 图 4-48 4 缸喷油器信号线破损（图面未目检）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p194:e1.  
+- **has_symptom**: 现象：金杯乘用车（装多点燃油喷射汽油发动机）起动时起动机工作正常，但发动机就是无法起动着机，发动机故障灯也不亮。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p194:e1.  
+- **has_step**: 检查：起动时拔高压线试火——蓝色强火花；接燃油压力表起动，油压 150kPa 偏低；换燃油泵后油压 250kPa，仍无法起动；拆节气门前进气管喷化油器清洗剂——发动机很快着机。读数据流：起动时进气歧管绝对压力 45kPa、喷油脉宽 4.5ms——脉宽过小当然无法起动；且点火开关接通未起动时歧管绝对压力显示 55kPa（正常应为 100kPa）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p194:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p195:e1.  
+- **root_cause**: 查进气歧管绝对压力传感器，发现是一个新件；准备拆下检查时，该传感器的上下两部分竟然完全分开了——故障即由此导致。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p195:e1.  
+- **has_fix**: 排除：更换进气歧管绝对压力传感器。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p195:e1.  
+- **has_symptom**: 现象：奇瑞 QQ1.1L 轿车停放一段时间后，突然前照灯远光长亮、喇叭长响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p195:e2.  
+- **has_step**: 现象观察：只要插上前照灯熔丝，故障立即出现；而触发一下喇叭，喇叭不响、前照灯熄灭。检查两个相关继电器——拔掉其中任意一个，两个用电器都会立即停止。据此初步判定为两个继电器的 85 脚短路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p195:e2.  
+- **root_cause**: 电路分析（图 4-49）：查线路最终确认：是通往组合开关远光开关与通往喇叭开关的两路线路在插头内部短路。前照灯长亮是因喇叭继电器 85 脚输出的电源使前照灯继电器开关吸合；按喇叭开关时喇叭继电器 85 脚电压变 0，前照灯继电器失去磁场电源断开、前照灯熄灭。喇叭长响是因为远光继电器 86 脚是地线——喇叭继电器 85 脚与远光继电器 85 脚经远光继电器 86 脚形成接地，使喇叭继电器开关闭合而长鸣。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p195:e2.  
+- **has_fix**: 排除：把两条线从插头的两端跨接出来后，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p195:e2.  
+- **shown_in_figure**: 图 4-49 喇叭、前照灯相关电路图（图面未目检）。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p196:e1.  
+- **has_symptom**: 现象：捷达轿车行驶途中仪表板充电指示灯突然亮起；发动机加速后，充电指示灯也不熄灭。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p196:e2.  
+- **root_cause**: 可能原因四种：①电压调节器损坏（内部短路）；②发电机发电量低于蓄电池电压，充电指示灯经电压调节器构成闭合回路而亮；③充电指示灯线路有接地之处，不经调节器直接构成回路而闪亮；④发电机不发电，指示灯经调节器构成闭合电路而闪亮（电路见图 4-50）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p196:e2.  
+- **has_step**: 诊断：起动发动机，万用表测发电机输出端 B+ 接线柱（发电机上粗线柱）对地电压 12.4V——即蓄电池电压；踩加速踏板提高转速后再测 B+ 对地仍为 12.4V——表明发电机不发电。继续查不发电原因：点火开关转到 ON，测与发电机 D+ 接线柱相连的激磁绕组对地电压 12.4V——表明励磁电路没有故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p196:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p197:e1.  
+- **has_fix**: 排除：按修理经验判断为发电机电压调节器内部集成电路短路——更换电压调节器后起动发动机，充电指示灯熄灭；万用表测量发电机发电正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p197:e1.  
+- **shown_in_figure**: 图 4-50 捷达轿车充电系统电路图（图注：15 接点火开关、C 发电机、JFT 电压调节器、B 蓄电池、Q 起动机、K2 充电指示灯、RF 转子磁场绕组、T10 单孔插头）（图面未目检）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p197:e1.  
+- **has_symptom**: 现象：接通电源开关后充电指示灯不亮（电路图见图 4-51；图注：G1、G2 蓄电池，G3 交流发电机，H2/3 充电指示灯，B+ 电源线，D+ 励磁电路，S1 钥匙开关，IC 集成电路调节器）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p197:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p198:e1.  
+- **root_cause**: 可能原因：熔丝熔断或接线松脱、充电指示灯的灯泡坏了；调节器出了毛病；或者转子绕组断路、电刷同滑环接触不良。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p198:e1.  
+- **has_step**: 诊断：钥匙开关闭合后、未起动前充电指示灯应当点亮——不亮说明发电机激磁回路断路。拔开发动机线束插接器 X56/3，用一根搭铁线接 X56/3 插头的一号端子（浅蓝色线）：此时指示灯仍不亮，说明故障在充电指示灯线路一侧——检查 H2/3 本身与熔丝 F10 是否完好；若指示灯亮了，说明故障在发电机励磁回路——应拆检发电机，检查电压调节器与励磁绕组；有刷式发电机检查电刷与集电环接触。发电机励磁绕组的电阻值应在 10Ω 左右。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p198:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p199:e1.  
+- **has_note**: 注意（端子电阻参考）：W 端子与发电机壳体间正向阻值 450Ω、反向无穷大；W 端与 B、D+ 正向阻值 450Ω；B 与 D+ 端子间电阻为无穷大。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p199:e1.  
+- **shown_in_figure**: 图 4-51 斯太尔硅整流发电机充电系统简图（图面未目检）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p198:e1.  
+- **has_definition**: 转向信号灯电路（图 4-52）由转向灯、闪光继电器、转向组合开关等组成；四个转向灯（左前 M5、左后 M6、右前 M7、右后 M8）兼作警报灯用；后转向灯与尾灯、制动灯、倒车灯等组合在一起。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p199:e2.  
+- **root_cause**: （2）左右转向信号灯都不亮的可能原因：转向信号灯熔丝烧断；蓄电池至转向开关之间线路断路或接触不良；转向灯开关故障；转向闪光器失灵或损坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p199:e2.  
+- **has_step**: 检查排除：沿电源、熔丝、闪光器、转向开关、转向指示灯及转向信号灯的顺序，逐段查有无断路与短路，并查看闪光器和开关有无损坏；再查闪光器电源接线柱上的电压（应 12V）——若不正常，说明蓄电池到闪光器之间的线断了；正常的话，接着检查闪光器、转向灯、转向指示灯及其电路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p199:e2.  
+- **has_note**: （3）转向灯一边亮一边不亮的可能原因：不亮一侧的转向灯灯丝烧断；闪光继电器损坏；或该侧转向灯至转向开关之间的电路存在断路或短路（后续排除在 pdf 200 起）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p199:e2.  
+- **has_step**: 检查排除：拆下闪光器 B、L 两个接线柱上的导线并连接在一起，拨动转向开关——转向灯不亮不闪为闪光器损坏；一边亮一边不亮，则不亮一端的转向灯至转向开关有短路、断路故障或灯泡烧坏；灯仍不亮时把电源直接引到转向灯接柱，灯亮了说明闪光器至转向开关间导线断路、转向开关损坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p200:e1, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p200:e2.  
+- **shown_in_figure**: 图 4-52 转向信号灯电路图（图面未目检）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p200:e1.  
+- **root_cause**: 冷气不足有八种可能：制冷剂太少；系统内部混入了空气、水汽或异物；制冷剂加得过多；冷凝器散热不好；鼓风电动机不转或转速太低；压缩机驱动带挠度过大而丢转；压缩机有故障、电磁离合器打滑；空调系统里冷冻油加得过多。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p200:e1.  
+- **has_step**: 排除：发现冷气不足时，用支管压力表（高、低压力表组）检查系统压力——高压应为 1100～1400kPa、低压应为 150kPa 左右；并查看储液干燥器观察玻璃孔处制冷剂的状态进行诊断。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p201:e1.  
+- **has_symptom**: 现象：长安之星面包车（行驶 15 万km），连日雨天未出车，近几天起动机起动无力，有时起动几次也不能起动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p201:e2.  
+- **has_step**: 排查：换充足电的蓄电池试验效果不明显；保养起动机后在蓄电池上直接连线做空载试验运转良好；装回发动机上起动症状仍无改善——故障不在蓄电池或起动机，应在起动机主电源线及接线。重新打磨、紧固主电源线连接部位；拆线时感到蓄电池接线一端发烫。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p201:e2.  
+- **root_cause**: 根源：拆掉连接螺钉发现雨天水渗进了电线连接部位、内部生锈，接触面间接触电阻过大，起动时产生过高压降致使起动无力。另发现正极线是从其他地方绕过的（走线过长）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p201:e2.  
+- **has_fix**: 排除：去掉蓄电池线过长的部分，重新打磨、紧固后，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p201:e2.  
+- **has_symptom**: 现象：东风 EQ1118G 行驶中制动系统突然因气压不足而抱死。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p201:e3, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p202:e1.  
+- **has_step**: 检查：先查空气压缩机出气口——有压缩空气排出；卸下调压阀出气口螺栓——只有少量气体排出，怀疑干燥器过脏；查干燥器发现其下侧排气口确有油污，更换干燥器后试车，调压阀出气情况明显好转；但装复气管接头起动试车，气压表仍不上升、气压依旧打不上来。再次拆下调压阀清洁维护未见明显问题。继续排查发现空气压缩机上盖上的出气口锈蚀、封闭不严。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p202:e1.  
+- **root_cause**: 成因链：干燥器长期没有清洁及更换、失去过滤作用→空气压缩机出气不畅→空压机长期在较大出气阻力下工作→上盖出气口密封铁片锈蚀、密封阀密封不严→压缩空气返回空气压缩机内。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p202:e1.  
+- **has_fix**: 排除：更换空气压缩机上盖。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p202:e1.  
+- **has_symptom**: 现象：奇瑞轿车（累计约 5 万km）发动机起动困难。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p202:e2.  
+- **has_step**: 检查分析：试车复核，起动确实困难。可能的方面有：点火系统故障，点火正时或配气正时不对，蓄电池亏电严重，燃烧室里积炭过多，以及发动机电控系统故障等。检查电控系统，一切正常。起动时感觉很像气缸压力不足——拆下火花塞测气缸压力，各缸均不足 600kPa 且各缸很不均衡，怀疑燃烧室积炭过多。拆下气缸盖检查，果然燃烧室内有很多积炭。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p202:e2, book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p203:e1.  
+- **has_fix**: 排除：清除燃烧室内的积炭。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:15oExvt_2DQ0bBWxR1s-cp8fmvmFJdt6y:ev:p203:e1.  

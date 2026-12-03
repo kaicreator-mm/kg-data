@@ -3815,41 +3815,133 @@ pages:
   note: markdown text layer by kimi-executor (no image input); pdf 184「图12-3」疑为图12-11
     笔误照录
 - pdf_index: 185
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c12b
+  assets:
+  - asset_id: c12b-185-1
+    asset_kind: PHOTO
+    asset_status: INTERPRETED_SCOPED
+    bbox: 整页右中图框
+    note: 照片内部细节纹理（不影响标注解读）
+  - asset_id: c12b-185-2
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox: 整页右下图框
+    note: A/B标注与曲线的精确对应关系; 虚线颜色无法在灰度150dpi图上核实（正文称红色虚线）
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e1
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e2
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p185:e3
+  note: by glm-flash-user with 150dpi pages + 5 crops (300dpi)；表12-1/12-2 全读；104740-22
+    经裁块纠正为 144740-22
 - pdf_index: 186
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c12b
+  assets:
+  - asset_id: c12b-186-1
+    asset_kind: PHOTO
+    asset_status: INTERPRETED_SCOPED
+    bbox: 整页中上图框
+    note: 编号与具体零件的逐一对应关系未在图面明示（仅编号1~11可读）
+  - asset_id: c12b-186-2
+    asset_kind: TABLE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 整页下半表框
+    note: null
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e1
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e2
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p186:e3
+  note: by glm-flash-user with 150dpi pages + 5 crops (300dpi)；表12-1/12-2 全读；104740-22
+    经裁块纠正为 144740-22
 - pdf_index: 187
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c12b
+  assets:
+  - asset_id: c12b-187-1
+    asset_kind: TABLE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 整页上部表框
+    note: null
+  - asset_id: c12b-187-2
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox: 整页中下图框
+    note: 爆炸图中各序号引线与具体零件实体的逐一对位（图例表文字已全部读清）
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e1
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e2
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p187:e3
+  note: by glm-flash-user with 150dpi pages + 5 crops (300dpi)；表12-1/12-2 全读；104740-22
+    经裁块纠正为 144740-22
 - pdf_index: 188
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c12b
+  assets:
+  - asset_id: c12b-188-1
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox: 整页上图框
+    note: 图例203与204两行名称排印完全相同（300dpi裁块核实为相同文字），疑为原书排印重复，未作臆改
+  - asset_id: c12b-188-2
+    asset_kind: TABLE
+    asset_status: INTERPRETED_SCOPED
+    bbox: 整页下半表框
+    note: null
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e1
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p188:e2
+  note: by glm-flash-user with 150dpi pages + 5 crops (300dpi)；表12-1/12-2 全读；104740-22
+    经裁块纠正为 144740-22
 - pdf_index: 189
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c12b
+  assets:
+  - asset_id: c12b-189-1
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox: 整页中部大图框
+    note: 带密封圈的端塞框内索奈克斯零件号：150dpi读作104740-02K适用于☆位置，第二位数字（0或4）无法在已用完的裁块预算内核实; 低速倒档4-5-6档离合器调压阀框首条症状文字为「L/R档和4-5-6档离合器」（照录，原文无谓语）;
+      左栏下方深色条带的颜色/用途无法在灰度150dpi核实; ★标记的精确指向目标未逐一核验
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e1
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e2
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p189:e3
+  note: by glm-flash-user with 150dpi pages + 5 crops (300dpi)；表12-1/12-2 全读；104740-22
+    经裁块纠正为 144740-22
 - pdf_index: 190
-  page_status: PENDING
-  section_ids: []
-  assets: []
-  evidence_ids: []
-  note: 'Preflight route hint only: MIXED_REVIEW_NEEDED'
+  page_status: PROCESSED_COMBINED
+  section_ids:
+  - c12b
+  assets:
+  - asset_id: c12b-190-1
+    asset_kind: DIAGRAM
+    asset_status: INTERPRETED_SCOPED
+    bbox: 整页中上图框
+    note: 主调压阀框工具号F-144510-TLC的L与C之间是否有数字5（150dpi下与TCC框的TL5C难以绝对区分）
+  - asset_id: c12b-190-2
+    asset_kind: PHOTO
+    asset_status: INTERPRETED_SCOPED
+    bbox: 整页左下图框
+    note: null
+  - asset_id: c12b-190-3
+    asset_kind: PHOTO
+    asset_status: INTERPRETED_SCOPED
+    bbox: 整页右下图框
+    note: null
+  evidence_ids:
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e1
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e2
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e3
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e4
+  - book:1E6xA3XFUnSpJjULUyabJ-dFF57buxZ-v:ev:p190:e5
+  note: by glm-flash-user with 150dpi pages + 5 crops (300dpi)；表12-1/12-2 全读；104740-22
+    经裁块纠正为 144740-22
 - pdf_index: 191
   page_status: PENDING
   section_ids: []

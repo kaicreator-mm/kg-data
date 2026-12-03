@@ -35,7 +35,7 @@
     {
       "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
       "@type": "auto:KnowledgeGraph",
-      "canonicalJson": "{\"book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"coverage_summary\":{\"assets_processed\":134,\"assets_total\":210,\"pages_blocked\":297,\"pages_processed\":69,\"pages_total\":366,\"sections_closed\":11,\"sections_total\":11},\"generation_receipt\":{\"chapters\":[\"p18\",\"p17\",\"p17b\",\"p18a\",\"p18b\",\"p18c\",\"p19\",\"p19b\",\"p19c\",\"p20\",\"p20b\"],\"extractors\":[\"glm-flash-free\",\"glm-flash-user\",\"kimi-executor\",\"kimi-for-coding\"],\"generated_utc\":\"2026-12-03T20:40:19+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"09e2046b0fb8c918778e1a6bda78c43b0820cc4d8bef69e3b871ddb9d43afc41\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":11,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":138,\"id\":\"p18\",\"label\":\"项目十八 驱动桥与维修：任务5 后半（全轮驱动）+ 任务6 驱动桥维修（pdf 132-138）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":132},{\"end_pdf_page\":107,\"id\":\"p17\",\"label\":\"项目十七 万向传动装置与维修：章首续句、任务1-2、任务3 前半（pdf 100-107）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":100},{\"end_pdf_page\":113,\"id\":\"p17b\",\"label\":\"项目十七后半：传动轴与中间支承结构（图17-19~17-22）+ 任务4 万向传动装置维修（维护、拆装、检修含表17-1~17-3、故障诊断）——项目十七在本章完整结束\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":108},{\"end_pdf_page\":119,\"id\":\"p18a\",\"label\":\"项目十八 驱动桥与维修：任务1 组成/功用/结构分类/齿轮类型 + 任务2 主减速器 2.1-2.3（单级、双级，图18-1~18-10，表18-1，传动比公式，啮合印迹与间隙调整；2.3 正文在 pdf 119 截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":114},{\"end_pdf_page\":125,\"id\":\"p18b\",\"label\":\"项目十八（续）主减速器调整垫片 7/6/13 与中间轴轴承预紧度 + 2.4 轮边减速器（i02=1+z2/z1，总传动比 18.64）+ 2.5 双速主减速器 + 任务3 差速器（功用、分类、对称式锥齿轮差速器、运动特性方程 n1+n2=2n0、转矩分配、锁紧系数 K、强制锁止式/摩擦片式自锁/托森式；图18-11~18-19）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":120},{\"end_pdf_page\":131,\"id\":\"p18c\",\"label\":\"项目十八（续）托森差速器结构收尾（蜗轮轴7/蜗轮8、转矩分配 25%～75%、锁紧系数 0.7～0.8）+ 任务4 半轴与桥壳（全浮式 EQ1090E、半浮式、整体式/分段式桥壳、CA1091/桑塔纳/BJ1040）+ 任务5 四轮驱动（可转换四驱、BJ2020 分动器、高低挡变换、球销式互锁、锁定毂；图18-20~18-31）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":126},{\"end_pdf_page\":144,\"id\":\"p19\",\"label\":\"项目十九 车轮、轮胎与维修：车轮功用/组成（辐板式、双式后轮防松螺纹、辐条式）、轮辋三分类与平衡块/平衡试验、GB/T2933—1995 轮辋规格（5.5J×13、6.5—20）、轮胎功用与气压（0.5～0.7/0.15～0.5MPa）、有内胎/无内胎轮胎、斜交胎与子午线胎结构及五优点、禁混装（图19-1~19-11；规格标注续于 pdf 145）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":139},{\"end_pdf_page\":150,\"id\":\"p19b\",\"label\":\"项目十九（续）1.2.3 轮胎规格收尾（D/d/B/H、斜交胎 Bd 9.00-20、子午线 175/70HR13、扁平率五系列、GB2977-89 195/70SR14TL、速度等级与 GB2978-89、表19-1/19-2）+ 1.2.4 TPMS（直接/间接式、CAN/LIN、工作过程）+ 任务2 轮胎维护（日常/一级/二级维护、四种换位）+ 2.2 轮胎检修（花纹深度、四种异常磨损；图19-12~19-18）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":145},{\"end_pdf_page\":156,\"id\":\"p19c\",\"label\":\"项目十九（续）2.2.3 轮胎修补（冷补/热补/胶条法）+ 2.3 车轮总成拆装（扒胎机、充气安全、换位、对角线 2～3 次、双胎气门嘴互成 180°）+ 2.3.3 静/动不平衡与平衡机（离车/就车、<5g、60km/h）+ 2.3.4 轮毂轴承预紧度（CA1092 196～245N·m、桑塔纳/奥迪；图19-19~19-28；课后活动仅登记）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":151},{\"end_pdf_page\":162,\"id\":\"p20\",\"label\":\"项目二十 车桥、车架与维修：任务1 车桥功用与分类、支持桥（奥迪100）、转向桥（整体式四部分、断开式红旗7560、无车轴断开式）、转向驱动桥（整体式/断开式桑塔纳动力流）+ 任务2 车轮定位（目的/五项要求、主销后倾 M=Fl 且 <3°、内倾 5°~8°、前轮外倾；图20-1~20-8）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":157},{\"end_pdf_page\":168,\"id\":\"p20b\",\"label\":\"项目二十（续）前轮外倾收尾（防内倾/约1°/转向节决定）+ 2.1.4 前轮前束 + 2.2 后轮定位（ABS 前束、驱动力作用线）+ 任务3 车架（定义、五项要求、边梁式 5～10t 7～8 根横梁、X 型、中梁式、综合式、半车架、承载式）+ 任务4 车架检验（三段法 ≤5mm、拉线/角尺 ≤0.5mm/直尺、同轴度 1mm、裂纹与焊修 100～140A 反接、预热 100～150℃、咬边 ≤0.5mm ≤15%）+ 4.2 转向桥与前轴（≤0.4mm 等；图20-9~20-22）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":163}],\"source\":{\"drive_file_id\":\"1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"edition\":null,\"isbn\":null,\"pdf_page_count\":366,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"09e2046b0fb8c918778e1a6bda78c43b0820cc4d8bef69e3b871ddb9d43afc41\",\"title\":\"汽车构造与维修（下）底盘与车身（李彦主编，职教项目式教材）\"}}",
+      "canonicalJson": "{\"book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"coverage_summary\":{\"assets_processed\":141,\"assets_total\":224,\"pages_blocked\":291,\"pages_processed\":75,\"pages_total\":366,\"sections_closed\":12,\"sections_total\":12},\"generation_receipt\":{\"chapters\":[\"p18\",\"p17\",\"p17b\",\"p18a\",\"p18b\",\"p18c\",\"p19\",\"p19b\",\"p19c\",\"p20\",\"p20b\",\"p20c\"],\"extractors\":[\"glm-flash-free\",\"glm-flash-user\",\"kimi-executor\",\"kimi-for-coding\"],\"generated_utc\":\"2026-12-03T21:28:22+00:00\",\"observations\":\"local-private (not committed); evidence observation_summary in graph\",\"rights_note\":\"local processing only; no external API upload performed\",\"source_pdf_sha256\":\"09e2046b0fb8c918778e1a6bda78c43b0820cc4d8bef69e3b871ddb9d43afc41\",\"writer\":\"zcode-main-session:book-integrator\"},\"graph_revision\":12,\"ontology_version\":\"automotive-books-kg-ontology-1.0\",\"page_ledger_ref\":\"page-ledger.yaml\",\"review_status\":\"GENERATED_REVIEW_PENDING\",\"schema_version\":\"1.0.0\",\"sections\":[{\"end_pdf_page\":138,\"id\":\"p18\",\"label\":\"项目十八 驱动桥与维修：任务5 后半（全轮驱动）+ 任务6 驱动桥维修（pdf 132-138）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":132},{\"end_pdf_page\":107,\"id\":\"p17\",\"label\":\"项目十七 万向传动装置与维修：章首续句、任务1-2、任务3 前半（pdf 100-107）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":100},{\"end_pdf_page\":113,\"id\":\"p17b\",\"label\":\"项目十七后半：传动轴与中间支承结构（图17-19~17-22）+ 任务4 万向传动装置维修（维护、拆装、检修含表17-1~17-3、故障诊断）——项目十七在本章完整结束\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":108},{\"end_pdf_page\":119,\"id\":\"p18a\",\"label\":\"项目十八 驱动桥与维修：任务1 组成/功用/结构分类/齿轮类型 + 任务2 主减速器 2.1-2.3（单级、双级，图18-1~18-10，表18-1，传动比公式，啮合印迹与间隙调整；2.3 正文在 pdf 119 截断）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":114},{\"end_pdf_page\":125,\"id\":\"p18b\",\"label\":\"项目十八（续）主减速器调整垫片 7/6/13 与中间轴轴承预紧度 + 2.4 轮边减速器（i02=1+z2/z1，总传动比 18.64）+ 2.5 双速主减速器 + 任务3 差速器（功用、分类、对称式锥齿轮差速器、运动特性方程 n1+n2=2n0、转矩分配、锁紧系数 K、强制锁止式/摩擦片式自锁/托森式；图18-11~18-19）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":120},{\"end_pdf_page\":131,\"id\":\"p18c\",\"label\":\"项目十八（续）托森差速器结构收尾（蜗轮轴7/蜗轮8、转矩分配 25%～75%、锁紧系数 0.7～0.8）+ 任务4 半轴与桥壳（全浮式 EQ1090E、半浮式、整体式/分段式桥壳、CA1091/桑塔纳/BJ1040）+ 任务5 四轮驱动（可转换四驱、BJ2020 分动器、高低挡变换、球销式互锁、锁定毂；图18-20~18-31）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":126},{\"end_pdf_page\":144,\"id\":\"p19\",\"label\":\"项目十九 车轮、轮胎与维修：车轮功用/组成（辐板式、双式后轮防松螺纹、辐条式）、轮辋三分类与平衡块/平衡试验、GB/T2933—1995 轮辋规格（5.5J×13、6.5—20）、轮胎功用与气压（0.5～0.7/0.15～0.5MPa）、有内胎/无内胎轮胎、斜交胎与子午线胎结构及五优点、禁混装（图19-1~19-11；规格标注续于 pdf 145）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":139},{\"end_pdf_page\":150,\"id\":\"p19b\",\"label\":\"项目十九（续）1.2.3 轮胎规格收尾（D/d/B/H、斜交胎 Bd 9.00-20、子午线 175/70HR13、扁平率五系列、GB2977-89 195/70SR14TL、速度等级与 GB2978-89、表19-1/19-2）+ 1.2.4 TPMS（直接/间接式、CAN/LIN、工作过程）+ 任务2 轮胎维护（日常/一级/二级维护、四种换位）+ 2.2 轮胎检修（花纹深度、四种异常磨损；图19-12~19-18）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":145},{\"end_pdf_page\":156,\"id\":\"p19c\",\"label\":\"项目十九（续）2.2.3 轮胎修补（冷补/热补/胶条法）+ 2.3 车轮总成拆装（扒胎机、充气安全、换位、对角线 2～3 次、双胎气门嘴互成 180°）+ 2.3.3 静/动不平衡与平衡机（离车/就车、<5g、60km/h）+ 2.3.4 轮毂轴承预紧度（CA1092 196～245N·m、桑塔纳/奥迪；图19-19~19-28；课后活动仅登记）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":151},{\"end_pdf_page\":162,\"id\":\"p20\",\"label\":\"项目二十 车桥、车架与维修：任务1 车桥功用与分类、支持桥（奥迪100）、转向桥（整体式四部分、断开式红旗7560、无车轴断开式）、转向驱动桥（整体式/断开式桑塔纳动力流）+ 任务2 车轮定位（目的/五项要求、主销后倾 M=Fl 且 <3°、内倾 5°~8°、前轮外倾；图20-1~20-8）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":157},{\"end_pdf_page\":168,\"id\":\"p20b\",\"label\":\"项目二十（续）前轮外倾收尾（防内倾/约1°/转向节决定）+ 2.1.4 前轮前束 + 2.2 后轮定位（ABS 前束、驱动力作用线）+ 任务3 车架（定义、五项要求、边梁式 5～10t 7～8 根横梁、X 型、中梁式、综合式、半车架、承载式）+ 任务4 车架检验（三段法 ≤5mm、拉线/角尺 ≤0.5mm/直尺、同轴度 1mm、裂纹与焊修 100～140A 反接、预热 100～150℃、咬边 ≤0.5mm ≤15%）+ 4.2 转向桥与前轴（≤0.4mm 等；图20-9~20-22）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":163},{\"end_pdf_page\":174,\"id\":\"p20c\",\"label\":\"项目二十（续）前轴变形的检验与校正（钢板弹簧座之间/两对角线等）+ 转向节检修及后续内容（按写集实际覆盖为准；图20-23 起）\",\"section_status\":\"EXTRACTED\",\"start_pdf_page\":169}],\"source\":{\"drive_file_id\":\"1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"edition\":null,\"isbn\":null,\"pdf_page_count\":366,\"publication_year\":null,\"source_rights_status\":\"UNKNOWN\",\"source_sha256\":\"09e2046b0fb8c918778e1a6bda78c43b0820cc4d8bef69e3b871ddb9d43afc41\",\"title\":\"汽车构造与维修（下）底盘与车身（李彦主编，职教项目式教材）\"}}",
       "ontologyVersion": "automotive-books-kg-ontology-1.0",
       "reviewStatus": "GENERATED_REVIEW_PENDING",
       "schemaVersion": "1.0.0"
@@ -5321,6 +5321,96 @@
       "label": "钢球（球笼式万向节）"
     },
     {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1201",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1201\",\"kind\":\"Method\",\"label\":\"前轴变形检验\"}",
+      "domain": "",
+      "kind": "Method",
+      "label": "前轴变形检验"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1202",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1202\",\"kind\":\"Tool\",\"label\":\"前轴检验仪\"}",
+      "domain": "",
+      "kind": "Tool",
+      "label": "前轴检验仪"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1203",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1203\",\"kind\":\"Component\",\"label\":\"前轴钢板弹簧座\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "前轴钢板弹簧座"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1204",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1204\",\"kind\":\"Component\",\"label\":\"前轴主销孔\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "前轴主销孔"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1205",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1205\",\"kind\":\"Component\",\"label\":\"主销\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "主销"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1206",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1206\",\"kind\":\"Tool\",\"label\":\"前轴液压校正器\"}",
+      "domain": "",
+      "kind": "Tool",
+      "label": "前轴液压校正器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1207",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1207\",\"kind\":\"Component\",\"label\":\"转向节\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "转向节"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1208",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1208\",\"kind\":\"Component\",\"label\":\"转向节轴颈\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "转向节轴颈"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1209",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1209\",\"kind\":\"Component\",\"label\":\"轮毂\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "轮毂"
+    },
+    {
       "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k121",
       "@type": "auto:Entity",
       "aliases": [],
@@ -5329,6 +5419,106 @@
       "domain": "",
       "kind": "component",
       "label": "保持架（球笼）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1210",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1210\",\"kind\":\"Component\",\"label\":\"轮毂轴承孔\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "轮毂轴承孔"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1211",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1211\",\"kind\":\"Tool\",\"label\":\"前束尺\"}",
+      "domain": "",
+      "kind": "Tool",
+      "label": "前束尺"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1212",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1212\",\"kind\":\"Component\",\"label\":\"横拉杆\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "横拉杆"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1213",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1213\",\"kind\":\"Parameter\",\"label\":\"车轮前束值\"}",
+      "domain": "",
+      "kind": "Parameter",
+      "label": "车轮前束值"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1214",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1214\",\"kind\":\"Parameter\",\"label\":\"前轮外倾角\"}",
+      "domain": "",
+      "kind": "Parameter",
+      "label": "前轮外倾角"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1215",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1215\",\"kind\":\"Parameter\",\"label\":\"主销后倾角\"}",
+      "domain": "",
+      "kind": "Parameter",
+      "label": "主销后倾角"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1216",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1216\",\"kind\":\"Parameter\",\"label\":\"主销内倾角\"}",
+      "domain": "",
+      "kind": "Parameter",
+      "label": "主销内倾角"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1217",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1217\",\"kind\":\"Component\",\"label\":\"转向节主销衬套\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "转向节主销衬套"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1218",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1218\",\"kind\":\"Method\",\"label\":\"直尺厚薄规检验法\"}",
+      "domain": "",
+      "kind": "Method",
+      "label": "直尺厚薄规检验法"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1219",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1219\",\"kind\":\"Method\",\"label\":\"水平仪检验法\"}",
+      "domain": "",
+      "kind": "Method",
+      "label": "水平仪检验法"
     },
     {
       "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k122",
@@ -5341,6 +5531,106 @@
       "label": "主动轴（球笼式万向节）"
     },
     {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1220",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1220\",\"kind\":\"Method\",\"label\":\"试棒角尺检验法\"}",
+      "domain": "",
+      "kind": "Method",
+      "label": "试棒角尺检验法"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1221",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1221\",\"kind\":\"Method\",\"label\":\"拉线检验法\"}",
+      "domain": "",
+      "kind": "Method",
+      "label": "拉线检验法"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1222",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1222\",\"kind\":\"System\",\"label\":\"悬架\"}",
+      "domain": "",
+      "kind": "System",
+      "label": "悬架"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1223",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1223\",\"kind\":\"Component\",\"label\":\"弹性元件\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "弹性元件"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1224",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1224\",\"kind\":\"Component\",\"label\":\"减振器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "减振器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1225",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1225\",\"kind\":\"Component\",\"label\":\"悬架导向装置\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "悬架导向装置"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1226",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1226\",\"kind\":\"Component\",\"label\":\"横向稳定器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "横向稳定器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1227",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1227\",\"kind\":\"Component\",\"label\":\"纵向推力杆\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "纵向推力杆"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1228",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1228\",\"kind\":\"Component\",\"label\":\"横向推力杆\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "横向推力杆"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1229",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "桑塔纳轿车",
+      "canonicalJson": "{\"applicability\":\"桑塔纳轿车\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1229\",\"kind\":\"Tool\",\"label\":\"前轮外倾调整杆\"}",
+      "domain": "",
+      "kind": "Tool",
+      "label": "前轮外倾调整杆"
+    },
+    {
       "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k123",
       "@type": "auto:Entity",
       "aliases": [],
@@ -5349,6 +5639,76 @@
       "domain": "",
       "kind": "component",
       "label": "内滚道（球笼式万向节）"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1230",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1230\",\"kind\":\"Component\",\"label\":\"上摆臂\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "上摆臂"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1231",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1231\",\"kind\":\"Component\",\"label\":\"上摆臂轴\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "上摆臂轴"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1232",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1232\",\"kind\":\"Parameter\",\"label\":\"悬架固有频率\"}",
+      "domain": "",
+      "kind": "Parameter",
+      "label": "悬架固有频率"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1233",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1233\",\"kind\":\"Component\",\"label\":\"非独立悬架\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "非独立悬架"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1234",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1234\",\"kind\":\"Component\",\"label\":\"独立悬架\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "独立悬架"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1235",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1235\",\"kind\":\"Component\",\"label\":\"双向作用筒式减振器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "双向作用筒式减振器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1236",
+      "@type": "auto:Entity",
+      "aliases": [],
+      "applicability": "",
+      "canonicalJson": "{\"applicability\":\"\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1236\",\"kind\":\"Component\",\"label\":\"充气式减振器\"}",
+      "domain": "",
+      "kind": "Component",
+      "label": "充气式减振器"
     },
     {
       "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k124",
@@ -42059,6 +42419,1420 @@
       "value": "图20-22 钢板弹簧座平面度的检验"
     },
     {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0001",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0001\",\"object_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1202\",\"predicate\":\"uses_tool\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"检验前轴弯、扭变形可使用前轴检验仪：测量精度较高，但依赖专用仪器，主要面向生产规模大的维修企业。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1201\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1202",
+      "predicate": "uses_tool",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "检验前轴弯、扭变形可使用前轴检验仪：测量精度较高，但依赖专用仪器，主要面向生产规模大的维修企业。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1201",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0002",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"中\",\"小\",\"型\",\"维\",\"修\",\"企\",\"业\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0002\",\"object_id\":null,\"predicate\":\"has_method\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"中小型维修企业检验前轴变形一般不专用检验仪，而是借助直尺、厚薄规、水平仪、试棒、角尺及拉线等简易器具进行。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1201\",\"unknowns\":\"\",\"value\":\"中小型维修企业一般只用直尺、厚薄规、水平仪、试棒、角尺及拉线等简易器具检验前轴变形\"}",
+      "conditions": [
+        "中",
+        "小",
+        "型",
+        "维",
+        "修",
+        "企",
+        "业",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_method",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "中小型维修企业检验前轴变形一般不专用检验仪，而是借助直尺、厚薄规、水平仪、试棒、角尺及拉线等简易器具进行。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1201",
+      "unknowns": "",
+      "value": "中小型维修企业一般只用直尺、厚薄规、水平仪、试棒、角尺及拉线等简易器具检验前轴变形"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0003",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e2\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0003\",\"object_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1201\",\"predicate\":\"is_used_for\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"直尺配合厚薄规用于检验两钢板弹簧座之间的变形，检验前提是两座应处于同一平面内（图20-23a）。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1218\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1201",
+      "predicate": "is_used_for",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "直尺配合厚薄规用于检验两钢板弹簧座之间的变形，检验前提是两座应处于同一平面内（图20-23a）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1218",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0004",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"直\",\"尺\",\"、\",\"厚\",\"薄\",\"规\",\"检\",\"验\",\"法\",\"（\",\"图\",\"2\",\"0\",\"-\",\"2\",\"3\",\"a\",\"）\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e2\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0004\",\"object_id\":null,\"predicate\":\"has_limit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"两钢板弹簧座之间的平面度误差应不大于0.8mm，用直尺与厚薄规按图20-23(a)的方式检验。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1203\",\"unknowns\":\"\",\"value\":\"两钢板弹簧座之间平面度误差不大于0.8mm\"}",
+      "conditions": [
+        "直",
+        "尺",
+        "、",
+        "厚",
+        "薄",
+        "规",
+        "检",
+        "验",
+        "法",
+        "（",
+        "图",
+        "2",
+        "0",
+        "-",
+        "2",
+        "3",
+        "a",
+        "）",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_limit",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "两钢板弹簧座之间的平面度误差应不大于0.8mm，用直尺与厚薄规按图20-23(a)的方式检验。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1203",
+      "unknowns": "",
+      "value": "两钢板弹簧座之间平面度误差不大于0.8mm"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0005",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e2\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0005\",\"object_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1201\",\"predicate\":\"is_used_for\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"水平仪法检验两钢板弹簧座间变形：把前轴夹固在台虎钳或专用支架上，先用水平仪将一侧弹簧座调成水平，再把水平仪放到另一座上检查；若水珠不在水平仪中间位置，说明两座之间存在垂直方向的弯曲或扭曲（图20-23b）。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1219\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e2"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1201",
+      "predicate": "is_used_for",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "水平仪法检验两钢板弹簧座间变形：把前轴夹固在台虎钳或专用支架上，先用水平仪将一侧弹簧座调成水平，再把水平仪放到另一座上检查；若水珠不在水平仪中间位置，说明两座之间存在垂直方向的弯曲或扭曲（图20-23b）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1219",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0006",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e2\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0006\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"两钢板弹簧座之间若存在明显弯、扭变形，应先予以校正，然后再重新检验两座的变形情况。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1203\",\"unknowns\":\"\",\"value\":\"两座间有明显弯、扭变形时应先校正，再复查两座变形\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "两钢板弹簧座之间若存在明显弯、扭变形，应先予以校正，然后再重新检验两座的变形情况。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1203",
+      "unknowns": "",
+      "value": "两座间有明显弯、扭变形时应先校正，再复查两座变形"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0007",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"角\",\"尺\",\"角\",\"度\",\"取\",\"被\",\"测\",\"车\",\"型\",\"主\",\"销\",\"内\",\"倾\",\"角\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e5\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0007\",\"object_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1201\",\"predicate\":\"is_used_for\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"试棒加角尺用于检验钢板弹簧座与主销孔之间的变形：按被测车型的主销内倾角安放试棒和角尺，两者之间若出现间隙，表明前轴存在垂直方向的弯曲变形（图20-24a）。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1220\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "角",
+        "尺",
+        "角",
+        "度",
+        "取",
+        "被",
+        "测",
+        "车",
+        "型",
+        "主",
+        "销",
+        "内",
+        "倾",
+        "角",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e5"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1201",
+      "predicate": "is_used_for",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "试棒加角尺用于检验钢板弹簧座与主销孔之间的变形：按被测车型的主销内倾角安放试棒和角尺，两者之间若出现间隙，表明前轴存在垂直方向的弯曲变形（图20-24a）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1220",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0008",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e5\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0008\",\"object_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1201\",\"predicate\":\"is_used_for\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"拉线法检验钢板弹簧座与主销孔间变形：在前轴主销孔上端中间拉一根细线，用直尺量取细线到两弹簧座的距离，与原设计规定不符即为垂直方向弯曲；若拉线偏离弹簧座中心（偏离程度应不大于4mm），则表明前轴两端存在水平方向的弯曲或扭曲（图20-24b）。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1221\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e5"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1201",
+      "predicate": "is_used_for",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "拉线法检验钢板弹簧座与主销孔间变形：在前轴主销孔上端中间拉一根细线，用直尺量取细线到两弹簧座的距离，与原设计规定不符即为垂直方向弯曲；若拉线偏离弹簧座中心（偏离程度应不大于4mm），则表明前轴两端存在水平方向的弯曲或扭曲（图20-24b）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1221",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0009",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e6\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0009\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"前轴弯、扭变形的校正通常在专用液压校正器上进行，由校正器上的液压油缸对前轴相应部位施加压力或扭力完成（图20-25）。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1206\",\"unknowns\":\"\",\"value\":\"前轴弯扭变形一般在专用液压校正器上校正，利用校正器液压油缸对相应部位施加压力或扭力\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e6"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "前轴弯、扭变形的校正通常在专用液压校正器上进行，由校正器上的液压油缸对前轴相应部位施加压力或扭力完成（图20-25）。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1206",
+      "unknowns": "",
+      "value": "前轴弯扭变形一般在专用液压校正器上校正，利用校正器液压油缸对相应部位施加压力或扭力"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0010",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"游\",\"标\",\"卡\",\"尺\",\"测\",\"量\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e6\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0010\",\"object_id\":null,\"predicate\":\"has_clearance\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"用游标卡尺测量前轴主销孔与主销的配合间隙，许用值为0.01～0.08mm。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1204\",\"unknowns\":\"\",\"value\":\"主销孔与主销许用配合间隙0.01～0.08mm\"}",
+      "conditions": [
+        "游",
+        "标",
+        "卡",
+        "尺",
+        "测",
+        "量",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e6"
+      ],
+      "measurement": null,
+      "predicate": "has_clearance",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "用游标卡尺测量前轴主销孔与主销的配合间隙，许用值为0.01～0.08mm。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1204",
+      "unknowns": "",
+      "value": "主销孔与主销许用配合间隙0.01～0.08mm"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0011",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e6\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0011\",\"object_id\":null,\"predicate\":\"repaired_by\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"前轴主销孔磨损超限后按修理尺寸法修复：把孔加工到下一级修理尺寸并换用相应尺寸的主销恢复配合间隙，同时按同级修理尺寸选配推力轴承并加工转向节主销衬套孔。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1204\",\"unknowns\":\"\",\"value\":\"磨损超过极限后用修理尺寸法修复；孔加大后换配相应主销并同级选配推力轴承、加工衬套孔\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e6"
+      ],
+      "measurement": null,
+      "predicate": "repaired_by",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "前轴主销孔磨损超限后按修理尺寸法修复：把孔加工到下一级修理尺寸并换用相应尺寸的主销恢复配合间隙，同时按同级修理尺寸选配推力轴承并加工转向节主销衬套孔。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1204",
+      "unknowns": "",
+      "value": "磨损超过极限后用修理尺寸法修复；孔加大后换配相应主销并同级选配推力轴承、加工衬套孔"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0012",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e6\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0012\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"前轴主销孔磨损达到最后一级修理尺寸时，可采取镶套修复或直接更换前轴。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1204\",\"unknowns\":\"\",\"value\":\"磨损达最后一级修理尺寸时镶套修复或更换前轴\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e6"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "前轴主销孔磨损达到最后一级修理尺寸时，可采取镶套修复或直接更换前轴。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1204",
+      "unknowns": "",
+      "value": "磨损达最后一级修理尺寸时镶套修复或更换前轴"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0013",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e7\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0013\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"转向节检修工作的重点集中在隐伤和磨损两个方面。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1207\",\"unknowns\":\"\",\"value\":\"转向节检修重点是隐伤和磨损\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e7"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "转向节检修工作的重点集中在隐伤和磨损两个方面。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1207",
+      "unknowns": "",
+      "value": "转向节检修重点是隐伤和磨损"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0014",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e7\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0014\",\"object_id\":null,\"predicate\":\"inspected_by\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"转向节隐伤用磁力探伤法或浸油敲击法检验，一经发现疲劳裂纹，只允许更换新件，不允许焊修。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1207\",\"unknowns\":\"\",\"value\":\"磁力探伤法或浸油敲击法检验隐伤；发现疲劳裂纹只能更换、不允许焊修\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e7"
+      ],
+      "measurement": null,
+      "predicate": "inspected_by",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "转向节隐伤用磁力探伤法或浸油敲击法检验，一经发现疲劳裂纹，只允许更换新件，不允许焊修。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1207",
+      "unknowns": "",
+      "value": "磁力探伤法或浸油敲击法检验隐伤；发现疲劳裂纹只能更换、不允许焊修"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0015",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e3\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0015\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图20-23给出两钢板弹簧座之间变形检验的两幅方法图：(a)为直尺、厚薄规检验，(b)为水平仪检验。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1218\",\"unknowns\":\"\",\"value\":\"图20-23示出两钢板弹簧座之间变形检验的两种方法：(a)直尺、厚薄规检验，(b)水平仪检验\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e3"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图20-23给出两钢板弹簧座之间变形检验的两幅方法图：(a)为直尺、厚薄规检验，(b)为水平仪检验。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1218",
+      "unknowns": "",
+      "value": "图20-23示出两钢板弹簧座之间变形检验的两种方法：(a)直尺、厚薄规检验，(b)水平仪检验"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0016",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e4\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0016\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图20-24给出钢板弹簧座与主销孔之间变形检测的两幅图：(a)为试棒、角尺检验，(b)为拉线检验，(a)图左下角标有角度符号α。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1221\",\"unknowns\":\"\",\"value\":\"图20-24示出钢板弹簧座与主销孔之间变形的检测：(a)试棒、角尺检验，(b)拉线检验\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e4"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图20-24给出钢板弹簧座与主销孔之间变形检测的两幅图：(a)为试棒、角尺检验，(b)为拉线检验，(a)图左下角标有角度符号α。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1221",
+      "unknowns": "",
+      "value": "图20-24示出钢板弹簧座与主销孔之间变形的检测：(a)试棒、角尺检验，(b)拉线检验"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0017",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"内\",\"径\",\"量\",\"表\",\"与\",\"外\",\"径\",\"千\",\"分\",\"尺\",\"测\",\"量\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e2\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0017\",\"object_id\":null,\"predicate\":\"has_limit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"转向节轴颈处，轮毂外轴承与轴颈的配合间隙应不大于0.040mm，用内径量表及外径千分尺测量。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1208\",\"unknowns\":\"\",\"value\":\"轮毂外轴承与轴颈配合间隙不大于0.040mm\"}",
+      "conditions": [
+        "内",
+        "径",
+        "量",
+        "表",
+        "与",
+        "外",
+        "径",
+        "千",
+        "分",
+        "尺",
+        "测",
+        "量",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_limit",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "转向节轴颈处，轮毂外轴承与轴颈的配合间隙应不大于0.040mm，用内径量表及外径千分尺测量。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1208",
+      "unknowns": "",
+      "value": "轮毂外轴承与轴颈配合间隙不大于0.040mm"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0018",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e2\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0018\",\"object_id\":null,\"predicate\":\"has_limit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"轮毂内轴承与转向节轴颈的配合间隙应不大于0.055mm；轴颈磨损过大时更换新件。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1208\",\"unknowns\":\"\",\"value\":\"轮毂内轴承与轴颈配合间隙不大于0.055mm；磨损过大换新件\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_limit",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "轮毂内轴承与转向节轴颈的配合间隙应不大于0.055mm；轴颈磨损过大时更换新件。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1208",
+      "unknowns": "",
+      "value": "轮毂内轴承与轴颈配合间隙不大于0.055mm；磨损过大换新件"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0019",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e2\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0019\",\"object_id\":null,\"predicate\":\"has_limit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"转向节轴锁止螺纹的损伤应不多于两牙，锁止螺母应无明显松旷，否则应修复或更换转向节。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1207\",\"unknowns\":\"\",\"value\":\"锁止螺纹损伤不多于两牙，锁止螺母无明显松旷\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_limit",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "转向节轴锁止螺纹的损伤应不多于两牙，锁止螺母应无明显松旷，否则应修复或更换转向节。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1207",
+      "unknowns": "",
+      "value": "锁止螺纹损伤不多于两牙，锁止螺母无明显松旷"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0020",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"内\",\"外\",\"径\",\"量\",\"具\",\"测\",\"量\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e2\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0020\",\"object_id\":null,\"predicate\":\"has_limit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"用内外径量具检测：转向节主销衬套的内孔磨损量超过 0.07mm，或者衬套与主销之间的配合间隙超过 0.2mm 时，就应更换衬套。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1217\",\"unknowns\":\"\",\"value\":\"衬套内孔磨损超0.07mm或与主销配合间隙超0.2mm即换衬套\"}",
+      "conditions": [
+        "内",
+        "外",
+        "径",
+        "量",
+        "具",
+        "测",
+        "量",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_limit",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "用内外径量具检测：转向节主销衬套的内孔磨损量超过 0.07mm，或者衬套与主销之间的配合间隙超过 0.2mm 时，就应更换衬套。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1217",
+      "unknowns": "",
+      "value": "衬套内孔磨损超0.07mm或与主销配合间隙超0.2mm即换衬套"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0021",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e2\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0021\",\"object_id\":null,\"predicate\":\"has_limit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"主销直径磨损量超过0.01mm时，应更换主销。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1205\",\"unknowns\":\"\",\"value\":\"主销直径磨损超过0.01mm应更换主销\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_limit",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "主销直径磨损量超过0.01mm时，应更换主销。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1205",
+      "unknowns": "",
+      "value": "主销直径磨损超过0.01mm应更换主销"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0022",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e2\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0022\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"更换衬套时，旧衬套用冲子冲出，压入新衬套的过程中必须对正油孔。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1217\",\"unknowns\":\"\",\"value\":\"旧衬套用冲子冲出；压入新衬套必须对正油孔\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "更换衬套时，旧衬套用冲子冲出，压入新衬套的过程中必须对正油孔。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1217",
+      "unknowns": "",
+      "value": "旧衬套用冲子冲出；压入新衬套必须对正油孔"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0023",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"两\",\"端\",\"面\",\"磨\",\"损\",\"起\",\"槽\",\"后\",\"修\",\"理\",\"平\",\"整\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e2\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0023\",\"object_id\":null,\"predicate\":\"has_limit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"转向节主销孔两端面磨损起槽时应修理平整：上端面平面度误差不得超过 0.15mm，下端面平面度误差不得超过 0.10mm。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1204\",\"unknowns\":\"\",\"value\":\"上端面平面度不大于0.15mm，下端面不大于0.10mm\"}",
+      "conditions": [
+        "两",
+        "端",
+        "面",
+        "磨",
+        "损",
+        "起",
+        "槽",
+        "后",
+        "修",
+        "理",
+        "平",
+        "整",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_limit",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "转向节主销孔两端面磨损起槽时应修理平整：上端面平面度误差不得超过 0.15mm，下端面平面度误差不得超过 0.10mm。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1204",
+      "unknowns": "",
+      "value": "上端面平面度不大于0.15mm，下端面不大于0.10mm"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0024",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e3\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0024\",\"object_id\":null,\"predicate\":\"has_clearance\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"轮毂轴承孔与轴承的配合过盈量不得小于0.009mm。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1210\",\"unknowns\":\"\",\"value\":\"轴承孔与轴承的配合过盈不得小于0.009mm\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_clearance",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "轮毂轴承孔与轴承的配合过盈量不得小于0.009mm。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1210",
+      "unknowns": "",
+      "value": "轴承孔与轴承的配合过盈不得小于0.009mm"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0025",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"禁止铜焊修理\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e3\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0025\",\"object_id\":null,\"predicate\":\"repaired_by\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"轮毂轴承孔磨损后可刷镀或喷焊修理；禁止铜焊修理，因为铜焊层硬度过低，修复后寿命过短、可靠性很低，还会加大修理费用。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1210\",\"unknowns\":\"\",\"value\":\"孔磨损后刷镀或喷焊修理；禁止铜焊\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "禁止铜焊修理",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e3"
+      ],
+      "measurement": null,
+      "predicate": "repaired_by",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "轮毂轴承孔磨损后可刷镀或喷焊修理；禁止铜焊修理，因为铜焊层硬度过低，修复后寿命过短、可靠性很低，还会加大修理费用。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1210",
+      "unknowns": "",
+      "value": "孔磨损后刷镀或喷焊修理；禁止铜焊"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0026",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e3\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0026\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"轮毂变形会带来三类不良后果：车轮不平衡、制动鼓跳动误差加大、汽车操纵性能和制动效能受影响。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1209\",\"unknowns\":\"\",\"value\":\"轮毂变形引起车轮不平衡、加大制动鼓跳动误差、影响操纵性能和制动效能\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "轮毂变形会带来三类不良后果：车轮不平衡、制动鼓跳动误差加大、汽车操纵性能和制动效能受影响。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1209",
+      "unknowns": "",
+      "value": "轮毂变形引起车轮不平衡、加大制动鼓跳动误差、影响操纵性能和制动效能"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0027",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"轮\",\"毂\",\"变\",\"形\",\"后\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e3\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0027\",\"object_id\":null,\"predicate\":\"repaired_by\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"轮毂变形后，以两轮毂轴承外座圈的锥面为基准车削接合凸缘，凸缘的圆跳动公差为0.15mm。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1209\",\"unknowns\":\"\",\"value\":\"以两轴承外座圈锥面为基准车削接合凸缘，圆跳动公差0.15mm\"}",
+      "conditions": [
+        "轮",
+        "毂",
+        "变",
+        "形",
+        "后",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e3"
+      ],
+      "measurement": null,
+      "predicate": "repaired_by",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "轮毂变形后，以两轮毂轴承外座圈的锥面为基准车削接合凸缘，凸缘的圆跳动公差为0.15mm。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1209",
+      "unknowns": "",
+      "value": "以两轴承外座圈锥面为基准车削接合凸缘，圆跳动公差0.15mm"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0028",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"整\",\"体\",\"式\",\"车\",\"桥\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e4\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0028\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"整体式车桥的前轮定位中，主销内倾角由前桥结构保证，属于不可调整项。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1216\",\"unknowns\":\"\",\"value\":\"整体式车桥主销内倾角由前桥结构保证，不可调\"}",
+      "conditions": [
+        "整",
+        "体",
+        "式",
+        "车",
+        "桥",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "整体式车桥的前轮定位中，主销内倾角由前桥结构保证，属于不可调整项。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1216",
+      "unknowns": "",
+      "value": "整体式车桥主销内倾角由前桥结构保证，不可调"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0029",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"整\",\"体\",\"式\",\"车\",\"桥\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e4\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0029\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"整体式车桥的前轮定位中，前轮外倾角由前桥结构保证，属于不可调整项。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1214\",\"unknowns\":\"\",\"value\":\"整体式车桥前轮外倾角由前桥结构保证，不可调\"}",
+      "conditions": [
+        "整",
+        "体",
+        "式",
+        "车",
+        "桥",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "整体式车桥的前轮定位中，前轮外倾角由前桥结构保证，属于不可调整项。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1214",
+      "unknowns": "",
+      "value": "整体式车桥前轮外倾角由前桥结构保证，不可调"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0030",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"整\",\"体\",\"式\",\"车\",\"桥\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e4\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0030\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"整体式车桥的主销后倾由前钢板弹簧在空载状态下的弧度、或由钢板弹簧与前轴之间的楔形垫铁保证，基本不能调整。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1215\",\"unknowns\":\"MD OCR 将“弧度”误作“孤度”，按页面图像与上下文确认为弧度\",\"value\":\"主销后倾由钢板弹簧空载弧度或楔形垫铁保证，基本不可调\"}",
+      "conditions": [
+        "整",
+        "体",
+        "式",
+        "车",
+        "桥",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "整体式车桥的主销后倾由前钢板弹簧在空载状态下的弧度、或由钢板弹簧与前轴之间的楔形垫铁保证，基本不能调整。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1215",
+      "unknowns": "MD OCR 将“弧度”误作“孤度”，按页面图像与上下文确认为弧度",
+      "value": "主销后倾由钢板弹簧空载弧度或楔形垫铁保证，基本不可调"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0031",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"整\",\"体\",\"式\",\"车\",\"桥\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e4\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0031\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"整体式车桥的前轮定位各参数中，只有前束值是可以调整的。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1213\",\"unknowns\":\"\",\"value\":\"整体式车桥只有前束值可调\"}",
+      "conditions": [
+        "整",
+        "体",
+        "式",
+        "车",
+        "桥",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "整体式车桥的前轮定位各参数中，只有前束值是可以调整的。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1213",
+      "unknowns": "",
+      "value": "整体式车桥只有前束值可调"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0032",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e4\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0032\",\"object_id\":null,\"predicate\":\"has_method\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"调整前束前先做预备检查：检查调整好前轮轴承预紧度（间隙）和转向系统各杆件的相互配合间隙，两侧前轮轮胎气压保持一致，车辆左右同名点离地高度相同，并紧固相关部位确保连接可靠。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1213\",\"unknowns\":\"\",\"value\":\"调整前检查：轴承预紧度、各杆件间隙、两侧胎压一致、左右同名点离地高度相同并紧固\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_method",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "调整前束前先做预备检查：检查调整好前轮轴承预紧度（间隙）和转向系统各杆件的相互配合间隙，两侧前轮轮胎气压保持一致，车辆左右同名点离地高度相同，并紧固相关部位确保连接可靠。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1213",
+      "unknowns": "",
+      "value": "调整前检查：轴承预紧度、各杆件间隙、两侧胎压一致、左右同名点离地高度相同并紧固"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0033",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"水\",\"平\",\"地\",\"面\",\"、\",\"两\",\"前\",\"轮\",\"居\",\"中\",\"、\",\"支\",\"起\",\"前\",\"桥\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e4\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0033\",\"object_id\":null,\"predicate\":\"has_method\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"前束测量：汽车置于水平地面、两前轮居中后支起前桥，用前束尺（图20-26）或钢卷尺测量两前轮轮胎中线上与前轴中心线等高点在轮轴前方与后方的距离B与A，A减B即前束值；也可在两轮胎冠各任取一点，分别转到轴前、轴后与中心线等高位置测出两点间长度B与A，A减B为前束值，结果应符合原厂规定。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1213\",\"unknowns\":\"\",\"value\":\"前束尺或钢卷尺测轮轴前方距离B与后方距离A，A减B即前束值，应符合原厂规定\"}",
+      "conditions": [
+        "水",
+        "平",
+        "地",
+        "面",
+        "、",
+        "两",
+        "前",
+        "轮",
+        "居",
+        "中",
+        "、",
+        "支",
+        "起",
+        "前",
+        "桥",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e4"
+      ],
+      "measurement": null,
+      "predicate": "has_method",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "前束测量：汽车置于水平地面、两前轮居中后支起前桥，用前束尺（图20-26）或钢卷尺测量两前轮轮胎中线上与前轴中心线等高点在轮轴前方与后方的距离B与A，A减B即前束值；也可在两轮胎冠各任取一点，分别转到轴前、轴后与中心线等高位置测出两点间长度B与A，A减B为前束值，结果应符合原厂规定。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1213",
+      "unknowns": "",
+      "value": "前束尺或钢卷尺测轮轴前方距离B与后方距离A，A减B即前束值，应符合原厂规定"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0034",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e4\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0034\",\"object_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1212\",\"predicate\":\"adjusted_by\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"前束值不合规定时，松开横拉杆接头的紧固螺母，旋转横拉杆调到前束值正确为止，随后把有关螺栓紧固。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1213\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e4"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1212",
+      "predicate": "adjusted_by",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "前束值不合规定时，松开横拉杆接头的紧固螺母，旋转横拉杆调到前束值正确为止，随后把有关螺栓紧固。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1213",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0035",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"断\",\"开\",\"式\",\"转\",\"向\",\"桥\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e5\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0035\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"断开式转向桥的转向轴线内倾、后倾一般由结构保证而不能调整，但前轮外倾角是可以调整的。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1214\",\"unknowns\":\"\",\"value\":\"断开式转向桥转向轴线内倾、后倾由结构保证不能调，前轮外倾角可调\"}",
+      "conditions": [
+        "断",
+        "开",
+        "式",
+        "转",
+        "向",
+        "桥",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e5"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "断开式转向桥的转向轴线内倾、后倾一般由结构保证而不能调整，但前轮外倾角是可以调整的。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1214",
+      "unknowns": "",
+      "value": "断开式转向桥转向轴线内倾、后倾由结构保证不能调，前轮外倾角可调"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0036",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0036\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图20-25以前轴的校正为题，用四幅受力示意给出四种变形情形：(a)垂直方向弯曲、(b)水平方向弯曲、(c)两钢板弹簧座之间扭曲、(d)两钢板弹簧座之外扭曲。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1206\",\"unknowns\":\"\",\"value\":\"图20-25示出前轴校正的四种变形受力情形：(a)垂直方向弯曲、(b)水平方向弯曲、(c)两钢板弹簧座之间扭曲、(d)两钢板弹簧座之外扭曲\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e1"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图20-25以前轴的校正为题，用四幅受力示意给出四种变形情形：(a)垂直方向弯曲、(b)水平方向弯曲、(c)两钢板弹簧座之间扭曲、(d)两钢板弹簧座之外扭曲。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1206",
+      "unknowns": "",
+      "value": "图20-25示出前轴校正的四种变形受力情形：(a)垂直方向弯曲、(b)水平方向弯曲、(c)两钢板弹簧座之间扭曲、(d)两钢板弹簧座之外扭曲"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0037",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"断\",\"开\",\"式\",\"转\",\"向\",\"桥\",\"适用对象: 桑塔纳轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p171:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0037\",\"object_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1229\",\"predicate\":\"adjusted_by\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"桑塔纳轿车前轮外倾角用专用前轮外倾调整杆调整：先松开下悬架臂与前轮连接螺栓的固定螺母，把调整杆插入调整孔，右侧调整杆自前方插入、左侧自后方插入，再横向移动球头销使前轮下方作轴向移动，直至外倾角达到规定值(−30′±20′)。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1214\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "断",
+        "开",
+        "式",
+        "转",
+        "向",
+        "桥",
+        "适用对象: 桑塔纳轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p171:e1"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1229",
+      "predicate": "adjusted_by",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "桑塔纳轿车前轮外倾角用专用前轮外倾调整杆调整：先松开下悬架臂与前轮连接螺栓的固定螺母，把调整杆插入调整孔，右侧调整杆自前方插入、左侧自后方插入，再横向移动球头销使前轮下方作轴向移动，直至外倾角达到规定值(−30′±20′)。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1214",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0038",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"外\",\"倾\",\"角\",\"调\",\"整\",\"结\",\"束\",\"后\",\"适用对象: 桑塔纳轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p171:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0038\",\"object_id\":null,\"predicate\":\"has_limit\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"桑塔纳轿车调整后，两侧前轮外倾角的差值不得大于15′；调整结束后应恢复原样并紧固螺母，再按前述方法检查调整前束。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1214\",\"unknowns\":\"MD OCR 把单位误作“15°”，页面图像确认为角分符号15′\",\"value\":\"两侧前轮外倾角差值不得大于15′\"}",
+      "conditions": [
+        "外",
+        "倾",
+        "角",
+        "调",
+        "整",
+        "结",
+        "束",
+        "后",
+        "适用对象: 桑塔纳轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p171:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_limit",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "桑塔纳轿车调整后，两侧前轮外倾角的差值不得大于15′；调整结束后应恢复原样并紧固螺母，再按前述方法检查调整前束。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1214",
+      "unknowns": "MD OCR 把单位误作“15°”，页面图像确认为角分符号15′",
+      "value": "两侧前轮外倾角差值不得大于15′"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0039",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p171:e2\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0039\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图20-26为前束尺测量前束的实例图，题注说明使用的是指针式前束尺。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1211\",\"unknowns\":\"\",\"value\":\"图20-26示出用指针式前束尺测量前束的情形\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p171:e2"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图20-26为前束尺测量前束的实例图，题注说明使用的是指针式前束尺。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1211",
+      "unknowns": "",
+      "value": "图20-26示出用指针式前束尺测量前束的情形"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0040",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: 桑塔纳轿车\"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p171:e2\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0040\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图20-27给出桑塔纳外倾调整杆插入调整孔后的安装位置示意。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1229\",\"unknowns\":\"\",\"value\":\"图20-27示出外倾调整杆安装的位置\"}",
+      "conditions": [
+        "适用对象: 桑塔纳轿车"
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p171:e2"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图20-27给出桑塔纳外倾调整杆插入调整孔后的安装位置示意。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1229",
+      "unknowns": "",
+      "value": "图20-27示出外倾调整杆安装的位置"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0041",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"图\",\"2\",\"0\",\"-\",\"3\",\"所\",\"示\",\"转\",\"向\",\"桥\",\"结\",\"构\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p171:e3\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0041\",\"object_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1230\",\"predicate\":\"adjusted_by\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"对前述图20-3所示的转向桥，主销后倾角靠改变上摆臂在摆臂轴上的位置来调整，而上摆臂的移动通过转动上摆臂轴实现。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1215\",\"unknowns\":\"\",\"value\":null}",
+      "conditions": [
+        "图",
+        "2",
+        "0",
+        "-",
+        "3",
+        "所",
+        "示",
+        "转",
+        "向",
+        "桥",
+        "结",
+        "构",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p171:e3"
+      ],
+      "measurement": null,
+      "object": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1230",
+      "predicate": "adjusted_by",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "对前述图20-3所示的转向桥，主销后倾角靠改变上摆臂在摆臂轴上的位置来调整，而上摆臂的移动通过转动上摆臂轴实现。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1215",
+      "unknowns": ""
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0042",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"图\",\"2\",\"0\",\"-\",\"3\",\"所\",\"示\",\"转\",\"向\",\"桥\",\"结\",\"构\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p171:e3\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0042\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"图20-3所示转向桥的前轮外倾角，由加装在上摆臂轴与固定支架之间的调整垫片（图中编号12）来调整。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1214\",\"unknowns\":\"\",\"value\":\"图20-3转向桥的外倾角由上摆臂轴与固定支架间的调整垫片（编号12）调整\"}",
+      "conditions": [
+        "图",
+        "2",
+        "0",
+        "-",
+        "3",
+        "所",
+        "示",
+        "转",
+        "向",
+        "桥",
+        "结",
+        "构",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p171:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "图20-3所示转向桥的前轮外倾角，由加装在上摆臂轴与固定支架之间的调整垫片（图中编号12）来调整。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1214",
+      "unknowns": "",
+      "value": "图20-3转向桥的外倾角由上摆臂轴与固定支架间的调整垫片（编号12）调整"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0043",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"图\",\"2\",\"0\",\"-\",\"3\",\"所\",\"示\",\"转\",\"向\",\"桥\",\"结\",\"构\",\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p171:e3\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0043\",\"object_id\":null,\"predicate\":\"has_value\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"在该转向桥上，主销内倾角和前轮外倾角的关系已由转向节的结构确定，所以调整前轮外倾角之后，主销内倾角随之自然正确。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1216\",\"unknowns\":\"\",\"value\":\"内倾角与外倾角关系由转向节结构确定，调好外倾后内倾自然正确\"}",
+      "conditions": [
+        "图",
+        "2",
+        "0",
+        "-",
+        "3",
+        "所",
+        "示",
+        "转",
+        "向",
+        "桥",
+        "结",
+        "构",
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p171:e3"
+      ],
+      "measurement": null,
+      "predicate": "has_value",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "在该转向桥上，主销内倾角和前轮外倾角的关系已由转向节的结构确定，所以调整前轮外倾角之后，主销内倾角随之自然正确。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1216",
+      "unknowns": "",
+      "value": "内倾角与外倾角关系由转向节结构确定，调好外倾后内倾自然正确"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0044",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0044\",\"object_id\":null,\"predicate\":\"is_defined_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"悬架被定义为车架（或承载式车身）与车桥（或车轮）之间的全部传力连接装置的总称。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1222\",\"unknowns\":\"\",\"value\":\"车架（或承载式车身）与车桥（或车轮）之间所有传力连接装置的总称\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e1"
+      ],
+      "measurement": null,
+      "predicate": "is_defined_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "悬架被定义为车架（或承载式车身）与车桥（或车轮）之间的全部传力连接装置的总称。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1222",
+      "unknowns": "",
+      "value": "车架（或承载式车身）与车桥（或车轮）之间所有传力连接装置的总称"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0045",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0045\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"悬架功用之一是传力：把路面作用于车轮的垂直反力、纵向反力和侧向反力以及这些反力造成的力矩传递到车架（或承载式车身），保证汽车正常行驶。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1222\",\"unknowns\":\"\",\"value\":\"传力：把车轮上的垂直、纵向、侧向反力及力矩传给车架或承载式车身\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "悬架功用之一是传力：把路面作用于车轮的垂直反力、纵向反力和侧向反力以及这些反力造成的力矩传递到车架（或承载式车身），保证汽车正常行驶。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1222",
+      "unknowns": "",
+      "value": "传力：把车轮上的垂直、纵向、侧向反力及力矩传给车架或承载式车身"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0046",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0046\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"悬架功用之二是缓冲减振，由弹性元件和减振器共同实现。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1222\",\"unknowns\":\"\",\"value\":\"缓冲减振：利用弹性元件和减振器实现\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "悬架功用之二是缓冲减振，由弹性元件和减振器共同实现。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1222",
+      "unknowns": "",
+      "value": "缓冲减振：利用弹性元件和减振器实现"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0047",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0047\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"悬架功用之三是导向：利用悬架的某些传力构件，使车轮按一定轨迹相对于车架或车身跳动。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1222\",\"unknowns\":\"\",\"value\":\"导向：传力构件使车轮按一定轨迹相对车架或车身跳动\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "悬架功用之三是导向：利用悬架的某些传力构件，使车轮按一定轨迹相对于车架或车身跳动。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1222",
+      "unknowns": "",
+      "value": "导向：传力构件使车轮按一定轨迹相对车架或车身跳动"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0048",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e1\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0048\",\"object_id\":null,\"predicate\":\"has_function\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"悬架的第四项功用是稳定防侧倾：借助悬架中的辅助弹性元件——横向稳定器，避免车身在转向等行驶工况下出现过大侧倾。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1222\",\"unknowns\":\"\",\"value\":\"防侧倾：辅助弹性元件横向稳定器防止转向等工况车身过大侧向倾斜\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e1"
+      ],
+      "measurement": null,
+      "predicate": "has_function",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "悬架的第四项功用是稳定防侧倾：借助悬架中的辅助弹性元件——横向稳定器，避免车身在转向等行驶工况下出现过大侧倾。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1222",
+      "unknowns": "",
+      "value": "防侧倾：辅助弹性元件横向稳定器防止转向等工况车身过大侧向倾斜"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0049",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e2\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0049\",\"object_id\":null,\"predicate\":\"has_part\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_BODY_DIRECT\",\"statement\":\"现代汽车悬架结构形式虽多，但一般都由弹性元件、减振器、导向装置和横向稳定器四部分组成。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1222\",\"unknowns\":\"\",\"value\":\"弹性元件、减振器、导向装置、横向稳定器\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e2"
+      ],
+      "measurement": null,
+      "predicate": "has_part",
+      "safetyScope": null,
+      "sourceKind": "BOOK_BODY_DIRECT",
+      "statement": "现代汽车悬架结构形式虽多，但一般都由弹性元件、减振器、导向装置和横向稳定器四部分组成。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1222",
+      "unknowns": "",
+      "value": "弹性元件、减振器、导向装置、横向稳定器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0050",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e3\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0050\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图21-1悬架结构图中，标号1所指部件为弹性元件。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1223\",\"unknowns\":\"\",\"value\":\"图21-1中编号1对应弹性元件\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e3"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图21-1悬架结构图中，标号1所指部件为弹性元件。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1223",
+      "unknowns": "",
+      "value": "图21-1中编号1对应弹性元件"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0051",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e3\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0051\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图21-1悬架结构图中，标号2所指部件为纵向推力杆。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1227\",\"unknowns\":\"\",\"value\":\"图21-1中编号2对应纵向推力杆\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e3"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图21-1悬架结构图中，标号2所指部件为纵向推力杆。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1227",
+      "unknowns": "",
+      "value": "图21-1中编号2对应纵向推力杆"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0052",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e3\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0052\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图21-1悬架结构图中，标号3所指部件为减振器。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1224\",\"unknowns\":\"\",\"value\":\"图21-1中编号3对应减振器\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e3"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图21-1悬架结构图中，标号3所指部件为减振器。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1224",
+      "unknowns": "",
+      "value": "图21-1中编号3对应减振器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0053",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e3\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0053\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图21-1悬架结构图中，标号4所指部件为横向稳定器。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1226\",\"unknowns\":\"\",\"value\":\"图21-1中编号4对应横向稳定器\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e3"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图21-1悬架结构图中，标号4所指部件为横向稳定器。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1226",
+      "unknowns": "",
+      "value": "图21-1中编号4对应横向稳定器"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0054",
+      "@type": "auto:Claim",
+      "applicability": null,
+      "assumptions": [],
+      "canonicalJson": "{\"applicability\":null,\"conditions\":[\"适用对象: \"],\"counterexamples\":\"\",\"evidence_ids\":[\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e3\"],\"id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0054\",\"object_id\":null,\"predicate\":\"labelled_as\",\"qualification_status\":\"EXTRACTED_UNCHECKED\",\"source_kind\":\"BOOK_FIGURE_DIRECT\",\"statement\":\"图21-1悬架结构图中，标号5所指部件为横向推力杆。\",\"subject_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1228\",\"unknowns\":\"\",\"value\":\"图21-1中编号5对应横向推力杆\"}",
+      "conditions": [
+        "适用对象: "
+      ],
+      "counterexamples": "",
+      "evidenceRef": [
+        "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e3"
+      ],
+      "measurement": null,
+      "predicate": "labelled_as",
+      "safetyScope": null,
+      "sourceKind": "BOOK_FIGURE_DIRECT",
+      "statement": "图21-1悬架结构图中，标号5所指部件为横向推力杆。",
+      "status": "EXTRACTED_UNCHECKED",
+      "subject": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1228",
+      "unknowns": "",
+      "value": "图21-1中编号5对应横向推力杆"
+    },
+    {
       "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p100:e1",
       "@type": "auto:Evidence",
       "assetId": null,
@@ -46949,6 +48723,276 @@
       "sourceKind": "BOOK_FIGURE_DIRECT"
     },
     {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e1",
+      "@type": "auto:Evidence",
+      "assetId": "p20c-169-0",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"p20c-169-0\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e1\",\"locator\":\"MD page:169 + page image p0169_150dpi\",\"observation_summary\":\"支持前轴变形检验手段选择的知识：检验仪精度高面向大企业，中小企业用简易器具\",\"pdf_page_index\":169,\"printed_page_label\":\"160\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20c\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:169 + page image p0169_150dpi",
+      "observationSummary": "支持前轴变形检验手段选择的知识：检验仪精度高面向大企业，中小企业用简易器具",
+      "pdfPageIndex": 169,
+      "printedPageLabel": "160",
+      "sectionId": "p20c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e2",
+      "@type": "auto:Evidence",
+      "assetId": "p20c-169-0",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"p20c-169-0\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e2\",\"locator\":\"MD page:169 + page image p0169_150dpi\",\"observation_summary\":\"支持两钢板弹簧座之间变形检验两法及0.8mm平面度限值、先校正后复检的处置\",\"pdf_page_index\":169,\"printed_page_label\":\"160\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20c\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:169 + page image p0169_150dpi",
+      "observationSummary": "支持两钢板弹簧座之间变形检验两法及0.8mm平面度限值、先校正后复检的处置",
+      "pdfPageIndex": 169,
+      "printedPageLabel": "160",
+      "sectionId": "p20c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e3",
+      "@type": "auto:Evidence",
+      "assetId": "p20c-169-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"p20c-169-1\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e3\",\"locator\":\"MD page:169 图20-23 + page image p0169_150dpi\",\"observation_summary\":\"支持图20-23图题及(a)直尺厚薄规、(b)水平仪两子图标注\",\"pdf_page_index\":169,\"printed_page_label\":\"160\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20c\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:169 图20-23 + page image p0169_150dpi",
+      "observationSummary": "支持图20-23图题及(a)直尺厚薄规、(b)水平仪两子图标注",
+      "pdfPageIndex": 169,
+      "printedPageLabel": "160",
+      "sectionId": "p20c",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e4",
+      "@type": "auto:Evidence",
+      "assetId": "p20c-169-2",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"p20c-169-2\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e4\",\"locator\":\"MD page:169 图20-24 + page image p0169_150dpi\",\"observation_summary\":\"支持图20-24图题及(a)试棒角尺、(b)拉线两子图标注与α角符号\",\"pdf_page_index\":169,\"printed_page_label\":\"160\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20c\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:169 图20-24 + page image p0169_150dpi",
+      "observationSummary": "支持图20-24图题及(a)试棒角尺、(b)拉线两子图标注与α角符号",
+      "pdfPageIndex": 169,
+      "printedPageLabel": "160",
+      "sectionId": "p20c",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e5",
+      "@type": "auto:Evidence",
+      "assetId": "p20c-169-0",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"p20c-169-0\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e5\",\"locator\":\"MD page:169 + page image p0169_150dpi\",\"observation_summary\":\"支持钢板弹簧座与主销孔之间变形的试棒角尺法与拉线法及4mm偏离限度\",\"pdf_page_index\":169,\"printed_page_label\":\"160\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20c\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:169 + page image p0169_150dpi",
+      "observationSummary": "支持钢板弹簧座与主销孔之间变形的试棒角尺法与拉线法及4mm偏离限度",
+      "pdfPageIndex": 169,
+      "printedPageLabel": "160",
+      "sectionId": "p20c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e6",
+      "@type": "auto:Evidence",
+      "assetId": "p20c-169-0",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"p20c-169-0\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e6\",\"locator\":\"MD page:169 + page image p0169_150dpi\",\"observation_summary\":\"支持液压校正器校正前轴及主销孔与主销0.01～0.08mm许用间隙、修理尺寸法与镶套修复\",\"pdf_page_index\":169,\"printed_page_label\":\"160\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20c\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:169 + page image p0169_150dpi",
+      "observationSummary": "支持液压校正器校正前轴及主销孔与主销0.01～0.08mm许用间隙、修理尺寸法与镶套修复",
+      "pdfPageIndex": 169,
+      "printedPageLabel": "160",
+      "sectionId": "p20c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e7",
+      "@type": "auto:Evidence",
+      "assetId": "p20c-169-0",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"p20c-169-0\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p169:e7\",\"locator\":\"MD page:169 + page image p0169_150dpi\",\"observation_summary\":\"支持转向节检修重点为隐伤与磨损、探伤方法及裂纹禁焊修只换件\",\"pdf_page_index\":169,\"printed_page_label\":\"160\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20c\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:169 + page image p0169_150dpi",
+      "observationSummary": "支持转向节检修重点为隐伤与磨损、探伤方法及裂纹禁焊修只换件",
+      "pdfPageIndex": 169,
+      "printedPageLabel": "160",
+      "sectionId": "p20c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e1",
+      "@type": "auto:Evidence",
+      "assetId": "p20c-170-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"p20c-170-1\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e1\",\"locator\":\"MD page:170 图20-25 + page image p0170_150dpi\",\"observation_summary\":\"支持图20-25图题与四种变形受力情形子图标注\",\"pdf_page_index\":170,\"printed_page_label\":\"161\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20c\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:170 图20-25 + page image p0170_150dpi",
+      "observationSummary": "支持图20-25图题与四种变形受力情形子图标注",
+      "pdfPageIndex": 170,
+      "printedPageLabel": "161",
+      "sectionId": "p20c",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e2",
+      "@type": "auto:Evidence",
+      "assetId": "p20c-170-0",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"p20c-170-0\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e2\",\"locator\":\"MD page:170 + page image p0170_150dpi\",\"observation_summary\":\"支持转向节轴颈0.040/0.055mm间隙、螺纹两牙、衬套0.07mm与0.2mm、主销0.01mm、端面0.15/0.10mm各限值\",\"pdf_page_index\":170,\"printed_page_label\":\"161\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20c\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:170 + page image p0170_150dpi",
+      "observationSummary": "支持转向节轴颈0.040/0.055mm间隙、螺纹两牙、衬套0.07mm与0.2mm、主销0.01mm、端面0.15/0.10mm各限值",
+      "pdfPageIndex": 170,
+      "printedPageLabel": "161",
+      "sectionId": "p20c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e3",
+      "@type": "auto:Evidence",
+      "assetId": "p20c-170-0",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"p20c-170-0\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e3\",\"locator\":\"MD page:170 + page image p0170_150dpi\",\"observation_summary\":\"支持轮毂轴承孔0.009mm过盈下限、刷镀喷焊禁铜焊、变形车削凸缘0.15mm圆跳动\",\"pdf_page_index\":170,\"printed_page_label\":\"161\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20c\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:170 + page image p0170_150dpi",
+      "observationSummary": "支持轮毂轴承孔0.009mm过盈下限、刷镀喷焊禁铜焊、变形车削凸缘0.15mm圆跳动",
+      "pdfPageIndex": 170,
+      "printedPageLabel": "161",
+      "sectionId": "p20c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e4",
+      "@type": "auto:Evidence",
+      "assetId": "p20c-170-0",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"p20c-170-0\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e4\",\"locator\":\"MD page:170 + page image p0170_150dpi\",\"observation_summary\":\"支持整体式车桥定位参数可调性结论与前束测量调整步骤（A减B、横拉杆）\",\"pdf_page_index\":170,\"printed_page_label\":\"161\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20c\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:170 + page image p0170_150dpi",
+      "observationSummary": "支持整体式车桥定位参数可调性结论与前束测量调整步骤（A减B、横拉杆）",
+      "pdfPageIndex": 170,
+      "printedPageLabel": "161",
+      "sectionId": "p20c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e5",
+      "@type": "auto:Evidence",
+      "assetId": "p20c-170-0",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"p20c-170-0\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p170:e5\",\"locator\":\"MD page:170 + page image p0170_150dpi\",\"observation_summary\":\"支持断开式转向桥仅外倾角可调的结论及桑塔纳调整例起句\",\"pdf_page_index\":170,\"printed_page_label\":\"161\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20c\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:170 + page image p0170_150dpi",
+      "observationSummary": "支持断开式转向桥仅外倾角可调的结论及桑塔纳调整例起句",
+      "pdfPageIndex": 170,
+      "printedPageLabel": "161",
+      "sectionId": "p20c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p171:e1",
+      "@type": "auto:Evidence",
+      "assetId": "p20c-171-0",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"p20c-171-0\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p171:e1\",\"locator\":\"MD page:171 + page image p0171_150dpi\",\"observation_summary\":\"支持桑塔纳外倾调整杆插入方向、球头销移动方式及外倾角规定值(−30′±20′)与两侧差15′限值\",\"pdf_page_index\":171,\"printed_page_label\":\"162\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20c\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:171 + page image p0171_150dpi",
+      "observationSummary": "支持桑塔纳外倾调整杆插入方向、球头销移动方式及外倾角规定值(−30′±20′)与两侧差15′限值",
+      "pdfPageIndex": 171,
+      "printedPageLabel": "162",
+      "sectionId": "p20c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p171:e2",
+      "@type": "auto:Evidence",
+      "assetId": "p20c-171-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"p20c-171-1\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p171:e2\",\"locator\":\"MD page:171 图20-26、图20-27 + page image p0171_150dpi\",\"observation_summary\":\"支持图20-26指针式前束尺测量与图20-27外倾调整杆安装位置两图题\",\"pdf_page_index\":171,\"printed_page_label\":\"162\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20c\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:171 图20-26、图20-27 + page image p0171_150dpi",
+      "observationSummary": "支持图20-26指针式前束尺测量与图20-27外倾调整杆安装位置两图题",
+      "pdfPageIndex": 171,
+      "printedPageLabel": "162",
+      "sectionId": "p20c",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p171:e3",
+      "@type": "auto:Evidence",
+      "assetId": "p20c-171-0",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"p20c-171-0\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p171:e3\",\"locator\":\"MD page:171 + page image p0171_150dpi\",\"observation_summary\":\"支持图20-3转向桥后倾角经上摆臂轴转动调外倾角靠垫片12及内倾随外倾自然正确的结论\",\"pdf_page_index\":171,\"printed_page_label\":\"162\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20c\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:171 + page image p0171_150dpi",
+      "observationSummary": "支持图20-3转向桥后倾角经上摆臂轴转动调外倾角靠垫片12及内倾随外倾自然正确的结论",
+      "pdfPageIndex": 171,
+      "printedPageLabel": "162",
+      "sectionId": "p20c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e1",
+      "@type": "auto:Evidence",
+      "assetId": "p20c-172-0",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"p20c-172-0\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e1\",\"locator\":\"MD page:172 + page image p0172_150dpi\",\"observation_summary\":\"支持悬架总称定义与传力、缓冲减振、导向、防侧倾四项功用\",\"pdf_page_index\":172,\"printed_page_label\":\"163\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20c\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:172 + page image p0172_150dpi",
+      "observationSummary": "支持悬架总称定义与传力、缓冲减振、导向、防侧倾四项功用",
+      "pdfPageIndex": 172,
+      "printedPageLabel": "163",
+      "sectionId": "p20c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e2",
+      "@type": "auto:Evidence",
+      "assetId": "p20c-172-0",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"p20c-172-0\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e2\",\"locator\":\"MD page:172 + page image p0172_150dpi\",\"observation_summary\":\"支持悬架由弹性元件、减振器、导向装置、横向稳定器四部分组成\",\"pdf_page_index\":172,\"printed_page_label\":\"163\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20c\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_BODY_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:172 + page image p0172_150dpi",
+      "observationSummary": "支持悬架由弹性元件、减振器、导向装置、横向稳定器四部分组成",
+      "pdfPageIndex": 172,
+      "printedPageLabel": "163",
+      "sectionId": "p20c",
+      "sourceKind": "BOOK_BODY_DIRECT"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e3",
+      "@type": "auto:Evidence",
+      "assetId": "p20c-172-1",
+      "bookRef": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q",
+      "canonicalJson": "{\"asset_id\":\"p20c-172-1\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ev:p172:e3\",\"locator\":\"MD page:172 图21-1 + page image p0172_150dpi\",\"observation_summary\":\"支持图21-1悬架结构图注编号1-5与部件名对应（弹性元件、纵向推力杆、减振器、横向稳定器、横向推力杆）\",\"pdf_page_index\":172,\"printed_page_label\":\"163\",\"reader_model\":\"glm-flash-free\",\"section_id\":\"p20c\",\"source_book_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q\",\"source_kind\":\"BOOK_FIGURE_DIRECT\"}",
+      "externalURL": null,
+      "externalVersion": null,
+      "locator": "MD page:172 图21-1 + page image p0172_150dpi",
+      "observationSummary": "支持图21-1悬架结构图注编号1-5与部件名对应（弹性元件、纵向推力杆、减振器、横向稳定器、横向推力杆）",
+      "pdfPageIndex": 172,
+      "printedPageLabel": "163",
+      "sectionId": "p20c",
+      "sourceKind": "BOOK_FIGURE_DIRECT"
+    },
+    {
       "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0001",
       "@type": "auto:Relation",
       "canonicalJson": "{\"claim_id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p18:0003\",\"from_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k02\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0001\",\"predicate\":\"part_of\",\"to_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k01\"}",
@@ -51737,6 +53781,86 @@
       "predicate": "includes",
       "status": null,
       "to": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1116"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0480",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0001\",\"from_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1201\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0480\",\"predicate\":\"uses_tool\",\"to_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1202\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0001",
+      "from": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1201",
+      "predicate": "uses_tool",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1202"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0481",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0003\",\"from_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1218\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0481\",\"predicate\":\"is_used_for\",\"to_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1201\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0003",
+      "from": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1218",
+      "predicate": "is_used_for",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1201"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0482",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0005\",\"from_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1219\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0482\",\"predicate\":\"is_used_for\",\"to_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1201\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0005",
+      "from": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1219",
+      "predicate": "is_used_for",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1201"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0483",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0007\",\"from_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1220\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0483\",\"predicate\":\"is_used_for\",\"to_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1201\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0007",
+      "from": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1220",
+      "predicate": "is_used_for",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1201"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0484",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0008\",\"from_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1221\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0484\",\"predicate\":\"is_used_for\",\"to_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1201\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0008",
+      "from": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1221",
+      "predicate": "is_used_for",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1201"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0485",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0034\",\"from_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1213\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0485\",\"predicate\":\"adjusted_by\",\"to_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1212\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0034",
+      "from": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1213",
+      "predicate": "adjusted_by",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1212"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0486",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0037\",\"from_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1214\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0486\",\"predicate\":\"adjusted_by\",\"to_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1229\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0037",
+      "from": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1214",
+      "predicate": "adjusted_by",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1229"
+    },
+    {
+      "@id": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0487",
+      "@type": "auto:Relation",
+      "canonicalJson": "{\"claim_id\":\"claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0041\",\"from_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1215\",\"id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:edg:0487\",\"predicate\":\"adjusted_by\",\"to_id\":\"book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1230\"}",
+      "claim": "https://example.org/automotive-books-kg/claim:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:p20c:0041",
+      "from": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1215",
+      "predicate": "adjusted_by",
+      "status": null,
+      "to": "https://example.org/automotive-books-kg/book:1eafXU4DaxmDEwrzNnxsWI09rwBHNX38q:ent:k1230"
     }
   ]
 }

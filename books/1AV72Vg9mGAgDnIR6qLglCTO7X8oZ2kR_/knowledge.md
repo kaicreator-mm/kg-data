@@ -4478,6 +4478,228 @@ This is an original summary, not a reproduction of source text; scope and eviden
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p139:e3.  
 - **has_value**: 本案例数据流中后氧传感器加热器关闭时的信号电压为1.43V。  
   Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p139:e3.  
+- **has_step**: 案例5第3步（接上一章第1-2步）：怀疑氧传感器本身故障并更换，结果发动机刚起动时一切正常，运转约1分钟后加热器关闭，故障码再次出现。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p140:e1.  
+- **has_finding**: 案例5第4步：细看数据流，故障灯点亮的同一时刻后氧加热器电流升到约4.03A、明显偏大；对照电路图，后氧传感器加热器经ECM/PCM内部晶体管搭铁构成回路，初步判定ECM/PCM内部故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p140:e1.  
+- **has_fix**: 案例5第5步（收尾）：更换发动机ECM/PCM并重新做匹配，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p140:e1.  
+- **has_note**: 维修小结：正确运用HDS做发动机数据流分析在维修过程中很重要，必须掌握其基础知识才能顺利排除发动机故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p140:e1.  
+- **has_symptom**: 案例6现象：2008年款广州本田奥德赛2.4L，点火开关转到ON(II)位置后散热器风扇一直高速运转，冷凝器风扇却不转动，开启空调时冷凝器风扇能正常工作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p140:e2.  
+- **root_cause**: 案例6书中罗列的可能原因（未逐一确认为故障点）：一是风扇控制线路短路或散热器风扇继电器粘连，二是PCM损坏，三是散热器冷却液温度传感器损坏等。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p140:e2.  
+- **has_step**: 案例6第1步：对照风扇控制线路图，把ECM/PCM插头E(31P)的第19号端子断开后散热器风扇停转，该端子连接散热风扇高速运转的控制线路，据此断定ECM/PCM之后的风扇控制电路整体正常，疑点集中到ECM/PCM本身与散热器冷却液温度传感器2。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p140:e2.  
+- **has_step**: 案例6第2步：用HDS读发动机数据流，ECT传感器1指示73℃、ECT传感器2指示75℃，两者仅相差2℃，说明冷却液温度传感器正常、ECM/PCM对水温信号的采集也正常，怀疑ECM/PCM自身故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p140:e2.  
+- **has_fix**: 案例6第3步：更换ECM/PCM并完成匹配，再次打开点火开关时散热器风扇不再运转，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p140:e2.  
+- **root_cause**: 案例6故障点：ECM/PCM内部故障，不能发出准确的风扇控制指令，但采集冷却液温度传感器信号的功能正常；更换并匹配后故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p140:e2.  
+- **has_note**: 维修小结提醒：本故障源于ECM/PCM内部损坏，判断时要区分指令输出与信号采集两种功能，维修过程中一定要认真分析。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p140:e2.  
+- **has_symptom**: 案例7现象：2009年款广州本田奥德赛轿车，装K24Z2发动机，怠速转速过高，仪表板上的转速表有小幅度摆动。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p140:e3.  
+- **has_step**: 案例7第1步：该车怠速偏高，实测转速1100r/min，正常值约700r/min；用HDS读发动机故障码，没有任何显示。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p140:e3.  
+- **has_step**: 案例7第2步：关闭点火开关后重新对节气门体做匹配，故障没有变化。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p140:e3.  
+- **has_step**: 案例7第3步：HDS读发动机数据流，ECT传感器1显示70℃，而ECT传感器2显示96℃，两个读数差距过大，判定ECT传感器1故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p140:e3.  
+- **has_fix**: 案例7第4步：更换发动机ECT传感器1后起动，怠速降到680r/min且运转稳定，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p140:e3.  
+- **root_cause**: 案例7故障点：ECT传感器1失效（读数70℃，与ECT传感器2的96℃明显背离），PCM据误判为冷车状态而维持快怠速，怠速因此偏高；更换后排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p140:e3.  
+- **has_note**: 维修小结：冷却液温度传感器出故障后，PCM会按冷车状态处理，发动机停留在快怠速工况，造成怠速过高。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p140:e3.  
+- **has_symptom**: 案例8现象：2009年款广州本田奥德赛2.4L，行驶3万km，在车库停放3个月后起动发动机，散热器出现「开锅」现象（诊断步骤在本页未展开，续下页）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p140:e4.  
+- **has_step**: 案例8第1步：检查散热器、水管、水泵等部位未见泄漏，冷却液液面正常，使用的也是本田专用冷却液。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p141:e1.  
+- **has_step**: 案例8第2步：起动发动机检查，水泵与节温器工作都正常；运行约10min后仪表即显示冷却液温度偏高，到15min时散热器出现「开锅」。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p141:e1.  
+- **has_step**: 案例8第3步：用HDS读取故障码没有任何显示，冷却液温度传感器和散热器风扇经查都在正常工作。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p141:e1.  
+- **has_step**: 案例8第4步：读取发动机数据流，没有发现任何异常情况。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p141:e1.  
+- **has_step**: 案例8第5步：检查排气管，发现管尾排出的气流偏小，据此判断排气管堵塞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p141:e1.  
+- **has_fix**: 案例8第6步：拆下排气管发现内部积炭较多，把积炭彻底清理干净后装复，故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p141:e1.  
+- **root_cause**: 案例8故障点：排气管内积炭过多造成堵塞，进而引发发动机冷却液温度过高；车辆在车库长时间停放（3个月）是诱因，清理积炭后故障即消除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p141:e1.  
+- **has_note**: 维修小结：该车因在车库停放3个月而出现排气管堵塞，引起水温过高，把堵塞物清理干净就能排除故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p141:e1.  
+- **has_symptom**: 案例9现象：2009年款广州本田奥德赛2.4L，发动机怠速不稳，加速时排气管冒黑烟；当转速升到1000r/min时加速又恢复正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p141:e2.  
+- **has_step**: 案例9第1步：先检查发动机燃油系统，未见泄漏，燃油压力也没有偏低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p141:e2.  
+- **has_step**: 案例9第2步：利用HDS检查发动机电子控制系统，没有发现任何故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p141:e2.  
+- **has_step**: 案例9第3步：拆下火花塞测量气缸压力，读数1250kPa，高于气缸标准压力的最小值1180kPa，说明气缸压力正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p141:e2.  
+- **has_step**: 案例9第4步：检查空气供给系统，没有发现泄漏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p141:e2.  
+- **has_step**: 案例9第5步：拆下气缸盖细查，发现第3缸的两个进气门已经变形、转动不灵活并产生漏气；更换两个新气门，再用气门座铰刀修整缸盖上的气门座，装复起动后故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p141:e2.  
+- **root_cause**: 案例9故障点：第3缸两个进气门变形漏气。怠速时进入气缸的空气量少，漏气使发动机运转不平顺；无负荷时气门运动速度低、漏气时间更长，怠速不稳因此更突出。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p141:e2.  
+- **has_note**: 维修小结：发动机怠速运转时缸内空气量少，气门漏气最容易造成运转不稳，这一机理在本案例中得到印证。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p141:e2.  
+- **has_symptom**: 案例10现象：2008年款广州本田奥德赛2.4L，装K24A6发动机，行驶11万km，发动机经过大修后出现内部异响。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p141:e3.  
+- **has_step**: 案例10第1步：起动发动机用听诊仪检查，异响来自发动机缸体下部，怀疑内部安装不当，于是决定把缸体重新装配一遍。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p141:e3.  
+- **has_step**: 案例10第2步：分解检查发现止推垫圈上有磨损痕迹，曲轴轴颈和对应的轴承盖等其他部位都没有可疑之处。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p141:e3.  
+- **has_fix**: 案例10第3步：更换止推垫圈，按规定力矩拧紧轴承盖螺栓，发动机装复起动后异响消除，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p141:e3.  
+- **root_cause**: 案例10故障点：维修人员未按技术标准装好止推垫圈，运转中垫圈磨损并产生异响；更换垫圈并按标准力矩紧固后排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p141:e3.  
+- **has_note**: 维修小结：本例异响的根源是止推垫圈未按规定装好，提醒发动机维修作业一定要严格按技术标准执行。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p141:e3.  
+- **has_section**: 本范围page:142起进入第二节「自动变速器故障诊断实例」，下设「一、自动变速器故障排除方法」（诊断流程见图4-11）与「二、故障实例」两部分；本范围抽取实例1~7。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p142:e1.  
+- **captioned_as**: 书中图4-11的图题为「自动变速器故障诊断流程」，印在「一、自动变速器故障排除方法」正文之下，图体为一张流程框图。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p142:e3.  
+- **has_finding**: 图4-11流程图内容：先做自动变速器基本检查共六项（ATF液位、ATF技术状况、油液泄漏、换档拉索、各控制开关、发动机怠速转速），异常时视情修理或更换；正常则诊断发动机、判别电子系统与机械故障，再做手动换档试验——不正常走HDS读码并检修更换零件的支路，正常走失速、时滞、油压三项试验的支路；修理完成后道路试验确认，必要时更换自动变速器总成。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p142:e3.  
+- **has_symptom**: 实例1现象：2009年款广州本田奥德赛轿车，配5档自动变速器，行驶4.3万km，长途行驶过程中自动变速器出现频繁换档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p142:e2.  
+- **has_step**: 实例1第1步：接车检查自动变速器油，液位低于下限刻度，补加到规定位置后试车；车速升至90km/h时频繁换档现象重现，且冲击比较明显。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p142:e2.  
+- **has_step**: 实例1第2步：先用HDS读取自动变速器故障码，显示为DTC P0713，含义是ATF温度传感器电路断路。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p143:e1.  
+- **has_finding**: 实例1中HDS读取的故障码为P0713，书中给出的释义是ATF温度传感器电路断路故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p143:e1.  
+- **has_step**: 实例1第3步：按故障指示检查ATF温度传感器电路，断开换档电磁阀盖上的换档电磁阀线束插头，点火开关转到ON(II)，用万用表测得插头6号端子与车身搭铁之间电压为5V，说明ATF温度传感器供电正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p143:e1.  
+- **captioned_as**: 书中图4-12的图题为「换档电磁阀线束插头」，实例1第3步测6号端子供电电压时引用。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p143:e2.  
+- **has_finding**: 图4-12图体：换档电磁阀线束插头为8端子式，端子两行排布（上行1/2/3、下行5/6/7/8），6号端子的导线标记为TATF（红/黄），图中电压表一端接6号端子、另一端接地。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p143:e2.  
+- **has_step**: 实例1第4步：如图4-13所示，测换档电磁阀线束插头6号端子与7号端子之间电压，读数5V左右，说明ATF温度传感器与PCM之间的连接线路没有故障，问题只在传感器本身或其线束插头。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p143:e1.  
+- **captioned_as**: 书中图4-13的图题为「测量ATF温度传感器与PCM电路」，实例1第4步测6-7号端子间电压时引用。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p143:e3.  
+- **has_finding**: 图4-13图体：同一8端子插头上，电压表跨接在6号端子（TATF，红/黄线）与7号端子（SG2，绿/黑线）之间。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p143:e3.  
+- **has_step**: 实例1第5步：测量换档电磁阀线束插头6号端子与7号端子之间的ATF温度传感器电阻，结果为无穷大，说明通往传感器的线路或传感器本身已损坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p143:e1.  
+- **has_step**: 实例1第6步：ATF温度传感器与电磁阀线束连成一体（换档电磁阀线束），装在变速器壳体内部；拆下换档电磁阀罩后，看到与ATF温度传感器相连的导线已经断开。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p143:e1.  
+- **has_fix**: 实例1第7步：更换之后测量6号端子与7号端子间电阻为18kΩ，处于标准技术范围内，装复试车，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p143:e1.  
+- **root_cause**: 实例1故障点：与ATF温度传感器相连的导线断开（该传感器与电磁阀线束一体化布置在变速器壳体内）；更换后端子间电阻恢复到18kΩ的正常范围。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p143:e1.  
+- **has_symptom**: 实例2现象：2009年款广州本田奥德赛轿车，行驶4.5万km后在高速路上出现车速达到120km/h后再加速也无法提高的故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p143:e4.  
+- **has_step**: 实例2第1步：检查发现自动变速器油过脏，更换后试车，故障没有变化。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p143:e4.  
+- **has_step**: 实例2第2步：做失速试验，D位和R位的失速转速都是1850r/min，对照标准值2100r/min偏低。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p143:e4.  
+- **root_cause**: 实例2第3步（书中罗列的候选原因，非最终确认）：一是发动机输出功率不足，二是液力变矩器离合器活塞故障，三是换档锁止阀故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p143:e4.  
+- **has_step**: 实例2第4步：检查发动机没有发现异常，用HDS读取发动机动态数据流，各项指标都正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p143:e4.  
+- **has_step**: 实例2第5步：使用HDS做测试，换档锁止阀工作正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p143:e4.  
+- **has_step**: 实例2第6步：拆下液力变矩器检查单向离合器——正常应逆时针锁止、顺时针自由转动，实测两个方向都能转动，单向性已经丧失；变矩器为整体式部件一般不维修，征得车主同意后整体更换。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p143:e4.  
+- **has_finding**: 实例2检验结果：液力变矩器内的单向离合器两个方向都能转动，不再具有单向锁止功能，据此判定单向离合器损坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p143:e4.  
+- **has_fix**: 实例2第7步：更换液力变矩器并重新加注ATF，在高速路试车半小时未再出现无法提速，一个月后跟踪回访仍正常，故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p144:e1.  
+- **has_note**: 维修小结：经常跑长途且自动变速器长期高负荷工作、加上出车前检查不到位，容易造成变速器早期损坏；行车前一定要检查油、水、电。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p144:e1.  
+- **root_cause**: 实例2故障点：液力变矩器内部单向离合器损坏、丧失单向锁止功能（失速转速1850r/min低于标准2100r/min与之对应）；因变矩器为整体式不维修，整体更换后高速无法提速的故障彻底排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p144:e1.  
+- **has_symptom**: 实例3现象：2009年款广州本田奥德赛2.4L，行驶时自动变速器始终处在3档，无法进行换档。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p144:e2.  
+- **has_step**: 实例3第1步：用HDS读取故障码，显示DTC P0718，含义是输入轴（主轴）速度传感器间歇性故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p144:e2.  
+- **has_finding**: 实例3中HDS读取的故障码为P0718，书中给出的释义是输入轴（主轴）速度传感器间歇性故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p144:e2.  
+- **has_step**: 实例3第2步：断开输入轴速度传感器插头，点火开关转到ON(II)，如图4-14所示用万用表测插头1号端子与车身搭铁间电压为5V，供电正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p144:e2.  
+- **captioned_as**: 书中图4-14的图题为「检测传感器供电线路」，实例3第2步测1号端子供电时引用。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p144:e3.  
+- **has_finding**: 图4-14图体：输入轴速度传感器插头为3端子式（1/2/3一字排开），图中标注VCC2（黄/蓝）导线，电压表一端接插头端子、另一端搭铁；正文本步测的是1号端子。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p144:e3.  
+- **has_step**: 实例3第3步：如图4-15所示，测量输入轴速度传感器插头2号端子与车身搭铁之间电压为5V，说明与PCM连接的信号线路正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p144:e2.  
+- **captioned_as**: 书中图4-15的图题为「检测传感器信号线路」，实例3第3步测2号端子信号时引用。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p144:e4.  
+- **has_finding**: 图4-15图体：同一3端子插头上标注NM（白/红）导线，电压表一端接插头端子、另一端搭铁；正文本步测的是2号端子。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p144:e4.  
+- **has_step**: 实例3第4步：测量输入轴（主轴）速度传感器插头2号端子与3号端子之间的电压为5V，说明传感器的搭铁线路正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p144:e2.  
+- **has_fix**: 实例3第5步：更换输入轴速度传感器，清除故障码后故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p144:e2.  
+- **root_cause**: 实例3故障点：输入轴速度传感器故障使输入PCM的控制信号异常，PCM对自动变速器发出的控制指令随之失误，档位因此锁定在3档；更换传感器后排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p144:e2.  
+- **has_symptom**: 实例4现象：2009年款广州本田奥德赛轿车，行驶5.5万km后加速时，自动变速器换档瞬间出现冲击感。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p144:e5.  
+- **has_step**: 实例4第1步：用HDS读取故障码，显示DTC P0963，含义是自动变速器离合器压力控制电磁阀A故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p144:e5.  
+- **has_finding**: 实例4中HDS读取的故障码为P0963，书中给出的释义是自动变速器离合器压力控制电磁阀A故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p144:e5.  
+- **has_step**: 实例4第2步：断开自动变速器离合器压力控制电磁阀A插头，如图4-16所示用万用表测插头1号端子与2号端子之间的电阻为8Ω，标准值为3~10Ω，处于正常范围。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p144:e5.  
+- **captioned_as**: 书中图4-16的图题为「检测自动变速器离合器压力控制电磁阀A电阻」（图题分三行排在页面右下），实例4第2步测线圈电阻时引用。  
+  Source kind: `BOOK_FIGURE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p144:e6.  
+- **has_step**: 实例4第3步：点火开关转到ON(II)位置，测量电磁阀A插头1号端子与2号端子之间的电压为蓄电池电压，说明供电线路正常。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p144:e5.  
+- **has_step**: 实例4第4步：用一根跨接线把蓄电池负极接到换档电磁阀A插头2号端子，另一根把正极接到1号端子，通电时听到间歇性的「咔哒」声，据此判断电磁阀有卡滞。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p145:e1.  
+- **has_step**: 实例4第5步：拆下自动变速器离合器压力控制电磁阀A，看到电磁阀油道内有油污，说明阀因卡滞而动作缓慢。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p145:e1.  
+- **has_fix**: 实例4第6步：把电磁阀体的油道和变速器壳体清洁干净，更换电磁阀A后试车，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p145:e1.  
+- **root_cause**: 实例4故障点：离合器压力控制电磁阀A的油道存有油污、阀体卡滞动作缓慢——线圈电阻8Ω虽在标准3~10Ω内，但通电试验出现间歇「咔哒」声；清洁油道并更换电磁阀后排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p145:e1.  
+- **has_symptom**: 实例5现象：2009年款广州本田奥德赛2.4L，行驶中车速在70km/h左右时车辆异常抖动，加速后抖动立即消失。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p145:e2.  
+- **has_step**: 实例5第1步：先检查底盘及悬架，没有发现碰撞或人为损坏的痕迹。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p145:e2.  
+- **has_step**: 实例5第2步：半轴磨损或松旷容易引起行驶抖动，检查发现该车半轴有松旷；用另一台车的半轴替换验证，故障现象没有消除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p145:e2.  
+- **has_step**: 实例5第3步：液力变矩器锁止不正常同样会引起车辆抖动；行车记录仪摄取的车辆数据显示，车速在70km/h左右时变矩器锁止功能出现异常，这是抖动的主要原因。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p145:e2.  
+- **has_fix**: 实例5第4步：更换液力变矩器，试车后故障消失。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p145:e2.  
+- **root_cause**: 实例5故障点：液力变矩器锁止功能在车速70km/h左右出现异常，造成车辆抖动；更换变矩器后抖动消失（半轴松旷经替换验证被排除）。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p145:e2.  
+- **has_symptom**: 实例6现象：2009年款广州本田奥德赛轿车，行驶7.8万km后出现自动变速器换档困难。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p145:e3.  
+- **has_step**: 实例6第1步：用HDS读取自动变速器故障码，结果正常，无故障码。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p145:e3.  
+- **has_step**: 实例6第2步：检查自动变速器油，油色为棕红色，没有发现其他可疑情况。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p145:e3.  
+- **has_step**: 实例6第3步：检查变速杆拉索，发现偏松，重新调整后试车，故障没有变化。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p145:e3.  
+- **has_fix**: 实例6第4步：拆下自动变速器换档开关，发现其内部触点磨损异常，说明开关已损坏；更换开关并重新调整，故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p145:e3.  
+- **root_cause**: 实例6故障点：自动变速器换档开关内部触点磨损异常，引起换档困难；更换开关并重新调整后排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p145:e3.  
+- **has_symptom**: 实例7现象：2009年款广州本田奥德赛轿车，配5档自动变速器，加速时出现发动机换档迟钝。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p145:e4.  
+- **has_step**: 实例7第1步：用HDS读取故障码，显示P0705，含义是变速器档位开关故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p145:e4.  
+- **has_finding**: 实例7中HDS读取的故障码为P0705，书中给出的释义是变速器档位开关故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p145:e4.  
+- **has_finding**: 实例7中故障码P0705的含义指向变速器档位开关，但后续检查确认真正损坏的是开关的连接导线，开关本身未见异常描述。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p145:e4.  
+- **has_step**: 实例7第2步：清除故障码后重新读取，没有DTC出现，判断为间歇性故障。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p145:e4.  
+- **has_step**: 实例7第3步：检查换档开关的连接插头，发现接到插头的黄色/红色导线只剩下两根细铜丝，该导线已经损坏。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p145:e4.  
+- **has_fix**: 实例7第4步：把损坏导线重新连接并包扎好，清除故障码后故障排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p145:e4.  
+- **root_cause**: 实例7故障点：变速器档位开关连接插头的黄色/红色导线几乎断裂、只剩两根细铜丝，引发加速时换档迟钝；重新连接包扎并清码后排除。  
+  Source kind: `BOOK_BODY_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p145:e4.  
 - **lists_dtc**: 表 1-2 中故障码 P0301 对应的检测项目是「检测到1号气缸缺火」，MIL 状态为点亮。  
   Source kind: `BOOK_TABLE_DIRECT`; status: `EXTRACTED_UNCHECKED`; evidence: book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_:ev:p32:e1.  
 - **lists_dtc**: 表 1-2 中故障码 P0302 对应的检测项目是「检测到2号气缸缺火」，MIL 状态为点亮。  
