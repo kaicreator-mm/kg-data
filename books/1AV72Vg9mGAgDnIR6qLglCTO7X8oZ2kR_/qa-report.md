@@ -3128,5 +3128,5 @@
 - c03cases09（pdf 104-109）由 kimi-executor 按文字层完成（单栏案例页）：常规制动案例 1-3、ABS/VSA 案例 4-6（DTC-54/71/83 建 FaultCode 实体）、暖风空调基本系统案例 7-9 与控制系统案例 10-13 开头；图3-41~3-45 只按图题登记；案例9 未指明制冷剂泄漏部位（unknowns）；案例13 冷凝器风扇电路在 pdf 109 末截断，续于 pdf 110
 - c03cases10（pdf 110-115）由 kimi-executor 按文字层完成：冷凝器风扇两案例收尾、表3-4 六行（未指明适用车型，applicability 留空）、音响/喇叭/面板/SRS 案例与 SRS 注意事项（OFF+断电3min、黄色线束、禁止维修 SRS 导线）；图3-46~3-57 只按图题登记（图3-56 为 SRS 诊断流程图）；左前碰撞传感器案例步骤7 与小结在 pdf 116 起
 - c03cases11（pdf 116-121）由 kimi-executor 恢复后完成（单栏案例页）：左前碰撞传感器案例收尾与 12 个 SRS/车身电气案例；DTC 44-1x 末位「x」按原文变量位写法保留；图3-58~3-63 只按图题登记；图3-64/3-65 被 page:121 正文引用但图体在 pdf 122 之后，未登记；第十节（一）仅为诊断流程图指引，除图题外无可抽正文
-- c03cases12（pdf 122-127）由 kimi-executor 完成：防盗锁止流程图与后续案例（详见本章 claims 实际覆盖范围）
+- c03cases12（pdf 122-127）由 kimi-executor 完成：图3-64/3-65 防盗流程图只按图题登记（图内诊断步骤未抽成知识）、钥匙注册三流程（「不带本田智能钥匙系统」写入 conditions、未给年款 applicability 留空）与 4 个案例；DTC U1280 与 ERROR2 建 FaultCode 实体；案例2 第1步「初判 ABS 控制单元故障」后被换件无效修正，按原书保留为 has_step 未升级 root_cause；原书全角图号「图３⁃６４」统一照录为「图3-64」并注明；案例4 收尾（第10步换车门多路控制单元）在 pdf 128，续于下一章
 - RIGHTS GATE PASS: no published text field shares >= 25 identical characters with the book text (3670 fields checked against pdf text-layer dump).

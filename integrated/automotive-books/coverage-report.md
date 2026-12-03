@@ -1,6 +1,6 @@
 # Integrated automotive-books coverage report
 
-Generated 2026-12-03T20:15:18+00:00 (UTC).
+Generated 2026-12-03T20:17:36+00:00 (UTC).
 
 - Inventory snapshot: 765 PDFs (765 unique fileIds) — INVENTORY_COMPLETE_AT_SNAPSHOT, not KG complete.
 - Books with a BookGraph in this repository: 19 (11337 claims). Books page-complete: 0. Every BookGraph is chapter-scoped and IN_PROGRESS.
@@ -31,7 +31,7 @@ Generated 2026-12-03T20:15:18+00:00 (UTC).
 - claims=105 entities=77 edges=81; pages 18/109 processed; assets 6/6; graph sha256 5432651f2c18591a…
 
 ### book:1AV72Vg9mGAgDnIR6qLglCTO7X8oZ2kR_ (revision 18)
-- claims=2015 entities=959 edges=845; pages 124/299 processed; assets 146/221; graph sha256 722257d923251660…
+- claims=2015 entities=959 edges=845; pages 124/299 processed; assets 146/221; graph sha256 5178ad5fb317d406…
 
 ### book:1-XMC-sjwyrpWuWn1BJPpirxDEo8LZJvv (revision 10)
 - claims=920 entities=350 edges=291; pages 72/404 processed; assets 109/144; graph sha256 af1e288d235ce4d5…
